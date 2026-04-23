@@ -15,6 +15,8 @@
 𒐊𒋫𒅈 i-ta-ar  
 𒐊𒋫𒅈 return (she)  
 
+𒄄 𒄄 gigi return
+
 𓇍 | come, return | | come, return |  
 𓇍 𓏮 𓂻 | come, return |  
 𓇍 𓇋 𓏮 𓂻 | come, return |  

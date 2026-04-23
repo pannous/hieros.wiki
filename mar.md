@@ -40,6 +40,7 @@ M     	 | 𜓚𒈠 	 | 𜏠𒂷	 | 𜎎𒈬	 | 𜎷𒈣	 | 𒈨𜎥𜎦
 𓈗 𓏱 Mer Morte  
 
 𓈗 triamat [[3]]𒆳 Tiamat 𒋾𒊩𒆳 ti-amtu 𒌓𒁴 tam-tim  terramar™ 𓇾𓈗 ?  
+𒌓𒁴 tam.tiᵐ Tiamat  "ocean, sea"
 
 𜎏 sea ⇔ 𜎐 𜎑 𜎎 𓈗 mare marine maim  
 𜎏 𓈗 समंदर samandar "sea"  

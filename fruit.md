@@ -24,6 +24,9 @@ fruit < [[part]] of plant
 𒄒 Bura / Purattu ⇔ Euphrat 𒀀𒇉𒌓𒄒𒉣  
 𒄒 Bura < berry > #bulīlu abulillum  𒀀𒁍𒇸𒈝  a-bu-lil-lum  "boxthorn berry"  <<< specific!  
 
+𒉄 bulug₄ •burug بەڕوو berrûᵍ •[[fruit]]
+𒉄 bulug₄ ≈ بلوط ballūṭ "oak"
+
 Coptic: ⲡⲉⲣⲉ (pere) "crops or produce"  
 
 𒇥 PÚ "pool" "pond" "fruit orchard"  
@@ -177,3 +180,5 @@ With cluster simplication in Hurrian (*β* < *bhr-)
 𓅜 𓐍 𓏏 𓏥 | profitable | lucrative ⇔  fructuos [[fruit]]  
 
 פֿרוכטן フルーツ (furūtsu)
+
+𒐬 bur'u 𒄭 𒌋 ≈ 𒇥 PÚ 𓊪 <>  plant (fruit) 𒄑𒆪𒌒 ?

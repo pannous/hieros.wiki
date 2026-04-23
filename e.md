@@ -18,7 +18,7 @@ Alphabetic-Change
 
 E | sign | meaning  
 --|------|--------  
-E	|	[[𒂊]] | eg2 Oh Eh Hey Heil hail!  
+E	|	[[𒂊]] | eg2 ergative "by" Oh Eh Hey Heil hail!  
 E2	|	[[𒂍]] |  
 E3	|	[[𒌓𒁺]] |  
 E4	|	[[𒀀]] |  

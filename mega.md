@@ -1,4 +1,7 @@
+𒈤 maḫ "great" > 𒎏𒀠𒈤 nin al-maḫᵃˡ "the lady is great" <> [megalo](mega)
+
 # Menge
+
 𓏠 [[Menge]] ⋍ magnum  (e⋍en?) Orthographic variant or contraction  
 
 𒈲 MUŠ [[mega]] [[maha]] 𒈲 ṣir "great"  
@@ -18,6 +21,7 @@ magaling ma[[great]]
 𓌳 𓄿 𓇋 𓃬 | lion | 𒄷 𒈤 MAḪᴬ vs 𓄂 [[mayor]] ⇔ 𓏇 𓇋 𓅱 𓃠 ⇔ mini/micro ?  
 𓌳 𓄿 𓇋 𓃬 | lion | 𒈛 𒈤 SUKKAL MAḪᴬ exalted vizier  
 
+𒈤 maḫ "great" > 𒎏𒀠𒈤 nin al-maḫᵃˡ "the lady is great" <> [megalo](mega)
 𒈤 MAḪᴬ exalted  
 𒈤𒄷 maḫḫu in  
 𒄫𒈤𒄷   kir-maḫ-ḫu  

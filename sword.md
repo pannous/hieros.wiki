@@ -1,4 +1,4 @@
-# 𓌜 𓌪 𓍜 𓈔 𓇮 𓌑 𐃉  sword ϫⲟⲣϯ ⲥⲏϥⲉ  
+# 𓌜 𓌪 𓍜 𓈔 𓇮 𓌑 𐃉  sword ϫⲟⲣϯ ⲥⲏϥⲉ
 
 𓋴 𓆑 𓏏 𓌪 | sword, knife  
 𓊃 𓆑 𓏏 𓌪 | sword | ⲥⲏϥⲉ Schwert ⇔ Schnitt [[ⲏ]]  
@@ -10,13 +10,14 @@
 𒄈 ˢĝir₂ 𓋴 𓂋 𓈎 𓏏 𓆫 scorpion  
 𒄈 ˢĝirᵈ [[sword]] razor  
 
+𒈦 MAŠ <> Messer меч meč 𒄈 ≈ 𒉽·𒀸·𒆕 <> 𒉽 KÚR "sword"
 
 𒅊 ŠEʳ •šar "sword" şāru 𒉆𒅊 #namşāru  
 𒅊 ŠEʳ •šar •ǧar agar₄ ugur "sword" ⇔ 𒆪 KUR  
 𒅊 ŠEᵛʳ صُفْر ṣufr "yellow"  
 𒅊 ŠEʳ •šar sarı •ǧarı "green"  
 
-# 𓌜 scimitar ⇔ [[mace]] [[machete]] [[Messer]]  
+# 𓌜 scimitar ⇔ [[mace]] [[machete]] [[Messer]]
 𓅓 𓈙 𓂝 𓅱 𓈔 𓏤 | sword, machete | ⲙⲁⲭⲉⲣⲁ 	μάχαιρα mákhaira 𐃉 мечь mečĭ meč mæki 𐌼𐌴𐌺𐌴𐌹𐍃 mēkeis "sword"  
 
 𒄑𒁍𒁕 is.púʳ.da "spear"™ ≈sword≈ "lance" 𒁍 GID₂ in 𒀉𒁍𒁕  ar-gid2-da  #ariktu agida  
@@ -40,7 +41,7 @@
 𒄑𒆪𒎌 KUR.MEŠ [[guerre]]s Kämpfe  
 
 
-# 𓌜 scimitar ⇔ [[mace]] [[machete]] [[messer]]  
+# 𓌜 scimitar ⇔ [[mace]] [[machete]] [[messer]]
 
 𓅓 𓈙 𓂝 𓅱 𓈔 𓏤 | machete |  
 𓅓 𓈙 𓂝 𓅱 𓈔 𓏤 | sword | ⲙⲁⲭⲉⲣⲁ μάχαιρα mákhaira мечь mečĭ meč mæki 𐌼𐌴𐌺𐌴𐌹𐍃 mēkeis "sword"  
@@ -62,7 +63,7 @@
 
 ⚔ শমশের śômśer "sword"  
 
-# sword as possible component  
+# sword as possible component
 𓇓 𓏲 𓇮  
 𓇓 𓏲 𓈔  
 𓇓 𓅱 𓌑    in  
@@ -76,7 +77,7 @@ Faust-[[Keil]]
 
 see [[machete]] [[knife]]  
 
-# [[part]] [[beat]]  
+# [[part]] [[beat]]
 𒉻𒊒 	pat-ru  
 𒉻𒊒 	dagger, sword  
 ⇔  

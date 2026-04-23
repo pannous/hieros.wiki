@@ -5,6 +5,8 @@
 𓐍 𓏏 𓋩 | seal, close | #ẖtm | Ar. خَتَمَ ḫatama "to seal"; חָתַם ḥātam "to seal"; 
 𓐍 𓏏 𓋩 | seal, close |  𒅗𒆕 ka-du₃ kadu Akk. katāmu "to cover" <> claud- cut ; Pers. خاتمxātam "ring/seal" 
 
+[[𒉽]] KÚR™ kard ⚔ "sword" ಕತ್ತಿ katti 刀 katana かたな ketinas [[𒄈]] GÍR™ 
+
 [[𒃰]] GAD [[cut]] coat Kleid 𓋮 𓋳 garment  
 
 [[𒋃]] ŠID Schnitt < 𒋃 kid₄ 𒋺 kid₂ 𒆤 ‘cut’  χιτών khitṓn "tunic" Akkadian kutīnu "linen"

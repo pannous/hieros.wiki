@@ -1,6 +1,6 @@
 𓍼  
 𓎁  
-𓊄  
+𓊄  𒀄 zah₃ zieh(ab) zieh 
 
 𓎁 ≠ 𓈝 𓅓 caminar  
 𓎁 ≈ 𓊄 zieh  

@@ -8,6 +8,7 @@
 [[𓁹]] ojú @ Yoruba, Niger <> ẹyin [[𓆇]]
 [[𓁹]] aja- (to make) [Hittite aia-]  
 [[𓁹]] ⲙⲟⲛⲕ ⲙⲁⲛⲕ- [[make]]  
+[[𓁹]] mii @ Barunggam
 [[𓁺]]  
 [[𓁻]]  
 [[𓁼]]  

@@ -1,4 +1,4 @@
-# 𒀯 zodiac 12 à 3 = 36 [[decan]]s  
+# 𒀯 zodiac 12 à 3 = 36 [[decan]]s
 
 Constellations of [[Star]]s on Path of the Moon 𒀭𒀭 Anu !  
 
@@ -68,7 +68,7 @@ Confusion between 2*Taurus* and Lamb & Aries ?
 Plejaden im Sternbild Stier fehlen?  
 
 Ursa Minor depicted as a [[jackal]] 𓃢  
-Ursa Major is 𓄗 crib 𓐍 𓊪 𓈙 𓄗 @ crab! 󳆬  "斗 Dipper"  
+Ursa Major is 𓄗 crib 𓐍 𓊪 𓈙 𓄗 @ crab! 󳆬  "斗 Dipper" 󳧖  北斗 běi dǒu  Big Dipper [[zodiac]]
 Crab / Cancer above lions head instead of right to it : confusion / shift  
 Draco correct 𒊊 Urs confusion / shift ?  
 Cassiopeia / Perseus / Andromeda 󳈍 / Camelopardalis / Cepheus ≈ 𓃻 Monkey ???  
@@ -104,7 +104,7 @@ Pisces 			♓ ♓︎ 	𒀯𒉆𒄷𒈤  mul.sim-mušen.MAḪᴬ "Great Swallowˢ
 
 Each zodiac constellation corresponded to one [[month]] 𒀯𒀳 ᶠURU being the first 𒌚𒁈 ( now 6th!)  
 
-# Three Paths  
+# Three Paths
 Constellations in Sumer were collections of 3 stars 𒀯 in three bands  
 See Dendera inner & outer circle  
 Three paths of the gods  
@@ -118,7 +118,7 @@ Noteable differentiations:
 ♍ Virgin ≈ 1/Furrow   chaste ≈ 1/𓌹  
 ♓ ≈ 𓆛𓆜 ≈ 1/𓅨𓅩  
 
-# Variants  
+# Variants
 𒀯𒈦𒈫 maš₂min ≈ ᵐᵃĝemin GeMini  
 𒀯𒈦𒌋𒌋 attested as 𒀭𒈫𒀀𒁉 "Twin Gods"  
 𒀯𒈦𒋰 Gemini Tab≈Doubles Tabin≈Twinˢ  
@@ -139,7 +139,7 @@ Noteable differentiations:
 𒀯𒆲𒎌 KUN.MEŠ "The Tails" (of Swallow / Pisces )  
 𒀯𒍦𒈨 ZIB.ME zibbātu or zibbāt sinūnūtu -''-  "Zwitter" 2  
 
-# Outside the big 12  
+# Outside the big 12
 (extra cosmic equator)  
 
 ![Babylonian Celestial Globe](https://upload.wikimedia.org/wikipedia/commons/d/d1/Babylonian_Celestial_Map.png)  
@@ -188,7 +188,7 @@ Sirius at bow and arrow:
 𒀯𒋾 TIʳ & 𒀯𒉼 tir₅ ≈ 𓅂 tywʳ ≈ Sirius ≈ 𓅃𓇅 ᵗHorus  
 
 
-# Notes  
+# Notes
 Lamma "zodiac" vs  
 Lamma "She-Goat" 𒇻 LUᵐ Lamm Λ  
 
@@ -264,7 +264,7 @@ Eagle = Aquila AND Swan !
  synchronize water clocks with constellations passing through the meridian.  
 "hour stars" listed in Hipparchus' commentary  
 
-# 12000 BC  
+# 12000 BC
 Vega, the brightest star in summer replaced Deneb in Swan (old Eagle) as polar star! This might have had quite an impact on the perception of the world! Eagle hovering in the center  
 Vega wāqi' (Arabic: واقع) "falling" or "landing" via  
 an-nasr al-wāqi' (Arabic: النّسر الْواقع), "the falling eagle"  
@@ -394,7 +394,7 @@ Scorpio 𓆫 𒀯𒄈𒋰 Zuqaqīpu •Zuqarpīu Scorpio 𓋴 𓂋 𓈎 𓏏 �
 
 
 
-### Other Zodiacs  
+### Other Zodiacs
 
 The stars in Perseus are often named based on their positions within the constellation or their association with the mythological figure of Perseus and his defeat of the Gorgon Medusa. The mix of Arabic and Latin origins highlights the cross-cultural exchange in the history of astronomy.  
 
@@ -418,21 +418,21 @@ Sadalbari (μ Pegasi "Sadalbari" "سعد البرع" Sa‘d al-Birā‘ "luck of
 Alpherg (η Piscium, part of Pegasus Though technically belonging to the constellation Pisces, Alpherg is often associated with Pegasus due to its location. "الفرغ" (al-Fargh) "emptying (of the water jar)"  
 𒋼𒆳𒃻𒄙𒉡𒉡 	 	MUL₂-KUR-ša₂-DUR-nu-nu	η Piscium  
 
-## Swan  
+## Swan
 1.	Deneb (α Cygni) ذنب dhanab “tail” (of the swan)  
 2.	Albireo (β Cygni) Beak of the bird (corrupted from Arabic المنقار al-minqār “Beak”)  
 3.	Sadr (γ Cygni) صدر ṣadr “chest” (of the swan)  
 4.	Gienah (ε Cygni) الجناح al-janāḥ “Wing” (of the swan)  
 5.	Fawaris (δ Cygni) الفوارس al-fawāris “Riders” (possibly referring to the stars as riders on the swan)  
 
-## Eagle  
+## Eagle
 1.	Altair (α Aquilae) النسر الطائر al-naṣr al-ṭāʾir “Flying eagle”  
 2.	Alshain (β Aquilae) الشاهين al-shāhīn “Falcon”  
 3.	Tarazed (γ Aquilae) الشاهين tarāzi(d) “Balance” (or “Scales”)  
 4.	Deneb el Okab (δ Aquilae) ذنب العقاب dhanab al-ʿuqāb “tail of the eagle”  
 5.	Al Thalimain (ι Aquilae) الثالمين al-thālmain “Two ostriches”  
 
-## Draco  
+## Draco
 1.	Thuban (α Draconis) الثعبان al-thuʿbān “Serpent”  
 2.	Rastaban (β Draconis) رأس الثعبان raʾs al-thuʿbān “head of the serpent”  
 3.	Eltanin (γ Draconis) التنين al-tinnīn “Dragon”  
@@ -440,7 +440,7 @@ Alpherg (η Piscium, part of Pegasus Though technically belonging to the constel
 5.	Etamin (η Draconis) التنين al-tinnīn “Dragon” (alternative spelling of Eltanin)  
 6.	Aldib (ι Draconis) الذنب al-dhībb “Wolf” (or “Hyena”)  
 
-## Cassiopeia  
+## Cassiopeia
 Cassiopeia ⇔ 󳗫 󳗬 󳗭 󳗮 󳗯 󳗰 󳗱 󳙫 󳙬 󳙽  
 Cassiopeia was a whole lady:  
 “Κασσι” (Kassi): "?"  
@@ -450,7 +450,7 @@ Ruchbah (δ Cassiopeiae): “rukbah”  “knee”
 Segin (ε Cassiopeiae): "?"  
 Caph (β Cassiopeiae): From the Arabic “kaf”  “palm”  ⇔  
 
-## Cepheus  
+## Cepheus
 Cepheus wife Cassiopeia, son Andromeda  
 󳊚 󳈍 Cephei ≈ Schäfer @ Dendera ( ≠ 󳈎 󳈌 )  
 1.	Alderamin (α Cephei: “الذراع اليمين” (al-dhirā‘ al-yamīn) “Right arm.”  Cepheus depicted as a king with his arm outstretched.  
@@ -458,7 +458,7 @@ Cepheus wife Cassiopeia, son Andromeda
 3.	Errai (γ Cephei: “Alrai” or “Er Rai” “الرأي” (al-ra‘ī) “Shepherd ”  
 
 
-# Auriga "Fuhrmann"  
+# Auriga "Fuhrmann"
 figure is depicted holding a goat (Capella) and its kids (the Haedi, stars ζ and η Aurigae).  
 𓄚 Aurigae once was she-goat: < Camelopardalis vs Aries on other side of Taurus  
 1.	Capella (α Aurigae: “Capella” is Latin for “little she-goat.” This star represents the goat Amalthea who nursed the infant Zeus in Greek mythology. Capella is one of the brightest stars in the night sky.  
@@ -484,14 +484,14 @@ Adid Australis (ο Persei "Adid Australis" (الدابرة) "southern one"
 
 
 
-## Ursa Minor / Kleiner Wagen  
+## Ursa Minor / Kleiner Wagen
 Pherkad γ UMi:  "فركاد" (Farqad) "die Kälber" Ferse see Phecda  
 Polaris α UMi: "stella polaris" "Polarstern"  
 Kochab β UMi:  al-Kawkab "Star"  
 Yildun δ UMi: Vom türkischen "Yıldız" "Stern"  
 Il Don = AN  
 
-## Ursa Major / Großer Wagen  
+## Ursa Major / Großer Wagen
 Dubhe α UMa:  "ظهر الدب الأكبر" (Ẓahr ad-Dubb al-Akbar) "Rücken des großen Bären"  
 Merak β UMa: "المراق" (al-Maraq) "Lenden des Bären"  
 Phecda γ UMa:   "فخذ الدب الأكبر" (Fakhidh ad-Dubb al-Akbar), "Oberschenkel des großen Bären"  
@@ -505,7 +505,7 @@ Alkaid η UMa:  "قاعدة  " Al Qā‘idat Base
 	•	In Babylonian astronomy, the term LU.HUN.GA or the field (Akkadian: šēru) sometimes designates the region of the sky associated with Pisces, particularly as part of the broader Anunitum constellation, which included Pisces and adjacent stars.  
 	•	The Sumerian term A.GÀN (literally “field”) may also have applied to this region.  
 
-# Pleiades 𒀯𒀯  
+# Pleiades 𒀯𒀯
 𒀯𒀯 MULₓMULₓ "Multitude”  
 𒀖𒀖 ÁB.ÁB "Plenty" Pleiades  
 𒀖 Phal in [[𓃾]] α al’phal : the bull < 𒁍 púʳ פר "bull"  

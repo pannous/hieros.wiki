@@ -1,4 +1,4 @@
-# seal  
+# seal
 
 https://en.wikipedia.org/wiki/Ancient_Near_Eastern_seals_and_sealing_practices  
 
@@ -49,3 +49,5 @@ SI/GUL [[𒄢]] gyl seal
 𒋛𒅅𒋾  	si-ik-ti  sikti  осикта osikta "nail" Tungusic *xosïkta*  ⇔ [[seal]] Wandernde Gesellen  
 𒍨𒋾𒅁  zik-ti-ip	zikti ⇔ ܛܦܪܐ ṭep̄rā  ظُفْر tip [[top]]  
 
+
+𒋗𒄥šu-gur 𒋗𒄫 ŠU+GIR šugir cygyr "[[ring]]" <> Siegel seal

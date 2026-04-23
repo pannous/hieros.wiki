@@ -10,6 +10,9 @@
 𓂬 אגרוף 𓐍𓆑𓂝𓂬𓏤 (fist)  
 𓂬 g-r-p grab [[carpe]] capture  
 
+𒋼𒀀 kar(ab) "take" ligature
+𒋼𒀀 te.a take
+
 grab ⇔ [[Greif]] 𓅆 غَرْب ḡrb  
 grab ⇔ scratch 𓄿 𓄡 𓂝 𓂷  
 grab ⇔ carve ⇔ scrit 𓆱 𓐍 𓏏 𓌫 𓂡 𓍅  

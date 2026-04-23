@@ -1,10 +1,12 @@
-[[𒀠]]  AL ال  "(compound verb nominal element)"  
+[[𒀠]]  AL ال  "(compound verb nominal element)"  ≈ adjective -al
 
 [[𓍋]] ≈ [[𓍌]] ≈ [[󴔫]] al / el in [[elephant]] 𓍋 𓃀 𓐍 la.baç  󴔫 altar  
 
 [[𒆷]] LA ≈ 𒀸𒀼𒁹 al "from"  
 
 𒀠  [[al]]  "(compound verb nominal element)"  
+
+𒈤 maḫ "great" > 𒎏𒀠𒈤 nin al-maḫᵃˡ "the lady is great" <> [megalo](mega)
 
 ⲁⲗ / ⲁⲗⲁ al- à'la see (greek) [[coptic]]
 

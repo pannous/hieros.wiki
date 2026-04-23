@@ -83,5 +83,16 @@ Mizraim => Mestraim "Mestraïmus" in Manetho
 
 𓋴 𓆄 𓅱 𓇳 | dry (something) | <> მშრალი mšrali
 
+# mat...
+𒆳
+
 # Beloved
 ⲁⲍⲁⲡⲏⲧⲟⲥ ↔ ⲁⲍⲁⲡⲏ 	 beloved  Egyptos 𓌸 𓂋 Mizraim !
+
+# death
+𓅓 𓏏 𓀐 | die, death | mortis;  Skt. mṛtyu;  PIE *mer-* "to die"; βρότος brόtos "mortal" > مرگ marg merg
+
+# marginal
+𒈩𒊒 	mis-ru  border, boundary
+𒈪𒈲 me₂sir boundaries
+𓐛 𓏤 | border | mǣre PIE merǵ boundary, border

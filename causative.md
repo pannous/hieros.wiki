@@ -11,6 +11,8 @@ In Egyptian the causative is marked by prefix 𓋴 's' or 𓅨(faire) or suffix 
 
 𓋴- causa- cause- cess- syn- sym- set- zu- zum- con- 𓋴𓈖- 𓋴[𓅱](𓅱)- sich- self- se- ge- Γ  
 𓋴- Γ- s- 𓐍- 𓊃- causative vs s⇨h⇨ø erosion !  
+𓋴- Γ 𒅅 ig- ik- ex- -ige- [[ge]]
+
 
 𓋴 | causative prefix | s-* | Akk. š-* (šaphel causative); Berber s-* causative  הִ-* hi-* (hiphil causative); 
 

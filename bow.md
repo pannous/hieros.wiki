@@ -37,6 +37,11 @@
 𒄃 GEⁿᵍ 弓 gōng "bow" କୋଦଣ୍ଡ kodôṇḍô  
 𒄃 GE чӏорбутӏ čʼorbutʼ •curve "bow"  
 
+𒊩 ≈ 󲋼 bow камон kamon कमान kamān کَمان kamān 弓 yumiⁿ 
+𒊩 ≈ 󲋼 bow нум num ᠨᠤᠮᠤ numu
+𒊩 ≈ 󲋼 bow విల్లు villu <>  𒂖 elle fille 𒄑𒉼 
+𒊩 ≈ 󲋼 bow 弓 гун gun 궁 gyne ?
+
 𒋡𒄠𒌉 qa-am-ban qamban कमान kamān kevan  
 𒋡𒄠𒌉	qa-am-ban	弓 keng @ bowm@Baum < 𐌱𐌰𐌲𐌼 Bauğm Bogen ☑  qumerang 弓 ken keng gōng "bow"  
 

@@ -91,3 +91,20 @@ count ⇔ korb 𓇥 󳽚 󳽛 󳽜 󳽝 󳽞 󳽟 󳽠 󳽡 󳽢 󳽣 󳽤 󳽥 
 
 
 𓇋 𓊪 𓏛 | count, reckon | ip | Akkadian epēšu "to do, make, reckon"; Lat. putāre "to reckon, think"; PIE *pew-* "to purify, count"; ψηφίζω psēphízō "to count" "
+
+𒆷𒈪𒉌 la¬me-ni innumerable
+𒆷 𒈨𒉌 | countless | անհամար anhamar  বেশুমার beśumar 不∑ számtalan  
+𒆷 𒈨𒉌 | countless | αμέτρητος amétritos nenumărabil innumerable എണ്ണമറ്റ eṇṇamaṟṟa sin número  
+𒆷 𒈨𒉌 | countless | lukematon!  
+
+𒆚 KAM2 ≈ 𒄰𒈠 -kam-ma  𒄰(𒈠) -kam(-ma)  quam "quantity" ∑ count  
+
+𒌉𒐈𒆚 ≈
+𒌉𒐈𒄰𒈠 ≈
+𒌉𒐈𒀀𒀭 3 children 
+𒌉𒎌 children 
+
+# Fractions
+Fractions are formed with the phrase 
+𒅆 ...N...𒅅 igi-N-g̃al2 : "one-Nth"; 
+where 𒅅 g̃al2 may be omitted. "One-half", however, is 𒋗𒊒𒀀 šu-ru-a, later 𒋗𒊑𒀀 šu-ri-a. Another way of expressing fractions was originally limited to weight measures, specifically fractions of the mina (𒈠𒈾 ma-na): 𒑚 šuššana "one-third" (literarlly "two-sixths"), 𒑛 šanabi "two-thirds" (the former two words are of Akkadian origins), 𒑜 gig̃usila or 𒇲𒌋𒂆 la2 gig̃4 u "five-sixths" (literally "ten shekels split off (from the mina)" or "(a mina) minus ten shekels", respectively), 𒂆 gig̃4 "one-sixtieth", lit. "a shekel" (since a shekel is one-sixtieth of a mina). Smaller fractions are formed by combining these: e.g. one-fifth is 𒌋𒁹𒁹𒂆 "12×1/60 = 1/5", and two-fifths are 𒑚𒇹𒂆 "1/3 + (4 × 1/60) = 5/15 + 1/15 = 6/15 = 2/5".[248]

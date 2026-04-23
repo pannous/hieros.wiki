@@ -42,6 +42,10 @@ see [[KUR]]
 [[𒄯]] ḫur.shan 𒄯𒊓𒉡 [[kur]]山 mountain  
 
 [[𒋼𒀀]] KAR ⋍ 𒋼𒀀 = 𒋼⋅𒀀  
+[[𒃸]] KAR2
+[[𒄫]] KAR3 carp KER KIR GIR GAR2 GAR₂ [[cry]] [[𓅃]] HOR [[𒄷]]
+
+
 
 𐊼	66236	𐊼	102BC	CARIAN LETTER K  
 𐊔	66196	𐊔	10294	LYCIAN LETTER KK  

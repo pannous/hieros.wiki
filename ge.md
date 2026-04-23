@@ -1,5 +1,9 @@
 [[Geo]] [[Geb]] [[𓅠]] ge- 𐌲𐌰- გა- 𐍅𐌰- ver ubiquitive [[causative]] prefix  
 
+𓋴- Γ ge
+
+𒅅 ig- ik- ex- -ige- 
+
 𒌋 GE₁₄  𒁹 𒀹 𒀸 𒍻 ge3 … gash [[graph]] copy ⇔  
 
 𒈪 GE6  

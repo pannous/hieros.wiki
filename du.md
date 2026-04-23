@@ -7,7 +7,7 @@
 
 DU2 𒌅  
 DU3 𒆕  
-DU6 𒇯  
+DU6 𒇯  𒑥 𒌆
 DU7 𒌌  
 DU8 𒂃  
 DU11    𒅗  

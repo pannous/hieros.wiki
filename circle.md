@@ -9,7 +9,6 @@
 𓊪 𓄡 𓂋 𓏏 𓄶 𓇳 •paćrad [[𓐍]] kraḍ Kreis >  
 𓊪 𓄡 𓂋 𓏏 𓄶 𓇳 ବୃତ୍ତ bruttô বৃত্ত britt porowhita پرهون parhun 𓍲 𓈖 𓏌 𓅱 𓍶 "circle"  
 
-
 𒊹 ŠAR₂ ǦEOR Geo® Georbis 𓎟² Γη  Γῆ Gêᵒⁿ kiššatum (“totality, world”)  
 
 [[𓃉]] [[𓋪]] [[𓐍]] [[𓍶]] [[𓊖]] [[𓏖]] [[𓏗]] [[𓇵]]  
@@ -39,6 +38,8 @@ stone circles :
 [[𒄯]] 𒄯𒎌 ḪAR.MEŠ ḫarness "rings" "bracelets"  
 [[𒄥]] GUR gyro #târuⁿ turn, churn, return, bend, wrap, twist, [[wind]] 𓈎𓂋𓊡  kiertää torque στρέφω stréphō  
 [[𒃸]] kar₂ in 𒉎𒃸𒃸  ni₂kar₂kar₂ encircle, circle around  
+[[𒄄]] giʳᵒ 𒄄𒄄 giʳgiˡ кире килеү kire kilew √[[circle]] "return" giʳgiʳ رجع regeʕ return qayıtmaq geri dönmək
+
 
 [[𓏹]] circle grad (degree)  
 
@@ -220,6 +221,9 @@ dāyrá دايره | rudè, rudi Rad [[reverse]]
 [[𒂡]] šir₃ | bind, tighten | serra zerren 𒇲 sur 𒂟 surₓ zurren  syr… 𓍿𓊃 <  gir₁₁  
 [[𒆟]] gurt girdle harness [[kur]]  
 [[𒃵]] gur₂ gyro in 𒄑𒃵 Gurt girdle  
+[[𒄄]] giʳᵒ 𒄄𒄄 giʳgiˡ кире килеү kire kilew √[[circle]] "return" giʳgiʳ رجع regeʕ return qayıtmaq geri dönmək
+
+
 
 circle > Kugel  
 

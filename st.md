@@ -21,6 +21,8 @@
 ⇔ stock stick [[stab]] staff [[stamp]]  
 𓌃𓐨𓎘𓎗𓌛𓌚𓌄𓌀𓌈𓍑  
 
+𓂡 store situar sistō settan setzen 𐎌𐎚 št! ста́вить stávitʹ "to place" حط ˢḥaṭṭ τίθημι <> hand
+
 𐋂  CARIAN LETTER ST Cζ  
 𐋃  CARIAN LETTER ST₂ Cζ ⇔ K@Hindu  
 

@@ -1,4 +1,4 @@
-# bear ⇔ [ⲃⲁⲣⲟⲥ](heavy) 𓄗  
+# bear ⇔ [ⲃⲁⲣⲟⲥ](heavy) 𓄗
 
 󳧖 ≈ 𓃟 in 𓂧𓃀𓃯 ≈ djambšau 𓃟 𒈚𒂄  dim₃šah₂ "hippo"  
 󳧖 ≈ 𓃯 in 𓂧𓃀𓃯  𒁕𒁍 da-buʳ דבא debā the Bear 𒈚𒋚 dim₃-šah ?  
@@ -76,7 +76,7 @@ Akkadian: 𒊍 (asu)
 Armenian: արջ (hy) (arǰ) ⋍ Arian=Lion ƒ <  
 Ladin: lors  ⇔ URS / LUX (>>>)  
 
-# Bär ⇔  
+# Bär ⇔
 бёрю (börü) пӱӱр (püür) = wolf  
 भेड़िया (hi) bheṛiyā = wolf  
 борз borz = wolf  
@@ -85,7 +85,7 @@ valgh
 wolgh  
 wolf  
 
-# µbär => mar…  
+# µbär => mar…
 𒈥𒄖 	mar-gu •marka ме́чка méčka мышъэ məŝă мафа мядзве́дзь амшә умӄа umqa  
 𒈥𒄖 	mar-gu µ.ἄρκος µ.árkos 𒄯𒁖𒂵𒀸 µḫartakkaš µ.ἄρκτος  
 𒈥𒄖 	mar-gu ຫມີ mī gấu  
@@ -125,3 +125,5 @@ pipišša- (to give) [Hittite pai-]  ^^
 
 
 𓈙 𓃀 𓏴 | send (message, words) | 𒌑𒊺𒉈 ʰú-še-bil 𓉔 𓃀 𓂻 house [[bear]] [[bring]] ?  
+
+󳧖  北斗 běi dǒu  Big Dipper [[zodiac]]

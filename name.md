@@ -22,6 +22,7 @@
 𓂋 𓈖 ⲗⲉⲛ (len) (Fayyumic Coptic) •le'sun 𓂋 𓈖 suna ⇔ Lesung  
 𓂋 𓈖  名 	meŋ míng (wegen 𓂋 Mund)  
 𓂋 𓈖  rememnon ⇔ remember  
+𓂋 𓈖 renoun renomé 𒉌𒑙𒄑 niᵐbiʳis numbers : names
 
 𓂋 𓈖  ism (latin os + mn ) *šim-* Proto-Afroasiatic *sim-* "name" [[semit]]  
 

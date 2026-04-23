@@ -8,7 +8,10 @@
 
 𓊃 𓂝 𓎛 𓋩 𓏛||be noble  
 
-𓋴 𓅓 𓋴 𓅱 𓀀 | elder, eldest| Samsonior > senior  
+𒇽𒌑𒋾 san-uʳ-ti seniority "Government(s)" 
+
+
+𓋴 𓅓 𓋴 𓅱 𓀀 | elder, eldest | Samsonior > senior  
 
 𒂗𒈾𒄷 ˢen-na-ḫu senile senior "old and dilapidated"  
 

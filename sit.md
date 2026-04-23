@@ -2,6 +2,8 @@
 
 sit << (be)sibt sipt 𒀀𒅆𒁍𒋾 as in Geschäft, shop ⇔ [[separate]] butaca বসা bośa יָשַׁב << 𐎊𐎘𐎁 yṯb  
 
+𒈨 šip 𒌑𒈨 [[sit]] 𒌑𒈨 ἕζομαι ˢhézomai <> κάθημαι káthēmai  
+
 𓇋 𓋴 𓃀 𓏏 | throne, stool | isbt | Akkadian ašābu "to sit, dwell"; Heb. יָשַׁב yašab "to sit, dwell"; 
 
 [𓊨](𓊨) sit [[set]] [[stand]] [[steh]] vs [[cess]] 𓈞 𓋴 𓏏 𓁑 preside related megaroots  

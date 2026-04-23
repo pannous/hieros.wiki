@@ -45,3 +45,5 @@ mot < mond "say, tell!" ⇔ ment 𓄣 mind
 → Uyghur: مەسەل (mesel)  
 
 𓌃 𓂧 𓏲 [[tongue]] 
+
+𓋴 𓆓 𓆑 𓄿 𓅰 𓀁 𓏏 𓂋 𓇋 𓇋 𓏏 𓆵 𓀢 𓅪  𓏥 | oath of allegiance | sacramentum ... 𒈠𒌀 𒈠𒁁 𒈠𒍗

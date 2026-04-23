@@ -1,4 +1,4 @@
-[[Xerxes]] zar shar < [𓇓](𓇓)𓏏 > [[sultan]] ⇔ [[sir]] [[syrer]] [[Ashur]] [[Sargon]]  
+[[Xerxes]] zar shar < [[𓇓]]  > 𓇓 𓏏 𓈖 [[sultan]] ⇔ [[sir]] [[syrer]] [[Ashur]] [[Sargon]]  
 
 [[𓂦]] Tosorthros  
 
@@ -15,6 +15,12 @@
 𒈗 ≈ 𒃲 𒇽 ⇔ 𓅨 ҡарлуғас qarluğas Karl Lugal charles regal  
 
 𒈗 ≈ 𒃲 𒇽 ⇔ ≈ 𓅨 ≈ 𓋴 𓅨 𓂋 shar •schwer < [[guard]]  
+
+𓇑 𓇓 𓇔  
+𒐼 𒀸𒐼 𒎗 𒃻 𒋩 𒉻 ŠAʳ šar Ašur Assur Ashur Assyr 𒀸𒃻 aš.šá® 𒃻 GAR  [[𓆰]]  
+𒋩 ŠUR SUR 𒀸𒐼 šá 𒀸𒃻 [[𒃻]] GAR  
+𒊸 ŠAR₂ SHAR2 𒊺 SHE 𒉻 ŠUK  
+𒈗 ⋍ 𒊐 [[shar]] ≈ [[𒃲]] + [[𒇽]] 𓅨
 
 𓇼𓇔 "Kings Star" Sirius ≈ Shar-i-Sharu [[Shar]]  
 

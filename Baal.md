@@ -1,4 +1,8 @@
-𓋏 Ba’at Bat 𓆤  
+𓋏 Ba’at Bat 𓆤  [[𒂗]] ⋍ 𒉺𒋼𒋛𒃻 Patesi 
+
+𓋏 Ba’at Belet Belit Polit- 𓅒 𓆥 paladin @ Palace 
+
+𒉈 BIL ≈ Bel / Baal in 𒉈𒉿𒄩𒋾 bel piˡḫa-ti polit-commisioner
 
 𓉞 Hathor ⇔ Bat ⇔ 𓉔 Balat B‘LT  
 "The Semites writing these [[Alphabet]] texts (on a sphinx) appear to equate Hathor with their goddess, Ba‘alat."  

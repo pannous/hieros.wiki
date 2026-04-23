@@ -53,6 +53,8 @@ marsh ⇔ march :
 𓃗𓌝 Marschiert  
 𒄑𒈥𒁍𒁕 (giš) MAR.SÍR.DA 𓃗𓌝 •cart ⇔ [[march]]  
 
+𓐛 𓏤 | border | mǣreˢ PIE merǵ  𒈩𒊒 mis-ru  border, boundary 𒈪𒈲 me₂sir boundaries
+
 # [[Moses]] Messiah Marschierer
 
 Some interpreters of the Quran took the word masīḥ to be derived not from the root m-s-ḥ, but rather from the root s-y-ḥ, meaning 'to travel', believing Jesus to have received this title because of his itinerant lifestyle.  

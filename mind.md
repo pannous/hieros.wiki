@@ -45,3 +45,9 @@
 
 𐎎𐎐𐎄𐎓 • (mndʿ) perhaps, maybe
 𒈪𒅔𒁲 (minde, “perhaps, maybe (lit. "what do I know?"”). 
+
+
+𒈠𒌀 ma-mit "oath" 맹세 盟誓 maengse  yamini
+𒈠𒌀 ma-mit "oath" memed mot  يَمِين yamīn "oath" Schwur√mind  serment assurement xuramentu sacramentum
+𓋴 𓆓 𓆑 𓄿 𓅰 𓀁 𓏏 𓂋 𓇋 𓇋 𓏏 𓆵 𓀢 𓅪  𓏥 | oath of allegiance | Schwur/swear! 𓋴𓆑𓄿! ++?
+<> sapiens शपथ śapath សបថ saʼpaʼthaʼ שבועה \ שְׁבוּעָה shvuá Schwur sumpah серт sert assertion assertment

@@ -2,6 +2,8 @@
 
 田	tián 田儿	tiár ⇔ 𜏏 𜏧	 𜏂 tar [[kar]] 𒀀𒊮 šàʳ #eqlu acre, field  
 
+田	tián Tenne [[𒇻]] "sheepfold" 10 十
+
 天	 tiān 𐀪 don 大 󵇑󵇒󵇔天 󵔲 黑󵕒󵏇󵔹󵔺󵔻󵕐󽺔󽺖
 
 天 Tengri 𐱅𐰭𐰼𐰃 T.ENG.R.I 天 [Tengrism](https://en.wikipedia.org/wiki/Tengrism) Maybe the first world religion? see [[Turk]]

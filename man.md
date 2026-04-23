@@ -30,6 +30,8 @@ man / mun = vir / wir ( 1PL plural form of "I") in Chadic German etc
 𓀀 𓀀 𓀀 𓀀 𔖭𔖭𔖭𔖭 miⁿ 𓏠 macciT	manche™ "few" ≈ much many  
 𓀀 𓌙 మనిషి maniṣi மனிதன் maṉitaṉ "human" @ Dravidian  
 
+muArivadi “ArvadiAN Arvadite”
+
 𓂠 𓂟 𓀀  
 𒌣 umun Amun  "ruler" [[rex]] 𓇋 𓏠 𓈖 𓅆 right(hand) 𒅇𒈬𒌦 u₃-mu-un Ammon  
 

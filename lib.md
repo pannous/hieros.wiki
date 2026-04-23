@@ -1,4 +1,4 @@
-𒈜  
+𒈜  𒊮
 
 𒈜 LIP/LIB ≈ 𒊮 LIB2 lìb Leib "body"  
 𒈜 LUB lupus (𓃢 [[wolf]] , 𓃥 [[fox]] ) lape ἀλωπός alōpós  

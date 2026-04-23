@@ -9,20 +9,48 @@ The spoken language likely exhibited fluid morphophonology, cliticization, and p
 
 Also the boundaries of prepositions and prefixes and post fixes are soft.
 
-Sumerian prepositions
-
+Sumerian (noun) case marker / -postfixes! / prepositions
+𒅗 -ka "genitive" "-con, of"
+𒆤  -ke    ≈ que genitive "of"
+𒀝 -ak   ≈ que genitive "of"
+𒂊 	ᵇe    ≈ ergative -by -of  lugal.e <> 𓊪𓏲 who
+𒂊 	ᵇe    ≈ by ב <> 𒂍 É E₂ #bî  𓅓 buma? 𓆑 locative-terminative
+𒂊 	ᵏe  	≈ 𓂋 kar ! 𓐍 𓂋 | (preposition) near, with, under, by | <> 𒂊 ᵇe 
+𒂊 	e  	≈ 𓂋 à  "at, near, up to" locative ≠ 𓏏 𓎡 𓈖 𓂻 [[near]] <> 𓁷 ob
+𒀀  ã mû ≈ à / en / im 𓅓 "in, into, on (top ...)" inanimate locative 𓈖 <> 𓅖 𓁷
 𒊏 	ᵖra 	≈ 𓂋 à  "for, to"  dative
-𒂊 	e  	≈ 𓂋 à  "at, near, up to" locative ≠ 𓏏 𓎡 𓈖 𓂻 [[near]] 
-𒂊 	ᵏe  	≈ 𓂋 kar ! 𓐍 𓂋 | (preposition) near, with, under, by | <> 𒂊 	ᵇe 
-𒋫 	ta 	≈ [[de]] "from" 		ablative 𓅖 	<>  [[𐀳]] te -θεν then dannen "of, away from a place(ablative)"  [[𓏏]] to, at  
-𒂠 	še₃ 	≈ zu "to, toward" 	terminative     𓐍 𓏏 𓆑 ≈ •šetv
-𒁕 da  	≈ et  "with"  ʷᶥda  	comitative  𓂞 ≈ 𓎛 𓈖 𓂝 •ḫanda ≈ 𓐍 𓏏 𓆑 ḫada𓆑
-𒀀 ã mû ≈ à / en / im 𓅓 "in, into" locative 𓈖 <> 𓅖
-𒁺 GIN ≈ con comme "like, as" equative
+𒂠 	še₃ 	≈ [[𓏏]] to, at, zu  "to, toward" 	allative, terminative     𓐍 𓏏 𓆑 ≈ •šetv 
+𒋫 	ta 	≈ [[de]] "from" 		ablative 𓅖 	<>  [[𐀳]] te -θεν then dannen "of, away from a place(ablative)"  
+𒋫 	ᵉta 	≈ ad "in addition to"/"with" 		ablative 
+𒁕 ᵉda  	≈ et  "with, together with"  ʷᶥda  √yad 	comitative  𓂞 ≈ 𓎛 𓈖 𓂝 •ḫanda ≈ 𓐍 𓏏 𓆑 ḫada𓆑
+𒁕 da   	≈ da "with that, because of!" causative (so-da) / comitative
+𒁺 GIN ≈ con comme "like, as" equative / similative
+𒁶 KIM ≈ comme "like, as" equative / similative #gen7
+
+𒅎 ᵡim ≈ venitive / ventive :
+𒈬 mu ≈ ventive movement marker
+𒉌  ᶠi₃/ni ≈ 𓈖 finite past prefix(!) marker   𒉌𒅎𒁺  i₃-im-gen "came" <> gerund ?
+𒂍𒅔ᶠin ≈  𓈖 finite past prefix(!) marker 𒂍𒅔𒆕 i-n-du (he) built (animative n)
+𒉈 (e)ne ≈ 𓈖 plural animative  𒀭𒃲𒃲𒈬𒉈𒊏  "for my great gods" (delayed plural!)  usually once 
+
+𒁇 ʸbar  ᷴbar hyper, über, above, in front of, facing, because of  (preposition!)
+
+𒍑 uš atʰ zu "be next to, follow .." <> 
+
+# adjective -al
+[[𒀠]]  [[AL]] ال  "(compound verb nominal element)"  ≈ adjective -al as prefix!
+𒈤 maḫ "great" > 𒎏𒀠𒈤 nin al-maḫᵃˡ "the lady is great" <> [megalo](mega)
 
 [[Akkadian]] prepositions ?
 𒂇 AGA 𒂆 AGA₃ 𒀀𒂵 a-gaʳ achter "after, (be)hind…"  ≈ 
 𒂕 EĜER EĜIR ≈ 𓆱 𓐍 𓏏 aghter after 𓇥 𓂋 𓀜  אחרית ʼachărîyth rear, end #arkatu  
+𒀀𒈾	ana “to, for”
+𒄿𒈾 ina “in, at”
+𒄿𒋾	ʷitti “with”
+	ultuᵐ “from, since” ultima
+•	eli “on, over”
+•	arki / arkātu “after, behind”
+
 
 The early Uruk texts contain almost no grammatical information. For instance, there are no case endings attached to the individual words, which are expected on the basis of what we know of Sumerian grammar, and verbs are written logographically, i.e., with a sign standing for the naked root alone. Whereas numerical syntax is almost invariably fixed – larger units coming first, smaller units coming last – all other linguistic elements are freely placed within the individual boxes.
 
@@ -192,7 +220,7 @@ Sumerian Grammatical suffixes
 
 # Pronouns
 
--mu 𒈬 my 𒈨 me 𒈨𒂊 me-e ego 𒂷 g̃e₂₆ 𒂷𒂊 g̃e 𒂷 g̃a₂ 𒂷𒀀 g̃a  
+-mu 𒈬 my 𒈨 me 𒈨𒂊 me-e ego 𒂷 g̃e₂₆ 𒂷𒂊 g̃e-e 𒂷 g̃a₂ 𒂷𒀀 g̃a  𒈬 -g̃u10
 -zu 𒍪 thy 𒍝 za 𓎡 ća 𒍢 ze₂ Sie thou  
 -er 𒄯 ur₅ "he, one" 𓆑  
 
@@ -200,12 +228,14 @@ Sumerian Grammatical suffixes
 
 -na 𒈾 -ni 𒉌 -bi (ihn, den, von, his) obscure  
 
-𒀀𒉈 a-ne /anē/ on "he, she" [[von]]  
-𒂊𒉈 e-ne enē on "he, she" -ene 'their  -bi (von)  
+𒀀𒉈 a-ne /anē/ on "one, he, she" [[von]]  
+𒂊𒉈 e-ne enē on "one, he, she" -ene 'their  -bi (von)  
 𒀀𒉈𒉈 a-ne-ne anēnē "they" 𓈖 𓏏 ante [[doubling]]  
 𒀀𒉌 a-ni a-ne₂ ane “his/her”  
 𒀀𒈾 a-na what (interrogative) ⇔ [[article]] 𓇑  
 𒀭𒉡𒋾 an-nu-ti 𓈖 𓏏 ante "those"  
+𒌦𒈾 un-na "on, (to) him"
+𒉈 (e)ne 'em them
 
 𒋗𒉡𒋾 𒋙𒉡𒋾  𓋴 𓈖 𓏥 šunūti  
 
@@ -216,6 +246,12 @@ obscure
 𒉌 ᵛni ᵛné 𓆑 von  
 𒉌 ᵛÌ ᵛIÀ ≈ 𓆑 of (his)  
 
+# ipsi ipso
+𒀊 ab -b- 𒀊𒋧𒈬 ab-šum2-mu abgeben
+𒌈𒅆 ib₂ši 𓆑
+𒌈𒅆𒁺𒌦 ib₂ši GIN-un "I'm going to it" 
+
+𒂍𒂠𒉌𒁺𒌦 e₂še₃ ⁿi₃du-un "I'm going to the house"  <> ni-du ante
 
 # wer
 𒄵 bir ≈  
@@ -291,6 +327,7 @@ zu-en za-en ≈ sen @ Turk
 𒋗𒃻𒌉𒇲𒁉 ŠU.GAR DUMU ᶠLA₂ BI «sogar dann falls wenn» "if, when"  
 𒋗𒃻𒌉𒇲𒁉 ŠU.GAR.TUR.LAL.BI #tukumbi #šumma "if, when"  
 
+𒄩 ḫa ga [[ge]] modal prefix
 
 ud- at the time (temporal ante)  
 ud...ta from the days/time  
@@ -453,7 +490,7 @@ US [[𒊻]] = [[𒄷]][[𒊺]] ᵍHU-ŠE  [[goose]] [[𓅾]]
 MAŠ2	𒈧 Dam+mas maš𒈦 Dammwild [[deer]]  
 
 𒀭𒇽𒆪𒊏 / 𒂗𒊮𒊨𒀭𒈾 /𒂗 𒆠𒂗𒄀 / 𒈗 𒌦𒈣 / 𒌉𒂍𒇷𒇷𒈾 / 𒂍𒉌𒈬𒈾𒆕  
-DLU2-KU-ra / en-sha3-kush2-an-na / en ki-en-gi / lugal kalam-ma / dumu e2-li-li-na#? / e2-ni mu-na-du3  
+DLU₂KU-ra / en-sha3-kush₂an-na / en ki-en-gi / lugal kalam-ma / dumu e₂li-li-na#? / e₂ni mu-na-du3  
 
 "For LukuRa (unknown god): Enshakushanna, lord of Sumer and king of [[all]] the land, son of Elilina, built the temple for Him."  
 

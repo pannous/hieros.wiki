@@ -22,9 +22,10 @@ countless archers
 
 𒈠𒆷 ma-la mal "however much"  
 
+𒆷𒈪𒉌 la¬me-ni innumerable
 𒆷 𒈨𒉌 | countless | անհամար anhamar  বেশুমার beśumar 不∑ számtalan  
 𒆷 𒈨𒉌 | countless | αμέτρητος amétritos nenumărabil innumerable എണ്ണമറ്റ eṇṇamaṟṟa sin número  
-𒆷 𒈨𒉌 | countless | lukematon  
+𒆷 𒈨𒉌 | countless | lukematon!  
 
 ⲙⲁⲗⲗⲟⲛ more… ⇔ ameliorate  
 mostly M+N Mengen:  
@@ -231,3 +232,6 @@ iii 52 I carried off substantial booty, (which was) without number,
 
 𒈬𒈾𒄴𒄭𒅖 mu-na-aḫ-ḫi-iš  
 𒈬𒈾𒄴𒄭𒅖 make prosper  
+
+𒌉𒐈𒀀𒀭 3 children 𓃹 -am3 
+

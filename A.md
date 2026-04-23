@@ -1,7 +1,7 @@
 𒀀 𓂝 𓄿 ꜥ ꜣ Ꜣ Ꜥ ʿ ꜂  𒀀 A "a bird-cry"  
 
 [[𒀀]] A [[𒂊]] E ã  
-[[𒀉]] Arm  
+[[𒀉]] á Arm  
 [[𓂝]] And & Or [[𓂣]]  
 [[𓂝]] Arm & Elle 𓂢  
 [[𓄿]] Aar, air, Arn  

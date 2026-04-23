@@ -1,5 +1,7 @@
 𒅕 𓂻 𓂽 RE > L > Ⲗ [[λ]]  right & left see regal vs legal  
 
+𒌴 ur₄ 𒌨𒊒𒌨	ur-ru-ur roam around 𒄩 ᴿḪA in round <> 𒄬 ʳhal  roll around ≈ 𒆸	kir₃ to grovel <> 𒄄 𒄀	gi₄ giʳ  
+
 𐘧 JEʳ
 
 IR  [[𒅕]] rob, bring 𓂻  

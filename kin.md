@@ -1,4 +1,4 @@
-[[𓌢]] 𓈖 syn 亲 qīn/qìng XIN 心 [[KIN]] ♡ 
+[[𓌢]] 𓈖 syn 亲 qīn/qìng XIN 心 [[KIN]] ♡ 𓄡 
 𒆠𒉌 qi-ni kin  
 [[𒁶]]𒋾 kimtu  𒁶𒌅 	kim-tu common kin'dom “family”  
 [[𒆥]] KIN	𒇐  

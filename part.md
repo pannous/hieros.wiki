@@ -6,6 +6,7 @@ IE *part-* 'to divide' > separate ⇔ [[break]]
 [[𒁖]] PAR 𒌓 𒆪 par-ku [[part]]ed 𒎕𒆪 ≈ 𒑊𒁹𒆪  
 [[𒁓]] bur part #pašāru #šuparruru separate "spread"  
 [[𒌍]] ba3 part  "half; thirty" šalāšā  
+[[𒑏]] BAR "part, devide" 𒁇𒈦𓏴 [[pro]] [[part]] pure border [bro](twin)' plus +  
 [[𒈦]] ba7 ≈ 𒁁 part  "half; thirty" Akk. bāmtu; mišlu;  
 [[𒁇]] bar ≈ 𒁁 𓃀 𓂾  
 [[𒉻]] PAD paṭ [[part]] break, pierce into bits [[𓄋]]  
