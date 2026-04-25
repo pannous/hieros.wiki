@@ -8,20 +8,21 @@
 
 𓊹𓏏𓂋𓏲𓆱 πⲛⲟⲩϯ panji بنديرة bandēra **banner** [banner](https://en.m.wiktionary.org/wiki/banner) [Bander](Bund) 󴔿 bind ⇔ 𓊾 󴔽  
 
-bi-ri-tu  
-𒁉𒊑𒌅  
 
-𒁉 𒊑𒋾 biⁿ-ri-ti bonds  
-𒑙𒊑 biⁿri bonds  
+𒁉𒊑𒌅  bi-ri-tu  ≈
+𒁉𒊑𒋾 biⁿ-ri-ti bonds  
+𒁉𒊑𒌓  biⁿ-ri-tu  bonds  
+𒑙𒊑𒌓 biⁿri-tu bonds   @ Bein bilincs  vincolo béklyó więzy fetters
 
-ⲙⲟⲩⲣ , ⲙⲉⲣ, ⲙⲏⲣ, ⲙⲟⲣ- moore  
+Akk. 𒂊𒁁𒌅 	e'be-ṭu ebēţu ‘bind’   (𒁁 Bein [[𓃀]] )  
+⇔   𒂊𒁉𒄷 	e-bi-ḫu a rope or girdle  
+
+
+ⲙⲟⲩⲣ , ⲙⲉⲣ, ⲙⲏⲣ, ⲙⲟⲣ- moore   𒑙 ambi 𒑙𒊑𒌓 µbi-ri
 
 𓄲 𓄳 𓄴 𓄵 𓄶 𓄷  
 
 bind < bin.[[do]] < bi [[2]] ⇔ combine [[part]]ner but very productive root on its own ⇔ [[box]] [[pack]]  
-
-Akk. 𒂊𒁁𒌅 	e'be-ṭu ebēţu ‘bind’   (𒁁 Bein [[𓃀]] )  
-⇔   𒂊𒁉𒄷 	e-bi-ḫu a rope or girdle  
 
 
 𓅡𓎡𓀀 Puck, pfuck, pacht, pächter pactum “pact” fixed pāx [[peace]] pangō [[bind]]  *peh₂ḱ-* peg pick => spike  
