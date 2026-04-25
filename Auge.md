@@ -1,4 +1,4 @@
-# Auge  
+# Auge
 
 [[𒅆]] IGI  
 [[𓁹]] meyg / meyr  
@@ -13,6 +13,7 @@
 
 𒌋𒁵 gakkul "eyeball" Akk. kakkultu √guck √ocul √Kugel Auge eye  
 
+𒅆𒁾 AGRIG ≈ mayor steward 
 
 𓀺 𓐍 𓏏 𓏛 𓏥 [[guard]] augur™ overseer  
 

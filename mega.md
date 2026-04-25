@@ -47,5 +47,14 @@ magaling ma[[great]]
 
 𓅔 𓏮 𓄛 | giraffe | Berber: maɣɣar  ⇔ mega ⇔ ɣɣar is associated with height or great ness ☑  
 
-# 𓍋 ≈ 𐀁 ᵍe [[mega]] giant- in
+# 𓍋 ≈ 𐀁 ᵍe [[mega]] [[el]] giant- in
 𐀁-𐀩-𐀞-𐀵 e-le-pa-to elephant  
+
+𒂍𒃲 قَصُر  gaṣur הֵיכָל hechál "ēkallum" Quasir ᑫβασίλειον "pallace" черто́г čertóg 宫 Hoch-Halle Palast-Hügel
+𒂍 𒃲 महल mahal <> mega  ቤተ-መንግስቲ  betä-mängəsti <> 𒌋𒌋𒍝𒊍
+
+𒈠𒄩𒍣 MA.ḪAᵘZI BeHause "city"
+𒈠𒄩𒍣 MA.KU₆ZIⁿ Magazin "city"
+𒈠𒄩𒍣 MA.HA.ZIⁿ Medina "city"
+𒈠𒄩𒍣 MA.KU₆ZI™ Mekka™ 
+𒈠𒄩𒍣 MA.ḪA.ZI™ Mega "city"

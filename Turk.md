@@ -164,4 +164,5 @@ Turk <> Mongolic <> Chinese
 Juu bajna? Tajvan bajna.
 How are you? I’m fine.
 
-
+[[𓃹]] bunny ich = bin @ Turk
+𒀀𒈾𒆪 ᵇᵘa-naᶥku “an-Ik” "I am" [[being]] «bin ich» 

@@ -1,5 +1,7 @@
 𓀠 ≈ 𓁨 ≈ 𓁏 ≈ 𓀢 ≈ 𓀤 ≈ 𓀥  ⇔  󳁭 󳁮 󳁯 󳁰 󳁱 󳁲 󳁳 󳁴 󳁵 󳁶 󳁷 󳁸 󳁹 󳁺 󳁻 󳁼 󳁽 󳁾 󳁿 󳂀  
 
+𒐼𒀪𒀠 šá-haᶥalᵖ "hail, pray for help / salvation"  𓃾
+
 Harakam > Halaham was the earliest [[Alphabet]]ic ordering of signs, attested since 1500BC, together with the Abjad. The Abjad belonging to North-Eastern Semitic traditions and the Halaham to Southern Arabic / Semitic traditions, but also reaching as far north as Syria.  
 
 Broadly similar scripts of ancient Yemen, Dhofar/Ẓufār(Oman) and ancient North Arabia, whose alphabets begin with the sequence h-l-ḥ-m are therefore called halḥam.

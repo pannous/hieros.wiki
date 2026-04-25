@@ -66,11 +66,17 @@ Uralic: paha, pähee
 𒈝𒉌 lumni l'mean  
 𒈝𒉌 lumni evil  ⇔ 𒅆𒉡  (sic)  
 𒈝 lumni ⇔ lame lane  
+
+# Leumut Lie.mut Lüg.mot Lügenmund Leugnermund <> logo [[mot]]
+𒌨 lig/lik/liq লাজ laz lotsa लज्जा lajjā "shame"
+𒅆𒌨𒋾 si.lik.ti schlecht!
+𒅆𒌨𒁴 ḪUL-tim #limut "evil" 
+𒅆𒌨𒋾 ḪUL-ti #limut-ti  
+𒅆𒌨𒌅 #limutu "evil"
+𒅆𒌨𒋾 √sick eye Lüge look ամոթ amotʻ "shame" 𒅆 see mot
+𒀀𒆳 𒅆𒌨𒁴 amat limutti «mortal motives» "evil plans" "wicked plot" nula 𒆷 ¬[[maat]]  
 𒇷𒄷𒄭𒌓 le-mut-tú  evil  
 𒇷𒄷𒄭𒋾 lemutti (𒂊𒄫 opus) evil-doer  
-𒅆𒌨𒁴 ḪUL-tim #limut  
-𒅆𒌨𒋾 ḪUL-ti #limut-ti  
-𒀀𒆳 𒅆𒌨𒁴 amat limutti «mortal motives» "evil plans" "wicked plot" nula 𒆷 ¬[[maat]]  
 
 𒀉𒄾𒅅  a2-hul-ĝal2 𒀉𒄷𒌌𒅅 a2-hu-ul-ĝal2  "mistreatment"  
 

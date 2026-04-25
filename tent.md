@@ -1,5 +1,7 @@
 surprisingly diversive words : old roots, not [[wanderword]] like [[tuch]]
 
+𒀩 #zalam Zelt 𒍝𒇴𒃻  za-lam  "column, tent" #kuštāru  
+
 𓎓 𓏏 𓉐 | byre | ⇔ tent 𓎆  
 
 𓊡 𓏲 #ṯꜣwᵒⁿ 
@@ -17,6 +19,12 @@ surprisingly diversive words : old roots, not [[wanderword]] like [[tuch]]
 
 𓄚 𓈖 𓋳 σκηνή skēnḗ skins (tent) ⲥⲕⲉⲡⲏ 𓎃  
 𓄚 𓈖 𓋳 tent/Zelt tabernāculum tentōrium  
+
+𓄟 maskin 󳪮 󳪤 󳪦 [[mesh]] 𓋥 [[skin]] [[hide]] [[tent]] 𓏠 camp 𒈦𒈝 mašlum ᵐbasket  
+
+𓄟  ≈ 🎪 ⛺  in 𒈦 𒆠𒂊 mas-ke-e مُخَيِّم muḵayyimᵖ "camp" خَيْمَة ḵayma מַחֲנֶה makhané 
+
+𓄟 mosque 🕌  𒈦𒃷𒄿 mas-gan₂i  
 
 𓍿 𓈖 𓆑 𓇋 𓇋 𓏏 𓋳 tent "sail" 𓊡 𓏲 #ṯꜣwⁿ ⇔ 𓌢 𓈖 𓂉 scent  
 

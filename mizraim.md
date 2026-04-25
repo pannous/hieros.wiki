@@ -35,6 +35,10 @@ akbusu     miṣir      Mosur  ( 𓇥𓂋 𒈪𒈲 miṣir "border" )
 akeᵐbuṭu 𓃀 miter 𓇾  Mutzur 𓆎 𓅓 𓏏 𓊖  
 I set foot on the territory of [Misir](Egypt)  
 
+# 𓄟 𓋴 𓇳
+𒈦𒃷𒄿 mas-gan₂i   mosque, مَسْجِد masjid, Moschee  "temple (of kneeling 𒃷𒄿)" 庙寺 miàosì
+𒌍𒊑𒋾 ᵐes₂ri-ti <> 𐕊𐔰𐕜𐔰𐕙 č̣aṭar "temple" 𓄟 𓋴 𓇳 rite @ mizraim
+𒌍𒊑𒋾  ☾☾☾  মন্দিৰ mondir "temple" 𑂧𑂢𑂹𑂠𑂱𑂪  मंदिर mandir मठ maṭh <> مَعْبَد ma'bad 𓉐 <> amun menes
 
 misery mystery  
 [[𓆊]]	mzH	Mizraim Messer[zahn] Messiah Fresser 𓆎𓅓𓏏 Kermit 🐸  

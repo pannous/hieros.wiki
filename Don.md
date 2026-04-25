@@ -7,6 +7,8 @@ don "give" ⇔ tend, tenēō "hold, contain" ⇔ tense (stretch) ⇔ [extend](ht
 
 𓂧 𓅱 𓂡, 𓏙 𓂝 𓂋 𓂞 dar(reiche) teil- տալ tal tɑl "to give"
 
+𒀜𒁷 ad+din "give" 
+
 𒀭 ᵈAn Don Janus male Venus : Deon [[Deus]] is voiced in  
 𒀭 Il:Don < Yildun (δ UMi): türk "Yıldız" "star" ⇔ dunYil <  
 
@@ -123,3 +125,12 @@ Old English þennan dehnen … : thrust control
 Persian تنیدن (tanidan, “to weave”)  
 ⇔ tennon tendon ≈ tant (“string of a musical instrument”)  
 ≠ taunt < tempt ⇔ cut  
+
+# donations
+𒈾𒆗 na-dan "gift"
+𒉡𒁺𒈾𒄠 nu-du-na-am
+𒊩𒅆𒎕 #damqati damn good "favours"
+𒅆𒎕𒁕 damqatu damn'good benefits (𒁕 droit:right)
+
+# datum
+𒎙𒁕𒀜𒌅 man-da-at-tu mandate "tribute"

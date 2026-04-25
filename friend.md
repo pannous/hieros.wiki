@@ -23,12 +23,13 @@
 𓋴 𓁒 𓀀 ϣⲫⲏⲣ ⋍ 𒀉𒁀𒊒 •šōb-ba-ru wegen < ϣⲱⲃ šōb “arm” [[𒀉]]  
 𓋴 𓁒 𓀀 ϣⲫⲏⲣ ⇔ ἀγαπάω agapáō אָהַב ʾaháḇ חָבֵר khavér …  
 
+𓄟 𓁒 मित्रं mitraṁ friend  
 
 ϣⲫⲏⲣ causative of ⲫⲏⲣ > φίλος phílos φιλέω philéō “love”  
 
 𓐍 𓈖 𓌰 𓅓 𓋴 𓀙 𓀀 | friend, relative |  [[KIN]] … 𓅓 𓋴 𓁒 𓀀 Moses [[𓄟]]  
 
-# born brother  
+# born brother
 [[𒁛]] Ubara in 𒁛𒁺𒁺 Ubara-Tutu Ubartutu "Friend of Tutu" 𓏏𓏏𓍷  
 
 friend •borned ⇔ 𓁒 born/birth ⇔ [[bear]]  
@@ -74,7 +75,7 @@ xenotic:
 𒅁𒊒 𒍪  
 zu  
 
-# friend •borned > bond !  
+# friend •borned > bond !
 বন্ধু m bondhu বান্ধৱী bandhowi  
 朋   peng2   BAND friend  péng:朋:⿰月月 yuè yuè  2 both 班 ban1 bande ⇔ bone 月  
 

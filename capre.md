@@ -1,4 +1,9 @@
-# √capre = sheep / goat[[bock]]  𓃶 vs 𓃙  󳧓 󳧔  
+# √capre = sheep / goat[[bock]]
+
+𓃶 ≈  𓃵	  ♑ ≈ ♈   𓃚 𓃙 𓃶 𓃵 󳧓 󳨬 󳢯 𓃘 𓃲 𓃴 𓄚 󳩎 🐑 🐐
+
+󳥊 󳥋 󳥌 󳥍 󳥎 󳨺 󳩈 󳢤 󳢥 󳢦 󳢧 󳢨 󳢩 󳢪 󳢫 󳩎 󳢯 󳧓 󳨬 󳧔 󳧕 󳣗 󳣘 󳣙 󳣚 󳣛 󳣜 󳣝 󳣞 󳣟 󳤓 󳤔 󳤕 󳤖 󳤗 󳤘 󳤙 󳤚 󳤛 󳤜 󳤝 󳤞 󳤟 󳤠 󳤡 󳤢 󳢬 󳢭 󳢮 󳧙 󳧚 󳧜 󳨜 󳨝 󳨞 󳨟 󳧌 󳧍 󳧎 󳧏 󳧐 󳧹 󳧑 󳧒 󳩟 󳩠 󳩡 󳩢 󳩣
+
 
 𒃢 GÁ×PA كَبْش kabš כֶּבֶשׂ kéḇeś 𐤊𐤁𐤔 kbš “sheeps”  𒊩𒃢 female lamb #kir₁₁ #SILA4  
 

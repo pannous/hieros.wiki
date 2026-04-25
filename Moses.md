@@ -6,10 +6,17 @@
 
 𓊹 ≈ 𒈦 ≈ 𒈧 ≈ 𓄤 :  
 
- 𒈦𒋗𒁍𒁍 maš-šu-gid₂ "diviner"  
+𒈦𒋗𒁍𒁍 maš-šu-gid₂ "diviner"  
 𒈧𒋗𒁍𒁍 maš₂šu-gid₂ Mose-Gott goat-guide 𒈧𒊕 𓃶 𓋹  
+𒈦𒋢 mas-su	master, leader, expert  
+𒈦𒋛 mas-si (name of) officer
+𒈦𒋤 𒍢𒊒 MAS.SÙ ṣi-ru massimo leader (august=erhaben)  
+𒈦𒃷𒄿 mas-gan₂i   mosque, مَسْجِد masjid, Moschee  "temple (of kneeling 𒃷𒄿)" 庙寺 miàosì
+𒈦𒃷𒄿 mas-gan₂i   מִקְדָּשׁ mikdásh "temple"
+𒈦𒃷𒄿 mas-gan₂i  > մեհյան mehyan "temple"
+𒌍𒊑𒋾 ᵐes₂ri-ti <> rite 𐕊𐔰𐕜𐔰𐕙 č̣aṭar "temple"
+𒌍𒊑𒋾  ☾☾☾  মন্দিৰ mondir "temple" 𑂧𑂢𑂹𑂠𑂱𑂪  मंदिर mandir मठ maṭh <> مَعْبَد ma'bad 𓉐
 
-𒈦𒋢	 mas-su	master, leader, expert  
 
 𓄟 Mnaiss ⇔ King Manasseh of Judah (716–662 B.C.E.)  
 

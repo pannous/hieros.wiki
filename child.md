@@ -238,3 +238,4 @@ abaĝara  [FETUS]  𒀀𒁀𒃻𒊏  a-ba-ĝar-ra  "fetus" #kūbu gaba abag reve
 𓈙 𓂋 𓂋 𓅪 𓀀 | small, lowly man|  
 𓈙 𓂋 𓅪 𓀀 | lad, younger son| chird ⇔ shord child! +++ shir 𓈙𓂋𓅪𓀀 small (𓂋 as 'Maul')  
 
+𒍨 ZIQ ZIK زِک zik زِگ zig "abdomen" sack √Zeugung @ Kurdish  żaqq @ Malta شِکَم шикам šikam 𐭠𐭱𐭪𐭬𐭡  @ Persia

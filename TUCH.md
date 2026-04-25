@@ -54,15 +54,16 @@ tuch ≈ tier in 𒄑𒈦𒁰  ĝeš maš-dara₃   mašdara inscription 𒈦 MA
 
 # 𓊡 туг [[TUCH]] ⇔ vest 𓋳 west wind 𓇋 𓏠 𓈖 𓏏 𓈉
 
-Tibetan འཐག 'thag "to weave" derives from Proto-Sino-Tibetan *tak ~ dak "to weave, to plait," Chinese 織 *tək. The Tibetan derivative འཐག་པ་པོ ('thag pa po) means "weaver," and ཐགས (thags) means "texture, web." The Old Chinese reconstruction for 織 is *tək, Middle Chinese tsyik
+Tibetan འཐག 'thag "to weave" derives from Proto-Sino-Tibetan *tak ~ dak "to weave, to plait," Chinese 織 *tək. The Tibetan derivative འཐག་པ་པོ ('thag pa po) means "weaver," and ཐགས (thags) means "texture, web." The Old Chinese reconstruction for 織 is *tək* Middle Chinese tsyik
 
 Dravidian — Tamil தக்கு (takku) "loom" and தொky (tokku) "skin, hide" should be added. Also Kannada ತoky (toku) "skin." The Dravidian t-k forms for "loom/skin/hide" echo your pattern and sit geographically between Elam and South Asia.
-
 
 
 𒅆𒉺𒌅 	ši-pa-tu sheep-tex  
 𒅆𒉺𒌅 	ši'pa-tu բուրդ burd •peltis capela pile felpa Fell™ fleece  
 𒅆𒉺𒌅 	fleece, sheep wool  
+
+𒋺𒀩  TAK₄.ALAN   τεχνίτης tekhnítēs technician "craftsman" 厨工 tû-kang tukang  
 
 𓋴 𓐍 𓏏 𓌦 | weave | scert < тӗрт tĕrt √turn > teixir tech tex тъкати tŭkati tisser @ tissue Tuch  
 тукырга tuqırga  tejer བཏགས (btags  ถัก (th) (tàk), ทอ (th) (tɔɔ), توقۇماق (toqumaq) токуу (ky) (toquu)  ຕ່ຳ (tam), ຖັກ (thak), ທໍ (thǭ), ສານ (lo) (sān) тоқу (toqw) ⇔ tret tread thread  
@@ -159,5 +160,8 @@ Avestan: taša "ax, hatchet," θwaxš- "to be busy" and Old Persian: taxš- "to 
 𓄚 𓈖 𓋳 σκανά skaná σκηνή skēnḗ σκηνή skiní ⇔ [[skin]]s  
 
 
-Old Irish tlacht "garment, cloak" — from Proto-Celtic, possibly connected to the t-k/t-l textile cluster through the common PIE *teks- with Celtic liquid mutation.
+Old Irish tlacht "garment, cloak" — from Proto-Celtic, possibly connected to the t-k/t-l textile cluster through the common PIE *teks-* with Celtic liquid mutation.
 
+𒀾 𒋺 𒅗𒉡 as2-tak-ka-nu stecken "tag, fix, attach"
+
+𒋺𒀩  TAK₄.ALAN   τεχνίτης tekhnítēs technician "craftsman" 厨工 tû-kang tukang  

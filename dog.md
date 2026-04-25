@@ -1,7 +1,13 @@
 [𓃡](𓃡) 󳢳 󳢴 󳢵 󳢶 󳢷 󳢸 󳢹 󳢺 󳢻 󳢼 󳢽 󳢾 󳢿 󳣀 󳣁 󳣂 󳣃 󳣄 󳣅 󳣆 󳣇 󳣈 󳣉 󳣊  
 󳬉 󳬊 󳬋 󳬌 󳬍 󳬎 󳬏 󳬐 󳬑 󳬒 󳬓 󳬔 󳬕 󳬖 󳬗 󳬘 󳬙 󳬚 󳬛 󳬜 󳬝 󳬞 󳬟 󳬠 󳬡 󳬢 󳬣 󳬤 󳬥 󳬦 󳬧  
 
-𓄊 𓋴 𓂋  
+𓄊 𓋴 𓂋 •tağ.gir dogger 𒌨𒂠
+
+[[𒌨]]𒌆 HuTu ⋍ Hund Hunta hunter
+[[𒌨]]𒌆 TÚG ⋍ dog 𓃡  
+
+𒌨 TEŠ₂, taš, •tağ "dog 𒌨𒂠 •tağ.gi₇ dogge, •tağ.gir₁₅ dogger <> tusge?
+𒌨 ʰURʷ, ʷḪULᵉᵒ lig/lik/liq 𓃢 "lion" 𓃭 󳢴 / 𓃡 <> wolf
 
 # Anubis
 󳒅 󳒆 󳒇 󳒈 󳒉 󳒊 󳒋 󳒌 󳒍 󳒎 󳒏 󳒐 󳒑 󳒒 󳒓 󳒔 󳒕 󳒖 󳒗 󳒘 󳒙 󳒚 󳒛 󳒜 󳒝 󳒞 󳒟 󳒠  
@@ -10,10 +16,6 @@
 󳈌 󳈍 󳈎  
 
 NU17	[[𓉈]]	seventeenth nome 𓉈 Input Inpu (Anpu), God Anubis! 	Saka (Cynopolis) 	El Qais  
-
-
-[[𒌨]]𒌆 HuTu ⋍ Hund Hunta hunter
-[[𒌨]]𒌆 TÚG ⋍ dog 𓃡  
 
 𓃡 dogger doǧr 𓂧𓂋𓄛 [[Tier]]  
 𓃡  大犬 da-quǎn *d-kʷəj-n* “(big) dog(s)” @ Sino-Tibetan  狗 OC koːʔ  ཁྱི khyi ခွေး hkwe:

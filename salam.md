@@ -129,3 +129,14 @@ there is nothing to worry about, (everything) is well.
 𓈙 𓌴 𓄿 𓏮 𓀐 | distress, disease | śoka ≈ sickle szorongás ṣēru sār ¬šulmu 1/salam  
 
 silam ≈ baptism in Tengrism see [[Tian]]
+
+𒐼𒀪𒀠 šá-haᶥalᵖ "hail, pray for help / salvation"  𓃾 <> salam
+
+imzalamak	  ratify, underwrite	 @ Turk
+
+darkness [dzalima]
+dzalama : oppress [Sem dz-l-m, Syr ttlam] Swa dhulumu 
+eng-spa.dic:affectionate 		mimoso zalamero 
+
+szalamu	𒊭𒆷𒈬	
+szalamtu	𒊭𒇴𒌅	

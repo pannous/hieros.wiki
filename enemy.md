@@ -1,4 +1,4 @@
-# enemy  
+# enemy
 
 enemy ≈ un¬amigo ≈ inimīcus ⇔ anemigu ≈ nemìg ≈ anmik  
 
@@ -44,7 +44,10 @@ enemy ≈ un¬amigo ≈ inimīcus ⇔ anemigu ≈ nemìg ≈ anmik
 𓈖 𓅘 𓎛 𓀏 | Nakiri | 𒈾𒆠𒊑 na-ki-ri "enemy"  
 
 
-# [[2]]  
+𒀀𒀀𒁉 aⁿaᵐbi
+𒀀𒀀𒁉 enemy <>  אָיַב (“to hate, be hostile to”)
+
+# [[2]]
 թշնամի  tʰəʃnɑmi > tusnemy դուշման dušman [[2nd]] fiend⇔friend  
 opponent ⇔ partner ⇔ nemesis (retribution)  
 
@@ -87,3 +90,27 @@ opponent ⇔ partner ⇔ nemesis (retribution)
 
 𒂵𒁀𒀠 gaʳba-al qabal  
 𒂵𒁀𒀠 Kabale, cabal, strife  
+
+𒇽𒄾𒅅	lu₂hul-ĝal₂	luhulĝal	evildoer; enemy			#lemnu 
+
+𒅅𒊑𒈬 ik-riᶠmu ergreifen 𓇉 𓄿 𓈎 𓂝 𓀜 "capture"
+
+𓐍 𓈖 𓂋 𓇋 𓍕 𓅪 |  criminal , prisoner |
+
+𒇽𒉆𒊏	lu₂nam-ra	lunamra	captive 
+
+# negro
+𓈖 𓅘 𓎛 𓀏 | Nakiri | 𒈾𒆠𒊑 na-ki-ri "enemy"  
+𒉡 ≈ 𒀸·𒀹 ≠ 𐎙 GHAIN 𒃵 kein ¬ "no"
+𒇽𒉡 lu.nuᵍ #nakir "enemy" #nakiri "enemies"
+𒈾𒀝𒊒𒌝 na-ak-ru-um nakrum "enemy"  
+𒉈𒊒	NEᵍRU •negro #neru #nakrum "enemy"  <> 𒆠𒉈𒊒	ki-NE.RU	kiNERU	enemy territory 
+𒇽𒉈𒁺 lu₂NE.DU	evildoer, enemy	
+𓈖 𓅘 𓎛 𓋴 𓏮 𓌙 𓀀 | Nubians | Negros  
+𓈖 𓎛 𓋴 𓏮 𓌙 𓀏 | Nubian | Negro  
+
+𒄾;𒄒	hul;hul₃	hulu ... destroy; bad-smelling, maloderous; bad, evil; slight, lightweight; false; criminal, dishonest; eney; to raid; to strike the eyes; blinker, winker, one with vision problems	fell foul		#abātu ša īni;bēšu;lapātu ša īni; şabru;lemnu;masku;qallu;sarru;zāmânû 
+
+𒄘𒁇	gu₂bar	gubar™	enemy 	 𐎛𐎁 ᵍỉbᵉʳ Gegner 𓎡 𓆑 𓍘 𓅱 𓈉 <> 𓐍 𓏏 𓆑 𓀀 χθρός cetervi *ḱétrus शत्रु 		
+𒄘𒉈𒊒	gu₂erim₂	gu'erim	hostile, enemy	guerrim		#ayyabu 
+𒄘𒉈𒊒𒅅	gu₂erim₂ĝal₂	gu'erimĝal	hostile, enemy	^^		#? 

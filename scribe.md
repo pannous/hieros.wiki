@@ -1,6 +1,6 @@
 # [[𓏞]] 𓏟 scribe [[scrape]] [[script]] ⲍⲣⲁⲫⲏ ⲕⲣⲁⲫⲏ graph
 
-𒊬 ŠAR šakar šahar •SCAR scribe!  सब्ज़ sabz IE *sker-* ‘cut’  
+𒊬 ŠAR šakar šahar •SCAR scribe!  सब्ज़ sabz 𒍨 zib2 IE *sker-* ‘cut’ sek- 𒍨 zig zeug- zeig-
 
 scribe < [[drive]] < treib [ضرب](https://en.wiktionary.org/wiki/%D8%B6%D8%B1%D8%A8)
 
@@ -57,3 +57,7 @@ recorded on this inscribed object
 𓋴 𓐍 𓊪 𓂻 | conduct, bring | [[ship]] [[port]]  
 
 𓋴 𓈙 | scribe, write | #sš | שָׁרַשׁ šāraš "to inscribe"; Ar. سَطَرَ saṭara "to write a line"; Akk. šaṭāru "to write" 
+
+# sec-
+𒍨 ZIQ 𒍠 ZAG <> 𓄡 𓄡 𓂝 𓀁 | scar | <>
+𒍨 ZIQ 𒍠 ZAG 𒍮 «Zeugnis» sign, mark, token, colour, paint •šrib @ zebra 𒍦 𒌍   𒍨 ZIK sᵖiq "speak, zeig"

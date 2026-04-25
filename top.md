@@ -130,3 +130,5 @@ top vs mean
 —Юу байна?—Тайван байна.
 —Juu bajna?—Tajvan bajna.
 —How are you?—I’m fine.
+
+𒁺𒌒𒁀𒀀𒋾 du-ub-ba-a-ti top debit put "Benefits"

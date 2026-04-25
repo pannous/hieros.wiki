@@ -5,6 +5,8 @@
 
 𓇳 reign 𒀭 ʳan 𓂋 𓈖 reign 𓍷 regnum name of raj / Godkings  
 
+𒉆 NAM 𒈾𒄀𒂊 naᵐge-e nome [[name]]Gau
+
 𓂋 𓐍 𓏜 reckon "know" ⇔ regency  
 𓂋 𓐍 𓏜 orúkọ  "name" @ Yoruba, Niger
 
@@ -17,6 +19,7 @@
 𓂋 𓈖 [[𓍷]] 'Reimen' Ruhm renommiert renominated name reknown ≠ renounce  
 𓂋 𓈖 нэр ner @ Mongolian
 𓂋 𓈖 անուն 	àˈnun @ Armenian aˈnoun  "name"  
+𓂋 𓈖 riˢmn 𒊑 𒋧 ri-sum resumé ∑ sumero ≈ numero
 𓂋 𓈖 suna @ Hausa (𓂋⋍os) ⇔ ⲉⲛ in [[ⲗ]][[ⲉ]]ⲛ :  人 /ʐə̌n/ 
 𓂋 𓈖 sunð sūn-ā	 sum-ˈa sȕm	@ Omotic  
 𓂋 𓈖 ⲗⲉⲛ (len) (Fayyumic Coptic) •le'sun 𓂋 𓈖 suna ⇔ Lesung  

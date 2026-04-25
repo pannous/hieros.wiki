@@ -1,5 +1,7 @@
 [[𓀻]] 𓀼 𓁖 𓀻𓊃𓊃 𓈙𓊪𓋴𓋴𓀻𓏥  𔒔  
 
+𒋃 sit •seat 90º
+
 sit << (be)sibt sipt 𒀀𒅆𒁍𒋾 as in Geschäft, shop ⇔ [[separate]] butaca বসা bośa יָשַׁב << 𐎊𐎘𐎁 yṯb  
 
 𒈨 šip 𒌑𒈨 [[sit]] 𒌑𒈨 ἕζομαι ˢhézomai <> κάθημαι káthēmai  
@@ -141,3 +143,6 @@ OE sik settled down, established: si-ik es faßte Fuß (?).
 𒃻 šá Saat seed in 𒃻𒆥 šáᵗkin 𐍃𐌰𐍄𐌾𐌰𐌽 setzen : (who)put ⇔ Šabaṭu [[sit]]  
 
 Berber əzdi "to sit"; PIE *sed-* "to sit" > Lat. sedēs "seat", sit; āsana "seat" "
+
+𒌑 𒋗𒊻 u-šu-uz setz- set up
+𒌑𒋗𒍪  u-šu-zu setze- set up

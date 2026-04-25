@@ -72,3 +72,5 @@ Gothic
 
 𓈖 𓊃 𓊪 𓊗 | together, at once | unseparated unison π… insimul unisamban 𐍃𐌰𐌼𐌰𐌽𐌰 uni-tuhuupe  
 𓈖 𓊃 𓊪 𓊗 | together, at once | na•sypol ⇔ супо́льна supólʹna ⇔ сообща́ soobščá  
+
+𒌑𒉺𒅁𒁲𒆷  u-sab-di-la "cause to cease" √sub √teil

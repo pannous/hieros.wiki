@@ -322,3 +322,6 @@ enna  𒎎𒂗  NA.EN   𒉌𒌓𒂗  ennakku
 𓇳 𑀅𑀭𑀼𑀱𑀫  aruṣam  𑀫𑀱𑀭𑀼𑀅  reverse
 
 𓂝 𓈖 𓏏 𓂷 | finger/toe nail, claw | ≠ 丁 ting reverse
+
+𒍣 ZI ≈ Zeh 𒍣𒑙 ZI.BI 𒋛 SIᵇ "finger" 7? ܨܸܒܥܬܵܐ ṣibʿta asba إِصْبَع ʔiṣbaʕ 𒋗𒋛  <> 𒍮𒁍 zum-bu finger-nail ?
+𒍣 ZI ≈ Zeh 𒍣𒑙 ZI.BI biz "finger"

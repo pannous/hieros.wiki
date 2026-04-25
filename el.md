@@ -12,3 +12,6 @@ Die : Diana
 Das : dAssur  
 
 EL ⇧ vs ⇩ alight "grunden"  
+
+# 𓍋 ≈ 𐀁 ᵍe [[mega]] [[el]] giant- in
+𐀁-𐀩-𐀞-𐀵 e-le-pa-to elephant  

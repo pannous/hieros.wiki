@@ -191,3 +191,5 @@ Arm ⇔ Amorites ⋍ Martu Mariners mortal [[𓀏]] [[man]]
 𓐙 𓂻 | lead, guide | mꜣꜥ Fr. mener "to lead" <> [[manu]]
 
 𒂷 𒇻 𒌋 mal-lu-u mallū malu : "to place in hand"<> manu <> מיקם mikém metre 
+
+𒎙𒁕𒀜𒌅 man-da-at-tu mandate "tribute"

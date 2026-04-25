@@ -16,7 +16,7 @@
 [[𓀾]] statue 𓏏𓅱𓏏𓀾 [[totem]] [[title]]  
 [[𓍠]] στάθμη státhmē ⇔ steh  
 [[𓉶]] stela obelisk  ὀβελός 'nail, spit' 𓎘 𓅱 𓉶 | stela | 𓎘 𓅱 𓊌 | stela  𓊢 𓊌 "stele"
-[[𓊌]] stone
+[[𓊌]] stone istana "temple"
 𓈙𓏏𓍔 (ver)steckt (ver)staut ⇔ stored ⇔ stories mysterious מֻסְתָּר mustar ma.star 𓇼  
 ⇔ stock stick [[stab]] staff [[stamp]]  
 𓌃𓐨𓎘𓎗𓌛𓌚𓌄𓌀𓌈𓍑  
@@ -112,4 +112,11 @@ set => flat, simple ?    سَادَج (sādaj) *sādag* ساده sāda
 𓋴 𓏏 𓇋 | kindle | #stj | στίλβω stílbō "to glitter"; Lat. stella "star" (burning); PIE *stel-* "to put, place (a flame)" 
 
 𓌦 𓏏 𓐍 𓏴 𓀜 <> steh
-Linear B  i-te-we (histewes)PIE *steh₂-Weaver named after the standing loom; *teks- → τέκτων/τέχνη
+Linear B  i-te-we (histewes)PIE *steh₂-Weaver named after the standing loom; *teks-* → τέκτων/τέχνη see tuch
+
+𒀾𒋺𒅗𒉡 as2-tak-ka-nu stecken "tag, fix, attach"
+
+# 𒊻
+𒅁𒊒𒊻  ip-ru-us  "cease" <> √hypo 𓉐 𓂋 por-raus   evade
+𒅁𒊒𒊻  ip-ru-us parar pārirā perdre "cease" 
+𒅁𒊒𒊻𒑑 ip-ru-usᵗva/ma преставам prestavam "cease" ≠ übersteh

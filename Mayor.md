@@ -35,3 +35,5 @@
 
 𓅓 𓂋 𓋮 𓅱 𓀁 | caravan leader | [[mayor]] 𓋮 𓅱 𓀁  
 𓅓 𓂋 𓋮 𓅱 𓀁 | caravan leader | Mir-e-Karwan (میر کاروان) Persian  
+
+𒄠𒊒 	ᶿamᵉruˡ "rule"  <> mayor

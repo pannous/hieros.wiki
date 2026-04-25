@@ -97,22 +97,25 @@ Z zu⇨C
 ⲙⲡⲁⲧⲉ- , ⲙⲡⲁⲛⲧⲉ- 	 	vbal prfx. notyet  
 ⲁⲕⲙⲏⲛ 	 🇬🇷 adv. still as yet  
 
-𓏇 𓇋 𓏏||equal to, similar to|simis / same / miten  
-𓏇 𓏏 𓇋 𓇋||equal to, similar to|  
-𓏇 𓇋||equal|eşit  
+𓏇 𓇋 𓏏 | equal to, similar to|simis / same / miten  
+𓏇 𓏏 𓇋 𓇋 | equal to, similar to|  
+𓏇 𓇋 | equal|eşit  
 𓏇 𓇋 𓅱 𓄛 |MWI|cat|miyu+ siamese similar 𓏇 sinnaur : cat SCHNURR++ [BAram shunra, Hrs sennoreh] ⇔ sinn=SENIL  
 𓏇 𓇋 𓇋 𓏏 𓄛|QUE|cat|qitt@Arab QUE=equal  
-𓏇|𒁲|equal|𒁲 sá@Sumer gleich g'equal g'like  𓏇𓏏𓏲𓏛𓀀 hamtag@Pers  𒃮 si-sá:right?  [Sem g-l-b = catch<grab]  
-𓏇||equal|𓏇 = 𓅓𓂝𓄿𓌙𓌙𓀁 misme mesimilar   vs 𓏮𓏌 ταὐτός (tautós, “the same”  
-𓏮 𓏌 𓏛||companion, fellow, equal, counterpart, dual contestants (in Court of Law)|  
-𓈖||support, match, equal|  
-𓅓 𓂝 𓄿 𓌙 𓌙||match, equal, adjust, counterpoise, make level|  
-𓅓 𓂝 𓄿 𓌙 𓌙 𓀁||match, equal, adjust, counterpoise, make level|  
-𓂋 𓏠 𓈖 𓂢||shoulder, carry, support, match, equal, bearer, supporter|armen?  
-𓂋 𓈖 𓂢||shoulder, arm, uprights (of ladder), side|AR+Mn = arm ++ ENDE  
-𓂋 𓈖 𓂢||shoulder, carry, support, match, equal|  
-𓂋 𓈖 𓂢||shoulder, carry, support, match, equal|  
-𓂋 𓏠 𓇱||as well as, including|ar men  
+𓏇|𒁲|equal|𒁲 sá@Sumer gleich g'equal g'like  𓏇𓏏𓏲𓏛𓀀 hamtag@Pers  𒃮 si-sá:right?  [Sem g-l-b = catch < grab]  
+𓏇 | equal|𓏇 = 𓅓𓂝𓄿𓌙𓌙𓀁 misme mesimilar   vs 𓏮𓏌 ταὐτός (tautós, “the same”  
+𓏮 𓏌 𓏛 | companion, fellow, equal, counterpart, dual contestants (in Court of Law)|  
+𓈖 | support, match, equal|  
+𓅓 𓂝 𓄿 𓌙 𓌙 | match, equal, adjust, counterpoise, make level|  
+𓅓 𓂝 𓄿 𓌙 𓌙 𓀁 | match, equal, adjust, counterpoise, make level|  
+𓂋 𓏠 𓈖 𓂢 | shoulder, carry, support, match, equal, bearer, supporter|armen?  
+𓂋 𓈖 𓂢 | shoulder, arm, uprights (of ladder), side|AR+Mn = arm ++ ENDE  
+𓂋 𓈖 𓂢 | shoulder, carry, support, match, equal|  
+𓂋 𓈖 𓂢 | shoulder, carry, support, match, equal|  
+𓂋 𓏠 𓇱 | as well as, including|ar men  
 
 𓎛𓂝 hidaka@Elamite  < 𓎛𓈖𓂝 > 𓎛𓂝 hidaka with.que  
 
+
+𒑑 va / •qvam [[and]]
+𒑑 va/ma [[ambi]] ubiquitous Ambivalent letter in Akkadian 

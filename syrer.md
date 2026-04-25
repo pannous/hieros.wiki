@@ -29,14 +29,18 @@ SIR [[𒁍]] | stretched, long |
 𓋴 𓂋 𓃱 𓂻 | show (something, someone) | gir@Lith! share!  
 𓋴 𓂋 𓏮 𓃱 | foretell, make known | [[graph]] @Seher  
 
+𓊃 𓂋 𓃜 | ram, sheep | [[Syrer]] ?  [[capre]]
+
+𒂍𒃲 قَصُر  gaṣur הֵיכָל hechál 𐎅𐎋𐎍 hkl hêkal "ēkallum" Quasir ᑫβασίλειον "palace" (Palast)Hügel
+𒂍𒃲 сарай sarai سەرا sera  черто́г čertóg 宫 Hoch-Halle <> 𒂍𒃲 महल mahal <> mega
+
+
 ⲟⲩⲣⲟ , ϥ. ⲟⲩⲣⲱ , pl. ⲟⲩⲣⲱⲟⲩ 	 	m king, f. queen  •[[Sir]] (ⲟ=𐤏) ⇔ Zar  
 ⲟⲩⲣⲟ < ⲣ̄ⲣⲟ ᵖᵃr̄ro ⲫⲁⲣⲁⲱ (pharaō), Hebrew פַּרְעֹה and Ancient Greek φαραώ pharaṓ pharaoh  
 ⲣ̄ⲣⲟ ⇔ π.roy ⲟⲩⲣⲟ rex regal regent raj  
 
 !()[https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Demotic-character-pr-%EA%9C%A5%EA%9C%A3.png/40px-Demotic-character-pr-%EA%9C%A5%EA%9C%A3.png]  
 
-
-𓊃 𓂋 𓃜 | ram, sheep | [[Syrer]] ?  
 
 
 𒀀𒋛𒊒 	a-si-ru  

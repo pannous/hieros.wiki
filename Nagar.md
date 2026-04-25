@@ -2,6 +2,8 @@
 
 𜎂𓊖𜎂 ≈ Nagar ligature in [[Indus]]  
 
+[[𒈾]]
+
 𓌴𓊖 Nagar 1. Neo-Gar ⇔ Novgorod, New York ( new gorky, newcastle, Neustadt )  
 𓈖𓊖 Nagar 1. Nau[[Kar]] ⇔ Naukratis  
 𓏌𓊖 Nagar "cultivated place" @ Semitic  
@@ -57,6 +59,8 @@ East of the mound lies a dried lake named "Khatuniah" which was recorded as "Lac
 
 𒈔 4*LU* ⇔ [[Kur]]u? ([[𒇽]] Lu = Leute / •Roman?)  
 
-# NAGAR ≈ Burg (wooden city)  
+# NAGAR ≈ Burg (wooden city)
 𒉄 NAGAR נגר ܢܰܓܳܪܳܐ naggārā נַגָּרָא nagārā nagoro نجار naggār "carpenter"  
 𒉄 bulug₄ •burug بورغو burgu պուրղու burğu бырау bıraw Bohrer "drill" !  
+
+𒈾𒄖𒌑 na.GU-U 'that district'  𒈾𒄀𒂊 naᵐge-e "district" nome [[name]] [[Gau]] 

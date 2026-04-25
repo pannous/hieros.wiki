@@ -17,6 +17,8 @@
 𒄀 GIʳ 𒄀𒆜 Korb [[basket]] 𒆜 KASᵗ κίστη kístē cista ⇔ կողով koġov	@ [[path]]  
 𒄀 𒄥𒊒 	gi-gur-ruᵇ Korb  𒄀𒄥𒊒 	"a basket"
 
+𒈦𒈝 mašlum ᵐbasket 𓄟 maskin 󳪮 󳪤 󳪦 [[mesh]] 𓋥 [[skin]] [[hide]] bask
+
 𓎯 basket pisan ~ bizem 𒁍	
 
 𓈙 𓏏 𓐡 𓋳 | satchel |  <> π.sket basket *bʰask-* bundle <> fascie 𓇪 / 𓋭 𓊃 𓏲 𓂡 <> 𓅷 𓄿 𓂋 𓂘 𓂡 fasten

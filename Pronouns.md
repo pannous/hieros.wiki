@@ -279,3 +279,7 @@ all two shall be burned
 -imp <> 𓀁 I/me.plural
 -oc'h 𓎡
 -o -e <> eux 𓏥 𓏪 see plural 𓅱 𓏲 𓍢 plural  -où 
+
+
+[[𓃹]] bunny ich = bin @ Turk
+𒀀𒈾𒆪 ᵇᵘa-naᶥku “an-Ik” "I am" [[being]] «bin ich» 

@@ -132,3 +132,9 @@ guerre < courir •𓐍𓂻 < [[circle]]
 𓎡 𓆑 𓂝 𓅱 | ᵏwarrior | 𓆑 ϥvr / 𓂝 ar / 𓅱 wr !  
 𓎡 𓆑 𓂝 𓅱 | warrior | Kapthar ⇔ Kämpfer ++  
 𓎡 𓆑 𓂝 𓁹 | warrior | kephayn ⇔ captain ++ 𓆑 phyton ok  
+
+𒆠𒆘	garaš₂	garaš	military camp 	guerre 𓊖 Kreis		
+𒆠𒆘	karaš	karaš	military camp	•Kreis @Kriegs guerre		#karāšu 
+≈
+𒅗𒊏𒋗 	ka-ra-šu
+𒅗𒊏𒋗 	catastrophe, disaster, leek, military camp

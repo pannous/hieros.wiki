@@ -162,8 +162,17 @@ PIE √per- “produce, procure, bring forward, bring forth” prepare provide f
 𓊃 𓊪 𓂋 𓄭 𓂻 | arrive |saabuma < dospeti prispeti ≠ ժամանել žamanel  
 𓊪 𓂋 𓄭 𓂻 | arrive, reach, come | bereiken पहुँचना pahũcnā pervenio pro-  
 
+𒉺𒉡  paʳnu front, prime, first
 
 # pro:active
-From Proto-Hellenic *prā́ťťō, from Proto-Indo-European *pr̥h₂-k-yé-ti, a *k-enlargement of *per- (“to go over, cross”).[1]
+From Proto-Hellenic *prā́ťťō, from Proto-Indo-European *pr̥h₂-k-yé-ti, a *k-enlargement of *per-* (“to go over, cross”).[1]
     IPA(key): /prǎːs.sɔː/ → /ˈpras.so/ → /ˈpra.so/ πρᾱ́σσω • (prā́ssō) (Koine) to do, practice
  pragmatic πραγματικός (pragmatikós, “active, versed in affairs”), from πρᾶγμα (prâgma, “a thing done, a fact”), in plural πράγματα (prágmata, “affairs, state affairs, public business, etc.”)
+
+𒊕𒌅 ᵉris-tu erst < first (born) <> #istin ersten
+𒀀𒊓𒊑𒁺 ᶠa-sa-ri-du first [[1]] proto 𓊪 𓅮 𓄿 𓏏 𓏮 𓏗 Protheus 𓏌 𓏌 𓏌 𓅱 𓇯 𓈗   𒀀 ≈ 𓏌
+
+
+𒅁𒊒𒊻  ip-ru-us  "cease" <> √hypo 𓉐 𓂋 por-raus   evade
+𒅁𒊒𒊻  ip-ru-us parar pārirā perdre "cease" 
+𒅁𒊒𒊻𒑑 ip-ru-usᵗva/ma преставам prestavam "cease" ≠ übersteh

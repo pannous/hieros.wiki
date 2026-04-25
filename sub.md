@@ -17,3 +17,5 @@ sub = 1/super "under" sous-par
 𒋗𒇧𒀀𒈨 šu-pul'a-me [[sub]]… "depth" @ pool  
 
 𒆠𒆠	mâtu šaplîtu #utte	lower land  
+
+𒌑𒉺𒅁𒁲𒆷  u-sab-di-la "cause to cease" √sub √teil

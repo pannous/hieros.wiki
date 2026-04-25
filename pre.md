@@ -10,3 +10,7 @@
 𓁶 𓂝 𓅱 | 
 
 𓃮 pard ≈ [[pro]]to 𓄂 𓃬 𓃭 𒈤 "before" 𒈤𒊑 maḫ-ri™ 𓅓 𓄂 𓏏 𓏤  
+
+𒅁𒊒𒊻  ip-ru-us  "cease" <> √hypo 𓉐 𓂋 por-raus   evade
+𒅁𒊒𒊻  ip-ru-us parar pārirā perdre "cease" 
+𒅁𒊒𒊻𒑑 ip-ru-usᵗva/ma преставам prestavam "cease" !

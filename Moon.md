@@ -2,7 +2,7 @@
 
 [[☾☾☾]]  ☽☽☽  󴃯 󴄨 󴃰 󴃱 󴂂 󴂃 𓐍  
 
-𒌋 𒌋𒌋 𒌋𒌋𒌋 𒌍 see [[man]] [[𒌋]] [[𒌋𒌋]] [[𒌍]] [[𒎙]] #mes #man #nis [[moon]]s  
+𒌋 𒎙 𒌍 see [[man]] [[𒌋]] [[𒌋𒌋]] 𒌋𒌋𒌋 [[𒌍]] [[𒎙]] #mes #man #nis [[moon]]s  
 
 󲈘 󲆪 󲈚 󲂯 󲂰 󲊕 󲊖 󲊴 | 󴃰 mono [[1]] one see [[Numbers]] 𜢄 𜢅 𜢆 𜢇 𜢈 𜢉 𜢊 𜢋  
 
@@ -260,3 +260,8 @@ Moon God Almaqah Almuqh @ Yemen  ⇔ mich :
 𓀭 | moon god | Yah / Amun!  
 
 𓏇 𓈖 𓇳 | today | min | Morgen > Moin "morning greeting"; Fr. maintenant "now"; Lat. mane "morning" 明
+
+# Moon Temple
+🌕 𒌗 סהרא sahrā сар sar 𒌓𒊬 sakar #uskāru in 
+𒌍𒊑𒋾 es₂ri-ti сарай saray  사찰 寺刹 ... 𓄟 𓋴 𓇳 rite @ "temple" <> 𒎌 mes मठ maṭha Messe :
+𒈦𒃷𒄿 mas-gan₂i   mosque, مَسْجِد masjid, Moschee  "temple (of kneeling 𒃷𒄿)" 庙寺 miàosì मन्दिर mandira ...

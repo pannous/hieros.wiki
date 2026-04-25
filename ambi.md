@@ -141,3 +141,10 @@ Ecbatana < 𐏃𐎥 𐎶 𐎫𐎠𐎴 Hagmatāna @ Old Persian
 𓂟 𓉔 𓏏 𓅱 𓀀 𓏥 𓁐 ⲙⲉⲧⲓⲱⲧ metiōt •mbetiot "family"☑  
 
 Muskeril ≈ Buscarello Tengri letter see [[Tian]]
+
+𒈦𒈝 mašlum ᵐbasket 𓄟 maskin 󳪮 󳪤 󳪦 [[mesh]] 𓋥 [[skin]] [[hide]] bask
+
+𒑑 va / •qvam [[and]]
+𒑑 va/ma [[ambi]] ubiquitous Ambivalent letter in Akkadian 
+
+𒅁𒊒𒊻𒑑 ip-ru-usᵗva/ma преставам prestavam "cease" !

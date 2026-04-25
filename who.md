@@ -65,3 +65,14 @@ sunki-p (sie, die) Könige
 [[𓆑]] [[𒁉]] Be Being, Es Bist ⇔ [[Sein]]  
 
  ምን mən what  
+
+
+
+# 𓃹 Hoppe hopsen Hasen  
+# haben / heissen / hatten הָיְתָ֣ה  
+𒅁 ʰIB 𒅁𒁀𒅆 ʰib-ba-ši 𓃹 habes (be/is)  
+𒁀𒋙𒌋 ba-šú-u was-sei  
+𒁀𒊺𒂊 ba-se-e was-sei (gewesen)
+𒁀𒍣𒂊 ba-se-e was-sei (gewesen)
+𒀀𒈾𒆪 ᵇᵘa-naᶥku “an-Ik” "I am" «bin ich»
+𒀀𒈾𒆪 ᶥa-na ≈ ien 𓇋 𓏲 / 𓇋 𓅱  <> were / we are / [[who]]

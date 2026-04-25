@@ -72,3 +72,11 @@ https://en.wiktionary.org/wiki/Reconstruction:Proto-West_Germanic/gabulu
 𓐍 𓏏 𓏛 𓏥 | things, property | ḫt  Gut/Güter "goods"; PIE *gʰedʰ-* "to seize, take"
 
 κρόσσαι (króssai, “teeth, prongs”)
+
+𒅅 𒊑𒈬 ik-riᶠmu ergreifen 𓇉 𓄿 𓈎 𓂝 𓀜 "capture"
+𒅅 𒊑𒈬 ikᵃriᶠmu 𓆼 𓄿 𓆑 𓂝 𓂡 | grasp, make captures (in war) | 
+𒅅 𒊑𒈬 ik-riᶠmu 𓎡 𓆑 𓂝 𓂡  "capture"
+𒅅 𒊑𒈬 ik-riᵛmu գրավում gravum "capture" ζωγρέω  ᎠᏴᎩᏗᎠ 
+𒅅 𒊑𒈬 icᵃriᵃmu أَسَرَ  ʔasara "capture"
+𒅅 𒊑𒈬 ik-ri-mu erklimmen "capture"
+𒂊 𒁶 e-kim  erklimmen "capture"

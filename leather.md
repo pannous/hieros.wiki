@@ -4,6 +4,7 @@
 𓆓 𓎛 𓂋 [𓄛](𓄛)  #ḏhr 𓎅  
 𓂧 𓎛 𓂋 [𓄛](𓄛)  DER 𓎅  ⇔ 𓂧 𓎛 𓏲 𓏭 𓈒 | lead (metal)  
 
+𓎅 ডেৰা dera "tent"
 
 𔕭 ≈ 𓄜 ≈ 𐘺 in diphthérā 𓆓 𓎛 𓂋 𓄛 leather 𓎅 parchment 𓏛 𓏏 𓏤𓏤 [[𒋰]][[𒁾]] text, book etc 𐂢 ≈ 𐂮𐘺  
 
