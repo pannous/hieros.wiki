@@ -16,4 +16,5 @@
 
 𒄫 KER 𒄫𒁍 near 𓐍 𓂋 ⇔ 𓍚 𓅱 𓂻 ⇔ 𓈎 𓂋 𓇋 𓂾 𓂻 | draw near ⇔ 𓂋 𓉔 𓅱  
 
+𓐍 𓂋 𓆑 coreba herüber herab herup herauf 
 

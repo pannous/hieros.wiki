@@ -1,8 +1,8 @@
-war < guerre vs [[part]] separation 𒋛𒄭  
+war < [[guerre]] vs [[part]] separation 𒋛𒄭  
 
-𓅱 𓂝 𓅱 𓂡 | warriors, soldiers | 𓀎 𓀀 𓏥  
+𓅱 𓂝 𓅱 𓂡 | warriors, soldiers | 𓀎 𓀀 𓏥  kakki 𒄑𒆪 čerüči Kireger 𒉽 ⚔ 𒄈 [[guerre]] > war 𓐍𓆑𓅱 ᶜwo?
 
-𓄤 𓆑 𓂋 𓀀 𓏥 | young men (of army), recruits | g̃e.vīra vir man, hero, warrior <> nvictory
+𓄤 𓆑 𓂋 𓀀 𓏥 | young men (of army), recruits | g̃e.vīra vir man, hero, warrior <> nvictory  
 
 𒃼𒊏𒁺 	qar-ra-du guerre Garde  
 𒃼𒊏𒁺 	hero, warlike, warrior  

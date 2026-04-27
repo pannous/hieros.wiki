@@ -1,4 +1,4 @@
-# beard  
+# beard
 
 󵔦而 ᵇér  ᵍᵛér gher   beard  
 
@@ -13,5 +13,7 @@
 𓐍 𓃀 𓊃 𓏏 𓄢 | tail | חצץ châptsats ⇔ cut חצות middle  
 
 𒅾 #ziqnu זָקָן zakán Zickenbart Ziegenbart жакӏьа žakʲʼa ذَقْن ḏaqn  
+
+𓐍 𓃀 𓊃 𓅱 𓏏 𓁸 | beard | vs 𒍨 ZIK זָקָן zakán γένι géni γενειάδα schneider 𓊃 𓅱 𓏏 sᶜwnt 
 
 ![](https://i.natgeofe.com/n/b9bbefed-24b8-4a07-8d3f-533066069a53/ur-opener.jpg?w=1200)  

@@ -30,3 +30,7 @@
 𓎛 𓊃 𓅭 | dough |  
 𓎛 𓊃 𓅭 𓄿 𓈗 | milk, mucus, dough | Käse! ++ / ⇔ Gänse :)  
 𓎛 𓊃 𓅭 𓄿 𓈗 | milk, mucus, dough | Šīr (شیر) ^^ dough :(  
+
+[[tech]] *dʰeyǵʰ- “to mold, shape, form, knead”
+
+𓏏 𓅱 𓏏 𓀾 | statue, image, figure, likeness | tᶜwt  τεῖχος teîkhos देग्धि dégdhi <> dough ☑

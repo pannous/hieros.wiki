@@ -108,3 +108,5 @@ count ⇔ korb 𓇥 󳽚 󳽛 󳽜 󳽝 󳽞 󳽟 󳽠 󳽡 󳽢 󳽣 󳽤 󳽥 
 Fractions are formed with the phrase 
 𒅆 ...N...𒅅 igi-N-g̃al2 : "one-Nth"; 
 where 𒅅 g̃al2 may be omitted. "One-half", however, is 𒋗𒊒𒀀 šu-ru-a, later 𒋗𒊑𒀀 šu-ri-a. Another way of expressing fractions was originally limited to weight measures, specifically fractions of the mina (𒈠𒈾 ma-na): 𒑚 šuššana "one-third" (literarlly "two-sixths"), 𒑛 šanabi "two-thirds" (the former two words are of Akkadian origins), 𒑜 gig̃usila or 𒇲𒌋𒂆 la2 gig̃4 u "five-sixths" (literally "ten shekels split off (from the mina)" or "(a mina) minus ten shekels", respectively), 𒂆 gig̃4 "one-sixtieth", lit. "a shekel" (since a shekel is one-sixtieth of a mina). Smaller fractions are formed by combining these: e.g. one-fifth is 𒌋𒁹𒁹𒂆 "12×1/60 = 1/5", and two-fifths are 𒑚𒇹𒂆 "1/3 + (4 × 1/60) = 5/15 + 1/15 = 6/15 = 2/5".[248]
+
+𓅱 ᶜwound > cent 100 ≠ 𓏲 ᶜworl curl

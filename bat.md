@@ -1,4 +1,5 @@
 [[𒁁]] bat, bad, badr /bař/ 𒑙 brachio [[part]]  
+𒁁 ≈ 𒑙 ≈ 𓂘 pat pack pact   𒄑𒁁 giš.bat gepackt "took"
 
 𓅭 𓏏 pato bātu bat "duck"  
 𓄿 𓊪 𓂧 𓅬 | duck , bird | apad avid  ⇔ [[𓅭]] bat = duckyt  

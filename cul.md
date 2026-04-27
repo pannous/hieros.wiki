@@ -19,3 +19,5 @@ cult
 𒋫𒆗𒌅 	ta-kal-tu תִּיק tik тоҡ toq[cul] тоҡсай toqsay taga taška Tasche ⇔  
 𒋫𒆗𒌅 	ta-kal-tu ⇔ Sackerl 𒊭𒋡𒇻 ša-qa-lu σακούλα sakoúla σάκος sákos  
 𒋫𒆗𒌅 	bag  
+
+𓅱 ᶜwʳ cure > cālis [[cul]]

@@ -148,3 +148,10 @@ Muskeril ≈ Buscarello Tengri letter see [[Tian]]
 𒑑 va/ma [[ambi]] ubiquitous Ambivalent letter in Akkadian 
 
 𒅁𒊒𒊻𒑑 ip-ru-usᵗva/ma преставам prestavam "cease" !
+
+
+
+# tow confused signs?
+𓍢 ≠ 𓏲  𓅱 ≠ 𓅱 ?
+𓅱 𓂝 𓅱 𓂡 | warriors | 𓅱ᶜwo kakki 𒄑𒆪 Krieger 𒉽 ⚔ 𒄈 guerre > war  
+𓅱 𓂝 𓅱 𓂡 | warriors | 𓅱 µwr  𐎎𐎅𐎗 mhr  𒀞 me₃  

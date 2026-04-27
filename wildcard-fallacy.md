@@ -1,8 +1,8 @@
-# wildcard fallacy  
+# wildcard fallacy
 
 Only five consonants in hard / weak form:  
 
-## one sign generating all words 'PTRM=VCLN'  
+## one sign generating all words 'PTRM=VCLN'
 
 𒌓 Values:	a₁₂, ah₃, al₅, amna, ara₇, ayaₓ, bab₂, babar, babbar, bar₆, baraₓ, ber₂, beš₁₂, bir₂, da₇, dadagₓ, dag₂, dam₂, e₈, gal₈, ha₅, had₂, hada₂, haš₃, heš, his, hiš, hud₂, kum₄, la₇, lah, lih, luhₓ, par, para, per, peš₁₂, pir, pirig₂, piriŋ₂, ra₃, sa₁₆, salah, siki₂, šamaš, šara₉, šarag, ta₅, tam, tama, tu₂, ṭam₂, u₄, ud, ug₄, ul₆, um₂, un₅, ut, uta, utu, uṭ, waṣitₓ, zalaₓ, zalag, zalaga, zalah, zalaqaₓ  
 
@@ -60,7 +60,7 @@ In those cases one must be careful abusing the blurriness for words which probab
 
 TODO: rewrite  
 
-# atomization  
+# atomization
 Usually splitting words into components is the epitome of the wildcard-fallacy, yielding almost any desired reading.  
 Thus whole word comparison must be preffered under all circumstances even if compartmentization seems very plausible as in the case of [[chariot]] [[𓌝]].  
 
@@ -71,8 +71,10 @@ Even thouth 𓌝 𐎎𐎗𐎋𐎁𐎚 mrkbt /markabtu/ is a perfect match, it co
 In some cases a split reading is strongly supported by [[Coptic]], but even this might be some kind of [[PSM]] :  
 𓂋 𓈖 𓊪 𓆶 𓆰 renew   ⲓⲣⲓ ⲛⲃⲉⲣⲓ  
 
+# Adding Letters
+Adding a letter to a reconstructed sound naturally extends the number of matching words. Especially if we can arbitrarily drop parts of the reconstructed word. This is NOT an achievement! The reconstructed word may or may not be closer to the original word. However, the construction can also be completely off as maybe in 𓅱 •ᶜwound vs •µwr
 
-# Examples in [[Sumerian]]  
+# Examples in [[Sumerian]]
 
 [[𒌓]]  
 𒌓 UTU UT UD húd white ⇔ 𒎕 𒇺  
@@ -109,7 +111,7 @@ In some cases a split reading is strongly supported by [[Coptic]], but even this
 𒀀𒍪 buzu #ᵇasû 博士 bóshì "boss"  박사(博士) baksa √abundant; broad ;plentiful;  
 
 
-# ambivalence  
+# ambivalence
 𒃾 ĝeštin /ɱeštin/ Most [[ĝ]] ≈ ɱ !  
 𒃾 GEŠTIN  = 𒄑𒁷 GIŠ+DIN Gersten (Wein) 𒃿 √[[gär]] gud @ 𒆳  
 

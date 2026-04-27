@@ -1,8 +1,10 @@
 [[𓀻]] 𓀼 𓁖 𓀻𓊃𓊃 𓈙𓊪𓋴𓋴𓀻𓏥  𔒔  
 
-𒋃 sit •seat 90º
+subtil ≈ /suttle/ sibtil ≈ /settle/
 
 sit << (be)sibt sipt 𒀀𒅆𒁍𒋾 as in Geschäft, shop ⇔ [[separate]] butaca বসা bośa יָשַׁב << 𐎊𐎘𐎁 yṯb  
+
+𒋃 sit •seat 90º
 
 𒈨 šip 𒌑𒈨 [[sit]] 𒌑𒈨 ἕζομαι ˢhézomai <> κάθημαι káthēmai  
 
@@ -146,3 +148,7 @@ Berber əzdi "to sit"; PIE *sed-* "to sit" > Lat. sedēs "seat", sit; āsana "se
 
 𒌑 𒋗𒊻 u-šu-uz setz- set up
 𒌑𒋗𒍪  u-šu-zu setze- set up
+
+𒆜 KAS 𒆝 casa  𒆜𒆸 𒆜𒇥 "dwelling"    #šubtu₆ settlement 
+
+7th gate?

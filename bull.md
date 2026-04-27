@@ -12,6 +12,8 @@ see [[alpha]] [[cow]] [[taur]]
 𐎔 par pair paraitre = paar partner [[2]]  
 𐎔 double twin team see [[taur]] [[2]]
 
+𓍋 𓃀 𓅱 𓃰 | elephant | 𓃀 biʳ 𓅱 ᶜw փիղ pʻiġ < pirig 𒊊 𓃰 ≈ 𓃟 eber ≈ piri <> par [[bull]] 
+
 𓐑 𓊪 𓏲 𓃒 hapi hapuˡˡ  vs 𓃀𓏏𓃝 Baat  
 𓎛 𓐑 𓊪 𓅭 #ḥp 𓐑 𓊪 𓏲 𓃒 “Apis” Apion Bison Bos @ [Pishon](nile) ⇔ cloth  
 

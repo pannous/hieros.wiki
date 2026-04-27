@@ -10,6 +10,8 @@
 
 ʿ 𐩲 𐓫 oin 𓐍 ☉ 𓂂 𓁹 ዐይን 𐎓𐎊𐎐 ʿayn ع ⵙ yas ע ʘ 
 
+[[𓅱]] [[𓍢]] [𓏲](𓏲) •ᶜwound > cent > hund > and   que 'و'  wa≈und 
+
 1. [[genitive]] / possessive / reflexive pronoun marker 𔕰 𒆤 kwi/kwa qui/qua  
 2. [[𐀤]] qe, च ca que καί kaí, [[und]] auch, aussie, [[and]]  
 3. And [[I]] ak [[ego]]  

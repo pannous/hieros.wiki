@@ -97,6 +97,8 @@ Akkadian being a Semitic language, the correspondences are countless:
 𒂊𒋛𒇻 |	e-se-lu | أَشَلَّ ʾašalla | paralyze  
 𒅕𒁍 	ir-bu | locust | אַרְבֶּה arbé  
 𒅕𒁀 	er-ba | 𓊖 40 | ኣርባዓ ʾarbaʿa ארבעין arb‘īn  אַרְבָּעִים arba'ím  
+𒄑𒆪 ʕES'KUʳ  عسكري ʕaskari аскер asker "soldier" ☑
+
 …  
 
 Egyptian being an Afroasiatic language, the correspondences are many:  

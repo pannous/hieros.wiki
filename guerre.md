@@ -24,6 +24,14 @@
 
 𒂆 𒂇 āšĝar 𒍏𒀉𒀸𒃻 axe  
 
+𒄑𒆪 ʕES'KUʳ  عسكري ʕaskari аскер asker "soldier" ☑
+
+𒄑𒆪 #kakki စစ်သား cacsa: "soldier" ☑
+
+𒄑𒆪 •kaʳkiʳ  черӱчи čerüči ᠴᠡᠷᠢᠭ čerig Krieger חַיָּל
+
+𓅱 𓂝 𓅱 𓂡 | warriors | kakki 𒄑𒆪 Krieger черӱчи čerüči 𒉽 ⚔ 𒄈 guerre > war 𓅱 ᶜwo 
+
 𒍽 ≈ 𓃗 घोड़ा ghoṛāˢ 𓎼 𓄿 𓍯 𓄿 𓄛  𓏪  Ghauras 𓃗  “horse“ ⇔ γοργός gorgós उग्र  [[𒀲]][[𒆳]][[𒊏]] kur+ra  
 
 𒂟𒍽 battle #ᵍerimhuš  

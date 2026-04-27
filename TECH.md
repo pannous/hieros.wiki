@@ -1,4 +1,4 @@
-# TECH 𓌦  
+# TECH 𓌦
 
 𓎟 𓀀 𓎛 𓆰 𓈖 𓏏 𓎨 𓏛 𓏥 | craftsman | τεχνίτης tekhnítēs  
 
@@ -113,3 +113,26 @@ Astonishing wanderwort Thekeln,Tech,Tuch-Machen :
 ت ق ن   t-q-n  technic:skill  
 
 todo : merge with [[Tuch]]  
+
+
+# technology, architect
+tech *dʰeyǵʰ* “to mold, shape, form, knead”
+
+𓏏 [[dough]]
+
+𓌦 𓏏 𓐍 𓏴 𓀜 | weave, mould (bricks) | 
+Linear B preserves early Greek:
+Sanskrit: tákṣati "he fashions, constructs"
+•   πιθανόν: te-ke- (from tek-) in administrative contexts
+•   Ancient Greek τέκτων “builder, craftsman”
+Hittite verb takš- “to devise, construct, to join, unite” 
+Sanskrit  tákṣanPIE *teks-* "Carpenter" — semantic shift
+τέκτων (tektōn) "carpenter" and τέχνη (tekhnē) "art, craft" 
+𓏏 𓅱 𓏏 𓀾 | statue, image, figure, likeness | tᶜwt  τεῖχος teîkhos देग्धि dégdhi ☑
+
+𓌦 𓐍 𓏏 𓊌 | stone for patching ? | <> 织 zhīᵏ
+𓋴 𓐍 𓏏 𓌦 | weave | сучи́ть sučítʹ < сотка́ть sotkátʹ > kutoja ткать …  ketrama kehrätä
+𓋴 𓐍 𓏏 𓌦 •šikdim <> 𒁶    šidim "builder, architect"
+
+𓌦 ≈ 𒁶 šidim / 𒁶 = 𓐪 𓂧 𓀨 builder 𓐪 𓊅 𓀜 𓀀 #qd •ˢqutim 𓋴 𓐍 𓏏 𓌦 •šikdim 
+ 

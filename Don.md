@@ -132,7 +132,7 @@ Persian تنیدن (tanidan, “to weave”)
 𒊩𒅆𒎕 #damqati damn good "favours"
 𒅆𒎕𒁕 damqatu damn'good benefits (𒁕 droit:right)
 
-𒋚𒈪𒁺𒉌 sah-mi-du-ni submit, send √ don
+𒋚 𒈪𒁺𒉌 sah-mi-du-ni submit, send √ don
 
 # datum
 𒎙𒁕𒀜𒌅 man-da-at-tu mandate "tribute"

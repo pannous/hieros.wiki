@@ -157,3 +157,7 @@ qırmısqa ≈ formaica  ( [[ant]] )
 𜒔 𜒕 𜒖 𜒗 𜐸 𜐹 peculiar : 𜐳 𜐴 𜒕 𜒖 𜒗 𜐸 𜐹 𐊽 K₂ 𜏌 continuum !!!  
 
 𓅓 𓐍 𓂋 𓅱 𓏛 𓏥 | business, dealings | emqorion ≈ ἐμπόριον empórion 
+
+# ᶜw <> p
+🐔 gallo 🐤 gallina [[peculiar]] que  
+𓅱 pollo pollino pollito 🐥 🐣 who  
