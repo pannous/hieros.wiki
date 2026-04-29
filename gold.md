@@ -73,3 +73,5 @@ Metals are part of a syllable carousel, revolving around roots for 'shine':
 𓋞 𓃀 𓅱 𓏥 | gold | (Kom Ombo) Ombi ternary reading  
 
 𓐍 𓂝 𓅱 𓂧 𓊋 𓏛 | rich | => Krösos 𓈎 𓅱 𓂋 𓂡 "gold miner"  
+
+𒀭𒈦 #palzil •palazir жыр žər шыр šər щылыч śələč хурҫӑ hurś̬ă "steel"

@@ -1,4 +1,4 @@
-# [worm](https://en.wiktionary.org/wiki/worm#Translations) ⇔ serpent snake
+# [worm](https://en.wiktionary.org/wiki/worm#Translations) vermin ⇔ serpent snake
 
 呙 *gwo* in wō 蜗 worm  蛆	qū	蚯	qiū
 
@@ -8,6 +8,8 @@
 𓆑 𓈖 𓍿 𓆙 vonder <  
 𓆑 𓈖 𓍿 𓆙 donde >  
 𓆑 𓈖 𓍿 𓆙 deltu 𒌋𒌆𒌅 tul-tu √tilt ትል təl دُودَة dūda “worm” ⇔ 𓆑 [[de]]  
+
+𓎛 𓆑 𓏏 𓆙 | intestinal worm | 
 
 𒌋𒌆𒌅 	tul-tu √tilt ትል təl دُودَة dūda “worm”  
 𒌋𒌆𒌅 ⋍ •𒆪𒌅 কীট kiṭ ⋍ quod  

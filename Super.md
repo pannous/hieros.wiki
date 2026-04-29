@@ -4,6 +4,12 @@
 
 𒆥 𒂊𒁍 qe-e-pu caliph cop gubernat "governor"  
 
+𒋢𒉺 su-paʳ in 
+
+𒁲𒊑𒁕;𒋾𒊑𒁕;𒋼𒊑𒋫	di-ri-da;ti-riᶜda;te-riᶜta 	dirida	directions, (divine) instruction, order			#têrtu 
+𒅗𒂵	dug₄-ga	duga	command	 talk dictum direction		#qibītu gebiete Gebot
+
+
 𒊕 ≈ 𒄑𒁹𒉺 [[super]]ior general = 𒋢𒌓𒊕 su-ut-saki  
 
 𒋗𒌓 su-par "over the top" super, ˢüber… concerning…  
@@ -26,6 +32,8 @@
 𓋴 𓍋 𓃀 𓏛 𓀜 | cross (water) | PIE *per-* (“to go over, cross”)
 
 𓋴 𓅱 𓄿 | pass, exceed | #swꜣ | שָׁוָא šāwā "to be equal (surpass)"; Ar. سَوَّى sawwā "to equalize, pass" 
+
+ 𓋴 𓃀 𓇼 • «höhere Sphären» 𒀭 𓇼 𓇻 𓇽  aspirations < asuperationes  𓋴 𓂋 𓃱 [[𓀠]] [[𓁨]] [[𓀢]] [[𓌐]]  
 
 [[𐘞]] ⇔ Y ˢypsilon [[ypsilon]]  
 
@@ -183,3 +191,5 @@ Jumper Jumbo < •TCMPAR
 Subartu < Šúbaritum < ṯupartu > Parthia … Persia see [[Iran]]
 
 𒋦 suḫur < [[super]] crown, top (of a tree)
+
+𒉪 ŠER₇  < [[super]] in 𒉆𒉪	nam-nir	ˢʸnamnir	supremacy  

@@ -184,3 +184,7 @@ Hittite: 𒈪𒅀𒄷𒉿𒀭𒍝 (miyaḫuwanz) <<< motuʻa
 ئەسكى‎ (eski)  
 
 𒆷𒁇 𒁄𒂊 la-bar pal-e "long life"  
+
+𒀭𒈦 #parzil •päraᵗzil paleo ferro-steel 
+𒀭𒈦 #palzil •palazir  π.al.aciārum :
+𒀭𒈦 #palzil •palᵗzil  ᵖaltzairu "steel" @ Basque !!! 

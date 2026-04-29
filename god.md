@@ -214,5 +214,19 @@ Tarḫunz Tarḫunt- Tarḫunna (weather) [[god]] @ [[Anatolian]]
 [[day]]     dives   dyes    devo!   🗸🗸  рӯз     দিন din  
 
 # Earth goddess
-God ≈ [[Geo]] Gaia in  *ĝʰdʰōm dluk-ú- ‘the sweet earth’ 𒂷𒉐𒄭𒌋 g̃a2-tum3-dug3(u) mother goddess of Lagash’
+God ≈ [[Geo]] Gaia in  *ĝʰdʰōm* dluk-ú- ‘the sweet earth’ 𒂷𒉐𒄭𒌋 g̃a2-tum3-dug3(u) mother goddess of Lagash’
 God ≈ Good /Sweet ᵍatum 𒁺𒄘 du-gu2 ~ ku7 > 𒆯𒁺 du-ug ~ 𒊌𒁺 du-k(a) > 𒅗𒁺𒌑 du-u2.
+
+
+# Godly iron / steel
+𒌓𒉣𒇻     par-zil-lu | iron, steel |
+𒀭𒁇  an-bar  anbar   iron  barion > phiron > firon > iron  <!!!> ferroᵒⁿ burdin ⲃⲉⲛⲓⲡⲉ
+𒀭𒁇𒋤 <> 𒌓𒉣𒇻  deep connections   ☼ ☄  𒋤 𒉽𒉣 pa₄ …       #parzillu 
+𒀭𒁇𒋤 an-bar-sug₄ anbarsug    iron    ብረት bərät בַּרְזֶל barzel פרזלא parzlā  ƒairsaⁿ 𐌴𐌹𐍃𐌰𐍂𐌽    +++ #parzill
+𒀭𒈦 #parzil ferro-steel
+𒀭𒈦 #parzil •perats ብረት bərät in ንጥር ብረት nəṭr bərät "god bronze"
+
+𒀀𒈬𒌅     a-mu-tuʳ 
+𒀀𒈬𒌅     (a precious metal, phps.) meteoric iron <> metal ≈ meteor ≈ ᵐneter? 
+
+

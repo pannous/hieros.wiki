@@ -215,6 +215,20 @@ dry = გაშრება ɡɑ.ʃr.ɛbɑ 𓋴 𓏲 𓈙 𓂋 𓇳  ʃr < 𓇶 
 dry ≈ ʃrɛ 𓈙 𓂋 𓇳  
 dry > day Tag •track trocken getrocknet  
 
+𒌑𒍝𒄠 𒈪 verᵇ za-am-mi ցամաք żʰɑmɑkʰ @ Samash 
+𒌑𒍝𒄠𒈪 dry
+
+# sahara
+𒅖 sahar dust 𒊬	sahar₂	#šaharru 尘 шаң şañ саң sañ 尘土 chéntǔ sand!  ᓴᓂᖅ
+𒌑𒋚𒆗 ú-sah-rib waste, lay waste
+𒂍𒊑𒀀;𒂍𒊑	e₂ri-a;e₂ri	eria	arid area, wasteland
+
+𒊮𒋝𒂵	šag₄-sig-ga ?
+𒆠𒍗	ki-uš₂ chaos, waste ground, χοῦς khoûs
+𒆠𒊒𒁀	ki-šub-ba	kišuba do chaos,	waste ground 
+
+𒌓 𒎕 <> 𐎓𐎔𐎗 ʿpr prȃh "pulver, dust" [[bright]]
+
 # sun glow
 arder  рдеть rdetʹ ⇔ red & dry  
 أَشَعَّ ʔašaʕʕa ⇔ [[Ashur]]  
@@ -392,3 +406,4 @@ sun in 恨 :  𓋴 𓆑 𓄿 𓏏 𓅪 | hatred ? | שָׂנֵא sané +++ hasse
 # nirvana
 𓇑 𓇳 na.ra "the sun" 	нар nar "sun"	niʳpon 日本 rì.běn
 𓈖 "light" na.aura [[𓇑]]𓇳  [[𒉢]] NU ⋍ 𒉡𒊑 نُور nūr : light 1/noir 𒉡𒊒 nu-ru nuru 	light , shine
+

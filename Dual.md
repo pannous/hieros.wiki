@@ -1,4 +1,4 @@
-In Germanic the dual is lost but traces can be seen in the rare "R" plural  
+𓈋 In Germanic the dual is lost but traces can be seen in the rare "R" plural  
 
 [[doubling]] has special orthographic provenance:  
 

@@ -35,12 +35,17 @@
 𓅙 𓏏 | brick, ingot, slab (of metal) | 𒄖𒁀𒊒 	gu-ba-ru (copper) bar  
 𓃀 𓎸 𓄑 𓈒 𓏥 | a mineral (not metal) | binza ⋍ Bern-Stein  
 𓃀 𓈞 𓏏 | a mineral (not metal) | ⇔ PETRA bedrock  
-𓃀 𓇋 𓈞 𓊌 | metal (bronze ?, iron ?) |  
+𓃀 𓇋 𓈞 𓊌 | metal (bronze ?, iron ?) | parzil ferrosteel
 𓃀 𓇋 𓄿 𓈅 𓈞 | metal (bronze ?, iron ?) | bronze ⇔ प्रातिहार्य prāṭihāri  
-𓃀 𓇋 𓈅 𓄑 𓊌 𓈓 | metal (bronze ?, iron ?) |  البرونز ał brounz  𓍖 𓈔 𓈓  
+𓃀 𓇋 𓈅 𓄑 𓊌 𓈓 | metal (bronze ?, iron ?) |  البرونز ał brounz  𓍖 𓈔 𓈓  parzil ferrosteel 
 
 
-𒀜𒄬 ma.ad.hal metal  
+𒀜𒄬 ma.ad.hal metal, copper ores #erû
+
+𒀀𒈬𒌅     a-mu-tuʳ 
+𒀀𒈬𒌅     (a precious metal, phps.) meteoric iron <> metal ≈ meteor ≈ ᵐneter? 
+
+𓃀 𓇋 𓄿 𓈅 𓈞 | metal (bronze ?, iron ?) | bronze <> प्रातिहार्य prāṭihāri (𒀀 ambi a.mu.bu)
 
 Metals are part of a syllable carousel, revolving around roots for 'shine'  
 
@@ -77,6 +82,8 @@ Metals are part of a syllable carousel, revolving around roots for 'shine'
 𓃀 𓇋 𓈞 𓊌 | metal (bronze ?, iron ?) |  
 𓃀 𓇋 𓄿 𓈅 𓈞 | metal (bronze ?, iron ?) |  
 
+𒌓𒈦 #parzil ferrosteel
+
 𒌓𒉣𒇻 	par-zil-lu | iron | 𐤁𐤓𐤆𐤋 brzl /barzel/ “iron” פַּרְזְלָא ܦܪܙܠܐ parzəlā 𐎁𐎗 𐎏 𐎍 brḏl ⇔ bronzeˡ  
 𒌓𒉣𒇻 	par-zil-lu | iron | {fer} ferro < *ferzoᵐ* > firon ƒ 𐤁𐤓𐤆𐤋 barzel ⇔ brutzel burn 𒌓𒌓 bretzel ;)  
 𒌓𒉣𒇻 	par-zil-lu | iron | {fer}želězo желе́зен ⋍ χαλκός > khalkós Proto-Sino-Tibetan *qhleks* “(cast) iron”  +++  
@@ -98,7 +105,34 @@ Metals are part of a syllable carousel, revolving around roots for 'shine'
 
 𒀭 𒁇 ain aânei آہن āhan नँ nã "iron" ⇔ ᱢᱮᱬᱦᱮᱫ meṇhet  
 
+# steel
+𒌓𒉣𒇻 	par-zil-lu | iron, steel | utensil  𒌓 BIR₂UTU :
+𒀭𒈦 #parzil •päraᵗzil paleo ferro-steel 
+𒀭𒈦 #parzil •päraᵗzil paleo ατσάλι atsáli 𒀜 𒄬 adˢḫal  "steel"
+𒀭𒈦 #parzil •palazir жыр žər шыр šər щылыч śələč steel хурҫӑ hurś̬ă "steel"
+𒀭𒈦 #parzil •palazir  π.al.aciārum ατσάλι [[α]] al'phal
+𒀭𒈦 #parzil •palᵗzil  ᵖaltzairu "steel" @ Basque 𒀭al 
+𒀭𒈦 #palzil •paladzil ფოლად polad болд bold Boltzen! 𒀀𒀜𒄬 pal-ad פְּלָדָה pladá plate فُولَاذ fūlāḏ flat
+𒀭𒈦 #parzil •perats ብረት bərät in ዐረብ ብረት ʿäräb bərät / ንጥር ብረት nəṭr bərät
+𒀭𒈦 tin.mesa < 天金 tian.metal:
+
+𒀭𒈦  <> 𓋴 𓃀 𓇼 𓏤 σπάθη spáthē "steel" <> 𓃀 𓇋 𓄿 𓈅 𓈞 | <> Spaten spalten стома́на stomána •steel.ment
+
+# co[[metal]]
+𒄬 ⋍ 𓈅 ⋍ 𓈄 ⋍ 𓈆 ⋍ 𓈞 ≈ 𓆎 ≈ ☄ in
+𓃀 𓇋 𓄿 𓈅 𓈞 | metal (bronze ?, iron ?) | bronze <> प्रातिहार्य prāṭihāri 
+𒀀𒈬𒌅     a-mu-tuʳ metal, meteoric iron (𒀀 ambi a.mu.bu)
+𒀀𒀜𒄬 mu.ad.hal metal, copper ores #erû
+𒀜𒄬 adˢḫal  ατσάλι atsáli  "steel" < 𒀭𒈦 #parzil •päraᵗzil paleo ferro-steel π.erz
+𒀜𒄬 adᵉḫal ដែកថែប  daek thaep 
+彗	huì 黑 hēimet 陨 yǔn ? 钢铁 gāngtiěⁿ  𒌓𒀭 каң kañ 
+
+𒆠𒅅𒇻𒁀 ki-ik-lu-ba кри́ця krýcja ເຫລັກກ້າ lek kā  
+𒆠𒅅𒇷𒁀 ki-ik-li-ba χάλυψ khálups chalybs <> chalkos 𓃀 𓇋 𓄿 𓈅 𓈞 
+
 # Erz ore
+உருக்கு urukku "steel"
+எஃகு eḥku "steel"
 ἄρ ⇔ BAR ⇔ bronze  
 ORE 𓂂  
 ORE1 𓈒  

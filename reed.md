@@ -1,7 +1,7 @@
 [𓇅](𓇅)  
 [[𓇇]]  
-𓂧 𓇋 𓇋 𓏏 𓇇||papyrus plant|cheroid™ > [[reed]] ⇔ read  
-𓂧 𓇋 𓇋 𓏏 𓇇||papyrus plant|cheroid™ > scrit Schrift script  
+𓂧 𓇋 𓇋 𓏏 𓇇 | papyrus plant | cheroid™ > [[reed]] ⇔ read  
+𓂧 𓇋 𓇋 𓏏 𓇇 | papyrus plant | cheroid™ > scrit Schrift script  
 𓋴 𓐍 𓏏 𓇏 𓈅 | marshland, field, country | ⇔ scrit = [[reed]]s  𓏞  
 
 𓇋 I < VI < VL < fur < [[writ]] < [[reed]]  
@@ -22,3 +22,8 @@
 
 𒆠𒋾𒌅 	ki-ti-tu kittel (woven) ⇔ قُطْن quṭn “cotton” 𒆤 kid/lil  
 𒆠𒋾𒌅 	linen robe  
+
+𒉺𒊍 paʳaz forest
+𒉺𒊍 pa.az bush(es)
+𒉺𒊍𒊏𒀀𒋾 paʳaz-raᵛa-ti forest-groves
+𒉺𒊍𒊏𒀀𒋾 pa.az-ra-a-ti bush-reeds

@@ -19,6 +19,11 @@ PAD 𒉻 paṭ phyto plant
 
 𓆹 bud botany Blüte Blume bloom phylo 𓆸 phyto Blatt [[𓆰]] plant ⇔ [[fruit]] ⇔ plumage?  
 
+𒉺𒊍 paʳaz forest
+𒉺𒊍 pa.az bush(es)
+𒉺𒊍𒊏𒀀𒋾 paʳaz-raᵛa-ti forest-groves
+𒉺𒊍𒊏𒀀𒋾 pa.az-ra-a-ti bush-reeds
+
 phyto phylo plant :  
 𓆰 բույս buys bush  
 𓆰 بیتکی bitki  

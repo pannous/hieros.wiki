@@ -1,5 +1,7 @@
 # Anatolian hieroglyphs 𔗎𔗏 𔗐
 
+See [[Anatolia]] for history
+
 Download font [Aegean.ttf](https://github.com/pannous/hieros/raw/master/fonts/Aegean.ttf) to see Anatolian and [[Linear-B]]/A documents.  
 
 [[Anatolian]] Hieroglyphs ≠  

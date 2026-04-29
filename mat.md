@@ -1,6 +1,6 @@
 [𓐙](𓐙)  
 [[𒆤]]  
-[[𒆳]] KUR MAT medina  
+[[𒆳]] KUR MAT monte monde medina  
 
 𐎎𐎉𐎚 mṭt Matte mat mbeṭt [[bed]]  [[ambi]]  
 

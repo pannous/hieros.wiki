@@ -1,5 +1,11 @@
 𒊕 SAĜ •SAKA < •DUKA 𒅗 DUG/KA δ!  
 
+# directions
+𒁲𒊑𒁕;𒋾𒊑𒁕;𒋼𒊑𒋫	di-ri-da;ti-riᶜda;te-riᶜta 	dirida	directions, (divine) instruction, order			#têrtu 
+
+# dictum
+𒅗𒂵	dug₄-ga	duga	command	, talk 	#qibītu gebiete Gebot
+
 𒁕𒀊𒁀𒆪 da-ab-ba-ku 𓆓𓃀𓂧 δabaku > speak 𓆓𓂧 davk talk  
 
 [[𓆓]] [[𓂧]] reading continuum between D-C / Q-D  

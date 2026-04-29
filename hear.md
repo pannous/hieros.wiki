@@ -47,7 +47,7 @@ to listen, to ponder
 
 # [[ism]]
 𒅖𒈠𒀀 iš-ma-a "hearing" < ţēmu  
-𒅖𒈠𒀀 ʰiš-ma-a ≈ aşnawen ≈ 𐌷𐌰𐌿𐍃𐌴𐌹𐌽𐍃  
+𒅖 𒈠𒀀 ʰiš-ma-a ≈ aşnawen ≈ 𐌷𐌰𐌿𐍃𐌴𐌹𐌽𐍃  𓃹
 
 𒉿 PIᴿ "hear"  
 𒉿 hear paliman почу́ти počúty  

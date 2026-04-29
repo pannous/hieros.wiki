@@ -36,6 +36,11 @@ It is now proven that the first wave(s) of Neolithic settlers from Anatolia repl
 
 Since a second wave, of Yamnaya [[PIE]] origine replaced on average 50% of the first neolithic settlers, the question arises of whether layers from the first EEF wave are remnant in our languages.  
 
+# Czech
+The Czech language contains many words "outside the usual PIE dictionary"
+𒋧𒈬𒊒 	sum-mu-ru sumuru "desire, purpose" ≈ záměr <> ẓumirat :
+𒍮𒌝𒈨𒋥 ẓu-um-mi-rat zumirat "desire"  <> *smeiros* > mīrus "admire" 𓁹
+
 # EEF language
 𓃀 𓈙 𓂐 | spit | pështyj @ Albanian  
 𓊪 𓋴 𓎼 𓂐 | spit | بصق báṣaqa@Semit  

@@ -12,6 +12,10 @@
 
 𒃪 GA₂×U guerre Krieg "battle" #ula₂  
 
+𒄥 GUR Göre kurio guerrero warrior
+
+𒄥 ≈ 𒄨 = 𒆗  g̃uruš Göre kurio 𓂓 KAR "young man, adult male worker"  
+
 𒄯 ᵍḪAR guerre in 𒄯𒊏𒀭 ᵍḫar-ra-an  "campaign"  
 
 𒄑𒀉𒃸 ĝeš'a₂kar₂ = 𒉬 akar "gear"  

@@ -155,3 +155,7 @@ Muskeril ≈ Buscarello Tengri letter see [[Tian]]
 𓍢 ≠ 𓏲  𓅱 ≠ 𓅱 ?
 𓅱 𓂝 𓅱 𓂡 | warriors | 𓅱ᶜwo kakki 𒄑𒆪 Krieger 𒉽 ⚔ 𒄈 guerre > war  
 𓅱 𓂝 𓅱 𓂡 | warriors | 𓅱 µwr  𐎎𐎅𐎗 mhr  𒀞 me₃  
+
+
+Kazakh: болат (bolat) <> bronze bolt
+Khakas: молат (molat) <> [[metal]] mold

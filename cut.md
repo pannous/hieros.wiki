@@ -11,6 +11,10 @@
 
 [[𒋃]] ŠID Schnitt < 𒋃 kid₄ 𒋺 kid₂ 𒆤 ‘cut’  χιτών khitṓn "tunic" Akkadian kutīnu "linen"
 
+# 𓋴 SECT
+
+𓋴 𓎝 𓎡 𓆱 | fell (trees) | skácet √sectio
+
 [[𒅏]] kid₇ cut, scratch, fell  
 
 𒋺 𒋃 𒅏	kid₂ kid₄ kid7 •cut  "break off, pinch off"  
