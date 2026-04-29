@@ -410,6 +410,7 @@ https://maximumeffort.substack.com/p/a-brief-history-of-dik
 1 us 𓏤 eins   Babel.us𓃀𓃀𓂋𓏤𓈉  Byblos (late reading)  
 1 'uhn 𓅱𓂝		lun,sun,moon,noon	: wa'  
 1 oan  𓌠				vs 𓌟  2   wahed@Arab  
+1 anū  𒀭𒉡𒌋  an-nu-u anū Jener "The One" [[who]]
 1 whone  𓅱𓂝  
 1 phoone  𓌡		T21 [har]poon  1 𓌠 bone [𓄹](𓄹) vs 𓌟  2  
 1 [[proto]] protho 𓇋 փետուր pʿetur   𓊪 𓅮 𓄿 𓏏 𓏮 𓏗 primaeval (god) | Protheus [[𓇯]]𓀭 be[reshid](𒅗) בראשית first  

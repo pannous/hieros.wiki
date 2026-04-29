@@ -3,6 +3,10 @@
 ⲟⲩⲛ ⲟⲩⲟⲛ     there is one  
 ⲙⲙⲟⲛ ⲟⲩⲟⲛ    there is none  
 
+𒀭𒉡𒌋  an-nu-u anū Jener
+𒀭𒉡𒌋  an-nu-u anū "The One"
+
+
 𓏠 𓈖 𓏛 𓀀 | someone, so-and-so | man "one"; man; PIE *man-* "man, person"
 
 [[𓎟]] ⲟⲩⲟϫ ↔ ⲟⲩϫⲁⲓ  	to be whole <> one
