@@ -164,6 +164,8 @@ see [[𒁍]]
 
 𒄵 ≈ part in 𒄵 ≈ 𒊳 ≈ 𒁉𒁉𒉘 	bir;bi-bi-re;bir9	disperse √part  
 
+𒄵𒋾 BIR-TI "border"
+
 𒄵 𒊳 bir part disperse ≈  
 𒊮 𒊶 𒊳	bir7;bir6;bir9 √part break  
 

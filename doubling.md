@@ -176,3 +176,6 @@ Gemini   ♊  𒀯𒈧𒋰𒁀𒃲𒃲  mul.maš₂-tab-ba.gal²(min) "Great Twi
 𓋴 𓇋 𓈖 𓐎 𓈇 | clay | صَلْصَال ṣalṣāl > seal, salt!  
 
 𓂧 𓄿 𓂧 𓄿 𓂺 | masturbate | دەست پەڕاندن dest perrandin (euphemism doubling)  
+
+doubling: 𓉐 bab in 
+𒄵 ≈ part in 𒄵 ≈ 𒊳 ≈ 𒁉𒁉𒉘    bir;bi-bi-re;bir9 disperse √part  

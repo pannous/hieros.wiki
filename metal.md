@@ -131,6 +131,7 @@ Metals are part of a syllable carousel, revolving around roots for 'shine'
 𒆠𒅅𒇷𒁀 ki-ik-li-ba χάλυψ khálups chalybs <> chalkos 𓃀 𓇋 𓄿 𓈅 𓈞 
 
 # Erz ore
+ores <> вурс vurs 𓃀 𓇋 𓄿 𓈅 𓈞
 உருக்கு urukku "steel"
 எஃகு eḥku "steel"
 ἄρ ⇔ BAR ⇔ bronze  

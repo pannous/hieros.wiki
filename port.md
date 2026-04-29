@@ -21,3 +21,6 @@ mar
 
 𓆑 𓄿 𓇋 | carry, lift, raise | fꜣj | Lat. ferō "I carry, bear"; φέρω phérō "I carry"; PIE *bʰer-* "to carry, bear"; 
 𓆑 𓄿 𓇋 | carry, lift, raise | fꜣj | Skt bhárati "carries"; bear; fahren "to drive/carry" "
+
+doubling: bab in 
+𒄵 ≈ part in 𒄵 ≈ 𒊳 ≈ 𒁉𒁉𒉘 	bir;bi-bi-re;bir9	disperse √part  

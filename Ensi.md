@@ -1,6 +1,6 @@
 King < •cunki < 𒋢𒌦𒆠𒅕 zunki®  > 𒋛𒃻 SIGAR 𒋢𒄊 sugìr > •zuğir > zar > šarrum "king"  
 
-𒂗 Ensiᵗ 𓈖 𓇓 𓏏 /nswt/ en[[seat]] 𓊨 𓏏 𓉐 @ president 𓀭 𓀻 𓀼  
+𒂗 Ensiᵗ 𓈖 𓇓 𓏏 /nswt/ ነገሥት nägäst "king" en[[seat]] 𓊨 𓏏 𓉐 @ president 𓀭 𓀻 𓀼  
 𒂗 ᵇensi Bonze 𓆤 𓆥  
 𒂗 EN < ᵈen [[DON]] < dornen [[thorn]] [[throne]] 𓊨 𓏏 𓉐 [[tyrant]] 𒀭𒂗  
 𓁹 Eyen ENSI  𒂗 ENᵘˢ 𓁹  𒊩𒂗 munus-ensi “female seer” ☑ ⇔ 𓂀  Osiris 𓊨 𓁹 𓊩  

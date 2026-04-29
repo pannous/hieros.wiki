@@ -193,3 +193,16 @@ Subartu < Šúbaritum < ṯupartu > Parthia … Persia see [[Iran]]
 𒋦 suḫur < [[super]] crown, top (of a tree)
 
 𒉪 ŠER₇  < [[super]] in 𒉆𒉪	nam-nir	ˢʸnamnir	supremacy  
+
+
+
+# p>b>v WELL attested in
+𒅗  cyper > super > hyper > über > over > ovli > [[eli]] (sic!)
+𒌋𒅗 •über 𒌋𒀸𒋰𒁹𒋰𒁹 ≈ 𒅗 PU 𒀸𒋰𒁹𒋰𒁹 ≈ 𒀸𒋰𒁹 𒁀 BA / 𒌋 V !
+
+PU𒁍 PU2	𒇥 PU3	𒅤
+
+super < symper
+ympäri > omver "over"
+
+süpürmək sauber-mach sweep  over 

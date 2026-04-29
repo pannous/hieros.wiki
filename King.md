@@ -4,6 +4,8 @@
 
 𓇓 𓏏 𓈖 [[sultan]] [[shar]]
 
+𓈖 𓇓 𓏏 ነገሥት nägäst "king" !
+
 𐀓𐀙𐀊   ku-na-ja  γυναία  queen, woman  
 𐀓𐀙𐀑𐀯  ku-na-ki-si γυναιξί [[gyne]]… woman  
 𐀓𐀙𐀐𐀲  ku-na-ke-ta κυναγέτας ᵏhunter κυνηγός kynigós queen-nik König  

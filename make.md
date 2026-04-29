@@ -78,3 +78,5 @@ A rare reflection of the common -mak (make) suffix may be found in
 𒋾𒆪𒋾𒆪𒈠𒂊	ti-ku-ti-ku-ma-e	tikutikumae	bird-cry  
 
 𓏲 𓆼 𓄿 𓅪 | be foolish | wḥꜣ | ulkig "comical"; Arab. أحمق aḥmaq "foolish"
+
+𒈪 MI.GIG [[make]] in 𒌑𒍝𒄠𒈪 verb za-am-miᵏ ցամաք żʰɑmɑkʰ "dry" @ Samash 

@@ -19,3 +19,4 @@
 
 𓅓 𓂋 𓆼 Meyer overseer (of herds, [[cattle]], [[taur]], 1000 aleph [𓃾](𓃾) α alpha alp-vieh )  
 
+𓄿 aguila "äugler" Adler-Auge <> 𓅓 Eule <> nazar "see"
