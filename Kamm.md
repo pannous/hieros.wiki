@@ -9,6 +9,7 @@
 
 KAM	𒄰  
 KAM2	𒆚 ≈ 𒄰𒈠 -kam-ma  𒄰(𒈠) -kam(-ma)  quam ∑ count
+KÁM  𒃶 = 𒆚 !
 KAM4	𒆛  
 
 𐘣 WI Winkel •qvi® 𐛇 quam Kamm ?  

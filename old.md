@@ -29,7 +29,7 @@ Hoch an Jahren : كَبِير اَلسِّنّ kabīr as-sinn
 قَدِيم qadīm "old"  
 
 
-# [[pre]] [[fore]] [[bad]]
+# [[pre]] [[fore]] [[bad]] time
 𓅬𓅭𓅱 pollo fowl pullus "Jungen" young-ones ⇔ 𓄿 𓊪 𓂧 𓅬  
 [[𒁍]] púʳ पुराण purāṇa ⇔ 𐀞𐀨𐀍 pa-ra-jo  paleo  in 𒅆𒁍  ši-bu senior 70 •sophist  
 [[𒁍]] púˡ 𒌌 ᵠUL paleo [[old]] ⇔ 𒌌 ᶠul fehl fail fault 𓂜  

@@ -2,12 +2,11 @@
 
 Todo: merge [[RTL]] [[right-to-left]] [[mirrored]] rotated [reverse](reverse)d  
 
-
 [Wanderwords](wanderwords) and Kulturwords often exhibit extended matches with permuted consonants.  
 While permutations themselves can simply be genetic mutations of words, something deeper seems to go on.  
  One reason for perfectly reversed orthography might be that during the foundation period of writing the reading order of phrases and compound signs was not set in stone. Between cultures there might have been confusion between left to right and [right to left](right-to-left) readings.  
 
-See rotated / [[permuted]] words  
+See rotated / [[permuted]] words / [[phrases]]
 
 [[article]] as [[ortho]][[cul]] orthographic little orientation a'rotation markers see [[ma]]  
 
@@ -325,3 +324,4 @@ enna  𒎎𒂗  NA.EN   𒉌𒌓𒂗  ennakku
 
 𒍣 ZI ≈ Zeh 𒍣𒑙 ZI.BI 𒋛 SIᵇ "finger" 7? ܨܸܒܥܬܵܐ ṣibʿta asba إِصْبَع ʔiṣbaʕ 𒋗𒋛  <> 𒍮𒁍 zum-bu finger-nail ?
 𒍣 ZI ≈ Zeh 𒍣𒑙 ZI.BI biz "finger"
+

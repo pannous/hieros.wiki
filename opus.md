@@ -3,23 +3,25 @@
 𒀀 opus #epēšu 𒂊𒉿𒅖  
 𒀀 faire [[𒀝]] AK “act” [[do]] [[make]]  
 
-𒂊𒄫 e-piš [opus](oracc.museum.upenn.edu/rinap/rinap5/sig?☣%40rinap%2Frinap5%25akk%3Ae-peš%3Depēšu[do%2F%2Fperforming]V´N%24epēš)  
-𒂊𒉿𒋗  e-pe-šu build, make, to do  
-𒂊𒉿𒋗  [[ge]]pos ⇔ ge[[baut]] potentat  
+𒂊𒉿𒋗 ᵍepēšu 𓐍 𓊪 𓂋 𓂋 𓆣 Käfers ⲥⲓⲡ / ⲥⲉⲣⲫⲱⲧ
+
+𒂊𒄫 e-piš [opus](oracc.museum.upenn.edu/rinap/rinap5/sig?☣%40rinap%2Frinap5%25akk%3Ae-peš%3Depēšu[do%2F%2Fperforming]V´N%24epēš)  𓆣 ≈ 🦞 ≈ 𒆨
+𒂊𒉿𒋗  ᵍe-pe-šu build, make, to do  
+𒂊𒉿𒋗  [[ge]]pose gepass ⇔ ge[[baut]] potentat passiert passiv
 
 𒂊𒁍  e-pu  𒁍 buᵏ bake 𒁍 buˡ “full”  
 𒂊𒁍  to bake, to be thick ⇔ Gebäck bulk  
 
-𒐊𒁍 i-pu √opus  
+𒐊𒁍 ᶜiⁿpu √opus  
 𒐊𒁍 he put, he made  
 
 𒐊𒁍𒍑 i-pu-uš erbaut (he)built  
-𒂊𒁍𒍑 e-bu-us erbaut (he)built ⇔ opus  
+𒂊𒁍𒍑 e-bu-us gebaut (he)built ⇔ opus  
 𒂊𒁍𒊻𒍑 e-bu-us erbaut (he)built 𓊅 𒁶 𓐪  
 
 ᵏopus [[𓆣]] schaffe shop opera opfer operation  
 
-# [[𓂡]] opus in  
+# [[𓂡]] opus in
 𓂝 𓍯 𓂡 ha[rob]]ˢ 𒄷𒁍𒌓 ʳḫubut  (ˢ≈𓋴 in 𓂡 opus)  
 
 𓐍 𓈖 𓌰 𓅓 𓋴 𓀙 𓅯 𓏛 𓏥 | mosquito | κώνωψ kṓnōps “mosquito” κουνούπι kounoúpi [[𓌰]]  
@@ -43,7 +45,7 @@ baculum (“staff”), Latvian bakstît (“to poke”), Ancient Greek βάκτ�
 ⇔ faz potentat fait effekt able ⇔ beetle [[𓆣]]  
 ⇔ [[bear]] [[being]] 𒁀𒉌  
 
-# semi unfamiliar suffix -up : [[cut]][[up]] …  
+# semi unfamiliar suffix -up : [[cut]][[up]] …
 ר־כ־ב r-c-b •rück[[up]]  
 ר־כ־ב r-c-b Arabic رَكِبَ rakiba, “to embark” and Ugaritic 𐎗𐎋𐎁 rkb, “to ride, to mount”  
 רָכַב rakháv  

@@ -292,6 +292,7 @@ tròn ⇔ [[turn]] > tundhu tondo tunnu  << deep root
 둥근 dunggeun dangle dongle 党 dēng dàn:弹 dàn:蛋 dǎn:胆 𓐍𓈖𓌰 төңөлүк töngöl tangle  
 둥근 dunggeun ⇔ 𓂓𓂓𓌨𓌨[[𓊖]][[𓊖]] Kerker = dungeon  
 •GWN > 圆 yuán  
+𒉠 #qabal™ geballt curved "round" <> [[circle]]
 
 # round (no sharp angles)
 غونډ (ps) (ǧunḍ), ګرد (gërd)  

@@ -16,6 +16,8 @@
 
 𒄥 ≈ 𒄨 = 𒆗  g̃uruš Göre kurio 𓂓 KAR "young man, adult male worker"  
 
+𒅈 ĝuruš [𒆗](https://github.com/pannous/hieros/wiki/%F0%92%86%97) Kurios @ [[guerre]]
+
 𒄯 ᵍḪAR guerre in 𒄯𒊏𒀭 ᵍḫar-ra-an  "campaign"  
 
 𒄑𒀉𒃸 ĝeš'a₂kar₂ = 𒉬 akar "gear"  
@@ -37,6 +39,8 @@
 𓅱 𓂝 𓅱 𓂡 | warriors | kakki 𒄑𒆪 Krieger черӱчи čerüči 𒉽 ⚔ 𒄈 guerre > war 𓅱 ᶜwo 
 
 𒍽 ≈ 𓃗 घोड़ा ghoṛāˢ 𓎼 𓄿 𓍯 𓄿 𓄛  𓏪  Ghauras 𓃗  “horse“ ⇔ γοργός gorgós उग्र  [[𒀲]][[𒆳]][[𒊏]] kur+ra  
+
+𒉠 #qabal 𒂵𒁀𒀠 gaʳba-al qabal 𒂵𒁀𒀠 Kabale, cabal, strife [[guerre]]
 
 𒂟𒍽 battle #ᵍerimhuš  
 

@@ -8,6 +8,8 @@
 
 𐤈 ≈ +𒄭 ≈ [[𓄤]] ṭab "good" @ Sinaitic  
 
+𓊨 stabil stable s'ḍabi @ Asurbanipal
+
 𒋸 tibir₄ ≈ top in  
 
 𒋳 TUGᵐ ≈ 𒂁 DUG 𒄭 DUG3 "good" #damāqu ≈ dugᵐᵃ dogma #zil₂ benificent"  

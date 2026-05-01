@@ -206,3 +206,6 @@ super < symper
 ympäri > omver "over"
 
 süpürmək sauber-mach sweep  over 
+
+𒅁 <> 
+𓋴𓊪𓂋𓄭

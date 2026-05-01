@@ -43,9 +43,16 @@ Numushda (𒀭𒉡𒈲𒁕 nu-muš-da) was a Mesopotamian god best known as the 
 
 𒀭𒀭 Anu "Heaven, Sky" 𒂍𒀭𒈾 É-AN.NA Eanna in Uruk to Anu, not Inanna ?  
 
+𒀭𒎗 Assur
+𒀭𒌍 Sin
+𒀭𒌓 ≈ 𒀭𒑊𒁹 Samash
+𒀭 
+𒀭𒀪 Vul 𒀪 ᵛALEPH alPha 𓃾 α  ☑
+
 𒀭𒀀𒉣𒈾 ᵈAnunnaki ⇔ 𓇷 𓏏 𓊹 𓊹 𓊹 𓀭 𓏪 Ennead	 𓏥𓏥𓏤𓏤𓇋𓇋𓅱𓀭𓏪  
 𒀭𒀀𒉣𒈾 ᵈAnunnaki 𒁕𒉡𒁲𒉈 da-nuna-ke4-ne 𒁕𒉣𒈾 da-nun-na 𒁕𒉡 da-nuna Deon  
 𒀭𒀀𒉣𒈾 ≈ "offspring of An" 𓀔 𓈖 𓈖 "princely offspring"  
+
 
 𒂍𒆳 #Duranki ÉKUR ≈ Mount Olympus  
 
@@ -67,3 +74,5 @@ Gugalanna was the first husband of Ereškigal, the Goddess of the Underworld, an
 𒀭𒆘 an.kal×bad  alad šēdu "male Lamma"  
 
 𒀭𒂵𒂵 Gaga Kaka Kakka Kranke : Healing Goddess  
+
+𒀭𒉺𒆪 ≈ 𒀭𒄑𒆪 an.ñis.ku "Nusku"

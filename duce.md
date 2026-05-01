@@ -31,3 +31,5 @@ duce = dictate, talk, lead, command (seduce)
 𐍃𐍅𐌽𐌰𐌲𐍉𐌲𐌰𐍆𐌰𐌸𐍃	swnagugafaƌs	svnagōgafaƒs	synagogue	leader,synagogue  
 𐍆𐌰𐌿𐍂𐌰𐌼𐌰𐌸𐌻𐌴𐌹𐍃	vormaƌleιs	fore-maƒleιs	VorMädel;)	leader,chief  
 𐍆𐌰𐌿𐍂𐌰𐌼𐌰𐌸𐌻𐌹	vormaƌlι	fore-maƒlι	VorMädel;)	leadership,rulership  
+
+𒀜𒆠 ad+ki (I) put <> gather

@@ -229,4 +229,5 @@ God ≈ Good /Sweet ᵍatum 𒁺𒄘 du-gu2 ~ ku7 > 𒆯𒁺 du-ug ~ 𒊌𒁺 du
 𒀀𒈬𒌅     a-mu-tuʳ 
 𒀀𒈬𒌅     (a precious metal, phps.) meteoric iron <> metal ≈ meteor ≈ ᵐneter? 
 
+𓄟 Moses 𒌉 Marias @ 𓇇 marshes @ [[Mizraim]]  ☿ [[march]] mercury Bote ≈ Buddha?
 

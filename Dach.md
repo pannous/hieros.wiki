@@ -8,3 +8,5 @@
 𒋼𒀕 TEĜ ≈ Tisch	table; the most sacred part of a temple; seat, throne; dwelling, domicile, abode; temple  
 
 [[𒂬]] ubara 𓉐 protection [[dach]]  
+
+𒈭𒁺𒌋𒋾  dah-du-u-ti total daunting "copious" (rain) @ Dach

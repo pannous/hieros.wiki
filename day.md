@@ -1,3 +1,5 @@
+𒌓 DAG₂ day Tag  
+
 di día dayⁿ दिन din DAYN™ døgn 大白 天日 тян ti͡an 𐍄𐌴𐌹𐌽 दिन diná dъnъ dienà 𐌳𐌰𐌲𐍃 દિ[[વ]]સ diᶢvas დღე dɣe Tag  
 
 DAYNᵒˢ *deynos* "day"  

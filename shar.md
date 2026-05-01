@@ -85,7 +85,7 @@
 
 𒊬[[𒊑]] šar-ri [[shar]]:[[zar]]\king ([[𒋗]][[𒉡]] šu-nu [[sein]]/their )  
 𒊬[[𒊏]][[𒊍]] šar-ra-as ⇔ цари́ца caríca cȁrica (queen) [E](silent)rika ⇔ [kor](kar)al Karl Carol  
-𒊬𒋥 šar-at queen, devine: Eli-šar-at Elisabeth
+𒊬𒋥 šar-at queen, devine: Eli-šar-at Elisabeth شَهْبانو šahbânu
 
 [[𒀭]]𒊬 [[𒂵]]𒉌 𒈗𒌷 Shar-kali-Sharri king of [[all]] kings  
 [[𒈗]]𒌷  Shar / Sharri (Akkadian)  

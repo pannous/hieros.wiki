@@ -1,4 +1,4 @@
-# summer  
+# summer
 
 𒀭𒌓 Šamaš  
 
@@ -26,3 +26,5 @@ see [[sun]]
 𒉊 nyár ≈ NE.RA  
 
 गर्मी garmī ⇔ charm  
+
+𒆳𒋾𒉚𒈠 san-ti sam-ma  ∑🌣 "every year"

@@ -106,8 +106,10 @@ opponent ⇔ partner ⇔ nemesis (retribution)
 𒈾𒀝𒊒𒌝 na-ak-ru-um nakrum "enemy"  
 𒉈𒊒	NEᵍRU •negro #neru #nakrum "enemy"  <> 𒆠𒉈𒊒	ki-NE.RU	kiNERU	enemy territory 
 𒇽𒉈𒁺 lu₂NE.DU	evildoer, enemy	
+𒉈𒂊 •nage 那个 "that" •others <> nakiri "enemies" 𒉈𒊒	NEᵏRU [[enemy]]  <> enigmen "Befremdungen" alien...
 𓈖 𓅘 𓎛 𓋴 𓏮 𓌙 𓀀 | Nubians | Negros  
-𓈖 𓎛 𓋴 𓏮 𓌙 𓀏 | Nubian | Negro  
+𓈖 𓎛 𓋴 𓏮 𓌙 𓀏 | Nubian | Negro  <> andere andro
+
 
 𒄾;𒄒	hul;hul₃	hulu ... destroy; bad-smelling, maloderous; bad, evil; slight, lightweight; false; criminal, dishonest; eney; to raid; to strike the eyes; blinker, winker, one with vision problems	fell foul		#abātu ša īni;bēšu;lapātu ša īni; şabru;lemnu;masku;qallu;sarru;zāmânû 
 

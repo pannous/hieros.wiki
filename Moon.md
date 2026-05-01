@@ -265,3 +265,10 @@ Moon God Almaqah Almuqh @ Yemen  ⇔ mich :
 🌕 𒌗 סהרא sahrā сар sar 𒌓𒊬 sakar #uskāru in 
 𒌍𒊑𒋾 es₂ri-ti сарай saray  사찰 寺刹 ... 𓄟 𓋴 𓇳 rite @ "temple" <> 𒎌 mes मठ maṭha Messe :
 𒈦𒃷𒄿 mas-gan₂i   mosque, مَسْجِد masjid, Moschee  "temple (of kneeling 𒃷𒄿)" 庙寺 miàosì मन्दिर mandira ...
+
+# moon <> sun
+ moon <> sun confusion in many words for dates
+ Explainable by absorbed plural
+🌕  Jahre "(12) moons"
+𒆳𒋾𒉚𒈠 san-ti sam-ma  ∑🌣 "every year"
+𒆳𒋾𒉚𒈠 •mont-ti sam-ma  ∑🌣 "every year"

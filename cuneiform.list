@@ -8,8 +8,10 @@
 #	ng => ĝ
 #	g̃ => ĝ
 # udug2    ŠITA₂
-U 	𒌑  	# ⚠️ TEMPORARY Hammurabi fix ⚠️
+# U 	𒌑  	# ⚠️ TEMPORARY Hammurabi fix ⚠️
 SAH 	𒋚 		# ⚠️ TEMPORARY Hammurabi fix ⚠️
+SHA 	𒐼 		# ⚠️ TEMPORARY Hammurabi fix ⚠️
+SA 	𒐼 		# ⚠️ TEMPORARY Hammurabi fix ⚠️ vs 𒂍
 U1 	𒌋
 biṭ 	𒀉  # ≈𒉌𒁹𒑊 ??
 pit 	𒂍
@@ -180,7 +182,7 @@ kit 	𒆍
 qabal 	𒉠  	•qarba coreba
 MUQ 	𒈮 
 lak 	𒋃
-ya 	𒄿𒀀  	(ligature)
+ya 	𒅀 	#𒄿𒀀  	(ligature)
 V 	𒌋
 1  	𒁹
 3 	𒐺
@@ -4126,3 +4128,7 @@ SACH 	𒋚
 sašh 	𒋚
 # SIG14	? 	using SIG4	𒋞 SIG7	𒅊 SIG9	𒋛 SIG10	𒋧 SIG17	𒄀
 tiĝ4 	𒋾 	tig̃₄ tij4
+ussu2 	𒀳   	#𒀸𒐺𒁹 ≈ 𒐀𒐺𒁹
+uššu 	𒀳   	#𒀸𒐺𒁹 ≈ 𒐀𒐺𒁹
+gul2 	𒆰
+𒆳𒆳 	nat # nature in senator

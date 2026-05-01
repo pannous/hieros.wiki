@@ -21,11 +21,7 @@
 
 𒌋𒅗 ≈ 𒌋𒀸𒋰𒁹𒋰𒁹 ≈ 𒌋𒋰𒐺𒁹 ≈ 𒄊  
 
-
-Bulgarian: завършен (bg) (zavǎršen) suvar < super
-Finnish: sivulle < suvar
-German: vorbei (de) retrofitting 𒀸𒋰𒁹
-
+# other
 super < symper
 ympäri > omver "over"
 synver > сно́ва snóva зно́ву znóvu
@@ -37,6 +33,11 @@ disuprã, prisuprã przez
 suprecchiu
 сверх sverx
 <> sur, prae preko
+
+
+Bulgarian: завършен (bg) (zavǎršen) suvar < super
+Finnish: sivulle < suvar
+German: vorbei (de) retrofitting 𒀸𒋰𒁹
 
 
 Ultimately connected to excessive por™ root <> port ford abfuhr ...

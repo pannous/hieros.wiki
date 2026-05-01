@@ -6,6 +6,9 @@
 𒉆 •ha ה in 			𒉆𒊑𒊑 horror هَوْل hawl  
 𒉆 NAM- … -ness -ing -ung ϫⲓⲛ  
 
+[[𓇑]]  ≈ 那个
+
+𒉈𒂊 ne-e /nēn/ ≈ 𒉈𒂗 ne-en /nēn/ "this"  𒉈𒂊 •nage 那个 "this" 𓇑
 
 [[𒉏]] NIM	NEM @ Elam  
 

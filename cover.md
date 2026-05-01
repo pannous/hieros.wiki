@@ -12,12 +12,15 @@
 
 𒋙 šú [[super]] > cover  
 
+𒃮 GABA | chest | 𓎼 𓍯 𓄿 𓁶 | chest | ку́фар kúfar Koffer κόφινος kóphinos “basket” [[Korb]] √[[cover]]? 
+𒃮 GABA Körbe 𓇥𓂋 (Brust)Korb 𒆏 𒄥 𒆸  𒅍  𓎼𓍯𓄿 
+
 𓇋 𓎼 𓊪 𓇲 | overcast, cloud cover | a'gopher 𓎼 𓊪 𓇲 cover  
 
 cover in english and semitic languages are almost the same word, either very old cognates or a loan word.  
 However the semitic branch is much broader and at its center is the word  
 
-Altaic: k[ā]p'á to cover, sack: Tung. *kup-; Mong. *kab-t-; Turk. *Kāp; Jpn. *kàmpú-. PTung. *kup-*  
+Altaic: kāp'á to cover, sack: Tung. *kup-; Mong. *kab-t-; Turk. *Kāp; Jpn. *kàmpú-. PTung. *kup-*  
 
 𓎼 𓄿 𓃀 𓂢 kaf = arm  
 𓂝 𓆑 𓈖 𓀜 𓏛 cover  

@@ -268,3 +268,5 @@ adag  [RAFT]  𒄀𒀀𒁖  gi ʷa-dag ᠠᡩᠠ ada "water raft" 𒀀𒁖 ba.da
 κρύος krýos "cold"; PIE *gel-* "cold, freeze"; cool, cold " Heb. קַר qar "cool"; 𓏂
 
 𓅱 𓂝 𓃀 | pure, clean | wꜥb | Heb. טָהוֹר ṭāhōr "pure"; طَاهِر ṭāhir "pure"; Akkadian ebbu "pure, bright"; Lat. albu"white" (pure); PIE *h₂elbʰ-* "white"; ἀλφός alphós "white" "
+
+𒋭 lal₃ 𒃮𒋭 gaba-lilin 𓎡 𓈖 𓈖 𓆱 "cup-wax" 𓈖 𓈖 మైనం mainaṁ موم мум мом mum "wax"

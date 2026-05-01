@@ -407,3 +407,12 @@ sun in 恨 :  𓋴 𓆑 𓄿 𓏏 𓅪 | hatred ? | שָׂנֵא sané +++ hasse
 𓇑 𓇳 na.ra "the sun" 	нар nar "sun"	niʳpon 日本 rì.běn
 𓈖 "light" na.aura [[𓇑]]𓇳  [[𒉢]] NU ⋍ 𒉡𒊑 نُور nūr : light 1/noir 𒉡𒊒 nu-ru nuru 	light , shine
 
+# senator
+
+
+# moon <> sun
+ moon <> sun confusion in many words for dates
+ Explainable by absorbed plural
+🌕  Jahre "(12) moons"
+𒆳𒋾𒉚𒈠 san-ti sam-ma  ∑🌣 "every year"
+𒆳𒋾𒉚𒈠 •mont-ti sam-ma  ∑🌣 "every year"

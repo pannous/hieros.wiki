@@ -1,18 +1,33 @@
+󲇨 󲃪 󲃫 󲀛 󲀍 󲀎 󲎙 𐀖 mi 𓂝 main [[right]] የ yaman : hand  
+
+𓏠 𓂧 main hand : holding <> remain maintain
+
+𓌃 𓂧 #mn̩d < [[mund]] [[mind]] [[manu]] 𓂧 
+
+𓅓 𓂟 , 𓅓 𓂝 መኑ  mannu “who” 𒌋𒌋𒉡 	man-nu 	who?  
+𓅓 𓂟 , 𓅓 𓂝 ምንት mənt “what”  ምን min  𒂗𒉆 #minû 	ennam "what"  
+
+𓈖 𓅓 𓂝 | (int.) who ?, what ? | 𒀀𒈾 ana…ma? nam.who? nämlich? mnwo?  vs	 nwer? nur@Basque  
+
 𐀗 moⁿ PIE √mon-u- manu- 𔑿 mu 𔖻 mi [[4]] [[finger]]s   󵆣  
 
 文 man4 mun3 "manner, hand" 攵 ㄆ 夊 夂  
 
 𓂭 	10⁴ order #5 𔑂 หมื่น muen 万 まん man 만 man "10000"  
 
-𓌃 𓂧 #mn̩d < [[mund]] [[mind]] [[manu]] 𓂧 
-
-󲇨 󲃪 󲃫 󲀛 󲀍 󲀎 󲎙 𐀖 mi 𓂝 main [[right]] የ yaman : hand  
-
 𔑆 𓐝 𓐛 manu  
 
 𓇋 𓏠 𓈖 𓊿 | right (hand) | 𐩺𐩣𐩬 ymn የማን yäman يَمِين yamīn 𒅎𒉌 im-ni  
 𓋴 𓏠 𓈖  ϣⲙⲟⲩⲛ | eight | 8 sni/sec-min 2*4* fingers : 𔑁 @ hands 𔔷 𔑑  
 𔖻 miⁿ @manu 𔑁 4 fingers vs 𔑂 5 fingers 𐌌𐌀𐌗 @ Etruscan  
+
+𐀔 ma  
+
+𐀖 mi 𔗷 𔗸 arm ⋍ 𓂟 manu  
+
+𒈠 maⁿ ≈ 𒐺𒁹 ≈ 𒋗 ŠU : 𓂠 ≈ 𓂟  
+
+𒅎𒉡 im-nu manu 𓂠 𓂟 "hand out"  
 
 𓏠 𓈖 𓏏 𓂾 | thigh |  मांडी māṇḍī "thigh"  μηρός mērós "thigh" <> 𓋳
 
@@ -29,10 +44,6 @@
 
 𒂠 SUMUNX 𒋗 ≈ 𒍧 sum₅ 𒋗 ŠU.manuₓ 𓂠 𓂟  
 
-𓅓 𓂟 , 𓅓 𓂝 መኑ  mannu “who” 𒌋𒌋𒉡 	man-nu 	who?  
-𓅓 𓂟 , 𓅓 𓂝 ምንት mənt “what”  ምን min  𒂗𒉆 #minû 	ennam "what"  
-
-𓈖 𓅓 𓂝 | (int.) who ?, what ? | 𒀀𒈾 ana…ma? nam.who? nämlich? mnwo?  vs	 nwer? nur@Basque  
 
 mannum wer?  
 mīnum was?  
@@ -72,14 +83,6 @@ mimmû- alles von
 𓂠 𓂟 𓀀 𒌣 umun Amun  "ruler" [[rex]] 𒅇𒈬𒌦 u₃-mu-un Ammon √regal  
 𓇋 𓏠 𓈖 𓊿 | right(hand) | 𐩺𐩣𐩬 ymn የማን yäman يَمِين yamīn يمين yimīn  Proto-Afroasiatic *yamin-*  
 𓇋 𓏠 𓈖 𓊿 | right(hand) | 𐎊𐎎𐎐 ymn 𒍠 imnum יַמִּינָא yammīnā ܝܡܝܢܐ yammīnā  יָמִין yāmîn  
-
-𐀔 ma  
-
-𐀖 mi 𔗷 𔗸 arm ⋍ 𓂟 manu  
-
-•[[manu]] 𒈠 ≈ 𒐺𒁹 ≈ 𒋗 ŠU : 𓂠 ≈ 𓂟  
-
-𒅎𒉡 im-nu manu 𓂠 𓂟 "hand out"  
 
 
 𒀉 𒇲  a2-la2 manu-cula "manacles"  
@@ -178,8 +181,10 @@ Arm ⇔ Amorites ⋍ Martu Mariners mortal [[𓀏]] [[man]]
 𓅓 𓂧 mittens @ manu  
 
 # gerMan
-𓋴 𓂋 𓀙 | nobleman, magistrate | GeR(man) Ger-arier √groß  
-𓏠 𓈖 𓆑 𓏏 𓀙 𓏪 | infantry | √man [[manu]]  
+𓋴 𓂋 𓀙 | nobleman, magistrate | GeR(man) Ger-arier √groß  [[guerre]]
+𓏠 𓈖 𓆑 𓏏 𓀙 𓏪 | infantry | √man [[manu]]  Armeen 
+𒌝𒈠𒉡 	um-ma-nu 
+𒌝𒈠𒉡 	army ERÍNMEŠ armies
 
 # [[main]] ≈ strong support
 𓂋 𓏠 𓈖 𓂢 | shoulder | rgmn [[rück]] [[main]] ≈ firm-back ⇔ 𓋴 𓏠 𓈖 𓏌 𓍖 𓏥 / 𓈖 | support :  

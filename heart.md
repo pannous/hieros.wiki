@@ -55,5 +55,5 @@ ii 75 I seized that city (Memphis) (and then) made my troops enter (and) reside 
 𒇷𒅁𒁀 heart, midst  
 
 # navel napis
-𒈜𒁍 	nar-bu
+𒈜 𒁍 	nar-bu
 𒈜𒁍 	greatness, heart, inner body, soft

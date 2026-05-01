@@ -19,6 +19,8 @@ man / mun = vir / wir ( 1PL plural form of "I") in Chadic German etc
 
 𒈫 𒐖 𒌋𒌋 "man" companion companion, partner  man 2ⁿᵈ 𒌋𒌋 #tappû 𒋰  
 
+𒌉 DUMUⁿ doman @ Zazaki @Turkey@IE !
+
 𒉇 NAM₂ 𒌋𒌋 MAN "lord"  
 
 𒉌𒉌	mu₅ni “man”	𒉌𒉌 i₃-li₂	ilí 𒉌𒉌 ≈ 𒇽 LÚ “man”	 ≈ mãli ≈	#amēlu “man”  

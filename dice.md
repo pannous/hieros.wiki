@@ -1,3 +1,5 @@
+𒂊 ég Eck ᵈīkum  𒅗 du₁₁ dug₄  [[dice]] "say" 𓆓 𓂧    𒂊 ᵈīkum “dyke, ditch”
+
 𒊕 SAĜ •SAKA < •DUKA 𒅗 DUG/KA δ!  
 
 # directions

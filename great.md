@@ -20,7 +20,6 @@ great < gravitu < 𒆏 𒌅 kab-tu [[capital]] ⇔ [[super]]™  ma.great => mac
 
 𒄈 GÍR ⇔ 𒄉 "greatly"  
 
-
 𒋛𒂡𒋾 si-hir-ti 𓋴𓂋𓃱 "extend"  
 
 𒍢𒅕𒊒 żi-ir-ru™ great "mighty"  
@@ -73,6 +72,9 @@ g-r-b g-b-r s-b-r s-r
 
 # giant gigant
 𓃅 Orion 𓈖 𓊹𓊹 𓂋 giant huntsman / shepherd [[󳉙]] 𓌀 ≈ 𓄊 𓋴 𓂋 ≈ جَبَّار jabbār גיבור "Almighty"  
+
+# gerabi
+𒆏𒇻𒑙𒂊  GAB.LU.BI.E Gabel, Giebel, Gipfel, Gebail "roof, (mountain) top" <> gravita great
 
 # turm vs tiny
 𒌉 TUR तरुण taruṇ / tinir tiny, young  

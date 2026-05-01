@@ -1,8 +1,9 @@
 [𓄟](𓄟) Mnaiss 𓋤 𓄠 [[Menes]]ᵘˢ  
+𓄟 Marias "[[Child]]" < Marcus [[king]] ♂/ ☿ 
 𓄟 Moses Messiah @ Masani "Gods" 𒀭𒈨𒌍 AN.MES MES.AN reverse reanalysis  
 𓄟 mašḫu "deity" (plural •masani) @ Kassite ≈ Guian ethnonym  
 𓄟 ≈ [[𒈹]] MUŠ female [[Moses]] Mother Maria  
-𓄟 Moses @ 𓇇 marshes @ [[Mizraim]]  
+𓄟 Moses @ 𓇇 marshes @ [[Mizraim]]  ☿ [[march]]
 
 𓊹 ≈ 𒈦 ≈ 𒈧 ≈ 𓄤 :  
 

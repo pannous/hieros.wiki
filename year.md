@@ -142,3 +142,11 @@ round 	𒅕𒉿	irpi; ir-pi
 𒊭𒀜𒁴 ša-at-tim šattim zeiten suntime  
 
 𓃅𓇼󳹖 [[Orion]] one whose rising and setting with the sun is used to reckon the year.  
+
+
+# moon <> sun
+ moon <> sun confusion in many words for dates
+ Explainable by absorbed plural
+🌕  Jahre "(12) moons"
+𒆳𒋾𒉚𒈠 san-ti sam-ma  ∑🌣 "every year"
+𒆳𒋾𒉚𒈠 •mont-ti sam-ma  ∑🌣 "every year"

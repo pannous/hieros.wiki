@@ -39,6 +39,8 @@ Not commonly counted as gunu forms:
 [[𒂡]] [[𒆟]] [[𒁈]]  
 [[𒊓]] [[𒂍]] [[𒆍]] [[𒁖]] [[𒂊]] 𒂍 𒂎 𒂏 𒂐 𒂑 𒂒 𒂓  
 [[𒋗]] šu ⇔ 𒁕 𒀉 𒆏 𒂆 𒆷 [[𒍠]]  
+[[𒂊]] eg₂ ᵈīkum “dyke” 𒂊 ≈ 𒌓 DAG₂ day 
+[[𒂊]] | E ⋍ A-gunu 𒆦𒀀 | in old grapheme  
 [[𒈛]]  
 [[𒉠]]  
 [[𒆬]] ≈ 𒌋𒍝 ≈ 𒌋 [[heart]] in early sumerian (without gunu) 
@@ -147,7 +149,6 @@ Sign | Root | Base | meaning
 𒋯	|	TA GUNU |[[𒋫]][[𒋖]]|  
 𒋆 | ⋍TA gunu | SHIM / šim : smell  
 𒋍	|	SHIM × IGI GUNU |Soma(⋍beer) 𒋆𒅊 ⇔ 𒋋  
-𒂊 | E ⋍ A-gunu 𒆦𒀀 | in old grapheme  
 
 𒋽	|	TE GUNU |[[𒋼]]  
 𒌘	|	UD × U PLUS U PLUS U GUNU  

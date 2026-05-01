@@ -1,12 +1,14 @@
-Letter 𒄀 GIᵒⁿ like  
+[[𓇑]] [[𓇓]] [[𓇔]] [[𓇗]] [[𓇖]] [[𓇘]] 𔒷 󴀉 󴀊 󴀋 󴀌 󴁛 󴁜 󴁝 󳽁 󳽂 󳽃 󳽄 󳽅 󳽆 󳽇 󳽉  
 
-[[𓎛]] 𓆰 𓈖 |cane, [[reed]]] | κάννα from  
+𓎛 𓆰 𓈖 | cane, reed | κάννα from  
 
-𒄀 GIᵒⁿ in [[cane]]  
+𒄀 GIᵒⁿ in [[cane]] [[reed]]
 
 [[𒄀]] [[𒈾]] gi.na QANÛ cane [[cannabis]] (wegen phyth fish נפש)  
 
 𒄀𒆸 [[cannabis]] 𓊪 𒇥 bu4 botany phyto 𒌑𒀀𒇥𒋙 “plant”  
+
+𓇗 ≈ 𒌑𒈬 šamu 𓏢 shawm Schalmei calamellus κάλαμος [[cane]], reed
 
 𐀒𐀜  ko-no  cane, σκοίνος schinus 𓇑 Seggen, rush (plant)  
 

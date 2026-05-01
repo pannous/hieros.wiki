@@ -1,7 +1,8 @@
 # cosmos
 
-𓇯
-𓇾
+𓇯 Air
+𓊃 «zement» timen  𒁴𒈨𒂗  tim-me-en™ tim-mi-in #timin •timber zimmer təməl θεμέλῐος "foundation"
+𓇾 Terre
 𓈋
 
 𒆧𒆳 kiš-mat kišmat cosmos  

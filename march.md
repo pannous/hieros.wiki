@@ -1,3 +1,5 @@
+𓄟 Moses @ 𓇇 marshes @ [[Mizraim]]  ☿ [[march]]
+
 [[𓈗]]  
 MURGU 𒈱𒋞 ⇔ मार्ग mārga (road) [march] δρόμος drómos ⇔ Meer?  
 

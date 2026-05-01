@@ -29,6 +29,9 @@ mas.kɑni კანი skin[ᵐᵉˢ](𒈨𒌍) 𓄟𓂓[[𓄛]]
 𓄚 𓈖 𓋳 | tent | σκηνή skiní σκηνή skēnḗ σκανά skaná "skins"  
 
 # hide ⇔ hut 𓉗 ⇔ guard
+𒌓 ᴴUD húd hodie heute "today" <> Häute, hide skin (rebus)
+𒀾𒄷𒌓 as₂hu-ut ab-häuten "flail" <> 𒄷 vulture
+
 
 # 𓊡 𓏲 ⇔ hides & skins & tents & [[tuch]]
 𓎛 𓏏 𓍔 𓄿 𓏤 | sail | ἱστίον histíon ⇔ hides  

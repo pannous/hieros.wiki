@@ -71,3 +71,5 @@ Wehr > Ehr
 𓆼 ≈ 𐩱 1000 @ [[Halaham]] አ א aleph  
 
 𒀭𒈦 #parzil •palazir  π.al.aciārum ατσάλι [[α]] al'phal
+
+𒀭𒀪 Vul 𒀪 ᵛALEPH Aleph alPha 𓃾 α  ☑
