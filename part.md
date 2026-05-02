@@ -189,3 +189,7 @@ see [[𒁍]]
 𓐍 𓊪 𓂧 󳺹 | hind part | #ḥepd decan “Under the hind part of the Sheep”  
 
 [[fruit]] < part of plant
+
+
+𒁇𒁕;𒁇𒆕	bar-da;bar-da₃	barda	crossbar	𒁇 balance ≈ bar in crossbar <<		#mušelû 
+𒄑 𒊑 	ĝeš dal	ĝešdal	crossbar, beam, dividing line	𒊑 tal Teil dalᶥⁿ the line		

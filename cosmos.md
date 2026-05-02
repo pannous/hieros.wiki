@@ -1,7 +1,7 @@
 # cosmos
 
 𓇯 Air
-𓊃 «zement» timen  𒁴𒈨𒂗  tim-me-en™ tim-mi-in #timin •timber zimmer təməl θεμέλῐος "foundation"
+𓊃 «zement» timen  𒁴 𒈨𒂗  tim-me-en™ tim-mi-in #timin •timber zimmer təməl θεμέλῐος "foundation"
 𓇾 Terre
 𓈋
 
@@ -22,6 +22,9 @@
 𒅆𒆳 halib  Halbwelt hell! "Netherworld" Akk. irkala  
 
 𒆜𒐋  zikura [[circle]] "earth" #erşetu  
+
+𓊃 «zement» timen  𒁴𒈨𒂗  tim-me-en™ tim-mi-in #timin •timber zimmer təməl θεμέλῐος "foundation"
+
 
 𒇉 engur “underground (waters)” 𒀀𒇉  ID₂ water nārum  
 𒇉 zikum ziku "sky" 𓈙 𓆄 𓅱 𓀭 | Shuᵇ | sky  

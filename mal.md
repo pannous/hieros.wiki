@@ -20,3 +20,4 @@
 
 𓏶 𓏥 𓅱 𓆱 𓐍 𓏏 𓂻 𓀀 𓏪  
 
+𒂷 mal ≈𒈠 ma ≈ 𒋛 	 𒈠𒀠 ma-al mal malen "fill, complete"

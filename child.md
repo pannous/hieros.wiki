@@ -67,8 +67,12 @@
 𒇽𒌉 lu₂tur child  
 𒇻𒇻𒁍𒈾 lil'born offspring #lulubuna ⇔ 𓈞 Brunn 𓈟 born  
 𒇻𒇻𒁍𒈾;𒇻𒇷𒄘𒈾;𒇻𒇻𒄖𒈾;𒉌𒅔𒉌𒁍𒈾 lu-lu-bu-na;lu-li-gu₂na;lu-lu-gu-na;li₂in-li₂bu-na offspring  
-𒇷𒇷𒀀  li-li-a  lilia little lilly "offspring"  ⇔ stork 𒇷𒇷𒁉𒋝𒄷  
+𒇷𒇷𒀀  li-li-a  lilia little lilly "offspring"  ⇔ stork 𒇷𒇷𒁉𒋝𒄷  𓇬 𒇳 𓁷 𓂋 𓆰
 𒇽𒍇;𒇽𒍇𒇻 Leute "humanity" [[man]]  
+𒇸𒇷𒁺   lil-li-du  سُلَالَة sulāla سلاله solâle <> síolradh зуррият zurriyat
+𒇸𒇷𒁺   lil-li-du   وَلَد walad  আওলাদ aōlad әулет äulet авлод avlod Ablass <>  fīlios *dʰeh₁* (suck)
+𒇸𒇷𒁺   nel-li-du  насл nasl نَسْل нәҫел nəśel  nəsil naščádnica ნაშიერი našieri <> nuckel
+𒇸𒇷𒁺   offspring  
 
 
 # लड़का laṛkā lorek@Zazaki@Turkey@IE

@@ -12,6 +12,9 @@
 SAH 	𒋚 		# ⚠️ TEMPORARY Hammurabi fix ⚠️
 SHA 	𒐼 		# ⚠️ TEMPORARY Hammurabi fix ⚠️
 SA 	𒐼 		# ⚠️ TEMPORARY Hammurabi fix ⚠️ vs 𒂍
+# SHU 	𒋙 		# ⚠️ TEMPORARY 
+SHU 	𒋗 	# todo fix ŠU!!
+qu2 	𒆪
 U1 	𒌋
 biṭ 	𒀉  # ≈𒉌𒁹𒑊 ??
 pit 	𒂍
@@ -200,7 +203,6 @@ I2 	𒐊
 IÁ	𒐊
 IA2 	𒐊
 šal 	𒊩
-qu 	𒆪
 Qí	𒆠
 qé 	𒄀  	? KE2
 šah 	𒋚
@@ -218,7 +220,7 @@ Rash 	𒊕
 Ras 	𒊕
 Raš 	𒊕
 SIG5  	𒋟 
-SHU2 	𒋟 
+SHU3 	𒋟 
 šú 	𒋙
 mut 	𒉸
 DUMU 	𒌉
@@ -3738,7 +3740,7 @@ SÍ	𒍣
 # RÁ	𒁺
 šîm 	𒋆 
 abnim 	𒅔𒌓
-mal 	𒋛 	≈𒈠 ma ≈ 𒂷
+mal 	𒂷 	# ? 𒋛 	≈𒈠 ma ≈ 𒂷
 bît 	𒂍
 ḳal	𒆗
 ḲA 	𒋡
@@ -4132,3 +4134,8 @@ ussu2 	𒀳   	#𒀸𒐺𒁹 ≈ 𒐀𒐺𒁹
 uššu 	𒀳   	#𒀸𒐺𒁹 ≈ 𒐀𒐺𒁹
 gul2 	𒆰
 𒆳𒆳 	nat # nature in senator
+qu2 	𒄣 	# ≈ 𒑙𒑙 ≈ 𒁁·𒀸𒑙  
+lab 	𒆗
+sat 	𒆳
+sir4 	𒋤
+kipar 	𒅗

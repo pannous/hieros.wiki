@@ -1,4 +1,4 @@
-# heat 𓐍 [[𓍔]] [[𓊮]]  
+# heat 𓐍 [[𓍔]] [[𓊮]]
 
 𓐍 𓏏 [[𓊮]] | fire | ቃጥሎ ḳaṭlo > kHeat > heat  
 
@@ -16,7 +16,7 @@
 𓂋 𓎡 𓎛 𓏏 𓊮 | heat | räuchert Herd ⇔ heat hurt אֲרוּחָה arukhá :  
 𓎡 𓎛 𓄿 𓏐  | a meal | √cook carne  
 
-# 𓍔 heizen  
+# 𓍔 heizen
 
 𓃀 𓍔 𓏏 𓅱 𓆙 | avoid | پرهیزیدن parhizidan! 피하다 pihada ⇔ hide  
 
@@ -51,4 +51,6 @@
 𒋗𒄷𒍪 	šu-ḫu-zu  
 𒋗𒄷𒍪 	to burn ???  
 
-# heat ⇔ heart hearth hut  
+# heat ⇔ heart hearth hut
+
+𒂊𒊑𒋛 ʰe-ri-si ʰerisi ᵏHarz > Heiz-Holz "wood"

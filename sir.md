@@ -4,7 +4,7 @@
 
 𒀭𒌋𒌋 𒀭𒉽 Azur Mazda see Mars ≈ 𜑰𜎐𜎅 Šimut 𒀭♂ •Sir Martʰ  
 
-[[𓇓]] shar  
+[[𓇓]] shar < zar < Zeuger < 𓊃 𓇋 𓀀 #zikarīm "begetter"
 
 
 𓊃 𓇋 𓀀 Sir [[man]]  ⇔ senior зæронд zærond [[old]] [[gero]]nt  

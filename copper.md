@@ -19,6 +19,7 @@ see [[metal]]s
 𒆉𒁇  zabar₃ •copper bronze  
 𒌓𒊕𒁇 zabar "(to be) bright, pure; arrowhead; weapon; metal mirror; (to be) shiny; measuring vessel made of bronze; a metal bowl; bronze" #ebbu ;  hutpu ;  kakku ;  mušālu ;  namru ;  qû ;  sappu ;  siparru  
 
+𒅗 KAᵖ 𒈨𒋤 𒅗 #kipar messing/copper cover !
 
 𐀲𐀨𐀯𐀊	ta-ra-si-ja	ταλανσία talents "copper"  
 

@@ -1,4 +1,6 @@
-# 🐜 ant  
+[[𓌙]] [[𒇺]] 
+
+# 🐜 ant
 
 
 Despite of the many words for ant some clear pattern emerges namely the  
@@ -32,11 +34,11 @@ As in Herodotus ants played important roles in legends, notably in the protectio
 Typical PIE [[peculiar]] qᵛ => f  
 qırmısqa ≈ formaica  
 
-# √part  
+# √part
 পৰুৱা porua > furnigã, furnicã পিঁপড়া pĩpṛa ⇔ pipe?  
 ပုရွက် pu.rwak ပုရွက်ဆိတ် purwakhcit ⇔ cut  
 
-# √mace  
+# √mace
 Ameise  
 ᱢᱩᱡ muc’  
 مورچه murče  
@@ -55,5 +57,5 @@ myra
 մրջյուն mrǰyun  
 …  
 
-# outlier:  
+# outlier:
 𒁞 ≈ 𒆨 ≈ 𒉏 NIM نملة namla "ant  

@@ -76,3 +76,5 @@
 𒈾𒉺𒀾 na-pa-áš napāš = breathe 𓂊𓄤  𒀭𒊺𒉀   d'nisaba  
 
 𓃀 𓈖 𓂋 𓇋 𓇋 𓏏 𓏮 𓇜 𓀜 𓀀 𓏥 | confectioners | panchrestārius +++  
+
+paint ∊ pan <> 𒂷 mal ≈𒈠 ma ≈ 𒋛 	 𒈠𒀠 ma-al mal malen! "fill, complete" <> pen, Füller

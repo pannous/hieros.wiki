@@ -1,10 +1,11 @@
 see [[susa]] Todo: restore from git!?!?  
 
+[[Elamite]]  
+𒇽𒂊𒆷𒈬𒌑 LÚ.e-la-mu-ú  
+
 𒂊𒇴 E.lam 𒂊𒆷𒉏 e.la.NIM 𒂍𒉆 é-nam 𒀀𒆷𒈠 a-la-ma Elam  
 
 
-[[Elamite]]  
-𒇽𒂊𒆷𒈬𒌑 LÚ.e-la-mu-ú  
 
 𒉏 NIM/NEM/NUM nàm, ni₇, nim, nù, num  
 𒉏 NIM "The East" ( in astronomy) илин ilin  

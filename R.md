@@ -76,4 +76,4 @@ BARA2       |  [[𒁈]]    | •barack [[bu]]regent •body •bag [[baut]]
 
 𒌑 ʷúʳ ᵛúʳ ≈ R 𒊑  
 
-𒅁 ≈ 𒁹𒀸𒁹𒁹  IB über / rüber
+𒅁 ≈ 𒁹𒀸𒁹𒁹  ʳIBʳ über / rüber

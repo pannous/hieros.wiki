@@ -49,3 +49,5 @@ skrývat
 
 𓋴 𓇉 𓄿 𓋳 | © strip (someone), reveal (secret) | strip? s…  
 𓋴 𓇉 𓋳 𓂡 | © strip (someone), reveal (secret) | syrer soer show sher-tuch?  
+
+𒍥𒅗 zi-kir secret [[name]]

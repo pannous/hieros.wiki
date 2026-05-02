@@ -18,6 +18,8 @@
 
 𐀭	SA Samen 𐀭 Sesame …  
 
+𒆰 zêrᵗ zirᵗ seed, descendant <> zar "Zeuger"
+
 𒊺𒆰	še-numun semen seed  
 𒋗𒆰 šu-numun semen seed  •NUMUN 𓈖𓈗𓈖 [[min]]  
 
@@ -166,3 +168,5 @@ olive seeds:
 𒅁 #uraš 󴃙 earth 𓊚 #erşetu  
 
 𓊃 𓌳 𓈖 | establish, make firm | smn | Lat. sēmen "seed" > seminate; PIE *seh₁-* "to sow"; Ar. سَمَّنَ sammana "tofatten/firm up" 
+
+𒆰 ≈ 𓌢 zêr "descendant" zuriya ժառանգ žaṙang սերունդ serund  سَلِيل salīl  子孫 <> Sperm Spreu Spross 

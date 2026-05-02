@@ -62,4 +62,10 @@ recorded on this inscribed object
 𒍨 ZIQ 𒍠 ZAG <> 𓄡 𓄡 𓂝 𓀁 | scar | <>
 𒍨 ZIQ 𒍠 ZAG 𒍮 «Zeugnis» sign, mark, token, colour, paint •šrib @ zebra 𒍦 𒌍   𒍨 ZIK sᵖiq "speak, zeig"
 
-𒀾𒄙𒑑 (e)scri(va) [[scribe]] "write"  𒄙 •CR 
+𒀾 𒄙 𒑑 AS. (e)scri(va) [[scribe]] "write"  𒄙 •CR 
+
+
+𒈬𒊬𒌑 MU.SARᶥᵛú im-scrúv inscribe
+𒈬𒊬𒂊 MU.SARᶥᵛe im-scrúve inscription
+
+𒅆𒋛𒀀 šiᵍdir scribed signature?

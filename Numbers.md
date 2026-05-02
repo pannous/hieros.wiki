@@ -902,3 +902,5 @@ hyi er ᶴḥan miⁿ qvin 𐩥 šeṯ ar™ 𓊪𓋴𓆓 ten 𐩩 أَحَد ʔ
 𓋴 𓅓 𓇋 | report, announce | #smj | Ar. سَمَّى sammā "to name, announce"; שָׁמַע šāmaʿ "to hear (report)" 
 
 𓏏 𓈖 𓏌 𓅱 𓏛 𓏥 | number | tnw Lat. census; Lat. turnus "turn"; PIE *ten-* "to stretch" (counting as extending)
+
+𒄿𒉆𒁍𒌑 i-nam-bu-u2 inambū number/name? "proclaim"

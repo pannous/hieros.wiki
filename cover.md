@@ -88,3 +88,5 @@ Schatz < Schutz < Schultz < Schildh 𐍃𐌺𐌹𐌻𐌳𐌿𐍃 s'gilde  s'keyt
 𓋴 𓂧 𓎼 𓏜 | hidden place |  (ver)Steck!  
 𓋴 𓂧 𓐍 𓀓 | conceal (from) | (ver)steck ⇔ 𓐍 𓀓 𒆳𒀀𒋛 κρύπτα (krypta) 𒄯𒅅 (kulu)  
 𓋴 𓂧 𓐍 𓀃 | conceal (from) | (ab/ver/zu)√decke  
+
+𒅗 KAᵖ 𒈨𒋤 𒅗 #kipar messing/copper cover !

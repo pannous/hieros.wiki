@@ -14,7 +14,7 @@ n- 𐠙 na	𐠚 ne	𐠛 ni 	𐠜 no 	𐠝 nu
 𓇑 das/dieser/der > here > el  [[article]] El Kab   𓇑 [[𓊖]]𓃀  
 𓇑 𓇓 ꅪ hni (yi syllable)  
 
-𒉈𒂊 •nage 那个 "that" <> nakiri "others" enemies"
+𒉈𒂊 •nage 那个 "that" <> nakiri "others" enemies" 𒉈𒊒	NEᵏRU [[enemy]]
 
 𓈖 𓏏 𓏏 | that | ante-it anthat [[na]][[that]]  
 𓈖 𓆑 𓄿 | (demon.) that, those | nam nämlich √nehmen  那 nà  นั่น  nán = 𓆑 q.e.d. +++ next:nager  

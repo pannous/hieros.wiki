@@ -92,3 +92,5 @@ Definative reanalysis between bud, पत्ता pattā पत्ती pattī
 
 𓐛 𓊃 𓂻 | speed, run | 1. maschier  [[march]]  
 𓎼 𓋴 𓐛 𓏏 𓂻 | speed, run, course | course [[Ge]]-... ?
+
+𒄑𒂞 GIŠ.ERIN GeRinde ≈ عَارِضَة f ʕāriḍa "plank"

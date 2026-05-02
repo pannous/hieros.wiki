@@ -23,3 +23,4 @@ ii 23 … 𒊭 𒀭𒊹 𒌋 𒀭15 𒌑𒂷𒇻𒌋 𒋡𒀀𒌅𒌋𒀀
 ii 23 … ša AN.ŠÁR u d15 ú-mal-lu-u qa-a-tu-u-a  
 ii 23 … that Aššur and Ištar had placed in my hands  
 
+𒂷 mal ≈𒈠 ma ≈ 𒋛 	 𒈠𒀠 ma-al mal malen! "fill, complete"

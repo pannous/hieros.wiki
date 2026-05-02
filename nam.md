@@ -8,7 +8,7 @@
 
 [[𓇑]]  ≈ 那个
 
-𒉈𒂊 ne-e /nēn/ ≈ 𒉈𒂗 ne-en /nēn/ "this"  𒉈𒂊 •nage 那个 "this" 𓇑
+𒉈𒂊 ne-e /nēn/ ≈ 𒉈𒂗 ne-en /nēn/ "this"  𒉈𒂊 •nage 那个 "this" 𓇑  𒀭𒉌 an-ni jene (die) 𒀭𒈾𒋾
 
 [[𒉏]] NIM	NEM @ Elam  
 

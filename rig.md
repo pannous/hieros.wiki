@@ -18,3 +18,5 @@ rechnen mit knoten
 𒄿𒌑𒃷 ᶜi-ú-kan y-ú-kan yoke 𑜒𑜢𑜀𑜫 ʼik هِجّ hijj окь 𐬫𐬎𐬎𐬀 yuua լուծ luc < рукь rukkˡʼ rig vs 𒍠 ZAG  
 
 ⲣⲓⲕⲓ , ⲣⲉⲕ	 , rak   (q)	 	i. bend, turn
+
+𒌑𒆳𒊑𒍝 vasat.riza <> fast[[rig]] rögzít "fixate, fasten"

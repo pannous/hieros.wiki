@@ -189,3 +189,7 @@ Mongolian: мод mod > wood 木的
 𓈙𓍯𓃀𓆭 šwꜣb •shrub "Persea tree"  
 
 𓋴𓆭 šišār 'a tree' @ Brahui  "'A' … never enough!!"  
+
+𒇷𒅀𒀀𒊑𒐼 li-yaⁿ ᶠa-ri-sa "forest trees"
+
+𒂊𒊑𒋛 ʰe-ri-si ʰerisi ᵏHarz > Heiz-Holz "wood"

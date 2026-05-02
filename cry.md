@@ -66,3 +66,9 @@ tear dakru lacrima ↔ ⲣⲓⲙⲓ ⲉⲣⲙⲱⲟⲩⲓ 𓁿	⇔ mir
 𒁀𒆪  to weep  
 
 𓂧 𓇓 𓅱 𓀁 | call (to) | √dicer cry > say  
+
+
+𒄿𒉆𒁍𒌑 𒍥𒅗 i-nam-bu-u2 zi-kir   
+𒄿𒉆𒁍𒌑 𒍥𒅗 inambū zikir
+𒄿𒉆𒁍𒌑 𒍥𒅗 cry-out (secret) name/number?
+𒄿𒉆𒁍𒌑 𒍥𒅗 proclaim name

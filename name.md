@@ -46,6 +46,8 @@ Un Got hot gerufn dem aysshprajtˢ himl.
 𒉆 NAM name™ "determined order; will, testament; fate, destiny" nomen es'omen  
 𒉆 نمره numero = sumero شماره ¦ 𒊑𒐑 reimen 𓂋 𓈖  
 
+𒉈𒂊 ne-e /nēn/ ≈ 𒉈𒂗 ne-en /nēn/ "this"  𒉈𒂊 •nage 那个 "this" 𓇑  𒀭𒉌 an-ni jene (die) 𒀭𒈾𒋾
+
 𒃻𒉆𒈠 šá-nam-ma someone se[[name]]  
 𒃻𒉆	šánam #šumšu something #mimma  
 𒃻𒈾𒈨 šáname something niĝname (sic) 𒉘𒀀𒋫𒈨𒀀	 aĝ₂a-ta-me-a anything  
@@ -148,3 +150,5 @@ Sebastiānus, name of an early Christian saint, from ancient city of Sebaste in 
 𓈙 𓊪 𓋴 𓋴 𓀻 𓏥 | riches, wealth, precious things, dainties (to eat) | 
 𓋴 𓍿 𓊪 𓏏 𓍉 𓄗 𓄯 𓏥 | (collective n.) choice things (of food) | <> √ super <> special specialities
 𓋴 𓃀 𓈎 𓂾 | (adj.) splendid, precious | special ~ splendid ++
+
+𒍥𒅗 zi-kir secret name

@@ -184,7 +184,9 @@ Arm ⇔ Amorites ⋍ Martu Mariners mortal [[𓀏]] [[man]]
 𓋴 𓂋 𓀙 | nobleman, magistrate | GeR(man) Ger-arier √groß  [[guerre]]
 𓏠 𓈖 𓆑 𓏏 𓀙 𓏪 | infantry | √man [[manu]]  Armeen 
 𒌝𒈠𒉡 	um-ma-nu 
-𒌝𒈠𒉡 	army ERÍNMEŠ armies
+𒌝𒈠𒉡 	army 
+
+𒉭 𒎌 ERÍN MEŠ armies
 
 # [[main]] ≈ strong support
 𓂋 𓏠 𓈖 𓂢 | shoulder | rgmn [[rück]] [[main]] ≈ firm-back ⇔ 𓋴 𓏠 𓈖 𓏌 𓍖 𓏥 / 𓈖 | support :  

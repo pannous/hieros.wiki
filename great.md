@@ -23,6 +23,9 @@ great < gravitu < 𒆏 𒌅 kab-tu [[capital]] ⇔ [[super]]™  ma.great => mac
 𒋛𒂡𒋾 si-hir-ti 𓋴𓂋𓃱 "extend"  
 
 𒍢𒅕𒊒 żi-ir-ru™ great "mighty"  
+𒍢𒊏𒀀𒋾 żi-ra-a-ti great 𓋴𓂋𓃱  
+𒍢𒊏𒀀𒋾 ṣi-ra-a-ti great 𓋴𓂋𓃱  
+
 
 𓌸 𓂋 𓂋 𓇋 𓇋 𓏏 𓆊 κροκόδειλος makrokrodeir मकर makara™  𓂧𓂋𓄛 > θήρ tier ga.great
 
@@ -98,3 +101,10 @@ abigal  [FUNCTIONARY]  𒀀𒁉𒃲;𒀀𒉈𒀀𒃲;𒀀𒁉𒅅;𒀉𒁉𒅅  
 𓅓 𓊵 𓏏 𓊪 𓄤 𓆑 𓂋 𓅨 𓂋 𓏏 | in very good peace (a greeting) | im ה'top ᶴøn'fair gvreat > greet [[top]]
 
 𓐍 𓂝 𓈍 | rise (of sun) | PIE *gʰer-* "to shine" χρώμα khrṓma "color" (shining) great
+
+
+# grand ≈ great
+𒃆 𒄑𒂞 𒍢𒊏𒀀𒋾  gusurᶥⁿ GIŠ.ERIN ṣirāti  "great beams & planks"
+𒄑𒂞 GIŠ.ERIN գերան geran galang gerenda "beam"
+𒍢𒊏𒀀𒋾 ṣi-ra-a-ti great 𓋴𓂋𓃱  
+

@@ -15,7 +15,9 @@
 𒂊𒇷 eli elevated  
 𒂊𒇷 eli "beside, above"  
 
+
 𒂊𒇷 eᵛli over
+𒌋𒅗 m'eri mehr more
 
 [[𓍋]] ≈ [[𓍌]] al / el in [[elephant]] 𓍋 𓃀 𓐍 la.baç  
 

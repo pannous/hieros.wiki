@@ -171,7 +171,6 @@ arkammana- (tribute) [Hittite arkamma-, argama(n) Ugaritic 'argmn] <<< argent
 
 𒆬𒌓 •KÙBAR ⇔ KUCAR :  
 
-
 𐀏-𐀒	ka-ko  καυχός kaukhós (@caucasus?) < 𐀏𐀏𐀩𐀀 ka-ka-re-a ≈  
 𐀏-𐀒	kaˡko  χαλκός khalkós chalco- in [[chalcolithic]] cauldron! > حَلْقُوس ḥalqūs  
 𐀏-𐀒	kaʳko  •karko حَرْقُوس ḥarqūs harkous harqous @ French ⇔ carcass "urn" 𐃫 𓏋 𓏌  
@@ -205,6 +204,7 @@ arkammana- (tribute) [Hittite arkamma-, argama(n) Ugaritic 'argmn] <<< argent
 𒄒𒉺𒌅 	kip-pa-tu  
 𒄒𒉺𒌅 	circle, hoop, ring  
 
+𒈨𒋤 𒅗 mesirᵑ kipar messing/copper cover !
 
 𐀏-𐀼	ka-za 'of bronze'?  
 
@@ -434,3 +434,4 @@ agugPI  [OBJECT]  𒀀𒈖 𒉿  a-gug2-PI / AB.GAR5.PE / A.LU3.WE  "a metal ite
 
 
 Hephaestus — the smith-god <> [[smite]]
+

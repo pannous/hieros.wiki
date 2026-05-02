@@ -162,3 +162,5 @@ https://en.wikipedia.org/wiki/Prehistoric_pile_dwellings_around_the_Alps
 ⇔  
 𒌓𒁲𒂊𒈜𒉿 	ud-di e-lip-pi wood al ship'  
 𒌓𒁲𒂊𒈜𒉿 	plank of a boat  
+
+𒂊𒊑𒋛 ʰe-ri-si ʰerisi ᵏHarz > Heiz-Holz "wood"

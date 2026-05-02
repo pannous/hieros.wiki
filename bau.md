@@ -91,3 +91,9 @@ bâtisseux builder
 𒅁𒉌𒌑 create  
 
 壁 bì 辟 bau wall 𡰪辛 辛 bitter (xīn) <> 𠂤 阝 *peɡ* Proto-Tocharian *pəkənte* “hindering, obstacle”
+
+
+𒅁𒁀𒌅 ib-ba-tu ab-baut / up-beat
+𒅁𒁀𒌅 destroy
+
+𒀀𒋼𒂊𒋙 bu/a-te-e-shu₂ battlements "walls"
