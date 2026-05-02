@@ -3,6 +3,9 @@
 [[tell]] talk (exaggerate)  
 طويل tawil tower  
 
+𒊑 RI rise high 
+𒊑 dal גָּדַל gadál grow tall 𓅂
+
 tall طَلَعَ ṭalaʕa يَطْلُعُ yaṭluʕu "to go up, ascend, rise" ⇔ AnaTolia  
 
 გოდოლი godoli կոթող kotʿoł > 𐎎𐎂𐎄𐎍 mgdl מִגְדָּל migdal ma.godol megatall maketall ⇔ 𓋴𓇬𓈖𓏌𓊅𓉐 tower  

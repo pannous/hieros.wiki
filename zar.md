@@ -1,5 +1,8 @@
 [[zar]] => [[shar]] ⇔ [[sir]]  
 
+[[𓇓]] shar < zar < zār za-ar 𒍝𒅈  Zeuger 𓊃 𓇋 𓀀 #zikarīm 𒋝𒊒 zík-ru "begetter" <> 𒍨 
+
+
 [[𓂦]] Tosorthros  
 
 𓃡󴊇 ≈ 𓃫󴊇 caliph in throne name of Peribsen  

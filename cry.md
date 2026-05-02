@@ -8,6 +8,11 @@
 
 𒅗𒊏𒄴;𒅗𒊏	gu₃e₃ra	cry	"to shout"  
 
+𒊑𒐼𒀀𒋾 ᶜri-sa-aᵘti cry/shoutᶥⁿ
+
+𒍠𒋥 zak-rat schreit geschreit "called"
+
+
 cry kū 哭 < 吅犬 口 koǔ 犬 quǎn > 唤 huan4  howl / call  口奂 koǔ huàn  
 
 

@@ -1,4 +1,4 @@
-𓄿 L in 𓇋𓄿 ≈ 𒌌,𒅆𒂠 ul, œil "old" / hiero  
+𓄿 L in 𓇋𓄿 ≈ 𒌌,𒅆𒂠 ul, œil "old" / hiero > *h₂eltó* “grown, tall, big” 
 
 𒌌 UL:DU old  
 𒌌𒉌 ul-li₂ 𒌌𒇷 ul-li #ulli ole' ol' [[old]] 𒌓 day: distant time  
@@ -29,16 +29,20 @@ Hoch an Jahren : كَبِير اَلسِّنّ kabīr as-sinn
 قَدِيم qadīm "old"  
 
 
-# [[pre]] [[fore]] [[bad]] time
+# [[pre]] [[fore]]
+π.ultu π.h₂eltó paleo
+𒁄𒅀 pal-ya palya "(old) time" 𓆶 ≈ paleo
 𓅬𓅭𓅱 pollo fowl pullus "Jungen" young-ones ⇔ 𓄿 𓊪 𓂧 𓅬  
-[[𒁍]] púʳ पुराण purāṇa ⇔ 𐀞𐀨𐀍 pa-ra-jo  paleo  in 𒅆𒁍  ši-bu senior 70 •sophist  
+[[𒁍]] púʳ पुराण purāṇa ⇔ 𐀞𐀨𐀍 pa-ra-jo parajo paleo  in 𒅆𒁍  ši-bu senior 70 •sophist  
 [[𒁍]] púˡ 𒌌 ᵠUL paleo [[old]] ⇔ 𒌌 ᶠul fehl fail fault 𓂜  
 [[𒁓]] bur ⇔ paleo in 𒁓𒋗𒈠;𒁓𒋧𒈠;𒁓𒋗𒌝  bur-šu-ma;bur-šum₂ma;bur-šu-um "old" …  
 [[𒁁]] bad badr /bař/ pareo paleo "old"  
 [[𒁀]] baʳ baˡ in 𒁀𒁀𒀀 paleo "old man" babaya  
 𒁀 baʳ [[part]] [[break]] (𓎛𓋴)𓃀[[𓏴]]𓌪𓂡 kes-part @Ural  
 
-𒅆𒂠 LIBIR "old"  
+𒅆𒁺  PALIL ⲃⲁⲗ  <> paleo see 𒅆 below
+𒅆𒂠 LIBIR "labil, old"  <> SI.IGI.ḪUN/ES sick o'ladder <> gesegnet
+𒄿𒆗𒑙𒊒 i-lab-bi-ru labil, al pareo old         𒆗 ≈  𒋰𒁹𒀀 KAL/DAN
 
 
 𓇩 𓏏 𓉥 | palace |  
@@ -55,18 +59,20 @@ Hoch an Jahren : كَبِير اَلسِّنّ kabīr as-sinn
 𒁓𒋗𒈬     pur-šu-mu  
 𒁓𒋗𒈬     old (man, woman)  
 
+[[bad]] time
 𒋾 til₃ "old" ≈ paleo 𒁁 "bad"  
 
-𒆷𒁀𒊒 | old |     la-ba-ru | l'बूढ़ा būṛhā বুঢ়া burha বুঢ়ী burhi պառավ paṙav пересь peresʹ пир پیر pir pîr پیر phuro !  
-𒆷𒁀𒊒 | old |     la-ba-ru | l'𐍆𐌰𐌹𐍂𐌽𐌴𐌹𐍃 fairneis fairness 古い ふるい furui वृद्ध vṛddha  
-𒆷𒁀𒊒 | old |     la-ba-ru | l'parajo 𐀞𐀨𐀍 pa-ra-jo παλαιός palaiós pałeo പഴയ paḻaya vieri ძველი ʒveli vieux vieille  
-𒆷𒁀𒊒 | old |     la-ba-ru | l'פֿאַרלעגן farlegn 𓃀𓂾 יעריק ᶠyerik jährig bejährt gejährt  
-𒆷𒁀𒊒 | old |     la-ba-ru | l'beri ⇔ ბებერი beberi ( fluent al-, be-, ge- prefix exchange)  
-𒆷𒁀𒊒 | old |     la-ba-ru | l'bīr ⇔ كَبير kabīr ⇔ [[great]] [[high]] gebrechlich  
-𒆷𒁀𒉡 | old |     la-baʳnu | l'पुराना purānā  purātana ಪುರಾತನ bătrân ਬੁੱਢਾ buḍḍhā excessive  
-𒆷𒁀𒉡 | old |     la-ba-nu ⇔ lebanon “white” al'bana  
-𒆷𒁀𒉡 | old |     la-ba-nu l'vanha@Uralic  
-𒆷𒁀𒉡 | old |     laᵐba-nu lama “old” limping 𓃀𓂾  
+𒆷𒁀𒊒 | old |  la-ba-ru | labaruᵐ <> labor
+𒆷𒁀𒊒 | old |  la-ba-ru | l'बूढ़ा būṛhā বুঢ়া burha বুঢ়ী burhi պառավ paṙav пересь peresʹ пир پیر pir pîr پیر phuro !  
+𒆷𒁀𒊒 | old |  la-ba-ru | l'𐍆𐌰𐌹𐍂𐌽𐌴𐌹𐍃 fairneis fairness 古い ふるい furui वृद्ध vṛddha  
+𒆷𒁀𒊒 | old |  la-ba-ru | l'parajo 𐀞𐀨𐀍 pa-ra-jo παλαιός palaiós pałeo പഴയ paḻaya vieri ძველი ʒveli vieux vieille  
+𒆷𒁀𒊒 | old |  la-ba-ru | l'פֿאַרלעגן farlegn 𓃀𓂾 יעריק ᶠyerik jährig bejährt gejährt  
+𒆷𒁀𒊒 | old |  la-ba-ru | l'beri ⇔ ბებერი beberi ( fluent al-, be-, ge- prefix exchange)  
+𒆷𒁀𒊒 | old |  la-ba-ru | l'bīr ⇔ كَبير kabīr ⇔ [[great]] [[high]] gebrechlich  
+𒆷𒁀𒉡 | old |  la-baʳnu | la bar'nu पुराना purānā  purātana ಪುರಾತನ bătrân ਬੁੱਢਾ buḍḍhā excessive  
+𒆷𒁀𒉡 | old |  la-ba-nu ⇔ lebanon “white” al'bana  
+𒆷𒁀𒉡 | old |  la-ba-nu l'vanha@Uralic  
+𒆷𒁀𒉡 | old |  laᵐba-nu lama “old” limping 𓃀𓂾  
 𒆷𒁀𒊒     to be(come) old  
 
 
@@ -77,16 +83,22 @@ Hoch an Jahren : كَبِير اَلسِّنّ kabīr as-sinn
 
 𐍆𐍂𐌰𐌼𐌰𐌻𐌳𐍂𐍉𐌶𐌰 formaldrōza (𐍆𐌰𐌹𐍂𐌽𐌴𐌹𐍃 formals vermaldrusst ⇔ gamall! verdrossen ) > aldrōz 𐌰𐌻𐌸𐌴𐌹𐍃 alt ?  
 
-𒅆𒁍  ši-bu  ⇔ 𒁍 paleo  
+# senior sicknior
+𒅆 IGI aged 𒅆 aulge oldge?
+
+𒅆𒁍  ši-buˡ  ⇔ 𒁍 paleo 𒅆𒁺  PALIL ⲃⲁⲗ  
 𒅆𒁍  elder, old (person)  
 
-𒅆𒄵𒊒    ši-bir-ru •shepherd’s 𓀘  
+𒅆𒄵𒊒    ši-bir-ru •shepherd’s 𓀘  𐀞𐀨𐀍 pareo
 𒅆𒄵𒊒     shepherd’s staff  
 
-𒅆𒁍𒌅     ši-bu-tu ⇔ Siechtum  
+𒅆𒁍𒌅     ši-buˡtu ⇔ Siechtum  šib?-old
 𒅆𒁍𒌅     old age  
 
-𒆷𒁀𒊒     la-ba-ru al'paleo ⇔ bary:heavy  
+𒅆𒂠 LIBIR "labil, old"  <> SI.IGI.ḪUN/ES [[sick]] siech SI.ES 𒂍𒂠 prison o'ladder <> gesegnet
+𒅆𒂠 LIBIR "labil, old" <> 𒅆𒁺  PALIL ⲃⲁⲗ 
+
+𒆷𒁀𒊒     la-ba-ru 𐀞𐀨𐀍 la'pareo al'paleo ⇔ bary:heavy  
 𒆷𒁀𒊒     to be(come) old  
 
 𒆷𒁀𒆪     la-ba-ku labberig  

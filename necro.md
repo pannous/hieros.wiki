@@ -1,10 +1,13 @@
-# necro ⇔ [[negro]] [[night]] ?
+# necro nekro ⇔ [[negro]] [[night]] ?
 
 [[𓊻]] necropolis  
 
 𓊻   ≈  𓌨 𓊹 𓈎   Nether 𓊹 𓈖 𓏏 𓂋  
 𒆳𒉡𒄀 	kur-nu-gi  
 𒆳𒉡𒄀 	the Underworld  
+
+𒅔𒈾𒄷 in-na-ḫu ἀναρχία anarchy نَخْر naḵr "decay"
+𒀭𒄷𒊻 an-hu-us 𓂜house : decay
 
 𓈖 𓐍 𓃀 𓇑 𓏏 𓅐 | Nekhbet | •necro-ba'at  
 

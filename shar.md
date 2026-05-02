@@ -74,6 +74,8 @@
 
 # ˢouro [[Horus]] Saurus
 ⲟⲩⲣⲟ , ϥ. ⲟⲩⲣⲱ , pl. ⲟⲩⲣⲱⲟⲩ 	 	m king, f. queen (ⲟ=𐤏) ⇔ Zar [[syrer]]  
+𓈟𓏏𓁐 ḫīrat heirat- "wife" < šarat 𒊬𒋥 šar-rat "queen" see [[shar]] 𒊬𒊏𒌅 	šar-ra-tu šarratu 𒊬𒊏𒌈  <> 𒎏 𒂍𒊩
+
 
 # 𓅭𓇳
 𒇽𒋗𒌓𒊕 | ˢEunuch | ⲥⲓⲟⲩⲣ siour סָרִיס sarís 𒌓 / ☼ / 𓅭𓇳 sir zar !? (  𒋗𒌓 cheiro/sū́ra/सूर )  
