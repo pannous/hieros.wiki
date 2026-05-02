@@ -200,3 +200,6 @@ Hittite: 𒈪𒅀𒄷𒉿𒀭𒍝 (miyaḫuwanz) <<< motuʻa
 𒀭𒈦 #parzil •päraᵗzil paleo ferro-steel 
 𒀭𒈦 #palzil •palazir  π.al.aciārum :
 𒀭𒈦 #palzil •palᵗzil  ᵖaltzairu "steel" @ Basque !!! 
+
+# hold
+𒀠𒇻 al-lu alu  עֹל 'ol "heavy burden"

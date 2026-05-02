@@ -97,3 +97,6 @@ bâtisseux builder
 𒅁𒁀𒌅 destroy
 
 𒀀𒋼𒂊𒋙 bu/a-te-e-shu₂ battlements "walls"
+
+𒆷𒁉𒅔 la-bi-in Building  <> AnBau <> stone
+

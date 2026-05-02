@@ -121,3 +121,5 @@ Linear B  i-te-we (histewes)PIE *steh₂-Weaver named after the standing loom; *
 𒅁𒊒𒊻  ip-ru-us  "cease" <> √hypo 𓉐 𓂋 por-raus   evade
 𒅁𒊒𒊻  ip-ru-us parar pārirā perdre "cease" 
 𒅁𒊒𒊻𒑑 ip-ru-usᵗva/ma преставам prestavam "cease" ≠ übersteh
+
+𒁴𒈨 ˢTIM-Mᵇ स्तंभ stambh "column" <> Stamm stûn  سَتُون satūn ستون sütun ستنه stǝ́na Ständer  столб stolb

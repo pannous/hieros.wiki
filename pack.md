@@ -1,4 +1,6 @@
-# pack  
+# pack
+
+𓊪 𓎼 𓄿 𓂘 𓂡 pack "embrace" <> pick pack 𓎛 𓊪 𓏏 𓂘 pit put ᵠfetch "take"
 
 pack < prak? > rack  
 back < prak? > rück  

@@ -19,6 +19,9 @@
 
 𓅱 𓂧 𓈖 | heavy weight | Arabic وَزَنَ wazana "to weigh"
 
+𒂊𒈝 ᵏe-lum 𒄋ᵏalim 𒆰 kulᶥⁿ калың kalıŋ قېلىن qalin "heavy" <> kabtum
+𓂧 𓈖 𓋴 𓍖 𓊌 khanils ≈ kaling калың kalıŋ
+
 
 [[𒂂]] DUGUD  
 [[𒄋]] #ditānu titans  

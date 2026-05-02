@@ -2,6 +2,10 @@ heavy see [[dense]]
 
 𜕀 guru 𒅍 guru₃ 𜕟  गुरु guru "grave" grieve ⇔ gray  
 
+𒀠𒇻 al-lu alu  עֹל 'ol "heavy burden" <> 𓃗 Gaul / 𓃓 bull / fool
+
+𒂊𒈝 ᵏe-lum 𒄑𒀠𒇻 c-al-luᵐ 𒄋ᵏalim 𒆰 kulᶥⁿ калың kalıŋ قېلىن qalin "heavy" <> kabtum
+
 𒂂	 dugud dick  
 
 𒋗𒉿𒀀𒊒𒍑	suwārus schwer "heavy" 𒆪𒉿𒀭𒍪𒍑 kuwanzus  
@@ -17,7 +21,7 @@ heavy see [[dense]]
 
 ˢbear => schwer  
 
-# metal bars  
+# metal bars
 𒀀 𒁀 𒀸   |	a-ba-rum | lead | ⇔ barium √bary heavy ⇔ plumbum  
 [[𒆬]][[𒌓]] •KÙBAR ብሩር bərur SilBer  
 𒄖𒁀𒊒 	gu-ba-ru  (copper) bar, (metal) bar, ingot  
@@ -28,7 +32,7 @@ heavy see [[dense]]
 𒀭𒁇 𒋤  an-bar-sug4  "iron" ^^  
 𒀭𒁇  an-bar "iron"  
 
-# groß great grand  
+# groß great grand
 agyr@Turk	gyr® ǧvr schwer 𒋗𒉿𒀀𒊒𒍑		 /suwārus/  
 agyr ⋍ urgə@Tungusic  urge?  
 gran@zazaki  

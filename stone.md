@@ -108,3 +108,7 @@ remnants of some lost syllable xor article
 
 # masonry
 𒈦 MAŠ masonry in 𒎎𒈦𒁕	na₄ maš-da mašda	"stone" ⇔ Marmor marble ⇔ mace  
+
+# Lebanon
+𒆳𒆗𒈾𒈾 lab-na-na Lebanon / Canaan
+𒆷𒁉𒅔 la-bi-in building  <> AnBau 𓊅 

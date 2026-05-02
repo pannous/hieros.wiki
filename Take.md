@@ -58,6 +58,9 @@ carpe gripe [[grab]] greif گرفتن gereftan
 # separate S-P-T = fetchᵈ zapᵈ snapᵈ "[[take]]" vs [[pass]]
 𓍉 𓊪 𓏏 𓄹 𓏥 				|  choice things | separate specialities  
 𓋴 𓍿 𓊪 𓏏 𓍉 𓄗 𓄯 𓏥 | choice things | ძვირფასი ʒvirpasi  
+𓎛 𓊪 𓏏 𓂘 
+𒊍𒁉𒌅 azᵘbiᶜtu zu-packed "taken" 
+𒌑𒐼𒊍𒁉𒌅 u-sa-az-bi-tu aus-picked "taken"
 
 # nehmen annahme ņemt nema
 𒀜𒈬𒄴 adnamuḫ = annehmen (𒈬 name )  
