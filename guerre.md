@@ -61,7 +61,9 @@
 𒃼𒊏𒁺𒌝 gar-ra-du-um qarrādum "warrior"  
 
 𒃸 KAR₂ ≈ guerre in  
-𒂇𒃸;𒂆𒃸  aga-kar2 ;  aga3-kar2 aga kar #kalû ;  kaşāru    "conquer; surround; besiege; to defeat;"  
+𒂇𒃸;𒂆𒃸  aga-kar₂;aga₃kar₂ aga kar #kalû ;  kaşāru    "conquer; surround; besiege; to defeat;"  <> axe gear 		
+𒂇𒃸𒋧	agakar sig  besiege <> sig₁₀ ≈ Sieg		
+
 
 𒈙	GUG5 "Krieg, Kampf" (𒈗 King vs King)  
 
@@ -154,3 +156,4 @@ guerre < courir •𓐍𓂻 < [[circle]]
 ≈
 𒅗𒊏𒋗 	ka-ra-šu
 𒅗𒊏𒋗 	catastrophe, disaster, leek, military camp
+

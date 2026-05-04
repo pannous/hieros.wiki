@@ -13,8 +13,8 @@ dura < [[drag]] [[trage]] (hold firm, keep) > tage
 𒁺𒊒 	du-ru dura 	eternity, permanence  
 𒁺𒊑 du-ri eternal  
 𒁕𒊑 da-ri eternal  
-𒁕𒊒 	da-ru [[dura]] eternal, lasting  
-𒁕 𒌷 da-ri₂ Daur  
+𒁕𒊒 	da-ru [[dura]] eternal, lasting  #dārû 
+𒁕𒌷 da-ri₂ da.ur Dauer 
 𒁕𒊏𒀀𒋾 da-ra-a-ti darāti duraty eternal duration  
 
 

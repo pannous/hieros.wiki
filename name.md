@@ -152,3 +152,4 @@ Sebastiānus, name of an early Christian saint, from ancient city of Sebaste in 
 𓋴 𓃀 𓈎 𓂾 | (adj.) splendid, precious | special ~ splendid ++
 
 𒍥𒅗 zi-kir secret name
+𒍥𒅗 zi-kir zikir zikr "name, mention" @ Kurdish

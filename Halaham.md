@@ -479,3 +479,5 @@ Ancient North  Ge'ez   Phoenician  Aramaic   Arabic  Hebrew
 
 
 𓇋 𓄿 𓅱 | praise, worship | iꜣw | Heb. הוֹד hōd "glory, majesty"; يَاهُو yāhū "O God!"; ἰαώ iaṓ (divine name); Latiūbilāre "to shout for joy" "
+
+𒇶 ʰaratta "glory" harat @ Kurd

@@ -454,3 +454,5 @@ And the 4 quarters of the world  [[𒄒]]𒊏𒀀𒋾 kib-ra-a-ti qvatri
 # Hill < çal
 killings?
 Haugr ≈ hill knoll @ Old Norse 
+
+𒍠𒃻𒊏	zag-ĝar-ra	zagĝarra	shrine 	<> ziggurat sanker sanktuary		gorr ziyarat @ Kurdish

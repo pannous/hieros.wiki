@@ -11,7 +11,7 @@
 
 𒌨𒌅 	TÚG-ṭuʳ Tauch[[Tier]] 𓅂  
 
-# polyvalent completion:  
+# polyvalent completion:
 
 𒋢𒃶𒉌𒉡 	•pi-kan-ni-nu ( 𒋢 pelt )  
 𒋢𒃶𒉌𒉡 	pigeon  
@@ -53,3 +53,5 @@
 [[complement]] :  
 𓆈 | dove | ⋍ •salampati 🕊 sarampati! > columbus saeampati 𒋧𒈠𒌅 sum-ma-tu “dove” ⇔  
 𒋎 ŠEMBULUGX 𒆪𒋗 	ku-šu => 𒋎 ŠEMBULUGX 𓋴 𓃀 𓎡 𓆌 !  
+
+𒆜𒄷;𒆜𒊕𒄷  KASKAL mušen;ir₇-saĝ mušen  irsaĝ   pigeon  እርግብ ʾərgəb <<      #uršānu 

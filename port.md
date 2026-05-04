@@ -24,3 +24,4 @@ mar
 
 doubling: bab in 
 𒄵 ≈ part in 𒄵 ≈ 𒊳 ≈ 𒁉𒁉𒉘 	bir;bi-bi-re;bir9	disperse √part  
+

@@ -22,6 +22,7 @@
 
 𓎡 𓄿 𓂓 𓏤 𓆙 | worm | *kŕ̥miš* kermi @ [[Kerker]]  
 
+𒂇 𒁺	mir-ša₄	mirša	snake  Kurd:	mârˢ  مار •mḥš ≈ 𐎐𐎈𐎌 nḥš נָחָשׁ nāḥāš	
 𒈲 muš могой mogoj  
 𒈲𒄈 mušⁿĝiri₂ [[ma]]snakeʳ  [[𓆓]] [[𓆑]] [[𓆙]] [[𓆚]] [[𓆘]]  
 𒈲𒄈 ĝiri₂muš *kŕ̥miš* kermi 𓎡 𓄿 𓂓 𓏤 𓆙 dangerous worm [[KUR]]  

@@ -55,3 +55,9 @@ Genie 'Venus' Gvyn Queen Gyne:
 
 # Δίη Dirne Din Jeanne
 dju-wa-e diva 𐌃𐌄𐌝𐌅𐌀𐌝 deívaí Δίϝια Δίια Δία Δί Δίη diwia "goddess (of city)"
+
+كَانَ kāna *kawan- “to be or exist in a place”
+ma + causative + gene
+𒈦𒃷 mas-gan2 masgan  મકાન makān مَکَان makān مَكَان makān מָכוֹן mɔḵōn  መካን mäkan "building" 
+𒈦𒃷 mas-gan2 masgan "building" <> mosque
+𒈦𒃷 mas-gan2 مَبْنَى mabnā <> ماڑی máří

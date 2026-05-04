@@ -119,6 +119,10 @@ wolf 	𒁺𒈠	duma; du-ma	tëme dumm ⇔ 𒌨𒁇𒊏 barbaru бирӕгъ bir�
 wolf 	𒁺𒈠	duma dumb ذِئْب ḏiʾb דֵּיבָא dêḇā Depp du-ip (ass)   dìga  
 wolf 	𒁺𒈠	duma δumb скуммьп skummʹp scum (Abschaum)   तोडेल्ली tōḍēl‍lī Dödel Töle Tollpatsch  
 
+𒈜𒈾 lab.na lebanon l'eben "stone" @ 󳢸 󳢺 󳢻 ?
+𒈜𒈾 lab.na 𐎍𐎁𐎐 lbn 𐤀𐤁𐤍 ʾbn > אֶבֶן évenʳ 𓇋 𓈖 𓂋 𓊌 Ebener
+
+
 𒌨𒌨 ʷUR.UR jackal ⇔ [[wolf]] 𒌨 [[dog]]  
 
 𓎂 𓅱 𓏏 𓊖 Lycopolis (ᴸAsyut) Λυκόπολις 𓃤 𓃧 𓃢 "wolf city"  

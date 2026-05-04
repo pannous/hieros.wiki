@@ -2,6 +2,9 @@
 
 𓂉 𓂊  
 
+𒉿𒋢 pi-su face
+𒉿 𒋢 pi-ṢU face
+
 𒁍𒉡 	bu-nu | face | פני p'néi (false plural)  
 𒁍𒉡 	bu-nu | face | פָּנִים paním (false singular)  
 𒁍𒉡 	bu-nu | face | ponem @Dutch from  Yiddish פּנים ponem, “face”  

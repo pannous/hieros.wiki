@@ -88,9 +88,10 @@ remnants of some lost syllable xor article
 𒎎 čito-NE Šatti-NE [[𒌓]][[𒉌]] “stone”  
 
 
-# white stone
-𐎍𐎁𐎐 lbn
-𐤀𐤁𐤍 ʾbn > אֶבֶן évenʳ 𓇋 𓈖 𓂋 𓊌 Ebener boner  
+# white lime stone
+𒈜𒈾 lab.naʳ 𒆦𒋰𒈾 labma? "stone" @ 󳢸 󳢺 󳢻 
+𐎍𐎁𐎐 lbn lebanon l'eben alban "stone" 
+𐤀𐤁𐤍 ʾbn > אֶבֶן évenʳ 𓇋 𓈖 𓂋 𓊌 Ebener Ebner boner  
 𐤀𐤁𐤍 ʾbn ⇔ heben heaven hiefen  
 𐤀𐤁𐤍 ʾbn ⇔ •marbon marbel 𓊌 מַלְבֵּן malbén "rectangle" vs [[𓈙]]𓈇 
 

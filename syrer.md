@@ -43,5 +43,7 @@ SIR [[𒁍]] | stretched, long |
 
 
 
-𒀀𒋛𒊒 	a-si-ru  
+𒀀𒋛𒊒 	a-si-ru asiru asir esir @ Kurd  
 𒀀𒋛𒊒 	captive, prisoner of war  
+
+𒂍𒂠	e₂EŠ₂	e'EŠ	 prison		<> Asiri asir "prisoner" @ Kurd

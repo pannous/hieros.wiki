@@ -102,3 +102,5 @@ T34 𓌰⚫NG@AR/EN! INK messING n-k=sleep𓇰@AR/EN!
 𒉡𒄑𒊬 nukaribbum …  
 𒉡𒄑𒊬 nóng 农  
 𒉡𒄑𒊬 gardener  
+
+𒌋𒌓𒆤;𒌋𒌓𒆤𒃻	niĝar  cella, shrine	negro : dark		#kummu 

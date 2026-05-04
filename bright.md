@@ -16,6 +16,8 @@
 bright as noun and verb:  
 𒁔;𒆪	bur₂;bu7	light; to glow, shine  
 
+𒁔 BÚRᵘᵍ [[bright]]  𒀸𒌇𒁁 bař barg "light" @ [[Zazaki]] 
+
 𒌓 BIR2 [[bright]] BABBAR PER PAR PIR 𒎕 PIR 𒁖 PAR₃  
 𒁔 BÚR [[bright]], [[break]], [[part]], release  
 𒁑 = 𒁔 bulug₂ light 𒁔 BÚRᵘᵍ bright  

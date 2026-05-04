@@ -31,3 +31,58 @@ Zazaki has very strong connections to known forms:
 [[𒌨]] ḪUL ⇔ 𓃡 Töle ⇔ [[tail]] / Tier / del @ [[Zazaki]]  
 
 dull (as a knife) 	kor	⇔ kirkiran @ Kush ⇔ кунд 	kund ?  
+
+𒇷 LI lee "branch" @ Zazaki <> leaf
+
+𒊹 𒊬  šar	totality, world  Schar Geor "shar, shah" @ Zazaki		#kiššatu;mâdu 
+
+
+𒀍	ešgal	ešgal	earth, land; underworld	Earth #erşetu 		#erşetu 
+𒅆𒆳𒍝;𒅆𒆳	ganzer;ganzer₃	ganzer	earth, land; underworld, door to the underworld	Γῆ Gêᵒⁿ Geonᵘˢ Ganze Erde 		#erşetu;kanisurru 
+𒄘𒆥;𒇐;𒄳;𒅗𒆥;𒅗𒌺	gu₂kiĝ₂;gukin;gukin₂;gu₃-kin;gu₃-kin₅	gukin	villages, settlements; the inhabited world; totality, world	gorkin قرية qaryaⁿ գյուղ gyuğᵒⁿ 村 cyun গাঁও gãü.kənd 乡庄 xiāngzhuāng		
+𒅆𒆳	halib	halib	Netherworld	Halbwelt		#irkala 
+𒀍;𒌷𒃲;𒀕	irigal;iri-gal;urugal₂	irigal	earth, land; underworld; grave	eargh		#erşetu;qabru 
+𒆠	ki	kiᵒ	place; ground, earth, land; toward; underworld; land, country; lower, down below	Geo court > Ort		#ašru;erşetu;mātu;qaqqaru;šaplû 
+𒆳;𒅂	kur;kir₅	kur	underworld; land, country; mountain(s); east; easterner; east wind	Kerker		#erşetu;mātu;šadû;šadû 
+𒆴	lamhu	lamhu	netherworld	𒆴 kerker ≈ #irkallu  		#irkallu 
+
+𒆧	kiš	kiš	totality, world	Kosmos cosmᵒˢ		#kiššatu 
+𒅃	kiši₁₁	kiši	the Netherworld	<> kosmos Grenze		#kurnugi 
+
+𒋻 TAR tear trennen tira-naene @ Zazaki [[separate]], cut off 𒋻 qud ☑
+
+𒋻 TAR  𒋻𒊒 tar-ru 𓅂 tyw® طير ṭīr theyr @ Zazaki "bird" 
+
+𒁇𒁕;𒁇𒆕	bar-da;bar-da₃	barda	door, crossbar	𒁇 balance, ber @ Zazaki 𓉐 𓂋 𓇋 𓇋 𓏏 𓉐 𓏥  <<		#mušelû 
+
+𒁔 BÚRᵘᵍ [[bright]]  𒀸𒌇𒁁 bař barg "light" @ [[Zazaki]] 
+
+𒄯 ara₃	#erû ariye @ Zazaki  𒎎𒄯	hand-mill 
+
+𒎎	ה'na₄ud ≈ hand in 𒎎 𒄯	hand-mill #ara₃	#erû ariye @ Zazaki
+
+𒆟 •ĝir •g̃ir •ñir 𒂈 #nīru #nīri niri nire@Zazaki 𓈖 𓅱 𓎛 𓃒 [[yoke]] ≈ 𒂇 𒂆  
+
+𒄣 GUZ GAZ₂ ⇔ 𒄤 GAZ gazî "kill" @ Zazaki ϧⲁⲧ [[cut]] gas [[kill]] crash 𒄤 GUM×[[ŠE]]  
+
+𒈧 maš₂ 𓃶 mêshin "goat" @ Zazaki
+
+𒌆 𒌋𒊕	tug₂ saĝšu shashik @ Kurdish "turban" 👳 #kubšuᶻ Kopfschutz
+𒌆 𒌋𒊕	tug₂ saĝšu "cover of a pot"  #kubšuᶻ "Sackzu;)"
+
+𒋼𒀀  kar kar senior  𓎡 𓎛 𓎡 𓎛 𓀗 | old | 𒋼𒀀 kar² ghiero γέρων gero     
+𒃲 gal ≈ kal "old" @ [Kurdish](Zazaki) in 
+
+𒌉  𒃲  
+TUR GAL  
+young and old  
+
+𒆵𒄩	kušu₂ ku₆	snapping turtle	   কাছ kaso kusî  @ Kurd  <> কাছিম kachim কাটুয়া kaṭuẏa ksipa #kušû <> 𒆵 crocodile
+
+𒍠 ZAG zengilok sweetˡʸ @ Zazaki  𒍠 ZAG 色 sáikᵗ ≈ [[sweet]] 甘
+
+𒍠𒃻𒊏	zag-ĝar-ra	zagĝarra	shrine 	<> ziggurat sanker sanktuary		gorr ziyarat @ Kurdish
+
+𒍥𒅗 zi-kir  zikir zikr "name, mention" @ Kurdish
+
+𒁓 pūru bural "priest" berger @ [[Kurdish]]

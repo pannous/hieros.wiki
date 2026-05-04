@@ -54,3 +54,5 @@ le'der 𓂧𓂋𓄛
 
 # peltment > 𓅷 𓄿 𓅓 𓋳 > vēlāmen > veil
 
+𒈦𒃷 mas-gan2 masgan  મકાન makān مَکَان makān مَكَان makān מָכוֹן mɔḵōn  መካን mäkan "building" 
+𒈦𒃷 mas-gan2 masgan "building" <> mosque masken : skin tents

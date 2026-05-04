@@ -72,3 +72,5 @@ tear dakru lacrima ↔ ⲣⲓⲙⲓ ⲉⲣⲙⲱⲟⲩⲓ 𓁿	⇔ mir
 𒄿𒉆𒁍𒌑 𒍥𒅗 inambū zikir
 𒄿𒉆𒁍𒌑 𒍥𒅗 cry-out (secret) name/number?
 𒄿𒉆𒁍𒌑 𒍥𒅗 proclaim name
+
+𒍥𒅗 zi-kir  zikir zikr "name, mention" @ Kurdish

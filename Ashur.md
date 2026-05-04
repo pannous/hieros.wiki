@@ -105,3 +105,5 @@ Cuneiform spellings Logograms 	Phonetic
 Eḫursaggalkurkurra™ ( Eḫur-ziggurat ) , 𒂍(temple of) Aššur!  
 
 Atropatene (→ Azerbaijan) from Ātṛpāta (“protected by fire”)
+
+𒂍𒂠  e₂EŠ₂   e'EŠ     prison     <> Asiri asir "prisoner" @ Kurd

@@ -327,3 +327,5 @@ enna  𒎎𒂗  NA.EN   𒉌𒌓𒂗  ennakku
 
 𒊩𒍠 mi₂za₃ music  [[reverse]] 𓇖 śamar 𒍝𒈠𒊒 za-ma-ru zamár זַמָּר  ܙܡܪܐ zmārā
 
+
+𒂈 [[yoke]] ⇔  𒆟 •ĝir •g̃ir •ñir 𒂈 #nīru 𒉌𒄿𒊒 nīru #nīri niri 𓈖 𓅱 𓎛 𓃒 [[yoke]] ≈ 𒂇 𒂆  𒄑𒂟 erin₂ [[reverse]]

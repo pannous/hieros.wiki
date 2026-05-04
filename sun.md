@@ -87,6 +87,8 @@
 # SUN ⇔ [[SHINE]] 𔗵 𓇶
 𒀯 šun₂ "shine"  
 
+__ šér, šír to shine brightly (cf., sír) (Akkadian loan from šaraapu(m) , 'to burn').
+
 𒊺𒊑𒅗 še-ri-zu šerizu sahra sun  
 𒊺𒊑𒅗 brilliance  
 
@@ -389,6 +391,11 @@ solopgang zonsopgang crăparea zilei
 # sun set
 𒌓𒋙 sunset #šamši 𒋙 šuš [[set]] in 𒌓𒋙𒍑 utu-šu₂uš 𒌓𒋙 utu-šuš₂  utušuš  sunset; the West  
 [[west]]  
+
+# 𓇋 𓏏 𓈖 𓇳  ਆਥਣ āthaṇ > usan > sand
+𒌓𒋼𒈾;𒌓𒋼𒂗;𒌓𒋼𒂗𒈾	u₄-te-na;u₄-te-en;u₄-te-en-na	udtena	evening 	ਆਥਣ āthaṇ usan! sundown	+++	
+𒀭𒄝;𒌑𒋜𒀭;𒄝;𒀭𒌑𒋜𒀭;𒌑𒋛𒀭;𒄝;𒄙;𒄘·𒆕	an-usan;u₂sa₁₁-an;usan;an-u₂sa₁₁-an;u₂si-an;usan₂;an-usanₓ(GU₂ x KAK);an-usanₓ(GU₂× KAK)	usan	evening; (in the) evening	ਸੰਝ sañjh সন্ধ্যা śonddha		#šimetan;šimītān 
+𒅆𒂟	igi-zalag	igizalag	evening watch 	vigil séraᵍ ≈ zalag 𓌘 𓅱 𓁹 / 𓍟 𓁻 𓁶 𓏤 	<> usan	
 
 # 𒅆 ≈ 𒌓  𓁹 ≈ 𓇳
 𒄿𒅆	i-ši	iši	radiance #šalummatum  

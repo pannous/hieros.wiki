@@ -14,6 +14,9 @@
 
 # gero ⇔ galore 𒃲
 
+𒋼𒀀  kar kar senior  𓎡 𓎛 𓎡 𓎛 𓀗 | old | 𒋼𒀀 kar² ghiero γέρων gero     
+𒃲 gal ≈ kal "old" @ [Kurdish](Zazaki) in 
+
 𒌉  𒃲  
 TUR GAL  
 young and old  
@@ -203,3 +206,11 @@ Hittite: 𒈪𒅀𒄷𒉿𒀭𒍝 (miyaḫuwanz) <<< motuʻa
 
 # hold
 𒀠𒇻 al-lu alu  עֹל 'ol "heavy burden"
+
+
+
+𒌝𒈠 um-ma  Oma : old woman, old lady ⇔ [[Dame]]  #šībtu 
+𒀊;𒀊𒁀;𒀋  ab;ab-ba;abba₂ Opa :        old (person); father; elder; an official    #abu šību 
+𒁀𒁀𒀀 ba-ba-ya₁₀  babaya      old man paleo       #paršumu 
+
+

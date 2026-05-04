@@ -30,6 +30,8 @@ neuter|male|female|collective comment
 𐁒 qi⋍goat |𐂉 bock  | 𐂈 sheep-goat| capre cattle gamma⋍ram  
 𐘏 qi⋍goat |𐘑 bock  | 𐚽/𐘐 she-goat|  𐛖 𐚽 𐘏+𐘤 capre 𐘏 qi ⋍ 𐘕 cattle  
 
+𒈧 maš₂ 𓃶 mêshin "goat" @ Zazaki
+
 # chimera
 chimera  monstrous creature with parts from multiple animals pun of [[χ]] + μέρος méros “part”  
 

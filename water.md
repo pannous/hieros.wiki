@@ -28,15 +28,13 @@ See [𓈗](𓈗) for egyptian variants
 
 𒀀 bu₄dur₅ ≈ [[water]] 💧 💦 𒀀𒋻 bu₄tar water channel #butuqtu #ahaš ☑  
 
-𒀀𒋩𒊏 ʷa-sur-ra  ʷasura Wasser water (from the depths)  
+𒀀𒋩𒊏 ʷa-sur-ra  ʷasura Wasser water (from the depths)  #šuri 𒋛𒅗;𒇂;𒇄  
 
 [[𒀀]]𒀀𒋻 µwater 𓈗  
 𒀀𒇉  ÍD •iter 𓇋 𓏏 𓂋 𓈘 water (sic)  
 𒀀 𒅎 ᵕa.tu15 •water "wash, bathe"  
 𒀀𒋗 𒉀 ᵕa.tu5 •water "wash, bathe"  
 𒀀𒀀𒋗𒉀 ᵕa.tu17 •water "wash, bathe"  
-
-𒀀𒋩𒊏 ʷa-sur-ra   ʷasura  Wasser "water from the depths"  
 
 𒀀𒌤  a-de2 "flood, flood season, flooding"  
 𒀀𒌤𒀀 a-de2-a  √[[water]]  
@@ -272,3 +270,4 @@ adag  [RAFT]  𒄀𒀀𒁖  gi ʷa-dag ᠠᡩᠠ ada "water raft" 𒀀𒁖 ba.da
 𒋭 lal₃ 𒃮𒋭 gaba-lilin 𓎡 𓈖 𓈖 𓆱 "cup-wax" 𓈖 𓈖 మైనం mainaṁ موم мум мом mum "wax"
 
 𒀝𒋡𒀀 aq-qa-a aqqā aqua "pour (water)" echar լցնել  ᎠᏨᎥᏍᎦ  jactar
+

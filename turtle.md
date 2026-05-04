@@ -25,3 +25,5 @@
 𒄴 Ḫ < K Kaul- χέλυς khélus غَيْلَم ḡaylam 𓆉  
 
 #šelappû < कच्छप kacchapa < Kaulquappe  
+
+𒆵𒄩	kušu₂ ku₆	snapping turtle	   কাছ kaso kusî  @ Kurd  <> কাছিম kachim কাটুয়া kaṭuẏa ksipa #kušû <> 𒆵 crocodile

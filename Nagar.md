@@ -4,6 +4,10 @@
 
 [[𒈾]]
 
+[[𒉄]] NAGAR [[𓋹]][[𓈖]][[𓐍]]  
+ 
+𒉄 NAGAR נגר ܢܰܓܳܪܳܐ naggārā נַגָּרָא nagārā nagoro نجار naggār nacar @ Kurd "carpenter"  
+
 𓌴𓊖 Nagar 1. Neo-Gar ⇔ Novgorod, New York ( new gorky, newcastle, Neustadt )  
 𓈖𓊖 Nagar 1. Nau[[Kar]] ⇔ Naukratis  
 𓏌𓊖 Nagar "cultivated place" @ Semitic  
@@ -22,8 +26,6 @@
 𓂧𓏇𓇌𓊖𓏌𓅃𓏤 Damanhur! #Dmỉ-n-Ḥr.w ⲡϯⲙⲓⲛ̀ϩⲱⲣ [π]]Tīminhōr  
 
 𓊖 𒉄 ⋍ 𒈾𒄖 na-guʳ [[NAGAR]] Novgorod [[𓊖]]  
-
-[[𒉄]] NAGAR [[𓋹]][[𓈖]][[𓐍]]  
 
 [Nagar](https://en.wikipedia.org/wiki/N%C3%BCwa) [[Nature]] [[Mother]] [[Vulture]]/Eagle  
 
@@ -53,7 +55,7 @@ unug 𒀔𒆠  nagar 𓊖 (Uruk)
 
 
 Tell Brak (Nagar, Nawar) @ Hasakah  
-*NIAH.GWAR Na.QVAR : Na.Kar ancient form nice!!  
+*NIAH.GWAR* Na.QVAR : Na.Kar ancient form nice!!  
 Nagar ⇔ Našar ⇔ Nys / Ašar !?!  
 East of the mound lies a dried lake named "Khatuniah" which was recorded as "Lacus Beberaci" (the lake of Brak) Khatti Barbari yes!  
 
@@ -64,3 +66,5 @@ East of the mound lies a dried lake named "Khatuniah" which was recorded as "Lac
 𒉄 bulug₄ •burug بورغو burgu պուրղու burğu бырау bıraw Bohrer "drill" !  
 
 𒈾𒄖𒌑 na.GU-U 'that district'  𒈾𒄀𒂊 naᵐge-e "district" nome [[name]] [[Gau]] 
+
+𒌋𒌓𒆤;𒌋𒌓𒆤𒃻	niĝar  cella, shrine	negro : dark		#kummu 

@@ -11,6 +11,8 @@
 𒇽𒌑𒋾 san-uʳ-ti seniority "Government(s)" 
 
 
+𒋗𒄄 šuⁿgi₄  𒋗𒄀 šuⁿgi 𒄀 •g̃i in senior
+
 𓋴 𓅓 𓋴 𓅱 𓀀 | elder, eldest | Samsonior > senior  
 
 𒂗𒈾𒄷 ˢen-na-ḫu senile senior "old and dilapidated"  

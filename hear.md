@@ -4,7 +4,11 @@
 𓋴𓅓𓂸𓏏𓄔 | hear | ሰማ säma שָׁמַע shamá'  𒅖 ≈ 𒊺𒈬  šemû 𒅆𒈨𒂊 šimee سَمِعَ samiʿa ⇔ 
 𓋴𓅓𓂸𓏏𓄔 | hear | semantic sense <> shame 𓂸  
 
-𒅖𒈠𒀀 ʰiš 𐌷𐌰𐌿𐍃 hörs "hear" 𓄔  
+𒅖𒈠𒀀 ʰiš 𐌷𐌰𐌿𐍃 hörs "hear" 𓄔 𓃹 
+
+𒄩𒋛𒋢 	ḫa-si-su հասկ hask  (𒋢 kuš ☑) “ear” +++
+𒄩𒋛𒋢 	•ḫa-ri-su •hears <> ко́лас kólas “ear”  (R-S switch)
+𒄩𒋛𒋢 	ear
 
 𒄑 ʰiš 𒄑 ≈ 𓂈 in 𒄑𒇲 listen 𒄑𒌇 hear  
 
@@ -111,3 +115,5 @@ sent ⇔ sondieren
 
 𓋴𓅓𓂸𓏏𓄔 | hear | ... ting 听
 
+
+𒉿𒄿 PEᶜI / PE.Iᶜ face 𒉿𒋢 PEᶥṢU face почути počúty π.écute "hear"

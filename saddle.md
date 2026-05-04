@@ -12,3 +12,20 @@ Sadalbari μ Pegasi "سعد البرع" (Sa‘d al-Birā‘) "Luck of the innoce
 all at Pegasus saddle though!  
 
 Markab α Pegasi "المرقب" al-Mirqab "saddle" mare cab אֻכָּף אוכף ukaf cover ኮር kor  
+
+𒃻𒌆 	ša₂dul₅
+𒌋𒂈 	šu₄-dul₄
+𒄑𒌋𒌆 	ĝeš šu₄-dul₅
+𒄑𒋗𒌪 	ĝeš šu-dul₉
+𒄑𒋙𒂈 	ĝeš šu₂dul₄
+𒋗𒂈 	šu-dul₄
+𒌨·𒀀 	ĝeš šu-dulₓ(UR×A)
+𒌨·𒀀	 	ša₂dulₓ(UR×A)	šudul	yoke, crossbeam	≠ saddle		#nīru 
+
+
+
+
+
+
+
+

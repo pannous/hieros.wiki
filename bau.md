@@ -9,6 +9,8 @@ Proto-Indo-European *bʰúHt, from *bʰuH-.
 [[𒅁]]𒉌  ib.ni bauen build ≠ ebenen √[[bau]]  
 [[𒂍]] 𒂍𒊒 	pit-ru | pit-raw plot  “(mythical) unbuilt plot, waste space”  
 [[𓅙]] 𓃀 𓏏 𓊌 brick ⲧⲱⲃⲉ tōbe ጡብ ṭub طُوبَة ṭūba 𑐀𑐟𑐥𑐵 atapā adobe tubali tube > τούβλο toúvlo = Tölpel (blockhead) ☑  
+بِنَاء bināʔ  בנייה / בְּנִיָּה bauen to build
+بِنَاء bināʔ building 
 
 𓋴 𓃀 𓏏 𓏮 𓊅 | rampart | GeBaute Wälle ⇔ parapeito de terra, baluarte, bastion  
 

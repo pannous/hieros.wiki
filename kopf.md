@@ -39,3 +39,7 @@ ops > अप्नस् ápnas, “property, possession” <?> ὄμπνη ómp
 
 𒌷 𒁁𒇻𒋾 URU be-lu-ti Cur Belati ≈ Car Pitale > capital  
 𒌷 𒁁𒇻𒋾 URU be-lu-ti car.phal ≈ cephal  
+
+
+𒌆 𒌋𒊕	tug₂ saĝšu shashik @ Kurdish "turban" 👳 #kubšuᶻ Kopfschutz
+𒌆 𒌋𒊕	tug₂ saĝšu "cover of a pot"  #kubšuᶻ "Sackzu;)"
