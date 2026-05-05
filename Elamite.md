@@ -376,15 +376,14 @@ L 𜎇 ⇔ 𐝁 lo 𐘁 ro 𜎢 R 𜎈 𜎇 la 𜎢 ro 𒊑 RI ⇔ 𔖱 𔖲 �
 # Interesting other signs:
 𜒘 geo sank 𓋹  
 𜒓 lighthouse?  
-𜒒 house? gate?  
+𜒒 𓊀 𓉐 house? gate?  
 𐠃 O 𜓩 up vs ab  
 𜓡 𐀢 pu? "PudBull" 勿 wù  
 𜓐 𓈉 𓈖 •mona •kars™ 𜐱 [[mountain]]  
 𜎺 ⇔ 𜎻 𜎵 Ϫ ϫ  ʒ Janjan j dʒ ?  
 𜎵 𜎹 !?  
-𜑢 stair ≈ 𜑠 te® 𜑡 corner  
-𜒫 see Bau 𜑣 ≈ 𜎰 !  
-𜒩  
+𜑢 𓊨 stair 𒌷 uru 𜑠 te® 𜑡 corner  
+𜒩 𜒫 𒔁 [[𒂡]]  see Bau 𜑣 ≈ 𜎰 !  
 𒊩 𜒷 𜒴 𜒶 known from Proto-Elamite  
 𜑧 logic gate ;)  
 𜒗  
@@ -439,7 +438,9 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 𜓘 šo 𜓗 šu šar 𒄭 ŠAR₂ ⇔ ŠARA 𓇳 [[sun]] 𒊹	 ŠAR₂ 360 1 year = 1 sun  
 𜓘 šo 𜓗 šu šar vs •thur 𜏧 𜏂 𜏏 𜏝 𜏨 𓈇 town [[𒁲]] DI!  
 𜏊 ra UR 𓊖 𜏋 𜓠 𜓠 𜒊 𒌷 𒌨 urban vs nagar
-𜐪 Nagar 𜐬 𜐫 ⇔ 𜐩 Gar  
+𜐪 ne Nagar 𜐬 𜐫 ⇔ 𜐩 Gar  
+𜐪 ne nān, ninda 𓎲 ≈ 𓎟 ≈ 𒃻 in early form 
+𜐪 ≈ 𒃻 ≈ 𜐊 𜓱 𜒞 𜒟 𜐂 𜐃 𜐄 𜐅 𜐆 𜐇 𜐈 𜐉 / 𜒧 𓏏  in early form 
 𜒇 Nagar? 𓈖𓊖 𜒇 𜓠 𜒄 𜒊 𜒆 𜒅 𜒉 𜒂 𜒃 𜒁 𜒈 ⇔ 𜐪  
 𜏔 medina 𜓜 𜏙 𜏚 𜏛 𜏜 𜓞 𜓛 ⇔ 𜒅 N continuum with many forms  
 𜏠 ma 𑀫 m @ Brahmi ≈ 𐙁 ma

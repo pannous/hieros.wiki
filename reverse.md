@@ -329,3 +329,5 @@ enna  𒎎𒂗  NA.EN   𒉌𒌓𒂗  ennakku
 
 
 𒂈 [[yoke]] ⇔  𒆟 •ĝir •g̃ir •ñir 𒂈 #nīru 𒉌𒄿𒊒 nīru #nīri niri 𓈖 𓅱 𓎛 𓃒 [[yoke]] ≈ 𒂇 𒂆  𒄑𒂟 erin₂ [[reverse]]
+
+𒀭𒆠  an-ki anki  the universe, heaven and earth  uniquei  kainat كَائِن kāʔin أكوان ʔakwān  mirrored  duniya ≈ dingir    

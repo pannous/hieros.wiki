@@ -86,3 +86,18 @@ young and old
 𒍥𒅗 zi-kir  zikir zikr "name, mention" @ Kurdish
 
 𒁓 pūru bural "priest" berger @ [[Kurdish]]
+
+𒂟 zalag₂  𒋢𒇻𒊌 su-lu-ug 𒈜	sulug	zalag	zelal @ Kurdish "pure"
+
+𒆲 megidaₓ 𒋰𒋾; megida  𒊩𒋰𒆲 magida mêdek @ Kurdish "to sow" մերուն merun		#šahītu ≠ Saat
+
+𒃶 GAN [[gene]] [[gyne]]	bear young; child-bearing  gende @ Kurdish
+
+𒌀 ⋍ 𓏴 ≈ 𒁁 til τέλος "end" “to bring to an end” talî @ Zazaki <> 𓄜 𓄛 𓄢 tail
+
+𒄵 #zanzana 𒍝𒍝𒈾𒁉 za-za-na-bi zencere@Kurd dragonfly	соно sono ᠰᠣᠨᠤ sonu ჭრიჭინა č̣rič̣ina #kallat šamaš 
+
+𒊮 ŠÀʳ shred 𒊭𒊏𒌅 	ša-ra-ṭu šaraṭu	"shred"
+𒊮 bir₇ 𒊶 bir₆ 𒊳 bir₉	break, bir @ Kurdish "shred"
+
+𒉈 bar₅ne 🔥 burn 𒉋 BIR₉ burn [[𓊮]] berdan @ Kurd  𒄭 @ 𒀊 oven  

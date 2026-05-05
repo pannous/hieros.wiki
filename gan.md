@@ -6,3 +6,5 @@
 𒃸   GAN2 tenû  
 𒃶   GAN/KÁM  
 [[𒁶]] KIN/KIM com  
+
+𒄘𒀭𒂠 gu₂an-še₃ Ganze "total, sum"

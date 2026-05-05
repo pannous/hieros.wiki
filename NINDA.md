@@ -1,5 +1,7 @@
 # NINDA 𒉒
 
+NINDA	𒃻
+
 𒉒   NINDA2  
 𒉓   NINDA2×AN  
 𒉔   NINDA2×AŠ  

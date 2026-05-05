@@ -12,6 +12,8 @@ Born > ben bin : son daughter siblings   Torben < Thorbjørn
 
 𒁀𒉌𒂊 ba-né-e bien "noble-born" (𒌉𒎌)  
 
+𒌉 BAN3 Bengel BAN3.da	 𒇽𒌉𒁕  lu₂ banda₃da  banda = child @ Kurdish <> Bengel ben [[born]]
+
 𒆕 #bani "ben, bearer" [[born]] [[bau]] build, create, creator, engender  
 
 𒀤 hibira "son" Hebrew ha.born #māru 𓄟  

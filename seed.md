@@ -169,4 +169,11 @@ olive seeds:
 
 𓊃 𓌳 𓈖 | establish, make firm | smn | Lat. sēmen "seed" > seminate; PIE *seh₁-* "to sow"; Ar. سَمَّنَ sammana "tofatten/firm up" 
 
+𒆰 ≈ 𓌢 zêr żara’  زَرَعَ zaraʕa "to sow" се́я (bg) (séja) sembrar ...
+
 𒆰 ≈ 𓌢 zêr "descendant" zuriya ժառանգ žaṙang սերունդ serund  سَلِيل salīl  子孫 <> Sperm Spreu Spross 
+
+
+𒆲 megidaₓ 𒋰𒋾; megida magida 𒊩𒋰𒆲 mêdek "to sow" մերուն merun		#šahītu ≠ Saat
+
+𒉈 BIL 𒉋  bil₂ BÍL pil "sprout" @ Kurdish 𒄑𒉋 geš#pirʾu Gespreu

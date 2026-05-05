@@ -1,4 +1,5 @@
 𓇳 ☉ ☀ ☼ 🌞  
+𓇳 󴃯 󴃱 󴃰 𒌓 proto-cuneiform 𒌗 󴢓 𓇺 
 [[𓇳]] *RA* árì 𓇳 rad 🔴 < Xander > Sandra > SunRay > SaRah  
 𓇳 ray Rai 日 rì rana@ Hausa 𓇳 riũa @ Bantu  
 𓇳 रवि ravi rawi ra @ Malay …  

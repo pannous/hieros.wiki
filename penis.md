@@ -24,3 +24,13 @@
 𓄤 𓂸 | penis |  𓄤 𓆑 𓂋 #bꜣḥ boras burung @Malay  
 𓄤 𓂸 | penis |  𓄤 𓆑 𓂋 •fairauˢ ⇔ 𐬟𐬭𐬀𐬎𐬎𐬁𐬑𐬴 frauuāxṣ̌  
 𓄤 𓂸 | penis |  𓄤 𓆑 𓂋 魔羅 mᵇara  
+
+# pubic
+?
+
+# genitals
+gene
+𒄫𒂗𒍢𒅕	pe-en-ze₂er	penzer	female genitals 	≠ penis	!	
+𒋢𒊒 su-ru сарпай sarpai zar @ Kurdish "vulva female genitals" <> 𓅭𓇳 ϣⲉⲣⲓ šeri ϣⲉⲉⲣⲉ soeure
+𓌢 ძმა ʒma Scham 𒉓 šàm 𒉚	sam₂  <> 
+

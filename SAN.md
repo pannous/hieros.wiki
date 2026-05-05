@@ -1,6 +1,7 @@
 [[𓈓]]  [[3]]  
 [[𓈉]] shan 山 三  
 [[𓃹]] Sein, Heißen  
+[[𓌢]] kin
 [[𓆰]] #Hn Hanf  
 [[𓇐]] #sm Swamp  
 [[𓄻]] spine せぼね sebone bone  

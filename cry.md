@@ -73,4 +73,23 @@ tear dakru lacrima ↔ ⲣⲓⲙⲓ ⲉⲣⲙⲱⲟⲩⲓ 𓁿	⇔ mir
 𒄿𒉆𒁍𒌑 𒍥𒅗 cry-out (secret) name/number?
 𒄿𒉆𒁍𒌑 𒍥𒅗 proclaim name
 
+𒇻𒆠𒆕	zarah₂ᵒⁿ  zarîn @ Kurdish Träne θρῆνος thrênos <> 	𒉌 #nissatu 
+𒇻𒆠𒆕	zarah	zarah	wailing, lamentation	 𓃙💧  𒇻 Lamm > lamentation  𒆠≈𒆳 mont
 𒍥𒅗 zi-kir  zikir zikr "name, mention" @ Kurdish
+
+# crying ceremony
+𒄀𒊏𒈝	gi-ra-num₂	giranum	wailing, wailing ceremony	gram ceremony la'cryma		#gerrānu 
+𒄊·𒃷@t	girid₂	girid	to wail?	cry		
+𒃟	gagig GA₂×MI	gagig	to cry (out), wail	GA₂×MI cryme @ greek		#nâqu 
+
+# wail
+𒅇𒀀𒇷	u₃-a-li	uali 	wailer, 	mourner	#lallāru Heuler!
+𒅇𒇷𒇷;𒅇𒇷	u₃-li-li;u₃-li	uli	lamentation	"wail(ing) <> 𒅇𒌅 #walādu وَلَدَ walada 𒌅𒌓 "werfen"	#lallarātu 
+
+𒄿𒇻	ʷi-lu	ilu	 lament; joyful song   	1/wail | wail		#niûtu;qubû 
+𒄿𒇻	ᶜi-ru ≈ cry
+
+𒄿𒋛𒅖; 𒀅	ᶜi-si-iš;isiš₃	ᶜisiš  •crisis  "wailing, lamentation, sorrow; to whisper" 	⚡︎
+𒄿𒋛𒅖;𒀅	ʷi-si-iš;isiš₃	ʷisiš	  whisper
+
+𒌋𒊊	kušum	kušum	to cry (out), wail	"𒊊 ≠ 𒄊	GIR3 𒌋𒊊 c.ursa cry some kušum"		#nâqu 

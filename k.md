@@ -6,6 +6,7 @@ Kr 𓐍 Khr Ϧ “KHEI”
 𓂓  
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Demotic-character-k.png/57px-Demotic-character-k.png)  
 
+𒋡 Kilo ≈ SILA3 𒋻
 
 Ⱌ   Ci  Ц   /t͡s/   Tsi         Final form of Hebrew tsade ץ[30]  
 

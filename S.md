@@ -40,7 +40,7 @@ SAḪARX	|	[[𒉈]]  | 🔥
 SAL	|	[[𒊩]] | 𓋴𓂋𓃱  sûr [[𒃲]] ĝir ǧir 𒊩𒇷𒅖  
 SAL4	|	[[𒋡]] | shekel / Kilo k  
 SAMANX	|	[[𒂠𒁍𒂠𒉣𒂠𒌅]] | lol  
-SANGA2	|	[[𒊫]] |[sanct](𓋹) saĝa2 = [12x] priest  
+SANGA2	|	[[𒊫]] |[sanct](𓋹) saĝa2 = [12x] sage, priest  𒊕𒁓 saĝbur 𒊺𒉇  𒉣𒈨𒅤;𒉣𒈨
 SAR	|	[[𒊬]]|[[shar]] 👑 [[𓈙]]𓏤𓈉 garden 𓋓  
 ṣe  | [[𒍢]]  
 SE2	|	[[𒍣]]|zieh ↑ 𒍣 ZIⁿ ZEⁿ 10 𒋧 SEⁿ  

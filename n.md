@@ -20,6 +20,8 @@
 [[𒊩]] nun nin  
 [[𒉣]] NUN 𒉪 难 男 nán/nán strong / male 𒉣 •MAN 𒉩 ≈ 𒈑  ≈ 𒇽 in  𒈈 = 𒉩𒆠  
 [[𒉈]] NE  
+[[𒃻]] NINDA
+[[𒉒]]  NINDA₂	
 [[𔕴]] NEG 𔕶 NEG₂ ná 𔕵 NEG₃ negation 𔓙 𓅐 𓇳 𓆃 ⲛⲟϣⲉⲣ نَسْر nasr  
 𜎂 most helpful ligature in Linear-B Cypriotic 𐠚 Elamite 𜎂 and Indus :   
 

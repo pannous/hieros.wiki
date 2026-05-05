@@ -5,7 +5,7 @@
 
 Adhil ξ “الذيل” (al-dhayl) “train” or “tail” @ Andromedae / Pegasus  
 
-1. 𓄜 தோல் tōl	തൊലി t̪oli തോല് t̪oːlɨ̆  തോൽ t̪oːl (hide)  
+1. 𓄜 தோல் tōl	തൊലി t̪oli തോല് t̪oːlɨ̆  തോൽ t̪oːl (hide) 𓄢 ≈ 𒌀 ⋍ 𓏴 ≈ 𒁁 til τέλος tail "end"
 2. 𓋴 𓂧 𓄢 stert  
 3. 𓐍 𓃀 𓋴 𓇋 𓇋 𓏏 𓏥 , 𓐍 𓃀 𓊃 𓏏 𓄢 •cibasitu 𒍦𒁀𒌅	#zibbatu 𒆲  
 4. 𓐍 𓃀 𓄢 kvn 𒆲 kun 𓃡 κύon kalb chienab ዘነብ zänäb  
@@ -59,6 +59,7 @@ de lape تعلب taʿlab תעלא taʿlā ([[fox]])[[tail]]
 𓌸 𓂋 𓂋 𓇋 𓇋 𓏏 𓆊 κροκόδειλος makrokrodeir मकर makara™  𓂧𓂋𓄛 > θήρ tier ga.great tail 𓄢
 
 
+𓄢 ≈ 𒌀 ⋍ 𓏴 ≈ 𒁁 til τέλος "end" “to bring to an end” talî @ Zazaki <> 𓄜 𓄛 𓄢 tail
 
 # fin ≈ w
 𒈲  ≈ 𒁍𒍦𒌋  evä  թև tʻew tail

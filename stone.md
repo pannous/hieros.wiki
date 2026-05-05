@@ -113,3 +113,5 @@ remnants of some lost syllable xor article
 # Lebanon
 𒆳𒆗𒈾𒈾 lab-na-na Lebanon / Canaan
 𒆷𒁉𒅔 la-bi-in building  <> AnBau 𓊅 
+
+𒍣 𒀀𒂔𒇲 zi.ummud zimrûd ᶻemerald @ Kurdish

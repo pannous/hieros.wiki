@@ -1,4 +1,4 @@
-# dunkel > dark  
+# dunkel > dark
 
 𒂄 	DUN dunkel dark 𒂄 dur9 𒀲𒀴 dur3 "donkey"  
 
@@ -27,8 +27,11 @@
 
 dunkel > dark germanic [[nr]]/[[rn] [[shift]]  
 
+𒀭𒃲;𒀭𒋼	ᵈan-gal;an-gal₅	 ᵈangal	spot, marking •dunkel	mancha > macula mark <> 𒀭 ≈ stain
+𒀭𒈪	an-ĝi₆	anĝi	eclipse 	negir ≈ night ग्रहण grahaṇa mirrored  日食 rìshí	𒀭𒈪	ᵈan-ĝi₆ <> dunkel	
+
 
 𓏏 𓈖 𓇋 [[𓀘]] | old age, grow old | > [[senior]] [[dunkel]] ⋍ [[gray]] ?  
 
-# dunkel ≈ dim ≈ dark 𓆎 chamber  
+# dunkel ≈ dim ≈ dark 𓆎 chamber
 𓎡 𓄿 𓊪 𓏲 | crocodile | champsai 𒁮𒋚 dam-šah تمساح tamsãh ⲉⲙⲥⲁϩ 𓆎 𓅓 𓊃 𓎛 𓆊  

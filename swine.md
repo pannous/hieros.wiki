@@ -22,6 +22,8 @@
 [𓆄](𓆄)[𓅱](𓅱)𓃟 swine ⇔ [[sun]] [[shine]] (rhymes)  
 
 𒈬 MUⁿ mans [[𓂸]] manhood  𓋴𓂸𓏏𓄔 šatti Schwanz (vulgar) ⇔  
+# to sow (seed)
+𒈬 ≠ 𒆲 megidaₓ 𒋰𒋾; megida magida 𒊩𒋰𒆲 mêdek "to sow" մերուն merun		#šahītu ≠ Saat
 
 󳈙  
 

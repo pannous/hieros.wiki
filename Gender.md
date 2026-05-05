@@ -1,6 +1,27 @@
 # Gender 𓄿 𓅱 𓅮 𓅭 𓅬
 See [[Pronouns]] [[genitive]] [[articles]] and [[kin]]ship  
 
+### Gender in Proto-Cuneiform
+
+回 juveniles (wool sheep) 𒃢
+回𜏃 males    (juveniles wool sheep) 
+𒊩回  females (juveniles wool sheep)
+
+𒇻𜏃 males (adult wool sheep)
+𒇻 females (adult wool sheep)
+
+𒈦   maš₂ males (young) 𓄟 
+𒈧 maš₂ males (adult) 𓋩 𓏤 𓃒 𓃶 
+
+𒉇𒋰 ≈ 𒌆𒋰 females (young)
+囗𒋰 ≈ 𒇻𒋰  females (adult)
+
+𒊩回 vs 回𜏃 
+𒊩𒃢 vs 𒃢𒍑 
+
+𒍑 NITA 男	nán man 𜏃 𜏄 𜏇 vs 𒊩 ≈ 𒆕·𒀸 ≈ ⩥ ⌲ 𐅙 𜒷  MUNUS Minne WoMAN gyne niña
+𒍑 GÌŠ ĝeš GEŠ3 [[𒂷]].𒍑 G.UŠ Geschlecht 𓂸 → [[𓂹]] [[𓂺]] ≈ 𜏃 ? 𒈮
+
 ### Gender in Linear A/B 𐀠 𐀁 𐀴
 
 𐙫 I 𐘇 A 𐘇 a 𐘯 NU neuter 𐀙 : das 𒁹 dash as 𒀸 aš 1. ein,one,ek «on» ⇔ plural -i -a -en ?  

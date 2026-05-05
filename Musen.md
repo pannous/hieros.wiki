@@ -2,8 +2,13 @@
 𓅓𓅱𓅭 Μοῦσα ⩻ mōs morals modus mode "nature"  
 𓅓𓅱𓅭 Μοῦσα ⩻ Μονθια Monthia [[mind]] manner ? Μοντια Montia [[mount]]  
 
-𒄷 𒉅 𒉆  ḪU 
+𒄷 𒉅 𒉆  ḪU  𒛽 𒛾 𒛿 𒜀 𓅭
 𒄷 𒊑 𒈽 𒈹 𒈺 MUŠ  
+
+𓅭 𓅬 󳈤  𒛽 𒛾 𒛿 𒜀 𒄷 𒉅 𒉆  ḪU  
+󳰇 󳰈 󳰹 󳵷 󳰟 󳰷 󳰸  󳰺 󳰻 󳰼 󳵸 󳵹 󳵺 󳵻 󳵼   󳰽 󳰾 󳰿 󳱀 󳱁 󴖊  
+𐦖		KA 𓅭 canard ка́чка káčka Kücken кус kus  а-кәата a-kʷʼatʼa コペチャ kopeca ዳክየ dakyä 
+𐦖 	KA 𓅬 ǵʰh₂éns ᶜgoose  হাঁস 𑄦𑄌𑄴 hāc 'duck' Kain Kin Cin canard quacker cackler
 
 𓅓 𒄷𒄭 mut   (𒀉𒌀𒄿𒄷𒄭 	it-til i-mut “an owl”)  
 

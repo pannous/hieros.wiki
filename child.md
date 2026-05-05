@@ -28,6 +28,7 @@
 
 𓅭 πῶλος pôlos “foal; young girl” Pute poulet poule “hen” Latin pullus  
 𓅭 𓇳 puer ≈ 𐩨' brˢ Bursche @ [[Halaham]] "son"  
+𓅡 𓎡 𓀀 | servant | bursag barsaq Bursche "servant"  <>  𒋚  SUBUR 𒈛 subur₂ 
 
 𓅷 𓏤 | fledgling (figurative for Child) |  
 
@@ -60,7 +61,7 @@
 
 # small
 𒌉 #zihruti ≈ chird ≈ Göre ⋍ 𓂧 χειρό ≈ 𓄡 krakki ≈ 𒋓𒊒 šer-ru 𒌉 ṣeḫrum vs [[great]]  
-𒇽𒌉𒁕  lu₂ banda₃da puny "small" "Bengel"  
+𒇽𒌉𒁕  lu₂ banda₃da puny "small" "Bengel"   
 
 
 # little lad
@@ -174,7 +175,9 @@ Unfortunately there were strong (linguistic) connections between child and serf 
 
 𒍑𒂵 bunga "Bengel"  Akk. lagu; lakû; लड़का laṛkā बालक bālak Balg  
 𒇽𒌉𒁕  lu₂ banda₃da [puny](small) banda ben born Bengel @ band [[Bund]] ⇔ brat 𓋴 𓃀 𓇼 𓏤 banda₃ wendig "wise"  
-𒁑 buluĝ 𒉽𒉽 buluĝ3 𒁆 buluĝ5 balag Balg 𓅡 𓎡 𓀀 Pfuck "foster child, novice"  
+𒇽 𒌉 𒁕  lu₂ banda₃da  banda = child @ Kurdish <> Bengel 𒆕 #bani 𒌉 BAN3 ben [[born]]
+
+𒁑 buluĝ 𒉽𒉽 buluĝ3 𒁆 buluĝ5 balag Plage-Balg 𓅡 𓎡 𓀀 Pfuck "foster child, novice"  
 
 𓇋 𓂧 𓇋 𓇋 𓏏 𓀔 girl : petite [[𐎄]] बेटा beṭā बेटी beṭī παιδί paidí παίδιον paídion בַּת bat [[born]] bambino pikin  
 
@@ -207,19 +210,25 @@ khered ⇔ 𓎼 𓂋 𓀁  خَرِسَ ḵarisa خرس ḵiris ⇔ خَرَسَ
 
 # [[nu]] 𒊩 niña niño nen nena
 τέκνον téknon  
+𒌅 #tud tracht trächtig √trag 𒌅 ṬUᵏ tuᵏ ≈ A₂UTU.DU  𒀉𒌓 𒁺  a₂'e₃ to rear  ar.ra'e₃ ≈ 'rādū ≈ #rubbû 
+𒌅 #tud 𒌅𒌓 tuᵏud τίκτω tíktō "to give birth (to), bear a child (toddler)"  
+𒌅 #tud <> 𒀉𒌓𒁺 foster-child ᶠa₂e₃UD.DU 𓃀 ≈ 𓂾 #tarbûtu ᶠuddu ≈ foster @ aster 𒌓    #tarbûtu
 
-Zazaki<PIE qeç diq tut, lorek, doman  
+# Zazaki < PIE
+𒌉 DUMUⁿ doman "Däumian"
+𒆷𒆪 laʳku "Lakai" लड़का laṛkā lorek 
+𒌅 #tud tut "toddler" 𒌅𒌓 tuᵏud τίκτω tíktō diq  <>  toğım "seed"  
+𒄯 ᵍḫuru 𒄷𒊒 ḪU.RU hûrik "Göre" < 𒄩𒊑 KU₆RI  𒀀𒄯𒀸 <> 𒄥 ⋍ 𒄨 GUR 𐕘𐔰𐕙 ġar kurio KAL ကလေး ka.le: child  
+𓐍 𓇋 𓇋 𓀒 kid 𔐰 ⋍ qātu ⋍ 𓂧 ча́до qeç "Geck"
 
 abaĝara  [FETUS]  𒀀𒁀𒃻𒊏  a-ba-ĝar-ra  "fetus" #kūbu gaba abag reverse ⇔ Göre  
 
 𒀉𒌓𒁺  a2-e3 (sic) "foster-child" #tarbûtu 𓃀  
 
-𒃶  gan   [[gene]] [[gyne]] bear young; child-bearing  
-𒌉𒁹 genna young small child jeunne  
 
 𒍑𒂵 #šerru छोरी chorī 𒀤  hibira  "son"   Hebrew ha.born #māru 𓄟  
 
-# Junge youngel  
+# Junge youngel
 𒆥 KIN 𐌾𐌰𐌽 𒆥𒄄𒀀 (𒇽lu₂) kiĝ₂gi₄a kiĝgia Gänger гоне́ц gonécᶥ Küngel ᵞangel ἄγγελος ʰángelos "messenger" ⇔ Kunde  
 
 
@@ -243,3 +252,7 @@ abaĝara  [FETUS]  𒀀𒁀𒃻𒊏  a-ba-ĝar-ra  "fetus" #kūbu gaba abag reve
 𓈙 𓂋 𓅪 𓀀 | lad, younger son| chird ⇔ shord child! +++ shir 𓈙𓂋𓅪𓀀 small (𓂋 as 'Maul')  
 
 𒍨 ZIQ ZIK زِک zik زِگ zig "abdomen" sack √Zeugung @ Kurdish  żaqq @ Malta شِکَم шикам šikam 𐭠𐭱𐭪𐭬𐭡  @ Persia
+
+𒄷𒊒𒌝;𒄷𒊒;𒀀𒄯𒀸;𒄷𒀸;𒄯   hu-ru-um;hu-ru;a-hur-rum;hu-rum;huru   hurum junior, social inferior; children   𓐍 𓇋 𓇋 𓀔 छोरी chorī 𒄷𒊒 ḫu.ru 𒄯 ḫuru     #ahurrû;lillidu 
+𒄩𒊑𒅖𒋫;𒄩𒊑𒅖𒌈   ha-ri-iš-ta;ha-ri-iš-tum   harištum woman in childbirth  christa(dame)?    #harištu 
+<> 𓈟𓏏𓁐 ḫīrat heirat- "wife" < šarat 𒊬𒋥 šar-rat "queen" 

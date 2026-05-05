@@ -6,6 +6,9 @@
 [[𓏐]] 𓎡𓎛𓄿𓏐 √cook carne comida ჭამა č̣ama 餐 cān (a meal)  
 [[𓏶]] 𐌼𐌰𐍄𐌹𐌳 Mast 𓏶𓃒 𐎎𐎏 meat mange Mahl ماكلة mākla מָזוֹן mazón  
 [[𓇬]] #wmnw mange 𓇬 𓀁 𓅱 𓏒 𓏥 Mahl  
+[[𓎲]] ≈ 𜐪 ne nān ≈ 𒃻 ninda in early form 
+[[𓎟]] ≈ 𓎲 ≈ 𓎟·𒄭 ḪIᵏall okul okel <> 𒅥 KU2  খা kau "eat"   ...
+
 
 𒀜𒁕 ᶠad-da ᶠadda fodder, animal food 	ađđina 'a fodder grass' Elamite / Brahui  
 

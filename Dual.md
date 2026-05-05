@@ -2,7 +2,7 @@
 
 [[doubling]] has special orthographic provenance:  
 
-𓏏𓏏 Teti² ≈ Tyréis 𓈋 天边 𓈌  
+𓏏𓏏 Teti² ≈ Tyréis 𓈋 天边 𓈌 ≈ 󴃱 𒌓 utu  󴃙 󴈗 󴌚 󴈘 󴈙 󴈚 
 
 𓈋 2 double  < dabr ⋍ደብር ⋍ ⲧⲱⲩ tvr 𒋛𒀀	diri 𓈋 > tell 𓏏𓏏 󴄬  
 

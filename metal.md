@@ -394,7 +394,9 @@ Metals are part of a syllable carousel, revolving around roots for 'shine':
 
 [[𒆬]] Kyros Chryseo χρύσεος ⇔ γυρος Gyros 𓐍𓋴𓋞  
 𓐍𓋴𓋞  χρύσεος gold  
-𓐍𓋴𓃀𓂧𓈒𓏥 Kaspian KurSpat (lapiz lazuli)  𒍝𒆳 zagin 𒎎𒍝𒆳 na4 za-gin3  "shining; lapis lazuli" #uqnû  
+𓐍𓋴𓃀𓂧𓈒𓏥 Kaspian KurSpat (lapiz lazuli)  
+𒍝𒆳 zagin zerqîn @ Kurdish 𒎎𒍝𒆳 na4 za-gin3  "shining; lapis lazuli" #ᶻuqnû  
+𒎎𒍝𒆳 zagin ≈ 𓐍 𓋴 𓃀 𓂧 𓈒 𓏥 reverse  
 
 
 # Kaspian
