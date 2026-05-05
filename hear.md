@@ -4,6 +4,8 @@
 𓋴𓅓𓂸𓏏𓄔 | hear | ሰማ säma שָׁמַע shamá'  𒅖 ≈ 𒊺𒈬  šemû 𒅆𒈨𒂊 šimee سَمِعَ samiʿa ⇔ 
 𓋴𓅓𓂸𓏏𓄔 | hear | semantic sense <> shame 𓂸  
 
+𒈨  ≈ 𓄓 sema ≈ zu₂me 𒅗𒈨 inn 𒅴 <> [[hear]]
+
 𒅖𒈠𒀀 ʰiš 𐌷𐌰𐌿𐍃 hörs "hear" 𓄔 𓃹 
 
 𒄩𒋛𒋢 	ḫa-si-su հասկ hask  (𒋢 kuš ☑) “ear” +++

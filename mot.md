@@ -25,6 +25,7 @@ mot < mond "say, tell!" ⇔ ment 𓄣 mind
 
 𓅓 𓆓 𓂧 motto ⇔ mi[[dice]] “as one says”  
 
+𒈨  ≈ 𓄓  мез mez me.zu₂ 𒈨𒅗 in 𒅴 миц mic mihi "tongue" <> 𓌃 mot mund
 
 𒌝𒈠 ᵠumma pheme  
 𒌝𒈠 woman ⇔ gymna  
