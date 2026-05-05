@@ -6,6 +6,8 @@
 
 𐀒𐀫𐀜𐀸𐀭 ko-ro-no-we-sa  κορωνόFεσσα (κορωνός  •curve •crook •crown   (pot decoration)‘ko-ro-nο-’ like: (κορωνός= curved,crooked/κορώνη= sea-crow  
 
+𒃲𒌺;𒆥𒃲	kingal;kin-gal	kingal	grandee; crown authority
+
 
 https://en.wikipedia.org/wiki/Crowns_of_Egypt  
 

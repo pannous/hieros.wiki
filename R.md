@@ -5,6 +5,7 @@ r ≈ l   ɽ ƪ ł ƚ ɿ
 r ≈ ǧḫ  ˁ ⲩ ɤ ɾ Ր ɼ ŕ  
 𓂋 ⋍ 𜏳 𜏴 𜏶 𜏷 𜏵 𓇳 re/ri/ir in Elamite  
 𓎫  ⋍ 𜏿 lu lund lentil Länder 𓇾  
+𓎫  ⋍ 𒢕 𒢖 𒢗 𒢘 𒢙 leave ?
 𐩧 resh @ old arabic vs 𐤓 [[raš]] 𜑽 𜑾 𜑿 𜑻 PU
 ⵔ R @ Berber  
 𓇳 RA REЯ  

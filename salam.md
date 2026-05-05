@@ -1,3 +1,4 @@
+𒊨 shur2  šur₂ “sure” "calm" > [[salam]]
 [[𓊵]] hotep هَادِئ hādiʾ  
 𓎼 𓂋 𓀁 | silence | Grimm & خرس ḵiris Gram & Groll / ϱro➙ Ruh! ⇔ DE/SEM++ / qarar @ SEM! ← /  
 𒁲 ☮ 𒊩 SAL [[salam]] < Garam 𓎼 𓂋 𓀁  

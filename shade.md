@@ -5,6 +5,9 @@
 𓆄 𓅱 𓇋 𓇋 𓏏 𓇳 | shadow, shade | ⋍ shwid ☑  
 𓆄 𓅱 𓏏 𓇳 | shadow, shade | 𓋺 𓏏 𓏤  
 
+𒊨 shur2  šur₂ 𒩏 𒩐 𒩎 Schur [[hair]]
+𒊨 shur2  šur₂  @ šure 𓆄 𓅱 𓇳 [[shade]]
+
 𒀭𒊨  ˢan-dul3 𒀭𒊕 an-dul7  "shade" #şulūlu •shadulu  
 
 𒄑𒀭𒊨	ĝeš-an-dul₃	ĝešandul	tree shade  

@@ -9,6 +9,9 @@ tag < [[track]]
 𒋳 TAG  
 𒁖 TAG2  
 𒋺 TAG₄ ≈ 𒍠 ZAG  
+𒩖 𒩗 𒩘 𒩙 𒩚 𒩛 𒩜 𒩝 tag
+𒩞 𒩟 𒩠 tak
+
 
 [[𒌓]] Tag  
 
