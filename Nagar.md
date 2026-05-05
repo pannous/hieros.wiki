@@ -6,7 +6,7 @@
 
 [[𒉄]] NAGAR [[𓋹]][[𓈖]][[𓐍]]  
  
-𒉄 NAGAR נגר ܢܰܓܳܪܳܐ naggārā נַגָּרָא nagārā nagoro نجار naggār nacar @ Kurd "carpenter"  
+𒉄 𒤳 𒤴 NAGAR נגר ܢܰܓܳܪܳܐ naggārā נַגָּרָא nagārā nagoro نجار naggār nacar @ Kurd "carpenter"  
 
 𓌴𓊖 Nagar 1. Neo-Gar ⇔ Novgorod, New York ( new gorky, newcastle, Neustadt )  
 𓈖𓊖 Nagar 1. Nau[[Kar]] ⇔ Naukratis  
@@ -68,3 +68,6 @@ East of the mound lies a dried lake named "Khatuniah" which was recorded as "Lac
 𒈾𒄖𒌑 na.GU-U 'that district'  𒈾𒄀𒂊 naᵐge-e "district" nome [[name]] [[Gau]] 
 
 𒌋𒌓𒆤;𒌋𒌓𒆤𒃻	niĝar  cella, shrine	negro : dark		#kummu 
+
+𒥄 NESAG2 𒋃 ≈ 𒂗 en
+𒥅 NESAG2 𒋃 ≈ 𒂗 en

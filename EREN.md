@@ -3,4 +3,4 @@
 
 𒂟 EREN2	⇔ 𓇓 ?  
 
-𒂡 EZEN
+𒂡 EZEN 

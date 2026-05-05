@@ -1,3 +1,4 @@
+𒛽 DAR drake duck 𒁯
 𓅭 ≠ 𓅬
 𓅿 | (used in offering formula) duck, bird (in general) |  
 [𓅭](𓅭) 󳳐  
@@ -19,7 +20,7 @@
 𓅭  •puer parrulo papero Erpel drake πάπια pápia bibi  
 𓅭𓏏 part duck, bird piteri ɸatar فتاة fatat in 𒊩𒀾𒃼 [[π]]ṭīr 𓅂 πετεινόν  
 𓅬𓏏 patë బాతు bātu "goose"  
-𓅭𓏏 _𒉺𒋢 	pas'pa-su "duck"  
+𓅭𓏏 𒉺𒋢  ?-pas'pa-su "duck"  
 𓅭𓏏 pato bātu bat เป็ด bpèt pet ⚲ "drake" ♂ / "duck" ♀ 𓂧 𓎼 𓇋 𓇋 𓏏 𓅭  
 𓅭𓏏 bat ⇔ 𓂧 𓎼 𓇋 𓇋 𓏏 𓅭 "bat"  
 𓅭𓏏 pato 𓄿 𓊪 𓂧 𓅬 ꜣpad  

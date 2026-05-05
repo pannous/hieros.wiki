@@ -64,3 +64,5 @@ der < ter : aeternus “eternal”  aeviternus  *h₂eyu-* ewig-[[turn]]ing
 𒇯𒁺 du₆re √[[dura]] s'duraⁿ "strengthen"  
 
 𒁱 durahₓ 𒌅𒊏𒄷 	tu-ra-ḫu "mountain goat" [[deer]]
+
+𒄙 𒝹  bond, knot, rope <> dura

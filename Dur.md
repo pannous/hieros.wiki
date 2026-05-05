@@ -1,6 +1,6 @@
 # [[Dura]]
 
-DUR	 𒄙
+DUR	 𒄙 𒝹 
 DUR2	𒂉
 DUR3	𒀲𒀴
 DUR7	𒁍

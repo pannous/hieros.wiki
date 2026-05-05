@@ -101,3 +101,5 @@ young and old
 𒊮 bir₇ 𒊶 bir₆ 𒊳 bir₉	break, bir @ Kurdish "shred"
 
 𒉈 bar₅ne 🔥 burn 𒉋 BIR₉ burn [[𓊮]] berdan @ Kurd  𒄭 @ 𒀊 oven  
+
+𒈥 mar ⋍ [[𓌸]] [[𓌻]] "shovel, spade"  mer @ Kurdish

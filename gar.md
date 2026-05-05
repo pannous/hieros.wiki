@@ -3,11 +3,11 @@ Soft gamma
 [𓋴](𓋴) 𓂋 𓏮 𓃱 giraffe  
 [𓋳](𓋳) [gar](gar)ment gameⁿ  
 [[𓊮]] gar ⇔ [[charm]]  
-[[𒐼]] =  
+[[𒐼]] 𓎟 ≈ 𒐼 ≈ 𒟯 GAR ≈ 𒟳 gar₃
 [[𒃻]] GAR 𒈟  𒀀𒃻 a ĝar irrigate  
 [[𒄫]] GAR2 GAR₂ GÁR GIR KIR [[cry]] [[𓅃]] HOR [[𒄷]] [[𒄩]] KU/ḪA® carp Coy  
 [[𒃼]]   GAR3 GÀR ḳar  
-[[𒈖]] 	 GAR5  
+[[𒈖]] 	 GAR5 <> 𒟳 gar₃ 
 [[𒇬]]   LAGAR  
 [[𒋞]] gar8  
 𒂷𒂷 ĝar < ĝa2-ĝa2  

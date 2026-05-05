@@ -8,6 +8,7 @@
 ܡܪܝܐ  māryā "Lord" ≈ Mark ≈ [[malik]] [[king]]  
 
 𓅓 𓂋 | overseer | mayor major mayer მმართველი mmartveli ⇔ admire mire miracle 𓁹 𓌵  
+𓅓 𓂋 | overseer | مُدِير mudīr مُدِيرَة f mudīra
 
 𓅓 𓂝 𓎡 𓏜 | guard, protect | mꜥk | Ar. ملك malik "king/ruler"; מֶלֶך melek; Akk. malku; 
 𓅓 𓂝 𓎡 𓏜 | guard, protect | em.rakṣa "to guard" @Skt.  ;PIE *h₃reǵ-* "to rule" 

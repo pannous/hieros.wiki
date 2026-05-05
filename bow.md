@@ -64,3 +64,6 @@ Rasputin: debauchee Wüstling (de) m, Verführer (de) m,  Lüstling (de) m
 ⲫⲓϯ 	 	f. bow (arcus)  
 
 ⲕⲁⲗⲁⲛⲕⲁϩ ↔ ⲕⲁⲗ 	 elbow ⇔ Knie-Kehle Keil  
+
+𓎛 𒂟 ухӑ uh̬ăᵐ arcuᵐ
+𓎛 𒂟 erem "army" 𒌯 erim7 erin9 𒞎 ERIM 𒞏 ERIM1 𒞐 ERIM2 󵀘𐇚 󲄲 󲋼 󲋾 𒉼 𓌔 𓌓 𓌒 𓂚 𓐮 𓌕 𓀎  󳒌 󳒍 󳒎 

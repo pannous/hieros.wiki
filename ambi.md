@@ -90,6 +90,7 @@ bein⇔jaMB
 
 
 𒈥 mar/bar [[ambi]]valence  
+𒈥 mar/bar mer/bêr "shovel" <> pāla  s'mart s'part
 
 [[𒈥]]𒄩𒅆𒆠 Marhashi ⋍ [[Mergar]]  
 [[𒈥]]𒄩𒅆𒆠 Parhasi Persia!  Akkadian:  𒁀𒊏𒄴𒋧𒆠 Parahshum  

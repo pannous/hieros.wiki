@@ -5,6 +5,8 @@
 [[𒋙]]  
 [[𓏲]]
 
+𒋢 𒧷 𒧸 𒧹 𒧺
+
 𓇓 𓅱 / 𓇓 𓏲 [[su]] [[se]] [[sein]] 𒋳𒑑 suv-va "him"  
 
 SU | sign | meaning  

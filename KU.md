@@ -1,4 +1,9 @@
-𒆪 𒄩  
+𒆪 𒢥 𒢦 𒢧 KU Krug
+𒄩 𒢪 𒢫 𒢬 𒢭 KU₂ cod
+𒆬 𒢨 KU₃ KÙ KUʳ  
+
+𒆳 𒢮 𒢯 𒢰 𒢱 𒢲 KUR
+
 ŠAR 𒊬 < •[[SCAR]] (in) scribe  सब्ज़ sabz  
 ḪI | [[𒄭]] | ≠ [[𒆸]]  
 

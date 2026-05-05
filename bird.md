@@ -152,3 +152,6 @@ Bulis Βοῦλ-ις long-beaked bird that pecks out the eyes of fish. =>  pounx
 
 to fear	тæрсын (tærsyn )		tearse dread  
 
+
+
+ 󳲌 󳲍 󳲎 󳲏 󳲐 󴈼 󴈽 󴈾 󴊁 bird name

@@ -456,3 +456,5 @@ killings?
 Haugr ≈ hill knoll @ Old Norse 
 
 𒍠𒃻𒊏	zag-ĝar-ra	zagĝarra	shrine 	<> ziggurat sanker sanktuary		gorr ziyarat @ Kurdish
+
+𒂷 𒞮  GAʳ ≈ 𒡇 𒄥 GUR 

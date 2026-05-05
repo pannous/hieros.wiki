@@ -99,3 +99,5 @@ see [[sword]] : [[machete]] μάχαιρα mákhaira ma.ǧər μελία melía 
 𓍋 𓅓 𓂋 𓅪 mer in Schmerz "pain"  
 𓍋 𓅓 𓂋 𓅪 mer in δῆγμα dêgmaʳ stigmaʳ "sting"  
 𓍋 𓅓 𓂋 𓅪 mer in mourning "pain"  
+
+𒁍 buʳ bur₁₂ 𒛵 BUR2 ☑  

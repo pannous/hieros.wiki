@@ -1,5 +1,5 @@
 BARA 𒆸  
-BARA2	𒁈  
+BARA2	 𒁈  
 UBARA	𒂬  
 
 𒁈 = 𒆸 𒉽 𒆦⁴ bara…[[gunu]]  

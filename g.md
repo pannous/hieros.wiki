@@ -284,3 +284,10 @@ ug₅ = 𒂦
 ug₇ = 𒁁  
 ug₈ = 𒈕  
 
+
+
+𒟙 GAAR2
+𒟚 GAAR1
+𒟛 GAAR2
+𒟜 GADA
+𒟝 GADA GUNU ???

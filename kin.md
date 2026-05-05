@@ -1,7 +1,7 @@
 [[𓌢]] 𓈖 syn 亲 qīn/qìng XIN 心 [[KIN]] ♡ 𓄡 
 𒆠𒉌 qi-ni kin  
 [[𒁶]]𒋾 kimtu  𒁶𒌅 	kim-tu common kin'dom “family”  
-[[𒆥]] KIN	𒇐  
+[[𒆥]] KIN	𒇐  𒢔 KIN
 [[syn]] [[con]] [[com]] [[gyne]]  οικογένεια oikogéneia  
 [[𒌉]] kin(der) ⇔ Bund in 𒁮𒌉𒁕	damᵘban₃da	wife  
 

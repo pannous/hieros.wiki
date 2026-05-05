@@ -103,3 +103,5 @@ Vega eye of Eagle(≈Swan) polar star 12000 BC!
 𒓳 	LAK-449·IGI
 𒔐 	LAK-648·IGI
 𒔑 	LAK-648·IGI GUNU
+
+𒁲 𒄭 𒋰  𒜔  𒜕 di?

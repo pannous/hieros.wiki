@@ -2,6 +2,8 @@
 [𓂻](𓂻) 𒄊 
 [[𓈝]]  𓈙 𓂻 sh.ir ≈ [[gir]]  
 [[𒄊]] gir₃ 𓂻 جري gerī courier "run"  
+𒄊 ≠ 𒠒 GIR 𒠔 GIR 𒠕 GIR2
+
 [[𒁽]] gir5 courier carrier @ 𓂻 𓏮  
 [[𒁺]] gir7	courier carrier	"runner, trotter"  
 [[𒆭]] kur₉, ku₄ /kur/ 𓂻 GIR courir "enter"  

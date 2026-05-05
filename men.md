@@ -2,6 +2,13 @@
 
 𓏠 𓈖 𓃒  ≈ 󱁕 𔒁 𔑾 miⁿ  
 
+𓉧 mansion 𒤋 MEN 𒤌 MEN 𒃞 MEN 𒤍 MES mesa 𒤎 MIR 𒤏 MIR Mayor
+𓉧 mason maison 𓉔 ⋍ mansion manzil@AR 𓉧 ⲙⲟⲛⲏ < ⲙⲁ ⲛⲟⲩⲱϩ > מָעוֹן ma'ón  
+𓉧 ⲙⲁⲛ- 𓅓 gerund locative, e.g. monastry  
+𓉧 ⲙⲁⲛⲥⲱⲛϩ 	 m. place of binding, prison ϫⲓⲛⲥⲱⲛϩ 	 m. binding, ⲥⲟⲛϩ⳼ ↔ ⲥⲱⲛϩ 	 to bind  
+
+
+
 𓄣 闷 [[mind]] myslь “idea, thought” 
 
 𓌃 𓂧 mot mythos מלתא melthā meltho "word" < #mn̩d < [[mund]] [[mind]] [[manu]] 𓂧 
@@ -11,10 +18,6 @@
 𒉌 •nait < •mat •mãt < #mindê in 𒂍𒉌𒂶 por.mat.gara > formatgeria √ferment ☑  
 
 𒌑𒈠𒄠 ú-ma-am beast  
-
-𓉧 mason maison 𓉔 ⋍ mansion manzil@AR 𓉧 ⲙⲟⲛⲏ < ⲙⲁ ⲛⲟⲩⲱϩ > מָעוֹן ma'ón  
-𓉧 ⲙⲁⲛ- 𓅓 gerund locative, e.g. monastry  
-𓉧 ⲙⲁⲛⲥⲱⲛϩ 	 m. place of binding, prison ϫⲓⲛⲥⲱⲛϩ 	 m. binding, ⲥⲟⲛϩ⳼ ↔ ⲥⲱⲛϩ 	 to bind  
 
 
 [[𓅱]] [[𓀀]] mon mine mein  

@@ -1,4 +1,4 @@
-# dark [[𓐍]] gray ⇔ Kerker  
+# dark [[𓐍]] gray ⇔ Kerker
 
 𒅤 𒅸 𒊝 #adāruᵏ دَاكِن dākin darkness  
 
@@ -18,7 +18,7 @@ dare = dark night [[𓇰]] @ Hausa ⇔ dusk dawn
 
 𒈪 GIG kukku₅ 𒈪𒈪 kuku₁₀ kaka κακο = dark => [[bad]]  
 
-
+𒂂 𒝸 DUGUD •dick ≈ •Dickicht dark
 
 𓆎 ≈ 𒆚 KÁM ≈ 𒃶 KÁM in 𒃶𒅆 darken  
 
@@ -79,7 +79,7 @@ no light in the darkness
 𓎡 𓎡 𓅱 𓇰 | darkness | kala=black kaka=bad  +++  
 𓎡 𓎡 𓅱 𓇰 𓄥 𓅱 𓇰 | twilight | ⇔ quiet 𓎡 𓏏 𓎡 𓏏  
 
-# 𓎡 K⇔T change  
+# 𓎡 K⇔T change
 
 𓎡𓎡 T-K shift:  
 𓎡𓎡 kako  
@@ -122,5 +122,5 @@ dark ⇔ Dreck @ [[track]]
 abbununnu  [DARK DAY]  𒌓𒄷𒄭𒉣  abbununnu  "dark day" #ūmu da'mu dämmer dim dark noon nong  
 
 
-# [[dunkel]] ≈ dim ≈ [[dark]] 𓆎 chamber  
+# [[dunkel]] ≈ dim ≈ [[dark]] 𓆎 chamber
 𓎡 𓄿 𓊪 𓏲 | crocodile | champsai 𒁮𒋚 dam-šah تمساح tamsãh ⲉⲙⲥⲁϩ 𓆎 𓅓 𓊃 𓎛 𓆊  

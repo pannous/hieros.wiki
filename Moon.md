@@ -8,6 +8,8 @@
 
 𒈬 MUⁿ ≈ moon in  𒀸𒐑 ≈ 𒀸 𒌋𒌋𒌋 [[𒌍]] 𒈬𒀭𒈾 sanat "year" vs Monat 2*30* 𒐑 60 days / 6 double moons  
 
+𒤟 MUNU3
+
 𐀕-𐀜 me-no meno moon month 𐂵  
 
 󴃯 𓄟 𓊃 Achmose Amosis, Aahmes "Iah (the Moon) is born" 

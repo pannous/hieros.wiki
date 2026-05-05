@@ -1,4 +1,4 @@
-[Kish](https://en.wikipedia.org/wiki/Kish_(Sumer)) [[𒆧]]𒆠  
+[Kish](https://en.wikipedia.org/wiki/Kish_(Sumer)) [[𒆧]]𒆠  𒢢 KISH
 
 First city after the flood (Nippur), maybe most important Sumerian city.  
 

@@ -1,6 +1,7 @@
 [[𓃗]] Pegasus 𓊃𓊃𓅓 'ass-mare  
 [[𓃗]] ה.por™ ≈ Pferd [[bull]] 馬 ば ba バ ba in 𓂧𓃀𓃯
 [[𓃗]] mare mère ♀  
+[[𓃗]] ≈ 𒈜 𒤿 ≈ 𒢢 𒆧 KIŠ  𓃗·𓆃 ?
 [[𓃘]] mule male ♂  马驴 mǎlu 牡骡 mǔluó  
 [[𓃘]] [[𒀲]] ANŠE onager ass  
 󲏞 󲏘 󲏙 󲏚 󲏜

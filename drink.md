@@ -72,3 +72,5 @@ vs 𓏏 𓐍 𓏌||be drunk, drink deep|
 𓋴 𓅨 𓂋 | drink | 𓅨≈𓅂 大≈太   שָׁתָה šātā "to drink"; Akk. šatû "to drink"; Ge'ez ሰተየ sätäyä 
 𓋴 𓏏 𓇋 | pour out | #stj schütt שָׁתָה šātā "to drink" (pour into oneself); Ar. سَقَى saqā "to water, pour" 
 𓋴 𓏏 𓇋 | pour | #stj σπένδω spéndō "to pour libation"; PIE *spend-* "to libate" 
+
+𒉆 BIR₅ bird 𒤵 𒤶  𒤷 boire [[drink]] <> 𒉆𒅥  nam-gu₇ ˢʸnamgu eating  𓋴 𓅨 𓂋 drinking  

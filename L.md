@@ -29,6 +29,8 @@ Other L's (contextual) (component)
 
 𒾗 𐠑 li •Elle L 𒇲 𒇳  LAL  
 
+𒅋 𒡠 IL lay legs 𓄗 𔒗 li₃/lìᵍ •leg 𔒖 LIₓ 𓄙 RE 𓏯  𓃀
+
 IL  𒅋  
 IL2 𒅍  
 IL3 𒀭  

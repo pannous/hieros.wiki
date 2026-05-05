@@ -1,5 +1,5 @@
-# lum  
-
+# lum
+𒣥 LUM
 𒈝   LUM / gum / num2  
 𒈞   LUM / LUM  
 𒈟   LUM / LUM GAR / GAR  

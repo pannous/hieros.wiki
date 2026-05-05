@@ -13,7 +13,7 @@
 
 𓆛 cod vs 󳺢 carp 𓈰 #Kha  
 
-𓆜 gir @ [[Proto-Cuneiform]]  
+𒄊 ≠ 𒠒 GIR 𒠔 GIR 𒠕 GIR2 𓆜 gir carp @ [[Proto-Cuneiform]]
 
 𒄫 piš ⇔ 𒄩 fish    (𒈦𒄷𒌋𒉿𒄿𒀀𒀸 parḫūwayas ⋍ fish ) > ዓሣ ʿaśa fish @ wasser  
 

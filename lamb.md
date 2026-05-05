@@ -1,6 +1,6 @@
 # lamb ⇔ [[elam]] ⇔ [[ram]] ?
 
-𓃙 lamb  
+𓃙 lamb 𓃚 
 
 𓃙 lambida "thirst" 𓇋 𓃀 𓃙 𓏏 𓀁  
 

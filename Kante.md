@@ -1,3 +1,5 @@
+𒢔 KIN Kante 𔑂 [[Hand]] <> 𒚕 𒀉 
+
 [[𓂝]] Kante > [[Hand]] quant count quint [[5]] quaddel 𒂠 ḫun™  
 
 𒆂	𒅗𒋃 𒅗𒁺 KA.DU "Kante"  

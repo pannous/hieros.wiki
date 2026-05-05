@@ -1,6 +1,7 @@
 [𓉻](𓉻)  
-[[𓂞]] da ⇔ [[dom]] [[𓂟]] ϯⲙ (give) [[don]]  
-[[𒁕]] DAᵘ Daumen Dauer  
+[[𓂧]] 𒛷 DA
+[[𓂞]] da ⇔ [[dom]] [[𓂟]] ϯⲙ (give) [[don]] 𒛸 DA 𒛹 DA 𒛻 DAM ?
+[[𒁕]] DAᵘ Daumen Dauer 𒛶 DA
 [[𒆕]] DU/DA3  
 [[𒌇]] DU  
 [[𒁖]] DAG Dach dacia  

@@ -6,6 +6,7 @@ Kante vs Carpe
 𓂝 𓂞 𓂡 𓂠 𓂦 𓂡 𓂢 𓂟 see [[arm]] [[manu]]  
 
 𒚕 𒀉 
+𒠶 𒠷 𒠸 𒠹 𒆏
 
 𔑁𔑂𔑃𔑄𔐺  
 𔐨𔐩𔐸𔐹𔐪𔐫𔐬  

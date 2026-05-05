@@ -1,4 +1,7 @@
 [[𓂡]] [[𓂞]] 𓂩 𓂫 [[𓂧]] 𓂦  
+[[𓂧]] 𒛷 DA
+[[𓂞]] da ⇔ 𒛻 DAM [[dom]] [[𓂟]] ϯⲙ (give) [[don]] 𒛸 DA 𒛹 DA
+[[𒁕]] DAᵘ Daumen Dauer 𒛶 DA
 
 Deen see [[Deem]] "judge"  
 

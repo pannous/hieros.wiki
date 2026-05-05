@@ -244,3 +244,8 @@ Unlikely: 't' modifier
 
 # semitic marker
 𒉈 NEᵒ [[new]] 𒉋𒀸 nēwas [[𒉋]] #edēšum "new"  
+
+
+𒣪 ma₂ 𒈣  󴏢
+𒣫 MAGUR 󴏿 𓐍
+𒣬 MAGUR 󴎥 󴎤 󴏼 

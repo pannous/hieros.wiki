@@ -14,6 +14,12 @@
 𒄑𒈣 marine  
 𒄑𒈣𒋾𒆷	ĝeš ma₂ti-la lifeboat  
 
+𒣪 ma₂ 𒈣 
+𒣪 MA2 󴏢
+𒣫 MAGUR 󴏿
+𒣬 MAGUR 󴎥 󴎤 󴏼 
+
+
 [Beden](https://en.wikipedia.org/wiki/Beden) Beden-seyed Beden-safar  
 
 In the hierarchy of important [[inventions]], boats and [[oar]]s are difficult to rank.  
