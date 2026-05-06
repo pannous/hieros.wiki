@@ -2,6 +2,8 @@ Tail 𓄢 𓄜 𓄛 < [[tear]] [[Track]] [[drag]]
 Teil [[2]] [[dual]] entzwei  
 [𓊒](𓊒)  [[cut]] < geteilt? Hebrew: abdil  
 
+𒩧 TILLA2 Teil 𒀭𒀸𒀭 vs [[Tian]] trenn- vs  𒀮 Gänze gün  
+
 𒍮 thigh tuǐ 腿 Taille Teil 𒍮  
 
 𒊑 dal Teil 𒊑 Reihe row  

@@ -8,6 +8,8 @@
 [[𒋻]] TAR tear trennen [[separate]], cut off  
 𒋻 tar tear ≈ zerr zieh zuck in 𒆆  zukura "tear off"  
 
+# trenn > [[teil]]
+𒩧 TILLA2 Teil 𒀭𒀸𒀭 vs [[Tian]] trenn- vs  𒀮 Gänze gün  
 
 𒂊𒋼𒊒 	ᵍe-ṭe-ru ge[[tear]] ⇔ Güter  
 𒂊𒋼𒊒 	save, to take away  

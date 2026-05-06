@@ -1,4 +1,6 @@
-# sig  
+# sig
+
+𒦻 SIG₂ [[circle]] [[square]] 𒋠  𓐍 𒠺 𒠻 𒠼 GUG₂ 𒈖 <> 𓎡𓎡𓇰 = [[𒈪]] GIG gece 
 
 SIG	𒋝 σ sigma  
 SIG2	𒋠  

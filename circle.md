@@ -355,72 +355,18 @@ cricket (or alternatively, grasshopper) ⇔ stapel
 𓐍 𓈖 𓏏 𓈙 𓂉 𓈘 | orchard ? | ground ⋍ green garden  
 [[𓌨]] 𓂋 𓅱 𓈇 𓏤  
 
-# Out of tree words:
-𓎫 مندل mandal ⇔ מַעְגָּל ma'agál mandel  
+# square circles
+𓊖 When building-plans changed from circular to square many of the etymologies did not pick up so there was a strange break which in German is still called "Die Quadratur des Kreises"
+
+[[𒋠]] 𒧆 square SIG₂ [[circle]] 𒦻  𒦽 𒦾 𒧁 𒧂 𒧃 𒧄 𒧅 𒧇 𒧀    
 
 [[kur]] vs square [[karo]]  [[𒄯]] [[𒆠]] [[𒆸]] [[口]] kǒu  
 𓂓𓂓𓌨𓌨[[𓊖]][[𓊖]] Kerker = dungeon 둥근 dunggeun dangle dongle 党 dēng dàn:弹 dàn:蛋 dǎn:胆 𓐍𓈖𓌰 төңөлүк töngöl tangle  
 
-Turn ⇔ دایره dâyire, دور dowr (circular object)  
-ma.turn : مدور modavvar مُسْتَدِير mustadīr  
-ma.rund : 丸い まるい marui ⇔ marble  
-gömbölyű gamble bowl  
-
-շիջանակ ʃiçʰɑnɑk  𓐍𓈖𓌰 ʃəɾçʰɑn circan⋍circul  (-chen=-cul)  
-շիջանակ ʃiçʰɑnɑk  < Susana?  
-
-κύκλος kúklos cyclos  
-
-pierścień 𓂭𓈙𓈖𓍶 finger-ring ⇔ δακτύλιος daktýlios טַבַּעַת tabá'at? tab[[Rad]]  
-
-kucke [[𓏖]] [[𓏗]] look  
-
-[[𓌇]][[𓌈]]  ᶜERZ ARZ < quartz  
-
-[𓋪](𓋪)  στρογγύλος 𓈙𓈖[[𓍶]] strongúlos (round)  
-[𓋪](𓋪)  զնգալ   zŋkʰɑl 𓈙𓈖𓍶 Senkel > ci[r](rn)cle RING  
-[[𓍶]] SchnUr/Schnörkel 𓍲𓈖𓏌𓅱𓍶  
-[[𓍶]] 𓍲𓈖𓏌𓅱𓍶 שnur > [[ա]]նուր anur  
-[[𒉭]] RÍN ring/egg shape  
-
-𓀠𓀠 երկարություն  jɛɾkɑɾu.[[tion]] length, circumference  
-
-Often connected to other strong root [[Band]] [[Bend]]  
-[[𓏜]] գիրք  ɡiɾkʰ Werk ⇔ [[Band]] [Encyclo](circle)pedia  
-
-𓐍𓋴[[𓍙]] spin yarn ⇔ Kreis?  
-
-charm 𓐍𓅓𓊮 घर्म gharma warm  
-charm 𓋴𓂋𓆑𓊮 warm ⇔ worm < Gewürm GVR.ma ⇔ therma  
-
-<???> STIR  խառնել  χɑrnɛl  
-<???> RINSE   ողողել  ʋɔʁɔʁɛl  
-
-𓐍 ⋍ 𓆇 Eggr ?  
-акəтаӷь ɑkʼətʼɑʁʲ  
-კვერცხი kˀvɛrčʰxi  
-
-ყელი    qˀɛli   Kehle < Gurgel 𓐍𓐍𓄈 (cylinder)  
-
-𓐍 𓆼 𓄿 𓎸 𓏤 | bowl | Krug?  
-𓐍 𓆼 𓄿 𓎸 𓏤 | bowl | caraffe? √𓐍 circle  
-
-𓋴 𓐍 𓏏 𓌦 𓂡 | snare | scurta > cursă ⇔ Kreis Schlinge™  
-𓋴 𓐍 𓏏 𓌦 𓂡 | snare | [[𓍶]] SchnUr/Schnörkel 𓍲𓈖𓏌𓅱𓍶  
-
-⚸ kll | khr 𓆼 Ϧ x   𓐍 𓆼 𓄿 … kraus, curly, kräuseln! :  
-𓈖 𓐍 𓆼 𓄿 𓐍 𓆼 𓄿 𓐍 𓂻 | ruffle (hair) | kräuseln 𓐍 𓆼 𓄿 𓐍  ⋍⋍⋍ sträuben 2 zerzausen  
-
-krumm ⇔ cramp shrimp  
+[[𒄥]] gur "curve" => gyro #kanāšu; kanānu; kapāpu; qadādu  
+𒄥 gurgur 𒌆𒋗𒄥𒊏 tug₂ šu-gur-ra šuʳgura sarıq šgura цюрба́н cjurbán "turban"  
 
 
-
-kräftig ⇔ "rund" ?  
-
-𓐍 𓊪 𓂋 𓂋 [[𓆣]]  
-Large family of words for shrimps, crayfish, [[scorpion]]s and crabs beginning with /kaɾ/ mentioned at Persian  
-خرچنگ xarčang, “crab”  
-カニ kani 蟹 かに kani cancer < granchio < *kankros* *karkros* [[circle]] ⇔ таңқышаян (tañqışayan)  
 
 # grovel
 𒆸 kir₃ grovel 𓊌 stone (vs square !)  
@@ -486,14 +432,13 @@ twist torzió torque astorcu storcu στρίβω strívo strangle csavar סוב�
 [[𒈢]] hašhur 𒈢  #hašhûru ܚܙܘܪܐ ḥazzūrā "apple, marble, ball" "Kugel" [[circle]] < 𒄭𒂗𒍪𒊒 /ḫinzūru/  
 
 
-[[𒄥]] gur "curve" => gyro #kanāšu; kanānu; kapāpu; qadādu  
-𒄥 gurgur 𒌆𒋗𒄥𒊏 tug₂ šu-gur-ra šuʳgura sarıq šgura цюрба́н cjurbán "turban"  
-
 𓍇 𓈖 𓏌 𓏲 Schnur шнур šnur šňůra 绳 shéng 𓈖 𓍇 𓏌 𓏲 𓎛 ⲛⲟϩ noh 縄 なわ nawa "rope"  
 
 𓏲 spiral ≈ sphere  𐀒𐀑𐀩𐀊  ko-ki-re-ja κολχιρεία "spiral"  
 
 # pea
+𓅷 𓈒 | pellet | ball ⇔ phallus  
+𓂂 𓄹 | eyeball ? | ⲓⲉⲣ'ⲃⲁⲗ :  
 𒄘𒃲𒆷 	gu₂gal-la	gugala "Kugel"	chickpea?  
 chícharo "pea"  
 ცერცვი cercvi  
@@ -505,3 +450,65 @@ zirnis
 … ⇔ ዐተር ʿätär  
 
 𓅘 𓎛 𓊪 𓊌 | potter's wheel | dhoobada in Somali: giraangirta dhoobada (wheel of clay)
+
+# Out of tree words:
+𓎫 مندل mandal ⇔ מַעְגָּל ma'agál mandel  
+
+Turn ⇔ دایره dâyire, دور dowr (circular object)  
+ma.turn : مدور modavvar مُسْتَدِير mustadīr  
+ma.rund : 丸い まるい marui ⇔ marble  
+gömbölyű gamble bowl  
+
+շիջանակ ʃiçʰɑnɑk  𓐍𓈖𓌰 ʃəɾçʰɑn circan⋍circul  (-chen=-cul)  
+շիջանակ ʃiçʰɑnɑk  < Susana?  
+
+κύκλος kúklos cyclos  
+
+pierścień 𓂭𓈙𓈖𓍶 finger-ring ⇔ δακτύλιος daktýlios טַבַּעַת tabá'at? tab[[Rad]]  
+
+kucke [[𓏖]] [[𓏗]] look  
+
+[[𓌇]][[𓌈]]  ᶜERZ ARZ < quartz  
+
+[𓋪](𓋪)  στρογγύλος 𓈙𓈖[[𓍶]] strongúlos (round)  
+[𓋪](𓋪)  զնգալ   zŋkʰɑl 𓈙𓈖𓍶 Senkel > ci[r](rn)cle RING  
+[[𓍶]] SchnUr/Schnörkel 𓍲𓈖𓏌𓅱𓍶  
+[[𓍶]] 𓍲𓈖𓏌𓅱𓍶 שnur > [[ա]]նուր anur  
+[[𒉭]] RÍN ring/egg shape  
+
+𓀠𓀠 երկարություն  jɛɾkɑɾu.[[tion]] length, circumference  
+
+Often connected to other strong root [[Band]] [[Bend]]  
+[[𓏜]] գիրք  ɡiɾkʰ Werk ⇔ [[Band]] [Encyclo](circle)pedia  
+
+𓐍𓋴[[𓍙]] spin yarn ⇔ Kreis?  
+
+charm 𓐍𓅓𓊮 घर्म gharma warm  
+charm 𓋴𓂋𓆑𓊮 warm ⇔ worm < Gewürm GVR.ma ⇔ therma  
+
+<???> STIR  խառնել  χɑrnɛl  
+<???> RINSE   ողողել  ʋɔʁɔʁɛl  
+
+𓐍 ⋍ 𓆇 Eggr ?  
+акəтаӷь ɑkʼətʼɑʁʲ  
+კვერცხი kˀvɛrčʰxi  
+
+ყელი    qˀɛli   Kehle < Gurgel 𓐍𓐍𓄈 (cylinder)  
+
+𓐍 𓆼 𓄿 𓎸 𓏤 | bowl | Krug?  
+𓐍 𓆼 𓄿 𓎸 𓏤 | bowl | caraffe? √𓐍 circle  
+
+𓋴 𓐍 𓏏 𓌦 𓂡 | snare | scurta > cursă ⇔ Kreis Schlinge™  
+𓋴 𓐍 𓏏 𓌦 𓂡 | snare | [[𓍶]] SchnUr/Schnörkel 𓍲𓈖𓏌𓅱𓍶  
+
+⚸ kll | khr 𓆼 Ϧ x   𓐍 𓆼 𓄿 … kraus, curly, kräuseln! :  
+𓈖 𓐍 𓆼 𓄿 𓐍 𓆼 𓄿 𓐍 𓂻 | ruffle (hair) | kräuseln 𓐍 𓆼 𓄿 𓐍  ⋍⋍⋍ sträuben 2 zerzausen  
+
+krumm ⇔ cramp shrimp  
+
+kräftig ⇔ "rund" ?  
+
+𓐍 𓊪 𓂋 𓂋 [[𓆣]]  
+Large family of words for shrimps, crayfish, [[scorpion]]s and crabs beginning with /kaɾ/ mentioned at Persian  
+خرچنگ xarčang, “crab”  
+カニ kani 蟹 かに kani cancer < granchio < *kankros* *karkros* [[circle]] ⇔ таңқышаян (tañqışayan)  

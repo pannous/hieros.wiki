@@ -6,6 +6,20 @@
 𒄽𒊭𒋗 	•ḫu'phe-ša-šul  
 𒄽𒊭𒋗 	  a vessel  
 
+𓃀 𓈞 𓏏 𓎸 | beer vessel | 𓃀𓈞beer… bründ ⇔ brand-wein pot  
+𓃀 𓈞 𓏏 𓎸 | pot | *peh3-tlo-m ‘drinking vessel’ > Eu. 
+PIE *poh3-tlo-m → *mudlum* > mudla ~ madla ~ madlu3 ‘drinking vessel; basket ’
+𒉯 ≈ 𒉭𒀖 𒁉 ≈ 𒤒 𒤓 𒤔 𒤕 𒤖 MUD3
+
+𒭰
+𒭱
+𒭲
+𒭳
+𒭴
+𒭵
+𒭶
+𒭷
+
 𒤒 MUD3
 𒤓 MUD3 GUNU
 𒤔 MUD3
@@ -64,3 +78,10 @@
 
 𒂷 𒞮 𒞯 𒞰 𒞱 𒞲 𒞳 𒞴 𒞵 𒞶 𒞷 𒞸 𒞹 𒞺 𒞻 𒞼 𒞾 𒞿 𒟂 𒟃 𒟄 𒟍 𒟎 𒟏 𒟐 𒟑 𒟒 𒟓 𒟔 𒟕 𒟖 𒟗
 𒂷 口 kǒu 𒆍 ká 𒅗 KA <> חָדָשׁ khadásh 𓊀 gate گھر горт 𐌲𐌰𐍂𐌳 gort घर गृह gare gard 𓉔 
+
+
+𒨞 SHAKIR
+𒨟 SHAKIR
+𒨠 SHAKIR
+
+𒍀 SHAKIR ? That doesn't look right

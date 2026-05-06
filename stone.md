@@ -1,6 +1,6 @@
 𓊌 ≈ 🝙 🝚 ≠ 𓈙  
 
-𓊌 ≈ 𓈙 ĝish 𓈙 Gestein 𒠠 GISH 𒠣 𒠤 𒠥 𒠡 𒠢  𒄑  
+𓊌 ≈ 𓈙 ĝish 𓈙 Gestein 𒠠 GISH 𒠣 𒠤 𒠥 𒠡 𒠢  𒄑  𒡣 ste[[in]]
 
 𓊌 ≈ 󵆂󵦞 ≈ 石=󶍸/󶎆  
 

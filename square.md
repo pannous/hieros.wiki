@@ -7,3 +7,4 @@
 [[𒆸]]
 [[𒄭]]
 [[𓊪]]  pătrat pedrek persegi বর্গ borgo वर्गाकार vargākār  
+[[𒋠]] 𒧆 square SIG₂ [[circle]] 𒦻  𒦽 𒦾 𒧁 𒧂 𒧃 𒧄 𒧅 𒧇 𒧀    

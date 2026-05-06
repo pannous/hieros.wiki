@@ -1,10 +1,10 @@
+𒦄 𒦃 PAD [[pot]] Fass vase 𜐆 𜐂 𜐅 𜐎
+
 𓃀 𓇋 𓏏 𓎸 •pot ποτήρ potḗr ⲁⲫⲟⲧ aphot "vase" Topf deep [[reverse]] ⇔ [[cup]] [[jar]]  
 𓃀 𓈞 𓏏 𓎸  
 
 𓊶 𓏏 | censer | kꜣpt | Lat. cuppa > cup; κύπελλον kúpellon "goblet"; PIE *kewp-* "to smoke, cook"; 
 𓊶 𓏏 | censer | kꜣpt | Skt. कुम्भkumbha "pot" 
-
-PIE peh3-tlo-m ‘drinking vessel’ > Eu. *poh3-tlo-m → *mudlum > mudla ~ madla ~ madlu3 ‘drinking vessel; basket’
 
 𜎯 pi pithos 𜎰 po pot  
 𔕷 pa pot beaker base vase  
@@ -100,7 +100,9 @@ garnek ⇔ garen
 
 ποτήρ Bottich π𓎡 ?  
 
-𓃀 𓈞 𓏏 𓎸 | beer vessel | 𓃀𓈞beer… bründ ⇔ brand-wein pot  
+𒁉 BIʳ 𓎸 beer pot 𓃀 𓈞 𓏏 𓎸 𜎯 bi pi  
 
-𓃀 𓈞 𓏏 𓎸 | pot | *peh3-tlo-m ‘drinking vessel’ > Eu. *poh3-tlo-m → *mudlum > mudla
-~ madla ~ madlu3 ‘drinking vessel; basket ’
+𓃀 𓈞 𓏏 𓎸 | beer vessel | 𓃀𓈞beer… bründ ⇔ brand-wein pot  
+𓃀 𓈞 𓏏 𓎸 | pot | *peh3-tlo-m ‘drinking vessel’ > Eu. 
+PIE *poh3-tlo-m → *mudlum* > mudla ~ madla ~ madlu3 ‘drinking vessel; basket ’
+𒉯 ≈ 𒉭𒀖 𒁉 ≈ 𒤒 𒤓 𒤔 𒤕 𒤖 MUD3

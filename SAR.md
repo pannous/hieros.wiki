@@ -1,13 +1,13 @@
 Schar sehr 	 多少 duōshao ⇔ 大dà [DAR](dar)  
 
-𓆷 #SA 𒦪 SAR Saar 𒦫 SAR 𒦩 SAR ≠ 𒃮
+𓆷 #SA 𒦪 SAR Saar 𒦫 SAR 𒦩 SAR 𒊬 ŠAR ≠ 𒃮
 
 𓇑 𓇓 𓇔  
 𒐼 𒀸𒐼 𒎗 𒃻 𒋩 𒉻 ŠAʳ šar Ašur Assur Ashur Assyr 𒀸𒃻 aš.šá® 𒃻 GAR  [[𓆰]]  
 𒋩 ŠUR SUR 𒀸𒐼 šá 𒀸𒃻 [[𒃻]] GAR  
 𒊸 ŠAR₂ SHAR2 𒊺 SHE 𒉻 ŠUK  
 𒈗 ⋍ 𒊐 [[shar]] ≈ [[𒃲]] + [[𒇽]] 𓅨
-𒊬 ŠAR SAR shar [[scribe]]  
+𒊬 ŠAR SAR shar [[scribe]] 𒦫 𒦩 𒦪 𓆷 #SAʳ 
 𒊹 ŠAR₂ 3600 ⋍ [𓅨](𓅨) Schar ⇔ [[𓐍]] [[Gyro]] 𓀠 [QAR](https://github.com/pannous/hieros/wiki/kur)  
 𒄭 ŠAR₂ 𒊮 SHA₃  
 𒐣 ŠAR*2*  

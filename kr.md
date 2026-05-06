@@ -1,4 +1,4 @@
-[𓐍](𓐍) 𒠺 𒠻 𒠼 GUG2 𒡥 IR
+[𓐍](𓐍) 𒠺 𒠻 𒠼 GUG2 𒡥 IR 
 𒠾 GUKKAL
 𒡀 GUKKAL
 
