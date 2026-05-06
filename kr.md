@@ -1,6 +1,7 @@
 [𓐍](𓐍) 𒠺 𒠻 𒠼 GUG2 𒡥 IR 
 𒠾 GUKKAL
 𒡀 GUKKAL
+𒢼 laGAB 𒆸
 
 [[𓌨]]  
 [[𓇵]] 𓇳 [[circle]]  

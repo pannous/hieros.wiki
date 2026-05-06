@@ -7,7 +7,7 @@
 [[𓁸]] s[[hair]] tress [[3]] 𓇾  
 [[𓐠]] S  
 [[𓈉]] Shan 山 川 州 彡 三 san cenith 岑  
-[[𓍱]][[𓍶]][[𓍲]] Schnur ≠ [[𓍵]] maschen ma.ocean 𓋳 𑀫 ma  
+[[𓍱]] [[𓍶]] [[𓍲]] Schnur sling ≠ [[𓍵]] maschen ma.ocean 𓋳 𑀫 ma  
 [[𓇓]] ≈ 𒨤 ŠE 𒊺 𒨣 ≈ 𓇓 𒨌 SUM 𒋧 𓇗   
 
 [[𒊺]] ŠE [[𒊬]] ŠAR  

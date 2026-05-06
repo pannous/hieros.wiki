@@ -4,7 +4,6 @@ PAD 𒉻 paṭ phyto plant
 
 𓃀 𓃀 𓏏 𓆰 𓏥 | herbs | phyto βοτάνη botánē  botany biota पौधा paudhā plants   bhaṣaj "medicine/herb"
 
-
 𒌑 úᵈ 2. wood 𓆱 𓏏 𓏤  
 𒌑 úᵈ 3. weed 𓃀 𓏏 𓆰 / 𓆰 𓏏 𓏥 < phyto 𒇥  
 𒌑 úᵈ 6. Weiden βοτάνη "pastures"  
@@ -12,6 +11,8 @@ PAD 𒉻 paṭ phyto plant
 𒌑𒀀𒀀𒋙  u₂ a-bu4-šu2 abušu "plant, bush" #amuššu  ambi  
 
 𓇇 bushel Büschel bush @ [Pishon](nile)  
+
+𐎔𐎘𐎚 pṯt פִּשְׁתָּה pištā "linen"
 
 𒋾 /bih/ vita < biota > [[bu]] TI 𒋾   (𒂗𒋾𒅋     Ebih-Il e-bih-il EN-TI-IL)  
 

@@ -1,5 +1,5 @@
 𓂓 see [[KAR]]  
-𒅗  
+𒅗 𒡬 
 [𓂓](𓂓)  
 [[𒆍]] KÁ gate  
 [𓃒](𓃒) #ka see cow  

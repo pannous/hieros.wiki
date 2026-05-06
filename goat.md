@@ -1,5 +1,8 @@
 𓃶 vs 𓃙 𓃚 𓃵 𓃘 𓃲 𓃴 󲁠 𓃳  
 
+𒟵 ≈ 回 ≈ 𒃢 GAZI goats / sheep 𓃙 𓃚
+𒟵 ≈ 回 ≈ 𒃢 GAZI cheese 
+
 Ganj Dareh  "treasure valley"  earliest evidence for goat domestication [[𒁱]]
 
 𓋴 𓇋 𓎛 𓃶  goat ǧiḫt [[tier]]  

@@ -1,5 +1,7 @@
 names for cheese:  
 
+𒟵 ≈ 回 ≈ 𒃢 GAZI cheese  𒂊𒆥𒁺 ᵏe-qi-du ᵏeqidu qiδu qeso keqi
+
 𒆨 kiši in 𒁞 [[ant]] 𒆜𒄴  
 𒆨 kiši in 𒁛 cheese 𒁬 kisim 	𒁦 kisim3 …  
 

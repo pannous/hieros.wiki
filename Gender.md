@@ -4,9 +4,11 @@ See [[Pronouns]] [[genitive]] [[articles]] and [[kin]]ship
 ### Gender in Proto-Cuneiform
 𒄭 he 𒡒 𒡓 "male" ≈  𒋓 𒉢 𒥮 	pil₆ 
 
-回 juveniles (wool sheep) 𒧼 SUG 𒧴 𒧱 𒃢  SILA4
-回𜏃 males   𒧵 (juveniles wool sheep) 
-𒊩回  females (juveniles wool sheep)
+𒟵 ≈ 回 ≈ 𒨔 ≈ 𒊮 SHÀ Schaf
+
+𒟵 ≈ 回 juveniles (wool sheep) 𒧼 SUG 𒧴 𒧱 𒃢  SILA4
+𒟵𒡓 ≈ 回𜏃 males   𒧵 (juveniles wool sheep) 
+𒦡𒟵 ≈   𒊩回  females (juveniles wool sheep)
 
 𒪪 𒪨 𒪩 𒇻𜏃 males (adult wool sheep)
 𒪤 𒇻 females (adult wool sheep)  

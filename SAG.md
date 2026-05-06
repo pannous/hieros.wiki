@@ -15,6 +15,9 @@
 𒦟 SAG NUTILLU
 𒦠 SAGSHU
 𒠵 GU7
+𒡬 KA
+𒡭 KA·SAR
+
 
 𒊕 SAG sagh ⇔ ਸਾਫ਼ sāf 𒌒  
 𒌒 ˢUP Schopf in 𒌒 siùbhlach ਸਾਫ਼ sāph < ਸਪੱਸ਼ਟ sapaśśaṭ ≈ speak "to enunciate"  

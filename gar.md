@@ -16,6 +16,7 @@ Soft gamma
 𓎼 Giebel Gabel 𒀉𒃻	a₂ĝar  
 [[𓐍]] gyro  
 
+𒟙 𒟚 𒟛 GĀR₂  𒋼𒀀 GAAR2 ?
 
 
 𒀀 𒃼     | a-gar3    | lead | aqerloq @ Norse  

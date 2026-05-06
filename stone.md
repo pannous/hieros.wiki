@@ -2,6 +2,8 @@
 
 𓊌 ≈ 𓈙 ĝish 𓈙 Gestein 𒠠 GISH 𒠣 𒠤 𒠥 𒠡 𒠢  𒄑  𒡣 ste[[in]]
 
+𓊌 ≈ 𓈙 ĝish 𓈙   𒟶 𒟷 𒟸 GEŠTIN 𒃾 <> 𒟹 𒟻 GESHTU
+
 𓊌 ≈ 󵆂󵦞 ≈ 石=󶍸/󶎆  
 
 𓊌 ⇔ 𓊨 𓊍 stair дур dur dura  

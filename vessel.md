@@ -78,10 +78,22 @@ PIE *poh3-tlo-m → *mudlum* > mudla ~ madla ~ madlu3 ‘drinking vessel; basket
 
 𒂷 𒞮 𒞯 𒞰 𒞱 𒞲 𒞳 𒞴 𒞵 𒞶 𒞷 𒞸 𒞹 𒞺 𒞻 𒞼 𒞾 𒞿 𒟂 𒟃 𒟄 𒟍 𒟎 𒟏 𒟐 𒟑 𒟒 𒟓 𒟔 𒟕 𒟖 𒟗
 𒂷 口 kǒu 𒆍 ká 𒅗 KA <> חָדָשׁ khadásh 𓊀 gate گھر горт 𐌲𐌰𐍂𐌳 gort घर गृह gare gard 𓉔 
-
+𒃌 𒟠 GALGA 
 
 𒨞 SHAKIR
 𒨟 SHAKIR
 𒨠 SHAKIR
 
 𒍀 SHAKIR ? That doesn't look right
+
+𒠲 GU2 𒄘 gourd 
+
+𒟴 GARA2 𒂶
+𒂶 gara₂ √gähr cream Rahm  ⇔ graph < 𒂵 GA galac @ [[cow]]  
+
+𒊿 𒨮 SHEN Schenke 𒨭 𒨯 <> 𒨵 𒨶 SHIM
+𒨮 SHEN
+𒨭 SHEN TENU
+𒨯 SHEN·A
+𒨵 SHIM
+𒨶 SHIM

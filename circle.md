@@ -512,3 +512,5 @@ kräftig ⇔ "rund" ?
 Large family of words for shrimps, crayfish, [[scorpion]]s and crabs beginning with /kaɾ/ mentioned at Persian  
 خرچنگ xarčang, “crab”  
 カニ kani 蟹 かに kani cancer < granchio < *kankros* *karkros* [[circle]] ⇔ таңқышаян (tañqışayan)  
+
+𒋓 'širᵏ 𓇋 𓋴 𓄯 𓏲 𓏥 𓄹  #iškum išekᵘᵐ  אֶשֶׁךְ éshekh <> circle

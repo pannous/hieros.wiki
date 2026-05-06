@@ -1,8 +1,8 @@
 # fish < butt [[𓆛]] [[𓆜]] [[𓆝]] [[𓆞]] [[𓆟]] bass barse perch Barsch 𓆠
 
-𓆛 𓆜 𓆝 𓆞 𓆟  
+𓆛 𓆜 𓆝 𓆞 𓆟    󲍸 󲁛 󲊐 󲊑 󲌜 𐇰  
 󳺞 󳺟 󳺠 󳺡 󳺢 󳺣 󳺤 󳺥 󳺦 󳺧 󳺨 󳺩 󳺪 󳺫 󳺬 󳺭 󳺮 󳺯 󳺰 󳺱 󳺲 󳺳 󳺴 󳺵 󳺶 󳺷 󳺸 󳺹 󳺺 󳺻 󳺼 󳺽 󳺾 󳺿  
-󲍸 󲁛 󲊐 󲊑 󲌜 𐇰  
+𒨄 𒨇  𒨅 𒨍 𒨆 𒨈 𒨉 𒨊  
 
 󳋶 fisherman 𒓬  
 
@@ -201,6 +201,12 @@ balıq | fish | «beluga»
 𒄩 KU₆ la'ku lauk Lachs balik балык balık balıq beluga bale wal whale  
 lauk ɔlɔ "fish" ⇔ oil œil  
 
+𒃴 GALAM 𒨆 SUKUD.SUKUD 𒨇 
+𒆩 pisces [[𒃴]] vs [[𒆨]] [[𒉏]] NIM [[𒈾]] [[𓆛]]  
+
+
+𒋨 SUMASH 𒨍  
+
 𒓬 ≈ 𒋦 SUḪUR 𒀯𒋦𒈧𒄩  𓃶𓆛 Capricorn	 "mystical Goat-fish" 
 
 𒓬 ≈  𒇬𒓫 𒎙 
@@ -219,3 +225,5 @@ lauk ɔlɔ "fish" ⇔ oil œil
 0x124F0 	 𒓰 	 CUNEIFORM SIGN LAK-441
 
 𒇱 LAHSHU Lachs fish ≈ (sea) snake
+
+ 
