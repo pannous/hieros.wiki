@@ -408,7 +408,7 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 𜑯 hi 𜑫 he Helio halo < Solar 𜑭 ☼  
 𜑯 hi 𜑫 he heptá ἑπτά < Sept 7  
 𜑫 hi 𒄭 ḪI 𒄭𒆪𒌒𒋫𒀪 ḫikuptaḫ Egypt  
-𜏇 ho 𒄭 ḪI 𜎼 ᴴAᴴ vs 𜏂 𜏏 𜏝 𜏨 𜏧  [[Teil]] !  
+𜏇 ho 𒄭 ḪI 𜎼 ᴴAᴴ vs 𜏂 𜏏 𜏝 𜏨 𜏧 𒮤 [[Teil]] !  
 𜏇 ho half 𔓷 ha  𔕙 hh u 𔖈 húʳ (♡)  
 𜎽 𜎿 ha (𜏀 𜏁 la ) ha ḪUR [[𒄯]] 𔓟 ḫá Heugarbe ?  
 𜎾 hal 𒄬 ḪAL 𒄬 half ⇔ [[demi]] medes ! vs 𜐾  

@@ -219,3 +219,5 @@ bajrwou = ouejrwou ↔ ouoji - door	post : ⲃⲁϫⲓⲛⲓ ↔ fenetre fenster
 ⲥⲟⲛϩ⳼ ↔ ⲥⲱⲛϩ 	 to bind  
 ⲙⲁⲛⲥⲱⲛϩ 	 m. place of binding, prison  
 ϫⲓⲛⲥⲱⲛϩ 	 m. binding  
+
+sinna, súnmọ́ra [[syn]] "near" 	nso, nítòsí 	 

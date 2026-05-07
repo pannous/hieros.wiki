@@ -2,32 +2,40 @@
 See [[Pronouns]] [[genitive]] [[articles]] and [[kin]]ship  
 
 ### Gender in Proto-Cuneiform
+See [[Elamite]] 
+
 𒄭 he 𒡒 𒡓 "male" ≈  𒋓 𒉢 𒥮 	pil₆ 
 
-𒟵 ≈ 回 ≈ 𒨔 ≈ 𒊮 SHÀ Schaf
+𒟵 ≈ 回 ≈ 𒨔 ≈ 𒊮 SHÀ Schaf 𒮤 𜏧
 
 𒟵 ≈ 回 juveniles (wool sheep) 𒧼 SUG 𒧴 𒧱 𒃢  SILA4
 𒟵𒡓 ≈ 回𜏃 males   𒧵 (juveniles wool sheep) 
 𒦡𒟵 ≈   𒊩回  females (juveniles wool sheep)
 
+𒫰 𒫲 UTUA 𒇻 UDU widder  𒫱
 𒪪 𒪨 𒪩 𒇻𜏃 males (adult wool sheep)
 𒪤 𒇻 females (adult wool sheep)  
-𒠺 U₈ ewe  𒠻 𒠼 𒪥 𒪦 𒪧
+𒠺 U₈ ewe  𒠻 𒠼   
 
-𒇻 ≈ 𒪤 ≈ 𒠽 𒠾 𒠿  𒡀 	GUKKAL "Fat-tailed sheep?"
+𒪧 = 𒇻 ≈ 𒪤 ≈ 𒠽 𒠾 𒠿  𒡀 	GUKKAL "Fat-tailed sheep?"
 
 𒈦   maš₂ males (young) 𓄟 
 𒈧 maš₂ males (adult) 𓋩 𓏤 𓃒 𓃶 
 
-𒪠 ≈ 𒉇𒋰 ≈ 𒌆𒋰 females (young)  𒪡 𒪢
+𒪠 ≈ 𒉇𒋰 ≈ 𒌆𒋰 females (young)  𒪡 𒪢 𒍚 𒍛 𜎶 𜎷
 𒪣 ≈ 𒆸𒋰 ≈ 𒇻𒋰  females (adult)  <> 𒞔 ESHGAR 𒀾 𒃼 ?
-
 
 𒊩回 vs 回𜏃 𒧵
 𒊩𒃢 vs 𒃢𒍑 
 
 𒍑 NITA 男	nán man 𜏃 𜏄 𜏇 vs 𒊩 ≈ 𒆕·𒀸 ≈ ⩥ ⌲ 𐅙 𜒷  MUNUS Minne WoMAN gyne niña
+𒍑 GÌŠ ≈ goat ≈ Ziege #zikarum in [[Gender]]
 𒍑 GÌŠ ĝeš GEŠ3 [[𒂷]].𒍑 G.UŠ Geschlecht 𓂸 → [[𓂹]] [[𓂺]] ≈ 𜏃 ? 𒈮
+
+# cattle goatl?
+𒫳 UTUL 𒀖𒇻 ?
+𒫵 UTUL
+𒫶 UTUL
 
 ### Gender in Linear A/B 𐀠 𐀁 𐀴
 

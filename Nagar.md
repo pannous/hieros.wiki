@@ -71,3 +71,5 @@ East of the mound lies a dried lake named "Khatuniah" which was recorded as "Lac
 
 𒥄 NESAG2 𒋃 ≈ 𒂗 en
 𒥅 NESAG2 𒋃 ≈ 𒂗 en
+
+𒂇 NIMGIR [[nagar]] ⁿAGAʳ in 𒫚 𒫝 𒌷 

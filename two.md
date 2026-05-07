@@ -25,6 +25,8 @@
 [[𒌉]] DUMU Tom توم tōm in 𒌉𒋰 Θωμᾶς توأم tawʔam تَوْأَم tawʔam תאמא "twin"  
 [[𒀭]] dingir •Twinger ⇔ andro [[𓊹]] #nTr  
 
+ɗiɗo "two" @ Niger
+
 𐁄	dwo	δFο	> δυο	two [[2]]  
 𐁄𐀍	dwo-jo δυFό zwei  
 𐀉𐀺	du-wo δύο  two  

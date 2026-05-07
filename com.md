@@ -323,3 +323,7 @@ f. 	ganti "with her" 	eviti "for her"
 2pl 	ganeoc'h "with you" 	evidoc'h "for you"
 3pl 	ganto, gante "with them" 	evito, evite "for them"
 impersonal 	ganeor "with one" 	evidor "for one" 
+
+sinna, súnmọ́ra [[syn]] "near" 	nso, nítòsí @ Niger	 
+
+跟 艮 gēn [[con]] 垦	kěn 艰	jiān 限	xiàn 很	hěn  眼	yǎn

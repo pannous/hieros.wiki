@@ -91,9 +91,27 @@ PIE *poh3-tlo-m → *mudlum* > mudla ~ madla ~ madlu3 ‘drinking vessel; basket
 𒟴 GARA2 𒂶
 𒂶 gara₂ √gähr cream Rahm  ⇔ graph < 𒂵 GA galac @ [[cow]]  
 
+𒪮 UKKIN 𒌺
+𒪲 UKKIN·HI 𒌺
+𒪳 UKKIN·NI 𒌺
+𒪴 UKKIN·TWO 𒌺
+𒪵 UKKIN·THREE 𒌺
+𒪶 UKKIN·FIVE 𒌺
+𒪷 UKKIN 𒌺
+
 𒊿 𒨮 SHEN Schenke 𒨭 𒨯 <> 𒨵 𒨶 SHIM
 𒨮 SHEN
 𒨭 SHEN TENU
 𒨯 SHEN·A
 𒨵 SHIM
 𒨶 SHIM
+
+𒋫 ≈ TAˢ 𒩑  𒩒  𒩓  𒩔  𒩕 Tasse vs
+𒋫 ≈ 𒄞𒁹 ≈ 𒄞 𓃾 𓄀 𓃒 𓃓 𓃽  
+
+
+𒭱 ZATU709
+𒭲 ZATU710
+𒭵 ZATU713
+𒭶 ZATU714
+𒭷 ZATU714·HI

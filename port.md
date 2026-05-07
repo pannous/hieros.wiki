@@ -6,6 +6,7 @@
 [[𓂘]]  
 [[𓃀]]  
 
+
 𓊪 𓏏 𓎛 𓉘 𓂓 | chapel (in tomb, temple) |
 
 Very old full reading of 𓇋 𓇋 fur < φέρε as in 𓇋 𓇋 𓏏 𓂠 󴤬 φέρετρον phéretron bier Bahre  

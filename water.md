@@ -271,3 +271,8 @@ adag  [RAFT]  𒄀𒀀𒁖  gi ʷa-dag ᠠᡩᠠ ada "water raft" 𒀀𒁖 ba.da
 
 𒀝𒋡𒀀 aq-qa-a aqqā aqua "pour (water)" echar լցնել  ᎠᏨᎥᏍᎦ  jactar
 
+𒇻 ʷUDU·TAR 𒪦 Widder 𒪥 ≈ 𒚐 water ?
+
+𒫮 ʷUSHUR31 𒚐·𒚐 𒀀·𒀀 𒗯 
+𒫯 ʷUSHUR32 𒃡 ?
+

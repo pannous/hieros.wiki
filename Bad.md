@@ -215,9 +215,11 @@ bad5 	𒅆𒅆 	beat, defeat #dabdû
 𓋴 𓂝 𓍯 𓄿 𓐎 | cause to go bad | sour…  
 𒅆𒌨 si.ur "bad" 𓅪 𒅆𒌨 xirab "bad"
 
-# reudig
+# reudig rotten raw
 𒅆𒌨 si.ura רַע rāʿ ri rău Late Latin reus  reudig “bad” < accused
 𒅆𒌨 √pero बुरा burā <> buruk
+
+
 
 # lame
 𒅆𒌨 #lemnu 

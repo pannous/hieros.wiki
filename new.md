@@ -1,5 +1,8 @@
 [𓇷](𓇷)  
 
+𓌳 𓅱 | new | námá
+𒉈 NE | new | 𒉋𒀸 nēwas ⱀⱁⰲⱏ novŭ new 𐌍𐌞 nú 𐌽𐌹𐌿𐌾𐌹𐍃 𑀡𑀯𑀺𑀅 नविय náviya …  
+
 Widespread old PIE word  
 
 √ن ب ء  nbʔ  [[nabu]] news <>  𐎐𐎁𐎛 𐤍𐤁𐤀 נבא announce(r), prophet see [[nabu]]
@@ -9,8 +12,6 @@ nobu@Sardinian нов  нав 𐀚𐀺 néwos 𒉋𒀸 nēwas नव्य návy
 𒌓𒈿𒀀   U₄.NÁ-A 𓇷  
 𒌓𒈿𒀀   new-moon, day of the disappearance of the moon  
 
-𒉈 NE new 𒉋𒀸 nēwas ⱀⱁⰲⱏ novŭ new 𐌍𐌞 nú 𐌽𐌹𐌿𐌾𐌹𐍃 𑀡𑀯𑀺𑀅 नविय náviya …  
-
 𒉋 #gibil₄ цӏияб cijabᵃˡ цӏив cʼiv cusubᵃˡ  
 𒉋 #gibil₄ [[ge]]bil [[ge]]bar :  
 𒉈 bar₇ baru baharu √ⲃⲉⲣⲓ [[pure]] ᵇfresh "new" @ Malay ⇔  
@@ -18,7 +19,7 @@ nobu@Sardinian нов  нав 𐀚𐀺 néwos 𒉋𒀸 nēwas नव्य návy
 𒈿𒀀 nu₂a new < negra in 𒌓𒈿𒀀 ud-nu₂a udnua "New Moon, Dark Moon" ⇔ noir negro 𒈿 NAX Nyx Nacht 𒈿 NUD night  
 
 [[𓌴]] 𓏛 new  ⇔ nau™ 𓈖 nyone @ Bantu  
-𓌳 𓅱 | (adj. and v.) new | neuer  
+𓌳 𓅱 | (adj. and v.) new | neuer  námá @ Niger
 𓌳 𓏏 𓏛 | a new thing |  
 𓌳 𓅱 𓃬 | (pl.) lions | liᵒnew? 𒉈𒋗 lioness? NL shift?  
 𓌳 𓅱 𓃬 | parther? | 𒉈𒋗  pil-šu ⇔ 𒉈 bar₇ baru ⲃⲉⲣⲓ ⲙⲃⲉⲣⲓ ⲛⲃⲉⲣⲓ  
@@ -75,7 +76,7 @@ new moon 𓊪 𓊃 𓂧 𓈖 𓇷 ⇔ 𓊪 𓋴 𓆓 “nine” •pičid > ви
 
 𓂋 𓈖 𓇋 𓇋 𓃔 | calf |[[ren]]il / re[[new]]  
 
-𒂊 𒁲𒋗     ᵏe-de-šu חָדָשׁ khadásh  
+𒂊𒁲𒋗     ᵏe-de-šu חָדָשׁ khadásh  àkọtun kesum 
 𒂊𒁲𒋗     to be(come) new  | getāzā ताज़ा ! керда kerdas getusche? תדשא  
 
 𐎈𐎄𐎘 ḥdṯ حَدِيث ḥadīṯ جَدِيد jadīd جديد gedīd gezeit 𒌓 ܚܲܕܬܵܐ ḳadta חָדָשׁ khadásh •hadǧədh ሐጅስ häǧəs #ʰedēšu  
@@ -93,3 +94,4 @@ new moon 𓊪 𓊃 𓂧 𓈖 𓇷 ⇔ 𓊪 𓋴 𓆓 “nine” •pičid > ви
 
 𓈖 𓃀 𓇋 𓏏 𓌟 𓆰 | reed | نی ney.phyto @nile neo? <> cañavera
 𓈖 𓅘 𓃀 𓏏 | lotus-bud sceptre | nilotus-bud
+

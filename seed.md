@@ -2,6 +2,8 @@
 
 𓄝 𓏏 𓇋 𓇋 𓏏 𓂺 𓏥 | seed | < [[shoot]]  
 
+𓂋 in 𓂋 𓎫 𓌽 𓌾 𓌿 𓍀  see below
+
    śukra seed  
 
 𒃻 šá Saat < Sart זרע serum  
@@ -177,3 +179,8 @@ olive seeds:
 𒆲 megidaₓ 𒋰𒋾; megida magida 𒊩𒋰𒆲 mêdek "to sow" մերուն merun		#šahītu ≠ Saat
 
 𒉈 BIL 𒉋  bil₂ BÍL pil "sprout" @ Kurdish 𒄑𒉋 geš#pirʾu Gespreu
+
+
+𓇓 𒨤  ŠE 𒨌 𒨣 𒊺 ǦE ≈ GI 𒠇 𒄀
+𒬀 ZI 𒍣 𓇓 ≈ gi > 𒄀 Gerste <> •sart < great growth ?
+

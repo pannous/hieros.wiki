@@ -1,10 +1,10 @@
 # weave
-
-
 weave webend < υφαντής yfantís < 𓎛 𓃀 𓋴 𓋳 ὕφασμα **húphasma** [[ὕ]]φασ[[μα]]  Tocharian B wapa- ! 
 衣服	 ʷyīfú fú 服 fur/follow < 布 bù < 匹	pǐ / 疋 ⺪pǐ pile piece bolt of cloth <> 袱	fú bundle <> pelt  vest
 
 󴇟 󴞥 󴢎 󴢏 󴛊 󴒘 󴢐 󴢑 󴢒  󴞉 󴞊 󴞋 󴞌 󴞍 󴞎 󴞏 󴞐 󴞑 󴞒 󴞧 󴞨 󴞩 󴞪 󴞫 󴞬 󴙽 󴜒 󴜓 󴜔 󴜕 󴜖 󴜗 󴜘 󴜙 󴜚 󴜛 󴜜 󴜝 󴜞 󴜟 󴜠 󴜡 󴜢 󴜣 󴜤 󴜥 󴜦 󴗡 󴗢 󴙹 󴙺 󳝏 󴙸  
+
+𒌋 U 𒌑 U₂ 𒅇 U₃ 𒅇 𒩽 𒩼 𒩾 𒌑 !
 
 [[𓌦]]  
 𒆤 KIT ≈ kutoa “weave” > 𓋴 𓐍 𓏏 𓍢 skut "weave"  

@@ -1,6 +1,6 @@
-𓇳 ☉ ☀ ☼ 🌞  
+[[𓇳]] 𓇶 ☉ ☀ ☼ 🌞  
 𓇳 󴃯 󴃱 󴃰 𒌓 proto-cuneiform 𒌗 󴢓 𓇺 
-[[𓇳]] *RA* árì 𓇳 rad 🔴 < Xander > Sandra > SunRay > SaRah  
+𓇳 *RA* árì 𓇳 rad 🔴 < Xander > Sandra > SunRay > SaRah  
 𓇳 ray Rai 日 rì rana@ Hausa 𓇳 riũa @ Bantu  
 𓇳 रवि ravi rawi ra @ Malay …  
 𓇳 árì @ Sudanic  
@@ -8,60 +8,49 @@
 𓇳 šure 𓆄 𓅱 𓇳 | sun | šwnᵈra  
 𓇳 sun ≈ 𓋴 𓆑 𓇳 | yesterday | суни suni  
 𓇳 sun ≈ 𓋴 𓅱 𓇳 𓏥 | day, dates (in time) | suns sandra shoura sura #swre ≈ joure  
-𓇳 sun ≈ säng 𓋴 𓌳 𓄿 𓐍 𓊮	sún, jóná "burn" 𓋴 𓌳 𓄿 𓅓 𓊮
+𓇳 sun ≈ seng 𓋴 𓌳 𓄿 𓐍 𓊮	sún, jóná "burn" 𓋴 𓌳 𓄿 𓅓 𓊮
 𓇳 sundra ⇔ 𒀭 starn astra хур xur ašura  
 𓇳 Sahure 𓇳𓇐𓅱  𓇳𓃃𓅱 𓇳𓃄𓅱 𓇳𓃅𓅱 "close to Re"  
-𓇶 𐩮 ș ጸ ṣ 𐚩 ṣri @ [[Haraham]]  𓅓 𓂝 𓈙 𓂋 𓃭 𓇶 three 3  
-ⵙ S ⵚ Sa Sarah @ Tifinagh (Berber)  
+𓇳 Sarah 𓊃 𓅱 𓇳 सूर्य sūrya "sun" <> 𓇶 3  𓁹 ŠARA2	𒇋
+ⵙ S ⵚ Sa @ Tifinagh (Berber)   𒊓𒄴 sa-aḫ sāḫ "Sun (god)"
 𔗆 sa ☉ sun @ Luwian 𔘷 𔗇 𔗛 𓇶 𐍃𐌿𐌽𐌽𐍉 sunnō  
 𒄭 = 𒎗 Ši ⇔ 𒃻 šá 𒋩 ŠAR 𒐼 ⇔ Ashur 𒀭𒊹 Aššur 𒀸𒐼  
 𒄭 ḫiˡ •HEL ˢhelio < solar < šure  
+𒀭𒌓 Šamaš ≈ šimigi @ Hurrian  
+𒀯 šun₂ "shine" 🟡  
+𓊃 𓅱 𓏯 | day, sun | Lat. sōl PIE *séh₂wl̥* 
 
-𓊃 𓅱 𓏯 | day, sun | sw | Lat. sōl "sun"; PIE *séh₂wl̥ "sun"; Skt. सूर्य sūrya; ἥλιος hḗlios; Ar. شَمْس šams 
+𓇳 日 甘 gān 艮 gēn gyne gün кӱн kün "sun"
+
+𓇶 𐩮 ș ጸ ṣ 𐚩 ṣri @ [[Haraham]]  𓅓 𓂝 𓈙 𓂋 𓃭 𓇶 three 3  
 
 𜎽	𜏇 𜎼	 𜑯 𜎽 ha 𜎾 hal Ḫ see 𓐍 kh/k series above [[𒄭]] Hel < Sol < 𒄭 ŠAR₂ <  𜎺 •ḫa ≈ 𜐩 ka
 𜑩 𜑪 𜑭 sa see [[sun]] series <> 𜏥 zara 𓇶
 
-𒀭𒌓 Šamaš ≈ šimigi @ Hurrian  
+🌞 𒌓 सूर sū́ra સૂર્ય sū́rya 𑀲𑀽𑀭𑁆𑀬 (Brahmi script)  "sun"  
+🌕 𒌗 סהרא sahrā ⲟⲟϩ ( [[ⲟ]] ⲟ=𐤏=ס=σ s!)    "moon"  
 
-𒀯 šun₂ "shine" 🟡  
-
-𒎎 ZA.NA in 𒍝𒉌𒌓  za₂ "gem" ≈ gyne gün кӱн kün [[𒌓]][[𒉌]] čito-NE Šatti-NE “stone”  
-
-𒌓 UTᵒⁿ 𓇋 𓏏 𓈖 [[𓇳]] υθν θυν > [[sun]]  
-𒌓 UTᵒⁿ 𓇋 𓏏 𓈖 [[𓇳]] Aten > •atno > anno 𓆳 aŋŋanɪ 𒈬𒀭𒈾 年 𑀜 𓆳 נג 𜎝	𜎜 [[𒀭]] [𓇼](𓇼) ⇔ [[ante]]  
+𒌓 UTᵒⁿ 𓇋 𓏏 𓈖 𓇳 υθν θυν > [[sun]]  
+𒌓 UTᵒⁿ 𓇋 𓏏 𓈖 𓇳 Aten > •atno > anno 𓆳 aŋŋanɪ 𒈬𒀭𒈾 年 𑀜 𓆳 נג 𜎝	𜎜 [[𒀭]] [𓇼](𓇼) ⇔ [[ante]]  
 𒌓 UTU® 𓇋 𓏏 𓆵 𓇳 iteration 𓆳 𓆴 𓆵 𓆶 [[season]]  
 
-𓏏 •setting sun /  
-𓏏 •rising sun in  
+𓏏 •setting 󴃯 sun 𓇶 /  
+𓏏 •rising 𓇳 sun in  𓈏  𓈍 󴂩 dawn 𓆓 𓇳 𓈖 = 旦 dàn
 𓏏 𓋁 𓏮 | East, sunrise | •turk شُرُوق šurūq זְרִיחָה ⇔ Anatolia  
 𓆄 𓏏 𓅂 | West, sunset | সূর্যাস্ত śurjasto  
 
-
 # SOL > HEL
 𒉌	sul in sulim 𒋢𒅆; 𒋢𒉌𒅎	su-lim; su-li₂im #šalummatu;	“radiance”		 #rašubbatu 𓇳 𓋴 𓃀 𓄿 𓇼 𓇳  
-
 
 𒁲 solᶥᵐ silim [[salam]] ☮ 𒊩  
 𒄭𒀭 HA •Hel  
 𒀭 ʸAN yón in 𒀭𒈾 'elyón עֶלְיוֹן "upper" 𒀭 John, the prophet 𒀭𒀭 Anu ܐܵܢܘܿ ʾānū ano "Jupiter"  
 𒄭 güne 🌞 ≈ 𒋙𒀭 |ŠU₂.AN| kunga2 < 𒌓 kum4 •charm "(be) hot"  
-
-
 𒄭 GAL гола gola ⲕⲁⲗ ⲕⲉⲗⲓ keli **knee**  
-
-🌞 𒌓 सूर sū́ra સૂર્ય sū́rya 𑀲𑀽𑀭𑁆𑀬 (Brahmi script)  "sun"  
-🌕 𒌗 סהרא sahrā ⲟⲟϩ ( [[ⲟ]] ⲟ=𐤏=ס=σ s!)    "moon"  
-
-
-𒂍𒎌 ˢemeš 	𒉊 ˢemeš₂ 	SUMMER 𒂍𒈨𒌍 ˢe₂-me-eš semester  Akk. 𒉊 ˢummuʳ (𒂍 ˢe •SE ⋍ [[𒊓]] SA )  
-
 
 𒄢	SUN2 sún  
 𒁔	SUN5  
-𒆗	SUN7  
-𒀀𒀭 ŠEĜ3	 /seng/ (ver)sängen  
-𒀀𒀭 ŠEĜ3 še7 šèg? šemₓ ≈ Šamaš  
+𒆗	SUN7
 
 # Sun [[season]]
 𒈬 šattum sannat ሰነት sänät 𐎌𐎐𐎚 šnt [šanatu](https://en.wiktionary.org/wiki/Reconstruction:Proto-Semitic/%C5%A1anat-)  
@@ -87,8 +76,9 @@
 
 # SUN ⇔ [[SHINE]] 𔗵 𓇶
 𒀯 šun₂ "shine"  
-
 __ šér, šír to shine brightly (cf., sír) (Akkadian loan from šaraapu(m) , 'to burn').
+景	jǐng
+
 
 𒊺𒊑𒅗 še-ri-zu šerizu sahra sun  
 𒊺𒊑𒅗 brilliance  
@@ -119,12 +109,6 @@ astral :
 𓇳 gün ≈ 𒉺 kun2 	(shine)bright  
 
 
-# Sarah 𓊃𓅱𓇳
-𓊃𓅱𓇳 #śwʳᵃ #śwⁿ 𔗆 sa₄ sun ⵙⵉⵏ sin [[ⵙ]]  
-𓊃𓅱𓇳 Sumera Šamra < Schwämmer > ϣⲱⲙ summer ամառ amaɾ  
-𓊃𓅱𓇳 Sumera > ღამე ɣamer Hamar ἡμέρᾱ hēmérā … day  
-𓈙 𓈗 𓇳 | Summer (season) | #šmw “Harvest” ShaMarRa summer schumera ☑ [[𒌓]] Shamash  
-𓆄 𓅱 𓇳 | sun, sunlight | shuin / [[sun]] ray + / [[shine]] ⇔ [[swine]] (rhyme)  
 
 # sun shade
 𓆄 𓅱 𓇋 𓇋 𓏏 𓇳 | shadow, shade | shuid / 𓋺 shade ☑  
@@ -212,6 +196,7 @@ sunguard ☉𓀺 solgard 𓇳𓂤 shengri [[reanalysis]
 амра    ɑmrɑ    [[ma]]Ra  
 
 # sun dry
+𓋴 𓏲 𓈙 𓂋 𓇳 | dry | sunδry sušara 
 dry = 𒌓 šarag 𒌓𒊬	šaragₓ 𒋗𒊒𒊌 šu-ru-ug šurug 𓋴 𓏲 𓈙 𓂋 𓇳 scorch "dry out" @ सूर sū́ra સૂર્ય sū́rya 𑀲𑀽𑀭𑁆𑀬  
 dry = 𒌓 ցամաք żʰɑmɑkʰ < 𒀭𒌓 summer Šamaš  
 dry = გაშრება ɡɑ.ʃr.ɛbɑ 𓋴 𓏲 𓈙 𓂋 𓇳  ʃr < 𓇶 Sarah  
@@ -283,11 +268,12 @@ Sirius, Great Dog, Greek Σεῖριος Seirios "glowing, burning"
 𓇳 circle ⇔ square [[𒌓]] 日 [[𒄴]]  
 𓇳 sara ⇔ 0 [[zero]] : 星期日 xīngqīrì day 0 ([[ring]])  
 
+# song
 𐍃𐌰𐌲𐌲𐍅𐍃 songs 唱 chàng  
 𐍃𐌹𐌲𐌲𐍅𐌰𐌽 [[sing]] 唱歌 chànggē  
 choire saýra söyle 🌣 Solo Hel-Sänger Helsinki  
+音	yīn sound / jingle 𝅘𝅥𝆈
 
-[[𓇗]] šmḫ 𐎌𐎎𐎃 /šamiḫa/  rejoice שָׂמַח (śāmaḥ)  
 [[𓇔]] Sur Süden Sudan south Sand Summer Sumer  
 [[𓇓]]  
 
@@ -405,18 +391,23 @@ solopgang zonsopgang crăparea zilei
 
 1. 𒌚 𒁈      Nisānu        “beginning” Nisan נִיסָן  ⇔ [[new]] [[sun]]  
 
-𓋴 𓏲 𓈙 𓂋 𓇳 | dry | sunδry sušara <<< sun
 
-sun in 恨 :  𓋴 𓆑 𓄿 𓏏 𓅪 | hatred ? | שָׂנֵא sané +++ hassen' shana? shun me.shun μισώ casáu שנאה siná > 恨 hèn ,
+# summer time
+𒂍𒎌 ˢemeš 	𒉊 ˢemeš₂ 	SUMMER 𒂍𒈨𒌍 ˢe₂-me-eš semester  Akk. 𒉊 ˢummuʳ (𒂍 ˢe •SE ⋍ [[𒊓]] SA )  
+𓋴 𓂋 𓅱 𓇳 | day | #srw | Lat. sōl < *séh₂wl̥* "sun"; Skt. सूर्य sūrya > jour
+时	shí season
 
-𓋴 𓂋 𓅱 𓇳 | day | #srw | Lat. sōl < *séh₂wl̥ "sun"; Skt. सूर्य sūrya > jour
+# Sarah 𓊃𓅱𓇳
+𓊃 𓅱 𓇳 #śwʳᵃ #śwⁿ 𔗆 sa₄ sun ⵙⵉⵏ sin [[ⵙ]]  
+𓊃 𓅱 𓇳 Sumera > ღამე ɣamer Hamar ἡμέρᾱ hēmérā … day  
+𓊃 𓅱 𓇳 Sumera Šamra < Schwämmer > ϣⲱⲙ summer ամառ amaɾ  
+𓈙 𓈗 𓇳 | Summer (season) | #šmw “Harvest” ShaMarRa summer schumera ☑ [[𒌓]] Shamash  
+𓆄 𓅱 𓇳 | sun, sunlight | shuin / [[sun]] ray + / [[shine]] ⇔ [[swine]] (rhyme)  
+
 
 # nirvana
 𓇑 𓇳 na.ra "the sun" 	нар nar "sun"	niʳpon 日本 rì.běn
 𓈖 "light" na.aura [[𓇑]]𓇳  [[𒉢]] NU ⋍ 𒉡𒊑 نُور nūr : light 1/noir 𒉡𒊒 nu-ru nuru 	light , shine
-
-# senator
-
 
 # moon <> sun
  moon <> sun confusion in many words for dates
@@ -424,3 +415,41 @@ sun in 恨 :  𓋴 𓆑 𓄿 𓏏 𓅪 | hatred ? | שָׂנֵא sané +++ hasse
 🌕  Jahre "(12) moons"
 𒆳𒋾𒉚𒈠 san-ti sam-ma  ∑🌣 "every year"
 𒆳𒋾𒉚𒈠 •mont-ti sam-ma  ∑🌣 "every year"
+
+# singe 🔥
+𓋴 𓌳 𓄿 𓐍 𓊮 snäkhι senge singe "burn" <> sún ɓinda burned @ Niger
+𒀀𒀭 ŠEĜ3	 /seng/ (ver)sengen  
+𒀀𒀭 ŠEĜ3 še7 šèg? šemₓ ≈ Šamaš  
+
+# shun
+𓋴 𓆑 𓄿 𓏏 𓅪 | hatred ? | שָׂנֵא sané +++ hassen' shana? shun me.shun μισώ casáu שנאה siná > 恨 hèn 
+
+# schön
+🌞 甘 ġān schön "pleasant"
+🌕 甘 gānᶥ ᵍhoneyed [[𓆤]] 𓆥 𓅒
+香	xiāng scented sense?
+显	xiǎn
+最	zuìʳ
+𒎎 ZA.NA in 𒍝𒉌𒌓  za₂ "gem" ≈ gyne gün кӱн kün [[𒌓]][[𒉌]] čito-NE Šatti-NE “stone”  
+𓇗 šmḫ 𐎌𐎎𐎃 /šamiḫa/  rejoice שָׂמַח (śāmaḥ)  
+
+# senior senators
+𒋗𒄄 šuⁿgi₄  𒋗𒄀 šuⁿgi 𒄀 •g̃i in senior
+𓍿 𓈖 𓇋 𓀘
+𓍲 𓈖 𓏌 𓏲 𓏏 𓀘 𓀀 𓏥 ≈ Senioren :  
+𓍲 𓈖 𓏌 𓅱 𓏏 𓀭 𓏪 | entourage | Senatoren  
+𒂗𒈾𒄷 ˢennaḫu senile senior "old and dilapidated"  
+𒁲𒃻 sa₂ĝar sangar 𓇋 𓇩 𓋴 𓏲  senior   counselor <> 𒂗 ᶴen 
+者	zhěⁿ
+
+# syn
+跟 艮 gēn [[con]] 垦	kěn 艰	jiān 限	xiàn 很	hěn  眼	yǎn <> 原 yuán 间	jiān
+
+# seeing
+𓇳	òrùn արեւ ɑˈɾɛv 𓇶 auray "sun"
+𓁹 𓇳 ojú ọ̀run "sky" <> 太阳 tàiyáng ≈ 天眼 tiān-yǎn <> orion horizon
+
+# Sein
+是	shìⁿ
+𒅆𒈾 šina 
+𒋗𒉡 šunu 

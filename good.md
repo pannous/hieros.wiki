@@ -61,6 +61,7 @@ Sachen = goods 𒐼𒂵 ŠA-GAⁿ Sachen "goods"
 𒊩𒅆𒌨𒌓 limᵇutu “bad” evil  
 𒊩𒅆𒎕 #damqati damn good  
 𒅆𒎕 #damiq™   damn good  
+𒅆𒎕𒁕   ŠI.PIR₂DA [[super]] superior "good"
 𒌈𒆠 	dum-ki good (noun), goodness  
 𒌈𒄣 	dum-qu good (thing), goodness  
 𒅆𒎕𒁕 damqatu damn'good benefits (𒁕 droit:right)  

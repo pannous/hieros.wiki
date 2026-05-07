@@ -14,6 +14,7 @@
 [[𒃸]] GÁN Zahn  
 [[𐎘]] THANNA  
 [[牙]] ngà ⇔ 𒃸 GÁN  
+𒯛 𒑋 𒍦
 
 # ivory 𓄑 𓃰
 象牙	siōng-ngà  

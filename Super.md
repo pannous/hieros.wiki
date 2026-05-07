@@ -151,6 +151,7 @@ Jumper Jumbo < •TCMPAR
 # ŠI.PIR super good
 𒊩𒅆𒎕 #damqati damn good  
 𒅆𒎕𒁕 damqatu damn'good benefits (𒁕 droit:right)  
+𒅆𒎕𒁕   ŠI.PIR₂DA [[super]] superior "good"
 
 𒄑𒄽     is-hup super… overwhelm  
 𒄑𒄷𒌒𒈠 is-ḫu-up-ma supermacy overwhelm  
@@ -209,3 +210,4 @@ süpürmək sauber-mach sweep  over
 
 𒅁 <> 
 𓋴𓊪𓂋𓄭
+

@@ -1,5 +1,7 @@
 𒈤 maḫ "great" > 𒎏𒀠𒈤 nin al-maḫᵃˡ "the lady is great" <> [megalo](mega)
 
+𒈤 mag mᵇega mutho mawɗo mega @ Niger <> [[big]]
+
 # Menge
 
 𓏠 [[Menge]] ⋍ magnum  (e⋍en?) Orthographic variant or contraction  

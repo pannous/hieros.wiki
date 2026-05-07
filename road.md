@@ -9,6 +9,8 @@
 [[𓐛]] #im 𓐛 ≈ م m 𐀖 mi mǣre mere (border, part)  *merǵ-"boundary" > march  
 [[𓐙]]	#mAa  
 
+𓈖 ọ̀nà "road" @ Niger
+
 𒈝 water-road #mālaku •māróad 𓌻 𓂋 𓇋 𓇋 𓈅 𓏏 𓏤 | bank, shore | ნაპირი nap'iri  
 
 𒌫 ÚR weir ᵛur₂ weir ⲉⲓⲟⲟⲣ ⲓⲟⲣ ᵛior [[river]] [[rhein]] RU [[𒊒]]  ⇔ fjord 𓈘 ᵛiorod 𓈐 via [[road]]  

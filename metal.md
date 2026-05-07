@@ -39,6 +39,7 @@
 𓃀 𓇋 𓄿 𓈅 𓈞 | metal (bronze ?, iron ?) | bronze ⇔ प्रातिहार्य prāṭihāri  
 𓃀 𓇋 𓈅 𓄑 𓊌 𓈓 | metal (bronze ?, iron ?) |  البرونز ał brounz  𓍖 𓈔 𓈓  parzil ferrosteel 
 
+𓊵/𓏛 ≈ 𒫤  vs  𒍏 𒫣 
 
 𒀜𒄬 ma.ad.hal metal, copper ores #erû
 
@@ -257,9 +258,6 @@ arkammana- (tribute) [Hittite arkamma-, argama(n) Ugaritic 'argmn] <<< argent
 𒆬𒌓𒆠 KUˡUD {𒆠} Gold {KIR≈χρύσεος} vs 𒆬𒌓 KÙˡBAR silber  
 
 𐂛	LB141 GOLD  
-
-
-
 
 # [[lead]]
 

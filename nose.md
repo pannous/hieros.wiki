@@ -7,7 +7,7 @@
 𓈙 𓂋 𓏏 𓂉 𓄹 srout ⋍ snout ϣⲁⲛⲧ- šant  
 𓈙 𓂋 𓏏 𓂉 𓄹 sudur @ Basque  ϣⲁⲓ šai  
 
-𓋴 𓌢 𓈖 𓂉 | snout | ϣⲁⲛⲧ šant sȉntʼ sˈintʼu cin "nose"	 @ Omotic  
+𓋴 𓌢 𓈖 𓂉 | snout | ϣⲁⲛⲧ šant sȉntʼ sˈintʼu cin súŋ "nose"	 @ Omotic, Niger ...
 𓋴 𓈖 𓂉 𓀁 | smell | sense  
 𓋴 𓈖 𓂉 𓀁 | kiss | [[Ge]]nasel [[causative]]  
 
