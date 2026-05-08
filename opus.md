@@ -3,7 +3,8 @@
 𒀀 opus #epēšu 𒂊𒉿𒅖  
 𒀀 faire [[𒀝]] AK “act” [[do]] [[make]]  
 
-𒂊𒉿𒋗 ᵍepēšu 𓐍 𓊪 𓂋 𓂋 𓆣 Käfers ⲥⲓⲡ / ⲥⲉⲣⲫⲱⲧ
+𒂊 𒉿𒋗 ᵍepēšu 𓐍 𓊪 𓂋 𓂋 𓆣 Käfers ⲥⲓⲡ / ⲥⲉⲣⲫⲱⲧ
+𒂊𒁍𒋙 eʳpuˡšú erbaut / gebaut 
 
 𒂊𒄫 e-piš [opus](oracc.museum.upenn.edu/rinap/rinap5/sig?☣%40rinap%2Frinap5%25akk%3Ae-peš%3Depēšu[do%2F%2Fperforming]V´N%24epēš)  𓆣 ≈ 🦞 ≈ 𒆨
 𒂊𒉿𒋗  ᵍe-pe-šu build, make, to do  
@@ -64,3 +65,5 @@ baculum (“staff”), Latvian bakstît (“to poke”), Ancient Greek βάκτ�
 𒋼𒅁𒋾𒁴 te-ep-ti-tim تَهْذِيب tahḏīb  
 𒋼𒅁𒋾𒁴 cultivation  
 ⇔ 𒅁𒋾𒁴 ep-ti-tim 𐭠𐭡𐭠𐭣𐭠𐭭𐭩𐭤 ʾbʾdʾnyh /ābādānīh/ opus  
+
+𒆕 DÙᵍ 𒆕𒋙 DÙᵍSU [[duce]] rule <> [[opus]]

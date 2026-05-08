@@ -3,8 +3,10 @@
 
 𒋛𒅎 si-im 𒉆	sim	"smell, sniff"  
 
-𒂊𒋛𒉡 	ᵍe-se-nu  
-𒂊𒋛𒉡 	to smell  
+𒂊𒋛𒉡 	e-se-nu   
+𒂊𒋛𒉡 	esenu ≈ ὀσμή osmḗ, “smell”
+𒂊𒋛𒉡 	ᵍe-se-nu   
+𒂊 𒋛𒉡 	to smell  
 
 𓋴𓈖 [[𓂉]] 𓀁 ყნოსავს qˀnɔs ge.nose smell @ snout  
 𓋴𓈖𓂉𓀁 [[sense]] सूंघना sūṅghnā [[𓌢]]𓈖𓂉  ၼူမ် nom1  

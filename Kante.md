@@ -7,6 +7,8 @@
 𒆂	KA×ŠID Kuss-HAND	kúš-ū	kuč-ˈa	kȕč	kuq-e@ Omotic  
 
 𒋗𒁹 ≈ 𒋗𒈫 qati qātu ᵏHand Kante SUḪUB3 𒄾 •qāthu ≈ kúš-ū  
+𒂵𒋾  qá-ti qáti 𔐨  𒂵𒀜 qá-at qát qāt qãt 𒈩𒌅 	ᑫrit-tu rittu right hand
+
 
 𔐰 child Göre ⋍ 𓂧 χειρό  
 𔐱 child Kind ⋍ 𓂝 Kante  

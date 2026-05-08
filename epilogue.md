@@ -474,7 +474,7 @@ He shall feed his flock in pastures of righteousness.
 Epilogue 19a / 32  
 
 𒋳 𒈠 𒀀𒉿𒈝 𒌑 𒀀𒉿𒋾 𒅀 𒊭 𒄿𒈾 𒈾𒊒 𒅀 𒊍𒌅𒊒 𒆷 𒄿𒄢  
-𒈠 𒅕𒊑𒋾 𒅀 𒄿𒈨𒌍  
+𒈠 𒅕𒊑𒋾 𒅀 𒄿𒎌  
 𒈠 𒅕𒊑𒀉 𒀭 𒆷 𒄿𒄙  
 𒈠 𒁲𒅔 𒀀𒁲𒉡 𒌒𒋫𒊍𒍥𒅖  
 𒀀𒉿𒋾 𒅀 𒍑𒋼𒉿𒂖  

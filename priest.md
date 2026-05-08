@@ -81,7 +81,7 @@ see [[𒋖]] prayer
 
 LAGAR,𒇬,𒇬,𒇬,𒇬,sharman, priest,vs LU=man!  
 
-𒂗,'*Man''kind',Bal / lord / priest  
+𒂗 '*Man*''kind',Bal / lord / priest  
 
 𓃢 𓅱 𓏏 𓐎 𓏤 𓍘 𓇋 | a priest | ←  
 
@@ -89,3 +89,9 @@ LAGAR,𒇬,𒇬,𒇬,𒇬,sharman, priest,vs LU=man!
 𓇋 𓇋 𓂡 𓀀 | soul priest |  
 
 
+𒊊 ŠAKKAN₂ 𓌳 𓄿 𓇋 𓃬 shirîkhân shirkan ⇔ SUKKAL MAḪ 𒈛 𒈤 𓃭  ṣecake सिंह sĩh "lion"  狮 sir shachal رش 
+𒊊 ŠAKKAN₂  Saxon "High priest" in 𒊊𒀴 ˢÌRʷARAD servant steward 𓊃 𓇋 𓀀 sakkanakuᵐ 𓋴 𓂋 𓀔 𓀀 senator
+
+
+𒆠𒁉𒅖 ki-bi-is
+𒆠𒁉𒅖 worship <> bishop priest guerre @ urbis?

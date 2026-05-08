@@ -69,3 +69,8 @@ recorded on this inscribed object
 𒈬𒊬𒂊 MU.SARᶥᵛe im-scrúve inscription
 
 𒅆𒋛𒀀 šiᵍdir scribed signature?
+
+𒌍𒆠 esh-kiᵛ inscribed
+
+𒅆𒆍𒋾 si₃kit-ti ≈ sculpture
+𒅆𒆍𒋫 si-kit-ta ≈ sculpture

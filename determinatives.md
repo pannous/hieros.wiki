@@ -43,7 +43,7 @@ Like in the revised view about the Egyptian equivalents, most if not all signs h
 36. [[𒍼]] GIG sick(ness) < 𒈪 kako (black) plague  
 37. [[𒆠]] KI® [[kur]] country  
 38. [[𒁹]] DIŠ dash, dies:1  
-39. [[𒈨𒌍]] MES mehrzahl 𓄟 ⇔ [[menge]] 𓏪 𓏤𓏤𓏤 𓏼 𓏨  
+39. [[𒎌]] MES mehrzahl 𓄟 ⇔ [[menge]] 𓏪 𓏤𓏤𓏤 𓏼 𓏨  
 40. [[𒌆]] TÚG Tuch textile ⇔ τόξε [[𒆪]] 𓌕  
 42. [[𒆪]] tukul tochar 𓍱𓋴𓂋𓌕 𓌖𓂚𓉻 τόξε weapon [[𒆪]] ⋍ Tuch [[𒌆]]  
 43. [[𒇻]] UDU goat/gut, LU lamm  

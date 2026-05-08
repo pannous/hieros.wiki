@@ -7,7 +7,7 @@ https://github.com/pannous/hieros/blob/master/dicts/swadesh/caucasian.tsv
  The centrality of [[CHG]] in the spread of PIE is evident in that often all roots are represented in the 3 Caucasian families (plus Armenian)  
 
 ma.skin ⇔ ka.skin kašiⁿ կաշ [[𒋢]] KUŚ  
-mas.kɑni კანი skin[ᵐᵉˢ](𒈨𒌍) 𓄟𓂓[[𓄛]]  
+mas.kɑni კანი skin[ᵐᵉˢ](𒎌) 𓄟𓂓[[𓄛]]  
 masken մաշկ  mɑʃka 𓄟𓂓𓄛  
 
 Vocabulary of Göbekli Tepe:  
@@ -15,7 +15,7 @@ Vocabulary of Göbekli Tepe:
 
 𒉀 NAGA нухъа nuqxa "raven" @ NE Caucasian  
 
-# Anatolians  
+# Anatolians
 [[Anatolia]]ns received a 50% CHG admixture at the beginning of the Chalcolithic 5000BC diverting from EEF.  
 Caucasian is evident both in the genome and in the linguistic of Anatolian and their hieroglyphs (lacking Steppe!)  
 𔑣 tá/ta/da tur тур@NE-[[Caucasian]]  [[π]] form 𒉺𒋫𒀀𒀸 patās  

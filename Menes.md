@@ -13,7 +13,15 @@ Children of Man see [[human]] Herman
 
 Narmer see Noah [[𓊕]]𓈖𓊖  
 
-# Manasseh, one of the Twelve Tribes  
+# ⲙⲁⲛⲉⲥⲱⲟⲩ
+𓀬 amansir 𓏠 𓈖 𓃒 𓀸 ⲙⲁⲛⲓ , ⲙⲁⲛⲉⲥⲱⲟⲩ manager
+𓀬 amansir 𓏠 𓈖 𓃒 𓀸 mansuēscō, mansuēfaciō
+𓀬 amansir <> 𓏠 𓋴 𓃱 მოშინაურება mošinaureba 𓄟 ?
+𓀬 amansir <> 𓏠 𓋴 𓃱 menjinakkan
+𓀬 amansir <> 𓀸 @ 𓋴 𓂋 𓃱  man-à-sir menes
+𓀬 amansir <> Ashur Mazda 𒁍 SÍR 𓋴 𓂋 𓏮 
+
+# Manasseh, one of the Twelve Tribes
 Manasseh or Menashe מְנַשֶּׁה  was, according to the Book of Genesis, the first son of Joseph and Asenath.  
 
 Manasseh was born in Egypt before the arrival of the children of Israel from Canaan (Genesis 48:5).  
@@ -22,5 +30,3 @@ Asenath (𓅭𓏏 𓌢𓏏?) was an Egyptian woman whom the Pharaoh gave to Jose
 𓐍 𓅓 𓂜 𓈖  מְנַשֶּׁה Mənaššé "Forgetter" Akkadian: 𒈨𒈾𒋛𒄿 Menasî [me-na-si-i]; Greek: Μανασσῆς Manasses  
 
 much later => King Manasseh of Judah (716–662 B.C.E.)  
-
-

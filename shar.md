@@ -74,7 +74,8 @@
 
 # ˢouro [[Horus]] Saurus
 ⲟⲩⲣⲟ , ϥ. ⲟⲩⲣⲱ , pl. ⲟⲩⲣⲱⲟⲩ 	 	m king, f. queen (ⲟ=𐤏) ⇔ Zar [[syrer]]  
-𓈟𓏏𓁐 ḫīrat heirat- "wife" < šarat 𒊬𒋥 šar-rat "queen" see [[shar]] 𒊬𒊏𒌅 	šar-ra-tu šarratu 𒊬𒊏𒌈  <> 𒎏 𒂍𒊩
+𓈟𓏏𓁐 ḫīrat 𒄭𒊏𒌅  ḫi-ra-tu heirat- "wife" < šarat 𒊬𒋥 šar-rat "queen" 
+see [[shar]] 𒊬𒊏𒌅 	šar-ra-tu šarratu 𒊬𒊏𒌈  <> 𒎏 𒂍𒊩
 
 
 # 𓅭𓇳
@@ -149,3 +150,4 @@ Acencheres II/Cencherés/Acherres/Cherres; reign 12.3 (J) 12 or 15 (𓇳𓆣𓆣
 𓊨 𓁹 𓀭 | Osiris |  Sirius : "Astralis Australis" 𓇼𓇔 <> [[king]] of kings "King Star"  𓇓 𓏏 𓈖 💡
 𓊨 𓁹 𓀭 | Osiris |  Sirius : "Astralis Australis" ≈ Shar-i-Sharuˢ [[Shar]] 𒊹 šar₂ Šukūdu Procyon
 𓊨 𓁹 𓀭 | Osiris |  Sirius :  𓇮𓏏𓇼  𓊨𓏏𓆇  Sopdet & Ishtar ≈ 𓊨 𓏏 𓏙 𓏏 Sirius   
+

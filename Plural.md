@@ -11,7 +11,7 @@ Plural wr 𓅱 see [[saxon]]ic plural marker **-er** : Haus ⇨ Häuser
 
 Plural wren 𓅱 see atypical form child ⇨ child**ren**  
 
-𒈨 as [[plural]] 𒈨𒌍 ME.EŠ MEŠ 𒎌 **masses** much Mehrzahl [[many]] manches  
+𒈨 as [[plural]] 𒎌 ME.EŠ MEŠ 𒎌 **masses** much Mehrzahl [[many]] manches  
 
 [[𒎌]] ≈ 𒄭𒀀 ḫia ≈ -i plural @Akkadian,Latin :  
 

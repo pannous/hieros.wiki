@@ -2,6 +2,8 @@
 
 subtil ≈ /suttle/ sibtil ≈ /settle/
 
+𒋢𒁁 su-bat subat su'at seat 𓊨 𓀻
+
 sit << (be)sibt sipt 𒀀𒅆𒁍𒋾 as in Geschäft, shop ⇔ [[separate]] butaca বসা bośa יָשַׁב << 𐎊𐎘𐎁 yṯb  
 
 𒋃 sit •seat 90º
@@ -152,3 +154,5 @@ Berber əzdi "to sit"; PIE *sed-* "to sit" > Lat. sedēs "seat", sit; āsana "se
 𒆜 KAS 𒆝 casa  𒆜𒆸 𒆜𒇥 "dwelling"    #šubtu₆ settlement 
 
 7th gate?
+
+𒄑𒐼 𒐼𒁕𒋾 gišsaʳ sadati "war seat" chariot ≈

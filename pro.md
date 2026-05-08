@@ -176,3 +176,5 @@ From Proto-Hellenic *prā́ťťō, from Proto-Indo-European *pr̥h₂-k-yé-ti, 
 𒅁𒊒𒊻  ip-ru-us  "cease" <> √hypo 𓉐 𓂋 por-raus   evade
 𒅁𒊒𒊻  ip-ru-us parar pārirā perdre "cease" 
 𒅁𒊒𒊻𒑑 ip-ru-usᵗva/ma преставам prestavam "cease" ≠ übersteh
+
+𒄯 ᵠur₅ •pore in 𒈠𒄯 µBAᵠur₅ "before"

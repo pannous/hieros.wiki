@@ -20,5 +20,10 @@ NINDA	𒃻
 𒎒   NINDA2×GI  
 𒔪 NINDA2 TIMES U
 𒔫  NINDA2 TIMES U*2*
+𒔧  NINDA2 TIMES LAK-050  ≈ 
+
 
 𒉒·𒄩 ≈ 𒀏 NINIVE  
+𒉒· 𒑲 ≈ 𒌋𒋰·𒐀 ≈ 𒌋𒐺 / 𒌋𒐺·𒐀  𒊊 PIRIĜ  see 𒊌
+𒉒· 𒑲𒑊𒁹  ≈ 𒉒· 𒑲𒌓 ≈ ᵖˡuk  𒊌𒆠   "I place" ≈ PIRIĜ
+𒉒· 𒑲𒆗 ≈ 𒉒· 𒑲𒄑𒀀 ≈ 𒊋

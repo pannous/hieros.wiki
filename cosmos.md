@@ -3,9 +3,10 @@
 𓇯 Air
 𓊃 «zement» timen  𒁴 𒈨𒂗  tim-me-en™ tim-mi-in #timin •timber zimmer təməl θεμέλῐος "foundation"
 𓇾 Terre
+𓎟    𓎸 𓋬 cosm 𓋴 𓌳 𓄿 𓄥 𓏜 ?
 𓈋
 
-𒆧𒆳 kiš-mat kišmat cosmos  
+𒆧 𒆳 kiš-mat kišmat cosmos  
 
 𒆠𒊹 kišar ≈ 𒆧𒆠 ≈ 𒆧𒆳 [[cosmos]]  
 𒆠𒊹 ki-šar₂ horizon, everywhere, the whole earth, totality  
@@ -180,13 +181,17 @@ Uruk-period worldview: water enables agriculture and animal husbandry, thus feed
 𒆧𒊭𒌅   kiš-ušmû-tu cosmos  
 𒆧𒊭𒌅   totality, world  
 
-𒆧𒆳𒅕𒋛𒋾    kiš-šat er-se-ti | totality, world  
+𒆧𒐼𒋾 kis-saᵐti "nations" (≈𒍨)
+
+𒆧 𒆳 𒅕𒋛𒋾    kiš-šat er-se-ti | totality, world  
 𒆧𒆳𒅕𒋛𒋾    kiš-šat er-se-ti | 𒆧𒆠  Kish earth  
 𒆧𒆳𒅕𒋛𒋾    kiš-šat er-se-ti | свят svjat earth  
 𒆧𒆳𒅕𒋛𒋾    kiš-šat er-se-ti | ____ [[earth]]  ⇔ աշխարհ ašxarh  
 𒆧𒆳𒅕𒋛𒋾    kiš-kar er-se-ti | whole 𓎟 earth  
 𒆧𒆳𒅕𒋛𒋾    kiš-šat ⇔ 世界 sṳ-kie  
 𒆧𒆳𒅕𒋛𒋾    kiš-mat kišmat ⲕⲟⲥⲙⲟⲥ κόσμος cosmos [[𒆳]]  
+
+𒆧𒐼𒋾 kis-saᵐti "nations" (≈𒍨)
 
 
 𒌋𒂵 zahān 𓊃 ≈  𒌑𒋫𒄴 u-ta-ah utu 𒌓 ≈ 𒊓𒈬𒌋 sa-mu-u ˢHimmel sky heavens  

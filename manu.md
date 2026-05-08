@@ -200,3 +200,5 @@ Arm ⇔ Amorites ⋍ Martu Mariners mortal [[𓀏]] [[man]]
 𒂷 𒇻 𒌋 mal-lu-u mallū malu : "to place in hand"<> manu <> מיקם mikém metre 
 
 𒎙𒁕𒀜𒌅 man-da-at-tu mandate "tribute"
+
+𒆳 šat in 𒋡𒋾𒆳 qa-ti-šat 𒋗𓏻𒆳 qati-šat captured <> [[manu]]

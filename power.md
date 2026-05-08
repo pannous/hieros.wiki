@@ -8,7 +8,6 @@
 [[𓄇]] Powⁿᵗer potenza  
 [[𓋭]] | dominion, power | #wꜣs √wachse- ἰσχύς iskhús "strength"; PIE *weh₂l-* "to be strong"; Lat. valēre; walten "rule" 
 
-
 [[𓂦]] [[𓌂]] ?  
 
 𓊪 𓎛 𓄖 𓏏 𓏮 𓀜 | power| POTENCE  
@@ -16,6 +15,8 @@
 
 POLIT POLTER POTENTAT  
 𒂗𒌋𒋾 bel-u-ti power @ palace 𒂗  
+𒁁𒇻𒋾 be-lu-ti power @ palace 𒂗  
+
 𒂗 ⋍ 𒉺𒋼𒋛 Patesi ⇔ Puzur > Basileo > Baal > Bel ?  
 𒂗 ⋍ 𒉺𒋼𒋛 Pater in Jupiter 𒀭𒂗 𒆤 ᵈen-lil₂  
 𒆑 ≈ 𒉾 PEŠ ≈ Basileo ≈ 𒉺𒋼𒋛 Patesi 𒋝  

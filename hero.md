@@ -1,4 +1,8 @@
-[[𔐃]]  
+𔐃 󲋰 󳂗 𓀪 󳂔 󳂕 󳂖  
+[[𔐃]]  shaman 𓋴 𓅓 𓀀 | a priest |
+[[𓀬]] Zähmer tamer 𒆠𒍪 ZUᵐ  
+[[𓀬]] 𒆠𒍪 kiṣú ≈ Cusae (qjs) 𓀫 𓀪  !
+[[󲋰]] 󲋯 @ [[Crete]]  
 [[𓀗]] Hiero (old man [[senior]])  
 [[𓀘]] [Hero](https://www.reddit.com/r/IndoEuropean/comments/lmzok0/did_protoindoeuropeans_refer_to_themselves_as/?)  󳅀 󳅁 󳅂 󳅃 󳅄 󳅅 󳅆 󳅇 󳅈 󳅉 󳅊 󳅋 󳅌 󳅍 󳅎 󳅏 
 [[𓀙]]	Arier  
@@ -8,14 +12,12 @@
 [[𓅃]] [[𓅆]] 󳲬 󳲭 󳲮 󳲯 󳲰 󳲱 󳲲 󳲳 󳲴 󳲵 󳲶 󳲷 [[Horus]] ≈ Bundesadler  
 [[󳲬]]
 [[𓃶]] ≈ 羊 ≈ 央 ≈ [[𓋹]] in 英 noble hero 秧 yāng young (shoots/sprouts) 𓋹 ≈ 央 in 映 mirror
-[[𓀪]] 󳂔 󳂕 󳂖 󳂗 [[Ger]]os at [cir](kur)cus 
-[[𓀬]] Cusae (qjs) 𓀫 𓀪  
-[[󲋰]] 󲋯 @ [[Crete]]  
+[[𓀪]] 󳂔 󳂕 󳂖 󳂗 [[Ger]]os at [cir](kur)cus Bändiger
+
 [[𓀠]] [[𓁨]] [[𓀢]] <> 𓀬 in 𓋴 𓂋 𓃱 great 𒁍 SÍR 'long' syriat skirat? 
 󳊷 󳊸 󳅸 󳍓 󳑓 󳋅 󳆵 󳄉 󳄊
 󳑔 󳑕 󳑖 󳑗 󳑘 󳑙 󳑚 󳑛 󳑜 󳑝 󳓭 󳓮 󳔁 󳔂 󳔃 󳔄 󳔅 󳔆 󳔇 󳔈 󳉮 󳅞 󳅟 󳅠 󳅡 
 󳄔 󳄕 󳄖 󳋻 󳋼  heirat  
-
 𔐂  
 𔐕 #HEROS hero  
 𔐌 heroine?  

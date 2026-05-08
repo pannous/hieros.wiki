@@ -245,7 +245,7 @@ U+GUD||𒌌|aged/ancient|αἶγες aiges : "goats"| ⇔ 𒍚uzud / 𒄞cattle
 UB/up/ár||𒌒|corner, fame?|ƒ?qoop?  
 UD|𓊗|𒌓|🌣 UTUme 𒌓 time⇔ aten |🌣 athanna Sonne  
 UD/UT/tam!|𓊗 δN|𒌓|🌣uTuam time|𒌚  ḥiš? par, per?  
-MES|𓍢𓏥|𒈨𒌍|(much/plural)|  
+MES|𓍢𓏥|𒎌|(much/plural)|  
 ITU|𓆵𓆶𓆴|𒌚|month|itera𓇋𓆵𓇳⇔watera/mwinter (Luwian too!)  
 ITI|𓆵𓆶𓆴|𒌗|month|UD×EŠ|warḫu 𒌓UD-𒌍šeššig(30)  itud, itid  
 warḫu|𓆵𓆶𓆴|𒌗| a) month(SEM) b) wahr/warum?  
@@ -283,7 +283,7 @@ parat!|𓌢|𒈦|part! devide
 paratsu|𓌢|𒈦|barata: brother!!| 𒈦bar+ta𒈦!! ++  
 bar|[𓏶](𓏶)|𒈦|para/past (beyond/future)  
 mas|[𓏶](𓏶)|𒈦|much ! Mazdar ⋍ Adar  
-mes|[𓏶](𓏶)|𒈨𒌍|-much mehrzahl -mis -ism  
+mes|[𓏶](𓏶)|𒎌|-much mehrzahl -mis -ism  
 wr||𒌋|war  
 ptr||𒌋|petra:stone,batterl,further  
 KIŠ|𓅐|𒆧|Geos,Gaia,Geier,Geb|earth 𓎼[𓃀](𓃀)𓃀𓀭 (mother/papa) 𒆧⋍𒌋𒋰𒌍  

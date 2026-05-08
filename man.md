@@ -30,7 +30,7 @@ man / mun = vir / wir ( 1PL plural form of "I") in Chadic German etc
 
 𓀀 man ⋍ andro 2nd partner of [[𓊹]] mono  
 𓀀 𓀀 men man@Pers me,my,mein,mine 𒈠𒅕 ma-ir "two" [[dual]] @ Elamite  
-𓀀 𓀀 𓀀 man,men,human,many [[Menge]]  𒈨𒌍 MESᵗʰ 𒎌 musiT "three" @ Brahui  
+𓀀 𓀀 𓀀 man,men,human,many [[Menge]]  𒎌 MESᵗʰ 𒎌 musiT "three" @ Brahui  
 𓀀 𓀀 𓀀 𓀀 𔖭𔖭𔖭𔖭 miⁿ 𓏠 macciT	manche™ "few" ≈ much many  
 𓀀 𓌙 మనిషి maniṣi மனிதன் maṉitaṉ "human" @ Dravidian  
 
@@ -80,7 +80,7 @@ countless archers
 🌑 0 𓅓 ⲙⲙⲟⲛ 𓂜 [[manu]]@Celtic ⲁⲛ un- ⲈⲘⲘⲞⲚ ↔ ⲘⲘⲞⲚ 𓅓𓅱 ⲈⲘⲘⲞ ⇔ zeroⁿ •sympro  
 𒌋 MAN mono 1 [[moon]] [[☽]] in Elamite script =>  
 𒌋𒌋 MAN men/Min/Menes/Amun/Admin [[𒌋]]=& King 𒈗  𒈫 min = [[2]]  
-𒌋𒌋𒌋 many moons 𒈨𒌍 MES మూడు mūḍu மூன்று mūṉṟu month 𒍨 𒌍 [[☾☾☾]] [[𒈨𒌍]] mes 𓄟 Mehrzahl [[menge]] [[men]] 𓏠 𓈖 󴇼  
+𒌋𒌋𒌋 many moons 𒎌 MES మూడు mūḍu மூன்று mūṉṟu month 𒍨 𒌍 [[☾☾☾]] [[𒎌]] mes 𓄟 Mehrzahl [[menge]] [[men]] 𓏠 𓈖 󴇼  
 三 mitsu 三つ  
 𒌗 𔖰𔖰𔖰𔖰 𔖮𔖮𔖮𔖮 𔖭𔖭𔖭𔖭 MI! 木 mù… MINUS MANs  𔗘 𓇷 𓇸 🌑 🌒 🌓 🌔 🌕 🌖 🌗 🌘 𒌙 𒌘 𒌗 𒌓 𔗘 𔖻 𔖷 𔖶 VIR 4  
 
@@ -98,7 +98,7 @@ countless archers
 𔖻 𔖭𔖭𔖭𔖭 much  
 𔑂 [[manu]] khamsa  
 𒀯 Multi  
-𓊹𓊹𓊹 N.t.r 𒀭𒈨𒌍  
+𓊹𓊹𓊹 N.t.r 𒀭𒎌  
 𓏯 λ l 𔖱 𔖲 ra 𓄙 RE 𔒖 𔒗 li₃/lì 𔗽 laₓ 𐘙 le 𐀩 re 𔗹 hor 𔓜 [[𓇷]] [[𓇸]] [[𓇹]] [[𓇺]]  
 
 4 𔖻 mi 𓊏 󴇶 󴇷 󴇸 󴇹 󴇺 󴇻 󴇼 󴇽 󴇾 󴇿 󴈀 󴈁 󴈂 󴈃 󴈄 󴈅  

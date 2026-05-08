@@ -87,3 +87,12 @@ We (David Reich) provide evidence of killing on a massive scale that was not dir
 Zababab 𒀭𒍝𒂷𒂷 za-ba4-ba4 tutelary of Kish, War ⇔ Ninurta  
 
 𒅆𒅆𒅆𒅆	bad₅-bad₅	badbad	defeat in battle	#dabdû di²beat > defeat		#dabdû patpat@Kurd
+
+mwar? [[𓌝]]  chariot
+𓅓 𓂋 𓏤 𓇋 𓇋 𓈖 𓄿 𓀏 | Syrian warrior | 1. mariner 2. foreigner++
+𓅓 𓂝 𓂋 𓏤 𓇋 𓇋 𓈖 𓄿 𓌙 𓀀 | Syrian warrior | Mariners 
+
+
+𒆠𒁉𒅖 ki-bi-is ᵏworship
+
+ʷarditi "The Daring [Ones]" 'assault units' war-duty ƒ

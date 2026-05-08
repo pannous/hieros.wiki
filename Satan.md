@@ -1,6 +1,8 @@
 שָׂטָן satán    Satan, adversary, opponent => devil [[𓈋]] evil dual  
 שָׂטָן satán Σατάν Σατᾶν شَيْطَان šayṭān סָטָנָא ሰይጣን säyṭan ܣܛܢܐ sāṭānā սատանայ սատանա 𐕚𐔰𐕜𐔰𐕎𐔰𐔺 სატანაჲ שׂטן  
 
+𒆳
+
 𓊃 𓏏 𓐮 𓇿 𓈉 𓀀 𓏼 | Setian | Sudanese Ta-setis “Nubians” Satans ⋍ Opponents  
 𓋴 𓄝 𓅂 𓌙 𓀀 | Asiatics | A'Siatan ≠ Schotten scots  
 𓄝 𓏏 𓅂 𓌙 𓀀 𓅱 𓉐 | Asiatics | aSiatics A'Siaten  

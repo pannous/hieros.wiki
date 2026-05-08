@@ -13,7 +13,7 @@
 
 𓌃 𓂧 mot mythos מלתא melthā meltho "word" < #mn̩d < [[mund]] [[mind]] [[manu]] 𓂧 
 
-[[𓄣]] -men noun-forming suffix ⇔ manner [[ment]] [[𒈨𒌍]] mes e.g. bitumen  
+[[𓄣]] -men noun-forming suffix ⇔ manner [[ment]] [[𒎌]] mes e.g. bitumen  
 
 𒉌 •nait < •mat •mãt < #mindê in 𒂍𒉌𒂶 por.mat.gara > formatgeria √ferment ☑  
 

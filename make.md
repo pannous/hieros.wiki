@@ -42,11 +42,11 @@ mai- Hausa adjective prefix:  mai dauɗa = dirty
 ⲙⲁⲛⲕϩⲁⲧ 	 m. silversmith
 ⲙⲁⲛⲕⲁⲛⲟⲛ ⳼ ⲙⲁⲍⲍⲁⲛⲟⲛ 	 catapult cannon ++
 
--𒈠 -ma -𒈦 -maš 𒈨𒌍 @ Elamite  
+-𒈠 -ma -𒈦 -maš 𒎌 @ Elamite  
 𒋻𒈠 terminate  
 𒋻𒈦  terminate  
 
-- 𓅱 𓍢 𓂡 𓏥 suffix ⋍ μός ⋍ make / [[𒈨𒌍]] MES ?  
+- 𓅱 𓍢 𓂡 𓏥 suffix ⋍ μός ⋍ make / [[𒎌]] MES ?  
 𓈎 𓄿 𓋴 𓅱 𓍢 𓂡 𓏥 | bonds | •taras > ties ⇔ δεσμός ἀρθμός  
 
 marr frymë  ⋍ make breath ⇔ πνεῦμα  [[RN]]  

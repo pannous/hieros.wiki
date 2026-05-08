@@ -58,7 +58,7 @@ Latin suffix -menta in collective nouns like armenta “herd, flock”. Latin -m
 
 instrument, medium, or result of; e.g. monumentum  
 
--men noun-forming suffix [[𓏥]] [[𒈨𒌍]] [[MEŠ]] < [[MENT]]S 𓏛𓏥 :  𓇋𓊪𓅱𓏛𓏥 payments  
+-men noun-forming suffix [[𓏥]] [[𒎌]] [[MEŠ]] < [[MENT]]S 𓏛𓏥 :  𓇋𓊪𓅱𓏛𓏥 payments  
 
 -მენდს -mɛnds rare verb suffix -(in-the-)manner  
 
@@ -77,7 +77,7 @@ instrument, medium, or result of; e.g. monumentum
 
 𓎃 𓀀 𓏥 regiment  
 
-𓎛 𓋴 𓐎 𓏥 excrement ⇔ [[𒈨𒌍]] -meš [[𓏛]] [[𓏥]]  
+𓎛 𓋴 𓐎 𓏥 excrement ⇔ [[𒎌]] -meš [[𓏛]] [[𓏥]]  
 
 𓌥 𓃀 𓅱 𓏛 𓏥 (re)payments  
 

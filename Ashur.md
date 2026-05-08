@@ -107,3 +107,5 @@ Eḫursaggalkurkurra™ ( Eḫur-ziggurat ) , 𒂍(temple of) Aššur!
 Atropatene (→ Azerbaijan) from Ātṛpāta (“protected by fire”)
 
 𒂍𒂠  e₂EŠ₂   e'EŠ     prison     <> Asiri asir "prisoner" @ Kurd
+
+𓀬 amansir <> Ashur Mazda 𒁍 SÍR 𓋴 𓂋 𓏮 

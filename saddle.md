@@ -4,6 +4,7 @@
 𓈉 #ḫst šat 𓈋 dual  
 𓈉 #ḫasata ה.saddle 𒐼𒁕𒀀 sa-da-aˡ "mountains"  
 
+𒆳𒁕𒁲 sad-da-diˡ "saddle" 𓌝 chariot "(war) seat"
 
 Star ≈ sidereal ≈ Sa‘d al- "Lucky Star of…"  
 Homam ζ Pegasi  "سعد الهمايم" (Sa‘d al-Humām) "Lucky Star of the Hero"  

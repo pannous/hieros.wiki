@@ -102,3 +102,4 @@ bâtisseux builder
 
 𒆷𒁉𒅔 la-bi-in Building  <> AnBau <> stone
 
+𒂊𒁍𒋙 eʳpuˡšúᵗ erbaut / gebaut vs [[opus]]™ 𓊨

@@ -157,3 +157,6 @@ guerre < courir •𓐍𓂻 < [[circle]]
 𒅗𒊏𒋗 	ka-ra-šu
 𒅗𒊏𒋗 	catastrophe, disaster, leek, military camp
 
+𒃮𒊑 gab-riᵛ Gegner "rival"
+
+𒄑𒐼 𒐼𒁕𒋾 gišsaʳ sadati "war seat" chariot

@@ -4,7 +4,7 @@
 
 𓈙 𓈗 𓇳 | Summer (season) | #šmw “Harvest” ShaMarRa summer schumera ☑ [[𒌓]] Shamash  
 
-𒉊 ˢemeš2 	𒂍𒎌 ˢemeš 	SUMMER 𒂍𒈨𒌍 ˢe₂-me-eš;  Akk. 𒉊 ˢummuʳ  
+𒉊 ˢemeš2 	𒂍𒎌 ˢemeš 	SUMMER 𒂍𒎌 ˢe₂-me-eš;  Akk. 𒉊 ˢummuʳ  
 
 𒅖 saḫar summer  
 

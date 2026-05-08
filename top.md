@@ -8,7 +8,7 @@
 
 𐤈 ≈ +𒄭 ≈ [[𓄤]] ṭab "good" @ Sinaitic  
 
-𓊨 stabil stable s'ḍabi @ Asurbanipal
+𓊨 stabil stable s'ḍabi @ Asurbanipal  𒁺𒌒 ˢdu-ub.al "sound" 𒉋 bil₂ <> 𒎗𒋰𒐈𒑊 ≈ 𒎗𒂵 ≈ 𒂶 ḍabiˡ stabil
 
 𒋸 tibir₄ ≈ top in  
 

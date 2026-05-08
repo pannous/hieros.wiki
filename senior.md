@@ -43,3 +43,5 @@ senator
 
 
     7: 𒂗𒉆 #sanut senator 𒊺 ≈ 𒐑 in 𒉆 SIM SÍN šīm [[sym]] [[syn]]  
+
+𒊊 ŠAKKAN₂  Saxon "High priest" in 𒊊𒀴 ˢÌRʷARAD servant steward 𓊃 𓇋 𓀀 sakkanakuᵐ 𓋴 𓂋 𓀔 𓀀 senator

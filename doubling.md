@@ -72,7 +72,7 @@ See also combining double letters => ___?   𓄿 𓆑 a'F => Fa/Fä/Fe  𓄿 �
 𒄥𒄥𒊒 	esp. coppersmith, metal-worker  
 𒄥𒄥𒊒 	•l'gab-qur-ru < LAGAB •cop-qur-ru •qurᵇᶥ-ru  [[doublication]]  
 
-•𒄥𒈨𒌍 ⇔  мыскер mısker مسگر mesgar مِسگەر  coppersmiths  
+•𒄥𒎌 ⇔  мыскер mısker مسگر mesgar مِسگەر  coppersmiths  
 
 𒄩𒊏𒊒 	ḫa-ra-ru ⇔ √grab 𒄩 KU₆-ra-bi doubling  
 𒄩𒊏𒊒 	deduct, hollow out, to break off, to dig  

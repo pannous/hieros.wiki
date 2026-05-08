@@ -327,3 +327,8 @@ impersonal 	ganeor "with one" 	evidor "for one"
 sinna, súnmọ́ra [[syn]] "near" 	nso, nítòsí @ Niger	 
 
 跟 艮 gēn [[con]] 垦	kěn 艰	jiān 限	xiàn 很	hěn  眼	yǎn
+
+# cosmos
+𒆧𒆳𒅕𒋛𒋾    kiš-šat er-se-ti | totality, world  <> 𒆧𒆠  Kish 𓎟 свят earth  աշխարհ ašxarh   
+𒆧𒆳𒅕𒋛𒋾    kiš-mat kišmat ⲕⲟⲥⲙⲟⲥ κόσμος [[cosmos]] 
+𒆧𒐼𒋾 kis-saᵐti "nations" (≈𒍨) ≈ gesamter cosmos

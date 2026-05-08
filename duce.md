@@ -1,6 +1,8 @@
-duce = dictate, talk, lead, command (seduce)  
+duce = dictate, talk, lead, command (seduce), Zügel, ᵈyoke  
 [[dice]] chat  
-𒅗 𒂵 DU.GA command  
+
+𒅗 𒂵 DU.GA command  <> 
+𒆕𒋙 DÙᵍSU "rule" <> [[opus]]
 
 תדשא totše Tat to do produce [[duce]]  
 
@@ -12,6 +14,14 @@ duce = dictate, talk, lead, command (seduce)
 𓂧 𓎛 𓏏 𓏮 𓈓 | lead | •dvhret ⇔  עוֹפֶרֶת oféret  ⇔ 𒀀 𒁈 abaru(tum)  
 
 ⲇⲟⲩⲭ 	 🇬🇷 m. duke, prince, king, leader  
+
+𒌇 TUK Zügel
+𒍠 ZAG 𒍨 ZIQ Zügel 
+𒂈 ŠUDUN 𒋗𒁕 ŠUDAᵘᵐ  ζυγόν zugón 𒄿𒌑𒃷 ciugan : 𒄑𒍣𒃶  ĝeš zi-gan 
+𒋝𒊒 zík-ru Zeuger "man"  
+𒅖𒊒𒊌 iš-ru-uk sprech
+𒄿𒍝𒋼𒀀 i-za-kar sag-
+
 
 ⲟⲩⲣⲟ , ϥ. ⲟⲩⲣⲱ , pl. ⲟⲩⲣⲱⲟⲩ 	 	m king, f. queen Horus hier? •[[Sir]] (ⲟ=𐤏)  
 

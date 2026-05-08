@@ -15,7 +15,7 @@
 
 𓆄 𓅱 𓏏 𓏮 𓋛 | plumes (as diadem) | βvti [[feather]]s  
 
-putmaš; pu-ut-ma-áš @ Elamite 𓇋[[𒈨𒌍]] 𓇋𓏥 feathers  
+putmaš; pu-ut-ma-áš @ Elamite 𓇋[[𒎌]] 𓇋𓏥 feathers  
 
 
 𓊪 𓅮 𓄿 𓆃  | fly | PIE peth₂- “to spread (wings)”  

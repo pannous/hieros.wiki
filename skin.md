@@ -21,7 +21,7 @@ masken մաշկ  mɑʃka 𓄟𓂓𓄛  𒋢 masak maškum “skin, leather” Pr
 ma.skin ⇔ morchi morthǐ	⇔ mortal? @ Romani
 ma.skin ⇔ kaskin kašiⁿ կաշ [[𒋢]] KUŚ  
 ma.aksum  ⴰⴽⵙⵓⵎ "skin"  
-mas.kɑni კანი skin[ᵐᵉˢ](𒈨𒌍) 𓄟𓂓[[𓄛]]  
+mas.kɑni კანი skin[ᵐᵉˢ](𒎌) 𓄟𓂓[[𓄛]]  
 
 
 # tents
@@ -44,7 +44,7 @@ le'der 𓂧𓂋𓄛
 
 # extra
 𒅆𒅆𒌅 	ši-ši-tu •system ⇔  
-𒅆𒅆𒌅 	•myg-ši-tu ma.skin ⇔ kaskin kašiⁿ կաշ [[𒋢]] KUŚ   mas.kɑni კანი skin[ᵐᵉˢ](𒈨𒌍) 𓄟𓂓[[𓄛]]  masken մաշկ  mɑʃka  
+𒅆𒅆𒌅 	•myg-ši-tu ma.skin ⇔ kaskin kašiⁿ կաշ [[𒋢]] KUŚ   mas.kɑni კანი skin[ᵐᵉˢ](𒎌) 𓄟𓂓[[𓄛]]  masken մաշկ  mɑʃka  
 𒅆𒅆𒌅 	skin, film, layer  
 
 

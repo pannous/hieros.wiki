@@ -134,7 +134,7 @@ z 	𜒣	 | 𜏥	za | 𜐇	ze | 𜐎𜐌	ci | 𜎄 	zo | 𜑇	zu |
 
 # Old values:
 𜎆 is 𒍝 ZA in Early Dynastic I Period  
-𜎅 me man 𒌋𒌋𒌋 many moons 𒈨𒌍 MES (vs 𜎅 t3!)  
+𜎅 me man 𒌋𒌋𒌋 many moons 𒎌 MES (vs 𜎅 t3!)  
 𜎅 me [[ma]] as inanimate noun terminal symbol ma/tion ma/ter 𓈓 𓏛 𓏥 't.m > [[ism]] ?
 𜎅 me … what happened to it, didn't Desset himself use and promote it recently?  
 𜎅 halmenik-Shushenri 𜎾𜎅𜑽𜐳 𜎏𜑷𜑊𜏴  
@@ -230,7 +230,7 @@ z 	𜒣	 | 𜏥	za | 𜐇	ze | 𜐎𜐌	ci | 𜎄 	zo | 𜑇	zu |
 𜏰:𜒃  
 𜑶 𜑷 𜑰 𜑵  
 
-• ≈ 𒌋  in 𜎅 ≈ 𒎌 ≈ 𒈨𒌍  𜎅 ≈ 𓈓 ≈ 𓏛 𓏥 ?
+• ≈ 𒌋  in 𜎅 ≈ 𒎌 ≈ 𒎌  𜎅 ≈ 𓈓 ≈ 𓏛 𓏥 ?
 
 # 一 i
 𜑶 s 𓊌 𓈙
@@ -520,7 +520,7 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 𜎎 moʳ 𓈗 [[mar]] 𜎎@east 𜎐@west 𜎑≈𜎎 (missing/unprecise)?  
 𜎎 mo ⧚ 󴃁 maym  @ Sinaitic see [[Byblos]]  
 𜏔 mesh mašu 𒈦𒋗 [[basket]] 𓄟 𓋴 𓋴 𓋳 𓄛  
-𜎅 me OLD READING man 𒌋𒌋𒌋 many moons 𒈨𒌍 MES (vs 𜎅 t³ 𓏛 𓏥  )  
+𜎅 me OLD READING man 𒌋𒌋𒌋 many moons 𒎌 MES (vs 𜎅 t³ 𓏛 𓏥  )  
 𜎌  Oᵇ eau 𜎔 𜎕 𜎖 𜎋 𜎍 𐘽 𐀸 we wo 𜏡 "I" "me" 𓀀 ⲙⲙⲓⲛ ⲙⲙⲓⲛⲉ
 
 # N 	𜑊𜑎	𜎂	𜎝	𜎜	𜐪	𜒉𜒇
@@ -616,7 +616,7 @@ SAL4	 𒋡
 # T
 𜏧𜏂𜏏𜏝𜏨 [[𓊕]] 𓈇 tawi twi [[2]] Teil tell town TUR vs [[KUR]] vs ma mount  
 𜏧 ti ≈ 𒆠 ki in 𒉏𒈠𒆠 ≈ 𜎽𜏂𜓝𜏧 Hatamti ⇔ [[𓊖]]  
-𜎅 t³ 𓏛 𓏥 terminal tri vs old reading 𜎅 me man 𒌋𒌋𒌋 many moons 𒈨𒌍 MES  
+𜎅 t³ 𓏛 𓏥 terminal tri vs old reading 𜎅 me man 𒌋𒌋𒌋 many moons 𒎌 MES  
 𜑝 𜑞 𜑟 𜑠 TE… ?? ⇔ ??  
 𒋁 ŠEŠ2 Susa ⇔ Semi  
 𒂞 ŠEŠ4  Susa  
@@ -1418,7 +1418,7 @@ see above (todo: merge)
 Numbers in Elamite are unknown. Candidates: 𜓂 𜓃 𜓄 𜓅 𜓆 𜓇 𜓈 𜓉 𜓊 𜓋 𜓌 𜓍  
 The Syllabary itself uses very Mesopotamian numbers though: 5 vowels * 12 consonants = 60 syllables the proven basis of Proto-Elamite number tablets. Speculation: The external 5 'heavenly' vowels and 12 alphabetic signs may correspond to the 5 planets and 12 months/zodiacs/gods. Sun and Moon dont fit in this schema exept for the extra 'zero' whole. 0≈ø≈𓇳  
 
-Counting sheep UDU. IDIM .MES 𒇻𒅂𒈨𒌍  Widder = "planets" ( Akkadian bibbu ≈ 𒅂 )  
+Counting sheep UDU. IDIM .MES 𒇻𒅂𒎌  Widder = "planets" ( Akkadian bibbu ≈ 𒅂 )  
 
 3  𒀯 "Three Stars Each" per zodiac relevance?  
 5  [[planets]]  

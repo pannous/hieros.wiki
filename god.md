@@ -23,7 +23,7 @@ For connections of deities with days see [[year]]
 
 𓇳 reign 𒀭 ʳan 𓂋 𓈖 reign 𓍷 regnum name of raj / Godkings  
 
-𓄟 Moses Messiah @ Masani "Gods" 𒀭𒈨𒌍 AN.MES MES.AN reverse reanalysis  
+𓄟 Moses Messiah @ Masani "Gods" 𒀭𒎌 AN.MES MES.AN reverse reanalysis  
 𓄟 mašḫu "deity" (plural •masani) @ Kassite ≈ Guian ethnonym  
 
 𓊹 ≈ 𒈦 ≈ 𒀭  
@@ -49,7 +49,7 @@ For connections of deities with days see [[year]]
 𓆎 𓅓 𓏏 𓊖 •Khamutur •Kurmuzur 𒆳𒈬𒀫 Kur.muṣur Khmet ⲕⲏⲙⲉ kēme™ "Egypt"  
 𓆎 𓅓 𓏏 𓊖 •Kurmuzur 𓇾 𓂋 𓌻 𓇋 𓈙 𓊖 CarRaMišUr [[𒆳]][[𒈬]][[𒀫]] [[Mizraim]]  
 
-𒆳𒈣𒃶 KUR.má-kan > Mosean ( 𓄟 secondary Masani "Gods" 𒀭𒈨𒌍 AN.MES MES.AN )  
+𒆳𒈣𒃶 KUR.má-kan > Mosean ( 𓄟 secondary Masani "Gods" 𒀭𒎌 AN.MES MES.AN )  
 𒆳𒈬𒀫 KUR.mu-ṣur muṣur [[Mizraim]] "Egypt"  
 𒆳𒈬𒀫 KUR.mu-ṣur Kuramessiah :  
 
@@ -231,3 +231,5 @@ God ≈ Good /Sweet ᵍatum 𒁺𒄘 du-gu2 ~ ku7 > 𒆯𒁺 du-ug ~ 𒊌𒁺 du
 
 𓄟 Moses 𒌉 Marias @ 𓇇 marshes @ [[Mizraim]]  ☿ [[march]] mercury Bote ≈ Buddha?
 
+𒀀𒁲𒀭 a-di:an deon theon
+𒀀𒁲𒀭 "to God"

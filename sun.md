@@ -68,17 +68,16 @@
 
 𒀭𒌓𒇷𒄿𒀀 D.UTU-li-ya ⇔ Helio @ Hittite < solia < Tulia?  
 
-𓄟 Moses ⇔ Masani "Gods" 𒀭𒈨𒌍 AN.MES MES.AN "sun"s reverse  
+𓄟 Moses ⇔ Masani "Gods" 𒀭𒎌 AN.MES MES.AN "sun"s reverse  
 
 𓆄 𓅱 𓇳 sun  
 
 𓈙 𓆄 𓅱 𓀭 | Shu | "Air" < "Sky" God ⇔ Salam (peaceful)  
 
 # SUN ⇔ [[SHINE]] 𔗵 𓇶
-𒀯 šun₂ "shine"  
+𒀯 šun₂ "shine" 🟡  
 __ šér, šír to shine brightly (cf., sír) (Akkadian loan from šaraapu(m) , 'to burn').
 景	jǐng
-
 
 𒊺𒊑𒅗 še-ri-zu šerizu sahra sun  
 𒊺𒊑𒅗 brilliance  
@@ -87,7 +86,6 @@ __ šér, šír to shine brightly (cf., sír) (Akkadian loan from šaraapu(m) , 
 
 𒋢𒅆 su-lim 𒋢𒉌𒅎	su-li₂im  sulim "awesome radiance"  
 
-🟡 YELLOW  դեղին   dɛɣin   dejaune 🌞  
 
 𓇳 sheer "pure, clear" durchscheinend  
 
@@ -119,7 +117,16 @@ astral :
 𐀁-𐀬-𐀲-𐀨 ˢe-ru-ta-ra ερυθρό erythró [[red]] ⇔ Eritrea erotic  
 𐀁-𐀬-𐀲-𐀨 ˢe-ru-ta-ra 𓂧 𓈙 𓂋 𓅟  
 
-# jaune
+# auraᵑ 🟠
+𓇳	òrùn արեւ ɑˈɾɛv 𓇶 auray "sun"
+шара улаан šara ulaan
+संतरा santrā
+σανδᾰράκη sandărákē
+橙色 chéngsè
+zoranj شَجَرَةْ  šajarat  цӏеран бос cʼeran 
+
+# jaune 🟡
+դեղին   dɛɣin   dejaune 🌞  yellow 
 ʃɪŋarɪn shiñarᵒⁿ! suwayan	sary sarı™ "yellow" ⇔ sárga Sára™ 🌞 Sem,Turk   keldaine⋍geld,gold sar=green 🗸  
 zafrā   ዘፍራ     𓊏 𓊪 𓇳, 𓊏 𓊪 𓇶 3. 𓋴 𓈙 𓊪 𓇳, 𓋴 𓈙 𓊪 𓇶 yellow, white, bright  
 
@@ -393,7 +400,7 @@ solopgang zonsopgang crăparea zilei
 
 
 # summer time
-𒂍𒎌 ˢemeš 	𒉊 ˢemeš₂ 	SUMMER 𒂍𒈨𒌍 ˢe₂-me-eš semester  Akk. 𒉊 ˢummuʳ (𒂍 ˢe •SE ⋍ [[𒊓]] SA )  
+𒂍𒎌 ˢemeš 	𒉊 ˢemeš₂ 	SUMMER 𒂍𒎌 ˢe₂-me-eš semester  Akk. 𒉊 ˢummuʳ (𒂍 ˢe •SE ⋍ [[𒊓]] SA )  
 𓋴 𓂋 𓅱 𓇳 | day | #srw | Lat. sōl < *séh₂wl̥* "sun"; Skt. सूर्य sūrya > jour
 时	shí season
 
@@ -448,8 +455,12 @@ solopgang zonsopgang crăparea zilei
 # seeing
 𓇳	òrùn արեւ ɑˈɾɛv 𓇶 auray "sun"
 𓁹 𓇳 ojú ọ̀run "sky" <> 太阳 tàiyáng ≈ 天眼 tiān-yǎn <> orion horizon
+𓁹 ≈ 𓇳 in ὁράω horáō #iri "see" 𓄔 𓄕 𓂈  
 
 # Sein
 是	shìⁿ
 𒅆𒈾 šina 
 𒋗𒉡 šunu 
+
+# nura?
+🟠 նարինջ narinǰ

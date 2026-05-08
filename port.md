@@ -26,3 +26,4 @@ mar
 doubling: bab in 
 𒄵 ≈ part in 𒄵 ≈ 𒊳 ≈ 𒁉𒁉𒉘 	bir;bi-bi-re;bir9	disperse √part  
 
+𒌓 BIR₂UTU 𒌓𒌓 [[bright]] BABBAR PER PAR PIR 𒎕 PIR 𒁖 PAR₃	𒁔 BÚRᵘᵍ bright SUN5! 𒁑 𒁔 bulug₂  పొద్దు poddu 𓋴 𓃀 𓇼 𓏤  𒌓 #peṣûm weiß [[white]]  photo φᾰ́ος phắos “light” @ portal ?

@@ -15,6 +15,10 @@ Ultu ≈ 𒀸𒐺𒐈 ≈ 𒐀𒋰𒐈 ≈ 𒋰𒋰𒐈 ≠  𒆤 𒋢 𒍇 𒌝
 
 
 
+𒌨 ≈ _ ≈ 𒁇·𒁇 ≈ 𒁇· 𒁹𒀸  "isu" heisse "has, have" _ <<<<
+
+𒎗𒋰𒐈𒑊 ḍabi
+𓊨 stabil stable s'ḍabi @ Asurbanipal  𒁺𒌒 ˢdu-ub.al "sound" 𒉋 bil₂ <> 𒎗𒋰𒐈𒑊 ≈ 𒎗𒂵 ≈ 𒂶 ḍabiˡ stabil
 
 
 foudn and lost again  

@@ -1,4 +1,4 @@
-πάνθηρ pánthēr panter [[pan]] [[tier]]  
+πάνθηρ pánthēr panther panter(ƒ) [[pan]] [[tier]]  
 
 𓃭 𓃬 Leo  
 𓃮 LeoPard panter ≠ πnTr [[𓊹]] Bander  

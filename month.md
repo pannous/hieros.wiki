@@ -27,10 +27,10 @@ and he added 6 days to the year, which thus comprised 365/366 days.
 
 𒌋 MAN mono [[moon]] [[☽]] in Elamite script =>  
 𒌋𒌋 MAN men/Min/Menes/Amun/Admin [[𒌋]]=& King 𒈗  𒈫 min = [[2]]  
-𒌋𒌋𒌋 many moons 𒌗 month 𒍨 𒌍 [[☾☾☾]] [[𒈨𒌍]] mes Mehrzahl [[menge]] [[men]] 𓏠 𓈖  
+𒌋𒌋𒌋 many moons 𒌗 month 𒍨 𒌍 [[☾☾☾]] [[𒎌]] mes Mehrzahl [[menge]] [[men]] 𓏠 𓈖  
 ![](https://user-images.githubusercontent.com/516118/153754824-00b877f6-205a-4605-b0de-5e29ae23fc02.png)  
 
-[[𒈨𒌍]] meš moons  
+[[𒎌]] meš moons  
 
 𒌓 UT ≈ 𒌙 MURₓ ≈ 𒄯 MUR ≈ 𒈬 MU ≈ 𒆦𒌓 murx ≈ 𒆦𒃰 ≈ 𒉠 MURUB₄  
 
@@ -45,11 +45,11 @@ The decans (/ˈdɛkənz/; Egyptian bꜣktw or baktiu, "workers") are 36 groups o
 
 [[𒌍]] ušu₃ thirty, 30 •eš₅u 𒐈×𒌋 3×10 (eš₅ “three” * 𒌋 u “ten”  
 
-[[𒀭]]𒌋𒌋𒌋 Sun 三 Sin [[☾☾☾]] [[moon]] ⇔ somnus (sleep) [[𒈨𒌍]] [messen](Measure)  
+[[𒀭]]𒌋𒌋𒌋 Sun 三 Sin [[☾☾☾]] [[moon]] ⇔ somnus (sleep) [[𒎌]] [messen](Measure)  
 
 𒍨 month [[𒌍]] MEŠ [[𒌋𒌋𒌋]] MAN [[𒌋𒌋]]  
 
-𒍨 𒈨𒌍 ITI.MEŠ times	 vs [[𒈬]]𒈨𒌍 nomes 年 nián years  
+𒍨 𒎌 ITI.MEŠ times	 vs [[𒈬]]𒎌 nomes 年 nián years  
 
 𒍨 ZIG شهر šahar 🌣 🌕  
 

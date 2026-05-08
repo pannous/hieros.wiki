@@ -28,3 +28,8 @@ STAR STEADY ”WILD·SHEEP” (KAJJAMĀNU, Saturn)
 ⲣⲏⲫⲁⲛ rēphan > Erevan ≈ Երևակ Erewak ? Yerevan @ Urartu  
 
 𒌉𒁹 ⇔ Tinnin 𐤕𐤍𐤍𐤉𐤍  
+
+
+𒆳𒋾 sat-ti satti sati
+𒐼𒀜𒋾 sa-at-ti sātti sāti
+𒐼𒀜𒋾 satisfy, please 

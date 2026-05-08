@@ -20,6 +20,7 @@
 𓋴 𓂋 𓀔 𓀀 | nobleman, magistrate | सरदार sardar signore [[Syrer]] ™  
 𓋴 𓇋 𓎛 𓃶  | noble | šarīf شريف  ⇔ [[sheep]]  
 
+𒊊 𓃭  ŠAKKAN₂  Saxon "High priest" in 𒊊𒀴 ˢÌRʷARAD servant steward 𓊃 𓇋 𓀀 sakkanakuᵐ 𓋴 𓂋 𓀔 𓀀 senator
 
 𒀀𒊺𒅕 a-še-ir overseer 𓁹 𓊨 Osiris  
 
@@ -126,3 +127,5 @@
 
 𓊃 | man, person | s | PIE *suH-* "self" > Lat. suus; ἑ he "him"; Skt. स्व sva "self"; self 
 𓊃 𓂋 𓏲 | officials |  Ar. سَيِّد sayyid "lord, sir"; שַׂר sar "prince"; Akk. šarru "king" 
+
+𓀬 amansir <> 𓀸 @ 𓃱  man-à-sir 𓏠 𓈖 𓃒 𓀸 ⲙⲁⲛⲉⲥⲱⲟⲩ manager

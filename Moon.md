@@ -73,7 +73,7 @@ Jericho < Yaraḥ 'moon' or lunar deity Yarikh, for whom the city was an early c
 
 𒌋 MAN mono [[moon]] μήνη mḗnē [[☽]] in Elamite script =>  
 𒌋𒌋 MAN men/Min/Menes/Amun/Admin [[𒌋]]=& King 𒈗 𒎙 𒈫 min = [[2]]  
-𒌋𒌋𒌋 many moons [[𒈨𒌍]] mes 𒆳 mat,mont,mount Mehrzahl 𒌍𒌋𒌋𒌅 woman! [[menge]] [[men]] 𓏠 𓈖  
+𒌋𒌋𒌋 many moons [[𒎌]] mes 𒆳 mat,mont,mount Mehrzahl 𒌍𒌋𒌋𒌅 woman! [[menge]] [[men]] 𓏠 𓈖  
 𒌋𒌋𒌋𒌋 [[4]] / [[5]] fingers at [[manu]] 𔑂 𔑁  
 ![](https://user-images.githubusercontent.com/516118/153754824-00b877f6-205a-4605-b0de-5e29ae23fc02.png)  
 

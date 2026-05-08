@@ -2,7 +2,7 @@
 
 𒇻𒅂 •Widder  
 
-𒇻𒅂𒈨𒌍  UDU . IDIM . MES = wild sheep = [[planets]] ( Akkadian bibbu )  
+𒇻𒅂𒎌  UDU . IDIM . MES = wild sheep = [[planets]] ( Akkadian bibbu )  
 
 
 𒅂	IDIM  

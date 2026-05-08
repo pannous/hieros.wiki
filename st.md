@@ -123,3 +123,6 @@ Linear B  i-te-we (histewes)PIE *steh₂-Weaver named after the standing loom; *
 𒅁𒊒𒊻𒑑 ip-ru-usᵗva/ma преставам prestavam "cease" ≠ übersteh
 
 𒁴𒈨 ˢTIM-Mᵇ स्तंभ stambh "column" <> Stamm stûn  سَتُون satūn ستون sütun ستنه stǝ́na Ständer  столб stolb
+
+𒉣𒇬;𒂍𒉣𒇬	tur₃;e₂ tur₃ 	tur 𓃓	animal stall < stier ≈ store	es'tur	#tarbaşu תָּא taʳ  <> آخور âxur staple !
+𒂍𒉣𒇬 e₂ tur₃ ≈ étable < tabir 𓏏 𓊪 𓇋 𓅱 𓃒 | ox |  Tapir > ταῦρος > távros > Taur > 𒋗𒌑𒊒 šūru cowr < capri:cattle  

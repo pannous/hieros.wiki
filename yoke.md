@@ -1,4 +1,4 @@
-𒄿𒌑𒃷 ᶜi-ú-kan yoke *yugóm* explicit  
+𒄿𒌑𒃷 ᶜi-ú-kan ᵈyoke *yugóm* explicit  <> [[duce]]
 
 𐎓𐎍 ʿl #yokel full reading 𐎓 yek [[𓏥]]  
 

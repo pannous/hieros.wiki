@@ -51,7 +51,7 @@ misery mystery
 [[𒈪]]𒄑𒊑𒄿 Miṣriʾi misraim:  מִצְרַיִם mīṣrayīm 𐎎𐎕𐎗𐎎 mṣrm Egypt  
 
 
-𒈗 𒌋𒌋𒈨𒌍 𒆳𒈬𒀫 𒆳𒉺𒌅𒊑𒋛 𒆳𒆪𒋛  
+𒈗 𒌋𒌋𒎌 𒆳𒈬𒀫 𒆳𒉺𒌅𒊑𒋛 𒆳𒆪𒋛  
 lugal [man](Menes)[[mes]] kur Mu.sur kur paturisi kur ku.si  
 king of the kings of (Lower) Egypt, Upper Egypt, (and) Kush  
 

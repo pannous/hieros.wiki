@@ -156,3 +156,6 @@ animals of the steppe (Sahara)
 𒈧𒁰	maš₂tarah	mašdara	young wild goat?  
 
 𒋚 •derr "pork"  𓂧 𓂋 𓄛 @Tehran [[Iran]] vs Tauran 𓃓 Turan
+
+𒉣𒇬;𒂍𒉣𒇬	tur₃;e₂ tur₃ 	tur 𓃓	animal stall < stier ≈ store	es'tur	#tarbaşu תָּא taʳ  <> آخور âxur staple !
+𒂍𒉣𒇬 e₂ tur₃ ≈ étable < tabir 𓏏 𓊪 𓇋 𓅱 𓃒 | ox |  Tapir > ταῦρος > távros > Taur > 𒋗𒌑𒊒 šūru cowr < capri:cattle  

@@ -107,7 +107,7 @@ CELTIC	name	®anman		𓂋 𓈖  hanow 	enw	ainmm	ainm	ainm	ennym	anuana 	anv
 tibeto-burman	name 	အမည်, နာမည် 	a myi, na me 	Armyañ 𓂋𓈖 མིང 	ming 	མིང 	meng /meŋ˩/  
 Tupian	name 	𓂋  (héra,réra,téra)  
 
-𒉡 𒈨𒌍  NU.MEŠ “nomes“ figures  
+𒉡 𒎌  NU.MEŠ “nomes“ figures  
 
 Nameh in Persian means [book](https://de.wikipedia.org/wiki/Gandschn%C4%81me)  
 Sumero means número  

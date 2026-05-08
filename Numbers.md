@@ -47,7 +47,7 @@ AEGEAN :
 
 𒌋 MAN mono [[moon]] [[☽]] in Elamite script =>  
 𒌋𒌋 MAN men/Min/Menes/Amun/Admin [[𒌋]]=& King 𒈗  𒈫 min = [[2]]  
-𒌋𒌋𒌋 many moons month 𒍨 𒌍 [[☾☾☾]] [[𒈨𒌍]] mes Mehrzahl [[menge]] [[men]] 𓏠 𓈖  
+𒌋𒌋𒌋 many moons month 𒍨 𒌍 [[☾☾☾]] [[𒎌]] mes Mehrzahl [[menge]] [[men]] 𓏠 𓈖  
 ![](https://user-images.githubusercontent.com/516118/153754824-00b877f6-205a-4605-b0de-5e29ae23fc02.png)  
 60 minutes per hour:  A bi-monthly period of 60 days (six decans) constitutes a half-[[season]]  
 
@@ -139,7 +139,7 @@ AEGEAN :
 
 𒐞  𒐟 𒐠 𒐡 𒐢 … 3000  
 
-𒌋 mono [[𒌋𒌋]] man min 𒌋𒌋𒌋 moons 𒌗 months [[𒈨𒌍]] meš [[𒎌]] mu.an.na Monat 𒈬𒀭𒈾 #sanat 🌕/🌞 [[year]]  
+𒌋 mono [[𒌋𒌋]] man min 𒌋𒌋𒌋 moons 𒌗 months [[𒎌]] meš [[𒎌]] mu.an.na Monat 𒈬𒀭𒈾 #sanat 🌕/🌞 [[year]]  
 
 𒌋  𒐴   𒐵   𒐶   𒐷   𒐸   𒐹   BURU  @ 𒌚 𒌗 ?  
 
@@ -160,7 +160,7 @@ mānīd 'number of, collection of' @ Brahui
 
 𓀀 man ⋍ andro 2nd partner of [[𓊹]] mono  
 𓀀 𓀀 men man@Pers me,my,mein,mine 𒈠𒅕 ma-ir "two" [[dual]] @ Elamite  
-𓀀 𓀀 𓀀 man,men,human,many [[Menge]]  𒈨𒌍 MESᵗʰ 𒎌 musiT "three" @ Brahui  
+𓀀 𓀀 𓀀 man,men,human,many [[Menge]]  𒎌 MESᵗʰ 𒎌 musiT "three" @ Brahui  
 𓀀 𓀀 𓀀 𓀀 𔖭𔖭𔖭𔖭 miⁿ 𓏠 [[𔖻]] mi @manu 𔑁  
 
 𒆰 NUMUN member ⇔ [[numbers]]  
@@ -352,7 +352,7 @@ During the amost four millenia in which egyptian hieroglyphics where in use, sur
 20 µTwenty! 𓎆𓎆 ϫⲱⲧ < ϫⲟⲩ[[ⲱ]]ⲧ m#d[w](wn)tj  ! 10*[[2]] 2*10* 30maabe? 40qvame? 50djjw ⲧⲁⲉⲓⲟⲩ ??  
 60 sisin ⲥ[[ⲉ]] ⲝ #šūš ≈ 𒁹	geš₂ 𒍻𒂠𒌅 geštu ≈ šeštu ≈ sechzig 𒉆𒄑𒈫	nam-ĝeš₂ 𒈬𒍑 mu-uš !? ⇔ 𒄤 gaz cuts  
 70 sevhjn ϣϥⲉ [[sambet]] 80 8mene 90 psdjw ^  
-100 𓅱 ≈ 𒈨 me/we מֵאָה me'á מאא m’ā’  ≈ 𒎌 ≈ 𒈨𒌍 መቶ mäto מאתא ma’tā’  
+100 𓅱 ≈ 𒈨 me/we מֵאָה me'á מאא m’ā’  ≈ 𒎌 ≈ 𒎌 መቶ mäto מאתא ma’tā’  
 100 𒋧 šum sem cem šimtas 𒋙*𒁹* 𒌋¹⁰ 10*10* 100 शंभर śambhar зуун zuun cent ϣⲉ šeᵐᵃ шъэᵐᵃ ŝɛ.meá מֵאָה 𐬯𐬀𐬙𐬆𐬨 satəm  
 100 ϢⲎⲦ cent #šẽt #šnt Ḫundag 𓅱𓍢𓃡 chien 犬 quǎn czien centipede=cenpod[𓊃](𓊃)𓊪𓅮!!  
 100 ϢⲎⲦ ≈ 𓆑 𓈖 𓏏 ϥⲉⲛⲧ in hieratic ≈ 𓍢 in hieratic with more horns for 100, 200, 300 …  𓏲 Wende  
@@ -563,7 +563,7 @@ https://maximumeffort.substack.com/p/a-brief-history-of-dik
 100 𓋪 𐙝 𐄙 (Ifrah p. 179; 1900-1200 BC) ⇔ 𓇳 ra ring  
 100 𓏲 ra ร้อย rɔ́ɔi ratus @ Malay ⇔ հարիւր 	hariwr  
 100 𔖱 𔖲 r (Ifrah p. 179; 2000 BC)  
-100 𓅱 ≈ 𒈨 me/we מֵאָה me'á מאא m’ā’ mia ≈ 𒎌 ≈ 𒈨𒌍 መቶ mäto מאתא ma’tā’ ميت mīt  
+100 𓅱 ≈ 𒈨 me/we מֵאָה me'á מאא m’ā’ mia ≈ 𒎌 ≈ 𒎌 መቶ mäto מאתא ma’tā’ ميت mīt  
 1000 𓆼 xilia KILO 𓆼calla #kha 千 1.000 qiān 𓐍𓆼𓄿𓅱     kHazar@Armenian saHasra@Sanskrit   ! vs milia!  Ϣⲟ@Coptic  
 1000 (FRüh)Tow-Zehn 𓍢x𓎆=𓆼  (Tow-cien-tent-oan-nuacht 1111.0 vs 1001 nights)  
 1000 līmi @ Akkad  mille@Ro Lilie𓆼 ⇔ limes   (k?)alif@Arab,Beja xilili@GR lily=sosan. Susan Tausend viel wie Sand?  
@@ -679,7 +679,7 @@ Enigma :
 מִסְפָּר mispár 1 [Ziffer](Ziffer)  число́ (ru) n (čisló)  
 𓂋 αριθμός arithmós πλήθος plíthos poly Teil лік lik ellipse? αρι 𓂋 θμό ⇔ sum  
 
-𒍣𒈨𒌍 napišātum [☾☾☾](☾☾☾) 𒌍 šeššig 30 thirthyg dreißig|3☾ drei-si vs 60!!  
+𒍣𒎌 napišātum [☾☾☾](☾☾☾) 𒌍 šeššig 30 thirthyg dreißig|3☾ drei-si vs 60!!  
 
 
 1   ⲁ   ⲁϯ  erst  

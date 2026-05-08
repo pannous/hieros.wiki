@@ -193,3 +193,7 @@ alpha 𐤀𐤋𐤐 ʾlp al'phallos [[𓂹]]
 
 𒋩𒇀𒃻𒍇 ŠUR-GIGIR-ša₂-ULU₃  𒋩 ŠUR ≈ ša₂uru17 ≈ ζ Tauri  
 
+𒉣𒇬;𒂍𒉣𒇬	tur₃;e₂ tur₃ 	tur 𓃓	animal stall < stier ≈	es'tur	#tarbaşu תָּא taʳ  <> آخور âxur
+𒂍𒉣𒇬 e₂ tur₃ ≈ étable < tabir 𓏏 𓊪 𓇋 𓅱 𓃒 | ox |  Tapir > ταῦρος > távros > Taur > 𒋗𒌑𒊒 šūru cowr < capri:cattle  
+
+𒁭;𒁦	utuwa;utuwa₂	stud ((male) animal kept for breeding)	<> Stute  siitoseläin (fi); siitoskarja 		#puhālu 
