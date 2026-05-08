@@ -54,3 +54,7 @@ LU₅ 	𒈜 LIK λύκος lúkos light
 
 # Lion King
 𒈗 α Leonis ≈ Regulus @ 𒌨𒄖𒆷 UR.GU.LA “little king” @ Leo [[zodiac]]  
+
+
+𒃰𒋾𒇻 	kat-ti-lu kattilu •Kater 𓄂
+𒃰𒋾𒇻 	a predatory animal

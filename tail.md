@@ -63,3 +63,9 @@ de lape تعلب taʿlab תעלא taʿlā ([[fox]])[[tail]]
 
 # fin ≈ w
 𒈲  ≈ 𒁍𒍦𒌋  evä  թև tʻew tail
+
+𓄜 bétail livestock
+
+𒋫𒇷𒀉𒌓 ta-li-id-tam
+𒋫𒇷𒀉𒌓 talīd.tam 𓄜™
+𒋫𒇷𒀉𒌓 young animals <<

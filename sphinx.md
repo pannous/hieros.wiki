@@ -12,6 +12,8 @@
 𓊏 𓊪 𓅱 𓏯 | sphinx | sphinkel ⇔ zwinker  
 𓊏 𓊪 𓅱 | sphinx | sphounx ⇔ phounix, statue, δφαίν devine shine 2 zwein(boss/lion):basileon  *cephaleonus*  
 𓊏 𓊪 𓋹 | sphinx | sphank šzp-ꜥnḫ living image ⇔ 𓋭 s'face  
+𓊏 𓊪 𓋹 | sphinx | 𒀊𒊓𒋢 ap-sa-su apsasuⁿᵏ sphinx / (an exotic bovid) <> Apis
+
 𓊃 𓊏 𓊪 𓋹 | sphinx | zphank ⇔ statue  
 𓋴 𓊪 𓋹 | sphinx | sphank ⇔ statue ⇔ thanx 𓋹 sankh  
 

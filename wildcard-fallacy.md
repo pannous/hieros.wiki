@@ -115,3 +115,4 @@ Adding a letter to a reconstructed sound naturally extends the number of matchin
 𒃾 ĝeštin /ɱeštin/ Most [[ĝ]] ≈ ɱ !  
 𒃾 GEŠTIN  = 𒄑𒁷 GIŠ+DIN Gersten (Wein) 𒃿 √[[gär]] gud @ 𒆳  
 
+𒅇𒈾	ᵇu₃-na	ᵇuna	 বনজ bonoz wild 

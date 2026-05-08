@@ -99,3 +99,5 @@ Jibher:jbḥ 𓄑 ivory tusk
 𒅅𒆠𒅁 gore (with horns) cornear coger ≠ ἔαρ éar  
 
 𓃀 𓇋 𓎡 𓅅 | falcon | •baic.ter bicht: Harbicht / beak ⇔ bird, pick … / beak ⇔ horn !  
+
+𒀉𒌋𒆤	ašte	ašte	tip of an animal's horn	<> 𓆱 Ast?	 𓋴 𓄋 𓊪 𓏲 𓏏 	#sappartu  

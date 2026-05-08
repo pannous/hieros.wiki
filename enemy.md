@@ -116,3 +116,5 @@ opponent ⇔ partner ⇔ nemesis (retribution)
 𒄘𒁇	gu₂bar	gubar™	enemy 	 𐎛𐎁 ᵍỉbᵉʳ Gegner 𓎡 𓆑 𓍘 𓅱 𓈉 <> 𓐍 𓏏 𓆑 𓀀 χθρός cetervi *ḱétrus शत्रु 		
 𒄘𒉈𒊒	gu₂erim₂	gu'erim	hostile, enemy	guerrim		#ayyabu 
 𒄘𒉈𒊒𒅅	gu₂erim₂ĝal₂	gu'erimĝal	hostile, enemy	^^		#? 
+
+nakiri ≈ 𒃻𒆠	niĝ₂ki šáki niĝki (sic)	herd of (wild) animals	𓏠 𓈖 𓃒 𓀸 ⲙⲁⲛⲓ ¦ 		#nammaštû 

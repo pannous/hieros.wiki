@@ -106,3 +106,5 @@ One might need to look into [[carve]] / [[scar]] to understand the forms.
 
 Ziffern sophie speak spectate separate 𓁹 𓁺 𓁻 𓁼 𓂀
 𓋴 𓃀 𓄿 𓎢 𓇼 | teach, instruct | speak סָפַר sāpar "to count, tell"; Akk. šapāru "to send (a message)"; Ar. سَبَّرَsabbara  
+
+𓋴 𓄋 𓊪 𓏲 𓏏 	#sappartu  𒀉𒌋𒆤	ašte	tip of an animal's horn	<> 𓆱 Ast?	 

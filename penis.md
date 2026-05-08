@@ -3,6 +3,9 @@
 [[𓍛]] ḥm hammer ?  
 𔑰 de donkey < 𔑯𔑱𔑲 te tête ⇔ dick  
 
+𒁍𒄩𒇻 	pu-ḫa-lu  puḫalu ≈ phallus > bull 
+𒁍𒄩𒇻 	male animal, stud
+
 𒈬 MUˡ male ⇔  
 𒈬 MUˡ "mule" 𒄑𒐈 penis  
 

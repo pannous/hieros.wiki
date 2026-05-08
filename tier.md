@@ -159,3 +159,16 @@ animals of the steppe (Sahara)
 
 𒉣𒇬;𒂍𒉣𒇬	tur₃;e₂ tur₃ 	tur 𓃓	animal stall < stier ≈ store	es'tur	#tarbaşu תָּא taʳ  <> آخور âxur staple !
 𒂍𒉣𒇬 e₂ tur₃ ≈ étable < tabir 𓏏 𓊪 𓇋 𓅱 𓃒 | ox |  Tapir > ταῦρος > távros > Taur > 𒋗𒌑𒊒 šūru cowr < capri:cattle  
+
+𓄜 bétail livestock
+<>
+𒋫𒇷𒀉𒌓 ta-li-id-tam
+𒋫𒇷𒀉𒌓 talīd.tam 𓄜™
+𒋫𒇷𒀉𒌓 young animals <<
+
+
+𒌋𒈠𒈬 	u¹ma-muˡ <> mammal / animal
+𒌋𒈠𒈬 	(coll.) beasts, animal
+<>
+𒉆𒈦𒌅 	ᵃnam-maš-tu ᵃnamaštuᵐ
+𒉆𒈦𒌅 	animals™, moving things ☑

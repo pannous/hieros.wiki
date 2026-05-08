@@ -21,3 +21,5 @@ hut hide Haut house hose ⇔ ciel sky ⇔ cwd “scrotum” ⇔
 𓂋 𓏏 𓎛 𓍕 | blockhouse | > aḥaḍir (fortified hut) > hut  
 
 𓅱 𓎛 𓇋 𓇋 𓏏 𓊖 wḥyt vīcus "village"  <> hut wick
+
+tavern < tabernaculum 𓎓 𓏏 𓉐 [[tent]] 𓄚 𓈖 𓋳 "tent" 𓎛 𓏏 𓍔 or [[hut]] 𓉗

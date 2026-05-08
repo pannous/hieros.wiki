@@ -172,3 +172,5 @@ She's not my wife.
 𓈖 𓎡 𓏏 𓏴 𓏛 | some | nicht-kein ≈ nonnulli
 
 𓏏 𓐍 𓏌 𓀜 | be drunk | ⲑⲓϧⲓ , ⲑⲁϧⲓ become, be drunk <> sick thick <> ϫⲓⲛϣⲧⲉⲙⲑⲓϧⲓ not drunk
+
+𒄞𒉈𒀀𒈾𒀭𒁺	gud-de₃-a-na-an-DU	gudeanandu	low quality animal 	𒄞

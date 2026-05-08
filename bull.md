@@ -107,6 +107,9 @@ Complete reduction in alphabets
 𒀫 būru [[𓃔]] borjú 𓃀 𓎛 𓊃 𓄑 𓃔 "calf" 𐎓𐎂𐎍 ʿglᵇ ) born = son, “descendant”  
 𒀫 būru µbar AMAR [[𓃚]] [[𓃔]] [[𓃘]] [[𓃗]] Χίμαιρα [[𓃶]] > heir  
 
+𒁍𒄩𒇻 	pu-ḫa-lu  puḫalu ≈ phallus > bull 
+𒁍𒄩𒇻 	male animal, stud
+
 𐀄 amar 𐀕 ≈ 𓌹 𓂋 ≈ 𒀫 ≈ 𓌻 𓂋 𓂺 𓃓 Amar būru "fighting bull"  
 
 वृषभैः (vṛṣabhaiḥ): with bulls (a metaphor for allies)  
@@ -116,3 +119,13 @@ Complete reduction in alphabets
 𓉶 obelisk  ὀβελός 'nail, spit' √ st <> 𓄏 bull pillar ?
 
 𓄁 ḫꜣb hippo 𓆼 𓄿 𓃀 𓃯 Chipo 𓂧 𓃀 𓃯 •δabra < tòbárì ≈ טַבּוּר tabúr [[bull]]
+
+𓏠 𓈖 𓃒 𓀸  𒈧𒀲; 𒈦𒀲 mašanše  مَوَاشٍ  mawāšin #būlu  animals, livestock  
+𒆵 kušu	creatures, animals, livestock	𓂧𓂋𓄛 kiri₃ (Tiere) in 𒅗𒆪 @ circus (latin 𓂋 os) #būlu 
+
+
+𐎁𐎅𐎎𐎚 bhmt behemoth <> bos / 𓏠 𓈖 𓃒 𓀸
+
+𒉺𒅁𒉺𒊒 	šap-pa-ru šaparu šapparu sheep-bull 𒁍 púʳ par פר 𒀠𒁍  
+𒉺𒅁𒉺𒊒 	a wild animal, phps. wild ram
+

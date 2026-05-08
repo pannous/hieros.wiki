@@ -327,3 +327,6 @@ slice”, kāt n. “round piece of sugar cane cut off”, kātlī f. “slice�
 𓋴 𓐍 𓄿 𓀁 | remember, recall | #sḫꜣ | זָכַר zāḵar "to remember"; Ar. ذَكَرَ ḏakara; Ge'ez ዘከረ zäkärä; Akk. zakāru 
 𓋴 𓆼 𓄿 𓀁 | remember | 𒍥𒋼𒀀 zi-kar 𒍣𒄫 zi-kar₃ זָכַר zakhár
 𓋴 𓆼 𓀁 | remember | Hittite šak-* "to know"
+
+
+𒀫𒋻	amar-kud	amarkud	castrated (animals, men) 	ամորձատել amorjatel! … cuts caster

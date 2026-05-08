@@ -241,6 +241,9 @@ good vs mean
 𒃻𒊬	niĝ₂sakar	šásakar niĝsakar (sic)	tool	…sakar Sache		#išqarrurtu 	tool  
 𒃻𒋗	niĝ₂šu	šášu niĝšu (sic)	goods	šášu Sachen (cheiro)		#būšu 	goods  
 𒃻𒋗𒅅	niĝ₂šu-ĝal₂	šášuĝal niĝšuĝal (sic)	goods 	šášu Sachen (cheiro)			goods  
+<>
+𒌋𒌋𒄣 	nis-qu
+𒌋𒌋𒄣 	best quality, of animals, stones, textiles, trees
 
 धर्मः (dharmaḥ): virtue अधमः (adhamaḥ): vile/wretched  
 
@@ -257,3 +260,5 @@ God ≈ Good/Sweet ᵍatum 𒁺𒄘 du-gu2 ~ ku7 > 𒆯𒁺 du-ug ~ 𒊌𒁺 du-
 Юу байна? Тайван байна.
 Juu bajna? Tajvan bajna.
 How are you? I’m fine.
+
+𒄞𒉈𒀀𒈾𒀭𒁺	gud-de₃-a-na-an-DU	gudeanandu	low quality animal 	𒄞

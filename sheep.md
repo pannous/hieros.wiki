@@ -15,6 +15,9 @@
 
 𓈙 𓆑 𓈙 𓆑 𓏏 𓄅 | ram's head | sheep™ ⇔ cheps cephalos Sebastian Kopf  
 
+𒉺𒅁𒉺𒊒 	šap-pa-ru šaparu šapparu sheep-bull 𒁍 púʳ par פר 𒀠𒁍  
+𒉺𒅁𒉺𒊒 	a wild animal, phps. wild ram
+
 Alshat (ν Capricorni) الشاة al-shāṭ “the sheep”  
 
 𓃛 𓃙  ewe अवि avi 𒇻𒅖 ḫāwis *h₂ówis* Schafies  

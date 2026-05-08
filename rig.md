@@ -5,6 +5,9 @@
 
 𒊏 raᵏ reka "drive (animals)"
 
+𒉺𒁣	rig₁₀  	sheepfold, animal stall	*rik-* (“to bind”)		#isru;tarbaşu 
+𒂷𒉺𒄸𒁺	ĝa₂rig₇	ĝarig "garage"	animal pen	√rig
+
 rechnen mit knoten  
 𓐎 𓏛 | count, reckon |  
 𓂋 𓐍 𓏜 𓅓 | know of |  

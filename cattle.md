@@ -17,7 +17,9 @@ censor 𓈞𓏏𓄰 count 𓍿𓈖𓏌𓅱𓏛𓏥
 
 GU4 [[𒄞]] [[cow]] GUD cattle  ⇔ [[goat]] کَٹھ kaṭh  
 
-# herd ≈ cattle  
+𒆵 kušuⁿ  "livestock" κτῆνη ktênē <> cattle cows
+
+# herd ≈ cattle
 𓃙 hēŧ hid	kid goat, she-goat 𒄭𒁺 hi-du hidu sheep, ewe ⇔ cattle @ Elamite / Brahui  
 
 𒇇𒇻𒄭𒀀 U8.UDU.ḪI.A עֵדֶר 'edér отар otar Häad hjörð झुंड jhuṇḍ < череда́ čeredá  
