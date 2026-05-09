@@ -34,5 +34,5 @@ ii 75 URU šu-a-tú aṣ-bat ERIM.ḪI.A-ia ú-še-rib ú-še-šib ina lìb-bi
 ii 75 Ort that aṣ-battle, Heeren yo   en-šerib & sesibt𓊨 inne Leibe > lebe !  
 ii 75 I seized that city (Memphis) (and then) made my troops enter (and) reside there.  
 
-𒁄𒁺𒊻 bal-du-us belivedᵘˢ
+𒁄 𒁺𒊻 bal-du-us belivedᵘˢ
 𒁄𒁺𒊻 alive

@@ -2,6 +2,8 @@
 
 𒈮 ≈ 𓍊 astonishing wanderword with deep links  
 
+𒀠 maḫ₂ 𓌹 𓌸 𓌻𓍁  "mattock, hoe" <> 𒈥 mar = 𓌻 amore 𒈠𒉿𒊒 mayaru 𓌸 𓂋 𓏏 مِحْرَاث  miḥrāṯ "plow"  
+
 [[𓍊]]𓅓𓆓𓏏 Metz Meißel 𓍐  木槌 mùchuí ⲙⲁϧⲟⲩⲗ Meißel! m. chisel, pick, anvil  
 [[𓍛]] 'Hermes' Meißel [[Mace]] мөчир möčir  
 [[𓍛]]  Ἑρμῆς 𒊩𒇬	emeš emezi (SAL+LAGAR)	priest ⇔ en  
