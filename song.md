@@ -17,3 +17,5 @@ See [[sing]] / [[chat]]
 嵩	sōng	 lofty 山上  
 
 唱	chàng	 sing, chant  
+
+𒂡 ᵍEZENᵍ  Gesang song 𒄿𒍢𒉘ᶜi-ze-eĝ₃ ᶜizeĝ  /ᶜseng/ sing

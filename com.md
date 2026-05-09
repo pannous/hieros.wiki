@@ -90,6 +90,9 @@ SYM/SYN/CON/…/JOIN megaroot [[cluster]] represented in Egyptian as 𓎛𓈖�
 [[𒃶]] KÁM [[com]] GAN KAN 𒃶 ḪÉ  𓎛 𓈖 𓂝  
 [[𒌍]] sin  
 [[𒈀]] kamû hanāqu  "to bind" 𒈀 𒂠𒇽𒇲 ᶠEŠ₂LU₂ Fessel ᶠešela  
+[[𒂡]] ʲEZEN جشن ǰašᶕn 1. Gesang 2. festival" জশন jośon जश्न  √syn 𓎱 KEŠᵒⁿ  <> Kish 
+[[𒆧]] Kišᵐ Gesamt zusammen cosmos
+
 
 𒁶 𒋾𒁍𒌓  𒉅𒄭𒀀  
 GIM ti-bu-ut BURU₅.ḪI.A  

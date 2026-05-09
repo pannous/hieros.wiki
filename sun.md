@@ -275,12 +275,12 @@ Sirius, Great Dog, Greek Σεῖριος Seirios "glowing, burning"
 𓇳 circle ⇔ square [[𒌓]] 日 [[𒄴]]  
 𓇳 sara ⇔ 0 [[zero]] : 星期日 xīngqīrì day 0 ([[ring]])  
 
-# song
+# sing song
 𐍃𐌰𐌲𐌲𐍅𐍃 songs 唱 chàng  
 𐍃𐌹𐌲𐌲𐍅𐌰𐌽 [[sing]] 唱歌 chànggē  
 choire saýra söyle 🌣 Solo Hel-Sänger Helsinki  
 音	yīn sound / jingle 𝅘𝅥𝆈
-
+𒂡 ʲEZEN جشن ǰašᶕn 1. Gesang 2. festival" জশন jośon जश्न  𓎛 𓇳 𓎱 𓃀 
 [[𓇔]] Sur Süden Sudan south Sand Summer Sumer  
 [[𓇓]]  
 

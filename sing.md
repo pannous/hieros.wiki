@@ -8,7 +8,7 @@ Strong [[PIE]] root: Indo Europeans sang ritual praises towards the sun (gen)!  
 
 ϫⲓⲛϩⲱⲥ singing [ϫⲓⲛ](syn)  
 
-sugguŕ 'bard, poet' @ Brahui  
+sugguŕ 'bard, poet' @ Brahui  [[ng]]
 𒋗𒆪𒊑 šu-ku-ri šukuri singer ⇔ šukkit speech, talk, word	@ Elamite  
 
 𐍃𐌹𐌲𐌲𐍅𐌰𐌽 sing 唱歌 chànggē  
@@ -25,6 +25,8 @@ sun < gün ⇔ गाणे gāṇe غنى ḡanā ⇔ giana
 唱   chang4  CHANT [[SING]]  call    chàng:唱:⿰口昌 koǔ chāng 𓇳☉☀☼🌞 [[sun]] 日曰 rì yuē   moon  
 
 🌣 [[Sun]] 🌞 Shine 🌕 𒀭 𒌋𒌋𒌋 Sin 三 san জোন zün լուսին lusin चन्द्र candra ⇔ somnus (sleep)  
+
+𒂡 ᵍEZENᵍ  Gesang song 𒄿𒍢𒉘ᶜi-ze-eĝ₃ ᶜizeĝ  /ᶜseng/ sing(ing)
 
 𒀭𒂗𒍪 EN.ZU Sîn [[reverse]]  
 𒀭𒂗[[𒍪]] SU.EN Sîn စန်း can चन्द्र candra  
