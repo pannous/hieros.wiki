@@ -27,7 +27,7 @@
 𓊡 𓏲 #ṯꜣw ⇔ 𓅱 𓏏 𓊡, 𓊡 𓅱 wind reverse  
 
 𒅎	tumu tumult,	wind 		
-𒋚𒈦𒋾 	ᵗsahᵘmas-ti "tumult"
+𒋚 𒈦𒋾 	ᵗsahᵘmas-ti "tumult"
 𒆠𒅖𒌅 	ᵗki-mil-tu wrath
 
 𒍪 ZU Zug "wind"  
