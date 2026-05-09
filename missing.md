@@ -15,7 +15,7 @@ Ultu ≈ 𒀸𒐺𒐈 ≈ 𒐀𒋰𒐈 ≈ 𒋰𒋰𒐈 ≠  𒆤 𒋢 𒍇 𒌝
 
 
 
-𒌨 ≈ _ ≈ 𒁇·𒁇 ≈ 𒁇· 𒁹𒀸  "isu" heisse "has, have" _ <<<<
+𒌨 ≈ _ ≈ 𒁇·𒁇 ≈ 𒁇· 𒁹𒀸  "isu" heisse "has, have" _ <<<<  ≠ 𒁷
 
 𒎗𒋰𒐈𒑊 ḍabi
 𓊨 stabil stable s'ḍabi @ Asurbanipal  𒁺𒌒 ˢdu-ub.al "sound" 𒉋 bil₂ <> 𒎗𒋰𒐈𒑊 ≈ 𒎗𒂵 ≈ 𒂶 ḍabiˡ stabil
@@ -42,3 +42,15 @@ FOUND
 𒁆	12046	CUNEIFORM SIGN BALAG  
 
 HUL₂ hul2 𒄾 bibra ≈ 𒋙𒋗 ≈ 𒋙𒆦·𒐀 piper bird  
+
+
+𒈜𒄷𒊒   puḫ-ḫu-ru
+𒈜𒄷𒊒   assembled
+𒈜𒊒    puḫ-ru
+𒈜 𒊒    assembly
+𒋗𒆸 ≈ #puḫri ≈ 
+𒅗 _ ≈ 𒓟𒄷 ≈ 𒆳𒄷 ≈ 𒁀𒄷 ≈ 𒀠
+𒋗𒆸 all assembled together <> pan
+𒁍𒄴𒊑𒅎 puḫrim assembly
+
+≠ 𒁍𒄴𒊑𒅎

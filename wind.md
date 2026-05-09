@@ -26,6 +26,10 @@
 𓊡 𓏲 #ṯꜣw 大风 太风 tàifēng 𓊡  
 𓊡 𓏲 #ṯꜣw ⇔ 𓅱 𓏏 𓊡, 𓊡 𓅱 wind reverse  
 
+𒅎	tumu tumult,	wind 		
+𒋚𒈦𒋾 	ᵗsahᵘmas-ti "tumult"
+𒆠𒅖𒌅 	ᵗki-mil-tu wrath
+
 𒍪 ZU Zug "wind"  
 
 # storm çorᵐ
@@ -253,3 +257,4 @@ rızgar @ Zazaki
 𒁇 𒈻 𒈹 𒀀𒈹 𒀀𒈹𒁲 𒈜 𒊺𒉣𒉣 𒍝𒈹𒁲 𒆒	sed₄ sed sed6 še₁₂ še₁8 še₁₁ še₁5 še5 šed5	sed	(to be) cold; to cool; winter	शीत śīta cold শীত śit winter cít содо sodo NE-Caucasian sad;)	+++	#kāşû;kuşu;kuşşu  
 
 𓃹 𓈖 𓐍 𓏯 | roll of cloth | #wnkh𓏯
+

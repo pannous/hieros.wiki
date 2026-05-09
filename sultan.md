@@ -45,3 +45,6 @@ sultan ⋍ ša-la-lu in 𒊭𒆷𒇻  :
 While the distinction between king and queen in coptic (as in english) was merely an ablaut, originally it was voiced 𓈞 𓏏 ḥmt hemet ⇔ himness ⇔ 𓐍 𓈖 𓌰 𓅓 𓋴  [[friend]]  
 
 𓇓 𓏏 𓀻 𓋴 𓏛 𓏏 𓁐 | king's lady | Sutan zat 𓊨 𓏏 𓁐  
+
+𒃶 𒋗𒋾 kan-šuˡti 
+𒃶 𒋗𒋾 submissive  <> insult consult 

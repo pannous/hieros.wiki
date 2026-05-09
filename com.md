@@ -332,3 +332,6 @@ sinna, súnmọ́ra [[syn]] "near" 	nso, nítòsí @ Niger
 𒆧𒆳𒅕𒋛𒋾    kiš-šat er-se-ti | totality, world  <> 𒆧𒆠  Kish 𓎟 свят earth  աշխարհ ašxarh   
 𒆧𒆳𒅕𒋛𒋾    kiš-mat kišmat ⲕⲟⲥⲙⲟⲥ κόσμος [[cosmos]] 
 𒆧𒐼𒋾 kis-saᵐti "nations" (≈𒍨) ≈ gesamter cosmos
+
+𒃶 𒋗𒋾 kan-šuˡti 
+𒃶 𒋗𒋾 submissive  <> insult consult 

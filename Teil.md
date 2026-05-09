@@ -76,3 +76,7 @@ Gothic
 𓈖 𓊃 𓊪 𓊗 | together, at once | na•sypol ⇔ супо́льна supólʹna ⇔ сообща́ soobščá  
 
 𒌑𒉺𒅁𒁲𒆷  u-sab-di-la "cause to cease" √sub √teil
+
+
+𒋫𒀀𒆷𒄴𒄷𒌦 ta-a-la-ah-hu-un  Teil : dāla- leave + alone = 
+𒋫𒀀𒆷𒄴𒄷𒌦 leave alone

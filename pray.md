@@ -13,3 +13,6 @@
 𓊃 𓇋 𓀀 <> 𓋴 𓂋 𓀔 𓀀 <> 
 
 sakkanaku Saxon "High Priest" 
+
+𒌑𒐼𒉺𒀀 u₂sa-paʳaᶥ
+𒌑𒐼𒉺𒀀 _ praise

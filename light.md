@@ -94,3 +94,6 @@ Tuvan: чырык (çırık)
 𒅅𒇷𒀉 𒆷 𒈾𒉿𒊑𒅎  
 ik-li-it la na-wa-ri-im  
 no light in the darkness,  
+
+𒇷𒄿𒌅 li-i-tu ≈ lītu light
+𒇷𒄿𒌅 glory
