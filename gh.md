@@ -1,15 +1,23 @@
 𓐍  
 
+qv > v ≈
 gh > f in  
 
-enough  
-tough  
+genug > enough  
+tricky? > tough  
+achter > after (Plattdeutsch)   𒂕 EGIR eĝir arku™ aghter after
+lacher > laughter
+Trog > trough troph!
+hoch > hieven
 …  
 
 𓅓 𓂋 𓐍 𓏜 بمعرفة bi-maʿrifa < būma righa "knowingly"  
 
-𒀾 •šá in 𒀾𒃼 šá.gar صَغِير ṣaḡīr 𓃙 kid ⇔ 𓊃𓂋𓃝 gh Schafer  
+𒀾 •šá in 𒀾𒃼 šá.gar صَغِير ṣaḡīr 𓃙 kid ⇔ 𓊃 𓂋𓃝 gh Schafer  
 
-𒁖 طاغ ṭağ “a mountain, a hill” Dağı dağlar tāɣ ⇔ top Tepe [[enough]]  
+𒁖 طاغ ṭağ “a mountain, a hill” Dağı dağlar tāɣ ⇔ top Tepe 
 
-𒇻;𒈜	lug;lugₓ  to live, dwell (of animals), pasture 	live lighe (enough) liege!
+𒇻;𒈜	lug;lugₓ  to live, dwell (of animals), pasture 	live lighe liege!
+
+
+/x/ > ∅ (silent) — night, light, right, through, dough, high, though, daughter

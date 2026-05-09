@@ -1,5 +1,7 @@
 𒌷 [[𒌷]] URU ⇔ 𒌨 UR  
 
+𒪮 •urne 𒔍 ≈ 𒌷 URUⁿ in 𒌺 𒍀
+
 [[𒍏]] URUDˢ Erz  
 
 𓊖  <> 𒪮 UKKIN 𒌺

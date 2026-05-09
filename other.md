@@ -27,3 +27,5 @@
 [𓍉](𓍉)  
 
 xeno  
+
+𒂕 𒀀𒄩𒎌 arku aħamis "after each other"

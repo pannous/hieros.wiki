@@ -1,6 +1,6 @@
 [𓅂](𓅂)  
 
-ГГ = NG = g̃ ⋍ ŋ  
+ГГ = NG = g̃ ⋍ ŋ  in Gothic 𒄑
 
 [[ĝ]] frequent phoneme of [[Sumerian]] / [[Akkadian]]  
 
@@ -15,3 +15,4 @@
 
 ⲙⲁⲍⲟⲥ magic Magier Maggiᵒⁿ ≈ μάγγανον mánganon, “contrivance, means of enchantment”  
 
+sugguŕ 'bard, poet' @ Brahui  [[ng]]

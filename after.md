@@ -15,4 +15,4 @@
 𒌌𒌓 ul-tú alter after  
 𒌌𒌓 ul-tú out of #ištu  
 
-
+𒂕 𒀀𒄩𒎌 arku aħamis "after each other"

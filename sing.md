@@ -4,6 +4,8 @@ Strong [[PIE]] root: Indo Europeans sang ritual praises towards the sun (gen)!  
 
 𓇗 𓇖 śamar 𒍝𒈠𒊒 za-ma-ru zamár זַמָּר  
 
+𒂡 šir₃ "sing" 𓇗  𓇖
+
 ϫⲓⲛϩⲱⲥ singing [ϫⲓⲛ](syn)  
 
 sugguŕ 'bard, poet' @ Brahui  

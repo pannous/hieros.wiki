@@ -1,4 +1,6 @@
-# 𒔁 > 𒂡 EZEN
+𒂡
+
+# 𒔁 > 𒇫 > 𒂡 EZEN
 
 [[𒂡]] Hausen, fasten, essen : festival 𓎱  
 

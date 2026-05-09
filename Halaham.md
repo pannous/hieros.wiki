@@ -15,6 +15,8 @@ The Halahams seem to be intricately connected to hymns, songs and jubilations:
 
 𓉔 𓇋 𓇋 𓉔 𓈖 𓏌 𓅱 𓀤 | jubilate | •hailhamunur    
 
+𓎛 𓇳 𓎱 𓃀 | festival | harahampel ? 𓎳
+
 The length of proposed Harahams range from 26 to 32±2 (see further below)
 1 2 3 4 5 6  7   8 9  10 11  12  13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 (30)
 0 1 2 3 4 5  6   7 8  9  10  11  12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 (29) 

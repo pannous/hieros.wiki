@@ -157,3 +157,7 @@ article as [[ortho]][[cul]] orthographic little orientation a'rotation markers s
 𓁹𓈖𓈍 ⲓⲣⲓ ⲛ ⲭⲗⲟⲙ 	 make a crown, circle  
 
 ϧⲉⲛ ⲡⲓⲛⲁⲩ ⲉⲧⲉⲙⲙⲁⲩ 	 "in that time, then"  den bejene ᵋtimey
+
+
+𒀠  [[al]]  "(compound verb nominal element)" 𒎏𒀠𒈤 nin al-maḫᵃ "the lady is great" ≈ adjective -al
+𒀠 ᵇAL ᵖAL 𓄿 𓅱 𓅮 𓅯 𓅷 #PꜢ  󲌔 󲁷  [[article]]

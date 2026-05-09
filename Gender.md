@@ -6,7 +6,7 @@ See [[Elamite]]
 
 𒄭 he 𒡒 𒡓 "male" ≈  𒋓 𒉢 𒥮 	pil₆ 
 
-𒟵 ≈ 回 ≈ 𒨔 ≈ 𒊮 SHÀ Schaf 𒮤 𜏧
+𒟵 ≈ 𒇔 ≈ 回 ≈ 𒮤 ≈ 𜏧 ≈ 𒨔 ≈ 𒊮 SHÀ Schaf  𒇔 𒥌 NIGIN 
 
 𒟵 ≈ 回 juveniles (wool sheep) 𒧼 SUG 𒧴 𒧱 𒃢  SILA4
 𒟵𒡓 ≈ 回𜏃 males   𒧵 (juveniles wool sheep) 

@@ -13,6 +13,8 @@ In the hierarchy of inventions, axes play an important role with many very diffe
 [[𒀉]] axe ≈ 𒀉𒄞 ox ∋ 𒊿 zin [[tin]] @ גרזן  
 [[𓌏]] axe ≠ [[𓊹]] Aššur  
 [[𓌎]] bárd ≈ [[bright]] Hellebarde halberd  
+𒀠 ᵖAL in plow 𓌹 𓌸 𓌻𓍁 "pickaxe, hoe" falx axe
+
 [[𓍇]] adze диг dig 𔔿 𔕁 𔔾 tuzzi  
 [[𓍈]] measure/nadzer [[mace]] 𓂝 𓈖 𓏏 𓍈 | pick | antz / handz  
 [[𓍉]] choiceᵖ 𓊃 𓍉 𓏏 𓊪 𓄘 𓄘 𓄘  #stp stab  
