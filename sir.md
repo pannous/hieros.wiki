@@ -6,6 +6,7 @@
 
 [[𓇓]] shar < zar < Zeuger < 𓊃 𓇋 𓀀 #zikarīm "begetter"
 
+𒁍 SÍR
 
 𓊃 𓇋 𓀀 Sir [[man]]  ⇔ senior зæронд zærond [[old]] [[gero]]nt  
 

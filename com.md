@@ -338,3 +338,7 @@ sinna, súnmọ́ra [[syn]] "near" 	nso, nítòsí @ Niger
 
 𒃶 𒋗𒋾 kan-šuˡti 
 𒃶 𒋗𒋾 submissive  <> insult consult 
+
+𒆠𒄿 ki-iᵐ comme ...
+𒆠𒄿 ki-iⁿ quan ...
+𒆠𒄿 then ( when came ... )

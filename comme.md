@@ -1,4 +1,4 @@
-[[con]] mit misma [[𓏇]] comme wie, one & [[same]] as, ϩⲓⲧⲉⲛ, ⲟⲩⲱⲧ, like  	[[𓏕]] look like  
+[[com]] mit misma [[𓏇]] comme wie, one & [[same]] as, ϩⲓⲧⲉⲛ, ⲟⲩⲱⲧ, like  	[[𓏕]] look like  
 
 𒆠𒈠 kīma 𒆠𒄿𒈠 ki-i-ma كَمَا kamā, “like” כְּמוֹ kəmó, “like” 𒆠𒈨𒂊 (ki-me-e)  
 
@@ -22,3 +22,7 @@ kum- (Austroasiatic: Viet/Khmer …)
 
 𒁁𒈠 šum-ma … šum-ma [[comme]] … (or) comme … (with … or with)  
 𒁁𒈠 šum-ma … šum-ma[rum] [[𓃹]]𓃺 sei … sei (either … or)  
+
+𒆠𒄿 ki-iᵐ comme ...
+𒆠𒄿 ki-iⁿ quan ...
+𒆠𒄿 then ( when came ... )

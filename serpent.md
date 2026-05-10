@@ -91,3 +91,5 @@ serpent spoil σήπομαι sḗpomai!  ხრწნა xrc̣na
 𓋴 𓃀 𓈖 𓏌 | fish | ≈ [[serpent]] ⇔ سَمَك samak حِوُوت *ḥiwūt* “sea-snake” [[cod]]  
 
 𓋴 𓃀 𓏏 𓆇 𓆱  <> 𓃀 𓈖 𓆑 𓆇  [[serpent]] egg?
+
+𒄑𒐼𒉺 is-saʳpaᶥ ϭⲣⲏⲡⲓ  scepter 𓋃 𓋂 𓋄 𓋄 𓋛

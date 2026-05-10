@@ -88,3 +88,5 @@ from tōtus “all, whole, entire”, of unknown origin. Perhaps related to Osca
 𓋴 𓅓 𓂧 𓏏 𓈅 𓀀 𓏥 | subjects, subordinates | sämtliche Semiten √sym√tota Deutsch  
 
 𓏲 𓎛 𓏲 𓏏 𓌙 𓀀 𓁐 𓏥 | family, kindred | 𓎛 old tr  
+
+𓎟 Kasse 𓎱 Total

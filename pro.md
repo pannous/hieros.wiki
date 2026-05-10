@@ -2,6 +2,7 @@
 
 𓃾 𓄀 par  
 𓁶 𓊪  paɣi [[head]] @ Hurrian  
+𓉐 𓂋 𓂻 ...
 
 Excessive prefix in myriad similar forms and meanings:  
 [[proto]] protho first fore for pre per für para  

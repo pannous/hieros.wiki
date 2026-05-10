@@ -5,6 +5,11 @@
 𒀠𒆷𒄰𒈠 ʷal-la-kam-ma walk-come(me)  I will come  
 
 𒀉𒋫𒀠 𒄰 ʷit-ta-al-kam come(with) mitkomm-  
+≈
+𒆠𒄿𒀉𒁍𒌑 ki-i-it-bu-u2
+𒆠𒄿𒀉𒁍𒌑 ki-iᵐ ʷit-bu-u²
+𒆠 𒄿 𒀉𒁍𒌑 come with 𓃀
+
 
 𔑣 ar- arrive 𓇍 ar < jir < gir 𓂻 𓂽 𔑣 𔑦 𔗸 𔗷𔖱 va arriba 𓉔 𓄿 𓉔 𓃀 𓍁 𓀜 < 𓐍 𓊪 𓂋 𓆣  
 
@@ -45,3 +50,11 @@
 𓏏 𓎡 𓈖 𓂻 | come near| ad-kommen ⇔ 𐀁-𐀒-𐀕-𐀜	 ˢe-ko-me-no zu-kommen  
 
 𒆪𒉡	ku-nu	kunu √con #sanāqu	•sneak "approach" ⇔ [[come]]  
+
+𒄿𒌁𒁀 ᶜiᵐtur₂ba come into?
+𒄿𒌁𒁀 iⁿtur₂ba 
+𒄿𒌁𒁀 enter
+
+𒆠𒄿 ki-iᵐ comme ...
+𒆠𒄿 ki-iⁿ quan ...
+𒆠𒄿 then ( when came ... )

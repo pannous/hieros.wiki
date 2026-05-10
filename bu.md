@@ -1,5 +1,7 @@
 [[𒁍]]   BU  
 
+[[𒇥]] bu₄ 𓊪
+
 [[𒁀]] BA ≈ 𓃀 𓍢 𓇩  in  𒊺𒁀 𒉌𒁀 𒅇 𒆥𒁀  food, oil and clothing  
 
 𓅡 𓎡 𓀀 | servant | bursag barsaq Bursche "servant"  <>  𒋚  SUBUR 𒈛 subur₂ 
