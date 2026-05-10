@@ -9,3 +9,5 @@ x.COMMIT_EDITMSG
 ____c_.patch
 .idea/docs.iml
 .idea/
+
+.claude/worktrees

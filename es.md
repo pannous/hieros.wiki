@@ -1,0 +1,5 @@
+ES	𒁀
+ES2	𒌍
+ESAG2	𒃥
+ESI	𒆗
+MES	𒈩

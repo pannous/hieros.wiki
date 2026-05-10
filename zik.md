@@ -1,0 +1,15 @@
+𒍨 ZIK
+
+SIK	𒋝
+SIK2	𒋠
+SIKI	𒋠
+SIKIL	𒂖
+
+SIG	𒋝
+SIG2	𒋠
+SIG3	𒉺
+SIG4	𒋞
+SIG7	𒅊
+SIG9	𒋛
+SIG10	𒋧
+SIG17	𒄀

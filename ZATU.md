@@ -1,0 +1,161 @@
+ZATU < 620 identified
+ZATU > 620
+"Unregistered" No phonetics and no connections to modern science 
+
+𒬄 ZATU620
+𒬅 ZATU621
+𒬇 ZATU621
+𒬈 ZATU621
+𒬉 ZATU622
+𒬊 ZATU623
+𒬋 ZATU624
+𒬌 ZATU624
+𒬍 ZATU625
+𒬎 ZATU626
+𒬔 ZATU630
+𒬕 ZATU631
+𒬖 ZATU632
+𒬗 ZATU632
+𒬘 ZATU633
+𒬙 ZATU633
+𒬚 ZATU635
+𒬛 ZATU636
+𒬜 ZATU637
+𒬟 ZATU642 𒭻
+𒬠 ZATU643
+𒬡 ZATU644
+𒬢 ZATU644
+𒬣 ZATU646
+𒬤 ZATU647
+𒬪 ZATU651·GAR
+𒬫 ZATU651·MA
+𒬬 ZATU651·NUN
+𒬭 ZATU651·ZAR
+𒬮 ZATU651 GUNU
+𒬯 ZATU659
+𒬰 ZATU659·ONE
+   ZATU659·ONE
+𒬲 ZATU659·ONE
+𒬳 ZATU662
+𒬴 ZATU662·ONE
+𒬵 ZATU664
+𒬾 ZATU675
+𒭁 ZATU676
+𒭈 ZATU6802
+𒭉 ZATU680
+𒭋 ZATU680
+𒭍 ZATU682
+𒭎 ZATU683
+𒭏 ZATU683
+𒭐 ZATU684
+𒭑 ZATU685
+𒭒 ZATU686
+𒭓 ZATU686
+𒭔 ZATU686
+𒭕 ZATU687
+𒭖 ZATU688
+𒭗 ZATU688
+𒭘 ZATU689
+𒭚 ZATU691
+𒭛 ZATU692
+𒭜 ZATU693
+𒭧 ZATU699
+𒭱 ZATU709
+𒭲 ZATU710
+𒭵 ZATU713
+𒭶 ZATU714
+𒭷 ZATU714·HI
+𒭸 ZATU717
+𒭹 ZATU718
+𒭺 ZATU719 𓐦  󴬘 󴬙 󴬚 
+𒭻 ZATU720 𒬟
+𒭼 ZATU721
+𒭽 ZATU722
+𒭾 ZATU723
+𒭿 ZATU725 𓆼
+𒮀 ZATU726
+𒮁 ZATU726
+𒮂 ZATU726
+𒮃 ZATU727
+𒮄 ZATU728
+𒮅 ZATU729
+𒮈 ZATU734
+𒮊 ZATU735
+𒮋 ZATU735
+𒮌 ZATU736
+𒮍 ZATU736
+𒮎 ZATU737 𓊀 𓉐
+𒮏 ZATU737·AB
+𒮐 ZATU737·BU
+𒮑 ZATU737·BUR
+𒮒 ZATU737·DI
+𒮓 ZATU737·EN
+𒮔 ZATU737·EN
+𒮕 ZATU737·GAR
+𒮖 ZATU737·NI
+𒮗 ZATU737·NIMGIR
+𒮘 ZATU737·SAL
+𒮙 ZATU737·SU
+𒮚 ZATU737·SHE
+𒮜 ZATU737·U4
+𒮝 ZATU737 TIMES
+𒮞 ZATU749
+𒮟 ZATU749
+𒮠 ZATU749
+𒮡 ZATU750 󴬃
+𒮢 ZATU751
+𒮣 ZATU751
+𒮤 ZATU751
+𒮥 ZATU752
+𒮦 ZATU753
+𒮧 ZATU754
+𒮨 ZATU755
+𒮩 ZATU755
+𒮪 ZATU756
+𒮫 ZATU757
+𒮬 ZATU758
+𒮰 ZATU762
+𒮱 ZATU762 TIMES
+𒮴 ZATU764
+𒮵 ZATU765
+𒮶 ZATU766
+𒮻 ZATU774
+𒮾 ZATU777
+𒮿 ZATU778
+𒯀 ZATU780
+𒯁 ZATU781
+𒯃 ZATU783
+𒯄 ZATU784
+𒯆 ZATU787
+𒯇 ZATU788
+𒯈 ZATU791
+𒯉 ZATU792
+𒯊 ZATU795
+𒯋 ZATU797
+𒯌 ZATU798
+𒯍 ZATU799
+𒯎 ZATU800
+𒯐 ZATU802
+𒯖 ZATU808
+𒯗 ZATU809
+𒯘 ZATU810
+𒯙 ZATU811
+𒯚 ZATU812
+𒯛 ZATU813
+𒯜 ZATU819
+𒯝 ZATU832
+𒯞 ZATU833
+𒯟 ZATU834
+𒯠 ZATU835
+𒯡 ZATU836
+𒯢 ZATU847
+𒯣 ZATU850
+𒯤 ZATU851
+𒯥 ZATU854
+𒯦 ZATU858
+𒯧 ZATU859
+
+N14 𒕢 𒕹 𒖂
+
+𒕐 𒕑 𒕒 𒕓 𒕔 𒕕 𒕖 𒕗 𒕘 𒕙 𒕚 𒕛 𒕜 𒕝 𒕞 𒕟 𒕠 𒕡 𒕢 𒕣 𒕤 𒕥 𒕦 𒕧 𒕨 𒕩 𒕪 𒕫 𒕬 𒕭 𒕮 𒕯 𒕰 𒕱 𒕲 𒕳 𒕴 𒕵 𒕶 𒕷 𒕸 𒕹 𒕺 𒕻 𒕼 𒕽 𒕾 𒕿 𒖀 𒖁 𒖂 𒖃 𒖄 𒖅 𒖆 𒖇 𒖈 𒖉 𒖊 𒖋 𒖌 𒖍 𒖎 𒖏 𒖐 𒖑 𒖒 𒖓 𒖔 𒖕 𒖖 𒖗 𒖘 𒖙 𒖚 𒖛 𒖜 𒖝 𒖞 𒖟 𒖠 𒖡 𒖢 𒖣 𒖤 𒖥 𒖦 𒖧 𒖨 𒖩 𒖪 𒖫 𒖬 𒖭 𒖮 𒖯 𒖰 𒖱 𒖲 𒖳 𒖴 𒖵 𒖶 𒖷 𒖸 𒖹 𒖺 𒖻 𒖼 𒖽 𒖾 𒖿 𒗀 𒗁 𒗂 𒗃 𒗄 𒗅 𒗆 𒗇 𒗈 𒗉 𒗊 𒗋 𒗌 𒗍 𒗎 𒗏 𒗐 𒗑 𒗒 𒗓 𒗔 𒗕 𒗖 𒗗 𒗘 𒗙 𒗚 𒗛 𒗜 𒗝 𒗞 𒗟 𒗠 𒗡 𒗢 𒗣 𒗤 𒗥 𒗦 𒗧 𒗨 𒗩 𒗪 𒗫 𒗬 𒗭 𒗮 𒗯 𒗰 𒗱 𒗲 𒗳 𒗴 𒗵 𒗶 𒗷 𒗸 𒗹 𒗺 𒗻 𒗼 𒗽 𒗾 𒗿 𒘀 𒘁 𒘂 𒘃 𒘄 𒘅 𒘆 𒘇 𒘈 𒘉 𒘊 𒘋 𒘌 𒘍 𒘎 𒘏 𒘐 𒘑 𒘒 𒘓 𒘔 𒘕 𒘖 𒘗 𒘘 𒘙 𒘚 𒘛 𒘜 𒘝 𒘞 𒘟 𒘠 𒘡 𒘢 𒘣 𒘤 𒘥 𒘦 𒘧 𒘨 𒘩 𒘪 𒘫 𒘬 𒘭 𒘮 𒘯 𒘰 𒘱 𒘲 𒘳 𒘴 𒘵 𒘶 𒘷 𒘸 𒘹 𒘺 𒘻 𒘼 𒘽 𒘾 𒘿 𒙀 𒙁 𒙂 𒙃 𒙄 𒙅 𒙆 𒙇 𒙈 𒙉 𒙊 𒙋 
+𒯨 𒯮 𒯰 𒯱 𒯲 𒯳 𒯴 𒯵 𒯶 𒯷 𒯸 𒯹 𒯺 𒯻 𒯼 𒯽 𒯾 𒯿
