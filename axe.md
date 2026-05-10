@@ -143,3 +143,5 @@ agasilig  [AX]  𒂇𒍂  aga-silig  "a type of ax" #agasalakku
 𒅅𒆠𒅖 cut down (tree)  
 
 𓐍 𓊪 𓈙 | battle | Turk. kapak <> ḫpš Kerb-beil "notched axe"; Baltic kirvis "axe"; 
+
+𒁀 BA 𒛄 bow Beil  󲀹 󲀸 𐘇 𐀀 𔘭  󲀔 󲀓 󲀹 𐙩 𐂚  ?

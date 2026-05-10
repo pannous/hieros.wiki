@@ -4,7 +4,7 @@ bad ≈ [[evil]] ≈ [[false]] ⋍ #Isfet <> lies
 
 𓎛 𓄿 𓂝 𓏤 𓃀 𓀜 | a bad quality | 
 
-𒁁 𒛅 BAD
+𒁁 𒛅 BAD 𒛆
 
 [[𒁁]] bad, badr /bař/ ⋍ 𒍗 ÚŠ ⋍ 𐎖 ‘Q’ 𒌀 ⋍ 𒅂 (Alternative forms) ≠ 𒑘 EŠE3 𒑙 EŠEMIN₅ 𒁇  
 

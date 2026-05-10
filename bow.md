@@ -3,6 +3,8 @@
 𓋋 two bows tied horizontally  
 𓋌 two bows tied vertically  
 
+𒁀 BA 𒛄 bow [[part]]
+
 "bow" phoiᵗ ⲫⲓϯ bieg @ 𐌱𐌰𐌲𐌼𐍃 tir @ [[tree]] [[𒌁]]  
 
 𒉼 PAN пуньдь puņd̦ √bend 𓌔 𓏏 𓏤 #pḏt phoiᵗ ⲫⲓϯ 𓊪 𓂧 𓌒 widen 𓊪 𓆓 𓌒 stretch  
