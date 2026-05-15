@@ -1,5 +1,7 @@
 [[𓊀]] [[𓉐]] [[口]] [[𓉪]] [[𓉫]] [[𓈋]]  
 
+𒂷  [[𒞮]] gare gate ?
+
 𒆍 ká 𒅗 KA 口 kǒu "ᵏhole" кав kav "opening gate"  
 
 𓂋 𓅱 𓏏 𓊀 | gate | "route" врата́ vratá vartai vārti πrwt ⇔ [[port]]  
@@ -62,19 +64,19 @@ gate Getür Gatter Tor [[𓉿]] [[𓉻]]
 
 gate < grind ?  
 
-# bab  
+# bab
 [[𒁀]]𒁍 	ba-bu 	door, gate @ Babel [[Babylon]]  
 
 𓋴 𓃀 𓐍 𓏏 𓉓   | portal | shop?gate  
 𓋴 𓃀 𓇼 𓄿 𓉐 | door •jamb |#sippu 𒍠𒂃	za₃-du₈	zadu	"doorjamb" < "shoulder" side  
 
-# [[door]] [[pass]]  
+# [[door]] [[pass]]
 GATE Tor դարպաս  dɑɾpɑs дарбаза (ky) (darbaza) द्वार (hi) m (dvār) دوار‎ m (dvār), دَرْوازَہ‎ (darvāza),   εξώθυρα exóthyra  دەرۋازا‎ (derwaza)  darvoza (uz) дарвоза (tg) (darvoza), дар (tg) (dar)  دروازه‎ (ps) f (darwāza)  tarangkahan  dergeh (ku), derwaze (ku) द्वार (hi) m (dvār)  
 Persian: در‎ (fa) (dar), دروازه‎ (fa) (darvâze)  
 שַׁעַר‎ (he) m (shá'ar)  
 대문(大門) (ko) (daemun)  
 
-# [[port]]  ⇔ [[pass]]  
+# [[port]]  ⇔ [[pass]]
 port  порта f (porta) ປະຕູ (lo) (pa tū) फाटक (hi) m (phāṭak),  
 portur n,  f  
 Finnish: portti (fi)  
@@ -88,18 +90,18 @@ French: portail (fr) m, porte (fr) f
 𓂋𓅱𓏏𓊀 route 𓈘 ge.rod guard ⇔ gerade  
 
 
- # other  
+ # other
  hlið lið n,  
  Swahili: lango (sw)  
 
 
-# men 𓏠 𓈖 𓉧 mason  
+# men 𓏠 𓈖 𓉧 mason
 문(門) (ko) (mun  
 
  ჭიშკარი (č̣išḳari)  
 
 
-# gate ⇔ Kette 𓐍 𓏏	𓋩 𓋝 / 𓍘 𓏏 𓏤 𓎬 ⇔ 𓋩 𓏤 𓃒 𓏥 cattle  
+# gate ⇔ Kette 𓐍 𓏏	𓋩 𓋝 / 𓍘 𓏏 𓏤 𓎬 ⇔ 𓋩 𓏤 𓃒 𓏥 cattle
 𓂋 𓅱 𓏏 𓊀 | gate | "route" врата́ vratá vartai vārti πrwt ⇔ [[port]]  
 𓂋 𓅱 𓏏 𓊀 | gate | [[door]] [[reverse]]  
 𓂋 𓅱 𓏏 𓊀 | gate | врата́ vratá vartai vārti πrwt ⇔ [[port]]  

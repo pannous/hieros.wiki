@@ -1,6 +1,9 @@
 𓀆  
 [𓀆](𓀆)  
 [𓃂](𓃂) [pour](pour)  
+[[𓏁]] 𒡳
+[[𓏂]] pour libation
+
 [𓇅](𓇅) papyr  
 [[𒀫]] būru [[𒀬]] pour   𓃂  
 [[𒀫]] būru [[𒀬]] prayer 𓀆  

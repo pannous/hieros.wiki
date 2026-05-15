@@ -333,3 +333,5 @@ enna  𒎎𒂗  NA.EN   𒉌𒌓𒂗  ennakku
 𒀭𒆠  an-ki anki  the universe, heaven and earth  uniquei  kainat كَائِن kāʔin أكوان ʔakwān  mirrored  duniya ≈ dingir    
 
 𒇻;𒈜 lug;lugₓ  to live, dwell (of animals), pasture  live lighe (enough) liege! <> 𒂊𒇻  ᵏe-lu  reverse
+
+𒌆𒃰 (TUG₂.GADA)  

@@ -88,3 +88,5 @@ krǫmpn “cramp” kopáč “digger”  dagger
 𓐍 𓆱 𓏏 | branch | κλάδος kládos κλαδί clade gałąź galho™ կողր kołr хел கிளை ճյուղ čyuł [[Keil]]
 
 𒅕 •rivet ≈ 𒉌 NIᵗ •Niete •nait <> 𒆕 Keil 𒈮 mace
+
+𓌹 <> 𒠕 GIR2 𒄈 Kerbe PflugSchar?

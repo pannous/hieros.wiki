@@ -37,10 +37,14 @@
 
 [[medina]] "stronghold" jurisdiction [[don]]  
 
+𓂝 𓂞 𓂦 𓂡 ء ي د   ʾ-y-d !  
+
+
+# great gravit Kraft
 𒆗 kal kala kalag < GURUŠ groß great < [[Kraft]] 𓌂 𓐍 𓂡  
 
-
-𓂝 𓂞 𓂦 𓂡 ء ي د	ʾ-y-d !  
+𒄀𒄑𒍮 giʳiz-żu groß
+𒄀𒄑𒍮 strong
 
 𓋴 𓋴 [[𓌂]] 𓅓 strong ⇔ Kraft  
 

@@ -1,6 +1,6 @@
-# EEF  
+# EEF
 
-## Early European Farmers  
+## Early European Farmers
 
 [[https://en.wikipedia.org/wiki/Anatolian_hunter-gatherers]]  
 
@@ -59,6 +59,8 @@ the Poljanica group, c. 6300–5200 BCE, northeast Bulgaria;
 and the West Bulgarian Painted Ware culture, c. 6200–5200 BCE, western Bulgaria.  
 
 Some of these cultures gave rise to the exceptional [[vinca]] culture, defining the hallmarks of the new Chalcolithic age: proto-writing, metallurgy and other [[inventions]]  
+
+Linear Pottery which spread to the Rhein river gave rise to Funnelbeaker and Globular Amphora cultures which spread to the Elbe river, all now believed to belong to EEF and replaced by [[PIE]] Corded Ware.
 
 [[Basque]] language isolate may be one of the rare surviving relatively closest proxies of [[Anatolian]] Farmers and early European farmers [[EEF]]. Genetically EEF is closest to modern Sardinians / Portuguese, but how about Basques themselves?  
 

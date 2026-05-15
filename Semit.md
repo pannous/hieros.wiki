@@ -72,3 +72,5 @@ Saites/Silites; reign 19 years (A, E and J), Salatis Salitis Σάλιτις firs
 • Seker-Har
 
 𒍠 imittu 𓇋 𓏠 𓈖𓊿,  𓋀 𓂢  2. 𓊿  3.  𓋀 𓂢,  𓅆 𓏏𓏮
+
+सीमित sīmit "bound"  𓋴 𓃀 𓇋 𓀏

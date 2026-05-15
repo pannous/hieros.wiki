@@ -6,6 +6,9 @@
 
 𓎛 𓂝 𓊪 𓏭 𓈙 𓈗 𓈘 𓈇| Nile | Hapi™  
 
+𒀊 ᴴAB 💧 𓎛 𓃀 𓃀 𓈅 𓈗 h₂ep  <> 𒇥 PÚ 𓊪 ∈ 𒚖 𒚗  𒀀𒀊𒁀 ʰa-ab-ba a'abak "Bach"
+
+
 rīpāria river  
 𒀀𒎌 a/mu.mes amnis  
 𒀀 𒎌 ᶥpla.men > flūmen  

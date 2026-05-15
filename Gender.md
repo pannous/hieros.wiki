@@ -22,7 +22,7 @@ See [[Elamite]]
 𒈦   maš₂ males (young) 𓄟 
 𒈧 maš₂ males (adult) 𓋩 𓏤 𓃒 𓃶 
 
-𒪠 ≈ 𒉇𒋰 ≈ 𒌆𒋰 females (young)  𒪡 𒪢 𒍚 𒍛 𜎶 𜎷
+𒪠 ≈ 𒉇𒋰 ≈ 𒌆𒋰 females (young)  𒪡 𒪢 𒍚 𒍛 𜎶 𜎷 ≈ 𓄜 pointing down not up(?!)
 𒪣 ≈ 𒆸𒋰 ≈ 𒇻𒋰  females (adult)  <> 𒞔 ESHGAR 𒀾 𒃼 ?
 
 𒊩回 vs 回𜏃 𒧵

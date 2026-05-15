@@ -7,6 +7,8 @@
 
 𓇋 𓏏 𓂋 𓇳 iteration 𒌗 𒂡 𒋛 𒀀 iti.ḫir.si.a time season  
 
+𒈠𒋼𒂊𒈠 ma te-e-ma
+𒈠𒋼𒂊𒈠 in the time (past) of 
 
 ⵉⵜⵔⵉ itri "star" < ἀστήρ astḗr  
 

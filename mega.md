@@ -60,3 +60,6 @@ magaling ma[[great]]
 𒈠𒄩𒍣 MA.HA.ZIⁿ Medina "city"
 𒈠𒄩𒍣 MA.KU₆ZI™ Mekka™ 
 𒈠𒄩𒍣 MA.ḪA.ZI™ Mega "city"
+
+𒈠𒄩𒊍 ma-ha-as
+𒈠𒄩𒊍 numerous 

@@ -30,3 +30,6 @@
 24. And your righteous consent that cannot be altered,  
 
 (frequent stock phrase, used in pleas and at the end of prayers)  
+
+𒆗𒉡𒋾 ˢdan-nu-ti
+𒆗𒉡𒋾 strengthen <> ständig steady 

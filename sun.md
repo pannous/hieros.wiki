@@ -210,7 +210,10 @@ dry = გაშრება ɡɑ.ʃr.ɛbɑ 𓋴 𓏲 𓈙 𓂋 𓇳  ʃr < 𓇶 
 dry ≈ ʃrɛ 𓈙 𓂋 𓇳  
 dry > day Tag •track trocken getrocknet  
 
-𒌑𒍝𒄠 𒈪 verᵇ za-am-mi ցամաք żʰɑmɑkʰ @ Samash 
+𒅗𒌝𒈪 zu-um-mi zūmi
+𒅗𒌝𒈪 cardinal
+≈ 
+𒌑𒍝𒄠 𒈪 verᵇ za-am-mi zāmiᵍ ցամաք żʰɑmɑkʰ @ Samash 
 𒌑𒍝𒄠𒈪 dry
 
 # sahara
@@ -404,6 +407,9 @@ solopgang zonsopgang crăparea zilei
 𓋴 𓂋 𓅱 𓇳 | day | #srw | Lat. sōl < *séh₂wl̥* "sun"; Skt. सूर्य sūrya > jour
 时	shí season
 
+𒆳𒋾 𒌑𒈠 san-ti sam-ma   ( Ashurbanipal )
+𒆳𒋾 𒌑𒈠 Every year    ∑🌞 🌞∑
+
 # Sarah 𓊃𓅱𓇳
 𓊃 𓅱 𓇳 #śwʳᵃ #śwⁿ 𔗆 sa₄ sun ⵙⵉⵏ sin [[ⵙ]]  
 𓊃 𓅱 𓇳 Sumera > ღამე ɣamer Hamar ἡμέρᾱ hēmérā … day  
@@ -464,3 +470,4 @@ solopgang zonsopgang crăparea zilei
 
 # nura?
 🟠 նարինջ narinǰ
+

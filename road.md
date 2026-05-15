@@ -1,5 +1,10 @@
 𓈘 𓈐  𒦐 𒦑 𒦒 𒋥 RAD rod road <> 𒈥 MaRad  
-𒈱 𒋞 MURGU मार्ग mārga 𓅓 𓂝 𓍿 𓇱 road 𓅓 𓍿 𓃒 𒄯𒊏 mur-raᵈ  
+𒈱 𒋞 MURGU मार्ग mārga 𓅓 𓂝 𓍿 𓇱 road 𓅓 𓍿 𓃒 𒄯𒊏 mur-raᵈ 𒄯𒊏𒉡
+
+𒌨𒄭 ur-hi™ rue
+𒌨𒄭 road
+
+𒈬𒊏𒀭 muᵍraᵈan ≈ murgu / roadᵒⁿ
 
 𓅓 𓂝 𓍿 𓇱 | road, way | mꜥt | Skt. मार्ग mārga "path"; Amharic መንገድ mängäd; Akk. MURGU;
 𓌻 𓂋 𓂋 𓏏 𓊋 | street, avenue | māroute
@@ -41,3 +46,4 @@
 𓂋 𓂧 | stairway | road?  
 
 𒦓 𒦔 RI8
+

@@ -20,11 +20,16 @@ great < gravitu < 𒆏 𒌅 kab-tu [[capital]] ⇔ [[super]]™  ma.great => mac
 
 𒄈 GÍR ⇔ 𒄉 "greatly"  
 
-𒋛𒂡𒋾 si-hir-ti 𓋴𓂋𓃱 "extend"  
+𒆗 kal kala kalag < GURUŠ groß great < [[Kraft]] 𓌂 𓐍 𓂡  
+
+𒄀𒄑𒍮 giʳiz-żu groß
+𒄀𒄑𒍮 strong
 
 𒍢𒅕𒊒 żi-ir-ru™ great "mighty"  
 𒍢𒊏𒀀𒋾 żi-ra-a-ti great 𓋴𓂋𓃱  
 𒍢𒊏𒀀𒋾 ṣi-ra-a-ti great 𓋴𓂋𓃱  
+
+𒋛𒂡𒋾 si-hir-ti 𓋴𓂋𓃱 "extend"  
 
 
 𓌸 𓂋 𓂋 𓇋 𓇋 𓏏 𓆊 κροκόδειλος makrokrodeir मकर makara™  𓂧𓂋𓄛 > θήρ tier ga.great

@@ -72,8 +72,9 @@ See [𓈗](𓈗) for egyptian variants
 eau < آبی âbi™ < Ob < ebb < h₂ep > 𒍱 AB×A ABAᵗ a bath / blue  
 eau < ab < Ob < Ebbe < Elbe alba (white)  
 
-𓎛 𓃀 𓃀 𓈅 𓈗 | water| PIE root *h₂ep-* ⇔ ϩⲟⲣⲡ horp “wet” <> gleb "wet"
-𓎛 𓃀 𓃀 𓈅 𓈗 | water| 𒄷𒁓 Hubur "watercourse" or "netherworld"  
+𓎛 𓃀 𓃀 𓈅 𓈗 | water | PIE root *h₂ep-* ⇔ ϩⲟⲣⲡ horp “wet” <> gleb "wet"
+𓎛 𓃀 𓃀 𓈅 𓈗 | water | 
+𓎛 𓃀 𓃀 𓈅 𓈗 | water | 𒄷𒁓 Hubur "watercourse" or "netherworld"  
 𓎛 𓃀 𓃀 𓈅 𓈗 | water| < 𓈎 𓃀 𓃀 𓈗 quib aqua cool pool 𒆸 𒇥 𒇧  
 𓎛 𓃀 𓃀 𓈅 𓈗 | water| Hwabbdre  
 𓎛 𓃀 𓃀 𓏏 𓈗 | water| Hwabbter   湖泊 húbó húpò lake
@@ -276,3 +277,5 @@ adag  [RAFT]  𒄀𒀀𒁖  gi ʷa-dag ᠠᡩᠠ ada "water raft" 𒀀𒁖 ba.da
 𒫮 ʷUSHUR31 𒚐·𒚐 𒀀·𒀀 𒗯 
 𒫯 ʷUSHUR32 𒃡 ?
 
+𒆒 𒡲  𒡳 𓏁
+𒆒 peš₅ “wash” "clean, comb" 𒆒   kam₃

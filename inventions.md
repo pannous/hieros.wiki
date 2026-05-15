@@ -259,6 +259,7 @@ either worn as necklaces, headdresses, sewn onto clothing or attached to other a
 * 6th Hassuna: jar burials with Venus & food => belief in the afterlife  
 * 6th millennium BC: **Irrigation** in Khuzistan, Iran and Armenia  
 
+* Shulaveri-Shomu > Chaff-Faced Ware,  Leyla-Tepe, Amuq F, Sioni, Maykop, Kura–Araxes, Dolmen :
 * 6000 BC domesticated **grapes** [[Armenian]] highlands, very high capacity pottery jars: **wine**
 * 6000-3200 BC: **Proto-writing** found in present day Serbia and China; later in Iraq, Iran, Egypt and Pakistan.  
 * 5500 BC: Barbie **doll**   , Hamangia?  

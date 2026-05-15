@@ -20,6 +20,7 @@
 [[𒄄]] GI₄ [[guard]] in 𒅖𒄄	sahar-gi₄	dust-guard  
 [[𒃼]] 𒃼𒁺	gar₃-du	gardu guard, soldier	#qardu [[guerre]]  
 [[𒆸]] GUR₄ guard 𒆸 LAGAB "block" •gab "rail, fence, side-wall"  
+[[𒂦]]  UG5 ≈ 𒄿𒂵𒊒 	i-ga-ruʷ i'garu guard gare wehr wall 𓇥 𓂋 𓅱 𓅱 𓈒   𒂍𒋞;𒁀𒅈;𒁁𒄱 igur
 
 𐎐𐎙𐎗 en.guar™ nġr Neger
 

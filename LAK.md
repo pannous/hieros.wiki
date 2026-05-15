@@ -1,3 +1,5 @@
+lak 	𒋃
+
 Special CUNEIFORM SIGNs without phonetic value:  
 LAK lakunae lacking matched sign:
 0x1249E 	 𒒞 	 CUNEIFORM SIGN DUG TIMES LAK-020  

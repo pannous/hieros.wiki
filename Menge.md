@@ -235,3 +235,6 @@ iii 52 I carried off substantial booty, (which was) without number,
 
 𒌉𒐈𒀀𒀭 3 children 𓃹 -am3 
 
+
+𒈠𒄩𒊍 ma-ha-as
+𒈠𒄩𒊍 Numerous 
