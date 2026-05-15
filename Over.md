@@ -2,6 +2,7 @@
 over < [[super]] > 𐤏𐤋𐤉  
 𒂊𒄵 e-bir (cross) over  
 𒂊𒇷 eᵛli oᵛri over  عَبْرَ  ʕabra !
+𒂊𒁉𒊒 e-bi-ru over:cross
 𒌋𒅗 [[eli]]
 
 𒄱 ar₂ "over" vs 𒋝	SIG aşağı 𒉺𒅁 sab sub "below"  

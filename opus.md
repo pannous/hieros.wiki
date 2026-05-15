@@ -7,7 +7,9 @@
 𒂊𒁍𒋙 eʳpuˡšú erbaut / gebaut 
 
 𒂊𒄫 e-piš [opus](oracc.museum.upenn.edu/rinap/rinap5/sig?☣%40rinap%2Frinap5%25akk%3Ae-peš%3Depēšu[do%2F%2Fperforming]V´N%24epēš)  𓆣 ≈ 🦞 ≈ 𒆨
+𒂊𒉿𒋗 opēšu opus
 𒂊𒉿𒋗  ᵍe-pe-šu build, make, to do  
+𒂊𒉿𒋗 ᵍepēšu 𓐍 𓊪 𓂋 𓂋 𓆣 Käfers ⲥⲓⲡ / ⲥⲉⲣⲫⲱⲧ
 𒂊𒉿𒋗  [[ge]]pose gepass ⇔ ge[[baut]] potentat passiert passiv
 
 𒂊𒁍  e-pu  𒁍 buᵏ bake 𒁍 buˡ “full”  

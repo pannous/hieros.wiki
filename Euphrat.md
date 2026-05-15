@@ -1,17 +1,20 @@
-[[𒀀]]𒇉 𒌓𒄒𒉣 ÍD.Buranun/Purattu  
+[[𒀀]]𒇉 𒌓𒄒𒉣 ÍD.Buranun/Purattu
+
 → Hebrew: פְּרָת  
+→ Elamite: 𒌑𒅁𒊏𒌅𒅖
 → Elamite: [[𒌑]][[𒅁]][[𒊏]][[𒌅]][[𒅖]] (ú-ip-ra-tu-iš) (perhaps)  
+→ Old Persian: 𐎢𐎳𐎼𐎠𐎬𐎢
 → Old Persian: [[𐎢]][[𐎳]][[𐎼]][[𐎠]][[𐎬]][[𐎢]] (u-f-r-a-tu-u /Ufrātu/)  
 
 𒄷𒁓  Hubur Euphrates "watercourse" or "netherworld"  
 𒄩𒀀𒁉𒅖 /ḫāpis/ river (Luwian) PIE √h₂ep:  āp “water” अप् áp “water”  
 𐎠𐎱𐎡𐎹𐎠 apiyā  𒄩𒉺𒀀 ḫa-pa-a, “towards the water/river”  
 
-# Hapiru™ vs Euphrat  
+# Hapiru™ vs Euphrat
 𓎛 𓂝 𓊪 𓏮 𓈘 | Hapy, the Nile |  
 𓎛 𓊪 𓈘 | Nile |  
 
-# Indian  
+# Indian
 𜞶  𜰄𜞳 white and blue Nile?  [[Euphrat]] and [[Tigris]]  
 
 EU ⇔ 𒀀𒀀𒋻 µWater [[𓈗]] EAU  
@@ -43,3 +46,6 @@ Euphrates Vs Tigris
 LeoPard 𓃮 vs Tiger  
 
 Pard 𓃮 + n 𒉣 => [[panther]]  
+
+[[𒀀]]𒇉 𒌓𒄒𒉣 ÍD.Buranun/Purattu    𒉣 NUN 𓈖 / 𒀸𒁹𒁹𒁹𒁹 ≈ 𓉐 𒄒 fruit = f+rod 𒑖+𒆜 road 𓈘 𓈐
+[[𒀀]]𒇉 𒌓𒄒𒉣 ÍD.Buranun/Purattu   𒉣 ≈  𒀸𒁹𒁹𒁹𒁹 ≈ 𓉐   Euphrates Gutu𒄒Portes  𓉐 𓂋 𓇋 𓇋 𓏏 𓉐

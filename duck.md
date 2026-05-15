@@ -1,4 +1,4 @@
-𒛽 DAR drake duck 𒁯
+𒤤 𒤑 𒛿 𒛽 𒜀 𒛾  DAR drake duck 𒁯  𒄷𒄭
 𓅭 ≠ 𓅬
 𓅿 | (used in offering formula) duck, bird (in general) |  
 [𓅭](𓅭) 󳳐  

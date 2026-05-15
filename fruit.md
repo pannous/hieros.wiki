@@ -99,10 +99,15 @@ P-R-[ta](de) fruit > •ᶡourtah ⋍ ⲟⲩⲧⲁϩ outah (sic) ⇔ Uta 𒌓�
 𒅈𒌋𒌋𒉡  ᵍar-man-nu “Geromin>German>Armeni” ჭერამი č̣eramiⁿ  
 𒅈𒌋𒌋𒉡  apricot tree  
 
-# melon
-𓅓 𓂝 𓉔 𓇋 𓍢 𓏭| fruit | μῆλον mêlon mālum melon "apple"  
+# melon  manzar
+𓅓 𓂝 𓉔 𓇋 𓍢 𓏭 | fruit | μῆλον mêlon mālum melon "apple"  
 𒈠 MA gunu ⇔ 𒈢 ma.ḫinzūru manzar manzana mazá "apple"  
-𒈠 MA gunu ⇔ 𒈢 alma, mer, μῆλον mêlon, mālum melon "apple"  𒈢 [pō](bu)**ma** pōma pomme ⇔ palm ball  
+𒈠 MA gunu ⇔ 𒈢 alma, mer, μῆλον mêlon, mālum melon "apple"  
+𒈢 [pō](bu)**ma** pōma pomme ⇔ palm ball  
+𒈠 MAʳ 𒈢 mālum  manzana, مەروو merû mer, μῆλον mêlon, alma, marble:  
+𒈠 MAʳ 𒈢 hašhur ܚܙܘܪܐ ḥazzūrā "apple" [[water]][[fruit]]  
+𒈠 MAʳ 𒈢 mālum in 𒄑𒈠 peš₃ "fig" [[fruit]]
+
 
 # Heinz
 𒄒 ≈ 𒆜 KAS ≈ haš in  

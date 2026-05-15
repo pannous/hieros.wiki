@@ -2,11 +2,16 @@
 
 𓅭 bird ≈ birth 󳏴 󳈤 󳘓 󳏤  
 
-𓅂 tyw طير (ṭīr
+𓅂 tywʳ طير  ṭīr  𒤤 𒤑 𒛿 𒛽 𒜀 𒛾 𒁯 DARᵍ ≈ drake duck [[𓅭]] ≠ 𓅬
+
+𒄷 ≈ 𒀸𒁹𒌋𒁹 ⇔ 𒊑 𒉅  ⇔  𒉆
 
 𒄷 ≈  
-𒉅 buru5  	bird / locust  
+𒉅 buru₅  bird / locust  
 𒉆 𒉅 ≈ 𒄷𒎕 🦗 bir₅ bur₅ 𒎕 PIR₂ praying mantis ⇔ bird  
+𒉆 BIR₅ bird 𒤤𒑙 = 𒤵  𒤸  𒤷 𒤶  𓅨
+𒉆 NAM 鳥 鸟 niǎoᵐ 𒤵 
+𒉆 SÍN šena ᵐᵃšen 𒄷 mušen  𓅩 𓂋   𒤤  𒤑  𒛿 𒛽 𒜀 𒛾 
 𒊻 bazbazₓ bazbaz 	𒊺𒄷𒄷 ba-ba-za #paspasu bibad.mušen 𒊺𒄷𒌉𒄷  	"a bird"  
 
 π.eradi "bird" @ Hurrian ⇔ 𓄿 h₃érō herald Bote  

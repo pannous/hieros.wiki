@@ -172,3 +172,7 @@ animals of the steppe (Sahara)
 <>
 𒉆𒈦𒌅 	ᵃnam-maš-tu ᵃnamaštuᵐ
 𒉆𒈦𒌅 	animals™, moving things ☑
+
+
+𓆏 Kröte  𓂋 𓅱 𓂧 𓆏 ᶜrud
+𓆏 Kröte 𒢷 𒆵 KʳUŠU₂ creature

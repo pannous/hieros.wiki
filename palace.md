@@ -2,7 +2,7 @@
 𓊁 𒝿 𒞀 𒞁 𒞂 𒞃 𒞄 [[𒊓]] [[𒂍]] [[𒆍]] [[𒁖]] [[𒂊]] 𒂍 𒒩 𒒪 𒂓 𒂎 𒂏 𒂐 𒂑 𒂒 [[𒂡]] [[𒆟]] "house" of ..
 [𓉥](𓉥)  
 [[𓉐]]  
-[[𒞮]] gare gate ?
+[[𒞮]] gare gate 𒤮 ?
 
 𓇩 𓏏 𓉥 | palace |  
 𓇋 𓇩 𓋴 𓆰 𓏛 | old, ancient | paleos παλαιός palaiós

@@ -15,6 +15,10 @@ tall طَلَعَ ṭalaʕa يَطْلُعُ yaṭluʕu "to go up, ascend, rise"
 
 𒀉𒉿  a2 tal2 spread arms (tal≈broad)  
 
+𒂊𒋼𒇻 ᵍe-te-lu getall
+𒂊𒋼𒇻 ascend
+
+
 
 ptolemy  
 

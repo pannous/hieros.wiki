@@ -63,3 +63,5 @@ magaling ma[[great]]
 
 𒈠𒄩𒊍 ma-ha-as
 𒈠𒄩𒊍 numerous 
+
+𒀀𒆗 mû.kal  "flood" 𓈗   #mû;mīlu;meli <> µfill 𒀯𒇻 mullu  𒌑𒂷𒇷 ú-mal-li malli 

@@ -6,11 +6,13 @@
 
 𓃙 lambida ⇔ 𓄓 langue lick 𒃢𒂵 sila₄ga suckling lamb  
 
-[[𒇻]] Lamm < ram ≈ urri 
+[[𒇻]] Lamm < ram ≈ urri   𒊏 ≈ 𒇻·𒋛 ≈ 𒦏 ≈ 𒪦·𒦬 ≈ 𓄅  
 
-𐎛𐎎𐎗 ᵃˡỉmr •Lämmer  
+[[𒈧]] #lalâm 
 
 𒇇 lahar lahru •Lämmer "ewe; sheep"  
+
+𐎛𐎎𐎗 ᵃˡỉmr •Lämmer  
 
 # ambi ỉmr ipr
 
