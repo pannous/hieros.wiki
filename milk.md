@@ -9,7 +9,10 @@
 [[𓏇]] 𒋀 𒁍 	šiz-buʳ  “milk” @ [[tit]]/breast  
 
 𒋀𒁍 šiᶻbur > 𓊃 𓄡 𓂋 𓂒 schir ϩⲱⲣ 𒁍 SÍR  
-𒋀𒁍 	šiz-bu =  
+𒋀𒁍 šiz-bu =  
+
+𒞫 ≈ 𒬳 𒬴 vase, milk vessel @ vache?
+𒠳 𒞫 𒄞 𒄠 𓃾  ≈ 𒞬 𒞭 𒞩 𒞪 𒂵
 
 𓋆 𓏏 𓏏 𓂦 𓂋 𓏏 𓎸 | milky wine ? |  
 𓋆 𓏏 𓏏 𓏌 | milk, cream | latte@tit [[𓂑]]𓂑 liquor leche@Luxor=𓋆 latte < 𓇋 𓂋 𓏏 𓏏 𓏈 < galacto™

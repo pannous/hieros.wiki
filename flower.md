@@ -1,7 +1,8 @@
 UL [[𒌌]] VL flower [[𓆸]] fleure fure @ Hausa  ⇔ Blatt phylo Blüte phyte plant pod biotic  
 
 𓆸 ⋍ 𓆹  ≠ 𓋯 𐚈  
-𓇬 𓆻 󳾓 󳾔 󳾕 󳾖 󳾗 󳾘 󳾙 󳾚 󳾛 󳾜 󳾝 󳾞 󳾟 󳾠 󳾡 󳾢 󳾣 󳾤 󳾥 󳾦 󳾧 󳾨 󳾩 󳾪 󳾫 󳾬 󳾭 󳾮 󳾯 󳾰 󳾱 󳾲 󳾳 󳾴  󳿇 󳿈 󳿉 󳿊 󴀫 󴀬 󴀭 󴀮 ⇔ leaf  
+𓇬 𓆻 󳾓 󳾔 󳾕 󳾖 󳾗 󳾘 󳾙 󳾚 󳾛 󳾜 󳾝 󳾞 󳾟 󳾠 󳾡 󳾢 󳾣 󳾤 󳾥 󳾦 󳾧 󳾨 󳾩 󳾪 󳾫 󳾬 󳾭 󳾮 󳾯 󳾰 󳾱 󳾲 󳾳 󳾴  󳿇 󳿈 󳿉 󳿊 󴀫 󴀬 󴀭 󴀮 ⇔ leaf
+
 
 𓋈 𓋇 flower with horns R20 R21  
 
@@ -26,6 +27,7 @@ UL [[𒌌]] VL flower [[𓆸]] fleure fure @ Hausa  ⇔ Blatt phylo Blüte phyte
 
 𓃀 𓆰 Blume Blüte bulak bleuñv ပန်း pan: burak ফুল (bn) (phul) ბუბუკ (bubuḳ) پل (pull) エプィケ (epuyke), エプィゲ (epuyge) አበባ (ʾäbäba) вава (vava) Butte bitte wvt وَرد ward  
 
+𒉈 < 𒉋 𒠑 bil₂ “bloom” GIBIL "bud, sprout"
 
 𓆼 𓏤 𓆰 𓏥 | plants, flowers |  
 𓆼 𓅱 𓆰 𓏥 | plants, flowers | kharun 1000… ⇔  

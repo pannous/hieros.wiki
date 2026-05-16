@@ -337,3 +337,5 @@ enna  𒎎𒂗  NA.EN   𒉌𒌓𒂗  ennakku
 𒌆𒃰 (TUG₂.GADA)  
 
 𒇻 LUck in 𒠽 𒠾 𒠿 𒡀  🐑  𒄾 GUKKAL ≈ Glück(lich)  卐 卍 ࿕ ࿖ ࿗ ࿘  
+
+𒤹 NAM₂ 𒉇  ≈ 𓏠 𓋳

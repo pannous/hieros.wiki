@@ -11,6 +11,7 @@
 𒛌 𒤒 𒤓 𒤔 𒤕 𒤖 𒤛 𒢠 𒢡 𒜘 𒜙 𒜚 𒤜 𒭶 𒭷  𒬟 𒭻
 𒜦 𒜧 𒜨 𒜩 𒜪 𒜫 𒜬 𒜭
 𒬯 𒬰 𒬲 𒬳 𒬴 𒬵
+𒤘 𒤙 𒤚 𒤛 𒤜  𒨹 𒨺 𒨻 𒨼 𒨽 𒨾 𒨿 𒩀 𒩁 𒩂 𒩃 𒩄 𒩅
 𒭿 𒮀 𒮁 𒮂 𒮃 𒮄 𒮈 𒮌 𒮍
 
 𔘅𔖎𔘸𔕯𔕮𔖌𔖂𔖃𔖈𔕷𔕸𔕹𔗞 𔕺𔕻𔕼𔕽𔕾𔕿𔖀𔘱𔖣𔖤 𔖆𔖇𔖏𔖍𔘹𔖉𔖊 
@@ -35,7 +36,8 @@
 󴩂  𒟡 𒟢 𒟣 𒟤 𒟥 𒟦 𒟧 𒟨 𒠑 𒟪 𒟫 𒟭 󴧌 󴧍
 󴩃  𒛗 𒛘 𒛙 𒛚 𒛛 𒛜 𒩒 𒩑 󴨲
 𓏌 󴨻 𓏋 𐃫  𒭲 𒭳 𒭴 𒭵
-𓇝 𓇟 𒛌
+𓇝 𒤘 𒤚 𒁵 𒤙 𒤛 𒋀
+𓇟 𒛌
 
 𒉌
 𒁉 ≈ 𒂁 ≈ 𒋆 ≈ 𒂵 ebir₁,₂,₃,₄ !  
@@ -51,7 +53,8 @@
 𒢠 KISIM 𒁬 ƒ?
 𒢡 KISIM 𒁬
 
-𒄞 𒄠 𓃾 without 𒉺 𒉌 not portable ;) 𒠴 GU4 GUNU 
+𒞫 ≈ 𒬳 𒬴 vase, milk vessel @ vache?
+𒠳 𒞫 𒄞 𒄠 𓃾 without 𒉺 𒉌 not portable ;) 𒠴 GU4 GUNU 
 𒋫 TA  𒩑 𒩒 𒩓 𒩔 𒩕 Taur vs Tasse 𒁉 ≈ 𒜹 ≈ 𒩕 ! vessels & animals connected!?
 
 𒀠 𒣻 𒣽 𒣯 𒣰 𒣱 𒣲 𒣳 𒣴 𒣵 𒣶 𒣷 𒣸 𒣹 𒣺 #MAH₂ <<
@@ -474,6 +477,12 @@ Cities & Buildings as 'containers'
 𒂍 𒬕 𒬔 𒞨 𒞧 𒞦𒞥  EZINU Proto-Cuneiform   Indus 
 𜒫 𜒩 @ Elamite!
 
+
+𒤘 MUN 𒁵
+𒤙 MUN-A₂ 𒁵
+𒤚 MUN-A3 𒁵
+𒤛 MUN4 𒋀
+𒤜 MUN 𒁵
 
 𒫤 𒫩 𒫪 𒫫 𒫬 𒫭 ? 
 𒫸 𒫹 𒫺 𒫽 𒫾 𒫿 ?

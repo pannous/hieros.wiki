@@ -3,6 +3,7 @@
 𓊁 𒝿 𒞀 𒞁 𒞂 𒞃 𒞄 [[𒊓]] [[𒂍]] [[𒆍]] [[𒁖]] [[𒂊]] 𒂍 𒒩 𒒪 𒂓 𒂎 𒂏 𒂐 𒂑 𒂒 [[𒂡]] [[𒆟]] "house" of ..
 𓉗 as cartouche in Shubit Nebty names 𓆥 𓅒 𓉗 ≈ 𓇓𓆤𓍷  
 𓉗 𓉘 𓉙 𓉚 𓉛 𓉜 𓉝 𓉞 𓉟 𓉠 𓉡 𓉢 𓉣 𓉤 𓉥 𓉦 𓉧 𓉨 𓉩 𓉪 𓉫 𓉬 𓉭 𓉮 𓉯 𓉰 𓉱  
+𒫌 𒫍 𒫉 𒫊 𒫋  𒤤𒫌 ≈ 󳲌 
 
 𓇳 reign 𒀭 ʳan 𓂋 𓈖 reign 𓍷 regnum name of raj / Godkings  
 
