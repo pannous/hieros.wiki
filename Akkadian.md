@@ -13,8 +13,12 @@ So much lost in modern transliteration, please add unicode block close to origin
 
 "The cuneiform characters Unicode displays by default do not accurately represent the original script. To view the correct characters install the proper fonts at www.hethport.uni-wuerzburg.de." Wiki  
 
-
 Just as the latin alphabet was not merely used to write the latin language, Akkadian was used to wright foreign languages as well, including Elamite and Hittite.  
+
+𓂋𓂝  𓋴𓅓𓂸𓏏𓄔𓀁𓏤  𓐍𓂋𓊤𓃭𓅱𓀁
+𒇺𒊺𒈬𒌑 𒍣𒅅𒊒𒌑𒀀  
+liš še-mu-ú zi-ik-ru-ú-a  
+let my utterances be heard   
 
 The Akkadian syllabary and the Egyptian proto-[alphabet](Alphabet) converged to the first known true alphabet in [Ugaritic](Ugaritic) about 1400BC.  
 
