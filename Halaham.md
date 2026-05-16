@@ -11,6 +11,7 @@ The Halahams seem to be intricately connected to hymns, songs and jubilations:
 
 𓁏 Halaham ≈ 𓉔 𓄿 𓏲 𓏛 𓏥 𓉔 𓈖  Hairu'hamun ≈ [[Horus]] Hymn 𓀠 𐩠 Hail [[Amun]]  
 
+𓎛 𓂝 𓀠 𓏜 | rejoice | 𒄾 ḪUL₂
 𓎛 𓂝 𓀠 𓏜 | rejoice | ḥꜥꜥ 𓂓 χαρά khará hurrah hurray  PIE *ǵʰers- "to be glad" 
 
 𓉔 𓇋 𓇋 𓉔 𓈖 𓏌 𓅱 𓀤 | jubilate | •hailhamunur    
@@ -483,3 +484,5 @@ Ancient North  Ge'ez   Phoenician  Aramaic   Arabic  Hebrew
 𓇋 𓄿 𓅱 | praise, worship | iꜣw | Heb. הוֹד hōd "glory, majesty"; يَاهُو yāhū "O God!"; ἰαώ iaṓ (divine name); Latiūbilāre "to shout for joy" "
 
 𒇶 ʰaratta "glory" harat @ Kurd
+
+𒄾 ḪUL₂  <> [[Haraham]] خروف  ḫarūf 🐑

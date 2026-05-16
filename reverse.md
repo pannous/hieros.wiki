@@ -335,3 +335,5 @@ enna  𒎎𒂗  NA.EN   𒉌𒌓𒂗  ennakku
 𒇻;𒈜 lug;lugₓ  to live, dwell (of animals), pasture  live lighe (enough) liege! <> 𒂊𒇻  ᵏe-lu  reverse
 
 𒌆𒃰 (TUG₂.GADA)  
+
+𒇻 LUck in 𒠽 𒠾 𒠿 𒡀  🐑  𒄾 GUKKAL ≈ Glück(lich)  卐 卍 ࿕ ࿖ ࿗ ࿘  

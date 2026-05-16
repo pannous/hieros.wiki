@@ -12,3 +12,5 @@ Sole ⇔ Whole ⇔ HAR
 
 𓂝 𓆓 𓎙 𓏛 | be safe, become whole |  
 𓎔 𓏛 | fill, make whole | 
+
+𒄾 ḪUL₂ •wool 🐑 ≈ [[whole]]

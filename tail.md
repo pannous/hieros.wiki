@@ -69,3 +69,5 @@ de lape تعلب taʿlab תעלא taʿlā ([[fox]])[[tail]]
 𒋫𒇷𒀉𒌓 ta-li-id-tam
 𒋫𒇷𒀉𒌓 talīd.tam 𓄜™
 𒋫𒇷𒀉𒌓 young animals <<
+
+𒄾 𒠽 𒠾 𒠿 𒡀  🐑  GUKKAL 𒇻𒄾𒌈𒇲 fat-tailed sheep #gukkalibla

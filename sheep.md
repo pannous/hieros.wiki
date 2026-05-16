@@ -4,6 +4,8 @@
 
 [[𓃝]] كَبْش kabš  כֶּבֶשׂ kɛ́ḇɛś 𐤊𐤁𐤔 kbš “sheep” > כָּבוֹד kavód > 𓈙 𓆑 𓏏 𓄆 σέβας "awe" > ewe  
 
+[[𒄾]] KUŠ₈ ≈ kvš כבש keves 🐑  <>  𓐍 𓃀 𓏴 𓀤  
+
 𓋴 𓇋 𓎛 𓃶  šarīf شريف "noble"  
 
 𓋴 𓃜 𓃛 | sheep, ram | ⲉⲥⲱⲟⲩ ˢcwoƒ Schaf 𓃙  
@@ -150,3 +152,5 @@ Degen ⇔ dacun "sharp" šulihun, šolonggo, sliceing
 
 𓃅𓇼󳹖 Orion ≈ 𓋴 𓐟 𓄿 𓎛 𓃃 𓏜 ≈ 𓋴 𓃀 𓇼 •al-Šabar الجَبَار al-jabār Shephard/Giant  
 𓃅𓇼󳹖 Orion •an-Sobhor ensifer ēnsi “sword” -fer “-carrying” ξιφήρης xiphḗrēs  
+
+𒄾 ḪUL₂  <> [[Haraham]] خروف  ᶴḫarūf 🐑
