@@ -1,5 +1,7 @@
 # acre
 
+𒇋 agar₂ acre “arable land” 𒚦
+
 𓄿 𓎡 𓂋 | earth | ꜣkr | Lat. ager "field"; ἀγρός agrós; PIE *h₂eǵro-* "field"; acre; Skt. ajra <> [[Geo]]
 𓄿 𓎡 𓂋 𓆙 earth-gods ⇔ [[KUR]]  
 
