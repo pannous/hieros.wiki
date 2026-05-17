@@ -1,5 +1,6 @@
 𓈘 𓈐  𒦐 𒦑 𒦒 𒋥 RAD rod road <> 𒈥 MaRad  
 𒈱 𒋞 MURGU मार्ग mārga 𓅓 𓂝 𓍿 𓇱 road 𓅓 𓍿 𓃒 𒄯𒊏 mur-raᵈ 𒄯𒊏𒉡
+𒀀 𒚐 𒮩 𒮪 𒮫  𒮨 𛷶𛷷𛷸𛷹𛷺𛷻𛷼𛷽𛷾𛷿𛸀𛸁𛸂𛸃𛸄𛸅𛸆𛸇𛸈𛸉𛸊𛸋𛸌  𒣙 𒣜 𒣛 𒣚 𒣧 𒚑 𒚒 𒚓 𒚔  𒣧
 
 𒌨𒄭 ur-hi™ rue
 𒌨𒄭 road

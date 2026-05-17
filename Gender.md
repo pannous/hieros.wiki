@@ -2,7 +2,7 @@
 See [[Pronouns]] [[genitive]] [[articles]] and [[kin]]ship  
 
 ### Gender in Proto-Cuneiform
-See [[Elamite]] 
+See [[Elamite]] 𛿓𛿔𛿕𛿖𛿗𛿘𛿙𛿚𛿛𛿜𛿝𛿞𛿟𛿠𛿡  𛿢𛿣𛿤
 
 𒄭 he 𒡒 𒡓 "male" ≈  𒋓 𒉢 𒥮 	pil₆ 
 

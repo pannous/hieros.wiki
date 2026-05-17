@@ -12,6 +12,9 @@
 𒇋  agar2		| #ugāru Acker “meadow”  
 𒆻  agar3		| #ugāru Acker “meadow”  
 
+𒡇 GUR 𒄥 acre, field 𒆤 ƒ ?
+𒥌  KUʳ 𒆪 NIGIN  
+
 𒌑𒅥 u₂gu₇ (Kuh)Acker acre 𒅗 KA KIR₄ KU₂ GU₃ ZU₂  
 
 𒂠  eše2 		Ecke (area) ⇔ acre  
@@ -42,3 +45,9 @@ agar  [MEADOW]  𒀀𒃼;𒅊;𒇋;𒆻;𒀀𒁕𒅈  a-gar3 ;  agar4 ;  agar2 ;
 𒌑𒊩;𒇇𒊩;𒊩𒆸·(𒄞𒄞)?;𒆸·(𒄞𒄞)𒁲𒌓  ʷu₂sal ;  ʷušallu Wieserl "meadow, pasture" #aburriš ;  
 
 𒀳;𒌾𒊒;𒄿𒊒	uru₄;uru₁₁ ru;iᶜru	uru •agro  	to sow; to cultivate	furrow	<<	#erēšu 
+
+𒄿𒆪 	i-kuʳ Acker acre 
+𒄿𒆪 	field, a measure of area, ditch, dyke
+
+𒅅𒇻 	eq-lu •ek-ru acre Hagen
+𒅅𒇻 	field

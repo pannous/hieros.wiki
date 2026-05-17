@@ -1,6 +1,6 @@
 [𓊠](𓊠)  
 
-𓎯 𓎰 𓎱 𓎲 𓎳 𓎴 𓎵 𓎶 𓎷 𓎸 𓎹 𓎺 𓎻 𓐐 𓐦 𓎼 𓎽 𓎾 𓎿 𓏀 𓏁 𓏂 𓏃 𓏄 𓏅 𓏆 𓏇 𓏈 𓏉 𓏊 𓏋 𓏌 𓏍 𓏎 𓏏 𓏐 𓇝 𓇞 𓇟 𓇤 𓇥 𓇦 𓇧 𓇨 𓇭
+𓎯 𓎰 𓎱 𓎲 𓎳 𓎴 𓎵 𓎶 𓎷 𓎸 𓎹 𓎺 𓎻 𓐐 𓐦 𓎼 𓎽 𓎾 𓎿 𓏀 𓏁 𓏂 𓏃 𓏄 𓏅 𓏆 𓏇 𓏈 𓏉 𓏊 𓏋 𓏌 𓏍 𓏎 𓏏 𓏐 𓇝 𓇞 𓇟 𓇤 𓇥 𓇦 𓇧 𓇨 𓇭 𓊠 ! 
 
 # 𒔍 𒪯 󴧣 𓎸 𓎹 can ≠ 󴨵 󴨀 𒢉 𒁉 𒢅 𒂁 BIʳ ≠ 𒩒 𒩑 𒋫 TAˢ  ≠ 𓏊 ?
 𒜹 𒜺 𒜻 𒜽 𒜾 𒜿 𒝀 𒝁 𒝂 𒝃 𒝇 𒝈 𒝉 𒝊 𒝋 𒝌 𒝍 𒝎 𒝏 𒝐 𒝑 𒝒 𒝓 𒝔 𒝕 𒝖 𒝗 𒝘 𒝙 𒝚 𒝛 𒝜 𒝝 𒝟 𒝠 𒝡 𒝢 𒝣 𒝤 𒝥 𒝦 𒝧 𒝨 𒝩 𒝪 𒝮 𒝯 𒝰 𒝱 𒝲 𒝳 𒝴 𒝵 𒝶 𒝷 𒠲
@@ -394,6 +394,7 @@ PIE *poh3-tlo-m → *mudlum* > mudla ~ madla ~ madlu3 ‘drinking vessel; basket
 𒥆 NI 𒉌
 𒥇 NI GUNU 𒉌
 𒥈 NI 𒉌
+𒭕 NI 𒉌  ZATU687
 𒥉 NI·FOUR N57 𒉌
 𒥊 NI·EIGHT N57 𒉌
 
@@ -423,42 +424,50 @@ PIE *poh3-tlo-m → *mudlum* > mudla ~ madla ~ madlu3 ‘drinking vessel; basket
 𒥨 NINDA2·𒉒
 
 # counter ≈ container
+𒟹 𒟻 𒟼 𒟽 𒟺 𒉿 𒊇 𒊄 𒊅 𒊆   GEŠTU 𛶎𛶏𛶐𛶑𛶒𛶓𛶔𛶕𛶖𛶗𛶘𛶙𛶚𛶛𛶜𛶝𛶞𛶟𛶠
+
+
 𒪀 U4·N01 𒌓  𒪏 𒪐 𒪒 𒪓 𒪔 𒪕 𒪙
 𒧊 SILA3 𒋡  𓍝 𓍞 𓆼 ?
-𒧋 SILA3·A 𒋡
-𒧌 SILA3·AMAR 𒋡
-𒧎 SILA3·GA 𒋡
-𒧐 SILA3 TIMES 𒋡
-𒧒 SILA3 TIMES 𒋡
-𒧓 SILA3·HI 𒋡
-𒧔 SILA3·IB 𒋡
-𒧕 SILA3·KASH 𒋡
-𒧖 SILA3·KASH 𒋡
-𒧗 SILA3·KASH 𒋡
-𒧘 SILA3·KU6 𒋡
-𒧙 SILA3·KUR 𒋡
-𒧚 SILA3·MA 𒋡
-𒧛 SILA3·MASH 𒋡
-𒧜 SILA3·MUD3 𒋡
-𒧝 SILA3·NAGA 𒋡
-𒧞 SILA3·NI 𒋡
-𒧟 SILA3·NUN 𒋡
-𒧡 SILA3·SUM 𒋡
-𒧢 SILA3·SUM 𒋡
-𒧣 SILA3·SHE 𒋡
-𒧤 SILA3·SHE 𒋡
-𒧥 SILA3·SHU 𒋡
-𒧦 SILA3·SHU2 𒋡
-𒧧 SILA3 TIMES 𒋡
-  SILA3 TIMES
-𒧩 SILA3 TIMES 𒋡
-𒧪 SILA3·𒋡
+𒧊 SILA3 𒋡
+𒧋 SILA3·A 𒋡𒀀  𒧊·𒚐
+𒧌 SILA3·AMAR 𒋡𒀫  𒧊·𒚴
+𒧍 SILA3-A·DUG 𒋡𒂁  𒧊·𒜹
+𒧎 SILA3·GA 𒋡𒂵  𒧊·𒞩
+𒧏 SILA3-A·GARA₂ 𒋡𒂶  𒧊·𒟴
+𒧐 SILA3·𒋡 𒋡  𒧊·𒋡
+𒧑 SILA3-A·GESHTU3 𒋡  𒧊·𒟼
+𒧒 SILA3·𒋡 𒋡  𒧊·𒋡
+𒧓 SILA3·HI 𒋡  𒧊·𒡒
+𒧔 SILA3·IB 𒋡𒅁  𒧊·𒡙
+𒧕 SILA3·KASH 𒋡𒁉  𒧊·𒢅
+𒧖 SILA3·KASH 𒋡𒁉  𒧊·𒢅
+𒧗 SILA3·KASH 𒋡𒁉  𒧊·𒢅
+𒧘 SILA3·KU6 𒋡𒄩  𒧊·𒢪
+𒧙 SILA3·KUR 𒋡𒆳  𒧊·𒢮
+𒧚 SILA3·MA 𒋡𒈠  𒧊·𒣦
+𒧛 SILA3·MASH 𒋡𒈦  𒧊·𒤅
+𒧜 SILA3·MUD3 𒋡𒉯  𒧊·𒤒
+𒧝 SILA3·NAGA 𒋡𒉀  𒧊·𒤰
+𒧞 SILA3·NI 𒋡𒉌  𒧊·𒥆
+𒧟 SILA3·NUN 𒋡𒉣  𒧊·𒥲
+𒧠 SILA3-A·SUHUR 𒋡  𒧊·𒧿
+𒧡 SILA3·SUM 𒋡𒋧  𒧊·𒨋
+𒧢 SILA3·SUM 𒋡𒋧  𒧊·𒨋
+𒧣 SILA3·SHE 𒋡𒊺  𒧊·𒨢
+𒧤 SILA3·SHE 𒋡𒊺  𒧊·𒨢
+𒧥 SILA3·SHU 𒋡𒋗  𒧊·𒩆
+𒧦 SILA3·SHU₂ 𒋡𒌓  𒧊·𒩊
+𒧧 SILA3·𒋡 𒋡  𒧊·𒋡
+𒧨 SILA3-A·ZATU646 𒋡  𒧊·𒬣
+𒧩 SILA3·𒋡 𒋡  𒧊·𒋡
+𒧪 SILA3·𒋡 𒋡  𒧊·𒋡
 𒧫 SILA3 𒋡
-𒧬 SILA3·GUG2 𒋡
-𒧭 SILA3·NAGA 𒋡
-𒧮 SILA3·NI 𒋡
-𒧯 SILA3·NI 𒋡
-𒧰 SILA3 TIMES 𒋡
+𒧬 SILA3·GUG₂ 𒋡  𒧊·𒠺
+𒧭 SILA3·NAGA 𒋡𒉀  𒧊·𒤰
+𒧮 SILA3·NI 𒋡𒉌  𒧊·𒥆
+𒧯 SILA3·NI 𒋡𒉌  𒧊·𒥆
+𒧰 SILA3·ZATU687   𒧊·𒭕 
 𒧱 SILA4 𒃢
 𒧴 SILA4 𒃢
 𒨏 SHA 𒐼
@@ -467,13 +476,20 @@ PIE *poh3-tlo-m → *mudlum* > mudla ~ madla ~ madlu3 ‘drinking vessel; basket
 𒨒 SHA GUNU 𒐼
 
 Cities & Buildings as 'containers'
-𒌷 𒫝 𒫞 𒫟 𒫠 𒫡 𒫢 𒫙 𒫚 𒫛 𒫜
-𒮎  𓊀 𓉐 𒮏 𒮐 𒮑 𒮒 𒮓 𒮔 𒮕 𒮖 𒮗 𒮘 𒮙 𒮚 𒮜 𒮝
 𓉔 𒮰 𒮱 𒮴
+𒌷 𒫝 𒫞 𒫟 𒫠 𒫡 𒫢 𒫙 𒫚 𒫛 𒫜
 𒂷 𒞮 GA 𒛔 𒛕 𒛖 𒛒 𒛓 𒞮 𒞯 𒞰 𒞱 𒞲 𒞳 𒞴 𒞵 𒞶 𒞷 𒞸 𒞹 𒞺 𒞻 𒞼 𒞾 𒞿 𒟂 𒟃 𒟄 𒟍 𒟎 𒟏 𒟐 𒟑 𒟒 𒟓 𒟔 𒟕 𒟖 𒟗 𒟙 𒟚 𒟛
+𒮎  𓊀 𓉐 𒮏 𒮐 𒮑 𒮒 𒮓 𒮔 𒮕 𒮖 𒮗 𒮘 𒮙 𒮚 𒮜 𒮝
+𛽓𛽔𛽕𛽖𛽗𛽘𛽙𛽚𛽛𛽜𛽝𛽞𛽟𛽠𛽡𛽢𛽣 𛽮𛽯
+𛽤𛽥𛽦𛽧𛽨𛽩𛽪𛽫𛽬𛽭𛽰𛽱𛽲𛽳𛽴𛽵𛽶𛽷𛽸
+𛽹𛽺𛽻𛽼𛽽𛽾𛽿𛾀𛾁𛾂𛾃𛾄𛾅𛾆𛾇𛾈𛾉𛾊𛾋𛾌𛾍𛾎𛾏𛾐𛾑𛾒𛾓𛾔𛾕𛾖𛾗𛾘𛾙
+𛾚𛾛𛾜𛾝𛾞𛾟𛾠𛾡
+𛼓𛼔𛼕𛼖𛼗𛼘𛼙𛼚𛼛𛼜𛼝𛼞𛼟𛼠𛼡𛼢𛼣𛼤𛼥𛼦𛼧𛼨𛼩𛼪𛼫𛼬𛼭𛼮𛼯
+𛼰𛼱𛼲𛼳𛼴𛼵𛼶𛼷𛼸𛼹
+𛼺𛼻𛼼𛼽𛼾𛼿𛽀𛽁𛽂𛽃𛽄𛽅𛽆𛽇𛽈𛽉𛽊𛽋𛽏𛽐𛽑𛽒𛽍𛽌𛽎
 𒡇 GUR 𒄥
 𒞡 𒞢 𒞣 𒞤 EZEN? 𓎷
-𒞕 𒞖 𒞗 𒞘 𒞙 𒞚 𒞛 𒞜 𒞝 𒞞 𒞟 𒞠 EZEN 
+𒞕 𒞖 𒞗 𒞘 𒞙 𒞚 𒞛 𒞜 𒞝 𒞞 𒞟 𒞠 EZEN Essen < feast < festival ( @ location? )
 𒂍 𒬕 𒬔 𒞨 𒞧 𒞦𒞥  EZINU Proto-Cuneiform   Indus 
 𜒫 𜒩 @ Elamite!
 
@@ -488,3 +504,5 @@ Cities & Buildings as 'containers'
 𒫸 𒫹 𒫺 𒫽 𒫾 𒫿 ?
 
 See [[Gender]]
+
+𒀩 𒚭 𒚪 𒭻 𒬟 𒚫 𒚬 <> 𒩷 ≈ 𒌉 𒀫 𒭘 ?

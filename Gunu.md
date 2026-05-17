@@ -49,6 +49,7 @@ Not commonly counted as gunu forms:
 [[𒍠]] 𒋺 gunu ?  
 𒋫 ṭa => 𒊭 ša  
 𒌗 	𒌘 	𒌙 	𒌚  
+𒅔 IN 𒉌NI  𒥈 𒥆 𒭕  ≠ 𒥇 𒥉 𒥊 inversion !?
 
 
 # gunû ≈ •khumu /khm/ ?

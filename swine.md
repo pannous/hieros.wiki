@@ -4,6 +4,8 @@
 
 豕 󵉇 🐖 󵒪󵒰󵈳  家
 
+𜈫𜈬𜈭𜈮𜈯
+
 𐙄  
 𐁂	ʰAU   das Schwein •hog [[swine]]  
 𐂊	SAU  die Sau 𓁣 sod sog gilt  

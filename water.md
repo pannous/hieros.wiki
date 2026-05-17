@@ -2,6 +2,14 @@ WATER roots (continuum)
 
 󱁆 𒾫 𜎌  Oᵇ eau 𜎔 𜎕 𜎖 𜎋 𜎍 𐘽 𐀸 we wo 𜏡 "I" 𓈘 𓈐 𔕑 via 𔓩 wi 𔓱 water way weg 𐘵 O ob vs hebb  
 
+𒀀 𒚐 𒮩 𒮪 𒮫  𒚔 𒚒 𒚓 𒚑 𒣜 𒣙 𒣚 𒣛   𒣧  
+𒌫 𒮨 𓈘 𓈐 
+𒈱𒋞 𛷶𛷷𛷸𛷹𛷺𛷻𛷼𛷽𛷾𛷿𛸀𛸁𛸂 󱁆 𒾫 𜎌 
+𒈝 𒣥 𒈞 𒈟𛸃𛸄𛸅𛸆𛸇𛸈𛸉𛸊𛸋𛸌  
+𒋥 𒦐  𒦑  𒦒 𓈐 󴂮 󴄝 󴄞 󴄟 󴄠 󴂯 󴂰 󴂱 󴂲 󴂳 󴂴 󴂵 󴂶 󴂷 𓐦 𓐥   
+𒈠  𒀁 𒀂 𒀃 𒀄 𒀅 𒀆 𒀇 𒀈 
+
+
 𓇋 𓏏 𓂋 𓏲 𓈘 𓈇 𓏤 | river | water 𒀀𒇉 ÍD iter ≈
 
 𓍇 𓏌 𓇋 𓇋 𓈘 d͡ʒuɾ ջուր ǰur aquaʳ 𒀀𒎌 water     
