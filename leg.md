@@ -5,6 +5,10 @@
 𓂾 ⋍ 𓋴𓃀𓏘 ϭⲁⲗⲟϫ σκέλος skélos skeleton  
 𓂾 ⋍ 𓋴𓃀𓏘 ϭⲁⲗⲟϫ caloč the leg  
 𓂾𓃀 ≈  
+𒜞 𒜟 𒞅 𒜠 𒁺
+𜇝𜇖𜇛𜇗𜇘𜇙𜇚𜇜𜇞?
+
+
 Coptic: ϭⲁⲗⲁⲩϫ calauč  
 Finnish: jalka  
 Estonian: jalg leg ⇔ walk  
@@ -17,7 +21,7 @@ Estonian: jalg leg ⇔ walk
 
 𒁺𒁺 	lah5 𒁻 lah4	bring	plural stem of 𒁲 de to bring  
 
-# 𓍏 𓃀 𓅡 leg ≈ laq  
+# 𓍏 𓃀 𓅡 leg ≈ laq
 𒋃𒋃𒄣 	laq-laq-qu लकलक laklak لَقْلَق laqlaq λελέκι leléki 𓍏 𓃀 𓅡 "stork"  ⇔ 𒀀𒊩𒄷  
 𒋃𒋃𒄣 	laq-laq-qu لَقْلَق lãqlaq longleg  
 
@@ -30,10 +34,10 @@ Estonian: jalg leg ⇔ walk
 𓄙 Re reverse ferse  
 𓄙 re רֶגֶל régel leg@[[rind]] [[reverse]]  
 
-# (Wein) Lese lyse :  
+# (Wein) Lese lyse :
 leqê 𒋾𒂊 :  
 
-# auslese auslege select  
+# auslese auslege select
 ušalqû 𒌑𒊩𒄣𒌋 ú-šal'qu-u ausleǧe  
 ušalqû 𒌑𒊩𒆪𒌋  
 ileqqû 𒄿leq𒆪𒌑  
@@ -48,7 +52,7 @@ leqê 𒋾𒂊 Lese legen
 leqe 𒇷𒂊𒄀,𒇷𒄀  
 leqi 𒇷𒂊𒆠  
 
-# 𓍏 𓃀 𓅡 leg ≈ laq  
+# 𓍏 𓃀 𓅡 leg ≈ laq
 𒇷𒇷𒁉𒋝𒄷;𒈜𒈜𒁉𒋝𒄷;𒇷𒇷𒄀𒅊𒅊𒄷  
 
 𒌓𒇷 UTU.LEᵍ আঁডু ãḍu @ leg лъэгуанджэ lˢɛgʷandžɛ "knee"  

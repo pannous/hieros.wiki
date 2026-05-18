@@ -7,3 +7,5 @@
 𒈜	lib	#libbu Leib	lieb-	inner body; heart  
 
 𒡚 IB NUTILLU ≈ 𒅁 oval  𒡙 IB ≈ 𒡛 IB urta (ear of) barley
+
+𒌒 ub 𒪜

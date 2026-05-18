@@ -2,11 +2,14 @@
 
 𓐍𓂋 𓊤 𓃭 𓅱 𓀁 | voice, noise | cry 𒅗  
 
+
 𒅗 KIR₄ gu₃ kiri₃ [[CRY]] 𒅗𒄯 “cry, sound, noise, voice”  
 
 𒅗𒊑𒀀	gu₃-ri-a "cry" 𒍀  𒉆𒅗𒊏	nam-gu₃-rah₂	ˢʸnamgurah "crying, shouting"  
 
 𒅗𒊏𒄴;𒅗𒊏	gu₃e₃ra	cry	"to shout"  
+
+𒃟   GÁʳ × MI 𒈪  gemere cryme "cry"  #gagig  δακρύω κλαίω γοάω ῥῆγμα
 
 𒊑𒐼𒀀𒋾 ᶜri-sa-aᵘti cry/shoutᶥⁿ
 
@@ -93,3 +96,5 @@ tear dakru lacrima ↔ ⲣⲓⲙⲓ ⲉⲣⲙⲱⲟⲩⲓ 𓁿	⇔ mir
 𒄿𒋛𒅖;𒀅	ʷi-si-iš;isiš₃	ʷisiš	  whisper
 
 𒌋𒊊	kušum	kušum	to cry (out), wail	"𒊊 ≠ 𒄊	GIR3 𒌋𒊊 c.ursa cry some kušum"		#nâqu 
+
+𒃌  ˢGÁ·GAR 𓊃 𓐍 𓂋 𓅱 𓏛 | plan | •screma > σχῆμα scheme secret thinker

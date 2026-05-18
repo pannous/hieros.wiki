@@ -471,3 +471,6 @@ solopgang zonsopgang crăparea zilei
 # nura?
 🟠 նարինջ narinǰ
 
+𒈾𒄷𒋼	na-hu-te nahute "sun"  𒀭𒌓  𒉆𒌓  𒉈𒌓  𓇑𒌓  𓇑☼  ""The Hot One"" ""God Utu""  Nahunte God@ Anatolian!:"	!!					Shutruk-Nakhunte  𒄷 khun <> güne 
+
+𒀭𒌓 => 𒈾𒌓 God prefix in Elamite

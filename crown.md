@@ -181,3 +181,6 @@ Wanderwort : Taj тәж تاج تاج tāg թագ tʿag таж taž
 𓅨 𓂋 𓂋 𓏏 𓋒 | crown | great bright white
 
 𓎡 𓄿 𓋒 | (locality) Kush | <> 𓈍 crown CROWN ⲕⲗⲟⲙ ⲭⲗⲟⲙ
+
+𒃞   GÁʳ × EN 𒂗 crown
+𒃞   GÁ × ME 𒈨 + EN 𒂗  𒃞;𒇘𒂗 #men garment (tiara, type of crown)  

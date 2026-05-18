@@ -9,6 +9,8 @@ Tor תרעא tar‘ā դուռ duṙ  দুৱাৰ duar ဒွာရ dwara ד
 [[𓈋]] דירה dirá דיור diyúr "dwelling"  
 [[𓇽]] •doort [[duat]] 𓋴 𓇼 𓃀 𓉐 𓇽 seven gates of the Duat  
 [[𓈎]] 𓄿 𓂋 𓏏 | door-bolt | √Tür!arret 𓈎 TAR ⋍ QAR 𓏘 guard  
+[[𒅅]] 𒡟 𒡞 𒃷 𒟮 
+[[𒋀]] 𛶈𛶉𛶊𛶋𛶌 𐃎
 [[𒂍]] ᴴÉ ⋍ [[𒂊]] Eˡ hall hole < 口 Kuhle  
 [[𒂍]] ᴴÉᵏ 𒅅 ᴴIG arc [[𓉿]]  
 [[𓉔]] hu-el; hi-el; el; e-el; e-ul; ú-el “door, gate”  

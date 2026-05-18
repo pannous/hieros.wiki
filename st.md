@@ -1,6 +1,6 @@
 # SIT / SET / STEH
 
-𓊨 𓊍 𒂠 𒍥 ZID stairs
+𓊨 𓊍 𒂠 𒍥 ZID stairs 𒫝 𒫡 𒫠 𒫢 <> 𓊌 𓊨 𓊍 𓊎
 [[𓆖]] ständig steady stetig bestehend constant stabilis saldo ⇔ straight  усто́йчивый ustójčivyj  
 [[𓆖]] stur < [s](causative)'[[dure]] धीर dhīra  
 [[𓊢]] Stamm [[stand]] then dann 󴐵 󴐶 󴐷 󴐸 󴐹 󴐺 stick 󴐺 stint 󴐷 mast @ [[𓊡]] ἱστίον histíon  

@@ -1,6 +1,6 @@
 # GA₂ 𒂷
 
-Letter [[G]] [[𒂷]] GÁ GA2  
+Letter [[G]] [[𒂷]] GÁ GA2  𑀕𑀭𑁆𑀳 *garha*
 
 [[𒂵]] GA galac milk  𒋰𒐈𒑊  
 

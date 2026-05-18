@@ -1,3 +1,4 @@
+
 [Nomes](https://en.wikipedia.org/wiki/Nome_(Egypt)) Nord [[𓈠]] [[𓈡]] [[𓈢]] [[𓈣]] [[𓈤]] [[𓈦]] [[𓈧]] [[𓈨]] [[𓈩]] [[𓈪]] [[𓈫]] [[𓈬]] [[𓈭]] [[𓈮]] [[𓈯]] [[𓈰]] [[𓈱]] [[𓈳]] [[𓈴]] [[𓈵]]  
 Nomes Süd [[𓈶]] [[𓈷]] [[𓈸]] [[𓈹]] [[𓈺]] [[𓈻]] [[𓈼]] [[𓈽]] [[𓈾]] [[𓈿]] [[𓉁]] [[𓉃]] [[𓉄]] [[𓉅]] [[𓉆]] [[𓉇]] [[𓉈]] [[𓉉]] [[𓉋]] [[𓉌]] [[𓉍]] [[𓉎]]  
 
@@ -5,7 +6,7 @@ https://en.wikipedia.org/wiki/Nome_(Egypt)
 
 𓈖𓅓𓋴 Nemes - striped head-dress [[crown]] of [[pharaoh]]s @ nomes  
 
-# nomes of Lower Egypt  
+# nomes of Lower Egypt
 NL1	[[𓈠]]	first,  𓊅 𓌉 White Walls, capital 𓏠𓈖𓄤𓆑𓂋𓉴𓊖 Memphis, God	Ptah  
 NL2	[[𓈡]]	second, ≠ 𓍜 capital 𓐍𓋉𓅓𓊖 Khem, God Horus  
 NL3	[[𓈢]]	third, 𓆄 𓅃 feather-horus, God Hathor ⇔ 󳲆 󳲇 󳲈 󳲉 󳲊 󳲋 nome X ?  
@@ -29,7 +30,7 @@ NL19	[[𓈳]]	nineteenth  󳊕 Am-Khent ⇔ Kind capital Per-Bastet (Bubastis) �
 NL19b	[[𓈴]]					    Im-Peḥ (Am-Peḥu)  
 NL20	[[𓈵]]	twentieth   󳳅𓏚/ 𓅌𓏚 Sep-d (Sopdu)  
 
-# nomes of Upper Egypt  
+# nomes of Upper Egypt
 NU1	[[𓈶]]	first Ta-Seti, capital 	𓍋𓃀𓃰𓅱 𓎶 𓈊 Elephantine, modern Aswan (< Al'phan), God Khnum  
 NU2	[[𓈷]]	second Wetjes-Ḥer, capital 𓌥𓃀𓊖 Djeba (Apollonopolis Magna), modern Edfu  
 NU3	[[𓈸]]	third Nekhen (Hierakonpolis) El Kab "Shrine", Goddess Nekhbet •Nekhen-Ba'at  𓇑 𓃀 𓏌 𓏏 ⇔ 𓈖𓏏𓂋𓏯𓅐 ⲛⲟϣⲉⲣ  
@@ -59,3 +60,12 @@ NU22A	[[𓉏]]	twenty-second ^^
 
 Extra:  
 𓉌 𓉍 ⇔ 𓉄 𓉅 ⇔ 󴄮 󴄯 󴄰 󴄱 󴄲 󴄳 󴄴 󴄵 󴄶  
+
+
+Other nomes / houses / standards : 
+󴃽 󴃾 󴃿 󴄀 󴄁 󴄂 󴄮 󴄯 󴄰 󴄱 󴄲 󴄳 󴄴 󴄵 󴄶 󴄷 󴄺 󴄻 󴄼 󴄽 󴄾 󴉳 󴉴 󴉵 󴥸 󴥹
+󴓴 󴓵 󴂕 󴕇 󴕈 󴖁 󴕉 󴕊 󴕋 󴕌 󴕍 󴕎 󴕳 󴕴 󴕵 󴘄 󴘅 󴘆 󴘇 󴅙 󴫅󴫆 󳣁 󳣂 󳣉 󳣁 󳣂 󳦂 󳦃 󳦇 󳣘 󳥨 󳧲 󳧳 󳧴 󳧵 󳧶 󳧷 󳧸 󳣤 󳣘 󳢻 󳢼 󳢽 󳢾 󴝿 󴞀 󴞁 󴞂 󴞃 󴞄 󴞅 󴞆 󴞮 󴞯 󴞰 󴚓 󴚕 󴚖 󴝖 󴝘 󴝙 󴝚 󴝛 󴝜 󴝝 󴝞 󴝟 󴍀 󴞽 󴞾 󴀌 󴕮 󴚩 󴛐 
+󴖐 󴖔 󴖕 󳧮 󳧯 󳧰 󳧱 󳧲 󳧳 󳧴 󳧵 󳧶 󳧷 󳧸 
+
+Nomes proper
+󴭣 󴭤 󴭥 󴭦 󴭧 󴭨 󴭩 󴭪 󴭫 󴭬 󴭭 󴭮 󴭯 󴭰 󴭱 󴭲 󴭳 󴭴 󴭵 󴭶 󴭷 󴭸 󴭹 󴭺 󴭻 󴭼 󴭽 󴭾 󴭿 󴮀 󴮁 󴮂 󴮃 󴮄 󴮅 󴮆 󴮇 󴮈 󴮉 󴮊 󴮋 󴮌 󴮍 󴮎 󴮏 󴮐 󴮑 󴮒

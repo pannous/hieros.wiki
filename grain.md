@@ -1,6 +1,8 @@
 [𓂋](𓂋) 𓂋𓂋𓂋 𓇠 𓌽 𓌾 𓌿 𓍀 Gerste  
 [[󲅼]]  
 
+𓈎 𓄿 𓅱 𓈒 𓏥  grains
+
 𒃶 KÁM KAN •Korn [[grain]] 秆 gǎn 禾 hé 谷  
 
 𒃶 KÁM •Kimme & KAN •Korn in 𒀭𒁕𒃶 DA.GAN Dagan 𐤃𐤂𐤍 דָּגוֹן Dāgōn "The Grain"  
@@ -12,7 +14,12 @@
 
 𒊺𒈗 ripe grain ⇔ [[crown]]  
 
-grains =  
+𒃥 ga.še 𒊺 granary 𒞣  𜅊𜅋𜅌𜅍𜅎𜅏𜅐𜅑𜅒𜅓𜅔𜅕 𓂋 rye ≈ 𒊺  
+𒃠 GAʳNUN granary ≈ GANUN (storehouse)
+
+𓍲 𓏌 𓏏 𓊘 | granary | •gurnat
+𓍲 𓏌 𓏏 𓊘 | granary |   Indus 𓏒 𒞡 𒞢 𒞣 𒞤 𓎷 EZEN Essen 
+
 [𓈎](𓈎) 𓄿 [𓅱](𓅱) 𓈒 𓏥  
 q.air.un.𓈒𓏥 ⋍  
 grain  

@@ -9,6 +9,7 @@
 [[𒌋]] ⋍ C in 𒄑𒌋 Korb  
 [[𒄽]]𒁍 	ḫup-pu •Kurp-pu Korb “a basket”  
 [[𒂷]] [[𒋃]] GÁ.rib 𒄀𒂷 Korb #bisaĝ "basket"  
+[[𒂷]] 𛽔 𒞮 𛽤 𒟒 𛽹 GAʳ  𑀕𑀭𑁆𑀳 *garha* ≈ "house" / [[Korb]] (abstract)
 [[𐜵]] basket  󴛊 󴢏 󴞏 󴞐 󴢐 󴢎 󴞍  
 [[𓐎]]  
 [[𓊭]] 𐀒𐀠𐀙	ko-pi-na	κοφίνα > κόφινος ‘coffin?’ (>κόφινος= basket) < Korben  

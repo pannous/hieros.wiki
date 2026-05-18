@@ -16,18 +16,16 @@
 [[𓂋]] PIE wer "be/make wary/aware " in wehr 𓁹 ὁράω οὖρος watch ὤρα care [[guard]]  
 [[𓊮]] fire 'boil' PIE wer ⇔ ^^ fire guard  
 
+[[𒆸]] GUR₄ guard 𒆸 LAGAB "block" •gab "rail, fence, side-wall"  
+[[𒂷]]  𑀕𑀭𑁆𑀳 *garha* ≈ "house" / [[Korb]] <> granary ...
+[[𒃡]] ʷur₃ Wehr [[ward]]  
 [[𒆤]] GEᵈ [[𓊀]] gate < guard < [[court]] > [[𒆤]] KIT [[𒆍]] káᵗ 口 kǒu  
 [[𒄄]] GI₄ [[guard]] in 𒅖𒄄	sahar-gi₄	dust-guard  
 [[𒃼]] 𒃼𒁺	gar₃-du	gardu guard, soldier	#qardu [[guerre]]  
-[[𒆸]] GUR₄ guard 𒆸 LAGAB "block" •gab "rail, fence, side-wall"  
 [[𒂦]]  UG5 ≈ 𒄿𒂵𒊒 	i-ga-ruʷ i'garu guard gare wehr wall 𓇥 𓂋 𓅱 𓅱 𓈒   𒂍𒋞;𒁀𒅈;𒁁𒄱 igur
-
-𐎐𐎙𐎗 en.guar™ nġr Neger
-
-[[𒃡]] ʷur₃ Wehr [[ward]]  
-
 [[𒌶]] ʷURIN wehren "guard"  
 
+𐎐𐎙𐎗 en.guar™ nġr Neger
 
 [[𒂕]] ⋍ 𒌈 egir₄ [[guard]] ≈ cored : Wehr ≈ weir ☑  
 

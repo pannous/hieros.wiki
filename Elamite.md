@@ -40,7 +40,6 @@ Unfortunately these common number tablets are absent from egypt, so that details
 
 # Linear-Elamite Unicode range 0x1C380 …
 (vs private range 0XE000 for research conflicting with Indus ) (preliminary, use representatives!)  
-
 𜎀 𜎁 𜎂 𜎃 𜎄 𜎅 𜎆 𜎇 𜎈 𜎉 𜎊 𜎋 𜎌 𜎍 𜎎 𜎏 𜎐 𜎑 𜎒 𜎓 𜎔 𜎕 𜎖 𜎗 𜎘 𜎙 𜎚 𜎛 𜎜 𜎝 𜎞 𜎟 𜎠 𜎡 𜎢 𜎣 𜎤 𜎥 𜎦 𜎧 𜎨 𜎩 𜎪 𜎫 𜎬 𜎭 𜎮 𜎯 𜎰 𜎱 𜓻 𜎲 𜎳 𜎴 𜎵 𜎶 𜎷 𜎸 𜎹 𜎺 𜎻 𜎼 𜎽 𜎾 𜎿 𜏀 𜏁 𜏂 𜏃 𜏄 𜏅 𜏆 𜏇 𜏈 𜏉 𜏊 𜏋 𜏌 𜏍 𜏎 𜏏 𜏐 𜏑 𜏒 𜏓 𜏔 𜏕 𜏖 𜏗 𜏘 𜏙 𜏚 𜏛 𜏜 𜏝 𜏞 𜏟 𜏠 𜏡 𜏢 𜏣 𜏤 𜏥 𜏦 𜏧 𜏨 𜏩 𜏪 𜏫 𜏬 𜏭 𜏮 𜏯 𜏰 𜏱 𜏲 𜏳 𜏴 𜏵 𜏶 𜏷 𜏹 𜏺 𜏸 𜏻 𜏼 𜏽 𜏾 𜏿 𜐀 𜐁 𜐂 𜐃 𜐄 𜐅 𜐆 𜐇 𜐈 𜐉 𜐊 𜐋 𜐌 𜐍 𜐎 𜐏 𜐐 𜐑 𜐒 𜐓 𜐔 𜐕 𜐖 𜐗 𜐘 𜐙 𜐚 𜐛 𜐜 𜐝 𜐞 𜐟 𜐠 𜐡 𜐢 𜐣 𜐤 𜐥 𜐦 𜐧 𜐨 𜐩 𜐪 𜐫 𜐬 𜐭 𜐮 𜐯 𜐰 𜐱 𜐲 𜐳 𜐴 𜐵 𜐶 𜐷 𜐸 𜐹 𜐺 𜐻 𜐼 𜐽 𜐾 𜐿 𜑀 𜑁 𜑂 𜑃 𜑄 𜑅 𜑆 𜑇 𜑈 𜑉 𜑊 𜑋 𜑌 𜑍 𜑎 𜑏 𜑐 𜑑 𜑒 𜑓 𜑔 𜑕 𜑖 𜑗 𜑘 𜑙 𜑚 𜑛 𜑜 𜑝 𜑞 𜑟 𜑠 𜑡 𜑢 𜑣 𜑤 𜑥 𜑦 𜑧 𜑨 𜑩 𜑪 𜑫 𜑬 𜑭 𜑮 𜑯 𜑰 𜑱 𜑲 𜑳 𜑴 𜑵 𜑶 𜑷 𜑸 𜑹 𜑺 𜑻 𜑼 𜑽 𜑾 𜑿 𜒀 𜒁 𜒂 𜒃 𜒄 𜒅 𜒆 𜒇 𜒈 𜒉 𜒊 𜒋 𜒌 𜒍 𜒎 𜒏 𜒐 𜒑 𜒒 𜒓 𜒔 𜒕 𜒖 𜒗 𜒘 𜒙 𜒚 𜒛 𜒜 𜒝 𜒞 𜒟 𜒠 𜒡 𜒢 𜒣 𜒤 𜒥 𜒦 𜒧 𜒨 𜒩 𜒪 𜒫 𜒬 𜒭 𜒮 𜒯 𜒰 𜒱 𜒲 𜒳 𜒴 𜒵 𜒶 𜒷 𜒸 𜒹 𜒺 𜒻 𜒼 𜒽 𜒾 𜒿 𜓀 𜓁 𜓂 𜓃 𜓄 𜓅 𜓆 𜓇 𜓈 𜓉 𜓊 𜓋 𜓌 𜓍 𜓎 𜓏 𜓐 𜓑 𜓒 𜓓 𜓔 𜓕 𜓖 𜓗 𜓘 𜓙 𜓚 𜓛 𜓜 𜓝 𜓞 𜓟 𜓠 𜓡 𜓢 𜓣 𜓤  extra: 𜓥 𜓦  𜓧 𜓨  𜓩 𜓪 𜓫 𜓬 𜓭 𜓰 𜓱 𜓲 𜓳 𜓴 𜓵 𜓶 𜓷 𜓸 𜓹 𜓺 𜓻 𜓼 𜓽 𜓾 𜓿 𜔀 𜔁 𜔂 𜔃 𜔄 𜔅 𜔆 𜔇  
 Currently ≈ 385 signs, up from 358  
 
@@ -206,7 +205,7 @@ z 	𜒣	 | 𜏥	za | 𜐇	ze | 𜐎𜐌	ci | 𜎄 	zo | 𜑇	zu |
 𜏂 𜏃  
 𜒋 𜓕  
 𜑽 𜒀 𜑾 𜑿  
-𜐣 𜐤 𜐥 𜐦 𜐧 𜐨  
+𜐣 𜐤 𜐥 𜐦 𜐧 𜐨  𛷨𛷩𛷪𛷫𛷬𛷭𛷮𛷯𛷰
 𜑞 𜑝 𜑟 𜑠 𜑡 𜑢 𜑣  
 𜐗 𜐔  
 𜐂 𜐃 𜐄 𜐅 𜒟 𜐆 𜐇 𜐈 𜐉 𜐊 𜐋 𜐌 𜐍 𜐎  
@@ -217,6 +216,7 @@ z 	𜒣	 | 𜏥	za | 𜐇	ze | 𜐎𜐌	ci | 𜎄 	zo | 𜑇	zu |
 
 
 # DOT ligature most obvious:
+𛴆𛴄𛴅𛴀  
 𜒪 𜒥 𜓂 𜓃 𜓄 𜓅 𜓆 𜓇 𜓈 𜓉 𜓊 𜓋 𜓌 𜓍  
 𜒡 𜒢 𜐬 𜐪 𜐻 𜐼 𜐷 𜐻 𜐾 𜐿 𜑁 𜑂 𜒍 𜒎 𜑯 𜑫 𜏦 𜏤 𜏍 𜏌 𜎫 𜎬 𜑿 𜑽 𜑦 𜑤 𜓲  
 𜎁 𜎇 𜎆 𜎅 𜎈 𜎉 𜎉 𜒝  
@@ -273,6 +273,36 @@ In [[Proto-Cuneiform]] and in Elamite gunu was often [realized as a mesh](httpww
 𜓚 𜎶 𜎷  
 𜑝 𜑞 𜑟 𜑠 𜑡 𜑢 𜑣  
 𜓌 𜓍 𜎊  
+𜇳𜇴  𜎫𜇵
+𛻛𛻙
+𛻘𛻢 
+𛻘𛻰
+𛻭𛻧𛻮
+𛺄𛺳
+𛺅𛺕
+𛵷𛵺𛵽
+𛶃𛶅
+𛶎𛶦
+𛼓𛽑𛼴
+𛷶𛷽𛷻𜍚
+𛸃𛸄
+𛽹𛾘
+𛾚𛾟𜍐
+𛾢𛾮
+𛾵𛾶
+𛿺𜀒
+𜀓𜀘
+𜄄𜃽
+𜁆𜁍𜁎𜁚
+𜅓𜅎
+𜅘𜅜
+𜈌𜈍
+𜈎𜈏
+𜈒𜈓
+𛼌𛼎 ?
+𜅴𜆓𜆗𜆇𜆎 ?
+𜆛𜆜
+
 
 different strokes and dots may have different significance.  
 
@@ -486,7 +516,7 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 𜑹 𜑺 𜑻 pu ⇔ 𜑼 bow 
 𜑹 part 𔗬 wa 𜑹 ⇔ B bump button  vs 𔓷 heil  
 𜐻 part ⇔  
-𜒔 𓉺 𜑙 𜑜 𜑚 𜓒 pu₂ po py pillar pipe [[𓉥]] 𓊁 palace  
+𜒔 𓉺 𜑙 𜑜 𜑚 𜓒 pu₂ po py pillar pipe [[𓉥]] 𓊁 palace <> 𛻋𛺴𛺵𛺶 king(dom) 𔔂 𔔆 𔔉 𔔈 𓊕 
 𜒔 𜒕 𜒖 𜒗 𜐸 𜐹 [[peculiar]] : 𜐳 𜐴 𜒕 𜒖 𜒗 𜐸 𜐹 𐊽 K₂ 𜏌 continuum !  
 𜑜 ≈ 𔑈 pi in Luwian cursive  
 𜎮 pap [[𒉽]]  
@@ -1963,3 +1993,5 @@ Arabic sources as late as the 10th century AD reference an
 0x1c4e3 𜓣   LE356  
 0x1c4e4 𜓤   LE357  
 0x1c4e5 𜓥   LE358  
+
+𒌓 ᴴUD 𒈾𒄷𒋼 na-hu-te nahute	𒀭𒌓  𒉆𒌓  𒉈𒌓  𓇑𒌓  𓇑☼  "Sun" @ [[Elamite]] 𒀭 => 𒈾

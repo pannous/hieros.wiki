@@ -5,6 +5,9 @@
 [[𓉐]]  
 [[𒞮]] gare gate 𒤮 ?
 
+𜒔 𓉺 𜑙 𜑜 𜑚 𜓒 𜄱𜄲𜄳𜄴𜄵𜄶𜄷𜄸𜄹𜄺𜄻𜄼𜄽𜄾𜄿𜅀𜅁 𓉥 𓊁 𜐳 𜐴 𜐸 𜐹
+
+
 𓇩 𓏏 𓉥 | palace |  
 𓇋 𓇩 𓋴 𓆰 𓏛 | old, ancient | paleos παλαιός palaiós
 𓇋 𓇩 𓋴 | reward | palkkio < पुरस्कार puraskār पारितोषिक pāritoṣik Preis prijs prize <>

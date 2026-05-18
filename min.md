@@ -3,7 +3,6 @@
 [𓋉](𓋉)  
 [[𓋊]] [[Menes]] 𓋉 Khmin 𓃝 Khmun  
 [[𓄟]] Mnaiss ⇔ King Manasseh of Judah (716–662 B.C.E.)  
-
 [[𒊩]]  
 
 1. mono "first suborder" 2ⁿᵈ order !  
@@ -16,6 +15,8 @@
 [[𒌋𒌋]] man = king  
 [[𒌋𒌋]] man [[menes]] [[amun]]  [[admin]]  
 [[𒌋𒌋]] man ⇔ moon 𒌋  
+
+𒎕 = 𓇺 𒈾𒎕 "Moon" @ Elamite 𒌗  <>  𒌓 ≈ 󴢓 > 𒩿 > 𒌓 ≈ 𒑊𒁹 
 
 𜎦𜑊𜐶 ᵏMenik [[malik]] König “king” [[Menes]] ⇔ [[𓏠]] manager  
 
