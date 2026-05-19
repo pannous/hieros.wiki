@@ -2,7 +2,8 @@
 𓀸 𓐍 𓏏 𓏛 𓏥 | overseer, administrator | guard kurator  
 𓀸 𓄿 𓅱 𓂡 𓏏 𓏮 | guard, ward |  
 [[𓂤]]  
-𓉗 hut 𓊀 gate [[guard]] 𓉔 gard “house”@Gothic > garden, yard  
+𓉗 Hut 𓊀 gate [[guard]] 𓉔 gard “house”@Gothic > garden, yard  
+𓉔 Home ≈ Ham حَمَى ḥamā 𓉔 Hagen(kamp) הֲגַנָּה hagana hägen <> charm
 [[𓉕]]  
 [𓐩](𓐩)  [[kur]]ᵗ < court < guard < ge.ward but a productive root of its own, with [[reanalysis]] gvr.de  
 [[𓌗]] guard ⇔ [[se]]cured [[secure]] 𓋴 𓌗 𓂋 𓎗 𓅱 𓆓 𓏛  
@@ -18,6 +19,7 @@
 
 [[𒆸]] GUR₄ guard 𒆸 LAGAB "block" •gab "rail, fence, side-wall"  
 [[𒂷]]  𑀕𑀭𑁆𑀳 *garha* ≈ "house" / [[Korb]] <> granary ...
+[[𒂷]] GÁ/MA ≈ Home
 [[𒃡]] ʷur₃ Wehr [[ward]]  
 [[𒆤]] GEᵈ [[𓊀]] gate < guard < [[court]] > [[𒆤]] KIT [[𒆍]] káᵗ 口 kǒu  
 [[𒄄]] GI₄ [[guard]] in 𒅖𒄄	sahar-gi₄	dust-guard  

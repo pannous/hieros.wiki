@@ -26,6 +26,12 @@ Ganj Dareh  "treasure valley"  earliest evidence for goat domestication [[𒁱]]
 𓃶 bock boc/boz > oc/oz ⇔ bos ox 𓃒  
 𓃙 goats gat/gaz 𓃴 gazelle kaz/kat kid cattle 𓃒 𓃙 ⋍ 𓃔 cow ⇔ gavr 𓃙 caprico  
 
+See [[Gender]]
+
+𒇻 ʷUDU·TAR 𒪦 Widder 𒪥 ≈ 𒚐 ≈ 𒩡 ido [[sheep]]
+𒫰 𒫲 𒪤𒡕 ʷUTUA 𒇻 hi ʷUDU widder  𒫱 < [[goat]]
+𒪪 𒪨 𒪩 𒪤𒡓 𒇻𜏃  males (adult wool sheep)
+
 neuter|male|female|collective comment  
 ------|----|------|-------------------  
 𐙫 𐘇 𐘇 | 𐘂 𐀞 | 𐘠 𐀴 | 𐘡 E 𐙛 •ES 𐙛 𐘠𐘂  

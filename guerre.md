@@ -10,7 +10,8 @@
 
 𒉬 akar	 a'gear "armor" @ guerre Akk. 𒀊𒈛𒌅 	ap-luḫ-tu apluhtu  
 
-𒃪 GA₂×U guerre Krieg "battle" #ula₂  
+𒃪 GA₂×U guerre Krieg "battle"  warre > war ula₂ #ula₂  
+𒂿 GÁʳBAD  guerre "battle" #sabad₂  GÁ > SA
 
 𒄥 GUR Göre kurio guerrero warrior
 
