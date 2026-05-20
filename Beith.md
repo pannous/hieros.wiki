@@ -3,6 +3,7 @@ todo merge with beth
 [[𓏘]] QAR[Beith](𓉐) 𓋴 𓂋 𓈎 𓏏 [[𓆫]] •sarıḳərbit  ⇔ curve 𓏘  
 [[𒀕]] [[beith]] < [[bau]]t 𒀊 [[abode]] [[𓉔]][[𓉐]] [[Bett]]  
 [[𓉔]] Beith > [[Hut]] / House  
+[[𓉔]] Hamma = Bad / bath 
 [[𒌷]]𒁁 URU.BÀD = fortified city •[[kur]][[beith]]   fort < port > beith > [[baut]]  
 [[𒂦]] bàd beith baut 𓉐 [[𒂡]] + [[𒁁]]  
 [[𒂍]] bīt < part port 𓉐  
