@@ -7,6 +7,7 @@
 𒇻 ≈ 𒆸𒈦 ≈ 𒟵 ≈ 回 ≈ 𒨔 ≈ 𒊮 SHÀ Schaf in [[Gender]] 𒧵 ...
 
 𒃢 GÁ×PA كَبْش kabš כֶּבֶשׂ kéḇeś 𐤊𐤁𐤔 kbš “sheeps”  𒊩𒃢 female lamb #kir₁₁ #SILA4  
+𒃢 GÁ·PA  #GAZI goat [[bock]] #GAZI cheese  #sila₄ = kabsum "capre"
 
 𐘏 QIᵖ 𐀥 qiᵖ [[capre]]  
 𐤭 šiᵖ sheep @ Carian ☑  
@@ -52,3 +53,9 @@ caper capra •gabros •kaɸrāxs •hafraz •kápros κάπρος •kápras 
 vs kápros ‘boar’  
 
 Capella in Auriga, Latin for "little goat" Zicklein ≈ Ziplein !?  
+
+# capre
+𒇻 ʷUDU·TAR 𒪦 Widder 𒪥 ≈ 𒚐 ≈ 𒩡 ido [[sheep]]
+𒫰 𒫲 𒪤𒡕 ʷUTUA 𒇻 ʷUDU widder  𒫱 < [[goat]]
+𒫰 𒫲 𒪤𒡕 ᵍUTUA 𒇻 ᵍUDU goat  𒫱 [[kur]]
+𒪪 𒪨 𒪩 𒪤𒡓 𒇻𜏃  males (adult wool sheep)

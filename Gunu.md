@@ -114,6 +114,8 @@ Gunification = add gunu to sign to modify/intensify/derive meaning:
 
 𒃸 GAN tenu < 𒃷 GAN [[gunu]] < 𒃰 GAN  
 
+Gunu semantically unimportant(?) in 
+𒪪 𒪨 𒪩 𒫲 𒫰  ᵍUTUA 𒇻 ʷUDU widder 𒫱 "male goat"
 
 Sign | Root | Base | meaning  
 -|-|-|-  

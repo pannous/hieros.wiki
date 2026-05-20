@@ -18,7 +18,6 @@ Ganj Dareh  "treasure valley"  earliest evidence for goat domestication [[𒁱]]
 𒍚 uzud ožys  
 𒍚 uz₃ עֵז ez այծ ayc αἴξ aíx 𒍚 enzu عنزة ʿanze αἶγες ⇔ ožka  
 
-
 𓃶 goat 𓋴 𓇋 𓎛 𓃶 good 贵族 guìzú “noble” god[[tier]] ǧiḫ™  
 𓃶 goat 𓌡 𓏏 𓏮 𓃶 | goat | ≈ goad ≈ 𓌡 𓏤 𓂝 𓃶 | goat  
 
@@ -29,7 +28,8 @@ Ganj Dareh  "treasure valley"  earliest evidence for goat domestication [[𒁱]]
 See [[Gender]]
 
 𒇻 ʷUDU·TAR 𒪦 Widder 𒪥 ≈ 𒚐 ≈ 𒩡 ido [[sheep]]
-𒫰 𒫲 𒪤𒡕 ʷUTUA 𒇻 hi ʷUDU widder  𒫱 < [[goat]]
+𒫰 𒫲 𒪤𒡕 ʷUTUA 𒇻 ʷUDU widder  𒫱 < [[goat]]
+𒫰 𒫲 𒪤𒡕 ᵍUTUA 𒇻 ᵍUDU goat  𒫱 [[kur]]
 𒪪 𒪨 𒪩 𒪤𒡓 𒇻𜏃  males (adult wool sheep)
 
 neuter|male|female|collective comment  
@@ -224,3 +224,6 @@ Avestan gaēθa- "animal"
 𓎩 𓂋 𓃒 𓈓 | herd of animals | עדר עֵדֶר eder gather @ Gatter guard goatᵉʳ [[goat]]s  
 
 Pan flute <> 洋脑子 pannaozi pannous
+
+𒃢 GÁ×PA كَبْش kabš כֶּבֶשׂ kéḇeś 𐤊𐤁𐤔 kbš “sheeps”  𒊩𒃢 female lamb #kir₁₁ #SILA4  
+𒃢 GÁ·PA  #GAZI goat [[bock]] #GAZI cheese  #sila₄ = kabsum "capre"

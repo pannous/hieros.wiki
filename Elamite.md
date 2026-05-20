@@ -51,7 +51,7 @@ DOCUMENT ≈ dozen·khamsa 12·5 ≈ 𓎆 𓋴 𓏠 𓈖 ?
 in ancient IAOUEH ≈ YHWH form as shown on "Syllabary Fragment"  (tab size 4)  
 
 ---- | --- | --- | --- | --- | --- | -----  
-5·12  | A	 | ʷO	 | U	 | EЯ   | 𜎇 øˡ ʿ  
+5·12  | 𝑰 	 | A	 | ʷO	 | U	 | EЯ   | 𜎇 øˡ ʿ  
 ------- | ------ | ----- | ------ | ------ | ---- | -----  
 Vʷ 	 | 𜐂 	 | 𜎼	 | 𜎌	 | 𜎆	 | 𜑁	 | 𜎁 𜎈  
 Wᵠ 	 | 𜐧	 | 𜐟	 | 𜒓	 | 𜒙•	 | 𜏡	 | 𜎆  

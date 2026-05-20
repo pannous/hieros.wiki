@@ -58,3 +58,7 @@ _  𒌋𒐀·𒋰𒈫 ≈ 𒌋𒐺𒈫 𒌋𒐺𒁹𒁹 #niri yoke
 
 𓋴 𓐪 𓂧 𓏌 𓅱 𓏏 𓂻 | sailing | < شِرَاع širāʿ < syrer vs Segel ⇔ Seil Zügel  
 
+confused 𒉪 :
+𒃡   GÁʳNIR niru 𒂈 #nīru #nīri niri "yoke" ≈ 𒂇 𒂆 𒃷   𒉌𒊒  ni-ru 
+𒃡   GÁʳNIR GÁʳNUN/NUN  Geharnung > harness  
+𒃡   GÁ·ŠER₇ ĝušur gušūru Gerüst "roof beam"  #ur₃ •urf roof

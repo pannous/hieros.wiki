@@ -458,3 +458,10 @@ Haugr ≈ hill knoll @ Old Norse
 𒍠𒃻𒊏	zag-ĝar-ra	zagĝarra	shrine 	<> ziggurat sanker sanktuary		gorr ziyarat @ Kurdish
 
 𒂷 𒞮  GAʳ ≈ 𒡇 𒄥 GUR 
+
+
+# capre
+𒇻 ʷUDU·TAR 𒪦 Widder 𒪥 ≈ 𒚐 ≈ 𒩡 ido [[sheep]]
+𒫰 𒫲 𒪤𒡕 ʷUTUA 𒇻 ʷUDU widder  𒫱 < [[goat]]
+𒫰 𒫲 𒪤𒡕 ᵍUTUA 𒇻 ᵍUDU goat  𒫱 [[kur]]
+𒪪 𒪨 𒪩 𒪤𒡓 𒇻𜏃  males (adult wool sheep)
