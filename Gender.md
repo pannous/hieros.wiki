@@ -3,6 +3,20 @@ See [[Pronouns]] [[genitive]] [[articles]] and [[kin]]ship
 
 ### Gender in Proto-Cuneiform
 See [[Elamite]] 𛿓𛿔𛿕𛿖𛿗𛿘𛿙𛿚𛿛𛿜𛿝𛿞𛿟𛿠𛿡  𛿢𛿣𛿤
+𜉨𜉾 goats 𜉮female + 𜊊 male combined
+𜉗 sheep 𜈽 female + 𛵉 male 𜈽
+𜈽 female adult sheep 𜈾𜉄𜉅𜉆𜉇𜉈𜉉𜉊𜉋𜉌𜉍𜉎𜉏 ?
+𜈿  female juvenile sheep 𜈿𜉀𜉁𜉂𜉃   𛵖 ≈ 𒪥 
+𛵉 male adult sheep 𛵈 𛵇 𜉗?
+𛵊 male juvenile sheep  𛵋𛵌 𒇻𛵆 卍 luck 
+𜊊 male adult goats   𜊏𜊐𜊑𜊘𜊙𜊚 ... 𜊎 𜊒𜊓 :
+𜊌 male juvenile goats  𜊋𜊖 𜊗 𜊍𜊔𜊕 𜉩
+𜊛𜊠 ? 𜊞𜊜𜊝𜊞𜊟𜊡𜊢𜊣𜊤𜊥𜊦𜊧𜊨 ?
+𜉤𜉥𜉦𜉧
+𜉪𜉫𜉬𜉭 pen?
+𜉐 horn ...𜉑𜉒𜉔𜉖𜉗𜉘𜉙𜉚𜉛𜉜𜉝𜉟𜉠𜉡𜉢𜉣 𜊅𜊆𜊇𜊈𜊉
+
+
 
 𒄭 he 𒡒 𒡓 "male" ≈  𒋓 𒉢 𒥮 	pil₆ 
 
@@ -16,6 +30,8 @@ See [[Elamite]] 𛿓𛿔𛿕𛿖𛿗𛿘𛿙𛿚𛿛𛿜𛿝𛿞𛿟𛿠𛿡  �
 𒪪 𒪨 𒪩 𒇻𜏃 males (adult wool sheep)
 𒪤 𒇻 females (adult wool sheep)  
 𒠺 U₈ ewe  𒠻 𒠼   
+𜉮𜊄 𜉯𜉰𜉱𜉲𜉳𜉴𜉵𜉶𜉷𜉸𜉹𜉺𜉻𜉼𜉽𜉾𜉿𜊀𜊂𜊃 female adult goat
+𜊁female juvenile goat
 
 𒪧 = 𒇻 ≈ 𒪤 ≈ 𒠽 𒠾 𒠿  𒡀 	GUKKAL "Fat-tailed sheep?"
 

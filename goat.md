@@ -2,6 +2,8 @@
 
 𒟵 ≈ 回 ≈ 𒃢 GAZI goats / sheep 𓃙 𓃚
 𒟵 ≈ 回 ≈ 𒃢 GAZI cheese 
+𒟵 ≈ 
+𜉮𜊄 𜉯𜉰𜉱𜉲𜉳𜉴𜉵𜉶𜉷𜉸𜉹𜉺𜉻𜉼𜉽𜉾𜉿𜊀𜊁𜊂𜊃 female adult goats
 
 Ganj Dareh  "treasure valley"  earliest evidence for goat domestication [[𒁱]]
 
