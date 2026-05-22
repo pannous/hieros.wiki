@@ -525,3 +525,5 @@ Cities & Buildings as 'containers'
 See [[Gender]]
 
 𒀩 𒚭 𒚪 𒭻 𒬟 𒚫 𒚬 <> 𒩷 ≈ 𒌉 𒀫 𒭘 ?
+
+𛻗𛻍𛻎𛻌𛻏𛻐𛻑𛻒𛻓𛻔𛻕𛻖 ≠ 𒢆

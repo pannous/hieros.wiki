@@ -2,6 +2,8 @@
 
 𒊨 𒩏 𒩐 shur2  <> 𒩎 Schur
 
+𜅏 wool / hair ? (Dahl) vs 
+
 𔗒 hi < 𔗔 sa   𔖙 𔖚 𔖛 𔖜 𔓞 𔓝 𔓜 𔗓 𔗒 𔗔 < 𔐏𔐐𔐑𔐒  
 
 𔗒 hair < 𔗔 ₛhair/shair/scher/schopf < Schnur 𓍲 𐙪 šʳ 𓍶  

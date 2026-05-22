@@ -7,9 +7,9 @@ See [[Elamite]] 𛿓𛿔𛿕𛿖𛿗𛿘𛿙𛿚𛿛𛿜𛿝𛿞𛿟𛿠𛿡  �
 𜉗 sheep 𜈽 female + 𛵉 male 𜈽
 𜈽 female adult sheep 𜈾𜉄𜉅𜉆𜉇𜉈𜉉𜉊𜉋𜉌𜉍𜉎𜉏 ?
 𜈿  female juvenile sheep 𜈿𜉀𜉁𜉂𜉃   𛵖 ≈ 𒪥 
-𛵉 male adult sheep 𛵈 𛵇 𜉗?
-𛵊 male juvenile sheep  𛵋𛵌 𒇻𛵆 卍 luck 
-𜊊 male adult goats   𜊏𜊐𜊑𜊘𜊙𜊚 ... 𜊎 𜊒𜊓 :
+𛵉 male adult sheep 𛵈 𛵇 𜉗?   𓄌 ⋍ 𓏴 
+𛵊 male juvenile sheep  𛵋𛵌 𒇻𛵆 卍 luck 𜍉
+𜊊 male adult goats 𓄋  𜊏𜊐𜊑𜊘𜊙𜊚 ... 𜊎 𜊒𜊓 :
 𜊌 male juvenile goats  𜊋𜊖 𜊗 𜊍𜊔𜊕 𜉩
 𜊛𜊠 ? 𜊞𜊜𜊝𜊞𜊟𜊡𜊢𜊣𜊤𜊥𜊦𜊧𜊨 ?
 𜉤𜉥𜉦𜉧

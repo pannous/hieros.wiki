@@ -62,3 +62,7 @@ confused 𒉪 :
 𒃡   GÁʳNIR niru 𒂈 #nīru #nīri niri "yoke" ≈ 𒂇 𒂆 𒃷   𒉌𒊒  ni-ru 
 𒃡   GÁʳNIR GÁʳNUN/NUN  Geharnung > harness  
 𒃡   GÁ·ŠER₇ ĝušur gušūru Gerüst "roof beam"  #ur₃ •urf roof
+
+𜁡𜁣𜁤𜁥𜁧𜁦 team yoke?
+
+𓎛 𓏏 𓂋 𓃒 | yoke (of oxen) | taur
