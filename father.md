@@ -13,6 +13,7 @@ The f component of father was consistently 'lost' amongst many branches of the a
 𐌰𐍄𐍄𐌰 Vatta ( not atta! see [[𐌰]] [[alpha]] and [[alphabetic-change]]  )  
 
 𜎼𜎅𜏧 ᵛAtta father (𜎼 VA < PA 𓊪 )  
+𛿺𜀌𛿺  ≈ 𜎼𜏂𜎼 ᵛataaᵛ •father in name / title
 
 𓇋 𓏏 𓆑 𓀀 | father | [[π]]ⲓⲟϯ ↔ ⲓⲱⲧ (p)eiōt (p)eiote < Pjotre  
 𓇋 𓏏 𓆑 𓀀 | father | ⲓⲟϯ eiōt aita @ [[basque]] ⇔ Eidam Adam Alter, Eltern vs 𒇻 UTU≈aita  

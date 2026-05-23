@@ -1,11 +1,9 @@
 see [[susa]] Todo: restore from git!?!?  
 
-[[Elamite]]  
+[[Elamite]] •Eram 
 𒇽𒂊𒆷𒈬𒌑 LÚ.e-la-mu-ú  
 
-𒂊𒇴 E.lam 𒂊𒆷𒉏 e.la.NIM 𒂍𒉆 é-nam 𒀀𒆷𒈠 a-la-ma Elam  
-
-
+𒂊𒇴 E.lam 𒂊𒆷𒉏 e.la.NIM 𒂍𒉆 é-nam 𒀀𒆷𒈠 a-la-ma Elam •Eram 
 
 𒉏 NIM/NEM/NUM nàm, ni₇, nim, nù, num  
 𒉏 NIM "The East" ( in astronomy) илин ilin  
@@ -15,6 +13,9 @@ see [[susa]] Todo: restore from git!?!?
 𒉏 elûm “upper” [[Elam]] "highland" 𒉏𒆠 NIM.KI "High Land"  
 ⇔ 𒂊𒇻 ʱe-lu 𒂊𒇷 e-li 𒅍𒆷 𒅍𒇲	il₂la il₂la₂ 𒂊𒇷𒁍 	e-le-pu elevate  
 
+𒉏𒄈 birqu בַּרְקָא بَرْق বজ্র ≈ Persia  пкӏыкӏэ 𓇰 "lightning"   
+𒉏 DIḪ₃NIM  电光  𓇰 "lightning"   
+𒉏 ᴸNIM lyn лямцӏ ləmc̣ 𓌳 𓄿 𓅂 𓇰 "lightning"     
 
 Capitals:  
 [[Anshan]] up to the proto-elamite state 4th to 3rd millennium and [[Susa]] afterwards.  

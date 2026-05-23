@@ -1,5 +1,9 @@
 [𓈐](𓈐) path путь putʹ путь putĭ пѫть pǫtĭ ⱂⱘⱅⱐ pǫtĭ pod 𓃀 𓂾  
 [[𓈘]] 𒦁 PA 𒦂 PA 𒉺 pa
+𒀀 𒚐 𒮩 𒮪 𒮫  𒮨 bu₄  water-way
+𒀀 𜎋 𜎌 𜎍 𜎔 𜎕 𜎖 o ≈ eau
+𒀀 𒚐 𛷶𛷷𛷸𛷹𛷺𛷻𛷼𛷽𛷾𛷿𛸀𛸁𛸂𛸃𛸄𛸅𛸆𛸇𛸈𛸉𛸊𛸋𛸌  𒣙 𒣜 𒣛 𒣚 𒣧 𒚑 𒚒 𒚓 𒚔  
+𜊩 𜊪 𜊫 [[path]] 𜊮 𜊰 𜊱 𜊲 𜊳 𜊴 𜊵 <> 𜊯 𜎢 ≈ 𜊬 𜎣 roᵈ [[road]] 𜊭 riᵛ 𒊑 [[river]]
 
 𐀞 pa path pons  
 

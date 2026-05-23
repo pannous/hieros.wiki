@@ -2,6 +2,8 @@
 See [[Pronouns]] [[genitive]] [[articles]] and [[kin]]ship  
 
 ### Gender in Proto-Cuneiform
+𜑹𛴞𜉇 𜊊 𓃜 𓃝 𓃵 𓃶 𓃒 [[bull]] [[bock]] vs 𜉮
+
 See [[Elamite]] 𛿓𛿔𛿕𛿖𛿗𛿘𛿙𛿚𛿛𛿜𛿝𛿞𛿟𛿠𛿡  𛿢𛿣𛿤
 𜉨𜉾 goats 𜉮female + 𜊊 male combined
 𜉗 sheep 𜈽 female + 𛵉 male 𜈽
@@ -9,7 +11,7 @@ See [[Elamite]] 𛿓𛿔𛿕𛿖𛿗𛿘𛿙𛿚𛿛𛿜𛿝𛿞𛿟𛿠𛿡  �
 𜈿  female juvenile sheep 𜈿𜉀𜉁𜉂𜉃   𛵖 ≈ 𒪥 
 𛵉 male adult sheep 𛵈 𛵇 𜉗?   𓄌 ⋍ 𓏴 
 𛵊 male juvenile sheep  𛵋𛵌 𒇻𛵆 卍 luck 𜍉
-𜊊 male adult goats 𓄋  𜊏𜊐𜊑𜊘𜊙𜊚 ... 𜊎 𜊒𜊓 :
+𜊊 male adult goats 𓄋 𜑹𛴞𜉇 [[part]] bull bock  𜊏𜊐𜊑𜊘𜊙𜊚 ... 𜊎 𜊒𜊓 :
 𜊌 male juvenile goats  𜊋𜊖 𜊗 𜊍𜊔𜊕 𜉩
 𜊛𜊠 ? 𜊞𜊜𜊝𜊞𜊟𜊡𜊢𜊣𜊤𜊥𜊦𜊧𜊨 ?
 𜉤𜉥𜉦𜉧
@@ -19,6 +21,8 @@ See [[Elamite]] 𛿓𛿔𛿕𛿖𛿗𛿘𛿙𛿚𛿛𛿜𛿝𛿞𛿟𛿠𛿡  �
 
 
 𒄭 he 𒡒 𒡓 "male" ≈  𒋓 𒉢 𒥮 	pil₆ 
+
+𒄭 hi < 𜎼 Vieh 𛿺 in  𜎼𜎅𜏧 ᵛAtta 𜎼𜏂𜎼 father (𜎼 VA < PA 𓊪 )  
 
 𒟵 ≈ 𒇔 ≈ 回 ≈ 𒮤 ≈ 𜏧 ≈ 𒨔 ≈ 𒊮 SHÀ Schaf  𒇔 𒥌 NIGIN 
 

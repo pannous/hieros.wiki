@@ -2,7 +2,7 @@
 son ⋍ zwein ⋍ teen [[2]] ≠ [[twin]]  dumu > son  
 
 
-𓌢𓏏 sister Geschwist  
+𓌢 𓏏 sister Geschwist  
 
 𜑰𜑰𜐳 šiši.k "son of" [[Elamite]] /  
 

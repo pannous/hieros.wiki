@@ -1,5 +1,6 @@
 IE *part-* 'to divide' > separate ⇔ [[break]]  
 
+𜑹𛴞𜉇 𜊊 𓃜 𓃝 𓃵 𓃶 𓃒 [[bull]] [[bock]]
 [[𒁁]] bař / BÀD ⋍ [[𓄋]] part 𓄋𓊪𓏲𓏏𓏴𓀁 open  
 [[𒄬]] bur₈ buru₈ buruˢ pars buru™ part  
 [[𒉺]] pir  𒉺 半  pàn / ban  八  *par* [[part]] 畔 banks
@@ -13,6 +14,8 @@ IE *part-* 'to divide' > separate ⇔ [[break]]
 [[𒉻]] PAD paṭ "portion"  
 [[𒁍]] púʳ in  
 [[𒉽]] pa₄ 𒉽𒂊 pa5 𒉽𒅖	pa6	par	parit @Malay "(small) canal, irrigation ditch" ⇔ Bach փոս pʿos  
+
+𜒔 𜄲 𜄱 pu 𓊪 𒆸 𒇥 ≈ 𒅤 𒉻 portion
 
 𒈦 MAŠ ≈ 𒈦 mišlu "half" 𒌍 ba3 𒈦 ba7 𒁇 bar part  
 

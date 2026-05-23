@@ -14,7 +14,8 @@
 
 𒊺𒈗 ripe grain ⇔ [[crown]]  
 
-𒃥 ga.še 𒊺 granary 𒞣  𜅊𜅋𜅌𜅍𜅎𜅏𜅐𜅑𜅒𜅓𜅔𜅕 𓂋 rye ≈ 𒊺  
+𒂷
+𒃥 ga.še 𒊺 granary 𒞣 𛽦 𛽘 /  𜅊𜅋𜅌𜅍𜅎𜅏𜅐𜅑𜅒𜅓𜅔𜅕 𓂋 rye ≈ 𒊺  
 𒃠 GAʳNUN granary ≈ GANUN (storehouse)
 
 𓍲 𓏌 𓏏 𓊘 | granary | •gurnat
