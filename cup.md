@@ -1,4 +1,6 @@
-[𓎡](𓎡) Letter c / k  κούπα koúpa  
+[𓎡](𓎡) Letter c / k  κούπα koúpa 𒟯 
+
+𒠵  𒦘𒟯 cop ≈ cup 𒅥 𒅗· 𒃻 KA·GAR KU2 capacity  𒅤  
 
 𓊶 𓏏 | censer | kꜣpt | Lat. cuppa > cup; κύπελλον kúpellon "goblet"; PIE *kewp-* "to smoke, cook"; 
 𓊶 𓏏 | censer | kꜣpt | Skt. कुम्भkumbha "pot" 

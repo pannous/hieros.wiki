@@ -1994,4 +1994,6 @@ Arabic sources as late as the 10th century AD reference an
 0x1c4e4 𜓤   LE357  
 0x1c4e5 𜓥   LE358  
 
-𒌓 ᴴUD 𒈾𒄷𒋼 na-hu-te nahute	𒀭𒌓  𒉆𒌓  𒉈𒌓  𓇑𒌓  𓇑☼  "Sun" @ [[Elamite]] 𒀭 => 𒈾
+𒌓 ᴴUD 𒈾𒄷𒋼 na-hu-te nahute 	𒀭𒌓  𒉆𒌓  𒉈𒌓  𓇑𒌓  𓇑☼  "Sun" @ [[Elamite]] 𒀭 => 𒈾 Nahunte
+
+𒇻 ≈ 𜎫  <> 𜓟 𜏔 𐤩 𒾚 lama 𑂩 rama ≈ Ⲅ gamma 𜏔 мӏара "hook" 𜓣

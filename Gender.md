@@ -19,8 +19,10 @@ See [[Elamite]] 𛿓𛿔𛿕𛿖𛿗𛿘𛿙𛿚𛿛𛿜𛿝𛿞𛿟𛿠𛿡  �
 𜉐 horn ...𜉑𜉒𜉔𜉖𜉗𜉘𜉙𜉚𜉛𜉜𜉝𜉟𜉠𜉡𜉢𜉣 𜊅𜊆𜊇𜊈𜊉
 
 
+𜊠𜊡𜊢𜊣  𒀫/𒉒 vulgar hips 𒀭 anus 𒊩 vagina vs 𜌓 ≈ 𓂸 ?
+𜊠𜊡𜊢𜊣 𒉒  𒥒𒥓𒥥𒥦𒥚𒥡𒥔𒥕𒥘𒥙𒥛𒥝𒥞𒥟𒥠𒥢𒥣𒥤𒥧𒥨
 
-𒄭 he 𒡒 𒡓 "male" ≈  𒋓 𒉢 𒥮 	pil₆ 
+𒄭 he 𒡒 𒡓 "male" ≈  𒋓 𒉢 𒥮 	pil₆  <> 𒕐 𒠠 𓈙 𒄑 giš  𒤈
 
 𒄭 hi < 𜎼 Vieh 𛿺 in  𜎼𜎅𜏧 ᵛAtta 𜎼𜏂𜎼 father (𜎼 VA < PA 𓊪 )  
 

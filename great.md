@@ -113,3 +113,5 @@ abigal  [FUNCTIONARY]  𒀀𒁉𒃲;𒀀𒉈𒀀𒃲;𒀀𒁉𒅅;𒀉𒁉𒅅  
 𒄑𒂞 GIŠ.ERIN գերան geran galang gerenda "beam"
 𒍢𒊏𒀀𒋾 ṣi-ra-a-ti great 𓋴𓂋𓃱  
 
+
+𓆐 γυρῖνος gurînos ≈ [[grand]] 10000

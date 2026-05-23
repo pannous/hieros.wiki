@@ -1,3 +1,7 @@
+𜐧 has Phonetic value #wi and is proven to be a pair of wings:
+𜎺 𜎻 𜐧 𜐣 𜐦 𜐨  𛷨𛷩𛷪 𛷰𛷮𛷯𛷫𛷬𛷭
+𜐥 𜐤𛹑 !  𒈹  󳖠 󳖡  󴃥 󴃧 󴃨 󴃫 󴃬 󴃭 󴅃 𓂧 𓈖 [[𓆃]]  dn jn qn  #wing i≈j wj/jw?
+
 𓆃 󳖠 󳖡 󳶉 󳶊 󳶋 󴃥 󴃧 󴃨 󴃩 󴃪 󴃫 󴃬 󴃭 󴅃  
 [𓆃](𓆃)  wing @ fink :  
 [[𓇋]] feather πτερόν ⇔ fiffike @ Hausa  
@@ -12,6 +16,7 @@
 
 
 
+
 𓄿 𓊪 𓂧 𓅬 | duck, bird | arbid > bird avis #apd  optero [[π]][[tier]] !  
 𓎼 𓃀 𓅬 | goose | goophe gooƒse (𓃀 Fuß ptero πτερόν ) •goptero ?  
 𓎼 𓃀 𓅬 | goose | 𒀀𒃮𒁍 	a-gap-pu 	wing  
@@ -21,7 +26,7 @@
 
 ⲕⲩⲕⲛⲟⲥ 	🇬🇷 swan  
 
-# wing ≈ [[finger]]  
+# wing ≈ [[finger]]
 膀 pang1/pang2/bang3/bang4	> “wing, upper arm”  
 旁 páng baːŋ flank (方	fāng) side  傍	bang1/bang4	bei.an near  
 磅 bang4/pang2	bang! pound! 镑	bang4	pound (sterling)  

@@ -8,7 +8,6 @@ ball ≈ bowl (½ ball)
 
 𓅮 𓄹 | ball or cone (of incense) |  
 
-
 𓂂 𓄹 | eyeball ? | ⲓⲉⲣ'ⲃⲁⲗ :  
 
 𓁹 | eye | ⲃⲁⲗ ball / voir / fair < bare: ⲕⲁⲕⲃⲁⲗ  
@@ -50,3 +49,5 @@ ball ≈ bowl (½ ball)
 
 𓃀 𓈖 𓆑 𓄹 | gall | penuria pēnūria ⇔ penury +++  
 𓃀 𓈖 𓆑 𓆇 | gall | balls bane-stein alles muss versteckt sein / Binsen ⇔ Binze=Bronze  
+
+𒀫 𜊠𜊡𜊢𜊣 vulgar hips 𒀭 anus vs 𒊩 vagina vs 𜌓 ≈ 𓂸 ? kar 𒆳 𜋒 𜌓 'stones, eggs'

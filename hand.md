@@ -9,7 +9,7 @@ Kante vs Carpe
 𒛶 𒛷 𒛸 𒛹  𒁕 right
 𒠶 𒠷 𒠸 𒠹   𒆏 left
 
-𒢔 𒆥 KINᵈ Kante 𒅅 
+𒢔 𒯌 𒆥 KINᵈ Kante 𒅅 
 
 𜍢
 𛶎𛶏𛶐𛶑𛶒𛶓𛶔𛶕𛶖𛶗𛶘𛶙𛶚𛶛𛶜𛶝𛶞𛶟𛶠

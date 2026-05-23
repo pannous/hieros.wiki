@@ -1,4 +1,6 @@
-[𓄱](𓄱) [[𓄰]] [[𓃒]]  
+[𓄱](𓄱) [[𓄰]] [[𓃒]] [[𓃜]] 
+
+𜉤 𓃒 𜉾 𓃜 𓃙 ...
 
 cattle: kid goats and other small hoof animals  
 

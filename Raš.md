@@ -2,6 +2,8 @@
 
 [[𒊕]] raš ratio (head)  
 
+𒅗 KA ≈ 𒅥 GU7 𒠵  𒅗·𒃻 𒦘𒟯 cup 𓎡 capacity ration raš
+
 𒊕 rēšu (SAG) ⇔ rede=sage  
 𒊕 RIŠ راس rās 𐤓𐤀𐤔  
 𒊕 Rassel ⇔ reason ration  

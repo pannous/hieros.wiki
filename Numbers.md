@@ -20,7 +20,7 @@ Orders (⁰) ¹ ² ³ ⁴ ⁵ ⁶ ⁷
 𓎆 	10¹ order #2  
 𓏲 	10² order #3  
 𓆼 	10³ order #4 kilo ⚸  
-𓂭 	10⁴ order #5 𔑂 หมื่น muen 万 まん man 만 man "Mahn 𓂭"  
+𓂭 	10⁴ order #5 𔑂 หมื่น muen 万 まん man 만 man "Mahn 𓂭"  ≈ 𒊹 'fingerprint'
 𓆐 10⁵ order #6 Lakh ලක්ෂය lakshaya 己 jǐ 巳 sì សែន saen < 十万 shí wàn  
 𓁨 10⁶ order #7 million #ḥḥ "highest" hambad  
 𓎛 𓇳 𓎛 | forever eternal | ∞ herherî 𓅘 𓎛 𓎛 𓇳  
@@ -320,7 +320,7 @@ compute ⇔ 𓎛 𓋴 𓃀 𓏴 [x](https://en.m.wiktionary.org/wiki/حسب#Arab
 
 𓊃𓊪[𓊗](𓊗) ⇔ [compute](Numbers) > count 计算 jìsuàn  
 𓊃𓊪[𓊗](𓊗) ⇔ 𓎛 𓋴𓃀𓐎 okubala,kubara 𓁹.𓐎𓏛  
-𓊃𓊪𓊗 simpel<temp πτωμα ptoma (time) symptom [sambet](sambet) [7](7) septime [10](10)?  
+𓊃𓊪𓊗 simpel < temp πτωμα ptoma (time) symptom [sambet](sambet) [7](7) septime [10](10)?  
 
 During the amost four millenia in which egyptian hieroglyphics where in use, surely ambivalent readings of the signs developed. Although the exact spoken forms of pharaonic numbers are forever lost to history, they seem to be similar to familiar European roots:  
 
