@@ -17,6 +17,7 @@
 ⵙ S ⵚ Sa @ Tifinagh (Berber)   𒊓𒄴 sa-aḫ sāḫ "Sun (god)"
 𔗆 sa ☉ sun @ Luwian 𔘷 𔗇 𔗛 𓇶 𐍃𐌿𐌽𐌽𐍉 sunnō  
 𒄭 = 𒎗 Ši ⇔ 𒃻 šá 𒋩 ŠAR 𒐼 ⇔ Ashur 𒀭𒊹 Aššur 𒀸𒐼  
+𒌓 ≈ 𒮤 ≈ 𜏧 ≈ 𒨔 utuⁿ 𓇋 𓏏 𓈖 𓇳 aten  taiyan
 
 𒀭𒌓 Šamaš ≈ šimigi @ Hurrian  
 𒀯 šun₂ "shine" 🟡  
