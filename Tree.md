@@ -8,6 +8,10 @@
 
 𓋴𓆭 ash 树 shù ой oj "forest"  
 
+𓋴𓆭 ≈ 𒄷𒊓𒀀 husa; hu-sa; hu-sa-a ʰEsche PIE *Heh₃s*  ☑ bush / tree @ [[elamite]]
+
+𒄷𒊌;𒄷𒄴𒋗  hu-uk; hu-ḫ-šu / hu-h-qat Hecke, hacked "wood"
+
 𒉣 ṣil silva "forest" in [[𒌁]] [[tree]]s  
 
 𒌁	TIR trees Tannen Ten 10 𒊺 + Nen 𒉣 twins [[2]] 20 Twenty  

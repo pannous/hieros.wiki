@@ -274,6 +274,9 @@ adag  [RAFT]  𒄀𒀀𒁖  gi ʷa-dag ᠠᡩᠠ ada "water raft" 𒀀𒁖 ba.da
 𓈎 𓃀 𓃀 | cool, refreshment | qbb | قَبَّ qabba "to be dry/cool";  Akkadian qabû "to cool"  𓏁
 κρύος krýos "cold"; PIE *gel-* "cold, freeze"; cool, cold " Heb. קַר qar "cool"; 𓏂
 
+# pure bar bach:
+𒄰 TU₇ 𜏝 tu 𓈗 θάλασσα thálassa Tall Sea [[3]] oceans Tümpel Teich? √bar ☑ <>
+
 𓅱 𓂝 𓃀 | pure, clean | wꜥb | Heb. טָהוֹר ṭāhōr "pure"; طَاهِر ṭāhir "pure"; Akkadian ebbu "pure, bright"; Lat. albu"white" (pure); PIE *h₂elbʰ-* "white"; ἀλφός alphós "white" "
 
 𒋭 lal₃ 𒃮𒋭 gaba-lilin 𓎡 𓈖 𓈖 𓆱 "cup-wax" 𓈖 𓈖 మైనం mainaṁ موم мум мом mum "wax"
@@ -287,3 +290,4 @@ adag  [RAFT]  𒄀𒀀𒁖  gi ʷa-dag ᠠᡩᠠ ada "water raft" 𒀀𒁖 ba.da
 
 𒆒 𒡲  𒡳 𓏁
 𒆒 peš₅ “wash” "clean, comb" 𒆒   kam₃
+

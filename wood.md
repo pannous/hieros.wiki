@@ -6,6 +6,7 @@
 
 𒈬 MU 木 mù "wood"  𒤉 ME 𒈨   𓈙 𒠠 𒠦
 
+𒄷𒊌;𒄷𒄴𒋗  hu-uk; hu-ḫ-šu / hu-h-qat Hecke, hacked "wood" <> 
 𒆧𒌅 qiš-tu | wood   | কাঠ kath 𓐍 𓆱 𓏏 #ḫt koad koɨd kwɑːt ᶜwood  
 𒆧𒌅 qiš™   | wood   | خَشَب ḵašab ≠ 材 cái  
 𒆧𒌅 qiš-tu | wood   | 𓆮 = 𓆭𓆱 Geäst ge.ḫt  

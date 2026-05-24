@@ -508,6 +508,7 @@ KAK Kage
 𛹦 𛹧 𛹨 𜑀𜐿𜐾 𓋉 𓋭 𓊃 𐦔 SA₂ 𒓻 
 𛹦 𛹧 𛹨 𛹩𛹪 ≈ 𜒢 𜐼 𜐻 𜒡 𜐽 ≈ 𜧣 𜧤 𜧥 𜧦 𜧧 𜧨 𜧩 𜧪 𜧫 𜧬 𜧭 𜧮 𜧯 𜧰 𜧱 𜧲 𜧳 |  
 𛹦 𛹧 ≈ 𜒢 𜐼 𜐻 #p 𜎮 𒉽 pap 𜐻 ≈ 𜎆≈ 𒉺 PA 𐦔 SA₂  <> 𓋴 𓃀 𓇼 𜎩𛷇 separate
+𛹦 ≈ 𜒢 ≈ 𒁁 bař bad •part in 𒄰 TU₇ 𜏝 tu ☑ !
 𛹢 ≈ 𒄞 GUD  𒠳 𒠴 ?
 𛹢 𛹜 𛹟  𜑂 𜑁 𜎛 𛹛𛹝𛹞𛹠𛹡𛹣𛹤𛹥 ≠ 𜇊 ≠ 𜂼 in 𛽴 
 𛹜  𜑂   indus connects 𜐳 𜐲 𜐵 𜐶 Kappa  𓍱 gap Gaw 𐙪 𐋁 ⴴ  Cow Taur
