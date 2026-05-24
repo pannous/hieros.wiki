@@ -22,9 +22,10 @@ See [[Elamite]] 𛿓𛿔𛿕𛿖𛿗𛿘𛿙𛿚𛿛𛿜𛿝𛿞𛿟𛿠𛿡  �
 𜊠𜊡𜊢𜊣  𒀫/𒉒 vulgar hips 𒀭 anus 𒊩 vagina vs 𜌓 ≈ 𓂸 ?
 𜊠𜊡𜊢𜊣 𒉒  𒥒𒥓𒥥𒥦𒥚𒥡𒥔𒥕𒥘𒥙𒥛𒥝𒥞𒥟𒥠𒥢𒥣𒥤𒥧𒥨
 
-𒄭 he 𒡒 𒡓 "male" ≈  𒋓 𒉢 𒥮 	pil₆  <> 𒕐 𒠠 𓈙 𒄑 giš  𒤈
 
+𒄭 he 𒡒 𒡓 "male" ≈  𒋓 𒉢 𒥮 	pil₆  <> 𒕐 𒠠 𓈙 𒄑 giš  𒤈
 𒄭 hi < 𜎼 Vieh 𛿺 in  𜎼𜎅𜏧 ᵛAtta 𜎼𜏂𜎼 father (𜎼 VA < PA 𓊪 )  
+𒁲 DIᵖ 𒄭𒋰 dab tap 𒋫 𓃒 taur
 
 𒟵 ≈ 𒇔 ≈ 回 ≈ 𒮤 ≈ 𜏧 ≈ 𒨔 ≈ 𒊮 SHÀ Schaf  𒇔 𒥌 NIGIN 
 
@@ -45,7 +46,7 @@ See [[Elamite]] 𛿓𛿔𛿕𛿖𛿗𛿘𛿙𛿚𛿛𛿜𛿝𛿞𛿟𛿠𛿡  �
 𒈧 maš₂ males (adult) 𓋩 𓏤 𓃒 𓃶 
 
 𒪠 ≈ 𒉇𒋰 ≈ 𒌆𒋰 females (young)  𒪡 𒪢 𒍚 𒍛 𜎶 𜎷 ≈ 𓄜 pointing down not up(?!)
-𒪣 ≈ 𒆸𒋰 ≈ 𒇻𒋰  females (adult)  <> 𒞔 ESHGAR 𒀾 𒃼 ?
+𒪣 ≈ 𒆸𒋰 ≈ 𒇻𒋰  females (adult)  <> 𒞔 ESHGAR 𒀾 𒃼 not horns? 
 
 𒊩回 vs 回𜏃 𒧵
 𒊩𒃢 vs 𒃢𒍑 

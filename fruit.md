@@ -2,6 +2,8 @@
 very strong PIE root / wanderword!
 fruit < [[part]] of plant
 
+𒄒 bura ⲡⲉⲣⲉ pere "crops or produce"  
+
 [𓇨](𓇨)  
 [[𓂋]] 𐌰𐌺𐍂𐌰𐌽 аргуц ɑrɡučʰ ⇔ acorn, [[corn]] കുരു kuɾu  ⇔ seed  
 [[𓂋]] 𐀨-𐀏	ra-ka	ῥάξ rhṓx racēmus ῥάματα rhámata “bunch of grapes”  
@@ -26,8 +28,6 @@ fruit < [[part]] of plant
 
 𒉄 bulug₄ •burug بەڕوو berrûᵍ •[[fruit]]
 𒉄 bulug₄ ≈ بلوط ballūṭ "oak"
-
-Coptic: ⲡⲉⲣⲉ (pere) "crops or produce"  
 
 𒇥 PÚ "pool" "pond" "fruit orchard"  
 
@@ -187,3 +187,5 @@ With cluster simplication in Hurrian (*β* < *bhr-)
 פֿרוכטן フルーツ (furūtsu)
 
 𒐬 bur'u 𒄭 𒌋 ≈ 𒇥 PÚ 𓊪 <>  plant (fruit) 𒄑𒆪𒌒 ?
+
+𒄒 #bura ⲡⲉⲣⲉ 𒁓 fruit offering 𒌓𒄒𒉣 bring

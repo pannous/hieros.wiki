@@ -196,3 +196,6 @@ see [[𒁍]]
 
 𒁇𒁕;𒁇𒆕	bar-da;bar-da₃	barda	crossbar	𒁇 balance ≈ bar in crossbar <<		#mušelû 
 𒄑 𒊑 	ĝeš dal	ĝešdal	crossbar, beam, dividing line	𒊑 tal Teil dalᶥⁿ the line		
+
+𓊪 𓊃 𓈙 𓏏 𓏮 𓏴 𓏛 | part, division | 
+𓊪 𓊃 𓈙 𓏏 𓏴 𓏛 𓏥 | portion | 𓎅 position 𓀻

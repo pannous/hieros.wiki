@@ -1,6 +1,7 @@
 [[𓇳]] 𓇶 ☉ ☀ ☼ 🌞  
-𓇳 󴃯 󴃱 󴃰 𒌓 proto-cuneiform 𒌗 󴢓 𓇺 
+𓇳 󴃯 󴃱 󴃰 𒌓 proto-cuneiform 𒌗 󴢓 𓇺 𒡂
 𓇳 *RA* árì 𓇳 rad 🔴 < Xander > Sandra > SunRay > SaRah  
+𒄭 ḫi 𜎼 hu 𜑯 ḫi •HEL 𜏇ˢho ˢhelio < 𜑩𜑪𜑭 solar 𒌓 salah šara₉ < šure 𓆄 𓅱 𓇳 
 𓇳 ray Rai 日 rì rana@ Hausa 𓇳 riũa @ Bantu  
 𓇳 रवि ravi rawi ra @ Malay …  
 𓇳 árì @ Sudanic  
@@ -12,10 +13,11 @@
 𓇳 sundra ⇔ 𒀭 starn astra хур xur ašura  
 𓇳 Sahure 𓇳𓇐𓅱  𓇳𓃃𓅱 𓇳𓃄𓅱 𓇳𓃅𓅱 "close to Re"  
 𓇳 Sarah 𓊃 𓅱 𓇳 सूर्य sūrya "sun" <> 𓇶 3  𓁹 ŠARA2	𒇋
+𓇳 ≈ 𒌓 šara₉, salah, šamaš, šarag, siki₂, sa₁₆ 𜏥 za ≈  𓇶
 ⵙ S ⵚ Sa @ Tifinagh (Berber)   𒊓𒄴 sa-aḫ sāḫ "Sun (god)"
 𔗆 sa ☉ sun @ Luwian 𔘷 𔗇 𔗛 𓇶 𐍃𐌿𐌽𐌽𐍉 sunnō  
 𒄭 = 𒎗 Ši ⇔ 𒃻 šá 𒋩 ŠAR 𒐼 ⇔ Ashur 𒀭𒊹 Aššur 𒀸𒐼  
-𒄭 ḫiˡ •HEL ˢhelio < solar < šure  
+
 𒀭𒌓 Šamaš ≈ šimigi @ Hurrian  
 𒀯 šun₂ "shine" 🟡  
 𓊃 𓅱 𓏯 | day, sun | Lat. sōl PIE *séh₂wl̥* 

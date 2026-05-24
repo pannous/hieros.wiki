@@ -156,3 +156,6 @@ Berber əzdi "to sit"; PIE *sed-* "to sit" > Lat. sedēs "seat", sit; āsana "se
 7th gate?
 
 𒄑𒐼 𒐼𒁕𒋾 gišsaʳ sadati "war seat" chariot ≈
+
+𓊪 𓊃 𓈙 𓏏 𓏴 𓏛 𓏥 | portion | 𓎅 position 𓊨 𓀻
+𓊪 𓊃 𓈙 𓏏 𓏮 𓏴 𓏛 | part, division | 

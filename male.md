@@ -7,6 +7,8 @@ mêre mare ≠  male mule
 
 𓏱  مردانه merdane مَرْدَانَہ mardāna mortal [[man]]
 
+𓂸 𓏏 𓏲 𓏏 𓂺 𓏥 | poison |  #mtwt መርዝ märz 
+
 𒈬 MUˡ male মতা mota muani мъ́жки mǎ́žki masculine ma.scul? mās.cul! mans 𓂸 nam 男 nán
 
 𒈬 MUⁿ mans [[𓂸]] manhood  𓋴𓂸𓏏𓄔 šatti Schwanz (vulgar) ⇔  

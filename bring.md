@@ -38,3 +38,5 @@
 𓋴 𓐍 𓂋 𓏜 | plan, counsel, determination, governance, conduct | [[scrape]] ?  
 𓋴 𓌫 𓅓 𓏛 𓏥 | guidance, procedure, conduct, business |  
 𓋴 𓈙 𓌬 | conduct |  
+
+𒄒 #bura ⲡⲉⲣⲉ 𒁓 [[fruit]] offering 𒌓𒄒𒉣 bring

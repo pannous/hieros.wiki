@@ -8,7 +8,7 @@ The closest living relative of Elamite may be [[Brahui]]
 
 ⚠️ 💡 The extend of Elamite scripts reached to the Caucasus at Caspian sea site Sofalin and to Baluchistan/Jiroft in Yahya [[Iran]] !
 
-𒇽𒂊𒆷𒈬𒌑 [LÚ] e-la-mu-ú [Leute] Elamites  
+𒇽𒂊𒆷𒈬𒌑 [LÚ] e-la-mu-ú [Leute] Elamites ≈ Arianites 
 
 see [[Elam]] [[Susa]] 𜎒𜑰𜎂 Sušina @ [[Iran]]  
 see Medes  
@@ -17,7 +17,7 @@ Elamite cuneiform ≈ 2200 BC replacing Proto-Elamite and Linear Elamite.
 
 Elamite cuneiform appears to have used far fewer signs than its Akkadian prototype and initially relied primarily on syllabograms, but logograms became more common in later texts. Many signs soon acquired highly distinctive local shape variants that are often difficult to recognise as related to their Akkadian prototypes.  
 
-Linear Elamite is now (partly/almost) deciphered by Francois Desset and his team. Their recent [paper](https://www.sci-hub.ru/10.1515/za-2022-0003) lacks some of the great explanations and diagrams of earlier papers, it is highly recommended to read [these](https://www.academia.edu/search?q=desset) as well, and watch a seminar https://www.youtube.com/results?search_query=desset+elamite.  
+Linear Elamite is now (partly/almost) deciphered by Francois Desset and his team. Their recent [paper](https://www.sci-hub.ru/10.1515/za-2022-0003) lacks some of the great explanations and diagrams of earlier papers, it is highly recommended to read [these](https://www.academia.edu/search?q=desset) as well, and watch a seminar https://www.youtube.com/results?search_query=desset+elamite .  
 
 ![susa-egypt.png](susa-egypt.png)  
 Near identical building plans of the early temples and very similar early Egyptian and Sumerian [ceremonies](Hieros-gamos) clearly demonstrate that these are not mere trade-artefacts, but in fact proof of a common anchestry of both higher civilizations. The connection with Susa is even stronger (cultic items, decimal numbers, …).  
@@ -25,12 +25,17 @@ Near identical building plans of the early temples and very similar early Egypti
 Before Elamite and Cuneiform diverged they had very close semantic and pictographic correspondences:  
 Both used Sexagesimal counting except for Animals and Slaves which were counted Decimal in Susa!  
 
-𒆳 𒊩𒆳 𒊩  were near identical signs for workeslaves (𒊩 missed the 𒁹 in Susa)  
+
+𒆳 𒊩 ≈ 𒢯𛸧 чура čura were near identical signs for workeslaves (𒊩 missed the 𒁹 in Susa)  
 𒋡 KA 𓂓  was combined with 𒊩 and 𒆳 in Susa and had a similar form (and meaning) in Uruk  
-𒇻 𒈧 𒈦 had a similar 𒈦 sign for shee goats, 𒇻 with horns appears in both (Susa round without 𒈦)  
+𒇻 𒈧 𒈦 had a similar 𒈦 sign for shee goats, 𒇻 with horns appears in both (Susa round without 𒈦)  𜊄 ≈ 𒪠
 Vessels looked similar and were both combined with 𒆳 and 𒆜 KASKAL 𜎲 𜎳 𜎴 cheese/fruits?  
 𓌸 ploughs [[𒀳]] looked slightly similar to 𓍁, as did arrows 𒋾 (naturally)  
 𒀭 signified a low-status human in early Susa! Maybe as (¬high)servant, or as ethnic contrast to Uruk? (vs 𒈾!)  
+𒀭 Diñir Diener! dünger dankert
+𒀭≈ 𓋴 𓃀 𓇼 𓏤  Σκλάβος slave  / раб rab
+𒀭≈ 𓊹  বান্দা banda [[bound]]
+𒀭≈ anus  奴隶 ᵃnúlì
 
 High status humans in Susa are tentative, abstract and have no equivalent in Uruk, one is combined with an animal, one looks a bit like 𔒴 another like 𐘃𓈙 in a box  
 
@@ -70,11 +75,11 @@ Zᶜ 	 | 𜑅?	 | 𜏥	 | 𜎄	 | 𜑇	 | 𜐇𜐎 | 𜒣
 # Elamite Cuneiform correspondences
 5·12  | 𝑰 		 | A   	 | ʷO 	 | U   	 | EЯ  	 | 𜎇 ø ʿ  𒌋=•≈𒀸 ! 
 ------- | ----------- | ---------- | ----------- | ----------- |------------ | -----------------------8
-ᴴVʷ 	 | 𜐂𒐊	 | 𒄭𜎼	 | 𜎌𒀀𜎃 	 | 𜎆𒌋 	 	 | 𜑁𒄿 	 | 𜎁• 𜎈  𐦣     ι ɹ    𜐂 𒀖 𒀸
+ᴴVʷ 	 | 𜐂 𒐊	 | 𒄭𜎼	 | 𜎌𒀀𜎃 	 | 𜎆𒌋 	 	 | 𜑁 𒄿 	 | 𜎁• 𜎈  𐦣     ι ɹ    𜐂𒦄𒦃𒀖 𒀸
 Wᵇ 	 | 𜐧𒉿	 | 𜐟𒉼	 | 𜒓𒀊	 | 𜒙𒅁	 | 𜏡𒌒	 | 𜎆𜥂  𒂠 𜒓 𒌈 
-Tᴰ 	 | 𜏧𒌓   	 | 𜏂𒋼	 | 𜏏𒎗	 | 𜏝𒁲	 | 𜑠𒁕	 | 𜎅 𒌚 𒆹 𒋫  𒆬 CU 𒀜 
+Tᴰ 	 | 𜏧𒌓   	 | 𜏂 𒋼	 | 𜏏𒎗	 | 𜏝 𒁲	 | 𜑠𒁕	 | 𜎅 𒌚 𒆹 𒋫  𒆬 CU 𒀜 
 ᵀSᶻ 	 | 𜐰𐎇𒋙𒅆  	 | 𜒚𒂠 	 | 𜎏𒌍𒊓 	 | 𜏼𒄮𒋛 	 | 𜐐𒋧 	 | 𒊹𜑭𜑩𜑪𜐐   𜒚 𒀸 𒍗 𒋾 𜐐 𒋥 𒋤 𒑅 𒍣  𒊻 𒍝 
-Sᶜʰ 	 | 𜑰𒋛𒁺	 | 𜎊𒐈𒀾𒁹 	 | 𜓗𒊮 	 | 𜓘𒅆	 | 𜑷𒄑𒄷	 | 𜎗𜎘𜎙𜎚𐘥 𓇼 ˢKE PE  𜎊 𒌍 𒐑 𒊺 𒐋 𒐄 𒐁 𒀝 𒅖  𒍑 
+Sᶜʰ 	 | 𜑰𒋛𒁺	 | 𜎊𒐈𒀾𒁹 	 | 𜓗𒊮 	 | 𜓘𒅆	 | 𜑷𒄑𒄷	 | 𜎗𜎘𜎙𜎚𐘥 𓇼 ˢKE PE  𜎊 𒌍 𒐑 𒊺 𒐋 𒐄 𒐁 𒀝 𒅖  𒍑  𒬍 𒬎 𒬏 𒬐
 Ḫˢ    	 | 𜑯𒀪𒄴	 | 𜎽𒄩!	 | 𜏇𒀪	 | 𜎼𒄭	 | 𜎺𒆳𒄯	 | 𜑐  𜎽 ha 𜎾 hal! 𒄯 𒃶 𒌔
 Kᵍ 	 | 𜏌𒋻𒆪 	 | 𜐩𒆳	 | 𜑳𒅗	 | 𜐺𒆍	 | 𜑤𒆠	 | 𜐳 𜐲 𜐵 𜐶 𒉌𒌓 𒄩 𒀝 𒆯 𒄀 𒂵 𒆭 𒅅 𒊌  Kappa :    
 Pᴮ    	 | 𜎯𒁉 	 |  𜑾𒁀𜑿	 | 𜑹𒁀 	 | 𜒔𒇥𒉺	 | 𜎩𒁍 	 | 𜎮𒉽  𜐻  𜐣𒉿 pi:=wi𜐧   𒄫 𒉿 𒌒 𜎯 𒅁 𒀊 𒁉 𒑗 𒅗
@@ -194,22 +199,22 @@ z 	𜒣	 | 𜏥	za | 𜐇	ze | 𜐎𜐌	ci | 𜎄 	zo | 𜑇	zu |
 𜐯 𜐰 𜒑  
 𜐩 𜐪 𜒵 𜐫  
 𜏆 𜑂  
-𜏟 𜏸  
-𜐻 𜐾  
-𜐼 𜐿  
-𜐽 𜑀  
-𜏞 𜏢  
-𜑃 𜎗 𜎘 𜎙  
+𜒋 𜓕  
 
 # rotations
-𜏂 𜏃  
-𜒋 𜓕  
-𜑽 𜒀 𜑾 𜑿  
+𜏂 𜏃   𜀌 𜀈  
+𜏟 𜏸 𜁪  
+𜐻 𜐾  𒟘 𒟙 
+𜐼 𜐿  𛹧𜄮  𛹨𜄯 
+𜐽 𜑀  𛹦𜄭 
+𜏞 𜏢   
+𜑃 𜎗 𜎘 𜎙  
+𜑽 𜒀 𜑾 𜑿    ≈ 󴢓 > 𒩿 >𜌺> >>𜑿  󴃰𓇺󴢓  𒌓 ≈ 𒌗
 𜐣 𜐤 𜐥 𜐦 𜐧 𜐨  𛷨𛷩𛷪𛷫𛷬𛷭𛷮𛷯𛷰
 𜑞 𜑝 𜑟 𜑠 𜑡 𜑢 𜑣  
 𜐗 𜐔  
 𜐂 𜐃 𜐄 𜐅 𜒟 𜐆 𜐇 𜐈 𜐉 𜐊 𜐋 𜐌 𜐍 𜐎  
-𜑊 𜑋 𜑌 𜑍 𜑎  
+𜑊 𜑋 𜑌 𜑍 𜑎  𛿩 𛶺	
 
 # Duplication
 𜎼 𜏧 𜓃 𜏫 𜓅 𜐐 𜐏 𜐼 𜐲 𜐻 𜐶 𜑀 𜐽 𜔁 𜎭 𜔀 𜎼 𜓴  
@@ -233,12 +238,13 @@ z 	𜒣	 | 𜏥	za | 𜐇	ze | 𜐎𜐌	ci | 𜎄 	zo | 𜑇	zu |
 • ≈ 𒌋  in 𜎅 ≈ 𒎌 ≈ 𒎌  𜎅 ≈ 𓈓 ≈ 𓏛 𓏥 ?
 
 # 一 i
-𜑶 s 𓊌 𓈙
-𜑷 she/shv ?
-𜑰 𜑵 shi/šir/šin?  within [same document](https://hatamti-elam.uliege.be/elamiteli/doc_detail/11)  𒀸 iⁿ / iʳ ?  shī 尸 ㄕ 户 戸 戶 尺 chǐ
+𜑶 se se 𜑰 𓊌 𓈙 𒠠 𒠦 𒬍 𒬎 𒬏 𒬐 𒄑 IS 
+𜑷 še she/shv ?
+𜑰 𜑵 shi/šir/šin?  within [same document](https://hatamti-elam.uliege.be/elamiteli/doc_detail/11)  𒀸 iⁿ / iʳ ?  
+𜑰 𜑵 shī 尸 ㄕ 户 戸 戶 尺 chǐ
 
 # s ⇨ š gunu forms ?
-𜏃 su 𜓗	šu šü ?
+𜏃 su 𜓗 šu šü ?
 𜑶	se 𜑷	še 𜑰	šir  
 
 # cross
@@ -467,7 +473,7 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 𜓘 šo 𜓗 šu [[𒊮]] ŠÀ ⋍ [[𒁲]] SA2 šar SAR 𒊬 < car < [[Kar]] [[KUR]] 𓊖 𐊨 𐘾 𐀏 𔕆 𔕇 𔕈 𐙝 𐙟 𒆠 KI®  
 𜓘 šo 𜓗 šu šar 𒄭 ŠAR₂ ⇔ ŠARA 𓇳 [[sun]] 𒊹	 ŠAR₂ 360 1 year = 1 sun  
 𜓘 šo 𜓗 šu šar vs •thur 𜏧 𜏂 𜏏 𜏝 𜏨 𓈇 town [[𒁲]] DI!  
-𜏊 ra UR 𓊖 𜏋 𜓠 𜓠 𜒊 𒌷 𒌨 urban vs nagar
+𜏊 ra URᵃ 𓊖 𜏋 𜓠 𜓠 𜒊 𒌷 𒌨 urban vs nagar
 𜐪 ne Nagar 𜐬 𜐫 ⇔ 𜐩 Gar  
 𜐪 ne nān, ninda 𓎲 ≈ 𓎟 ≈ 𒃻 in early form 
 𜐪 ≈ 𒃻 ≈ 𜐊 𜓱 𜒞 𜒟 𜐂 𜐃 𜐄 𜐅 𜐆 𜐇 𜐈 𜐉 / 𜒧 𓏏  in early form 
@@ -494,7 +500,7 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 
 # W V ⇔ B P
 𜎆 𒌋 𓇋 f 𓆑 vij vipe ver 𜎆 ⇔ R 𜎢 𜎣  
-𜏡 Warka Uruk 𒌷 𒌨 UR  
+𜏡 Warka 𓊖 Uruk 𒌷 𒌨 UR   𒌷𒀕 = 𒌷𒀔 ≈ 𒀔𒆠
 𜏡 ≈ 𜎼 in 
 𜎼 ᵛA in 𜎼𜎅𜏧 ᵛAtta 𐌰𐍄𐍄𐌰 [[father]] (𜎼 VA < PA 𓊪)  
 𜐟 𜐛 𜐜 𜐝 𜐞 𜐠 𜐡 𜐢 [wanax](king) [[wall]] 𓊆 𓉨 𓉧 𓊅 𒂦 or 𓈍 crown ?
@@ -505,18 +511,20 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 
 # P  𜎯  𜑾 	𜑹	𜒔	𜎩	𜐻  𜐧 𜎮
 𜎮 p  
-𜐻 p₂ Φ phι 𔗬 wi φ ψ Ψ  
-𜐣 pi 𜐣 𜐤 𜐥 𜐦 𜐧 𜐨 pi 𒉿 P WE 𒑱 W •piek  
-𜐧 p. person ligature in Indus  
+𜐻 p₂ Φ phι 𔗬 wi φ ψ Ψ 𐘚   𜑁 phe ᵠe ᵛe
+A-	𐘇	A			E			I		𐘵	O	𐘉	U		𐙆	
+𜐻 #p 𜎮 𒉽 pap 𛹦 𛹧 𜒢 𜐼 𜐻 ≈ 𜎆≈ 𒉺 PA 𐦔 SA₂  <> 𓋴 𓃀 𓇼 𜎩𛷇 separate
+𜐣 pi 𜐣 𜐤 𜐥 𜐦 𜐧 𜐨 pi feather 𒁁𒋻 πτερ  𒉿 P WE 𒑱 W 𜓒 •piek 𓆃 wing 𜐧 #w 
+𜐧 p. 𜕝 person ligature in Indus  
 𜎯 pi pithos 𜎰 po 𔕷 pa pot 𓃀 𓇋 𓏏 pug 𜎰 po 𔕷 pa 𔕹 pa 𔕯 pu  
 𜎯 𒉺𒉡	 pa-nu 𒉺𒉡  a basket, a measure of capacity, earlier, first  
 𜎯 𜎰 𜎱 𜓻 𜑣 identified! vs  𜑣 ⇔ 𜓕 𜎱 pelt? 𜏩 𜑣 ≠ 𜑠	 P ≠ H 𜎴 𜎳 𜎲 𜎯 P  
 𜑾 P 𜑽 𐤐 ף פ pa ba 𜑹 𜑺 𜑻 𜑼 ? 𜑽 𜑾 𜑿 𓊪𐤐𓊪 𔗬 wa 𓍢 𓊪𓏲  
-𜑽 P. [[half]]-perimeter 𜑽 3 => 𜑿 3⅛ => [[π]] ? ⇔ r  
+𜑽 P. [[half]]-perimeter 𜑽 3 => 𜑿 3⅛ => [[π]] ⇔ r  𐩧 𓎫
 𜑹 𜑺 𜑻 pu ⇔ 𜑼 bow 
 𜑹 part 𔗬 wa 𜑹 ⇔ B bump button  vs 𔓷 heil  
 𜐻 part ⇔  
-𜒔 𓉺 𜑙 𜑜 𜑚 𜓒 pu₂ po py pillar pipe [[𓉥]] 𓊁 palace <> 𛻋𛺴𛺵𛺶 king(dom) 𔔂 𔔆 𔔉 𔔈 𓊕 
+𜒔 𓉺 𜑙 𜑜 𜑚 𜓒 pu₂ po py pillar pipe [[𓉥]] 𓊁 palace portion <> 𛻋𛺴𛺵𛺶 king(dom) 𔔂 𔔆 𔔉 𔔈 𓊕 
 𜒔 𜒕 𜒖 𜒗 𜐸 𜐹 [[peculiar]] : 𜐳 𜐴 𜒕 𜒖 𜒗 𜐸 𜐹 𐊽 K₂ 𜏌 continuum !  
 𜑜 ≈ 𔑈 pi in Luwian cursive  
 𜎮 pap [[𒉽]]  
@@ -532,15 +540,17 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 𜑰 çi 𜑷 çe 𜑶 •ça < casa  
 𜑱 𜑳 ku court kou 口 𒂷 𒃣 گھر горт 𐌲𐌰𐍂𐌳 gort घर गृह gare chamber casa > 𓉔 house home yard  
 𜑱 𜑳 ku ≈ 𓉔 𒋛 < 𒆪𒊭𒊒 	ku-ša-ru shelter [[𒂡]] < casa 𒋛 < [[𒆟]] KEŠDA [[𓊨]]  
-𜑊 𜑋 𜑌 𜑍 𜑎 𜑏 naós ναός monumen nit (stones)  ≈ 𒃲 in some Proto-Elamite forms  
+𒯆 𜑊 𜑋 𜑌 𜑍 𜑎 𜑏 naós ναός 𓏠𓈖 monumen nit (stones)  ≈ 𒃲 in some Proto-Elamite forms  
+𒮿𛿧𛿨𛿩𛿪𛿫𛿬𛿭𛿮𛿯𛿰𛿱𛿲𛿳𛿴𛿵𛿶𛿷𛿸𛿹 𜑐 ?
+
 
 # M 	𜓚	𜏠	𜎎	𜎷	𜎥	𜏔
 𜓚 MI •might 𒈮 MUG MUQ  
 𜓚 MIⁿ MU₂ 𜒷 𒊩 MUN 𓈟 𓈞 inn 𜑌 (feminine)  
 𜓚 with stroke ≈ 𜐛𜒷 variant missing in font  
 𜎷 ≈ 𜓚 ≈ 𜐛 ≈ 𜓻 MU₂ mask masken skin (missing precise glyph!)  
-𜎤 me @west mesh 𜎤 𜎦 = 𜎥 𜎨 me ≈ 𜎧 ?  (համաստեղություն hamastełutyun komstêr constellation ομάδα omáda "group")  
-𜎦 me ≈ 𓆎 km in 𜎦𜑊𜐶 ᵏMenik [[malik]] König “king”  ( 𜎦 ≈ 𓋊 Menes 𓋉 Khmin 𓃝 Khmun χίμαιρα )  
+𜎤 me @west mesh 𜎤 𜎦 = 𜎥 𜎨 me ≈ 𜎧 ?  
+𜎦 me ≈ 𓆎 km in 𜎦𜑊𜐶 ᵏMenik [[malik]] König “king”  ( 𜎦 ≈ 𓋊 Menes 𓋉 Khmin 𓃝 Khmun χίμαιρα ) 
 𜎦 ᵏMenik 𜎦𜑊𜐶 •manlik  𒈬𒊌𒋾 mu-uk-ti "Master, king" man[[lugal]]
 𜎥 me @east 𒈦 MAS 𓏶 𜎥 me 𒀯 MUL [[menge]]  
 𜏠 ma ≈ 𒈾 na Napf in 𓏠 𓈖 𓏴 𓏌 𓏋 ≈ 𜏠 𜑊 𜎮 ma-ni-p 𒈠𒉌𒄿𒉿 ma-ni-i “manis” a cultic object of bronze  
@@ -591,14 +601,14 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 𜒋 ri 𜒌 𜒍 𜒎 𜒐  ⇔ 𜔃 𐠤 re  
 𜒋 ri 𒊒 RU 𔗅 round ⇔ 𓂋 𓂝 𓇳  
 𜒋 ≈ 𜏞 ⇔ 𜎢  
+𜏞 ru 𓇶 𒄯 
 𜏞 𓄟 Ramses  𓄟 𓋴 𓇳  
-𜏊 𓇳 vs 𜏃 sarah  
-𜏊 𓊖 URU 𒌷  
 𜎢 𜎣 ru 𜎣@west  
 𜎢 𜎣 ρρρ pϱσ pros ⋍ plus + [[ρ]] 𐘁 𐝁 RO 𐘁 ur 𐀫 ᵖro pro  
 𜎢 𜎣 ⇔ 𜎆 𒌋 𓇋 𓆑 f ver  
 𜎢 𜎣 𐀳 te® ⇔ [[ter]]… three [[3]]  
-
+𜏊 ra 𓊖 URᵃ 𜏋 𜓠 𜓠 𜒊 𒌷 𒌨 URU 𒌷   urban vs nagar
+𜏊 ra 𓇳 vs 𜏃 sarah  
 
 # S	𜐰	𜒚	𜎒	𜏼	  𜑭
 𜑶 ša 𐨭	SHA @ Kharoshthi  
@@ -616,16 +626,16 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 
 
 # Š Ç C ST TH
-𜎗 ša strahl  
-𜎗 ša® star 𜎗 𜎘 ⇔ 𜎙 𜎚 star stern 𒀭 𓇼 𓇽  
+𜎗 ša® [[3]] strahl austral 𜎗 •ċa ≈ 𐘥 ke 
+𜎗 šaᵇ šab 𓋴 𓃀 𓇼 star 𜎗 𜎘 ⇔ 𜎙 𜎚 star stern 𒀭 𓇼 𓇽 
 𜓘 šo 𜓗 šu šar شهر šahr < sahar 𓊖 e.g. shahr-e sukhteh  
 𜓘 šo 𜓗 šu [[𒊮]] ŠÀ ⋍ [[𒁲]] SA2 šar SAR [[𒊬]] < car < [[Kar]] [[KUR]] 𓊖 𐊨 𐘾 𐀏 𔕆 𔕇 𔕈 𐙝 𐙟 𒆠 KI®  
 𜓘 šo 𜓗 šu šar vs •thur 𜏧 𜏂 𜏏 𜏝 𜏨 𓈇 town [[𒁲]] DI!  
 𜓘 šo 𜓗 šu ša vs  •stadt  
 𜎒 sea seat 𔕐 sit ≈ 𔓳 𔓴 𔓵 :  
 𜎒 sea 𜎏 SS ⇔ 𜎎 mar 𜎐 𓈗  
-𜎊 ša ⇔ sea 𜎒  
-𜎊 ša Saale (river)  
+𜎊 šaˡ 𓈗 sea θάλασσα thálassa 𜎇 la [[3]]
+𜎊 šaˡ Saale (river)  
 𜎊 ša ≈ SA 𒊓  
 
 SA11	 𒋜  
@@ -959,7 +969,7 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 
 𒅀 𒄿 𒐊 𒍝 𜐍 𜒨 𜐃 𜐅 𜐎 𜐇 𜒣 I:Z  
 
-𒂊 e ? 𜑁 𜑂 𜎆 ? special orthography  
+𒂊 e ? 𜑁 𜑂 𜎆 ? 𐘡 e special orthography  
 
 𜓧𜓧  
 # P B W
@@ -1232,7 +1242,7 @@ z 	| 𜒣	 | 𜏥	za | 𜐇	ze | 𜐎	ci | 𜎄 	zo | 𜑇	zu |
 
 # Linear-Elamite Syllabary
 x	 | I	 | A	 | Oů	 | U	 | EЯ  | 𜎇 ø ʿ  
----- | --- | --- | --- | --- | --- | -----  
+------- | ---- | ---- | ---- | ---- | ---- | -----  
 Vʷ 	 | 𜐅	 | 𜎼	 | 𜎌	 | 𜎆	 | 𜑁	 | 𜎆  
 S	 | 𜐰	 | 𜒚	 | 𜎏	 | 𜏼	 | 𜐐	 | 𜑭  
 T 	 | 𜏧𜏨	 | 𜏂	 | 𜏏	 | 𜏝	 | 𜑠	 | 𜎅  tetra!  
@@ -1511,7 +1521,7 @@ cuneiform series 𒄰 ⇔ ?
 
 𜐙𜑾𜏳 𜎂𜎯𜒋𜎊𜏌 Lipar Napi-riša.ki  
 𜎫𜐩𜏡 𜒋𜎗𜎊𜏵 likawe rišshaki "great Likawe" ⇔ Lugal  
-𜎫𜐩𜏡 𜒋𜎊𜏵 likawe rishari   "great Likawe"  
+𜎫𜐩𜏡 𜒋𜎊𜏵 likawe ᵍrishari   "great Likawe"  
 
 
 𜑇𜏌𜐲 zukik king  
@@ -1579,7 +1589,7 @@ cuneiform series 𒄰 ⇔ ?
 𜑹𜎄𜏳 𜎏𜑰𜎂𜐳 Puzur Sušinak, famous first identified king in 9 inscriptions, as 𜎏𜎗𜎂𜐳 in 4  
 𜑰𜒇𜐣𜑯𜎗𜎼𜐳 Shi-in-pi–hi–ish-hu-k Shinpihišhuk Father of Puzur-I.  
 𜎂𜎯𜏳𜒋𜎊 Napirriša "Great God" 𒈾𒀊𒅕 napir (god)  
-𜎂𜎯𜒋𜎊  Napiriša "Great God"  𒀭𒀝 Nabu.Riese (god)  
+𜎂𜎯𜒋𜎊  Napiriša "Great God"  𒀭𒀝 Nabu.Riese (god) <> Groß 
 
 𜑰𜓟𜎽𜎽 Šilhaha  
 
@@ -1972,7 +1982,7 @@ Arabic sources as late as the 10th century AD reference an
 0x1c4ce 𜓎   LE335  
 0x1c4cf 𜓏   LE336  
 0x1c4d0 𜓐   LE337  
-0x1c4d1 𜓑   LE338  
+0x1c4d1 𜓑   LE338   𒜝 𒜛 𒜜  𜒋 𜒌 𜒍 𜒎 ?
 0x1c4d2 𜓒   LE339  
 0x1c4d3 𜓓   LE340  
 0x1c4d4 𜓔   LE341  
@@ -1997,3 +2007,7 @@ Arabic sources as late as the 10th century AD reference an
 𒌓 ᴴUD 𒈾𒄷𒋼 na-hu-te nahute 	𒀭𒌓  𒉆𒌓  𒉈𒌓  𓇑𒌓  𓇑☼  "Sun" @ [[Elamite]] 𒀭 => 𒈾 Nahunte
 
 𒇻 ≈ 𜎫  <> 𜓟 𜏔 𐤩 𒾚 lama 𑂩 rama ≈ Ⲅ gamma 𜏔 мӏара "hook" 𜓣
+
+𜓐 𓈉 ≈ 𜤛 𜤜 𜤝 𜤞 𜤟 𜤠 𜤡 𜤢 𜤣 𜤤 𜤥 𜤦 𜤧 |  #ḫst 𔔉 #castrum  
+𜓡 ≈ 𜦑 𜦒 𜦓 𜦔 𜦕 𜦖 𜦗 𜦘 𜦙 𜦚 𜦛 𜦜 𜦝 𜦞 𜦟 𜦠 𜦡 𜦢 𜦣 𜦤 𜦥 𜦦 𜦧 𜦨 𜦩 𜦪 |   𐘫 PU 𐀢 pu  
+𜎎 ≈ 𜦑 𜦒 𜦓 𜦔 𜦕 𜦖 moᵛ move vs 𓈗 mare

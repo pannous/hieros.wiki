@@ -339,3 +339,5 @@ enna  𒎎𒂗  NA.EN   𒉌𒌓𒂗  ennakku
 𒇻 LUck in 𒠽 𒠾 𒠿 𒡀  🐑  𒄾 GUKKAL ≈ Glück(lich)  卐 卍 ࿕ ࿖ ࿗ ࿘  
 
 𒤹 NAM₂ 𒉇  ≈ 𓏠 𓋳
+
+𓈙 𓈖 𓆑 𓏏 𓆛 𓏥 | scales (of fish) | тәңкә reverse

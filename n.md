@@ -1,6 +1,6 @@
 𓈖 [[𓈖]] ŋ ƞ ɲ ɳ n̥ ñ n̩ ⁿ 𐦊  
 
-𓈖 N 𜎂 na 𐦋	NA₂ nile 𐦊 NAU
+𓈖 N 𜎂 na 𐦋	NA₂ nile 𐦊 NAU 𜎃 𜎌 𒀀
 𐦊𓏤 ≈ 𒿡 ≈ 𐠙 na ≈ 𐦊𓏤𓏤 ni 𐦊𓏤𓏤𓏤𓏤 ne 𒾑 ≈ 𒾫 ≈ 𐠚 ne ⵏ n 𜎂 na  
 𐦊 ≈ 𓋞 ♒︎ [[Nabu]] 𒀭𒀝  
 𐦊 nauti 𐊾 ND carian letter  

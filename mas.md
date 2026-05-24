@@ -1,4 +1,4 @@
 [𓏶](𓏶)  
 [[𒈦]] [[𒇻]] lammas@Karelian  
-[[𒈧]] maš₂ 
+[[𒈧]] maš₂  𒤅 𒤆 𒤇
 [Numbers](Numbers)  
