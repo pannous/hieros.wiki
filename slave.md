@@ -194,3 +194,13 @@ Greek coine:
 
 # Arbeiter
 𓅷 𓄿 𓂋 𓂘 | ṯꜣr | make fast | رَبَطَ rabaṭa "to tie" 
+
+# 𒀭!
+𒀭 Diñir Diener, low-status human in early Susa! 
+𒀭 ≈ 𓇽 δούλος doúlos
+𒀭≈ 𓋴 𓃀 𓇼 𓏤  Σκλάβος slave שִׁפְחָה 
+𒀭≈ 𓊹  বান্দা banda [[bound]] 𐎓𐎁𐎄 ʿbd
+𒀭≈ anus  奴隶 ᵃnúlì
+𒀭≈𒀯 мухла
+𒀭 Ašur اسیر esir <> Esel 
+𒀭 ≠ 𓇳𓇶 𒀴 ARAD 𒀵 ÁRAD

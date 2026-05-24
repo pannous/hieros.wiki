@@ -26,22 +26,19 @@ Before Elamite and Cuneiform diverged they had very close semantic and pictograp
 Both used Sexagesimal counting except for Animals and Slaves which were counted Decimal in Susa!  
 
 
-𒆳 𒊩 ≈ 𒢯𛸧 чура čura were near identical signs for workeslaves (𒊩 missed the 𒁹 in Susa)  
+𒆳𒊩 ≈ 𒢯𛸧 чура čura were near identical signs for workeslaves (𒊩 missed the 𒁹 in Susa)  
 𒋡 KA 𓂓  was combined with 𒊩 and 𒆳 in Susa and had a similar form (and meaning) in Uruk  
 𒇻 𒈧 𒈦 had a similar 𒈦 sign for shee goats, 𒇻 with horns appears in both (Susa round without 𒈦)  𜊄 ≈ 𒪠
 Vessels looked similar and were both combined with 𒆳 and 𒆜 KASKAL 𜎲 𜎳 𜎴 cheese/fruits?  
 𓌸 ploughs [[𒀳]] looked slightly similar to 𓍁, as did arrows 𒋾 (naturally)  
 𒀭 signified a low-status human in early Susa! Maybe as (¬high)servant, or as ethnic contrast to Uruk? (vs 𒈾!)  
-𒀭 Diñir Diener! dünger dankert
-𒀭≈ 𓋴 𓃀 𓇼 𓏤  Σκλάβος slave  / раб rab
-𒀭≈ 𓊹  বান্দা banda [[bound]]
-𒀭≈ anus  奴隶 ᵃnúlì
+𒀭 Diñir Diener, low-status human in early Susa! 
 
 High status humans in Susa are tentative, abstract and have no equivalent in Uruk, one is combined with an animal, one looks a bit like 𔒴 another like 𐘃𓈙 in a box  
 
 Bisexagesimal numbering of grain products was similar  
 
-Unfortunately these common number tablets are absent from egypt, so that details of the common anchestries divergence are lost.  
+Unfortunately these common number tablets are almost absent from egypt, so that details of the common anchestries divergence are lost. Egypt adopts token tags  
 
 # Linear-Elamite Unicode range 0x1C380 …
 (vs private range 0XE000 for research conflicting with Indus ) (preliminary, use representatives!)  
@@ -167,8 +164,7 @@ z 	𜒣	 | 𜏥	za | 𜐇	ze | 𜐎𜐌	ci | 𜎄 	zo | 𜑇	zu |
 𜓚 with stroke ≈ 𜐛𜒷 variant missing in font 𒈮  
 𜓟 ≈ 𜏪 ≈ __ Lamda 𜏔 la'medina  
 𜎑 ≈ 𜎎 missig / unprecise?  
-🝱̂ ≈ 𜒳 ≈ 𜒦 𜒑 𜒒 𜒌 𜒐 𜒍 𜒎   continuum  
-
+🝱̂ ≈ 𜒳 ≈ 𜌿 ≈ 𜒦 𜒑 𜒒 𜒌 𜒐 𜒍 𜒎   continuum  
 
 # Added
 (not part of unicode, only private in [[font]])  
@@ -492,11 +488,10 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 𜑱 𜑳 ku court 𒂷 𒃣 گھر горт 𐌲𐌰𐍂𐌳 gort घर गृह gare chamber casa > 𓉔 house home yard  
 𜑱 𜑳 ku ≈ 𓉔 𒋛 < 𒆪𒊭𒊒 	ku-ša-ru shelter [[𒂡]] < casa 𒋛 < [[𒆟]] KEŠDA [[𓊨]]  
 𜐺 口 kou [[KUR]] karo court square ⇔ Korb  
+𜑤𜉍 capre sheep 𜉚 𜑨 𜑦 𜑥 𜑤𜉍 keя <> 𒇻𜈽 𜓘𜀓 / 𜏏𜀞  see [[gender]]
 𜑤 𓐍 kreis gray circle 𓊖 [kur](kur) 𜑤 𜑦 @west 𜑥 𜑨 @east 𜑧?  
 𜐳 𜐼 क c q k  
 𜐳 𜐴 𜒕 𜒖 𜒗 𜐸 𜐹 𐊽 K₂ 𜏌 continuum vs 𜒔 𜒕 𜒖 𜒗 𜐸 𜐹 P peculiar  
-
-
 
 # W V ⇔ B P
 𜎆 𒌋 𓇋 f 𓆑 vij vipe ver 𜎆 ⇔ R 𜎢 𜎣  
@@ -2011,3 +2006,42 @@ Arabic sources as late as the 10th century AD reference an
 𜓐 𓈉 ≈ 𜤛 𜤜 𜤝 𜤞 𜤟 𜤠 𜤡 𜤢 𜤣 𜤤 𜤥 𜤦 𜤧 |  #ḫst 𔔉 #castrum  
 𜓡 ≈ 𜦑 𜦒 𜦓 𜦔 𜦕 𜦖 𜦗 𜦘 𜦙 𜦚 𜦛 𜦜 𜦝 𜦞 𜦟 𜦠 𜦡 𜦢 𜦣 𜦤 𜦥 𜦦 𜦧 𜦨 𜦩 𜦪 |   𐘫 PU 𐀢 pu  
 𜎎 ≈ 𜦑 𜦒 𜦓 𜦔 𜦕 𜦖 moᵛ move vs 𓈗 mare
+
+[[proto-elamite]] origins already abstract so they don't explain much
+---- | --- | --- | --- | --- | --- | -----  
+5·12  | 𝑰 	   | A 	  | ʷO	 | U	 | EЯ   | 𜎇 øˡ ʿ  
+------- | ------- | -------- | ------- | -------- | ------- | -----  
+Vʷ 	 | 𜐂𛺊 	 | 𜎼𛿺	 | 𜎌𛷺	 | 𜎆𜊩	 	 | 𜑁𛹜	 | 𜎁𛴺  𜎈𛴽
+Wᵠ 	 | 𜐧𛷰	 | 𜐟𛷎	 | 𜒓𛽤	 | 𜒙𛽤	 | 𜏡𜁳	 | 𜎆𜊩𜋾 
+Tᴰ 	 | 𜏧𜀑	 | 𜏂𜀌	 | 𜏏𜀞	 | 𜏝𜀎	 | 𜑠𛷂	 | 𜎅𛵀  
+Sᵟ 	 | 𜐰𛽹	 | 𜒚𛽆	 | 𜎏𛸃	 | 𜏼𜀌	 | 𜐐𜀎	 | 𜑭𜑩𜑪𜉌
+Šʰ 	 | 𜑰𛶅	 | 𜎊𛸄	 | 𜓗𜀞	 | 𜓘𜀓	 | 𜑷𜑶𛶃  	 | 𜎗𛷉  𜑐𛿹?  
+Ḫˢ 	 | 𜑯𜉌	 | 𜎽𜀴	 | 𜏇𜀖	 | 𜎼𛿺	 | 𜎺𜋒	 | 𜑐𛿹?   𜐾𛹧𜄭 𜎾𛹾𜇯𜇬𛹑ƒ
+Kᵍ 	 | 𜏌𜁑	 | 𜐩𜍏	 | 𜑳𛵷	 | 𜐺𛽑	 | 𜑤𜉍	 | 𜐳𜐲𜐵  𛹨𜄮 𒋡 𒧫 𒧊 𛸔𛸕 Kappa:  
+Pᴮ 	 | 𜎯𜄍	 |𜑾𜑿𛸐𜌺 	 | 𜑹𜉈	 | 𜒔𜄱	 | 𜎩𛷇	 | 𜐻𛹧𜄭  𜐣𛷯 𜎮𛵄 
+M 	 | 𜓚𛻭	 | 𜏠𜁲	 | 𜎎𛸇	 | 𜎷𛻧	 | 𜎥𛵏𛵋 	 | 𜏐𜁆 𜏔𜁎  𜏚𜏩  
+N	 | 𜑊𜑎𛿩𛶺	| 𜎂𛴾	 	 | 𜎝𜈒	 | 𜎜𜈓	 | 𜐪𛸩	 | 𜒉 𜒇   𜑽   𜀻𜀮ƒ
+L	 | 𜐙𜌽	 | 𜎇𛵅 	 | 𜏻𜆛	 | 𜏿𜆇	 | 𜎫𜇵	 | 𜓟𜁚 𜁙
+R	 | 𜒋𜂉	 | 𜏊𜀗	 | 𜎢𜊯	 | 𜏞𜁵	 | 𜏵𜅸	 | 𜏳𜆓  
+Zᶜ 	 | 𜑅𛽑  	 | 𜏥𜁺	 | 𜎄𛵓	 | 𜑇𛽒	 | 𜐇𜐎𛻛𛸛 | 𜒣𛺄  
+
+Pᴮ 	 | 𜎯𜄍	 |𜑾𜑿𛸐𜌺 	 | 𜑹𜉈	 | 𜒔𜄱	 | 𜎩𛷇	 | 𜐻𛹧𜄭  𜐣𛷯 𜎮𛵄 
+
+Linear-B aligned (vowels changed!)
+P 	𜐻 PA 	𛸐•PE 	𜒕	PI 	𜑾	PO	𛷇	PU
+P-	𐘂 PA 	𐙠 •PE	𐘢	PI 	𐘊	PO	𐘫	PU
+N-	 𜎂  NA 	𜑎 NE  	𜎜 NI 	𜐪•NY 	𜈓 NU  𜎜 •NÆ
+N-	 𐘅 NA 	𐘗 NE 	𐘝 NI 	𐘩•NY 	𐘯 NU  𐀚 𐙊•NÆ  
+k- 	𜑤 ka 	𜐩 ke 	𜏇 ki 		𜌓 ko 	𒧫 ku  
+k- 	𐀏 ka 	𐀐 ke 	𐀑 ki 		𐀒 ko! 	𐀓 ku  
+q- 	𜏌 qa 	𜑤 qe 	ƒ qi 		𜋘 qo  
+q- 	𐀣 qa 	𐀤 qe 	𐀥 qi 		𐀦  qo  
+t- 	𛶃 tha 	𜎊 the 	𜀓 ti 		𜎅 to 	𜏂 tu  
+t- 	𐀲 ta 	 	𐀳 te 		 𐀴 ti 	 	𐀵 to 	𐀶 tu  
+z- 	𜏥 za 	𜑇 ze 	𜏥 zo  
+z- 	𐀼 za 		𐀽 ze 	𐀿 zo  
+s- 	𜐰 sa  ƒƒƒ  		 so 𜑵 su  
+s- 	𐀭 sa 𐀮 se 𐀯 si 𐀰 so 𐀱 su  
+a- 	𜎋 ʰa 		𛺊 ʰe 	𜑁 ʰi 	𜎼 ʰo 	𜎈 ʰu  
+a- 	𐀀 ʰa 		𐀁 ʰe 		𐀂 ʰi 	𐀃 ʰo		𐀄 ʰu  
+other series useless

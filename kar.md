@@ -1,4 +1,4 @@
-𒆸 KAR [[KUR]]  
+𒆳 𒆸 KAR [[KUR]]  
 
 𓂓 ≠ 𓊖 “Kar” is likely the most recognisable international sign cluster in the age of urbanization and syllabic writing from the 4th millennium BC. It combines a wonderword with a kind of wondersign, akin to the spread of alphabets throughout many cultures:  
 

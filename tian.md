@@ -1,8 +1,12 @@
 [𓌙](𓌙) 丁	ding/dīng/ting/sting 叮	 ⇔ thorn [𓇮](𓇮) [D](D)[orn](𓏌)  
 
-田	tián 田儿	tiár ⇔ 𜏏 𜏧	 𜏂 tar [[kar]] 𒀀𒊮 šàʳ #eqlu acre, field  
+田	tián 𜏏 toⁿ <> 𜏧 𓊕
 
-田	tián Tenne [[𒇻]] "sheepfold" 10 十
+田	tián 田儿	tiár ⇔ 𜏂 tar [[kar]] 𒀀𒊮 šàʳ #eqlu acre, field  
+
+田	tián Tenne [[𒇻]] "sheepfold" 10 十  
+
+𛿓𛿔𛿕𛿖𛿗𛿘𛿙𛿚𛿛𛿜𛿝𛿞𛿟𜌯𛿠𛿡𛿢𛿣𛿤
 
 天	 tiān 𐀪 don 大 󵇑󵇒󵇔天 󵔲 黑󵕒󵏇󵔹󵔺󵔻󵕐󽺔󽺖
 
