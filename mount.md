@@ -1,5 +1,7 @@
 ⛰️ ⇔ 𓈙  
 
+𒆳
+
 𒀀𒆳 a-mat mãt mind "will" @ [[mount]] 𒆳  
 
 𒄠 mount ⋍ maintenant!  

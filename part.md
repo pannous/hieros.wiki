@@ -1,21 +1,22 @@
 IE *part-* 'to divide' > separate ⇔ [[break]]  
 
-𜑹𛴞𜉇 𜊊 𓃜 𓃝 𓃵 𓃶 𓃒 [[bull]] [[bock]]
+𜑹𛴞𜉇 𜊊 𓄋 𓃜 𓃝 𓃵 𓃶 𓃒 [[bull]] [[bock]]
+𜐻 p. 𜑺 𜑼 𜑻 𜑾 𜑿 pa 𜑹 pu 𜑿 π perimeter
 [[𒁁]] bař / BÀD ⋍ [[𓄋]] part 𓄋𓊪𓏲𓏏𓏴𓀁 open  
 [[𒄬]] bur₈ buru₈ buruˢ pars buru™ part  
 [[𒉺]] pir  𒉺 半  pàn / ban  八  *par* [[part]] 畔 banks
 [[𒁖]] PAR 𒌓 𒆪 par-ku [[part]]ed 𒎕𒆪 ≈ 𒑊𒁹𒆪  
 [[𒁓]] bur part #pašāru #šuparruru separate "spread"  
 [[𒌍]] ba3 part  "half; thirty" šalāšā  
-[[𒑏]] BAR "part, devide" 𒁇𒈦𓏴 [[pro]] [[part]] pure border [bro](twin)' plus +  
-[[𒈦]] ba7 ≈ 𒁁 part  "half; thirty" Akk. bāmtu; mišlu;  
+[[𒑏]] BAR 𜎮 "part, devide" 𒁇𒈦𓏴 [[pro]] [[part]] pure border [bro](twin)' plus +  
+[[𒈦]] ba7 𜎮 ≈ 𒁁 part  "half; thirty" Akk. bāmtu; mišlu;  
 [[𒁇]] bar ≈ 𒁁 𓃀 𓂾  
 [[𒉻]] PAD paṭ [[part]] break, pierce into bits [[𓄋]]  
 [[𒉻]] PAD paṭ "portion"  
 [[𒁍]] púʳ in  
 [[𒉽]] pa₄ 𒉽𒂊 pa5 𒉽𒅖	pa6	par	parit @Malay "(small) canal, irrigation ditch" ⇔ Bach փոս pʿos  
 
-𜒔 𜄲 𜄱 pu 𓊪 𒆸 𒇥 ≈ 𒅤 𒉻 portion
+𜒔 𜄲 𜄱 pu 𓊪 𒆸 𒇥 ≈ 𒅤 𒉻 portion 𓊪 parcel 
 
 𒈦 MAŠ ≈ 𒈦 mišlu "half" 𒌍 ba3 𒈦 ba7 𒁇 bar part  
 
@@ -43,8 +44,7 @@ IE *part-* 'to divide' > separate ⇔ [[break]]
 # Tor ≈ Teil <> port ≈ part
 𓇋 𓃀 𓃙 𓉐 | refuge, shelter | υπόθαλψη ypóthalpsi Abteil 
 
-𜐻 p₂ Φ phι 𔗬 wi 𓊪|𓊪 φ ψ 𜑹	𜑾 𜑿 𜎮 𜒔  
-
+𜐻 p₂ Φ phι 𔗬 wi 𓊪|𓊪 φ ψ 𜑹	𜑾 𜑿 𜎮 𜒔  𛹦 𛹧 ≈ 𜒢 𜐼 𜐻  vs [[cut]] 𜐲 𜐵 𜐶 𛹢 ≈ 𒄞 GUD 
 𓅬 הpūr hipūr 𒄭𒁍𒌨 𒅁𒁍𒌨	 hi-pu-ur; ip-pu-ur	"goose"  
 𓅭  •puer parrulo papero Erpel drake  
 𓅭𓏏 part duck!  

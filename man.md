@@ -17,6 +17,8 @@ man / mun = vir / wir ( 1PL plural form of "I") in Chadic German etc
 𒌋𒌋 MAN 𓀀 & women 𓁐 = 𒌍 𒌋𒌋 sin-niš gynes female  
 [[𒌋𒌋]] [[king]] & 𒌍 𒌋𒌋 queen ≈ [[gyne]]  
 
+𒆳 mãt < mont < mount 𜌓 ≈ 𓂸  in 𜊣 vs 𜊢𒊩  𜊡𒀭  "der Berg"
+
 𒈫 𒐖 𒌋𒌋 "man" companion companion, partner  man 2ⁿᵈ 𒌋𒌋 #tappû 𒋰  
 
 𒌉 DUMUⁿ doman @ Zazaki @Turkey@IE !
@@ -46,7 +48,6 @@ muArivadi “ArvadiAN Arvadite”
 𒍝 ṣa [[sir]] "man" #amēlu  
 
 𓀀 he'er < [[GER]] [[ego]]® •Igor Kerl [Karl](man) 𓇋𓀀 I iḫe 𐦂 Letter HI  
-
 
 Herr Ries "er" 𐀪 ri 󲀀 𒊒𒄴 ruh 𒊒𒌑 ruú 人 rén Runa / Nuna @ [[Quechua]] ⇔ LU 𒇽  
 

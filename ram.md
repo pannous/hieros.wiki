@@ -62,3 +62,9 @@ Form VI: تَرَامَحَ tarāmaḥa, “to vie with each other in piercing w
 رِمَاحَة rimāḥa, “art of spear-making”  
 رِمَاح rimāḥ, “the habit of kicking”  
 رَمُوح ramūḥ, “a horse that has the habit of kicking”  
+
+𒊐𒁺 ráp.du •ravdu rùda  ăreati "ram"
+𒊐𒁺 ráp.du ≈ خروف xarūfᵠ "ram"
+𒊐𒁺 ráp.du كَبْش ʳkabšᵘ  "ram"
+𒊐𒌓 ráp™ ʳhijip ʳhojip "ram"
+𒊐𒌓 ráp-tam raᵠam "ram" <> бара́н barán

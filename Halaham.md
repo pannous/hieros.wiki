@@ -487,4 +487,6 @@ Ancient North  Ge'ez   Phoenician  Aramaic   Arabic  Hebrew
 
 𒇶 ʰaratta "glory" harat @ Kurd
 
-𒄾 ḪUL₂  <> [[Haraham]] خروف  ḫarūf 🐑
+𒄾 ḪUL₂  <> [[Haraham]] خروف  ḫarūf 🐑 vs [[alpha]] / futhark
+
+IAOUEH ≈ YHWH Jacob יַעֲקֹב yaʿăqōḇ "he'll heel" see [[elamite]]

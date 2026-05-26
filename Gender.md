@@ -4,6 +4,7 @@ See [[Pronouns]] [[genitive]] [[articles]] and [[kin]]ship
 ### Gender in Proto-Cuneiform
 𜑹𛴞𜉇 𜊊 𓃜 𓃝 𓃵 𓃶 𓃒 [[bull]] [[bock]] vs 𜉮
 
+𛿢 羊 󵐯 🐐
 See [[Elamite]] 𛿓𛿔𛿕𛿖𛿗𛿘𛿙𛿚𛿛𛿜𛿝𛿞𛿟𛿠𛿡  𛿢𛿣𛿤
 𜉨𜉾 goats 𜉮female + 𜊊 male combined
 𜉗 sheep 𜈽 female + 𛵉 male 𜈽
@@ -18,10 +19,10 @@ See [[Elamite]] 𛿓𛿔𛿕𛿖𛿗𛿘𛿙𛿚𛿛𛿜𛿝𛿞𛿟𛿠𛿡  �
 𜉪𜉫𜉬𜉭 pen?
 𜉐 horn ...𜉑𜉒𜉔𜉖𜉗𜉘𜉙𜉚𜉛𜉜𜉝𜉟𜉠𜉡𜉢𜉣 𜊅𜊆𜊇𜊈𜊉
 
+𓄜 ≈ 𒋾𒆷	tila; ti-la теля́ teljá теле teľa teļš vitulus, vitula, vitellus, vitella "calf" < taur
 
 𜊠𜊡𜊢𜊣  𒀫/𒉒 vulgar hips 𒀭 anus 𒊩 vagina vs 𜌓 ≈ 𓂸 ?
 𜊠𜊡𜊢𜊣 𒉒  𒥒𒥓𒥥𒥦𒥚𒥡𒥔𒥕𒥘𒥙𒥛𒥝𒥞𒥟𒥠𒥢𒥣𒥤𒥧𒥨
-
 
 𒄭 he 𒡒 𒡓 "male" ≈  𒋓 𒉢 𒥮 	pil₆  <> 𒕐 𒠠 𓈙 𒄑 giš  𒤈
 𒄭 hi < 𜎼 Vieh 𛿺 in  𜎼𜎅𜏧 ᵛAtta 𜎼𜏂𜎼 father (𜎼 VA < PA 𓊪 )  

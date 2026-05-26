@@ -12,6 +12,8 @@
 
 𐎶𐎠𐎫𐎠 (m-a-t-a /mātā/)  
 
+𒈬𒄴𒋾𒅕𒊑;𒈬𒄴𒋾𒁁;𒈬𒌉	mu-h-ti-ir-ri; mu-h-ti-be; mu-tur muhtiri mutur "female"
+
 𒌝𒈠𒋾 um-ma-tiʳ mother  
 𒌝𒈠𒁴 um-ma-tim mothers ( semitic [[plural]] )  
 𒌝𒈪𒅎 um-mi-im a mum  

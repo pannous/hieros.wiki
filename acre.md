@@ -51,3 +51,6 @@ agar  [MEADOW]  𒀀𒃼;𒅊;𒇋;𒆻;𒀀𒁕𒅈  a-gar3 ;  agar4 ;  agar2 ;
 
 𒅅𒇻 	eq-lu •ek-ru acre Hagen
 𒅅𒇻 	field
+
+𒀀𒄴𒅖 A-Ḫ-IS acres @ Elamite  𒆠𒁁 pasture 
+

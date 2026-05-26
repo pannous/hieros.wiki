@@ -1,15 +1,17 @@
-# pair  
+# pair
+
+𒉺 ≈ 𜐻 #p 𜒢 𜐼 𜐻 𛹦 𛹧  𜧤 𜧭 [[part]] [[pair]] 𜑹 𜑾𜑿	𜎮 𒉽 pap 
 
 𐎔 par pair paraitre = partner [[𒉺]] PA 𐠞 pa 𐘂 PA 𐀞 pa π 𐎲 𐎔 par פר "bull" in [[gender]] ligatures	⇔ 𒁍 púʳ  
 
-𐎔 Paarhufer :  
+𐎔 PaarHufer :  
 
 𓃀𓃀 𒁍𒊑𒁺 pu-ri-du | leg | पैर [[pair]]  
 
 1 pair 𓃀𓃀 = feet [[𓃀]] (perna پیر 발 पैर פָּרַס)  
 2 pair [[both]] binary : [[𓃀]] 𓈖 𓏏 𓏮 𓂒 𓂒 | pair of breasts, nipples | bin*2* tittis = 𓏏𓏏𓏮𓂒 ☑  
 
-# pair < [[part]]  
+# pair < [[part]]
 𓃀 ⲫⲁⲧ ⋍ ⲣⲁⲧ [p](ⲣ)rat  
 𓃀 پیر pair | Urdu  
 𓃀 पैर [[pair]] | Hindi  

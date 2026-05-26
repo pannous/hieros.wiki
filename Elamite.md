@@ -79,11 +79,11 @@ Tᴰ 	 | 𜏧𒌓   	 | 𜏂 𒋼	 | 𜏏𒎗	 | 𜏝 𒁲	 | 𜑠𒁕	 | 𜎅�
 Sᶜʰ 	 | 𜑰𒋛𒁺	 | 𜎊𒐈𒀾𒁹 	 | 𜓗𒊮 	 | 𜓘𒅆	 | 𜑷𒄑𒄷	 | 𜎗𜎘𜎙𜎚𐘥 𓇼 ˢKE PE  𜎊 𒌍 𒐑 𒊺 𒐋 𒐄 𒐁 𒀝 𒅖  𒍑  𒬍 𒬎 𒬏 𒬐
 Ḫˢ    	 | 𜑯𒀪𒄴	 | 𜎽𒄩!	 | 𜏇𒀪	 | 𜎼𒄭	 | 𜎺𒆳𒄯	 | 𜑐  𜎽 ha 𜎾 hal! 𒄯 𒃶 𒌔
 Kᵍ 	 | 𜏌𒋻𒆪 	 | 𜐩𒆳	 | 𜑳𒅗	 | 𜐺𒆍	 | 𜑤𒆠	 | 𜐳 𜐲 𜐵 𜐶 𒉌𒌓 𒄩 𒀝 𒆯 𒄀 𒂵 𒆭 𒅅 𒊌  Kappa :    
-Pᴮ    	 | 𜎯𒁉 	 |  𜑾𒁀𜑿	 | 𜑹𒁀 	 | 𜒔𒇥𒉺	 | 𜎩𒁍 	 | 𜎮𒉽  𜐻  𜐣𒉿 pi:=wi𜐧   𒄫 𒉿 𒌒 𜎯 𒅁 𒀊 𒁉 𒑗 𒅗
+Pᴮ    	 | 𜎯𒁉 	 |  𜑾𒁀𜑿	 | 𜑹𒁀 	 | 𜒔𒇥𓊪𒉺	 | 𜎩𒁍 	 | 𜎮𒉽  𜐻  𜐣𒉿 pi:=wi𜐧   𒄫 𒉿 𒌒 𜎯 𒅁 𒀊 𒁉 𒑗 𒅗
 M     	 | 𜓚𒈠 	 | 𜏠𒂷	 | 𜎎𒈬	 | 𜎷𒈣	 | 𒈨𜎥𜎦	 | 𜏐≈𒑰𒌓 𜏔≈𒑰𒇉 𜏩≈𒑰𒌆  𜏚 𒅎  𒊬 𒌝 𒀞 𜎷≈𒄠 𒊩 𒈪 𒎌  𒁽     𒑰𒅗
-N     	 | 𜑊𒉈𒂗	 | 𜎂𒉌𒉡	 | 𜎝𒉌 	 | 𜎜𒃻𒀭	 | 𜐪𒈾𒀭	 | 𜑽     𜒉𜒇      𒈿 𒊊 𒉎 𒇷 𒌦 𜑊
-L     	 | 𜐙𒆷	 | 𜎇𒇲𒇺	 | 𜏻?	 | 𜏿𒉌	 | 𜎫𒇻𒈖	 | 𜓟?  𜏿  𒇽 𒀠 𒀧 𜎫 𒂖 𒅍 𒌌 𒄾 𒇷  
-R     	 | 𜒋𒊒	 | 𜏊𒊏𒌓	 | 𜎢𜎣𒊑	 | 𜏞𒄯	 | 𜏵	𒌷 	 | 𜏳 𒅕 𒌴 𒌫   𒄱  𒄯    … 𒁺 𒆸 𒌨 𒌶 𒅂  𒅈 𒀴 𒀵 𒅈 
+N     	 | 𜑊𒉈𒂗	 | 𜎂𒉌𒉡	 | 𜎝𒉌 	 | 𜎜𒃻 𒀭	 | 𜐪𒈾𒀭	 | 𜑽     𜒉𜒇      𒈿 𒊊 𒉎 𒇷 𒌦 𜑊
+L     	 | 𜐙𒆷	 | 𜎇𒇲𒇺	 | 𜏻?	 | 𜏿 𒉌	 | 𜎫𒇻𒈖	 | 𜓟?  𜏿  𒇽 𒀠 𒀧 𜎫 𒂖 𒅍 𒌌 𒄾 𒇷  
+R     	 | 𜒋𒊒	 | 𜏊𒊏𒌓	 | 𜎢𜎣 𒊑	 | 𜏞𒄯	 | 𜏵	𒌷 	 | 𜏳 𒡨𒌴𒅕 𒌫   𒄱  𒄯    … 𒁺 𒆸 𒌨 𒌶 𒅂  𒅈 𒀴 𒀵 𒅈 
 Zᶜ 	 | 𜑅𒍠	 | 𜏥𒍮	 | 𜎄 𒈫 𒍝 𒄑	 | 𜑇𒍥	 | 𜐇𒍮 	 | 𜒣      <> 𜐲 𜐵 𜐶 𒉌𒌓 CA 𜐎 𒅗  𒍢 𜏥 𒍮 𒁁 𒍫    𒍣 𒊍 𒉈 𒍩  𒊺𒄷   
 
 
@@ -340,7 +340,7 @@ H 𜎴 𜎳 𜎲 𜎯 P
 𜏁 𜎽 𜏏 𜏑 𜏒 𜏓 𜏔 𜏐  
 𜏗 𜏘 𜎡 𜒯 𜒰 𜒮 𜐺 𜎧 𜑅 𜑆 𜑇 𜑈 𜓌 𜓍 𜏫 𜒲 𜒱  
 𜒳 ≈ 🝱̂ 𜒦 𜒑 𜒒 𜒌 𜒐 𜒍 𜒎  
-𜒔 ≈ 𜒜 𜒳 𜑔 𜑑 𜑒 𜑓 𜑔 𜑕 𜑖 𜑗 𜑘 𜑙 𜑚 𜑜  
+𜒔 𜓒 𜑜 𜑙 𜑚 𜒜 𜒳 𜑔 𜑑 𜑒 𜑓 𜑔 𜑕 𜑖 𜑗 𜑘 𜑙 𜑚 𜑜   
 𜎺 𜐩 𜒵? ≠ 𜐫 ? 𜐪 = 𜐬 clearly distinguishable  
 𜎺  𜏝=𜏛 tu  
 𜐩 𜐫 ka 𜎺 𜎻 ≈ 𓂓 ka 𜎵 in Harappa Ϫ ϫ  
@@ -510,15 +510,18 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 A-	𐘇	A			E			I		𐘵	O	𐘉	U		𐙆	
 𜐻 #p 𜎮 𒉽 pap 𛹦 𛹧 𜒢 𜐼 𜐻 ≈ 𜎆≈ 𒉺 PA 𐦔 SA₂  <> 𓋴 𓃀 𓇼 𜎩𛷇 separate
 𜐣 pi 𜐣 𜐤 𜐥 𜐦 𜐧 𜐨 pi feather 𒁁𒋻 πτερ  𒉿 P WE 𒑱 W 𜓒 •piek 𓆃 wing 𜐧 #w 
-𜐧 p. 𜕝 person ligature in Indus  
-𜎯 pi pithos 𜎰 po 𔕷 pa pot 𓃀 𓇋 𓏏 pug 𜎰 po 𔕷 pa 𔕹 pa 𔕯 pu  
-𜎯 𒉺𒉡	 pa-nu 𒉺𒉡  a basket, a measure of capacity, earlier, first  
+𜐧 p. 𜕝 person ligature in Indus πτερ ≈ father ? 
+𜎯 pi pithos πίθος 𜎰 po pot 𓃀 𓇋 𓏏 pug 𔕯 pu 𜎰 po 𔕷 pa 𔕹 pa 
+𜎯 𒉺𒉡 pa-nu panu  a basket, a measure of capacity, earlier, first  ܦܢܐ panā “vessel”
 𜎯 𜎰 𜎱 𜓻 𜑣 identified! vs  𜑣 ⇔ 𜓕 𜎱 pelt? 𜏩 𜑣 ≠ 𜑠	 P ≠ H 𜎴 𜎳 𜎲 𜎯 P  
 𜑾 P 𜑽 𐤐 ף פ pa ba 𜑹 𜑺 𜑻 𜑼 ? 𜑽 𜑾 𜑿 𓊪𐤐𓊪 𔗬 wa 𓍢 𓊪𓏲  
+𜑾  𜑿 𜑽 𒩿 󴢓 󴃰 󴃱 󴃯 𒌓 pa par para per peš₁₂ pir pirig₂ piriŋ₂ 𒦎 𒇥 PU2 𜑽 𜒀 𜑾 𜑿 
+𜑾  𓆳 𓆶 berś bersh বছর bôchor "year" 𒌓 BIR₂ bab₂, babar, babbar, bar₆, baraₓ, ber₂, beš₁₂
 𜑽 P. [[half]]-perimeter 𜑽 3 => 𜑿 3⅛ => [[π]] ⇔ r  𐩧 𓎫
 𜑹 𜑺 𜑻 pu ⇔ 𜑼 bow 
 𜑹 part 𔗬 wa 𜑹 ⇔ B bump button  vs 𔓷 heil  
-𜐻 part ⇔  
+𜐻 <> 𒉺 part / pair ⇔  
+𜒔 ≈ 𜑜 ≈ 𒇥 𓊪  𒉺
 𜒔 𓉺 𜑙 𜑜 𜑚 𜓒 pu₂ po py pillar pipe [[𓉥]] 𓊁 palace portion <> 𛻋𛺴𛺵𛺶 king(dom) 𔔂 𔔆 𔔉 𔔈 𓊕 
 𜒔 𜒕 𜒖 𜒗 𜐸 𜐹 [[peculiar]] : 𜐳 𜐴 𜒕 𜒖 𜒗 𜐸 𜐹 𐊽 K₂ 𜏌 continuum !  
 𜑜 ≈ 𔑈 pi in Luwian cursive  
@@ -548,6 +551,8 @@ A-	𐘇	A			E			I		𐘵	O	𐘉	U		𐙆
 𜎦 me ≈ 𓆎 km in 𜎦𜑊𜐶 ᵏMenik [[malik]] König “king”  ( 𜎦 ≈ 𓋊 Menes 𓋉 Khmin 𓃝 Khmun χίμαιρα ) 
 𜎦 ᵏMenik 𜎦𜑊𜐶 •manlik  𒈬𒊌𒋾 mu-uk-ti "Master, king" man[[lugal]]
 𜎥 me @east 𒈦 MAS 𓏶 𜎥 me 𒀯 MUL [[menge]]  
+𜎥 ≈ 𒀯 MUL •mur 𒈥𒁺  mar-du mardu ♂ "star(s)" 
+𜏠 ma ♂mardu "star" Mars?
 𜏠 ma ≈ 𒈾 na Napf in 𓏠 𓈖 𓏴 𓏌 𓏋 ≈ 𜏠 𜑊 𜎮 ma-ni-p 𒈠𒉌𒄿𒉿 ma-ni-i “manis” a cultic object of bronze  
 𜏠 medin marina 𓈗  
 𜏔 medina 𜓜 𜏙 𜏚 𜏛 𜏜 𜓞 𜓛 ⇔ 𜓟 La'medaⁿ ⇔ 𜒅 Nagar  
@@ -592,7 +597,7 @@ A-	𐘇	A			E			I		𐘵	O	𐘉	U		𐙆
 𓂋 ⋍ 𓎫 ≈ 𜏳 𜏴 𜏶 𜏷 𜏵 𓇳 ir  
 𜏵 𜏳 𓎫 𓂋 ⋍ 𓁹 iris 𓁹 iri ראה ra'á  
 𜏵 𜏳 日 rì 𓇳  
-𜒋 ≠ 𜓕 ?  
+𜒋 ≠ 𜓕 𓄚 𓃔 rind 𓂋 𓈖 𓇋 𓇋 𓃒 "calf"  𓂋 𓈖 𓊪 𓅱 𓆶 𓏝 young  > leugh
 𜒋 ri 𜒌 𜒍 𜒎 𜒐  ⇔ 𜔃 𐠤 re  
 𜒋 ri 𒊒 RU 𔗅 round ⇔ 𓂋 𓂝 𓇳  
 𜒋 ≈ 𜏞 ⇔ 𜎢  
@@ -2045,3 +2050,4 @@ s- 	𐀭 sa 𐀮 se 𐀯 si 𐀰 so 𐀱 su
 a- 	𜎋 ʰa 		𛺊 ʰe 	𜑁 ʰi 	𜎼 ʰo 	𜎈 ʰu  
 a- 	𐀀 ʰa 		𐀁 ʰe 		𐀂 ʰi 	𐀃 ʰo		𐀄 ʰu  
 other series useless
+IAOUEH ≈ YHWH Jacob יַעֲקֹב yaʿăqōḇ "he'll heel"

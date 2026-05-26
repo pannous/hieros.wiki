@@ -15,6 +15,8 @@ mêre mare ≠  male mule
 
 …[[manner]] => Männer  
 
+𒆳 mãt < mont < mount 𜌓 ≈ 𓂸  in 𜊣 vs 𜊢𒊩  𜊡𒀭  "der Berg"
+
 𒉢 NU nü ≠ نر nar ⇔ nan 男  
 
 𒉢 duri ⇔ [[dura]] virile #zikaru "male"  
@@ -34,3 +36,4 @@ mêre mare ≠  male mule
 𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 | male | dela [[𓇋𓇋]]  
 
 𓂋 𓍿 𓀀 | man | vīrietis 'male' !  
+

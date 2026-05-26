@@ -69,3 +69,5 @@ bock > αἴξ ?
 𒉺𒅁𒉺𒊒 	a wild animal, phps. wild ram  
 
 	بقر الوحش (baqar al-waḥsh) – wild ox  
+
+𒁍𒄷 pu-ḫu puḫu  young man (adolescent) 	<> puer 𒁍𒄴 pullus πῶλος pôlos girl 

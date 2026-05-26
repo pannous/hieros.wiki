@@ -73,3 +73,5 @@ Wehr > Ehr
 𒀭𒈦 #parzil •palazir  π.al.aciārum ατσάλι [[α]] al'phal
 
 𒀭𒀪 Vul 𒀪 ᵛALEPH Aleph alPha 𓃾 α  ☑
+
+𓏠 𓈖 𓃒  ≈ 󱁕 𔒁 𔑾 miⁿ   According to Plutarch's natural order of attribution of the vowels to the planets, alpha was connected with the Moon. 

@@ -97,3 +97,6 @@ no light in the darkness,
 
 𒇷𒄿𒌅 li-i-tu ≈ lītu light
 𒇷𒄿𒌅 glory
+
+# flame
+𒇷 ᵠLI in flame 𒅆;𒇷𒅎;𒇷𒈪𒅔 ᵠlim ᵠlīm ᵠlimin "fire" <> illuminare

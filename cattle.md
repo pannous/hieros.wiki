@@ -8,8 +8,11 @@ cattle: kid goats and other small hoof animals
 
 𓋉 𓐍 𓏏 𓃒 | cow | cattle  
 
+𒆪𒌅	ku-tu kutuˡ "cattle"
+𒆠𒋾 ki-ti kitiˡ "cattle, livestock" @ Elamite
+
 𓈞 𓏏 𓄰 | cow | [[cattle]]  
-𓈞𓏏𓏯 cattle 𓃾 𓈞𓏏𓄰 ⇔ kettle 𓈞  
+𓈞 𓏏 𓏯 cattle 𓃾 𓈞𓏏𓄰 ⇔ kettle 𓈞  
 𓋩𓏤𓃒𓏥 cattle ⇔ Kette [[𓋩]]𓋧  
 𓄤𓏏𓃒𓏥 cattle ⇔ harte-beast heart : 𓄤 𓄣  
 𓍿𓈖𓏏𓏏𓃒𓏥 cen'Taur Stier ⇔  

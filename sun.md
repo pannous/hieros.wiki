@@ -63,7 +63,8 @@
 𒀭 Deon(ger) ⇔  
 𔖖 #DEUS 𒋾𒉿𒊍 /tiwaz/ sun, Sun-god, God ⇔ 𔓷 ha •Hel half ½ ≠ 𔓏  
 𒀭𒌓 Šamaš  
-𒀭𒌓 AN.UTU ⇔ na-hu-te 𒈾𒄴𒄷𒌦𒋼  	na-ˢh-hu-un-te 𒄷𒌦;𒄷𒉌𒅔	hun; hu-un; hu-ni-in	shine > SUN  
+𒀭𒌓 AN.UTU ⇔ na-hu-te 𒈾𒄴𒄷𒌦𒋼  	na-ˢh-hu-un-te SUN  ≈ shine :  
+𒄷𒌦;𒄷𒉌𒅔	hun; hu-un; hu-ni-in	 ᶴhun ᶴhunīn shine shining / phoine "light"	
 => Kutir-Nahhunte Shutruk-Nakhunte …  
 
 𔓚 #SOL sun ⇔ 𔓚 𓊅 Saal 𒊓 𐌅𐌔𐌉𐌋, 𐌅𐌑𐌉𐌋 	usil, uśil*SOL* 𐍃𐌰𐌿𐌹𐌻 sauil 𐌖𐌑𐌉𐌋 uśil < ašur 𔗆 sa.al ✓ ⇔	istanus "sun" 𒀭 𓇼  

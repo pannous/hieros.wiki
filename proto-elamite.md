@@ -340,31 +340,30 @@ Numbers!  𛴀𛴄𛴅
 𜇟𜇠𜇡𜇢𜇣𜇤𜇥𜇦𜇧𜇨  𜅵 𜆻𜆼𜆝 •room <> 𛿄𛿃
 
 # Special
-𒦟 𒦞 𒦘 𒛮 𒮠 "no humans and body parts in elamite art and script!"
+𒦟 𒦞 𒦘 𒛮 𒮠 "no humans and body parts in elamite art and script(?)"
           differentiation / rejection?
 
 𒜞 𒜟 𒞅 𒜠 𒯡 𒁺 𜌵
 𜇝𜇖𜇛𜇘𜇚𜇗 𜇞𜇙𜇜  ?
+𛻃𛻄𛻅𛻆  ≈ 𒇽 ≈ 𓀂 𓀁 person suffix 𛻆 ≈ 𛶉𛸧≈ 𒉺𒊩  ≈ 𒌶𒊩 <> 𒆰   lu/man?
 
 𜁨𜁩𜁮  𓂓 ?
 𜀸𜀺𜀻𜀼𜀽𜀾𜀿𜁀𜁁𜁂 ? 𒀫?  𜁂 𜋾 𜊩
 
 𜎁𛴺  𜎇𛵅 𜎈𛴽 𜎆𜊩	 ≈
 𛵁𛵂𛵄𛵅𛶈𛶉𛶊𛶋𛶌𛶍𜍀 similar vowel before 𜑅
-𒦆 𒦅 𒦇 𒉽 pap 𒉺 pa   𜔀 𜎭 𜎮 𜓴 𜏫 𜏬 ?
-
-𛻃𛻄𛻅𛻆  ≈ 𒇽 ≈ 𓀂 𓀁 person suffix 𛻆 ≈ 𛶉𛸧≈ 𒉺𒊩  ≈ 𒌶𒊩 <> 𒆰   lu/man?
+𒦆 𒦅 𒦇 𒉽 pap 𒉺 pa   𜔀 𜎭 𜎮 𜓴 𜏫 𜏬 ? "pro-" Vorsteher?
 
 𜎄 zo ≈ 𓍼 zieh in 𜄲 ≈ 󴤔 portion 𓊪 𓊃 𓈙 𓏏 𓏴 𓏛 𓏥 ≈ 𓎅 part ition
 
 
 𛹢 ≠    
 𛹢 𛹜  <> 𒋡  𒧫  𒧊 𛸔𛸕 <>  𒊩 𛸧𛸨 <> 𜊤𜊥 ???
-𛹢 𛹜 𛹟  𛹛𛹝𛹞𛹠𛹡𛹣𛹤𛹥  𒧊  !?! 𒜨 ? 𒨹
+𛹢 𛹜 𛹟  𛹛𛹝𛹞𛹠𛹡𛹣𛹤𛹥 ≈ 𒧊  !?! 𒜨 ? 𒨹
 𛹜 ≈𛹢 𛴺 ≈𛹢𜎆 ≈ 𜑁
 𜑁 ≈ 𛹜 ≈ 𒂊 ≈ 𒋰𒀀 late form  ≠ 𒂍 É ≠ 𒂋  ≈ 𒋰𒁹𒀀 ≈ 𒆗  <> 𒌋 𜎆 𜊩
 𜑁 ≈ 𜦮·𜎆   𜦭 𜦮 𜦯 𜦰 𜦱 𜦲 𜦳 | 𐚌 𐙪 𐋁 𐋄 𐀋 𔕊 𔕋 𔕌 𔕍 𔕎  
-𜦴 𜦵 𜦶 𜦷 𜦸  | 𜐳 𜐲 𜐵 𜐶 K  
+indus  𜦴 𜦵 𜦶 𜦷 𜦸 | 𜐳 𜐲 𜐵 𜐶 K  
 𜦾 𜧟 𜦹 𜦺 𜦻 𜦼 𜦽 𜦾 𜦿 𜧀 𜧁 𜧂 𜧃 𜧄 𜧅 𜧆 𜧇 𜧈 𜧉 𜧊 𜧋 𜧌 𜧍 𜧎 𜧏 𜧐 𜧑 𜧒 𜧓 𜧔 𜧕 𜧖 𜧗 𜧘 𜧙 𜧚 𜧛 𜧜 𜧝 𜧞 𜧞 𜧟 𜧠 𜧡 𜧢
 
 
@@ -500,22 +499,42 @@ KAK Kage
 𜅴𜆛𜆜 𜏻 𜏸  𜏴 𜏶  ?
 𜅵 𜐀 𜆻 𜐁 𜆝 𜅹
 
+𒁁 ≈ 𛹦  vs  𒁁 ≈ 𜊽 ≈ 𜊶𜊷 𜊲 𜊛 𜊊 ?  ≠ 𛵁𛵂 𒉽
 
+𜒋 𜒌 𜒍 𜒎 𜒐 ≠ 𜓕 𓄚 𜂉 𓃔 rind 𓂋 𓈖 𓇋 𓇋 𓃒 "calf"  𓆶 (rare) ⇔ 𜔃 𐠤 re  牛 󵋷 🐄
+𜒋 ri 𒊒 RU 𔗅 round missing? 𜂁𜂂𜂃𜂄𜂅𜂆𜂇𜂈𜂉  <> 𜀽 <> 𒌓𜌺𜌹𜌻 ra 𓇶 𓇳 <> 𜌮
 
-𜓴𜆽𜆾𜆿𜇀 
+𜓴𜆽𜆾𜆿𜇀  balls / nuts [[𒉭]] ?
 𜄭𜄮𜄯 𜑀𜐿𜐾  𜔁 𒟘 𒟙 𒟚 𒟛  GAAR 𓋭
-𜄭𜄮𜄯 𒫻 𒫺 𒫹  𒍠 ZAG •ṢÁK 6 𜐌
+𜄭𜄮𜄯 𒫻 𒫺 𒫹  𒍠 ZAG •ṢÁK 6 𜐌 <> 𓍿 Zügel(tier)
 𛹦 𛹧 𛹨 𜑀𜐿𜐾 𓋉 𓋭 𓊃 𐦔 SA₂ 𒓻 
 𛹦 𛹧 𛹨 𛹩𛹪 ≈ 𜒢 𜐼 𜐻 𜒡 𜐽 ≈ 𜧣 𜧤 𜧥 𜧦 𜧧 𜧨 𜧩 𜧪 𜧫 𜧬 𜧭 𜧮 𜧯 𜧰 𜧱 𜧲 𜧳 |  
-𛹦 𛹧 ≈ 𜒢 𜐼 𜐻 #p 𜎮 𒉽 pap 𜐻 ≈ 𜎆≈ 𒉺 PA 𐦔 SA₂  <> 𓋴 𓃀 𓇼 𜎩𛷇 separate
-𛹦 ≈ 𜒢 ≈ 𒁁 bař bad •part in 𒄰 TU₇ 𜏝 tu ☑ !
-𛹢 ≈ 𒄞 GUD  𒠳 𒠴 ?
-𛹢 𛹜 𛹟  𜑂 𜑁 𜎛 𛹛𛹝𛹞𛹠𛹡𛹣𛹤𛹥 ≠ 𜇊 ≠ 𜂼 in 𛽴 
-𛹜  𜑂   indus connects 𜐳 𜐲 𜐵 𜐶 Kappa  𓍱 gap Gaw 𐙪 𐋁 ⴴ  Cow Taur
-𛹜    𜦮 𜦳 𜦭  | 𐚌 𐙪 𐋁 𜎹 𜎺 𜎻 𐋄 𐀋 𜑃 𒡎 𐘥 ke 𔕊 𔕋 𔕌 𔕍 𔕎  
-𛹢 𛹜 𛹟  𜦮 𜦳 𜦭
+𛹦 ≈ 𜒢 ≈ 𒁁 bař bad •part in 𒄰 TU₇ 𜏝 tu ☑ ≈ [[taur]] : !
+𛹦 𛹧 ≈ 𜒢 𜐼 𜐻 p₂ Φ phι 𜎮 𒉽 pap 𜐻 ≈ 𜎆≈ 𒉺 PA 𐦔 SA₂  <> 𓋴 𓃀 𓇼 𜎩𛷇 separate
+𛹦 𛹧 𛹨  ≈ 𜐲 𜐵 𜐶 #k cut 𛹢 ≈ 𒄞 GUD 
+𛹢 ≈ 𒄞 GUD  𒠳 𒠴 ? 𓍱 gap Gawʳ 𐙪 𐋁 ⴴ  Cow Taur <> 𛹢  𜐻 al'pha!  𒟘 gaar
+𛹢 𛹜 𛹟  𜑂 𜑁 𜎛 𛹛𛹝𛹞𛹠𛹡𛹣𛹤𛹥 ≠ 𜇊 ≠ 𜂼 in 𛽴  𜑳𛵷𛹠 kuʰ ☑?
+𛹜  𜑂   indus connects 𜐳 𜐲 𜐵 𜐶 Kappa  
+𛹜    𜦮 𜦳 𜦭  | 𐚌 𐙪 𐋁 𜎺 𜎻 𐋄 𜎹 𐀋 𜑃 𒡎 𐘥 ke 𔕊 𔕋 𔕌 𔕍 𔕎  
+𛹢 𛹜 𛹟  𜦮 𜦳 𜦭  󳪆 󳪇 󳪈 󳪉 󳪊 󳪋 󳭃 󳭄 󳭅 󳭆 󳭇 󳭈 󳮉 󳮋 󳮑 󳮒 󳮆 󳮛 󳮜 󳮝 󳮟 󳮡 󳮢 󳮣 󳮭 
+𜦮 𜦳 𜧇 𜧞 𜧐  they have a tail 𜧞 and they live in water 𜧐 
 
-𜒦 𜓓 𜓔  𜇁𜇂𜇃𜇄𜇅𜇆𜇇𜇈𜇉𜇊𜇋𜇌𜇍𜇎𜇏𜇐𜇑𜇒𜇓   
+# Semantics, phonetics need sorting:
+𛹢  ≈ alpha α  󵒀!  𜦮  𜦳 𐤀 <>  𒋼 𓃾 󵘪󵒃vs 󵏡󵑒@󵒜󵀈󵂸󵖰 'head' also of snake!
+𛹜 𛹟  𜑂 𜑁 𜎛 ᵛe vieh ≈
+𛹧 𜐻 ≈ al'pha 𛹢  ≈ 𓄋 part  𛹢 𛹜 𛹟
+𛹦 ≈ 𜒢 ≈ 𒁁 bař [[bull]] par Paar pair
+𛹦  taur 𓏏 𓊪 𓇋 𓅱 𓃒 tapir two-par 𓁶𓊪  top 𒋼 tête 𓃾 <> tab 𒋰 ≈ 𓄋
+𛹦 ≈ 𜦮 𓄛 𓄜 𓄝𛹟  tier dairy der
+𛹦 ≈ 𒑙 𒛆  ÚŠ ZIZ ox sys 𓋭 𓊃 𐦔 SA₂ 
+𜄭 gavre 𒟘 𒟙 𒟚 𒟛  GAAR 𒋼𒀀 GĀR₂  
+𛹢   𐙪 𐋁 ⴴ  Cow
+
+[[𒀯]] MUL multiple 3 stars (𒀯mul-triple/𒀯mul-tuple)  
+[[𒋼]] mul₂  
+[[𒌌]] mul₄  
+
+𜒦 𜓓 𜓔  𜇁𜇂𜇃𜇄𜇅𜇆𜇇𜇈𜇉𜇊𜇋𜇌𜇍𜇎𜇏𜇐𜇑𜇒𜇓   <> 
 𜔆 𜓚 𜎶 𜎷 𜓫 𜓬 𛻦𛻧𛻨𛻩𛻪𛻫𛻬𛻭𛻮  <> 𒁷 𒀖𒆨𒍱𒀚 ?
 
 𛸍𛸎𛸏 𛸦   𓂓 !

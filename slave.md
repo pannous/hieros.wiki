@@ -11,13 +11,13 @@
 
 𒐼𒇴𒋫 sa3-lam-ta [[salam]] salvat slavat "slave" follower attendant  
 
-
 Although there is some phonetic and semantic overlap, the words slave and servant need to be treated separately, because officials are often attributed as [[servant]]s to gods/society.  
 
 Since kings treated their people as slaves, and neighboring nations treated their enemies as slaves, the words for slaves, underlings, foreigners and many ethnicities are often related.  
 Since everyone is affected, one should not dismiss such connections due to political correctness ( or [[bad linguistics]]), even though words involved often have negative connotations.  
 
 Often these words are also related to sex workers, man and women, boys and girls  
+In general "opposite ethnonym" = slave:
 
 Armenians 𒄯 ur₅ ḪAR 𒌨 ʰur Hure whore чура čura kurwa "maid, female slave"  
 Arier orja  “slave” probably from *áryas* “Aryan” ori уре ure вар var ⇔ whore अरि ari enemy  
@@ -46,13 +46,15 @@ Hurrian 𒄯 ḪAR Hure whore чура čura kurwa "maid, female slave"
 Kurd 𓈎 𓄿 𓏏 𓌙 𓀏 кулут kulut cult quarters (mountain people, foreign foes)  
 Kurd 𓌨 𓂋 чура čura [[𓂓]] 𓊖 kur Worker vergs ⇔ zwerge  
 Kurd 𓆱 𓐍 𓏏 𓏏 𓉐 𓏤  Knecht 𓆱 𓏏 𓉐 𓏤  
+Neger 𓈖𓅘𓎛𓀏 nikiri "yoked enemy"
 Neger 𓈖𓅘𓎛[[𓀏]] Negro Nubian 𓈖𓈗 dwarf nano νᾶνος נַנָּס naine “woman, wife” ⇔ [[gyne]] ne¬[[Ger]] 𓌨[[𓂋]] чура [[𓂓]] 𓊖 KurWorker ᶜvergs ⇔ Zwerge 𓈖𓌰𓅓 Mini :  
 Men მონა mona ⇔ אָמָה amá 𓌙𓅓𓀏  
+Mensch 𒊩𒆳 minions [[slave]]s 𜓚𒈠 𜎷𒈣 𒆳 mãt < mont 𒆳/𒊩 MUNUS mons 
 Mariners 𓅓 𓂝 𓂋 𓏤 𓇋 𓇋 𓈖 𓄿 𓌙 𓀀	 Syrian warrior	⇔ Martu 𓌻 mortal man  
 Tangier 𓌙 𓅓 𓀏 Asiatic ⇔ Salomon?  
 Partisan 𓈘 𓈇 𓏲 𓀀 𓏥 𓁐  
 Pack 𓅡𓎡𓀀  מִשְׁפָּחָה [mish](mesa)pakhá 𓂟 𓉔 𓏏 𓅱 𓀀 𓏥 𓁐 ⲙⲉⲧⲓⲱ [household](family)  
-Spacken  שִׁפְחָה (shifkhá, “female slave”  Schiffer  
+Spacken  שִׁפְחָה shifkhá, “female slave”  Schiffer  
 Serb serf servus servant schreiber schrubber  
 Slavic slaves Σκλάβος Sklábos  
 

@@ -9,7 +9,10 @@ The main gods and founding father of Egypt conspicuously have M-N in their names
 [[𓄟]] Mnaiss  
 [[𓀸]] [[Amun]] 𓇋 𓏠 𓈖 𓅆 𓀮  “√right” “Westerner”  
 
-Children of Man see [[human]] Herman  
+Children of Man see [[human]] Herman @ Media :
+
+Mensch = slave vs aryan = [[slave]] ...
+𒆳 mãt < mont < mount 𒊩𒆳 minions 𒊩 MUNUS mons [[slave]]s  𜓚𒈠 𜎷𒈣
 
 Narmer see Noah [[𓊕]]𓈖𓊖  
 

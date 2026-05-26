@@ -113,3 +113,6 @@ I am your father.
 𓍋 𓃀 𓏏 𓋭 | family | ꜣbt | בַּית bayt "house"; Akk. bītu "house"; [[port]] [[beth]] [[beith]]
 𓍋 𓃀 𓏏 𓋭 | family | ꜣbt √birth PIE *bʰerdʰ-* "to bear"
 𓍋 𓃀 𓏏 𓋭 | family | ꜣbt ≈ patria Aram.bēt-ʾab "father's house" 
+
+𜐣 pi 𜐣 𜐤 𜐥 𜐦 𜐧 𜐨 pi feather 𒁁𒋻 πτερ  𒉿 P WE 𒑱 W 𜓒 •piek 𓆃 wing 𜐧 #w 
+𜐧 p. 𜕝 person ligature in Indus πτερ ≈ father?

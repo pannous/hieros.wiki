@@ -21,6 +21,9 @@
 𒊭𒈨𒂊 ša-me-e 🟦 ≈ 💧 𒈨𒂊 me-e  
 𒊭𒈨𒂊 šamêˡ ᶴHimmel 𐌷𐌹𐌼𐌹𐌽𐍃 šamẽˢ  
 
+𒋛𒈨𒅔 si-me-in simein "air" שמיים / שָׁמַיִם šamáyim ሰማይ sämay سما sama *ˢhimin* "sky"
+𒋛𒈨𒅔 si-me-in simein "air" 𒅎 ᵡIM “wind”   𜑰𜎐𜎅 Šimut 𒀭♂
+
 𒇉  ziku "sky" zikum •spikum "the heavens" 𓋴 𓃀 𓇼 𓏤 'stars' #šamû  
 𒅎 zigara "skyʳ"  "the heavens" #šamû  
 

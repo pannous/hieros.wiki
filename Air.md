@@ -33,6 +33,9 @@ ALL COMBINED in
 
 # sky
 
+𒋛𒈨𒅔 si-me-in simein "air" שמיים / שָׁמַיִם šamáyim ሰማይ sämay سما sama *ˢhimin* "sky"
+𒋛𒈨𒅔 si-me-in simein "air" 𒅎 ᵡIM “wind”   𜑰𜎐𜎅 Šimut 𒀭♂
+
 𓈙 𓆄 𓅱 𓀭 | Shuᵇ | "Sky" / "Air" God ⇔ 𓆄 𓅱 𓇳 sun [[Salam]]  
 
 𓈎 𓃀 𓎛 𓅂 | sky | "Kuppe" [[cover]] ⇔ cephal [[Kopf]]  

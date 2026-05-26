@@ -4,11 +4,13 @@
 
 𓇋 𓂧 𓇋 𓇋 𓏏 𓀔 | girl | 𓇋-child > יַלְדָּה yaldá  
 
-𓅭 pute poulet poule “hen” Latin pullus πῶλος pôlos “foal; young girl”  
+𓅭𓏏 pute poulet poule “hen” Latin 𒁍𒄴 pullus πῶλος pôlos “foal; young girl”  
+𓅭 puer 𒁍𒄷 pu-ḫu puḫu  young man 
+𓅭 poco 𒁍𒄭𒂊 puhie "child"
 
 𒂍𒄄𒀀 É.GI₄A girl "bride"  
 
-# Göre = Girl + Kerl  
+# Göre = Girl + Kerl
 
 𓐍 𓇋 𓇋 𓀔 Göre κόρη kórē [[child]]  
 
@@ -28,7 +30,7 @@
 
 𒂠 ĜIR₁₅ 𓄂 𓂝 𓀀 => 𒂠𒊩 ϣⲉⲣⲓⲛ̀ⲟⲩⲣⲱ šeriǹourō "princess" @ [[shar]]  
 
-# seure sister  
+# seure sister
 𒋓𒊒 šer-ru šerru šeru (young) child  
 𓌢 𓁐  
 𓊃 𓏏 𓁐  

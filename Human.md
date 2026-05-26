@@ -231,3 +231,7 @@ Hopeless endevour. The only thing pretty certain is that these words have seemin
 
 𓏏 𓍃 𓅓 | complete, everything | tm | Fr. tout "all, everything"; Lat. tōtus "whole"; PIE *tewt-* "people"
 𓏏 𓍃 𓅓 𓅱 𓀀 𓏥 𓁐 | totality, everyone | tm | Fr. tout le monde "everyone"; Lat. tōtālitās
+
+
+Mensch = slave vs aryan = [[slave]] ...
+𒆳 mãt < mont < mount 𒊩𒆳 minions 𒊩 MUNUS mons [[slave]]s  𜓚𒈠 𜎷𒈣

@@ -44,3 +44,5 @@ AĜAR6   𒅎𒂂   "rainshower, downpour" Akk. rādu
 𒀀𒀭 dingir.mu timoy яңгыр (tt) (yañğır)
 𒀀𒀭 bu 비 bi βaho ɸaho
 𒀀𒀭 bu.an باران baran
+
+𒋼𒅁	teʳip	Tropf drop "rain" @ Elamite

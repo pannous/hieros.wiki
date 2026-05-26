@@ -7,6 +7,8 @@
 𓉞 Hathor ⇔ Bat ⇔ 𓉔 Balat B‘LT  
 "The Semites writing these [[Alphabet]] texts (on a sphinx) appear to equate Hathor with their goddess, Ba‘alat."  
 
+𓂸 phallus => 𒉢	 pil₆	 “male”  𒁀𒇷𒈾	ba-li-na balina 
+
 𒀭𒂗 𒌑 𒀭𒃽𒐊 Bēl and Bēltija  
 
 𒁁𒈝 BE.LUM Baal 𓎟 ᵇALL bowl 𓎟 ᵏALL [[𒆰]]𒆳  

@@ -14,6 +14,8 @@ Taur ⇔ 𓂧 𓂋 𓄛 𓄜 𓄝 Tier 𒋾 TIʳ 𐠯 ti ≈ 󲀕 󲀖 󲀗 tîr
 
 [[𒋫]] [[𒀫]] ZUR < Taur 𓃒 𒆳𒀫𒊑  KUR.ṣur-ri Tyre ⇔ Stier  
 
+𓄜 ≈ 𒋾𒆷	tila; ti-la теля́ teljá теле teľa teļš vitulus, vitula, vitellus, vitella "calf" < taur
+
 𒚵 AMAR·TAR 𒀫 būru ≈ 𒊒 RU ≈ 𒚴 AMARᵘ ≈ 𒈥 MARᵘ in [[Proto-Cuneiform]]  𒚶
 
 Taurᵘˢ ≈ Saurᵘˢ 𓂧 𓂋 𓄛 [[𓆈]] “Beast”  ⇔ bos 𓃾 [[Tier]]  

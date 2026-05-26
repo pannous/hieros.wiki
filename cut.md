@@ -1,5 +1,7 @@
 ## CUT ⇔ [[CHOP]] ϣⲱⲡ
 
+𜐲 𜐵 𜐶 𛹨  <> 𛹢 ≈ 𒄞 GUD vs 𛹧  𛹦 [[part]] 
+
 𒄠𒄩𒍝 am.KU₆ZA "(I) cut, divide"
 
 𓆱 𓐍 𓏏 | wood | #kht хъӕд qæd чӏугъ č̣uɣ coxhe агаш koad @Breton [[cut]] [[tree]] trunk / branch > Holz

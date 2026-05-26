@@ -6,6 +6,8 @@
 
 󲈘 󲆪 󲈚 󲂯 󲂰 󲊕 󲊖 󲊴 | 󴃰 mono [[1]] one see [[Numbers]] 𜢄 𜢅 𜢆 𜢇 𜢈 𜢉 𜢊 𜢋  
 
+𒊩 MUNUS mons  ≈ 𜓚 𜎷 miⁿ 𓈟 𓈞 𜔆 muⁿ <> 𒊩𒆳 minions 
+
 𒈬 MUⁿ ≈ moon in  𒀸𒐑 ≈ 𒀸 𒌋𒌋𒌋 [[𒌍]] 𒈬𒀭𒈾 sanat "year" vs Monat 2*30* 𒐑 60 days / 6 double moons  
 
 𒤟 MUNU3
@@ -274,3 +276,6 @@ Moon God Almaqah Almuqh @ Yemen  ⇔ mich :
 🌕  Jahre "(12) moons"
 𒆳𒋾𒉚𒈠 san-ti sam-ma  ∑🌣 "every year"
 𒆳𒋾𒉚𒈠 •mont-ti sam-ma  ∑🌣 "every year"
+
+
+𓏠 𓈖 𓃒  ≈ 󱁕 𔒁 𔑾 miⁿ   According to Plutarch's natural order of attribution of the vowels to the planets, alpha was connected with the Moon. 

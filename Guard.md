@@ -155,3 +155,6 @@ Kudurru "guard-stone" https://en.wikipedia.org/wiki/Kudurru ⇔ Gatter
 
 𓄞 𓂧 𓂝 𓈖 ≈ guardian in  
 𓁹 𓄞 𓂧 𓂝 𓈖 𓈖 𓐍 𓀔 𓈖 | act as guardian to (a minor) |  
+
+# 𒆪𒂉 ≈ 𓁹𓁺
+𒁀𒀜𒅕;𒆪𒂉	ba-at-ir; ku-dúr	  "herdsman"	Pater; wärter; cattler guarder
