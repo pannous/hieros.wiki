@@ -314,7 +314,7 @@ Numbers!  𛴀𛴄𛴅
 𜃰𜃱𜃲𜃳𜃴𜃵𜃶𜃷𜃸  𜏞 𜏟 𜏠 𜏡 𜏢 𜏣 𜏤 𜏥 𜏦
 𜃓𜃔𜃕𜃖𜃗𜃘𜃙𜃚𜃛𜃜𜃝𜃞𜃟𜃠
 𜒔 𓉺 𜑙 𜑜 𜑚 𜓒  𜌴𜄱𜄲𜄳𜄴𜄵𜄶𜄷𜄸𜄹𜄺𜄻𜄼𜄽𜄾𜄿𜅀𜅁 𓉥 󴊆 󴊇 𓊁 𜐳 𜐴 𜐸 𜐹 <> 𓊀
-𒜿 𜅘𜅳𜅙𜅚𜅞𜅟𜅠𜅡𜅢𜅣𜅤𜅥𜅦𜅧𜅨𜅩𜅪𜅫𜅬𜅭𜅮𜅯𜅰𜅱𜅲𜅛𜅜𜅝𜅗 𒄞 𒂁 𒃶 𒟣 
+𒜿 𜅘𜅳𜅙𜅚𜅞𜅟𜅠𜅡𜅢𜅣𜅤𜅥𜅦𜅧𜅨𜅩𜅪𜅫𜅬𜅭𜅮𜅯𜅰𜅱𜅲𜅛𜅜𜅝𜅗 𒄞 𒂁 DUG 𒃶 𒟣 
 𜀣𜀤𜀥𜀦𜀧𜀨 𜀭𜀮𜀯𜀰𜀱𜀲𜀳𜀴𜀵𜀶𜀷 𜇶𜄱  2  bird...?
 𛻯𛻰𛻱𛻲𛻳𛻴𛻵𛻶𛻷𛻸𛻹𛻺𛻻𛻼𛻽𛻾𛻿𛼀𛼁𛼂𛼃𛼄𛼅𛼆𛼇𛼈𛼉𛼊𛼋 𒌓 𒈗 ?
 𜐔 𜐕 𜐖 𜐗 𜐘 𜐙  
@@ -440,7 +440,7 @@ KAK Kage
 𒈬 𛹎 MU 𒤐 ≈ 木 mù 󴥓 𓆱 𛹎 𛹏𛹐𛹑𛹒𛹓𛹔𛹕 moth 𜏠𜁲?
 
 𜐛 𜐜 𜐝 𜐞 𜐟 𜐠 𜐡 𜐢  𛷎 • hair  / wool
-  𒆳 kur 𜐩k 𜎺 ḫe 𜐧 wi 𜐣 pi₁ 
+𒆳 kur  𜐩k 𜎺 ḫe 𜐧 wi 𜐣 pi₁            ?
 𜐧 wi wesir 𓌵𓁹 𓅷 vizier 𛷪 high? value human: 𒂟 sag₁₀ στρᾰτηγῐ́ᾱ strategem ≈ general?
 𜎺 𜎻 𜐧 𜐣 𜐦 𜐨  𛷨𛷩𛷪 𛷰𛷮𛷯𛷫𛷬𛷭  𜐥 𜐤𛹑  
 𜎺 𜎻 𜐧 𛷨𛷩𛷪 𒂟 sig₅ sag₁₀ "Scales" 𒀸𒂟 Ζυγόν Zugón 𓍝  𒂟 ṢÂB 𒍦 zib ṣāb zibānītu
@@ -449,6 +449,7 @@ KAK Kage
 𛿹   𜐧 p. 𜕝 person ligature in Indus πτερ ≈ father ? 
 𜊠𜊞𜊜𜊝𜊟𜊡𜊢𜊣  𒉒 𒉔 𒉓 𒉕 𒉖 𒔪 / 𒌉 𓂓 𜌓
 𒀶 𛺅 𛺇 𛺎 𛺈 𛺑𛺒𛺓𛺔𛺕𛺖𛺗𛺘𛺪𛺫   𓂓 worker
+𛺄 milk𛺉 cheese kisim 𒆨 𒢡 𒢠 ≠ 𒜿
 𛺄𛺆𛺉𛺊𛺋𛺌𛺍𛺎𛺏𛺐𛺙𛺚𛺛𛺜𛺝𛺞𛺟𛺠𛺡𛺢𛺣𛺤𛺥𛺦𛺧𛺨𛺩𛺬𛺭𛺮𛺯𛺰𛺱𛺲𛺳𛺷𛺴𛺵𛺶
 𛺻𛺼𛺽𛺾𛺿 𛺸𛺹𛺺
 𒆕 𛻘𛻙𛻚𛻛𛻜𛻝𛻞𛻟𛻠𛻡𛻢𛻣𛻤𛻥 𒡥 𒅕 IR 𒌴 ur₄  𒀿 erib ≠  𜒋𜏊𜏵𜏳𜎢𜏞  𒯘 𛻙𜑤 
@@ -510,11 +511,26 @@ KAK Kage
 𒁁 ≈ 𛸱𛸲𛸳𛸴𛸵𛸶𛸷𛸸𛸹𛸺𛸻𛸼𛸽𛸾𛸿𛹀𛹁𛹂𛹃𛹄𛹆𛹇𛹈𛹉𛹊𛹋𛹌𛹍𛹎𛹏𛹐𛹑𛹒𛹓𛹔𛹕𛹖𜊶
 𛹙  𒛆 𒑙 ? (rare)
 
-𜒋 𜒌 𜒍 𜒎 𜒐 ≠ 𜓕 𓄚 𜂉 𓃔 rind 𓂋 𓈖 𓇋 𓇋 𓃒 "calf"  𓆶 (rare) ⇔ 𜔃 𐠤 re  牛 󵋷 🐄
-𜒋 ri 𒊒 RU 𔗅 round missing? 𜂁𜂂𜂃𜂄𜂅𜂆𜂇𜂈𜂉  <> 𜀽 <> 𒌓𜌺𜌹𜌻 ra 𓇶 𓇳 <> 𜌮
 
-𜓴𜆽𜆾𜆿𜇀  balls / nuts [[𒉭]] ?
-𜄭𜄮𜄯 𜑀𜐿𜐾  𜔁 𒟘 𒟙 𒟚 𒟛  GAAR 𓋭
+# cow vessels and products
+𜒋 ri 𒊒 RU 𔗅 round missing? 𜂁𜂂𜂃𜂄𜂅𜂆𜂇𜂈𜂉  <> 𜀽 <> 𒌓𜌺𜌹𜌻 ra 𓇶 𓇳 <> 𜌮
+𜒋 𜒌 𜒍 𜒎 𜒐 ≠ 𜓕 𓄚 𜂉 𓃔 rind 𓂋 𓈖 𓇋 𓇋 𓃒 "calf"  𓆶 (rare) ⇔ 𜔃 𐠤 re  牛 󵋷 🐄
+
+𛺄𛺅𛺆𛺇𛺈𛺉𛺊𛺋𛺌𛺍𛺎𛺏𛺐𛺑𛺒𛺓𛺔𛺕𛺖𛺗𛺘𛺙𛺚𛺛𛺜𛺝𛺞𛺟𛺠𛺡𛺢𛺣𛺤𛺥𛺦𛺧𛺨𛺩𛺪𛺫𛺬𛺭𛺮𛺯𛺰𛺱𛺲𛺳𛺴𛺵𛺶𛻋𛺷𛺸𛺹𛺺𛺻𛺼𛺽𛺾𛺿  <> 𛹢 𛹜 𛹟  𛹦 𛹧 𛹨 𜄭𜄮
+𛺄 𛺣  cheese ( 𛺄 sheep 𛺣𛺉 goat ) 🧀 🧈🥛 𔖆 ≈ 𒢟 𒢠 𒢡 𒆨 ≠ Kessel  
+𛺴𛺵𛺶𛻋 ≈ 𒆩  <>  𜂧 𜅘 ≠ 𒜿 𒝳 <> 𒢚 KISAL 𒞫 GA 𒄞 𒂵 GA galac milk carafe
+𒞬 GA·KASKAL 𒂵𒆜  𒞩·𒢄 𒞭 GA·N14 𒂵  𒞩·𒖂
+𜃸𜃽 Beer vessel (Dahl 2015) 𒁉  𒜹 𒢉 𒢅  KAŠ 𓏊 𜂵 ...
+𜄉𜂧 "milk"
+𜃪𜃬 "dairy" ... gunu goat / fermentation?
+𜄉𜄍  ghee?  🧈 𒉌𒋩  𒉌𒀖  𒉌𒉣  𒅔𒥇 𒥉 𒥊 ≈
+𜄉𜄍  𒭶𒭷
+𜄉𜄍  𜓢 𜓵 𜎯 pot
+𛺄𛺳 kaskh ≈ kak 𒆕 (yo)qurt yogurt 
+𛺄𛺳 kaskh cheese kisim 𒆨 
+𜐧𛷰 capacity and object?
+𜓴𜆽𜆾𜆿𜇀  balls / nuts [[𒉭]] ? "animal product"
+𜄭𜄮𜄯 𜑀𜐿𜐾  𜔁 𒟘 𒟙 GAAR  си̏р  ciral  'dry cheese' 𒟚 𒟛  𓋭 
 𜄭𜄮𜄯 𒫻 𒫺 𒫹  𒍠 ZAG •ṢÁK 6 𜐌 <> 𓍿 Zügel(tier)
 𛹦 𛹧 in𛺀 𛺂 𛺁
 𛹦 𛹧 𛹨 𜑀𜐿𜐾 𓋉 𓋭 𓊃 𐦔 SA₂ 𒓻 
@@ -534,7 +550,7 @@ KAK Kage
 𛹜 𛹟  𜑂 𜑁 𜎛 ᵛe vieh ≈
 𛹧 𜐻 ≈ al'pha 𛹢  ≈ 𓄋 part  𛹢 𛹜 𛹟
 𛹦 ≈ 𜒢 ≈ 𒁁 bař [[bull]] par Paar pair
-𛹦  taur 𓏏 𓊪 𓇋 𓅱 𓃒 tapir two-par 𓁶𓊪  top 𒋼 tête 𓃾 <> tab 𒋰 ≈ 𓄋
+𛹦  taur 𓏏 𓊪 𓇋 𓅱 𓃒 tapir two-par 𓁶𓊪  top 𒋼 tête 𓃾 <> tab 𒋰 ≈ 𓄋  𐀶𐁊 tu-ro2 𐂤 "cheese"
 𛹦 ≈ 𜦮 𓄛 𓄜 𓄝𛹟  tier dairy der
 𛹦 ≈ 𒑙 𒛆  ÚŠ ZIZ ox sys 𓋭 𓊃 𐦔 SA₂ 
 𜄭 gavre 𒟘 𒟙 𒟚 𒟛  GAAR 𒋼𒀀 GĀR₂  

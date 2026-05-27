@@ -1,4 +1,4 @@
-𒀊 𒀕  𒚖 𒚗 𒚘 𒚜 apron
+𒀊 𒀕  𒚖 𒚗 𒚘 𒚜 apron ≠ 𒞒
 
 phone|sign  
 -|-  
