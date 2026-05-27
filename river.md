@@ -41,3 +41,5 @@ rīpāria river
 𓎛 𓂝 𓊪 𓏮 𓈘 | •River | 𒄷𒁓  Hubur "watercourse" vs Euphrates  
 
 Lycian: 𐊜𐊂𐊀 χba 𐊜𐊂𐊀𐊆 χbai “to irrigate”  
+
+https://en.wikipedia.org/wiki/Rigvedic_rivers

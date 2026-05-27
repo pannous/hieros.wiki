@@ -323,7 +323,7 @@ Simplification of the gunu variants 𜐕 𜐔, 𜑤 𜑥 may suggest a 𒉺 P co
 # other ligatures
 𜒢 in  𜏝 𜓝 𜒁  
 𜐈  in 𜒂 𜒅 𜒉 (some scripts)  𜑣? in 𜏩 𜏪  
-𜏊 in 𜏋 𜓠  
+𜏊 in 𜏋 𜒊 𜓠 
 
 … confusion see reflections above  
 
@@ -470,29 +470,30 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 𜓘 šo 𜓗 šu šar 𒄭 ŠAR₂ ⇔ ŠARA 𓇳 [[sun]] 𒊹	 ŠAR₂ 360 1 year = 1 sun  
 𜓘 šo 𜓗 šu šar vs •thur 𜏧 𜏂 𜏏 𜏝 𜏨 𓈇 town [[𒁲]] DI!  
 𜏊 ra URᵃ 𓊖 𜏋 𜓠 𜓠 𜒊 𒌷 𒌨 urban vs nagar
-𜐪 ne Nagar 𜐬 𜐫 ⇔ 𜐩 Gar  
-𜐪 ne nān, ninda 𓎲 ≈ 𓎟 ≈ 𒃻 in early form 
+𜐪 ne Nagar 𜐬 𜐫 𒐼 ⇔ 𜐩 Gar 𒆳  
+𜐪 ne nān, ninda  𜐬 𜐪 𓎲 ≈ 𓎟 ≈ 𒟯 𒟱 𒟰  𒃻 in early form 
 𜐪 ≈ 𒃻 ≈ 𜐊 𜓱 𜒞 𜒟 𜐂 𜐃 𜐄 𜐅 𜐆 𜐇 𜐈 𜐉 / 𜒧 𓏏  in early form 
 𜒇 Nagar? 𓈖𓊖 𜒇 𜓠 𜒄 𜒊 𜒆 𜒅 𜒉 𜒂 𜒃 𜒁 𜒈 ⇔ 𜐪  
 𜏔 medina 𜓜 𜏙 𜏚 𜏛 𜏜 𜓞 𜓛 ⇔ 𜒅 N continuum with many forms  
-𜏠 ma 𑀫 m @ Brahmi ≈ 𐙁 ma
 𜏠 medin marina 𓈗  
-𜏠 -ma - 𒈠 verb gerund suffix 𒇷𒅎 flame 𒇷𒅎𒈠 flaming/burn
-𜏠 mul 𒀯𒀖𒀖 mul 𒌌	mul₄ 𒋼	 mul₂  𒄮 mul₃ vs star 𜏤 𜏥 zara
-𜓟 La'medaⁿ λ Λ 𜓟 Lahore Luhāwar Lūhār Lore 𜓡 val-ūru URU Rahwar Ravāwar "river" लव Lava  
+𜏠 ma 𑀫 m @ Brahmi ≈ 𐙁 ma 𒣨  ≈ 𒡑 𒈠 𒈢
+𜏠 -ma - 𒈠 verb gerund suffix 𒇷𒅎 flame 𒇷𒅎𒈠 flaming/burn ≈ 𒄷 𓅓 
+𜏠 mul 𒀯𒀖𒀖 mul 𒌌 mul₄ 𒋼	 mul₂  𒄮 mul₃ vs star 𜏤 𜏥 zara
+𜓟 La'medaⁿ λ Λ 𜓟 Lahore Lore 𜓡 val-ūru URU Ravāwar "river" लव Lava  
 𜎫 Le'medaⁿ 𒇻 LU'MAS 𒈦 ly lu lund land 𜏿 limit?  
 𜏏 𜏑 𜏒 𜏓 𜏕 𜏝 𜏐 𜓝 ?  
 𜒩 𜒫 see Bau 𜑣 ≈ 𜎰 ≠ 𜑠 BAD @Proto-Cuneiform > [[𒂦]] bàd baut  
 𜏘 𜏗 𜏖  
-𜑱 𜑳 ku ko koje  
+𜑱 𜑳 ku ko koje 𓎡 kelle kuhle quell  𓈟 𓈞 vs 𜓚 𜎷 miⁿ 
 𜑱 𜑳 ku court 𒂷 𒃣 گھر горт 𐌲𐌰𐍂𐌳 gort घर गृह gare chamber casa > 𓉔 house home yard  
 𜑱 𜑳 ku ≈ 𓉔 𒋛 < 𒆪𒊭𒊒 	ku-ša-ru shelter [[𒂡]] < casa 𒋛 < [[𒆟]] KEŠDA [[𓊨]]  
 𜐺 口 kou [[KUR]] karo court square ⇔ Korb  
 𜑤𜉍 capre sheep 𜉚 𜑨 𜑦 𜑥 𜑤𜉍 keя <> 𒇻𜈽 𜓘𜀓 / 𜏏𜀞  see [[gender]]
 𜑤 𓐍 kreis gray circle 𓊖 [kur](kur) 𜑤 𜑦 @west 𜑥 𜑨 @east 𜑧?  
-𜐳 𜐼 क c q k  
-𜐳 𜐴 𜒕 𜒖 𜒗 𜐸 𜐹 𐊽 K₂ 𜏌 continuum vs 𜒔 𜒕 𜒖 𜒗 𜐸 𜐹 P peculiar  
-
+𜐳 𜐼 क c q k •car •cow see [[gender]]
+𜐲 𜐵 𜐶 𜐷 "k" @west
+𜐳 west 𜐴 𜒕 [k](https://hatamti-elam.uliege.be/sign/11) @east 𜒖 𜒗 𜐸 𜐹 𐊽 K₂ 𜏌 continuum vs 𜒔 𜒕 𜒖 𜒗 𜐸 𜐹 P peculiar  
+ 
 # W V ⇔ B P
 𜎆 𒌋 𓇋 f 𓆑 vij vipe ver 𜎆 ⇔ R 𜎢 𜎣  
 𜏡 Warka 𓊖 Uruk 𒌷 𒌨 UR   𒌷𒀕 = 𒌷𒀔 ≈ 𒀔𒆠
@@ -508,8 +509,8 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 𜎮 p  
 𜐻 p₂ Φ phι 𔗬 wi φ ψ Ψ 𐘚   𜑁 phe ᵠe ᵛe
 A-	𐘇	A			E			I		𐘵	O	𐘉	U		𐙆	
-𜐻 #p 𜎮 𒉽 pap 𛹦 𛹧 𜒢 𜐼 𜐻 ≈ 𜎆≈ 𒉺 PA 𐦔 SA₂  <> 𓋴 𓃀 𓇼 𜎩𛷇 separate
-𜐣 pi 𜐣 𜐤 𜐥 𜐦 𜐧 𜐨 pi feather 𒁁𒋻 πτερ  𒉿 P WE 𒑱 W 𜓒 •piek 𓆃 wing 𜐧 #w 
+𜐻 #p 𜎮 𒉽 pap 𛹦 𛹧 𜒢 𜐼 𜐻 ≈ 𜎆≈ 𒉺 PA 𐦔 SA₂  <> 𓋴 𓃀 𓇼 𜎩𛷇 separate 
+𜐣 pi   ! 𜐣 𜐤 𜐥 𜐦 𜐧 𜐨 pi feather 𒁁𒋻 πτερ  𒉿 P WE 𒑱 W 𜓒 •piek 𓆃 wing 𜐧 #w 
 𜐧 p. 𜕝 person ligature in Indus πτερ ≈ father ? 
 𜎯 pi pithos πίθος 𜎰 po pot 𓃀 𓇋 𓏏 pug 𔕯 pu 𜎰 po 𔕷 pa 𔕹 pa 
 𜎯 𒉺𒉡 pa-nu panu  a basket, a measure of capacity, earlier, first  ܦܢܐ panā “vessel”
@@ -607,12 +608,14 @@ A-	𐘇	A			E			I		𐘵	O	𐘉	U		𐙆
 𜎢 𜎣 ρρρ pϱσ pros ⋍ plus + [[ρ]] 𐘁 𐝁 RO 𐘁 ur 𐀫 ᵖro pro  
 𜎢 𜎣 ⇔ 𜎆 𒌋 𓇋 𓆑 f ver  
 𜎢 𜎣 𐀳 te® ⇔ [[ter]]… three [[3]]  
+𜏊 rad 𒋥·⨀  ≈ 𐃏 ?
+𜏊 in 𜏋 𜒊 𜓠  𒀪𒄴𒄯   𒊏 ?
+𜏊 ra 𒄯 ʳḪAR erë (hear, sense)  
+𜏊 ra 𒄯 ur₅ 𒄴 AḪ 𒀪  
 𜏊 ra 𓊖 URᵃ 𜏋 𜓠 𜓠 𜒊 𒌷 𒌨 URU 𒌷   urban vs nagar
 𜏊 ra 𓇳 vs 𜏃 sarah  
 
 # S	𜐰	𜒚	𜎒	𜏼	  𜑭
-𜑶 ša 𐨭	SHA @ Kharoshthi  
-𜑶 šaʳ ה ḥaṣir 𐤇 ה 𓉔 "courtyard, mat" Ⲏⲟⲩ  
 𜐰 𜒑 si 𔖢 su super 𜒦? spear spitze 𓋴 𓊪 𓂧 𓏏 𓇮 “spitz” 𓏙 ⇔ zu 𜐈 𜒨 𜐮 𜐯 𜐰  
 𜐰𜎼𜑐 siah ich sah "I saw"  
 𜒚 sa ≈ 𔒂 sar = horn ⇔ 𓇮 𜐰  
@@ -620,42 +623,43 @@ A-	𐘇	A			E			I		𐘵	O	𐘉	U		𐙆
 𜎒 sea seat 𔕐 sit 𜎏 SS vs 𜎎 mar 𜎐 𓈗 𒈝 NUM 𔓳 𔓴 𔓵  
 𜎒 Susa 𜎒𜑰𜎂 Sušina shining Susanna 𓇶  
 𜎒 su old reading šu 𜎏 𜎐 𜎑 𜎒 ≠ 𜎎 , now 𜎐 𜎑 ma!  
-𜏼 𜏃 su₂ 𒄮 sur₃ 𓇳 šure 𓇷 סהרא sahrā 𒌗 𒌓 𒄭 𒌓 semi ⵙ sol 𜏄 𜏇 Hˢ @ [[Byblos]]  
-𜑭 𜑮 s @east solar sun 𓇳 𓇶 shine strahl 𜎗 ša  
+𜏼 𜏃 su₂ 𒄮 sur₃ 𜓗 𜓘 šu 𓇳 šure 𓇷 סהרא sahrā 𒌗 𒌓 𒄭 𒌓 semi ⵙ sol 𜏄 𜏇 Hˢ @ [[Byblos]]  
+𜑭 𜑮 s @east solar sun 𓇳 𓇶 shine strahl 𜎗 ša 𜎇 laʳ  / 𜎗 ša 𜎅 meˢ šamaš / 𜎅 #t UTU
 𜑩 𜑪 s @west sarah 𓇳 𔗑 ru 𜏊	RA  
 
 
 # Š Ç C ST TH
-𜎗 ša® [[3]] strahl austral 𜎗 •ċa ≈ 𐘥 ke 
-𜎗 šaᵇ šab 𓋴 𓃀 𓇼 star 𜎗 𜎘 ⇔ 𜎙 𜎚 star stern 𒀭 𓇼 𓇽 
+𜑰 ši 𓈙 𓊌 𓋷 #sia 识 shír 𓐠 
+𜑶 še 𐨭 SHA @ Kharoshthi  
+𜑶 šaʳ ≈ chair ...
+𜑶 šaʳ < Saal ה ḥaṣir 𐤇 ה 𓉔 "courtyard, mat" Ⲏⲟⲩ <> ku 𜑳 𒢥 𒆪 𜐺 ≠ 𜒔 𓉐
+𜑷 šeя 𒁹 + 𒀸 + 𒁹 = 3  
+𜓘 šo 𜓗 šu sheep 𓋴 𓇋 𓎛 𓃶  šarīf شريف "noble" 𓈙 𓆑 𓏏 𓄆 σέβας 𓋴 𓃜 𓃛 ⲉⲥⲱⲟⲩ
 𜓘 šo 𜓗 šu šar شهر šahr < sahar 𓊖 e.g. shahr-e sukhteh  
-𜓘 šo 𜓗 šu [[𒊮]] ŠÀ ⋍ [[𒁲]] SA2 šar SAR [[𒊬]] < car < [[Kar]] [[KUR]] 𓊖 𐊨 𐘾 𐀏 𔕆 𔕇 𔕈 𐙝 𐙟 𒆠 KI®  
+𜓘 šo 𜓗 šu [[𒊮]] ŠÀ ⋍ [[𒁲]] šar [[𒊬]] < car < [[Kar]] [[KUR]] 𓊖 𐊨 𐘾 𐀏 𔕆 𔕇 𔕈 𐙝 𐙟 𒆠 KI®  
 𜓘 šo 𜓗 šu šar vs •thur 𜏧 𜏂 𜏏 𜏝 𜏨 𓈇 town [[𒁲]] DI!  
 𜓘 šo 𜓗 šu ša vs  •stadt  
-𜎒 sea seat 𔕐 sit ≈ 𔓳 𔓴 𔓵 :  
-𜎒 sea 𜎏 SS ⇔ 𜎎 mar 𜎐 𓈗  
-𜎊 šaˡ 𓈗 sea θάλασσα thálassa 𜎇 la [[3]]
+𜓘 šu 𜓗 𜏼 𜏃 su₂ 𒄮 sur₃ 𓇳 šure 𓇷 סהרא sahrā 𒌗 𒌓 𒄭 𒌓 semi ⵙ sol 𜏄 𜏇 Hˢ @ [[Byblos]]  
+𜎗 š. šab 𓋴 𓃀 𓇼 star 𜎗 𜎘 ⇔ 𜎙 𜎚 star stern 𒀭 𓇼 𓇽 
+𜎗 š. strahl austral 𜎗 •ċa ≈ 𐘥 ke 
+𜎗 #š 𒐈 šalāšat circ [[3]] third <> ש 𐤔 sh 
+𜎊 šaˡ 𒐈 šalāšat  ሦስት circ [[3]] third  
+𜎊 šaˡ 𓈗 sea θάλασσα thálassa 𜎇 la [[3]] <> salty sole ocean
+𜎊 šaⁿ 三 san 3  𜎊 circ [[3]] third vs 𜎄 zwo  
 𜎊 šaˡ Saale (river)  
 𜎊 ša ≈ SA 𒊓  
-
-SA11	 𒋜  
-𒋜 su₄ sa11 ⋍ 𒋛 si 𒋗 šu 手 shǒu  
-𒊕 SA12 SAG 𒊕 SAĜ 𒊕  
-SAG3	 𒉺  
-SAL 𒊩  
-SAL4	 𒋡  
-
-𜎊 ša 三 san 3  
-𜎊 ça ca 川 chuān channel  
-𜎊 circ [[3]] third vs 𜎄 zwo  
-𜎗 circ [[3]] third  
+𜎊 ça 川 chuān channel  
+𜎒 su 𓈗 sea 𒮫 󵀲 水 shui  ≠ seat 𔕐 sit ≈ 𔓳 𔓴 𔓵 :  
+𜎒 sea 𜎏 SS ⇔ 𜎎 mar 𜎐 𓈗  
 
 # D := T
 𜏧𜏂𜏏𜏝𜏨 [[demi]] δ≈σ semi  𜎾𜎅𜏂𜏔𜎅𜏧 ה Tamʿti ⇔ 𒋁 •Šamaša Σ [[sun]] 𜏧 𓇳 ⇔ [[𒌉]] ?  
+𜏂𜏨 ≈ 𓏙 vs c,z 𜐂 𜐃 𜐄 𜐅 𜐆 𜐇 𜐈 𜐉 𜐊 𜐋 𜐌 𜐍 𜐎 𜐏 𜐐 𜐑 𜐒 𜐓 𜐔 𜐕 𜐖 𜐗 𜐘 𜐙 𜐚 𓈋 dual 2
 
 # T
 𜏧𜏂𜏏𜏝𜏨 [[𓊕]] 𓈇 tawi twi [[2]] Teil tell town TUR vs [[KUR]] vs ma mount  
 𜏧 ti ≈ 𒆠 ki in 𒉏𒈠𒆠 ≈ 𜎽𜏂𜓝𜏧 Hatamti ⇔ [[𓊖]]  
+𜑀 •[[taur]]
 𜎅 t³ 𓏛 𓏥 terminal tri vs old reading 𜎅 me man 𒌋𒌋𒌋 many moons 𒎌 MES  
 𜑝 𜑞 𜑟 𜑠 TE… ?? ⇔ ??  
 𒋁 ŠEŠ2 Susa ⇔ Semi  
@@ -666,6 +670,15 @@ SAL4	 𒋡
 
 
 # CZ	𜏥	𜎄	𜑇	𜐈	𜒣
+𜎄 zo zwo [[2]] zwei two 𐎕 Zain 𐎇 CETA 𒈫 Sade [[𒍝]] ZA 2 Zahnreihen  
+
+𜐎 zi 𔕠 zi₂ 𜐍 zir 𓊃𓇋𓀀 sir !!  
+𜐈 𜐇𜐎 ze, ce c Δ δ d 𜒧 𓏏 ts !  
+𜒣 𜒨 zahn 
+𜐌 𜐍 zǎb зъб царг carg цулоз zack 𒆕 kak
+
+𜐂 Iⁿ  𒀭 
+𜐂 ᶜIⁿ  𒐊  𒄿 𒅀 ya
 𜐂 I < VE 𒌋 •and/of < 
 𜐂 𓎡 C < K 𜐅 [[que]]
 𜐂 𓎡 C ≈ Z  
@@ -675,21 +688,15 @@ SAL4	 𒋡
 𜏥 za ≈ 𐀼 za zink tinᵏ (copper) > sank 𓋹𐀼𐦞☥♀  
 𜏥 •CA (copper) ≈ 𜏌 •QV  
 
-𜎄 zwo zwei two 2 𐎕 Zain 𐎇 CETA 𒈫 Sade [[𒍝]] ZA 2 Zahnreihen  
 𜑇 stone 𓊌 chert Quartz 𓈙 shat 'SCH' dash таш 𜑅 𜑆 𜑇 𜑈 𜑉  
 𜑇 𜑅 𐩯 samekh vs 𓎛 vs 𐩯 𜔀 vs 𐩯 𜏢 𜏀 𜏻 𜏸  
 
 𐎕 zum  ⇔ 𒌉 dumu  
 
-𜐎 zi 𔕠 zi₂ 𜐍 zir 𓊃𓇋𓀀 sir !!  
-𜐈 𜐌 z  
-𜒣 𜐌 𜒨 𜐍 z Δ δ d 𜒧 𓏏 !  
-
 # CONFUSION zones
 all city glyps with different phonetic values  
 𜒋 𜒏 𜒉 𜒈 R ⇔ N ⇔ S confusion zone, maybe via nran intermediates or endings …  
-𜐂 𜐃 𜐄 𜐅 𜐆 I® ≠ 𜐇 𜐈 𜐉 𜐊 𜐋 𜐌 𜐍 𜐎 ZI®  
-
+𜐂 𜐃 𜐄 𜐅 𜐆 I® ≠ 𜐇 𜐈 𜐉 𜐊 𜐋 𜐌 𜐍 𜐎 ZI®  •Zeus [[𒀭]] ≈ IL
 
 # Grammar
 
@@ -697,7 +704,7 @@ Animate noun pronouns -suffixes
 
 -k ik ego I  "Locutive"  
 -t tu you	 "Alcokutive"  
--r e he	  "Decokutive"  
+-r er he	  "Decokutive"  
 -p plural [[who]] 𓊪𓍢  
 -ø neutrum  
 
@@ -708,13 +715,12 @@ Köner "He, king"
 X sunki-r hatamti-r ... 		"X, der König (sunki-) von Elam (hatamti-), ..."  
 u sunki-k hatamti-k ...		"ich, der König von Elam, ..."  
 
-
 𜑐 needs special attention as its grammatical rule of -h/-š and 𜑐 ≈ 𓈉 #ḫst •ḫrst [[3]]  
 𜑐 iš / ish / isch / ich < ego Icke Ecken 𜑐  
 
 
 # Possessiv pronouns
-1a. u₃-me von-mir ( LE u≠u₂ )  
+1a. u₃-me von-mir ( LE u≠u₂ )  𒅇
 1b. u₃-pi of-I  
 1c. -i-pi-na ⋍ ip-na ⋍ upo o von I  
 2. nun nu-un ni-von  
@@ -741,7 +747,7 @@ Nominalphrasen haben immer die Reihenfolge Phrasenkopf - Attribut, wobei die Att
 
 
 u (TITEL) B kuši-h G1 ak G2 ap-u-i-n tuni-h  
-"ich (TITEL) B baute-ich (kuši-h), den Göttern G1 und G2 - ihnen (ap) ich (u) es (i-n) - gab-ich (tuni-h)"  
+"ich (TITEL) B baute-ich (kuši-h), den Göttern G1 und G2 - ihnen (ap) ich (u) es (i-n) - gab-ich ( 𓂞 tuni-h)"  
 "ich (TITEL) baute (Bauwerk) B und stiftete es den Göttern G1 und G2"  
 
 Die enklitische Partike markiert das Ende von Phrasen und Sätzen, satzeinleitende Partikel werden in den älteren Sprachstufen nur selten verwendet.  

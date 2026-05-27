@@ -1,4 +1,6 @@
-# KAK  
+𒆕
+
+# KAK
 
 [[𒆕]] ⇔ Eck,act,axe,axle,keil  
 

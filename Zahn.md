@@ -17,6 +17,7 @@
 𒯛 𒑋 𒍦
 𜎄 𒈫 𒍝 𒄑	  	 
 𜒣   𜐇 
+𒆕 kak cac 𜒣 zack церг cerg
 
 # ivory 𓄑 𓃰
 象牙	siōng-ngà  

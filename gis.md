@@ -1,4 +1,5 @@
 [[𒄑]] giš > 𒂊 ᵍE ?  
+[[𒉿]] GESHTU 𒟻 𒟹 
 [[𒆸]] giš gish (old grapheme?)  
 𒄐	GISAL  
 𒄀	GI  

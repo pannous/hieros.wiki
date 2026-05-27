@@ -14,6 +14,8 @@
 
 𒌇 TUK take-up acquire => 𒄑𒌇 hear, ear
 
+𒉿 ≈ 𒟹 used as 𒟼 ears ≈ 𒋰 horns without base in  𒦛 𒦚 ≈ 𒦠 ? 𒧐 ≈ 𒧑 𒧊 𒝉≈𒝊
+
 𒌑𒅗𒌦 ᵛú-zu-un ву́ха vúxaⁿ 𐌰𐌿𐍃𐍉 ᵛausō οὖς ᵛoûs < گوش guš Goschen ☑ PIE!  
 𒌑𒅗𒌦 ᵛú-zu-un  𒉿 ᵛuznu אוזן / אֹזֶן ᵛózen  veshᵒⁿ  
 𒌑𒅗𒌦 ʷú-zu-un ودن widn Leviten lesen ⇔ ունկն unkn ականջ akanǰ •vucunj  

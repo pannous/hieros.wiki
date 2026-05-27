@@ -1,4 +1,5 @@
-𒆪 𒢥 𒢦 𒢧 KU Krug
+𜑳	ku 𜐺 kuʳ [[kur]]
+𒆪 𒢥 𒢦 𒢧 KU Krug 
 𒄩 𒢪 𒢫 𒢬 𒢭 KU₂ cod
 𒆬 𒢨 KU₃ KÙ KUʳ  
 

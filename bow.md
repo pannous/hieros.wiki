@@ -1,4 +1,5 @@
 🏹󵀘𐇚 󲄲 󲋼 󲋾 𒉼 𓌔 𓌓 𓌒 𓂚 𓐮 𓌕 𓀎  󳒌 󳒍 󳒎  
+𒂟 𒞎 𒞏 𒞐  𛷨 𛷩𛷪  
 
 𓋋 two bows tied horizontally  
 𓋌 two bows tied vertically  

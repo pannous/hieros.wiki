@@ -2,6 +2,8 @@
 
 𒟵 ≈ 𒇻 ᴴUDU 𒄭𒁺 hi-du hidu "sheep"  ʰaita < kaṭh [[goat]]
 
+𒇻 𛿙  𛿢  羊 󵐯 🐐 󳧔 󳧓 󳨬 󳢯 󳩎 𓃙 𓃚 𓃶  <> 羔 gāo [[goat]]
+
 𒟵 ≈ 回 ≈ 𒃢 GAZI goats / sheep 𓃙 𓃚
 𒟵 ≈ 回 ≈ 𒃢 GAZI cheese 
 𒟵 ≈ 

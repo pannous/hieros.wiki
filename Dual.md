@@ -1,5 +1,7 @@
 𓈋 In Germanic the dual is lost but traces can be seen in the rare "R" plural  
 
+𜏧𜏂𜏏𜏝𜏨 d/t
+
 [[doubling]] has special orthographic provenance:  
 
 𓏏𓏏 Teti² ≈ Tyréis 𓈋 天边 𓈌 ≈ 󴃱 𒌓 utu  󴃙 󴈗 󴌚 󴈘 󴈙 󴈚 
