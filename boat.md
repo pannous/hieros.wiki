@@ -127,3 +127,5 @@ Kahn 𓎛𓂝𓅱[[𓊞]]𓏥  кема kemə Kahn გემი ɡɛmi @𓆎([[E
 
 㫃 ᵠyǎn banner “fluttering flag” 方 fang <> Fahne
 舫 *paŋs* “boat” 艕 “boat” พ่วง pûuang “pontoon”
+
+𒭁 𒭂  ?

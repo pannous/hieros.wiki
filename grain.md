@@ -7,6 +7,8 @@
 
 𒃶 KÁM •Kimme & KAN •Korn in 𒀭𒁕𒃶 DA.GAN Dagan 𐤃𐤂𐤍 דָּגוֹן Dāgōn "The Grain"  
 
+𓇓 𒨤  ŠE 𒨌 SUM 𒋧  𒨥 𒨢 𒨣 𒊺    𒭀 𒭁 𒭂 ? 𛹘 𛹙
+
 𒊺 ŠE'um šiprim grain corn  
 𒊺 ŠE 𓎤 𓏤 𓌽 𓏥 #sšr 𓊘𓌽	শস্য śosśo!  
 

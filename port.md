@@ -5,7 +5,7 @@
 [[𒁀]]𒁍 	ba-bu 	door, gate @ Babel  
 [[𓂘]]  
 [[𓃀]]  
-
+𜄱 portion ≈  𒨢 ?
 
 𓊪 𓏏 𓎛 𓉘 𓂓 | chapel (in tomb, temple) |
 

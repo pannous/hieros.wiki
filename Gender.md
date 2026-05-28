@@ -34,7 +34,7 @@ See [[Elamite]] 𛿓𛿔𛿕𛿖𛿗𛿘𛿙𛿚𛿛𛿜𛿝𛿞𛿟𛿠𛿡  �
 𒟵𒡓 ≈ 回𜏃 males   𒧵 (juveniles wool sheep) 
 𒦡𒟵 ≈   𒊩回  females (juveniles wool sheep)
 
-𒫰 𒫲 UTUA 𒇻 UDU widder  𒫱
+𒫰 𒫲 𒪤𒡕 UTUA 𒇻 UDU widder  𒫱
 𒪪 𒪨 𒪩 𒇻𜏃 males (adult wool sheep)
 𒪤 𒇻 females (adult wool sheep)  
 𒠺 U₈ ewe  𒠻 𒠼   
