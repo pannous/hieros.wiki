@@ -155,3 +155,7 @@ Sebastiānus, name of an early Christian saint, from ancient city of Sebaste in 
 
 𒍥𒅗 zi-kir secret name
 𒍥𒅗 zi-kir zikir zikr "name, mention" @ Kurdish
+
+
+Horus ≈ Kurios? "Prince Name" vs "King Name" ?
+𛶹𛻃   ≈ male prince? ≈ 𒉣 nun נָסִיךְ 󴇙 𜑊𜑎𛿩𛶺 ni ☑<> 𒂊;𒎏  𛶹𛶺𛶻𛶼 𒝿 𒤤𒫌 ≈ 󳲌

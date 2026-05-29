@@ -57,3 +57,7 @@ See horoscope ⇔ hours ⇔ decans
 [[Halaham]] ≈ 𓉔 𓄿 𓏲 𓏛 𓏥 𓉔 𓈖  Hairu'hamun ≈ Horus Hymn  
 
 Herodotus (ii. 42) tells the same story of the Egyptian Heracles ≈ (H)Orus (𓅄 horucules!)  
+
+Horus ≈ Kurios? "Prince Name" vs "King Name" ?
+𛶹𛻃   ≈ prince? ≈ 𒉣 nun נָסִיךְ 󴇙 𜑊𜑎𛿩𛶺 ni ☑<> 𒂊;𒎏  𛶹𛶺𛶻𛶼 𒝿 𒤤𒫌 ≈ 󳲌
+
