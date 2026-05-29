@@ -5,6 +5,7 @@
 
 𒆳 𒢮 𒢯 𒢰 𒢱 𒢲 KUR
 
+KA 𒅗
 ŠAR 𒊬 < •[[SCAR]] (in) scribe  सब्ज़ sabz  
 ḪI | [[𒄭]] | ≠ [[𒆸]]  
 
