@@ -37,3 +37,4 @@ gene
 𒋢𒊒 su-ru сарпай sarpai zar @ Kurdish "vulva female genitals" <> 𓅭𓇳 ϣⲉⲣⲓ šeri ϣⲉⲉⲣⲉ soeure
 𓌢 ძმა ʒma Scham 𒉓 šàm 𒉚	sam₂  <> 
 
+𐀒 ko 𜌓 ko "cock" (vulgar)

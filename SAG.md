@@ -1,20 +1,24 @@
 # SAG
 
-𒮟
-𒮠
+𒡬𒅗 𒦘𒊕 𒦟𒊔
+
 𒊕 SAG  ≈ 𒅗 šeg 𒅝  
 𒉺 SAG3  
 𒊮 SAG4 šag4  
 
-𒛮 BU3
-𒦘 SAG
-𒦙 SAG.UKKIN
-𒦚 SAG·GESHTU
-𒦛 SAG·GESHTU
-𒦜 SAG·MA
-𒦝 SAG·NAM2
+𒮟
+𒮠
+𒦟 𒊔 SAG NUTILLU 𒬚  kiši₄ ≈ šeg 
+𒦘 𒊕 SAG
+𒡬 𒅗 KA 
+𒛮 𒅾 BU3
+
+𒦙 SAG.UKKIN 𒊕𒌺  𒦘·𒪮
+𒦚 SAG·GESHTU 𒊕𒉿  𒦘·𒟹
+𒦛 SAG·GESHTU 𒊕𒉿 𒦘·𒟻 𛶎
+𒦜 SAG·MA 𒊕𒈠  𒦘·𒣦
+𒦝 SAG·NAM₂ 𒊕  𒦘·𒤹
 𒦞 SAG GUNU
-𒦟 SAG NUTILLU 𒬚
 𒦠 SAGSHU
 
 𒩋 SHU12
@@ -22,9 +26,8 @@
 𒩏 SHUR2
 𒩐 SHUR2 𒊨
 
-𒠵 GU7
-𒡬 KA
-𒡭 KA·SAR
+𒠵 GU7 𒅥  𒅗·𒃻 𒦘𒟯
+𒡭 KA·SAR 𒅗𒊬 ≈ 𒅿  𒡬·𒦧
 
 
 𒊕 SAG sagh ⇔ ਸਾਫ਼ sāf 𒌒  

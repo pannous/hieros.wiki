@@ -10,12 +10,14 @@ p- 𐀞 pa 𐀟 pe 𐀠 pi 𐀡 po 𐀢 pu 𐀷 wa
 
 𓊪 ≈ պ ⰱ in hieratic! ⇔ 𐎜 𓇏 𓇐 bog  𓆷 ⇔ 𓋴𓃀𓏘 ше́па ⇔ 𐘫  
 
+𓊪 ≈ 𔔤 4 πετρᾰ petră πετρο petro τετρα "four" ≈ 𓊌 πέτρα pétra "stone" 𔔣 PITHOS πίθος  pot:
+
 𓊪 ≈ 𓎺 𓎻 𓐐 𓊸 "b" bowl bucket 𓃜 bock   ( Champollion )  
 𓊪 ≈ 𓈟 Brunn  
-𓊪 ≈ 𓏊 pot 𓊪 𓅮 𓊃 𓏋  
+𓊪 ≈ 𔔣 𔕷 𔖈 pa πίθος pithos 𓏊 pot 𓊪 𓅮 𓊃 𓏋  
 𓊪 ≈ 𓐦 pair  
 𓊪 ≈ 𓏡 bottle  
-𓊪 ≈ 𓏐 ≈ 𓏑 bake- ?  
+𓊪 ≈ 𓏐 ≈ 𓏑 bake- beaker?  
 𓊪 ≈ 𓍏 𓍐 𓌂 pounce beat power ?  
 𓊪 ≈ ph ≈ [[𓇦]]	flax  
 𓊪 pen 匚 fāng fence 方 万 wàn 凡 fán pan 笆	bā 𓊖 ?

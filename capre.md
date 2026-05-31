@@ -8,6 +8,9 @@
 
 𒇻 ≈ 𒆸𒈦 ≈ 𒟵 ≈ 回 ≈ 𒨔 ≈ 𒊮 SHÀ Schaf in [[Gender]] 𒧵 ...
 
+𒡱 KAB 𒆏 carpe 𓐍 𓂋 𓊪 𓂥 | 𓌂 𓂝 𓂬 𓂫 𓂪  𓂓 kar   
+𒠽 capre in  𒪧 = 𒇻 ≈ 𒪤 ≈ 𒠽 𒠾 𒠿  𒡀
+
 𒃢 GÁ×PA كَبْش kabš כֶּבֶשׂ kéḇeś 𐤊𐤁𐤔 kbš “sheeps”  𒊩𒃢 female lamb #kir₁₁ #SILA4  
 𒃢 GÁ·PA  #GAZI goat [[bock]] #GAZI cheese  #sila₄ = kabsum "capre"
 

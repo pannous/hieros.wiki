@@ -2,6 +2,10 @@
 
 󵔦而 ᵇér  ᵍᵛér gher   beard  
 
+𒛮 BU3 𒨩 
+
+𒅾 ≈ 𒍨 #ziqnu זָקָן zakán 𒨩 Zickenbart Ziegenbart жакӏьа žakʲʼa ذَقْن ḏaqn  
+
 𒅾	sum₄ ፂም ṣ́im ጢም ṭim timir < ⵜⴰⵎⴰⵔⵜ tamart > ⲙⲟⲣⲧ mort мочӏор муцӏур muc̣ur мешолга mešolga मासुरी māsurī permuted  
 
 𒅾	sum₄ 𒊨 sumur	𒅗 sumurₓ angry, furious  
@@ -11,8 +15,6 @@
 𓐍 𓃀 𓊃 𓅱 𓏏 𓁸 | beard | vs זָקָן zakán γένι géni γενειάδα schneider  
 
 𓐍 𓃀 𓊃 𓏏 𓄢 | tail | חצץ châptsats ⇔ cut חצות middle  
-
-𒅾 #ziqnu זָקָן zakán Zickenbart Ziegenbart жакӏьа žakʲʼa ذَقْن ḏaqn  
 
 𓐍 𓃀 𓊃 𓅱 𓏏 𓁸 | beard | vs 𒍨 ZIK זָקָן zakán γένι géni γενειάδα schneider 𓊃 𓅱 𓏏 sᶜwnt 
 

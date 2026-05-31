@@ -10,7 +10,10 @@ WATER roots (continuum)
 𒈠  𒀁 𒀂 𒀃 𒀄 𒀅 𒀆 𒀇 𒀈 
 
 
-𓇋 𓏏 𓂋 𓏲 𓈘 𓈇 𓏤 | river | water 𒀀𒇉 ÍD iter ≈
+𜎋 𛷶 wo 𜎖 𜎕 as syllable
+𜎍 𛷺  water 𜎌  𜎔  full word with -ter [[3]] 𓏏 𓂋 𓏲 suffix :
+
+𓇋 𓏏 𓂋 𓏲 𓈘 𓈇 𓏤 | river | water 𒀀 𒇉 ÍD iter ≈
 
 𓍇 𓏌 𓇋 𓇋 𓈘 d͡ʒuɾ ջուր ǰur aquaʳ 𒀀𒎌 water     
 

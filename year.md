@@ -3,7 +3,7 @@
 𓆵 ≈ 𓆳·𓂋 ≈ 𓇔
 𓆵 ≈ 𓇓·𓂋 ≈ 禾·人 ≈ 秂 = 年 (𓂋 raš here as person 𓂋 𓅓 𓍿 𓀀 )
 
-[[𓆵]] ⲣⲟⲙⲡⲓ 𓂋 𓈖 𓊪 𓆳 "renew" “year”  
+[[𓆵]] ⲣⲟⲙⲡⲓ 𓂋 𓈖 𓊪 𓆳 "renew" “year”   <> 𒚩 AL 𒀠 ?
 [[𓆵]] ⲣⲟⲙⲡⲓ 𓂋 𓈖 𓊪 𓆳 人禾 ren[[phyto]] ≈ 人天 Ernten
 
 720 days = 6! = 1 * 2 * 3 * 4 * 5 * 6 double year = 72 * 10 + 10 …  

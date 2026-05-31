@@ -42,7 +42,7 @@ Unfortunately these common number tablets are almost absent from egypt, so that 
 
 # Linear-Elamite Unicode range 0x1C380 …
 (vs private range 0XE000 for research conflicting with Indus ) (preliminary, use representatives!)  
-𜎀 𜎁 𜎂 𜎃 𜎄 𜎅 𜎆 𜎇 𜎈 𜎉 𜎊 𜎋 𜎌 𜎍 𜎎 𜎏 𜎐 𜎑 𜎒 𜎓 𜎔 𜎕 𜎖 𜎗 𜎘 𜎙 𜎚 𜎛 𜎜 𜎝 𜎞 𜎟 𜎠 𜎡 𜎢 𜎣 𜎤 𜎥 𜎦 𜎧 𜎨 𜎩 𜎪 𜎫 𜎬 𜎭 𜎮 𜎯 𜎰 𜎱 𜓻 𜎲 𜎳 𜎴 𜎵 𜎶 𜎷 𜎸 𜎹 𜎺 𜎻 𜎼 𜎽 𜎾 𜎿 𜏀 𜏁 𜓏 𜏂 𜏃 𜏄 𜏅 𜏆 𜏇 𜏈 𜏉 𜏊 𜏋 𜏌 𜏍 𜏎 𜏏 𜏐 𜏑 𜏒 𜏓 𜏔 𜏕 𜏖 𜏗 𜏘 𜏙 𜏚 𜏛 𜏜 𜏝 𜏞 𜏟 𜏠 𜏡 𜏢 𜏣 𜏤 𜏥 𜏦 𜏧 𜏨 𜏩 𜏪 𜏫 𜏬 𜏭 𜏮 𜏯 𜏰 𜏱 𜏲 𜏳 𜏴 𜏵 𜏶 𜏷 𜏹 𜏺 𜏸 𜏻 𜏼 𜏽 𜏾 𜏿 𜐀 𜐁 𜐂 𜐃 𜐄 𜐅 𜐆 𜐇 𜐈 𜐉 𜐊 𜐋 𜐌 𜐍 𜐎 𜐏 𜐐 𜐑 𜐒 𜐓 𜐔 𜐕 𜐖 𜐗 𜐘 𜐙 𜐚 𜐛 𜐜 𜐝 𜐞 𜐟 𜐠 𜐡 𜐢 𜐣 𜐤 𜐥 𜐦 𜐧 𜐨 𜐩 𜐪 𜐫 𜐬 𜐭 𜐮 𜐯 𜐰 𜐱 𜐲 𜐳 𜐴 𜐵 𜐶 𜐷 𜐸 𜐹 𜐺 𜐻 𜐼 𜐽 𜐾 𜐿 𜑀 𜑁 𜑂 𜑃 𜑄 𜑅 𜑆 𜑇 𜑈 𜑉 𜑊 𜑋 𜑌 𜑍 𜑎 𜑏 𜑐 𜑑 𜑒 𜑓 𜑔 𜑕 𜑖 𜑗 𜑘 𜑙 𜑚 𜑛 𜑜 𜑝 𜑞 𜑟 𜑠 𜑡 𜑢 𜑣 𜑤 𜑥 𜑦 𜑧 𜑨 𜑩 𜑪 𜑫 𜑬 𜑭 𜑮 𜑯 𜑰 𜑱 𜑲 𜑳 𜑴 𜑵 𜑶 𜑷 𜑸 𜑹 𜑺 𜑻 𜑼 𜑽 𜑾 𜑿 𜒀 𜒁 𜒂 𜒃 𜒄 𜒅 𜒆 𜒇 𜒈 𜒉 𜒊 𜒋 𜒌 𜒍 𜒎 𜒏 𜒐 𜒑 𜒒 𜒓 𜒔 𜒕 𜒖 𜒗 𜒘 𜒙 𜒚 𜒛 𜒜 𜒝 𜒞 𜒟 𜒠 𜒡 𜒢 𜓂 𜓃 𜓄 𜓅 𜓆 𜓇 𜓈 𜓉 𜓊 𜓋 𜓌 𜓍 𜒣 𜒤 𜒥 𜒦 𜒧 𜒨 𜒩 𜒪 𜒫 𜒬 𜒭 𜒮 𜒯 𜒰 𜒱 𜒲 𜒳 𜒴 𜒵 𜒶 𜒷 𜒸 𜒹 𜒺 𜒻 𜒼 𜒽 𜒾 𜒿 𜓀 𜓁 𜓎  𜓐 𜓑 𜓒 𜓓 𜓔 𜓕 𜓖 𜓗 𜓘 𜓙 𜓚 𜓛 𜓜 𜓝 𜓞 𜓟 𜓠 𜓡 𜓢 𜓣 𜓤  extra: 𜓥 𜓦  𜓧 𜓨  𜓩 𜓪 𜓫 𜓬 𜓭 𜓰 𜓱 𜓲 𜓳 𜓴 𜓵 𜓶 𜓷 𜓸 𜓹 𜓺 𜓻 𜓼 𜓽 𜓾 𜓿 𜔀 𜔁 𜔂 𜔃 𜔄 𜔅 𜔆 𜔇  
+𜎀 𜎁 𜎂 𜎃 𜎄 𜎅 𜎆 𜎇 𜎈 𜎉 𜎊 𜒝 𜎋 𜎌 𜎍 𜎎 𜎏 𜎐 𜎑 𜎒 𜎓 𜎔 𜎕 𜎖 𜎢 𜎣 𜎗 𜎘 𜎙 𜎚 𜎛 𜎜 𜎝 𜎞 𜎟 𜎠 𜎡  𜎤 𜎥 𜎦 𜎧 𜎨 𜎩 𜎪 𜎫 𜎬 𜎭 𜎮 𜎯 𜎰 𜎱 𜓻 𜎲 𜎳 𜎴 𜎵 𜎶 𜎷 𜎸 𜎹 𜎺 𜎻 𜎽 𜎾 𜎿 𜏀 𜏁 𜎼 𜓏 𜏂 𜏃 𜏄 𜏅 𜏆 𜏇 𜏈 𜏉  𜏌 𜏍 𜏎 𜏏 𜏐 𜏑 𜏒 𜏓 𜏔 𜓛 𜓜 𜓝 𜓞 𜓟 𜏕 𜏖 𜏗 𜏘 𜏙 𜏚 𜏛 𜏜 𜏝 𜏞 𜏟 𜏠 𜏡 𜏢 𜏣 𜏤 𜏥 𜏦 𜏧 𜏨 𜏩 𜏪 𜏫 𜏬 𜏭 𜏮 𜏯 𜏰 𜏱 𜏲 𜏳 𜏴 𜏵 𜏶 𜏷 𜏹 𜏺 𜏸 𜏻 𜏼 𜏽 𜏾 𜏿 𜐀 𜐁 𜐂 𜐃 𜐄 𜐅 𜐆 𜐇 𜐈 𜐉 𜐊 𜐋 𜐌 𜐍 𜐎 𜐏 𜐐 𜐑 𜐒 𜐓 𜐔 𜐕 𜐖 𜐗 𜐘 𜐙 𜐚 𜐛 𜐜 𜐝 𜐞 𜐟 𜐠 𜐡 𜐢 𜐣 𜐤 𜐥 𜐦 𜐧 𜐨 𜐩 𜐪 𜐫 𜐬 𜐭 𜐮 𜐯 𜐰 𜐱 𜐲 𜐳 𜐴 𜐵 𜐶 𜐷 𜒔 𜒕 𜒖 𜒗 𜐸 𜐹 𜐺 𜐻 𜐼 𜐽 𜐾 𜐿 𜑀 𜑁 𜑂 𜑃 𜑄 𜑅 𜑆 𜑇 𜑈 𜑉 𜑊 𜑋 𜑌 𜑍 𜑎 𜑏 𜑐 𜑑 𜑒 𜑓 𜑔 𜑕 𜑖 𜑗 𜑘 𜑙 𜑚 𜑛 𜑜 𜑝 𜑞 𜑟 𜑠 𜑡 𜑢 𜑣 𜑤 𜑥 𜑦 𜑧 𜑨 𜑩 𜑪 𜑫 𜑬 𜑭 𜑮 𜑯 𜑰 𜑱 𜑲 𜑳 𜑴 𜑵 𜑶 𜑷 𜑸 𜑹 𜑺 𜑻 𜑼 𜑽 𜑾 𜑿 𜒀 𜒁 𜒂 𜒃 𜒄 𜒅 𜒆 𜒇 𜒈 𜒉 𜏊 𜏋 𜒊 𜓠 𜒋 𜒌 𜒍 𜒎 𜒏 𜒐 𜒑 𜒒 𜒓  𜒘 𜒙 𜒚 𜒛 𜒜 𜒞 𜒟 𜒠 𜒡 𜒢 𜓂 𜓃 𜓄 𜓅 𜓆 𜓇 𜓈 𜓉 𜓊 𜓋 𜓌 𜓍 𜒣 𜒤 𜒥 𜒦 𜒧 𜒨 𜒩 𜒪 𜒫 𜒬 𜒭 𜒮 𜒯 𜒰 𜒱 𜒲 𜒳 𜒴 𜒵 𜒶 𜒷 𜒸 𜒹 𜒺 𜒻 𜒼 𜒽 𜒾 𜒿 𜓀 𜓁 𜓎  𜓐 𜓑 𜓒 𜓓 𜓔 𜓕 𜓖 𜓗 𜓘 𜓙 𜓚 𜓡 𜓢 𜓣 𜓤  extra: 𜓥 𜓦  𜓧 𜓨  𜓩 𜓪 𜓫 𜓬 𜓭 𜓰 𜓱 𜓲 𜓳 𜓴 𜓵 𜓶 𜓷 𜓸 𜓹 𜓺 𜓻 𜓼 𜓽 𜓾 𜓿 𜔀 𜔁 𜔂 𜔃 𜔄 𜔅 𜔆 𜔇  
 Currently ≈ 385 signs, up from 358  
 
 [Cuneiform Syllabary](#Cuneiform-Syllabary) representation and [correspondences](#cuneiform-correspondences) see [bottom](#Cuneiform-Syllabary)  
@@ -53,7 +53,7 @@ DOCUMENT ≈ dozen·khamsa 12·5 ≈ 𓎆 𓋴 𓏠 𓈖 ?
 in ancient IAOUEH ≈ YHWH form as shown on "Syllabary Fragment"  (tab size 4)  
 
 ---- | --- | --- | --- | --- | --- | -----  
-5·12  | 𝑰 	 | A	 | ʷO	 | U	 | EЯ   | 𜎇 øˡ ʿ  
+5·12  | 𝑰 	 | ᵛA	 | ʷO	 | U	 | EЯ   | 𜎇 øˡ ʿ  
 ------- | ------ | ----- | ------ | ------ | ---- | -----  
 Vʷ 	 | 𜐂 	 | 𜎼	 | 𜎌	 | 𜎆	 | 𜑁	 | 𜎁 𜎈  
 Wᵠ 	 | 𜐧	 | 𜐟	 | 𜒓	 | 𜒙•	 | 𜏡	 | 𜎆  
@@ -163,13 +163,14 @@ z 	𜒣	 | 𜏥	za | 𜐇	ze | 𜐎𜐌	ci | 𜎄 	zo | 𜑇	zu |
 𜏞 "proper" variants missing 𜏠 𜏡 𜏢 𜏣 OK, just uncommon representative of known cluster  
 𜓚 with stroke ≈ 𜐛𜒷 variant missing in font 𒈮  
 𜓟 ≈ 𜏪 ≈ __ Lamda 𜏔 la'medina  
+𜓟𜁚 𜁙 missing 𜁌 ≈ 𜏰 𜓛 𜓜 𜓝 
 𜎑 ≈ 𜎎 missig / unprecise?  
 🝱̂ ≈ 𜒳 ≈ 𜌿 ≈ 𜒦 𜒑 𜒒 𜒌 𜒐 𜒍 𜒎   continuum  
 
 # Added
 (not part of unicode, only private in [[font]])  
 𜔇 ≈ 𜒚 ≈ 𔒂 sar = horn (missing precise glyph!)  
-𜔆 ≈ 𜓚 ≈ 𜎷 ≈ 𜐛 ≈ 𜓻 / 𜒲  MU₂ mask masken skin # found  
+𜔆 ≈ 𜓚 ≈ 𜎷 ≈ 𜐛 ≈ 𜓻 / 𜒲  MU₂ mi mask masken skin # found  
 
 # reflecting mirror ( often not represented in font!)
 𜑽 𜑾  
@@ -244,7 +245,7 @@ z 	𜒣	 | 𜏥	za | 𜐇	ze | 𜐎𜐌	ci | 𜎄 	zo | 𜑇	zu |
 𜑶	se 𜑷	še 𜑰	šir  
 
 # cross
-𜎠:𜏕	 𜎝 𜎜 𔒴 nu  
+𜎠:𜏕	 𜎝 𜎜 𔒴 nu 𜒰
 𜎮 ≠ 𜎜 𜎝 𜎞 𜎟 𜎠 𜎭 𜓎 seem to be similar:  
 𜎼 𜏏 𜓗 𜏕 𜏑 𜓘 𜏭  
 𜓎 𜑃 𜎗 𜎘 𜎙 𜔀 𜎫  
@@ -302,7 +303,7 @@ In [[Proto-Cuneiform]] and in Elamite gunu was often [realized as a mesh](httpww
 𜈎𜈏
 𜈒𜈓
 𛼌𛼎 ?
-𜅴𜆓𜆗𜆇𜆎 ?
+𜅴𜆓𜆗𜆇𜆄𜆎 ?
 𜆛𜆜
 
 
@@ -457,12 +458,14 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 
 # K Q 	𜏌	𜐩	𜑳	𜐺	𜑤	𜐳  
 # city special  
-𜑳 kū 𜑳𜎅 kūt "guard" ḥāṭa 𓉗 Hut 𜑳𜎅𜑔 kūt.ḫ I guarded  
+𜑳 kū 𜑳𜎅 kūt "guard" ḥāṭa 𓉗 Hut 𜑳𜎅𜑔 kūt.ḫ I guarded 𒆸 
 𜐺 gu gug2 @ [[Proto-Cuneiform]] 国 국 guk  
-𜏌 𜏍 𜏎 ki ≈ 𒆠 ki (ek 1)  𓊖  
+𜏌 𜏍 𜂓 𜂋  𜏎𜁑  <>  𜂍 𜂎 𜂏 𜂐 𜂑 𜂒  𜂓 𜂔 𜂕  𜂗 𜂘 𜂙 𜂌 𜂚 𜂛 𜂖 
+𜏌 𜏍 𜏎 ki 𜂔 𜂍 ≈ 𒆠 ki (ek 1)  𓊖  
+𜏌 𜏍 𜂓 𜂋 grab @ crab   𒄈𒋰 𓆫 󵑵= 𓋿 𑁣  󲏯 󲏰  scorpion
 𜏌 ki 𐘺 𐩤 𐡒 𐤒 Q qoph 𓁷 capital 𒅗 ka  
 𜏌 ki 𜏵 𜏶 𜏷 𜏸 𜏹 𜏺 𒅆 IGI Auge eye  
-𜐩 ka 𒆳 KUR 𓊖 gar > ǧar ≈ šar  
+𜐩 ka 4 quart 𓊖 gar 𒆳 KUR  ǧar ≈ šar [[3]]
 𜐩 ≈ 𜐫 in  
 𜎺 ḫa 𒆳 KUR [[𒄯]] Ḫar Ḫur UR  
 𜓘 šo 𜓗 šu šar شهر šahr < sahar 𓊖 e.g. shahr-e sukhteh  
@@ -483,7 +486,7 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 𜎫 Le'medaⁿ 𒇻 LU'MAS 𒈦 ly lu lund land 𜏿 limit?  
 𜏏 𜏑 𜏒 𜏓 𜏕 𜏝 𜏐 𜓝 ?  
 𜒩 𜒫 see Bau 𜑣 ≈ 𜎰 ≠ 𜑠 BAD @Proto-Cuneiform > [[𒂦]] bàd baut  
-𜏘 𜏗 𜏖  
+𜏘 𜏗 𜏖 𒆸
 𜑱 𜑳 ku ko koje 𓎡 kelle kuhle quell  𓈟 𓈞 vs 𜓚 𜎷 miⁿ 
 𜑱 𜑳 ku court 𒂷 𒃣 گھر горт 𐌲𐌰𐍂𐌳 gort घर गृह gare chamber casa > 𓉔 house home yard  
 𜑱 𜑳 ku ≈ 𓉔 𒋛 < 𒆪𒊭𒊒 	ku-ša-ru shelter [[𒂡]] < casa 𒋛 < [[𒆟]] KEŠDA [[𓊨]]  
@@ -501,15 +504,15 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 𜎼 ᵛA in 𜎼𜎅𜏧 ᵛAtta 𐌰𐍄𐍄𐌰 [[father]] (𜎼 VA < PA 𓊪)  
 𜐟 𜐛 𜐜 𜐝 𜐞 𜐠 𜐡 𜐢 [wanax](king) [[wall]] 𓊆 𓉨 𓉧 𓊅 𒂦 or 𓈍 crown ?
 𜐟 ≈ [[𒑱]] [[𒉿]] WA,WE,WI < [[𒉼]]  
-𜑿 B ≈ 𜑽 𐤐 P  
+𜑿 B ≈ 𜑽 𐤐 P 𜈻 𜒀 󴃰 󴃱 󴃯 𒌓 pa 𒦎  𒖶𜈻 pot/bowl ≈ 𛴀𛴓 𒕐𒕫 in portion 𜎯
 𜑾 𜑼 𜑹 “bow” @ Indus (single + double with man!)  
+𜑹 bo 𜑽𜑾 ba 𔓁 bè 
 𜎯 bi pithos 𒁉 BI beer bottle beaker base 𓊪 𓊃 vase 𓈟 𓏊 𓏡 𓎿 𓎰 𓏋
 
 # P  𜎯  𜑾 	𜑹	𜒔	𜎩	𜐻  𜐧 𜎮
-𜎮 p  
+𜎮 p 𒉽 pap 𒦅 𒦆 𒦇  𛵍 pap 𒀀𒉽 a pipe!  𛵉 plus pan vs 𛵈 nus / mas 
 𜐻 p₂ Φ phι 𔗬 wi φ ψ Ψ 𐘚   𜑁 phe ᵠe ᵛe
-A-	𐘇	A			E			I		𐘵	O	𐘉	U		𐙆	
-𜐻 #p 𜎮 𒉽 pap 𛹦 𛹧 𜒢 𜐼 𜐻 ≈ 𜎆≈ 𒉺 PA 𐦔 SA₂  <> 𓋴 𓃀 𓇼 𜎩𛷇 separate 
+𜐻 #p 𜎮 𒉽 pap 𜄭 𜄮 𜄯 𛹦 𛹧 𜒢 𜐼 𜐻 ≈ 𜎆≈ 𒉺 PA 𐦔 SA₂  <> 𓋴 𓃀 𓇼 𜎩𛷇 separate 
 𜐣 pi   ! 𜐣 𜐤 𜐥 𜐦 𜐧 𜐨 pi feather 𒁁𒋻 πτερ  𒉿 P WE 𒑱 W 𜓒 •piek 𓆃 wing 𜐧 #w 
 𜐧 p. 𜕝 person ligature in Indus πτερ ≈ father ? 
 𜎯 pi pithos πίθος 𜎰 po pot 𓃀 𓇋 𓏏 pug 𔕯 pu 𜎰 po 𔕷 pa 𔕹 pa 
@@ -565,11 +568,12 @@ A-	𐘇	A			E			I		𐘵	O	𐘉	U		𐙆
 𜎌  Oᵇ eau 𜎔 𜎕 𜎖 𜎋 𜎍 𐘽 𐀸 we wo 𜏡 "I" "me" 𓀀 ⲙⲙⲓⲛ ⲙⲙⲓⲛⲉ
 
 # N 	𜑊𜑎	𜎂	𜎝	𜎜	𜐪	𜒉𜒇
-𜎂 𜎃 𜔄 na ( neu new : zahn 𜎄 ! )  
+𜎂 𜎃 𜔄 na ( neu new : zahn 𜎄 ! )  𔐤  𔕶 ná  𔖿 nu₂ 9
 𜎂 二 ni 𐦊 𓈖 nau proven by indus (𜙖 𜎂𒈾𜎂 two sides of river surrounding fish vs 𜎌 !) 𓂜 𒉡 𐊾  carian letter ND  
 𜎂 𐘅 NA 𐘗 NE  
 𜎠 𜎜 𔒴 nu 𐀛 ni 𐘝 NI νικύλεον [[𐀛]] @ Aegean ⇔ 𔕳 •nephew •nation 𔐊 •nous ⇔ 𔕞 𔕱 mace ⇔ 𔔭  
 𜎜 ≈ 𔒴 ≈ 𐊵 N @ Carian ≠ ψ Ψ [[9]]  
+𜎜 𜌗 𜒰
 𜑊 𜑋 𜑌 ni @ west ≈ 𜑍 𜑎 ni @ east  
 𜑊 𜑌 ⋍ 𓏠 𓈖 ni # numbers  
 𜑊 𜑋 𜑌 𜑍 𜑎 ni naós ⇔ 𐀝 nu 𐘯 NU  
@@ -588,19 +592,23 @@ A-	𐘇	A			E			I		𐘵	O	𐘉	U		𐙆
 𜎇 l la lane line lone 1  𜎇 la ⇔ 𐝁 lo 𐘁 ro row
 𜎫 li lines le'medaⁿ ⌘ 𒇻 LU'MAS 𒈦 ly lu lund land 𜏿 limit?  
 𜏻 le lentil li₃ Linse 𓎫 ⋍ 𜏵 𜏳 R  
-𜏿 lu lund Länder 𓇾 land ⇔ 𜏻 le  
-𜐔 𜐕 𜐖 𜐗 𜐘 𜐙 leaves@Harappa Linden, Länder 𜓐𜐘 ligature in Harappa => [[𓈉]] Länder (forest) lands  
+𜏿 lü •liter 𜏻 le Leermaß
+𜏿 lu lund Länder 𓇾 land ⇔ 𜏻 le
+𜌽 𜌾 𜐘 𜐙 𜐖 𜐔 𜐕 𜐗 #li leaf  lib  ♡ ...
+𜐔 li 𛺋 𜐔 𜐕 𜐖 𜐗 𜐘 𜐙 leaves@Harappa Linden, Länder 𜓐𜐘  ligature in Harappa => [[𓈉]] 
 𜓟 L λ Λ 𜓟 lamda la'medaⁿ la'medina 𜏔  
 𜓟 𔘄 𐋎 𐊣 Λ λ deLa™ de Latum ⇔ deltam 𐊣 𔘰 @ Carian  
 𜓟 ≈ 𜏯 𜏰 𜏱 𜏲 << ?  
 
 # R	𜒋	𜏊	𜎢	𜏞	𜏵	𜏳
 𓂋 ⋍ 𓎫 ≈ 𜏳 𜏴 𜏶 𜏷 𜏵 𓇳 ir  
-𜏵 𜏳 𓎫 𓂋 ⋍ 𓁹 iris 𓁹 iri ראה ra'á  
 𜏵 𜏳 日 rì 𓇳  
-𜒋 ≠ 𜓕 𓄚 𓃔 rind 𓂋 𓈖 𓇋 𓇋 𓃒 "calf"  𓂋 𓈖 𓊪 𓅱 𓆶 𓏝 young  > leugh
-𜒋 ri 𜒌 𜒍 𜒎 𜒐  ⇔ 𜔃 𐠤 re  
-𜒋 ri 𒊒 RU 𔗅 round ⇔ 𓂋 𓂝 𓇳  
+𜏵 𜏳 𓎫 𓂋 ⋍ 𓁹 iris 𓁹 iri ראה ra'á  
+𜏵𜅸	𜏳𜆓  𜏊𜀗  may just be shorthands for 𜐀𜅵 𜐁𜆻𜅹𜆝  [[rad]]
+𜒋 ri rise <> 𛸬 right ◿  ❯
+𜒋 𜒌 𜒍 𜒎 𜒐 ⇔ 𜔃 𐠤 re ≈ 𜓕𛸬 𓄚 𜂉 𓃔 rind 𓂋 𓈖 𓇋 𓇋 𓃒 "calf"  𓆶 (rare) ⇔ 𜔃 𐠤 re  牛 󵋷 🐄
+𜒋 𛸒  ri renᵠ 𓂋 𓈖 𓊪 𓅱 𓆶 𓏝 "young"  𓃶 ≈𜂉 ≈ 𓋹𓈖𓐍 @ 𓃶 *sreŋ 生 կյանք ≠ krank 
+𜒋 ri 𒊒 RU 𔗅 𜂁𜂂𜂃𜂄𜂅𜂆𜂇𜂈𜂉  <> 𜀽 <> 𒌓𜌺𜌹𜌻 ra 𓇶 𓇳 <> 𜌮
 𜒋 ≈ 𜏞 ⇔ 𜎢  
 𜏞 ru 𓇶 𒄯   right (hand?)
 𜏞 𓄟 Ramses  𓄟 𓋴 𓇳  
@@ -2020,28 +2028,26 @@ Arabic sources as late as the 10th century AD reference an
 
 [[proto-elamite]] origins already abstract so they don't explain much
 ---- | --- | --- | --- | --- | --- | -----  
-5·12  | 𝑰 	   | A 	  | ʷO	 | U	 | EЯ   | 𜎇 øˡ ʿ  
+5·12  | 𝑰 	   	| A 	  	| ʷO		 | U		 | EЯ   | 𜎇 øˡ ʿ  
 ------- | ------- | -------- | ------- | -------- | ------- | -----  
-Vʷ 	 | 𜐂𛺊 	 | 𜎼𛿺	 | 𜎌𛷺	 | 𜎆𜊩	 	 | 𜑁𛹜	 | 𜎁𛴺  𜎈𛴽
+Vʷ 	 | 𜐂𛺊 	 | 𜎼𛿺	 | 𜎌𛷺	 | 𜎆𜊩	 	 | 𜑁𛹜	 | 𜎁𛴺  𜎈𛴽 
 Wᵠ 	 | 𜐧𛷰	 | 𜐟𛷎	 | 𜒓𛽤	 | 𜒙𛽤	 | 𜏡𜁳	 | 𜎆𜊩𜋾 
-Tᴰ 	 | 𜏧𜀑	 | 𜏂𜀌	 | 𜏏𜀞	 | 𜏝𜀎	 | 𜑠𛷂	 | 𜎅𛵀  
-Sᵟ 	 | 𜐰𛽹	 | 𜒚𛽆	 | 𜎏𛸃	 | 𜏼𜀌	 | 𜐐𜀎	 | 𜑭𜑩𜑪𜉌
+Tᴰ 	 | 𜏧𜀑𛿿 	 | 𜏂𜀌	 | 𜏏𜀞	 | 𜏝𜀎𜀞 	 | 𜑠𛷂	 | 𜎅𛵀  
+Sᵟ 	 | 𜐰𛽹	 | 𜒚𛽆	 | 𜎏𛸃	 | 𜏼𜀌	 | 𜐐𛺌	 | 𜑭𜑩𜑪𜉌
 Šʰ 	 | 𜑰𛶅	 | 𜎊𛸄	 | 𜓗𜀞	 | 𜓘𜀓	 | 𜑷𜑶𛶃  	 | 𜎗𛷉  𜑐𛿹?  
-Ḫˢ 	 | 𜑯𜉌	 | 𜎽𜀴	 | 𜏇𜀖	 | 𜎼𛿺	 | 𜎺𜋒	 | 𜑐𛿹?   𜐾𛹧𜄭 𜎾𛹾𜇯𜇬𛹑ƒ
-Kᵍ 	 | 𜏌𜁑	 | 𜐩𜍏	 | 𜑳𛵷	 | 𜐺𛽑	 | 𜑤𜉍	 | 𜐳𜐲𜐵  𛹨𜄮 𒋡 𒧫 𒧊 𛸔𛸕 Kappa:  
-Pᴮ 	 | 𜎯𜄍	 |𜑾𜑿𛸐𜌺 	 | 𜑹𜉈	 | 𜒔𜄱	 | 𜎩𛷇	 | 𜐻𛹧𜄭  𜐣𛷯 𜎮𛵄 
+Ḫˢ 	 | 𜑯𜉡	 | 𜎽𜀴	 | 𜏇𜀖	 | 𜎼𛿺	 | 𜎺𜋒	 | 𜑐𛿹?   𜐾𛹧𜄭 𜎾𛹾𜇯𜇬𛹑ƒ
+Kᵍ 	 | 𜏌𜂓	 | 𜐩𜍏	 | 𜑳𛵷	 | 𜐺𛽑	 | 𜑤𜉍	 | 𜐳𜐲𜐵  𛹨𜄮 𒋡 𒧫 𒧊 𛸔𛸕 Kappa:  
+Pᴮ 	 | 𜎯𜄍	 |𜑾𜑿𛸐𜌺 	 | 𜑹𜉇	 | 𜒔𜄱	 | 𜎩𛷇	 | 𜐻𛹧𜄭  𜐣𛷯 𜎮𛵄 
 M 	 | 𜓚𛻭	 | 𜏠𜁲	 | 𜎎𛸇	 | 𜎷𛻧	 | 𜎥𛵏𛵋 	 | 𜏐𜁆 𜏔𜁎  𜏚𜏩  
 N	 | 𜑊𜑎𛿩𛶺	| 𜎂𛴾	 	 | 𜎝𜈒	 | 𜎜𜈓	 | 𜐪𛸩	 | 𜒉 𜒇   𜑽   𜀻𜀮ƒ
-L	 | 𜐙𜌽	 | 𜎇𛵅 	 | 𜏻𜆛	 | 𜏿𜆇	 | 𜎫𜇵	 | 𜓟𜁚 𜁙
-R	 | 𜒋𜂉	 | 𜏊𜀗	 | 𜎢𜊯	 | 𜏞𜁵	 | 𜏵𜅸	 | 𜏳𜆓  
-Zᶜ 	 | 𜑅𛽑  	 | 𜏥𜁺	 | 𜎄𛵓	 | 𜑇𛽒	 | 𜐇𜐎𛻛𛸛 | 𜒣𛺄  
-
-Pᴮ 	 | 𜎯𜄍	 |𜑾𜑿𛸐𜌺 	 | 𜑹𜉈	 | 𜒔𜄱	 | 𜎩𛷇	 | 𜐻𛹧𜄭  𜐣𛷯 𜎮𛵄 
+L	 | 𜐙𜌽	 | 𜎇𛵅 	 | 𜏻𜆛𜆒 	 | 𜏿𜆄	 | 𜎫𜇵	 | 𜓟𜁚 𜁙 𜁌	
+R	 | 𜒋𜂉	 | 𜏊𜀗	 | 𜎢𜊯	 | 𜏞𜁵𜀶?	 | 𜏵𜅸	 | 𜏳𜆓  𜐀𜐁 𜅵 𜆻𜆝 𜅹
+Zᶜ 	 | 𜑅𛵮 	 | 𜏥𜁺	 | 𜎄𛵓	 | 𜑇𛽑	 | 𜐇𜐎𛻛𛸛 | 𜒣𛺄  
 
 Linear-B aligned (vowels changed!)
 P 	𜐻 PA 	𛸐•PE 	𜒕	PI 	𜑾	PO	𛷇	PU
 P-	𐘂 PA 	𐙠 •PE	𐘢	PI 	𐘊	PO	𐘫	PU
-N-	 𜎂  NA 	𜑎 NE  	𜎜 NI 	𜐪•NY 	𜈓 NU  𜎜 •NÆ
+N-	 𜎂  NA 	𜑍 NE  	𜎜 NI 	𜐪•NY 	𜈓 NU  𜎜 •NÆ
 N-	 𐘅 NA 	𐘗 NE 	𐘝 NI 	𐘩•NY 	𐘯 NU  𐀚 𐙊•NÆ  
 k- 	𜑤 ka 	𜐩 ke 	𜏇 ki 		𜌓 ko 	𒧫 ku  
 k- 	𐀏 ka 	𐀐 ke 	𐀑 ki 		𐀒 ko! 	𐀓 ku  

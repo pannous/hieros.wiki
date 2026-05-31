@@ -7,14 +7,14 @@
 囗 kou kʲap@Luri Klappe Kehle  
 𒅗 kùl @ Sudanic 𒅲	KA×LI  
 𒅗 pû.kù beak baki@Hausa 
-𒅗 pû pheme fum bii apa @Chad ʔaf @Cush
+𒅴 pû pheme fum bii apa @Chad ʔaf @Cush
+𒅤	pu₃ fom in Fomalhaut "mouth of fish" 𜂼 𜏇 ḥūt ≈ [[cod]] "fish" 𜃃 𜎽 ħa 𒄩 𒢪 𒢭 ≈𜂣
 al'pu > a'phu > afu አፍ af open  
 le'pu lip  
 𒉿𒄿 PIᴿIˢ ƥresse "mouth" Fresse (lost plural) π 𓂋  
 𒉿𒄿𒋙𒉡 pi-i šú-nu Phressen "their mouths"  ( plural pronoun )  
 
 𓅮 𓂋 faši fresse @ Hurrian ( 𓂋 os)  
-
 
 
 

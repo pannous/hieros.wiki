@@ -12,6 +12,9 @@
 
 囗 ≈ ㅂ ≈ 𓎟 kuhle/kehle/hole 𓎡 ⇔ gurgel  
 
+𐦑  KHA! 𒅗 KA kǒu 口  𓂋 kern ↔ 𐦑 𓁹 𒅆 IGI ≈  𐦏 𓁽 𓁹 iri  𓂀 'Ra' @ Meroitic
+𒃸 KAR₂ kurga курга 𓂋 Gurgel in 𒅗 𒅴 𒅤 pûm pheme [[π]]-[[mouth]] 
+
 𒆂 giguru₃ @ Gurgel "swallow"  
 
 𒃮 GABA < kilp < •Karba thorax 𓇥𓂋 Grenze krūškurvis կրծքավանդակ krckʿavandak կուրծք kurckʿ Gurgel  

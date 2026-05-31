@@ -1,6 +1,6 @@
 IE *part-* 'to divide' > separate ⇔ [[break]]  
 
-𜑹𛴞𜉇 𜊊 𓄋 𓃜 𓃝 𓃵 𓃶 𓃒 [[bull]] [[bock]]
+𜑹𛴞𜉇 #po 𜊊 𓄋 𓃜 𓃝 𓃵 𓃶 𓃒 [[bull]] [[bock]]
 𜐻 p. 𜑺 𜑼 𜑻 𜑾 𜑿 pa 𜑹 pu 𜑿 π perimeter
 [[𒁁]] bař / BÀD ⋍ [[𓄋]] part 𓄋𓊪𓏲𓏏𓏴𓀁 open  
 [[𒄬]] bur₈ buru₈ buruˢ pars buru™ part  

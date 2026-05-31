@@ -9,7 +9,10 @@
 Gothic: 𐌳𐌰𐌿𐍂 n (daur), 𐌷𐌰𐌿𐍂𐌳𐍃 f (haurds) < врата f (vrata) rotate √Rad  
 Armenian դուռ duṙ դուռն duṙn ⇔ [[turn]]  
 
+𜏊𜀗  𜐀𜅵 𜐁𜆻𜅹𜆝 ?
+
 𓊪 𓄡 𓂋 𓏏 𓄶 𓇳 pasharad [[π]]"circle" ⇔ [[9]] new  
 𓊪 𓄡 𓂋 𓏏 𓄶 𓇳 paćrad [[𓐍]] kraḍ Kreis  
 
 𓇋 𓄿 𓐍 𓅱│ jꜣkhw  │ radiance │ Lat. augeō, Gk. αὐγή "radiance"  
+

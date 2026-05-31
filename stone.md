@@ -59,6 +59,9 @@ remnants of some lost syllable xor article
 𓃀 𓇋 𓏏 𓊌 | block (of stone) |  ⇔ 𒌒𒄣 	ᶜup-qu 	block  
 [[𓅙]] 𓃀 𓏏 𓊌 brick ⲧⲱⲃⲉ tōbe ጡብ ṭub طُوبَة ṭūba 𑐀𑐟𑐥𑐵 atapā adobe tubali tube > τούβλο toúvlo = Tölpel (blockhead) ☑  
 
+# four
+𓊌 𓊪 口 ㅂ quarts 
+𓊌 𔔤 4 πετρᾰ- petră πετρο- petro τετρα- τεθρ- tethr "four"
 𔔣 𔔤 𓊪 𔔢 𔔥 𔔦 pétra ⇔ 𔖃 𔖈 𔖂 pa [[POT]] 𔕾 PITHOS πίθος pa.zi 𔖈𔕻 zi •TH θ  
 
 [[𒂍]] beith  

@@ -10,11 +10,12 @@ See [[Elamite]] 𛿓𛿔𛿕𛿖𛿗𛿘𛿙𛿚𛿛𛿜𛿝𛿞𛿟𛿠𛿡  �
 𜉗 sheep 𜈽 female + 𛵉 male 𜈽
 𜈽 female adult sheep 𜈾𜉄𜉅𜉆𜉇𜉈𜉉𜉊𜉋𜉌𜉍𜉎𜉏 ?
 𜈿  female juvenile sheep 𜈿𜉀𜉁𜉂𜉃   𛵖 ≈ 𒪥 
-𛵉 male adult sheep 𛵈 𛵇 𜉗?   𓄌 ⋍ 𓏴   𛵍 𛵎
+𛵉 male adult sheep 𛵈 𛵇 𜉗?   𓄌 ⋍ 𓏴   𛵍 𛵎  𜍂?
 𛵊 male juvenile sheep  𛵋𛵌 𒇻𛵆 卍 luck 𜍉
 𜊊 male adult goats 𓄋 𜑹𛴞𜉇 [[part]] bull bock  𜊏𜊐𜊑𜊘𜊙𜊚 ... 𜊎 𜊒𜊓 :
 𜊌 male juvenile goats  𜊋𜊖 𜊗 𜊍𜊔𜊕 𜉩
-𜊛𜊠 ? 𜊞𜊜𜊝𜊞𜊟𜊡𜊢𜊣𜊤𜊥𜊦𜊧𜊨 ?
+𜊛𜊠 ? 𜊞𜊜𜊝𜊞𜊟𜊡𜊢𜊣𜊤𜊥𜊦𜊧𜊨 ? ≈
+𛸒 𜂉 𜒋 ri •rind ren "young" 𓂋 𓈖 𓇋 𓇋 𓃔 | calf 
 𜉤𜉥𜉦𜉧
 𜉪𜉫𜉬𜉭 pen?
 𜉐 horn ...𜉑𜉒𜉔𜉖𜉗𜉘𜉙𜉚𜉛𜉜𜉝𜉟𜉠𜉡𜉢𜉣 𜊅𜊆𜊇𜊈𜊉
@@ -23,6 +24,8 @@ See [[Elamite]] 𛿓𛿔𛿕𛿖𛿗𛿘𛿙𛿚𛿛𛿜𛿝𛿞𛿟𛿠𛿡  �
 
 𜊠𜊡𜊢𜊣  𒀫/𒉒 vulgar hips 𒀭 anus 𒊩 vagina vs 𜌓 ≈ 𓂸 ?
 𜊠𜊡𜊢𜊣 𒉒  𒥒𒥓𒥥𒥦𒥚𒥡𒥔𒥕𒥘𒥙𒥛𒥝𒥞𒥟𒥠𒥢𒥣𒥤𒥧𒥨
+
+𒨼 𒨹 SHITA₁ 𒋖 𒨺 𒨻 ??
 
 𒄭 he 𒡒 𒡓 "male" ≈  𒋓 𒉢 𒥮 	pil₆  <> 𒕐 𒠠 𓈙 𒄑 giš  𒤈
 𒄭 hi < 𜎼 Vieh 𛿺 in  𜎼𜎅𜏧 ᵛAtta 𜎼𜏂𜎼 father (𜎼 VA < PA 𓊪 )  
