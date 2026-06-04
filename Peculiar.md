@@ -163,3 +163,5 @@ qırmısqa ≈ formaica  ( [[ant]] )
 # ᶜw <> p
 🐔 gallo 🐤 gallina [[peculiar]] que  
 𓅱 pollo pollino pollito 🐥 🐣 who  
+
+𓐓 𴵋 𴵌 𓐔  sqr/spr (smite) Smiting-Blade  
