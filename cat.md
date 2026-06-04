@@ -2,6 +2,8 @@
 𓃠 󲁳 [[Cretan]]  
 𔑭 𔑫 𔑬 Anatolian  
 
+𴎷𴎸𴎹𴎺𴎻𴎼𴎽𴎾𴎿
+
 𐙁 MA 󲍲 mao 猫 maō 𓏇𓇋𓅱𓃠 miuw  
 
 𓄂 [[𓄖]] 𒁇𒅗𒌅 	war-ka-tu rear  

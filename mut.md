@@ -1,4 +1,4 @@
-𓅑 ≈ 𓅐 ≈ 𓆂  
+𓅑 ≈ 𓅐 ≈ 𓆂  𴙕𴙖𴙘
 [𓅐](𓅐) Mutter Mother Nature  
 [𓅐](𓅐) [Musen](Musen) [𓄟](𓄟)  
 [𓍝](𓋬) Maat Maß 𓐙𓏏𓏛 mWahrheit  
