@@ -8,7 +8,7 @@
 
 𒮟
 𒮠
-𒦟 𒊔 SAG NUTILLU 𒬚  kiši₄ ≈ šeg 
+𒦟 𒊔 SAG NUTILLU 𒬚  kiši₄ ≈ šeg ≈ 𓋺  𓋺   𓋻   𓋼  𳋼 shade
 𒦘 𒊕 SAG
 𒡬 𒅗 KA 
 𒛮 𒅾 BU3

@@ -1,4 +1,4 @@
-[𓄣](𓄣) ♡  heart
+[𓄣](𓄣) ♡  heart 𓄤
 [[𔖂]] za 𔖪𔖱𔖪 za-r-za  𒍜 .𒍝𒀀𒅈𒍝  {UZU}zārza heart @Luwian #COR  
 
 𔖂 za 𓄣 ♡ COR heart L341 ⇔ 𔕙 ḫu •ḫor ⇔ heart 𔖃 •co ≠ L333  

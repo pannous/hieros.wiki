@@ -1,5 +1,7 @@
 𒦄 𒦃 PAD [[pot]] Fass vase 𜐆 𜐂 𜐅 𜐎
 
+𓎸 𓎹 𴄚
+
 𓃀 𓇋 𓏏 𓎸 •pot ποτήρ potḗr ⲁⲫⲟⲧ aphot "vase" Topf deep [[reverse]] ⇔ [[cup]] [[jar]]  
 𓃀 𓈞 𓏏 𓎸  
 

@@ -3,6 +3,7 @@
 [[𓎛]] 𓎝 hair  
 [[𓁶]]𓊪 topHerr 󳜔  
 [[𓁷]] op/Herr/car/put  
+[[𓆰]] herb
 [[𓁸]] hair  
 [[𓎝]] whirl WaiH(t) chron crown  
 [[𓅃]] HOR  

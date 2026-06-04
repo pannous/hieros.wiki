@@ -9,7 +9,7 @@
 
 𒆳 mat medina  
 𜏔	m… 	𜏠	ma 𜎥𜎦	me  𜓚	mi  𜎎𜎐	mo 𜎷	mu  
-𔗘 mi 𓊕 ma[[don]]  
+𔗘 mi 𓊕 ma[[don]]  𓈇 𴄇!
 𔗗 𐙁 MA 𔗗𔗎𔗏𔗐𔓯𔐤 •ma.di.ni.i.na medina™  
 𔗖 𔔂𔖻 mi…  
 𔔂 #URBS city ☑ 𔔃𔔄𔔅 𓏚 𓏙 𒆠 𓊖 𒆳 𔘙 ger dagger  

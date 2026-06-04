@@ -1,3 +1,5 @@
+𓊟 𳊟 ship 𓇓𓊪
+
 [𓊝](𓊝) [[𓊞]] [𓊛](𓊛) [𓊜](𓊜) [𓊠](𓊠) [[𓏝]]? [[𓊡]][𓅱](𓅱)  
 SHIP/[[BOAT]]  shâphoina سفينة phønit 般 pan > bo'at  𐇨	SHIP @ pont π 𓈖 / 𓎛 𓃀 𓃀 𓈅 𓈗 𓈘
 

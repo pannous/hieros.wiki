@@ -16,6 +16,9 @@ The Halahams seem to be intricately connected to hymns, songs and jubilations:
 𓎛 𓂝 𓀠 𓏜 | rejoice | 𒄾 ḪUL₂
 𓎛 𓂝 𓀠 𓏜 | rejoice | ḥꜥꜥ 𓂓 χαρά khará hurrah hurray  PIE *ǵʰers- "to be glad" 
 
+𓎛 𓎿 𓏏 𓏮 𓀁 | praise | חמד ح م د   ḥ-m-d  al Ham'd'ullah  
+𓎛 𓎿 𓏏 𓏮 𓀁 | praise | #ḥz 𐌷𐌰𐌶𐌴𐌹𐌽𐍃 f hazeins •ḥitraf  إِطْرَاء ʔiṭrāʔ  तारीफ़ tārīf
+
 𓉔 𓇋 𓇋 𓉔 𓈖 𓏌 𓅱 𓀤 | jubilate | •hailhamunur    
 
 𓎛 𓇳 𓎱 𓃀 | festival | harahampel ? 𓎳

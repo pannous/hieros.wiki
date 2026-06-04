@@ -1,5 +1,7 @@
 ## CUT ⇔ [[CHOP]] ϣⲱⲡ
 
+𓌫 𳌫 <> 𓂸 𳂸 cazzo ⚠️
+
 𜐲 𜐵 𜐶 𛹨  <> 𛹢 ≈ 𒄞 GUD vs 𛹧  𛹦 [[part]] 
 
 𒄠𒄩𒍝 am.KU₆ZA "(I) cut, divide"

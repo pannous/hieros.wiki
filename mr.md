@@ -2,3 +2,4 @@
 [[𓈘]] Amur 𓌸 𓂋
 𓍋 in Narmer Semerkhet  
 𜅇 overseer
+𓄂
