@@ -8,7 +8,7 @@ see [[gender]]
 
 [[𒄾]] KUŠ₈ ≈ kvš כבש keves 🐑  <>  𓐍 𓃀 𓏴 𓀤  
 
-𓋴 𓇋 𓎛 𓃶  šarīf شريف "noble"  
+𓋴 𓇋 𓎛 𓃶  šarīf شريف "noble"    𓃙 𳃙 ...f 𴂪
 
 𓋴 𓃜 𓃛 | sheep, ram | ⲉⲥⲱⲟⲩ ˢcwoƒ Schaf 𓃙  
 𓋴 𓃜 𓃛 | sheep, ram | ⲉⲥⲱⲟⲩ ˢcשoƒ scšoƒ 𓃙  

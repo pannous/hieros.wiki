@@ -1,4 +1,4 @@
-𓏏 t ṭ ṯ ţ ț ƫ tz ŧ δ Þ ʧ  𓏏𓏏 tit 𐇖 ti
+𓏏 𴂻 t ṭ ṯ ţ ț ƫ tz ŧ δ Þ ʧ  𓏏𓏏 tit 𐇖 ti
 
 𓍿 tc 𐘳 TA 𐀲 ta 𐀳 te 𐀴 ti 𐀵 to 𐀶 tu  
 
@@ -14,6 +14,7 @@ t       𓏏 Tell/Delle/citadel [[𓊘]]
 ta  [[𓏝]] [[𓇿]] 𓋱 ⇔ ter 𓇾 [[3]]  
 two [𓈇](𓈇) tawi [𓏮](𓏮) [[2]]  
 ten [[𓎆]] 𐘠 TI 𐠯 ti	 𔖪	 za 𔖩 	zi ᑎ ti ﬨ tav ח het Ո vo ᙁ  ⌒◠ᴖᣕᵔᐢ∩⋂𝉅 
+𓅂 tywʳ ≈ 𓅷 ṯꜣʸʷʳ
 𐀴 ti 𐠯 ti  
 tz      𓏏 tits 𓏏𓏏[[𓂑]][[𓂒]] ••  
 th⇨s 	𓏏  

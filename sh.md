@@ -1,7 +1,7 @@
 𒊺 ∑ 𐤔 𐤑 ש  
 [[𓆄]] ß s sh ʃ ꭍ ᶴ (ESH alt+b)  
 [[𓆷]] 𐤑 𐤔 	ש #sA [𓇐](𓇐) #sm swamp [𓇏](𓇏) #sxt scot  
-[[𓈙]] SCH SH TS SP ⇔  
+[[𓈙]] SCH SH TS SP ⇔ 𴂷 𒂷 
 [[𓊌]] таш spat stone ≈ 𒊕 SAĜ  
 [[𓋷]] #siA 识 shír savoir 𓋴𓄿𓋷𓀁  𓊃[𓈙](𓈙)𓄿𓏜  zhī® 知 👁 [𓁹](𓁹) see  
 [[𓁸]] s[[hair]] tress [[3]] 𓇾  

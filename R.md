@@ -1,4 +1,4 @@
-𒊑 𓂋 ꝛ 
+𒊑 𓂋 ꝛ 𴂯 ≠ 𓏏 𴂻
 𒅕 IR ≈ 𐘡 EЯ 
 𐎠 ā® in 𐎧𐏁𐎠𐎹𐎰𐎡𐎹 xšāyaθiya •xsaratyan [[sultan]]  
 r ≈ l   ɽ ƪ ł ƚ ɿ  

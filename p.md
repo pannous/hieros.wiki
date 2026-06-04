@@ -1,4 +1,4 @@
-𓊪 𒉺 𓃀 𓃀 pod pair 𒉺𒂅 PA.DUN₃ piemont foothills  
+𓊪 𴂩 𒉺 𓃀 𓃀 pod pair 𒉺𒂅 PA.DUN₃ piemont foothills  
 
 p- 𐀞 pa 𐀟 pe 𐀠 pi 𐀡 po 𐀢 pu 𐀷 wa  
 
@@ -8,9 +8,10 @@ p- 𐀞 pa 𐀟 pe 𐀠 pi 𐀡 po 𐀢 pu 𐀷 wa
 𓊪 П п phe 𐩰 FE   	  Wᵒ weir,well,warka  
 𓊪 П <> 叵	pǒ	不 bù
 
-𓊪 ≈ պ ⰱ in hieratic! ⇔ 𐎜 𓇏 𓇐 bog  𓆷 ⇔ 𓋴𓃀𓏘 ше́па ⇔ 𐘫  
+𓊪 𴂩 ≈ պ ⰱ in hieratic! ⇔  𓈉 𴄈 𐎜 𓇏 𓇐 bog  𓆷 ⇔ 𓋴𓃀𓏘 ше́па ⇔ 𐘫  
 
-𓊪 ≈ 𔔤 4 πετρᾰ petră πετρο petro τετρα "four" ≈ 𓊌 πέτρα pétra "stone" 𔔣 PITHOS πίθος  pot:
+
+𓊪 ≈ 𔔤 4 𴂩 πετρᾰ petră πετρο petro τετρα 1+3 𴂩 "four" ≈ 𓊌 πέτρα pétra "stone" 𔔣 PITHOS πίθος  pot:
 
 𓊪 ≈ 𓎺 𓎻 𓐐 𓊸 "b" bowl bucket 𓃜 bock   ( Champollion )  
 𓊪 ≈ 𓈟 Brunn  

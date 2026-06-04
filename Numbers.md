@@ -904,16 +904,31 @@ hyi er ᶴḥan miⁿ qvin 𐩥 šeṯ ar™ 𓊪𓋴𓆓 ten 𐩩 أَحَد ʔ
 𓏏 𓈖 𓏌 𓅱 𓏛 𓏥 | number | tnw Lat. census; Lat. turnus "turn"; PIE *ten-* "to stretch" (counting as extending)
 
 𒄿𒉆𒁍𒌑 i-nam-bu-u2 inambū number/name? "proclaim"
+	
 
 # Proto-Cuneiform 𒕚 ≈ 𒕁
-𒕐 𒕑 𒕒 𒕓 𒕔 𒕕 𒕖 𒕗 𒕘 𒕙 𒕚 𒕛 𒕜 𒕝 𒕞 𒕟 𒕠 𒕡 𒕢 𒕣 𒕤 𒕥 𒕦 𒕧 𒕨 𒕩 𒕪 𒕫 𒕬 𒕭 𒕮 𒕯 𒕰 𒕱 𒕲 𒕳 𒕴 𒕵 𒕶 𒕷 𒕸 𒕹 𒕺 𒕻 𒕼 𒕽 𒕾 𒕿 𒖀 𒖁 𒖂 𒖃 𒖄 𒖅 𒖆 𒖇 𒖈 𒖉 𒖊 𒖋 𒖌 𒖍 𒖎 𒖏 𒖐 𒖑 𒖒 𒖓 𒖔 𒖕 𒖖 𒖗 𒖘 𒖙 𒖚 𒖛 𒖜 𒖝 𒖞 𒖟 𒖠 𒖡 𒖢 𒖣 𒖤 𒖥 𒖦 𒖧 𒖨 𒖩 𒖪 𒖫 𒖬 𒖭 𒖮 𒖯 𒖰 𒖱 𒖲 𒖳 𒖴 𒖵 𒖶 𒖷 𒖸 𒖹 𒖺 𒖻 𒖼 𒖽 𒖾 𒖿 𒗀 𒗁 𒗂 𒗃 𒗄 𒗅 𒗆 𒗇 𒗈 𒗉 𒗊 𒗋 𒗌 𒗍 𒗎 𒗏 𒗐 𒗑 𒗒 𒗓 𒗔 𒗕 𒗖 𒗗 𒗘 𒗙 𒗚 𒗛 𒗜 𒗝 𒗞 𒗟 𒗠 𒗡 𒗢 𒗣 𒗤 𒗥 𒗦 𒗧 𒗨 𒗩 𒗪 𒗫 𒗬 𒗭 𒗮 𒗯 𒗰 𒗱 𒗲 𒗳 𒗴 𒗵 𒗶 𒗷 𒗸 𒗹 𒗺 𒗻 𒗼 𒗽 𒗾 𒗿 𒘀 𒘁 𒘂 𒘃 𒘄 𒘅 𒘆 𒘇 𒘈 𒘉 𒘊 𒘋 𒘌 𒘍 𒘎 𒘏 𒘐 𒘑 𒘒 𒘓 𒘔 𒘕 𒘖 𒘗 𒘘 𒘙 𒘚 𒘛 𒘜 𒘝 𒘞 𒘟 𒘠 𒘡 𒘢 𒘣 𒘤 𒘥 𒘦 𒘧 𒘨 𒘩 𒘪 𒘫 𒘬 𒘭 𒘮 𒘯 𒘰 𒘱 𒘲 𒘳 𒘴 𒘵 𒘶 𒘷 𒘸 𒘹 𒘺 𒘻 𒘼 𒘽 𒘾 𒘿 𒙀 𒙁 𒙂 𒙃 𒙄 𒙅 𒙆 𒙇 𒙈 𒙉 𒙊 𒙋 𒙻 𒙼 𒙽  𒙾 𒙿 𒚀 𒚁 𒙌 𒀸 𒚂 𒚃 𒚄 𒙍 𒚅 𒙎 𒚆 𒙏 𒙐 𒙑 𒙒 𒙓 𒙔 𒙕 𒙖 𒙗 𒙘 𒙙 𒙚 𒙛 𒙜 𒙝 𒙞 𒙟 𒙠 𒙡 𒙢 𒙣 𒙤 𒙥 𒙦 𒙧 𒙨 𒙩 𒙪 𒙫 𒙬 𒙭 𒙮 𒙯 𒙰 𒙱 𒙲 𒙳 𒙴
+	N01 𒕐 𒕑 𒕒 𒕓 𒕔 𒕕 𒕖 𒕗 𒕘 N08 𒕙 𒕚 𒕛 𒕜 𒕝 𒕞 𒕟 𒕠 𒕡 N14 𒕢 𒕣 𒕤 𒕥 𒕦 𒕧 𒕨 𒕩 𒕪 N34𒕫 𒕬 𒕭 𒕮 𒕯 𒕰 𒕱 𒕲 𒕳 N48 𒕴 𒕵 𒕶 𒕷 𒕸 N45 𒕹 𒕺 𒕻 𒕼 𒕽 𒕾 𒕿 𒖀 𒖁 𒖂 𒖃 𒖄 𒖅 𒖆 𒖇 𒖈 𒖉 𒖊 𒖋 𒖌 𒖍 𒖎 𒖏 𒖐 
+	Missing: 𒖇Land area𒖑 𒖒 𒖓 𒖔 𒖕 𒖖 𒖗 𒖘 𒖙 
+	Bisexagesimal 𒖚 𒖛 𒖜 𒖝 𒖞 𒖟 𒖠 𒖡 𒖢 𒖣 𒖤 𒖥 𒖦 𒖧 𒖨 𒖩  with N08, N01, N14, and N34.
+	4th BC grain capacity 𒖪 𒖫 𒖬 𒖭 𒖮 𒖯 𒖰 𒖱 𒖲 𒖳 𒖴 𒖵 𒖶 𒖷 𒖸 𒖹 𒖺 𒖻 𒖼 𒖽 
+	System S' sexagesimal 𒖾 𒖿 𒗀 𒗁 𒗂 𒗃 𒗄 𒗅 𒗆 𒗇 𒗈 𒗉 𒗊 𒗋 𒗌 𒗍 𒗎 𒗏 𒗐 
+	System B* bisexagesimal 𒗑 𒗒 𒗓 𒗔 𒗕 𒗖 𒗗 𒗘 𒗙 𒗚 𒗛 𒗜 𒗝 𒗞 𒗟 𒗠 𒗡 𒗢 𒗣 𒗤 𒗥 𒗦 𒗧 𒗨 𒗩 
+	System Š' malted barley 𒗪 𒗫 𒗬 𒗭 𒗮 𒗯 𒗰 𒗱 𒗲 𒗳 𒗴 𒗵 𒗶 𒗷 𒗸 𒗹 𒗺 𒗻 𒗼 𒗽 
+	System Š''  emmer 𒗾 𒗿 𒘀 𒘁 𒘂 𒘃 𒘄 𒘅 𒘆 𒘇 𒘈 𒘉 𒘊 𒘋 𒘌 𒘍 𒘎 𒘏 𒘐 𒘑 𒘒 𒘓 𒘔 𒘕 𒘖 𒘗 𒘘 𒘙 𒘚 𒘛 𒘜 𒘝 𒘞 𒘟 𒘠 𒘡 𒘢 
+	System Š* barley 𒘣 𒘤 𒘥 𒘦 𒘧 𒘨 𒘩 𒘪 𒘫 𒘬 𒘭 𒘮 𒘯 𒘰 𒘱 𒘲 𒘳 𒘴 𒘵 𒘶 𒘷 𒘸 𒘹 𒘺 𒘻 𒘼 𒘽 𒘾 𒘿 𒙀 𒙁 𒙂 
+	UR IV 'EN' 𒙃 𒙄 𒙅 𒙆 𒙇 𒙈 𒙉 𒙊 𒙋 
+	UR I-II 𒙕 𒙵 𒙌𒙍 𒙎  𒙏 𒙐 𒙑 𒙒 𒙓 𒙔 𒙖 𒙗 𒙘 𒙙 𒙚 𒙛 𒙜 𒙝 𒙞 𒙟 𒙠 𒙡 𒙢 𒙣 𒙤 𒙥 𒙦 𒙧𒙶 𒚆 𒙷 𒙸 𒙹 𒙺 𒚄 𒚅 𒙻 𒙼 𒙽  𒙾 𒙿 𒚀 𒚁  𒚂 𒚃   𒙨 𒙩 𒙪 𒙫 𒙬 𒙭 𒙮 𒙯 𒙰 𒙱 𒙲 𒙳 𒙴
 
 𒯬 𒯭 𒯮 𒯯 𒯰 𒯱 𒯲 𒯳 𒯴 𒯵 𒯶 𒯷 𒯸 𒯹 𒯺 𒯻 𒯼 𒯽 𒯾 𒯿  𒯨 𒯩 𒯪 𒯫 
 
+# Sumerian
+𒕙½ 𒕐1 𒕢 10 𒕫 60 𒕴 600 𒕹 3600 Shared Sumerian Sexagesimal
+  𒕐1 𒕢 10 𒕫 60 𒖚 120 𒖣𒖊 1200  Shared Sumerian Bisexagesimal 
+
 # Proto-Elamite 𜉇 ≠ 𒖪
-𛴄½𛴀1𛴆10𛴓 60𛴝 600𛴚 3600  Shared Sumerian Sexagesimal S inanimate
+𛴄½𛴀1𛴆10𛴓 60𛴝 600𛴚 3600  Shared Elamite Sexagesimal S inanimate
 𛴀1𛴆10 𜋾 100𛴡 1000𛴤 10000 Decimal D  animals & laborers
-𛴀1𛴆10 𛴓 60𛴞 120𛴢 1200 Bisexagesimal B grain rationing
+𛴀1𛴆10 𛴓 60𛴞 120𛴢 1200 Bisexagesimal B grain rationing  
 𛴁 1𛴇 10 𛴔 60𛴋120 𛴣 1200 Bisexagesimal B#
 𛴙𛴐𛴍𛴊𛴖⅕ 𛴀1𛴆6  𛴚 60 𛴓180 𛴝1800 Capacity C ⚡️
     𛴑𛴎𛴋𛴗⅕ 𛴁 1𛴇 6 𛴛 60𛴓180 ⚡️  Capacity C#  𛴦𛴩𛴫

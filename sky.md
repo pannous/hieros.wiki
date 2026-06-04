@@ -1,5 +1,7 @@
 𒀭 •Tingir 天 [[Tian]] ≈ tanrı "god" ≈ Tengeri "sky"
 
+𓇯 𴄂 sky 𜑰 𜑵 shī 尸 ㄕ 户 戸 戶 尺 chǐ
+
 𓊪 𓏏 𓇯 𓀭 Ptah sky father pater Petrus ⲡⲉ pe  
 𓊪 𓏏 𓇯 𓀭 Petrus > weather दिवि ftvi > [[ि]] divi [[deus]] taivas 𓇯 𓏏 𓊪 тӳпе “sky”  
 

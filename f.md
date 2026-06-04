@@ -1,4 +1,4 @@
-F 𓇋 f 𓆑 ƒ [𓆑](𓆑) python 𒁁𒋻 pattar feather [𓇋](𓇋)  
+F 𓇋 f 𓆑 𴂪 ƒ [𓆑](𓆑) python 𒁁𒋻 pattar feather [𓇋](𓇋)  
 
 𐎔 PU 𒉺 pa 𐘂 PA 𐀞 pa male  
 
@@ -30,3 +30,5 @@ One needs to be careful reading old scripts in similar alphabets with our modern
 Other orthographic conventions / lost components were gg⋍ng [[i]]<r [[epsilon]]<s aa⋍va/ma  
 
 NO SUCH CUNEIFORM  
+
+𓋴 𓇋 𓎛 𓃶  šarīf شريف "noble"    𓃲	𳃲 𓃙 𳃙 ...f 𴂪  𓆑 𳆤 𓆤 bee !

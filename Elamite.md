@@ -42,7 +42,7 @@ Unfortunately these common number tablets are almost absent from egypt, so that 
 
 # Linear-Elamite Unicode range 0x1C380 …
 (vs private range 0XE000 for research conflicting with Indus ) (preliminary, use representatives!)  
-𜎀 𜎁 𜎂 𜎃 𜎄 𜎅 𜎆 𜎇 𜎈 𜎉 𜎊 𜒝 𜎋 𜎌 𜎍 𜎎 𜎏 𜎐 𜎑 𜎒 𜎓 𜎔 𜎕 𜎖 𜎢 𜎣 𜎗 𜎘 𜎙 𜎚 𜎛 𜎜 𜎝 𜎞 𜎟 𜎠 𜎡  𜎤 𜎥 𜎦 𜎧 𜎨 𜎩 𜎪 𜎫 𜎬 𜎭 𜎮 𜎯 𜎰 𜎱 𜓻 𜎲 𜎳 𜎴 𜎵 𜎶 𜎷 𜎸 𜎹 𜎺 𜎻 𜎽 𜎾 𜎿 𜏀 𜏁 𜎼 𜓏 𜏂 𜏃 𜏄 𜏅 𜏆 𜏇 𜏈 𜏉  𜏌 𜏍 𜏎 𜏏 𜏐 𜏑 𜏒 𜏓 𜏔 𜓛 𜓜 𜓝 𜓞 𜓟 𜏕 𜏖 𜏗 𜏘 𜏙 𜏚 𜏛 𜏜 𜏝 𜏞 𜏟 𜏠 𜏡 𜏢 𜏣 𜏤 𜏥 𜏦 𜏧 𜏨 𜏩 𜏪 𜏫 𜏬 𜏭 𜏮 𜏯 𜏰 𜏱 𜏲 𜏳 𜏴 𜏵 𜏶 𜏷 𜏹 𜏺 𜏸 𜏻 𜏼 𜏽 𜏾 𜏿 𜐀 𜐁 𜐂 𜐃 𜐄 𜐅 𜐆 𜐇 𜐈 𜐉 𜐊 𜐋 𜐌 𜐍 𜐎 𜐏 𜐐 𜐑 𜐒 𜐓 𜐔 𜐕 𜐖 𜐗 𜐘 𜐙 𜐚 𜐛 𜐜 𜐝 𜐞 𜐟 𜐠 𜐡 𜐢 𜐣 𜐤 𜐥 𜐦 𜐧 𜐨 𜐩 𜐪 𜐫 𜐬 𜐭 𜐮 𜐯 𜐰 𜐱 𜐲 𜐳 𜐴 𜐵 𜐶 𜐷 𜒔 𜒕 𜒖 𜒗 𜐸 𜐹 𜐺 𜐻 𜐼 𜐽 𜐾 𜐿 𜑀 𜑁 𜑂 𜑃 𜑄 𜑅 𜑆 𜑇 𜑈 𜑉 𜑊 𜑋 𜑌 𜑍 𜑎 𜑏 𜑐 𜑑 𜑒 𜑓 𜑔 𜑕 𜑖 𜑗 𜑘 𜑙 𜑚 𜑛 𜑜 𜑝 𜑞 𜑟 𜑠 𜑡 𜑢 𜑣 𜑤 𜑥 𜑦 𜑧 𜑨 𜑩 𜑪 𜑫 𜑬 𜑭 𜑮 𜑯 𜑰 𜑱 𜑲 𜑳 𜑴 𜑵 𜑶 𜑷 𜑸 𜑹 𜑺 𜑻 𜑼 𜑽 𜑾 𜑿 𜒀 𜒁 𜒂 𜒃 𜒄 𜒅 𜒆 𜒇 𜒈 𜒉 𜏊 𜏋 𜒊 𜓠 𜒋 𜒌 𜒍 𜒎 𜒏 𜒐 𜒑 𜒒 𜒓  𜒘 𜒙 𜒚 𜒛 𜒜 𜒞 𜒟 𜒠 𜒡 𜒢 𜓂 𜓃 𜓄 𜓅 𜓆 𜓇 𜓈 𜓉 𜓊 𜓋 𜓌 𜓍 𜒣 𜒤 𜒥 𜒦 𜒧 𜒨 𜒩 𜒪 𜒫 𜒬 𜒭 𜒮 𜒯 𜒰 𜒱 𜒲 𜒳 𜒴 𜒵 𜒶 𜒷 𜒸 𜒹 𜒺 𜒻 𜒼 𜒽 𜒾 𜒿 𜓀 𜓁 𜓎  𜓐 𜓑 𜓒 𜓓 𜓔 𜓕 𜓖 𜓗 𜓘 𜓙 𜓚 𜓡 𜓢 𜓣 𜓤  extra: 𜓥 𜓦  𜓧 𜓨  𜓩 𜓪 𜓫 𜓬 𜓭 𜓰 𜓱 𜓲 𜓳 𜓴 𜓵 𜓶 𜓷 𜓸 𜓹 𜓺 𜓻 𜓼 𜓽 𜓾 𜓿 𜔀 𜔁 𜔂 𜔃 𜔄 𜔅 𜔆 𜔇  
+𜎀 𜓾 𜎁 𜎂 𜎃 𜔄 𜎄 𜎅 𜎆 𜎇 𜎈 𜎉 𜎊 𜒝 𜎋 𜎌 𜎍 𜎎 𜎏 𜎐 𜎑 𜎒 𜎓 𜎔 𜎕 𜎖 𜎢 𜎣 𜎗 𜎘 𜎙 𜎚 𜎛 𜎜 𜎝 𜎞 𜎟 𜎠 𜎡  𜎤 𜎥 𜎦 𜎧 𜎨 𜎩 𜎪 𜎫 𜎬 𜎭 𜎮 𜎯 𜎰 𜎱 𜓻 𜎸  𜎲 𜎳 𜎴 𜔆 𜎶 𜎷 𜓫 𜓬 𜎽 𜎾 𜎿 𜏀 𜏁 𜓵 𜎼 𜓏 𜔅 𜏂 𜏃 𜏄 𜏅 𜏆 𜏇 𜏈 𜓰 𜏉  𜏌 𜏍 𜏎 𜏏 𜏐 𜏑 𜏒 𜏓 𜏔 𜓛 𜓜 𜓝 𜓞 𜓟 𜏕 𜏖 𜏗 𜏘 𜏙 𜏚 𜏛 𜏜 𜏝 𜏞 𜏟 𜏠 𜏡 𜏢 𜏣 𜏤 𜏥 𜏦 𜏧 𜏨 𜏩 𜏪 𜏫 𜏬 𜏭 𜏮 𜏯 𜏰 𜏱 𜏲 𜏳 𜏴 𜏵 𜏶 𜏷 𜏹 𜏺 𜏸 𜏻 𜏼 𜏽 𜏾 𜏿 𜓽 𜐀 𜐁 𜐂 𜐃 𜐄 𜐅 𜐆 𜓱 𜐇 𜐈 𜐉 𜓼 𜐊 𜐋 𜒧 𜒣 𜒨 𜐍 𜐌 𜐎 𜐏 𜐐 𜐑 𜐒 𜐓 𜐔 𜐕 𜐖 𜐗 𜐘 𜐙 𜐚 𜐛 𜐜 𜐝 𜐞 𜐟 𜐠 𜐡 𜐢 𜐣 𜐤 𜐥 𜐦 𜐨 𜐧 𜎺 𜎻 𜎵 𜎹 𜒵 𜐩 𜐪 𜐫 𜐬 𜐭 𜐮 𜐯 𜐰 𜐱 𜐲 𜐳 𜐴 𜐵 𜐶 𜐷 𜔁 𜒔 𜒕 𜒖 𜒗 𜐸 𜐹 𜐺 𜐻 𜐼 𜐽 𜐾 𜐿 𜑀 𜑁 𜑂 𜑃 𜑄 𜑅 𜑆 𜑇 𜑈 𜑉 𜑊 𜑋 𜑌 𜑍 𜑎 𜑏 𜑐 𜑑 𜑒 𜑓 𜑔 𜑕 𜑖 𜑗 𜑘 𜑙 𜑚 𜑛 𜑜 𜑝 𜑞 𜑟 𜑠 𜑡 𜑢 𜑣 𜑤 𜑥 𜑦 𜑧 𜑨 𜑩 𜑪 𜑫 𜑬 𜑭 𜑮 𜑯 𜑰 𜑱 𜑲 𜑳 𜑴 𜑵 𜑶 𜑷 𜑸 𜑹 𜑺 𜑻 𜑼 𜑽 𜑾 𜑿 𜒀 𜒁 𜒂 𜒃 𜒄 𜒅 𜒆 𜒇 𜒈 𜒉 𜏊 𜏋 𜒊 𜓠 𜒋 𜒌 𜒍 𜒎 𜒏 𜒐 𜒑 𜒦 𜒒 𜒓 𜒙 𜒳  𜒘 𜒚 𜒛 𜒜 𜒞 𜒟 𜒠 𜒡 𜒢 𜓲 𜓄 𜓅 𜓂 𜓃 𜓆 𜓇 𜒪 𜒥 𜓈 𜓉 𜓊 𜓋 𜓌 𜓍 𜒤 𜒩 𜒫 𜒬 𜒭 𜒮 𜒯 𜒰 𜒱 𜒲 𜒴 𜒶 𜒷 𜒸 𜒹 𜒺 𜒻 𜒼 𜒽 𜒾 𜒿 𜓀 𜓁 𜓎  𜓐 𜓑 𜓒 𜓓 𜓔 𜓕 𜓖 𜓗 𜓘 𜓙 𜓚 𜓡 𜓢 𜓣 𜓤  extra: 𜓥 𜓦  𜓧 𜓨  𜓩  𜓭 𜓳 𜓴  𜓶 𜓷 𜓸 𜓹 𜓺 𜔀 𜔂 𜔃 𜔇  
 Currently ≈ 385 signs, up from 358  
 
 [Cuneiform Syllabary](#Cuneiform-Syllabary) representation and [correspondences](#cuneiform-correspondences) see [bottom](#Cuneiform-Syllabary)  
@@ -152,7 +152,7 @@ z 	𜒣	 | 𜏥	za | 𜐇	ze | 𜐎𜐌	ci | 𜎄 	zo | 𜑇	zu |
 
 𜏔 = 𜓝  
 𜏝 𜓝  
-𜏙 𜏚 𜏛 𜏜  
+𜎺 in 𜏙 𜏚 𜏛 𜏜  
 
 # [[Proto-Cuneiform]] correspondences
 𜓕≈𜒶≈𜎺≈𜎻≈𒆳 in  
@@ -160,6 +160,7 @@ z 	𜒣	 | 𜏥	za | 𜐇	ze | 𜐎𜐌	ci | 𜎄 	zo | 𜑇	zu |
 
 
 # Missing
+
 𜏞 "proper" variants missing 𜏠 𜏡 𜏢 𜏣 OK, just uncommon representative of known cluster  
 𜓚 with stroke ≈ 𜐛𜒷 variant missing in font 𒈮  
 𜓟 ≈ 𜏪 ≈ __ Lamda 𜏔 la'medina  
@@ -220,10 +221,10 @@ z 	𜒣	 | 𜏥	za | 𜐇	ze | 𜐎𜐌	ci | 𜎄 	zo | 𜑇	zu |
 # DOT ligature most obvious:
 𛴆𛴄𛴅𛴀  
 𜒪 𜒥 𜓂 𜓃 𜓄 𜓅 𜓆 𜓇 𜓈 𜓉 𜓊 𜓋 𜓌 𜓍  
-𜒡 𜒢 𜐬 𜐪 𜐻 𜐼 𜐷 𜐻 𜐾 𜐿 𜑁 𜑂 𜒍 𜒎 𜑯 𜑫 𜏦 𜏤 𜏍 𜏌 𜎫 𜎬 𜑿 𜑽 𜑦 𜑤 𜓲  
+𜒡 𜒢 𜐬 𜐪 𜐻 𜐼 𜐷 𜐻 𜐾 𜐿 𜑁 𜑂 𜒍 𜒎 𜑯 𜑫 𜏦 𜏤 𜏍 𜏌 𜎫 𜎬 𜑿 𜑽 𜑦 𜑤 𜓲  𜒑 𜒦
 𜎁 𜎇 𜎆 𜎅 𜎈 𜎉 𜎉 𜒝  
 𜎆 𜑀 𜐿 𜐾 𜐽 𜐼 𜐻  
-𜎅 𜒥 𜑩 𜑪 𜑮 𜑭 𜏾 𜏿 𜏠 𜏡 𜎒 𜎐 𜎖 𜎔 𜎕 𜓻  
+𜎅 𜒥 𜑩 𜑪 𜑮 𜑭 𜏾 𜏿 𜆄  𜏠 𜏡 𜎒 𜎐 𜎖 𜎔 𜎕 𜓻  𜎼𜓰  𛿻𜀫𜀱
 𜎞 𜎟 𜎠 𜎼 𜏕 𜓃 𜒰  
 𜑃 𜎗 𜎘 𜎙  
 𜓇 ≠ 𜒥 𜑬 𜑩 𜑪 𜑫 𜑮 𜑭  
@@ -233,10 +234,12 @@ z 	𜒣	 | 𜏥	za | 𜐇	ze | 𜐎𜐌	ci | 𜎄 	zo | 𜑇	zu |
 𜑶 𜑷 𜑰 𜑵  
 
 • ≈ 𒌋  in 𜎅 ≈ 𒎌 ≈ 𒎌  𜎅 ≈ 𓈓 ≈ 𓏛 𓏥 ?
+𜎅 ≈ 𛵀 ≈ 𜋊 in 𜅴𜆄  𜏾𜏿 𛿻𜀫 𜎼𜓰 
 
 # 一 i
-𜑶 se se 𜑰 𓊌 𓈙 𒠠 𒠦 𒬍 𒬎 𒬏 𒬐 𒄑 IS 
+𜑶 se se 𜑰 𓊌 𓈙 𒠠 𒠦 𒬍 𒬎 𒬏 𒬐 𒄑 IS
 𜑷 še she/shv ?
+𜑰 sky 𴄂 𓇯
 𜑰 𜑵 shi/šir/šin?  within [same document](https://hatamti-elam.uliege.be/elamiteli/doc_detail/11)  𒀸 iⁿ / iʳ ?  
 𜑰 𜑵 shī 尸 ㄕ 户 戸 戶 尺 chǐ
 
@@ -592,7 +595,7 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 𜎇 l la lane line lone 1  𜎇 la ⇔ 𐝁 lo 𐘁 ro row
 𜎫 li lines le'medaⁿ ⌘ 𒇻 LU'MAS 𒈦 ly lu lund land 𜏿 limit?  
 𜏻 le lentil li₃ Linse 𓎫 ⋍ 𜏵 𜏳 R  
-𜏿 lü •liter 𜏻 le Leermaß
+𜏿 lü •liter 𜏻 le Leermaß 𜆄 
 𜏿 lu lund Länder 𓇾 land ⇔ 𜏻 le
 𜌽 𜌾 𜐘 𜐙 𜐖 𜐔 𜐕 𜐗 #li leaf  lib  ♡ ...
 𜐔 li 𛺋 𜐔 𜐕 𜐖 𜐗 𜐘 𜐙 leaves@Harappa Linden, Länder 𜓐𜐘  ligature in Harappa => [[𓈉]] 

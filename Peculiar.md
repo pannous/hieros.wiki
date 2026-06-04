@@ -1,5 +1,7 @@
 # Peculiar
 
+𓊪 𴂩 𓎼 𴂺 𓏘 𴂸
+
 The peculiar P⇔K connection of PIE is well attested through the [[Indus]] association of  
 𓆣 𓐍𓊪𓂋𓂋 Käfer with the abstract letter kappa:  
 𜐳 𜐲 𜐶 𜐵 k vs 𜐻 p b beetle in [[Elamite]] :  

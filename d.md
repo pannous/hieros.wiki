@@ -1,4 +1,4 @@
-𓂧 𓏏 D d δ ḏ ʣ ʒ ϫ ᶞ ᵟ ᵈ  Þ þ ð ḍ
+𓂧 𴂽 𓏏 D d δ ḏ ʣ ʒ ϫ ᶞ ᵟ ᵈ  Þ þ ð ḍ
 [𓏏](𓏏) Dell/Tell [dual](Dual) [[󴩟]] 𓂒 𓂑 [[tit]]
 [Δ](δ) deltal   danta teeth  
 [𓏚](𓏚) dorn / thorn [𓇮](𓇮) dent 𓄑 ⇔ 𜒣 z 𜐎 ze 𜐇 [[zahn]]  

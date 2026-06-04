@@ -1,4 +1,4 @@
-[𓌳](𓌳) sickle  
+[𓌳](𓌳) sickle 𴄠 
 
 
 sic erat scriptum, "thus was it written"  
