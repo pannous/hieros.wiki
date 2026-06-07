@@ -1,7 +1,9 @@
-𓊟 𳊟 ship 𓇓𓊪
+𓂧 𓊪 𓏏 𓊛 chipot > coptic ship, pott, boat  
+𓊛 𳊛 𴂶𴂩 𓊃𓊪  𓐚𓏘 / 𴂭𴃣 𓂜 shiponaut
+𓊟 𳊟 ship 𓇓𓊪 
 
 [𓊝](𓊝) [[𓊞]] [𓊛](𓊛) [𓊜](𓊜) [𓊠](𓊠) [[𓏝]]? [[𓊡]][𓅱](𓅱)  
-SHIP/[[BOAT]]  shâphoina سفينة phønit 般 pan > bo'at  𐇨	SHIP @ pont π 𓈖 / 𓎛 𓃀 𓃀 𓈅 𓈗 𓈘
+SHIP/[[BOAT]] 𓐚𴂭 shâphoina سفينة phønit 般 pan > bo'at  𐇨 @ pont π 𓈖 / 𓎛 𓃀 𓃀 𓈅 𓈗 𓈘
 
 󴎏 󴎐 󴎑 󴎒 󴎓 󴎔 󴎕 󴎖 󴎗 󴎘 󴎙 󴎚 󴎛 󴎜 󴎝 󴎞 󴎟 󴎠 󴎡 󴎢 󴎣 󴎤 󴎥 󴎦 󴎧  
 󴎨 󴎩 󴎪 󴎫 󴎬 󴎭 󴎮 󴎯 󴎰 󴎱 󴎲 󴎳 󴎴 󴎵 󴎶 󴎷 󴎸 󴎹 󴎺 󴎻 󴎼 󴎽 󴐰  
@@ -12,8 +14,9 @@ SHIP/[[BOAT]]  shâphoina سفينة phønit 般 pan > bo'at  𐇨	SHIP @ pont �
 󴏴 󴏵 󴏶 󴏷 󴏸 󴏹 󴏺 󴏻 󴏼 󴏽 󴏾 󴏿 󴐀 󴐁 󴐂 󴐃 󴐄 󴐅 󴐆 󴐇 󴐈 󴐉 󴐊 󴐋 󴐌 󴐍 󴐎 󴐏 󴐐 󴐑 󴐒 󴐓 󴐔 󴐕 󴐖 󴐗 󴐘 󴐙 󴐚 󴐛 󴐜 󴐝 󴐞 󴐟 󴐠 󴐡 󴐢 󴐣 󴐤 󴐥 󴐦 󴐧 󴐨 󴐩 󴐪 󴐫 󴐬 󴐭 󴐮 󴐯  
 󴑆 󴑇 󴑈 󴑉 󴑊 󴑋 󴑌 󴑍 󴑎 󴑏 󴑐 󴑑 󴑒 󴑓 󴑔 󴑕 󴑖 󴑗 󴑘 󴑙 󴑚 󴑛 󴑜 󴑝 󴑞 󴑟 󴑣 󴑤  
 
-𓂧 𓊪 𓏏 𓊛 chipot > ship, pott, boat ⇔ depot @ 𓎡 𓆑 𓏏 > Crete  
-
+𓂧 𓊪 𓏏 𓊛 depot @ 𓂧 𓏇 harbor port
+𓂧 𓊪 𓏏 𓊛 chipot > ship, pott, boat
+𓂧 𓊪 𓏏 𓊛 chupter @ 𓎡 𓆑 𓏏 Kutter @ Crete  
 𓎛 𓂝 𓅱 𓊛 Kahn canoe  
 
 𒄑𒆤𒎌 KID.mes ⇔ 𓊡 sail cloth  
@@ -85,3 +88,4 @@ connecting two forms:
 𓏮 𓏮 𓏮 𓏮 𓈖 𓏏 𓅂 𓊛 | a ship | 8-naut  
 𓏮 𓏮 𓏮 𓏮 𓌵 | a ship | 8 Master  
 
+𓌻 𓂋 𓅱 𓈇 𓏥 𓏤 | harbours? |    √marina™ 𓈗 مَرْفَأ marfaʾ مَرْسَى marsā [[𒈠]]

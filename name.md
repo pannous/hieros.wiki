@@ -1,4 +1,4 @@
-[[𓍷]] [[𓍸]] 󴣋 󴣌 󴣍 󴣎 󴣏 󴣐 [[cartouche]] name  
+[[𓍷]] [[𓍸]] 󴣋 󴣌 󴣍 󴣎 󴣏 󴣐 [[cartouche]] name 𴷁𴷂𴷃𴷄 
 𓊁 󳲌 󳲍 󳲎 󳲏 󳲐 󴈼 󴈽 󴈾 󴊁 󴇚 󴇛 󴇜 󴇙 󴇝 󴇞 󴊆 󴊇 󴊈 󴊉 󴫇 󴊊 󴊃 horus name, honory title  󴊇·… "serekh" 𓋴 𓂋 𓐍  ⇔  
 𓊁 𒝿 𒞀 𒞁 𒞂 𒞃 𒞄 [[𒊓]] [[𒂍]] [[𒆍]] [[𒁖]] [[𒂊]] 𒂍 𒒩 𒒪 𒂓 𒂎 𒂏 𒂐 𒂑 𒂒 [[𒂡]] [[𒆟]] "house" of ..
 𓉗 as cartouche in Shubit Nebty names 𓆥 𓅒 𓉗 ≈ 𓇓𓆤𓍷  

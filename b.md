@@ -3,7 +3,7 @@
 [𓆑](𓆑) [𓇋](𓇋)  
 [[𓃾]] al'pha® apis bos bull par 𓃾 𓄀 𓃒 𓃓 𓃽 𔒃 𔑺 𔑾 𔒀 𔑼 𔒁 𔑻 Vieh  
 [[𓃶]] bock  
-[[𓊪]] p⋍b (see below)  
+[[𓊪]] p⋍b 𒁀 (see below)  
 [[𓐠]]  [[𓐟]]  букъ  bu͡ʊqʼ back bug : [[bend]]  𓐪 
 𓄖	#pH back  
 𓄖	#pH finito > ᵠhinter hind end  

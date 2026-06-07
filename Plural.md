@@ -1,5 +1,7 @@
 Standard reading:  
 
+𓏥 𓏼 III 𴃕 𴃖 𴴃 𴃤 𴃗 [[Terminal]] 𴃑 𓏛  𴃒 𓏛 𓏥 ≈ 𓈖 𴂭   symbol for plural nouns, verbs etc  
+
 Plural [[𓈖]] Pronouns:  man / mun = vir / wir [[dual]] ( 1PL plural form of "I") in Chadic German etc
 Plural [[𓅱]] w < -wn -wouns -**wren** -wr > -er > -[ae](alumnae) > [i](alumni)/[a](medium-media)  
 [Dual](Dual) ᵗj 𓏭 [𓏮](𓏮)  

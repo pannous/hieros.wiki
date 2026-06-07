@@ -363,6 +363,12 @@ During the amost four millenia in which egyptian hieroglyphics where in use, sur
 ![](https://de.wikipedia.org/w/extensions/wikihiero/img/hiero_R12.png?03a57)  
 
 
+𴸱    𴸲  𴸳   𴸴   𴸵   𴸶   𴸷𴸸 𴸹 𴸺𴸻
+𴹁    𴹂    𴹃   𴹄   𴹅   𴹆 𴹇𴹈𴹉𴹊𴹋𴹌𴹍𴹎𴹏𴹐    <> 𓎆
+𴹑   𴹒𴹓𴹔𴹕𴹖𴹗𴹘𴹙𴹚𴹛𴹜𴹝𴹞𴹟𴹠      <>  𳍬 𓍬 𴂧 𓏲 𓍢 𓆑 𴂪
+𴹡   𴹢𴹣𴹤𴹥𴹦𴹧𴹨𴹩𴹪𴹫𴹬𴹭𴹮
+
+
 The number eight is of special interest as it preserves a Neolithic counting scheme centered around ablauts of "[[moon]]"/"[[manu]]" ,  see [[man]]  
 
 counting rhymes. In Denmark:  
