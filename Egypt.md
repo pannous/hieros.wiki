@@ -3,6 +3,8 @@ Mycenaean 𐁁𐀓𐀠𐀴𐀍 ai-ku-pi-ti-jo (egyptian)
 ⲁⲓⲍⲩⲡⲧⲓⲁ ↔ ⲁⲓⲍⲩⲡⲧⲓⲟⲥ Egyptian Αἴγυπτος Aíguptos  
 [[𒄭]][[𒆪]][[𒌒]][[𒋫]][[𒀪]] ḫikuptaḫ  
 
+𓇾 𓇇 𓊖 #mḥw marshes "Lower Egypt" 
+
 𒄀 GI •Egypt via 𓇓 , 𓆥 and 𒆬𒄀 KU₃.GI 𓐍 𓋴 𓋞 χρῡσός [[gold]]  
 
 𒎏𒀀𒉌 "his lady" ⇔ 𓇓 𓈖 𓏏 𓁐 ⇔ 𓆥  

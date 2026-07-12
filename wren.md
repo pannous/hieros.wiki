@@ -1,4 +1,5 @@
-# wren [[𓅱]]  
+# wren [[𓅱]]
+𓆑 wer 
 
 al Tirigu 𓅂 alti rigu 𓅱 altirigu "[[wren]]" #diqdiqqu  
 𒀠𒋾𒌷 𒅥 𒄷 	al-ti-ri2-gu7  mušen  

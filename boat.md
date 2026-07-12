@@ -6,10 +6,12 @@
 
 𓅓 𓍑 𓄿 𓃀 𓏏 𓎟 | bailer (of boat) | mḏꜢbt √marin/boat
 
+𓅓 𓆞 𓄿 𓊛 | a boat | 
+
 𐀡-𐀴-𐀫	po-ti-ro	boaters, sailors  
 
 𒄑𒈣 giš.MÁ  
-𒄑𒈣 boat  
+𒄑𒈣 boat  ≈ barge @ bark / [baum](tree) <> boat *bʰeyd- “to break, split” [[both]] [[part]] <> ship *skey- “to split” chip
 
 𒄑𒈣 marine  
 𒄑𒈣𒋾𒆷	ĝeš ma₂ti-la lifeboat  
@@ -17,7 +19,7 @@
 𒣪 ma₂ 𒈣 
 𒣪 MA2 󴏢
 𒣫 MAGUR 󴏿
-𒣬 MAGUR 󴎥 󴎤 󴏼 
+𒣬 MAGUR 󴎥 󴎤 󴏼  <> embarque 󴎒 𓏘
 
 
 [Beden](https://en.wikipedia.org/wiki/Beden) Beden-seyed Beden-safar  
@@ -52,7 +54,7 @@ shophan 𓊣𓅱[[𓊝]]𓏥 [[𓊝]] shâphoina ال سفينة ship.boat ⇔ �
 𒆠𒇷 ki-li "Kiel" “boat” ⇔ [[Keil]]  
 
 
-Kahn 𓎛𓂝𓅱[[𓊞]]𓏥  кема kemə Kahn გემი ɡɛmi @𓆎([[Egypt]])  (Gummi-Boot;)  
+Kahn 𓎛 𓂝 𓅱 [[𓊞]]𓏥  кема kemə Kahn გემი ɡɛmi @𓆎([[Egypt]])  (Gummi-Boot;) *kanô ≠  canoe  *kanowa ?
 
 𓄿 𓏏 𓊪 𓇋 𓇋 𓏏 𓀋 | cargo | ad.phoid ⇔ φόρη [[port]] @ [[boat]] πορθμεῖον porthmeîon  
 

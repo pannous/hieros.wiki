@@ -258,7 +258,7 @@ _ 1/3  ?
 𐝅 1/7 ?  󲆥 󲈾 󲈿  
 𐝄 1/8  󲀵 󲀶 󲈲 󲈬 󲈹 󲀷 󲈷 󲈰 󲈱  
 𐝇 1/16  
-𐝕 3/4 ( 𐝆 + 𐝃 1/2 + 1/4 ☑ )  
+𐝕 3/4 ( 𐝆 1/2 + 𐝃 1/4 ☑ )  
 𐝃𐝄 ³⁄₈ ( 1/4 + 1/8 ☑)	󲆴 󲆵 󲆶 󲆷 󲈻 󲈳 󲈴 󲈭 󲉷  
 𐝁𐝁 𐝍 ?  
 𐝑  
@@ -276,7 +276,7 @@ _ 1/3  ?
 𐝓 ≈ 𐝂𐝂 ≠ 𐘽 "double mina"  
 
 𐄁 word separator may often well be 𐄙 100  
-𐄇 one '1' may often well be word separator  
+𐄇 one '1' an article 'a' may often well be word separator  
 
 
 𐙉 GRA 𐂎 GRA "grain" 𐙯 𐘢 󲅼 , units of measurement:

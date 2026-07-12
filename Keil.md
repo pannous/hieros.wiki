@@ -25,8 +25,9 @@ Keil ≈ quoin coign key 𓂸 𓍛 Keule @ cult 𒆰
 𒆕 kali [[all]] 𓎟  
 𒉌 ZAL  NA/LI •nail •Nagel •Nagezahn ⇔ [[negro]] [[𒉌]][[𒆳]] !  
 
-
 [[𓄜]] ⇔ 𓐍 𓃀 𓄢 Kerbe  
+
+𒄬 ≈ 𓆱 in 𓆱 𓐍 𓏏 | ʰwood | #ḫt #ḫˡt Holtˢ Holz 𓐍 𓆱 𓏏 | branch | κλάδος kládos κλαδί clade <> Keil Kerbholz
 
 𓐍 𓈖 𓌰 [[Keil]] in 𓐍 𓈖 𓌰 𓅓 𓋴 𓁒 𓀀 ≈ 𒆪𒇷;𒄖𒇷;𒅥𒇷  ku-li/gu5-li;gu-li;gu7-li guli  "friend, comrade" Kumpel  
 

@@ -1,4 +1,4 @@
-# both  
+# both
 
 β beta "2" in Greek and Semitic [[numbers]]  
 
@@ -25,7 +25,7 @@
 
 𓃀 𓃀 بدا bada "begin" 𒋰 tab  
 
-# binary  
+# binary
 
 𓃀 𓈖 𓏏 𓏮 | two baboons (which greet the morning sun) | Viannas +++ ⇔ Venus! bonobos (dual)  
 𓃀 𓈖 𓏏 𓏮 𓃻 | two baboons (which greet the morning sun) |  
@@ -45,3 +45,5 @@
 𐀣 qa 𐘌 QA *H₂ambhi* ‘two / both / on both sides’ > amphoreús ‘two-handled jar with narrow neck’  
 
 𓇋 𓂧 𓎛 𓅱 𓈇 | the Delta marshes |  •ᵛidhu ביצה bitza 𓈇 bitzwo both parts  
+
+𒄑𒈣 boat  ≈ barge @ bark / [baum](tree) <> boat *bʰeyd- “to break, split” [[both]]

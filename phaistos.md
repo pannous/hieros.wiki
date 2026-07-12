@@ -15,7 +15,14 @@ Linear CY [[Cypro-Minoan]] 1550 – 1050 BC (THIS!) ≠
 𐇑 𐇘 𐇪 𐇐  |  𐇬 𐇳 𐇖 𐇗𐇽   |  𐇬 𐇗 𐇜   |   𐇬 𐇼 𐇖𐇽   | 𐇥 𐇬 𐇳 𐇖 𐇗𐇽    |  𐇪 𐇱 𐇦 𐇨   |  𐇖 𐇡 𐇲  |  𐇖 𐇼 𐇖𐇽   |  𐇖 𐇡 𐇲 | 𐇥 𐇬 𐇳 𐇖 𐇗𐇽    
 i-𐇘-wi-jeʳ  | ʰau-ni-ti-noʳ au-no-pa au-ndi-tiʳ 𐇥-au-ni-ti-noʳ wa-pi-naᵐwa ti-ru-te ti-nd-tri ti-na-ru-he ʰau-ni-ti-noʳ 
 i-301-wa-ja/e | ʰau-...                  jaᵘ-di-ki-to                       i-pi-na-ma si-ru-te ta-na-ra te-ti-u       ta-na-te i-da
-𐘚 ᴴI 𐘮 WA 𐘱 JA            𐘱 JA 𐘆 DI 𐘸 KI 𐘹 TU        𐘚 ᴴI 𐘢 PI 𐘅 NA 𐙁 MA (󲎘)
+𐘚 ᴴI 𐙕 𐘮 WA 𐘱 JA            𐘱 JA 𐘆 DI 𐘸 KI 𐘹 TU        𐘚 ᴴI 𐘢 PI 𐘅 NA 𐙁 MA (󲎘)
+A-TA-I-*301-WA-JA              · JA-DI-KI-TU · ... ...       · I-PI-NA-MA · SI-RU-TE · TA-NA-RA TE-U-TI-NU · I[-DA]
+missing JA-SA-SA-RA-ME · U-NA-KA-NA-SI from full libation formula in Linear A: IOZa2 (Iouktas)  
+A-TA-I-*301-WA-JA · JA-DI-KI-TU · JA-SA-SA-RA-ME · U-NA-KA-NA-SI · I-PI-NA-MA · SI-RU-TE · TA-NA-RA-TE-U-TI-NU · I
+
+𐇑 𐘚 𐀂 I "I" yo [[ego]] ipso (I myself)
+𐙕 A301 •nawaya “to dwell.”
+
 
 𐙛 SI 𐘘 RU 𐘃 TE   𐘳 TA 𐘅 NA 𐘴 RA  𐘃 TE 𐘠 TI 𐘯 NU   /  𐘳 TA 𐘅 NA 𐘘  𐘃 TE
 𐀯 si 𐀬 ru 𐀳 te 		 𐀲 ta 𐀙 naᵗ 𐀨 ra      𐀳 te 𐀴 ti nu𐀝       /  𐀴 ti 𐀙 na 𐀬 ru 𐀁 ʰe  

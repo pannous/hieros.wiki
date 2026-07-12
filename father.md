@@ -1,7 +1,7 @@
 𓊺 Jupiter √Pater < Panter 𓊹 !
 
-𓇋 𓏏 𓆑 ⲓⲱⲧ  ⲓⲟϯ ᶠiota < Piotre [[π]]ⲓⲱⲧ
-𓇋 𓏏 𓆑 father (like 𓇋 feather/ 𓆑 python) > attav UTU [[𒌓]] (sic)  
+𓇋 𓏏 𓆑 𓀀 ⲓⲱⲧ  ⲓⲟϯ ᶠiota < Piotre [[π]]ⲓⲱⲧ
+𓇋 𓏏 𓆑 𓀀 father (like 𓇋 feather/ 𓆑 python) > attav UTU [[𒌓]] (sic)  
 𓊪 𓏏 𓇯 Ptah pater Petrus = Saint Peter , sky father > weather  
 
 The f component of father was consistently 'lost' amongst many branches of the alphabet:  
@@ -116,3 +116,8 @@ I am your father.
 
 𜐣 pi 𜐣 𜐤 𜐥 𜐦 𜐧 𜐨 pi feather 𒁁𒋻 πτερ  𒉿 P WE 𒑱 W 𜓒 •piek 𓆃 wing 𜐧 #w 
 𜐧 p. 𜕝 person ligature in Indus πτερ ≈ father?
+
+𓂋 𓍿 𓀀 human ⇔ [[brother]]hood [[birth]]  ⲉⲣⲓⲱⲧ become father
+• 𓁹 𓇋 𓏏 𓆑 ⲉⲣⲓⲱⲧ 	 become father
+𓅓 • 𓇋 𓏏 𓆑 ⲙⲉⲧⲓⲱⲧ	 f. family, fatherhood
+𓂟 𓉔 𓏏 𓅱 𓀀 𓏥 𓁐 | family | 𓀊 𓀀 𓁐 𓏥 

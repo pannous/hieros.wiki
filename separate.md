@@ -108,3 +108,7 @@ Ziffern sophie speak spectate separate 𓁹 𓁺 𓁻 𓁼 𓂀
 𓋴 𓃀 𓄿 𓎢 𓇼 | teach, instruct | speak סָפַר sāpar "to count, tell"; Akk. šapāru "to send (a message)"; Ar. سَبَّرَsabbara  
 
 𓋴 𓄋 𓊪 𓏲 𓏏 	#sappartu  𒀉𒌋𒆤	ašte	tip of an animal's horn	<> 𓆱 Ast?	 
+
+The ancient Egyptian term for nome was “sepat” maybe from [[separate]] "seven" 
+
+𓂧 𓊪 𓏏 𓊛 chipot > coptic ship, pott, boat <> chip break ☑

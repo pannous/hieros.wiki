@@ -1,4 +1,4 @@
-[[𓆜]] [𓆝](𓆝) ⲧⲉⲃⲧ tebt  
+[[𓆜]] [𓆝](𓆝) ⲧⲉⲃⲧ tebt 𓆞 
 [𓂜](𓂜) but, ba ... @[[Hausa]]  
 
 butt, Butt, Heilbutt, halibut  
@@ -13,3 +13,5 @@ butt, Butt, Heilbutt, halibut
 𒀭 anus in 𜊠𜊡𜊢𜊣 vulgar hips 𜊠   𒀭 vs 𒊩 vs 𜌓 ≈ 𓂸 ?
 𒀭 anus in  𓋴 𓃀 𓇼 𓏤   شَرْج পুটকি  sarj-butt?   <> 肛门 gong1 mun4
 𒀭 anus in  𓋴 𓃀 𓇼 𓏤  s'ⲡⲟⲩⲛⲓ 𓄖𓇌𓄹 pḥwyt butt "anus"
+
+𓅓 𓆞 𓄿 𓊛 | a boat | @ butt

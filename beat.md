@@ -7,7 +7,9 @@ PIE √bheH2- ‘to strike’ (a scarcely attested root)
 IEW 111–12 *bhāt-, *bhāu-* ‘schlagen, stoßen’ Hurrian βah- ‘to destroy’ (BGH 286–87)  
 Cf. Substratic Armenian բախել baḫ-el ‘to strike, beat’  
 
-bat 把 ba  
+bat 把 ba 𒉺 PA 𐠞 pa 𐘂 PA 𐀞 pa 𐎔 PA π pi 𐎲 B 󲃉
+
+𒂍𒄬𒆷𒀀 bit-hal-la-a bithallā 𓃀 𓏲 𓍘 𓇋 𓆱 𓌝  battle chariot 𓆱 ≈ 𒄬 hal 
 
 𒋳	tuku₅	tuku	to beat, strike of cloth; to weave	tackle		#mahāşu 
 

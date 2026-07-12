@@ -12,3 +12,5 @@
 ≈  
 𒐊𒊺𒅁𒁉𒊒 i-šeᵗeb-bé-ru  
 𒐊𒊺𒅁𒁉𒊒 stab, break (bone)  
+
+𓂧 𓊪 𓏏 𓊛 chipot > coptic ship, pott, boat <> chip break barge ☑ 

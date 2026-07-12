@@ -199,3 +199,5 @@ see [[𒁍]]
 
 𓊪 𓊃 𓈙 𓏏 𓏮 𓏴 𓏛 | part, division | 
 𓊪 𓊃 𓈙 𓏏 𓏴 𓏛 𓏥 | portion | 𓎅 position 𓀻
+
+𒄑𒈣 boat  ≈ barge @ bark / [baum](tree) <> boat *bʰeyd- “to break, split” [[both]] [[part]]

@@ -104,3 +104,7 @@ T34 𓌰⚫NG@AR/EN! INK messING n-k=sleep𓇰@AR/EN!
 𒉡𒄑𒊬 gardener  
 
 𒌋𒌓𒆤;𒌋𒌓𒆤𒃻	niĝar  cella, shrine	negro : dark		#kummu 
+
+
+Vinkors Vinktoris 𓋹 𓏪 "victors" Sieger = Überlebende <> sklavankros = slave an cross 𓐍 𓋴 𓆑 𓍚   𓋴 𓈎 𓀠  𓌘  
+Vinktoris 𓈖 𓆱 𓐍 𓏏 𓂡 hostages ¬𓋹𓐍𓏏 "Besiegte" <> nikiri negro

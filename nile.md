@@ -16,6 +16,8 @@ Other names:
 𓎛 𓊪 𓐑 𓇋 𓇋 | (divinity) Hapy (one of the four sons of Horus) |  
 𓎛 𓊪 𓅱 𓐑 𓃒  |  Apis Bull  
 
+𓄿 the Nile at that time was called the Aëtus, or eagle, until Heracles stopped the flooding [[𓂫]] 
+
 𒀀𒇉 𒄿𒀀𒊒𒀪𒌋 ÍD ya-ru-huᵖ-u „Nile” <<<< Νεῖλο < nar.ruʾeau    𒀪  
 
 

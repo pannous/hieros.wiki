@@ -15,3 +15,5 @@
 𓍋 𓃀 𓏏 𓋭 | family | ꜣbt obítelj <  habitat @ Slavic
 𓍋 𓃀 𓏏 𓋭 | family | ꜣbt  ቤተሰብ betäsäb ቤተሰቦች betäsäboč בַּית bayt "house" [[beith]] of siblings bēt-ʾab "father's"
 𓍋 𓃀 𓏏 𓋭 | family | ꜣbt börd @Swedish PIE *bʰerdʰ-* "to bear"; birth;  bearaš бын bən биле™ পৰিয়াল porial
+
+𓂋 𓍿 𓀀 human ⇔ [[brother]]hood [[birth]]  ⲉⲣⲓⲱⲧ become father

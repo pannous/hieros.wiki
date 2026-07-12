@@ -6,7 +6,7 @@
 
 󲈘 󲆪 󲈚 󲂯 󲂰 󲊕 󲊖 󲊴 | 󴃰 mono [[1]] one see [[Numbers]] 𜢄 𜢅 𜢆 𜢇 𜢈 𜢉 𜢊 𜢋  
 
-𒊩 MUNUS mons  ≈ 𜓚 𜎷 miⁿ 𓈟 𓈞 𜔆 muⁿ <> 𒊩𒆳 minions 
+𒊩 MUNUS mons  ≈ 𜓚 𜎷 miⁿ 𓈟 𓈞 𜔆 muⁿ <> 𒊩𒆳 minions menstruation 
 
 𒈬 MUⁿ ≈ moon in  𒀸𒐑 ≈ 𒀸 𒌋𒌋𒌋 [[𒌍]] 𒈬𒀭𒈾 sanat "year" vs Monat 2*30* 𒐑 60 days / 6 double moons  
 

@@ -1,21 +1,28 @@
+https://en.wikipedia.org/wiki/Nome_(Egypt)  
 
 [Nomes](https://en.wikipedia.org/wiki/Nome_(Egypt)) Nord [[𓈠]] [[𓈡]] [[𓈢]] [[𓈣]] [[𓈤]] [[𓈦]] [[𓈧]] [[𓈨]] [[𓈩]] [[𓈪]] [[𓈫]] [[𓈬]] [[𓈭]] [[𓈮]] [[𓈯]] [[𓈰]] [[𓈱]] [[𓈳]] [[𓈴]] [[𓈵]]  
 Nomes Süd [[𓈶]] [[𓈷]] [[𓈸]] [[𓈹]] [[𓈺]] [[𓈻]] [[𓈼]] [[𓈽]] [[𓈾]] [[𓈿]] [[𓉁]] [[𓉃]] [[𓉄]] [[𓉅]] [[𓉆]] [[𓉇]] [[𓉈]] [[𓉉]] [[𓉋]] [[𓉌]] [[𓉍]] [[𓉎]]  
 
-https://en.wikipedia.org/wiki/Nome_(Egypt)  
+𓁷 𓂋 𓏭 𓁶 𓉻 ḥrj tp ꜥꜣ, "Great Chief" "nomarch"
 
 𓈖𓅓𓋴 Nemes - striped head-dress [[crown]] of [[pharaoh]]s @ nomes  
+
+Greek “nomos” means “law”, forty-two provinces 
+The number of nomes changed through the various periods of the history of ancient Egypt.
+Location of some still remain uncertain. The ancient Egyptian term for nome was “sepat” maybe from [[separate]] "seven" 
 
 # nomes of Lower Egypt
 NL1	[[𓈠]]	first,  𓊅 𓌉 White Walls, capital 𓏠𓈖𓄤𓆑𓂋𓉴𓊖 Memphis, God	Ptah  
 NL2	[[𓈡]]	second, ≠ 𓍜 capital 𓐍𓋉𓅓𓊖 Khem, God Horus  
-NL3	[[𓈢]]	third, 𓆄 𓅃 feather-horus, God Hathor ⇔ 󳲆 󳲇 󳲈 󳲉 󳲊 󳲋 nome X ?  
+NL3	[[𓈢]]	third,  𓆄 𓅃 feather-horus, God Hathor ⇔ 󳲆 󳲇 󳲈 󳲉 󳲊 󳲋 nome X? 
+𓉐 𓊪𓎼𓐠𓍘𓏏𓊖 pgsꜣt Pegasus Peguat 𓎺𓏏𓂫 Thonis-Heracleion 𓆄 𓅃 Canopus 𓂋 𓏤 𓂝 𓀨 𓏏 𓊖 rꜥ ḳdỉt Alexandria 
 NL4	[[𓈣]]	fourth, 󴝜 𓇔 Nit Resu "southern-net/shield", Isis @ south 𓇔 𓈣 󴞮 󴞯 󴞰 󴝕 󴝖 󴝗 󴝘 󴝙 󴝚 󴝛 Goddess Isis  
 NL5	[[𓈤]]	fifth   󴝜 𓇇 󴝝 󴝞 󴝟  𓈤/𓈥, capital 𓊃𓅭𓄿𓅱𓊖 Sau/ Zau (Sais),  Goddess Neith 𓋌𓋋 @ north 𓇇 𓈤 𓎕 𓏏  
-NL6	[[𓈥]]	sixth   ^^ variant, numbering shifted by 1 from here on  
-NL7	[[𓈦]]	seventh, nome SIX, Khaset, capitals Khasu ⲥϦⲱⲟⲩ 𓆼𓋴𓅱𓅱𓏏𓊖 #ḫꜣswwt (Xois) Ξόης Ξόις سخا Sakha •ksont Bouto 𓈋 𓃒 𓈦 ≈ dual.taur ≈ Delta  
-NL8	[[𓈧]]	eighth, 𓈧 󴏑󴞁󴞂󴞃󴞄󴞅󴞆󴞀󴝿𓋀 capital 𓂧 𓏇𓇌𓊖𓏌𓅃𓏤 ᵈHermopolis Parva, Metelis  
-NL8b[[𓈨]]  			  𓈨 󴏑𓋁   𓉐𓏤𓏏𓍃𓅓𓏏𓊖 Tell al-Maskhuta, God Atum @ ἀνατολή  
+NL6	[[𓈥]]	sixth   ^^ variant, numbering SHIFTED BY 1 from here on  
+NL7	[[𓈦]]	seventh, nome SIX, Khaset, capitals Khasu ⲥϦⲱⲟⲩ 𓆼𓋴𓅱𓅱𓏏𓊖 #ḫꜣswwt (Xois) Ξόης Ξόις سخا Sakha •ksont Bouto 𓈋 𓃒 𓈦 ≈ dual.taur ≈ Delta  𓈦 <> 𓇋 𓏠 𓈖 𓃒 "Ament" 
+NL7b [[𓈧]]  nome SEVEN "Ament"  (West harpoon) :
+NL8	[[𓈧]]	eighth, 𓈧 𓌡󴏑𓋀 󴞁󴞂󴞃󴞄󴞅󴞆󴞀󴝿 capital 𓂧 𓏇𓇌𓊖𓏌𓅃𓏤 ᵈHermopolis Parva, Metelis  
+NL8b[[𓈨]]  			  𓈨 𓌡󴏑𓋁  Abt (East harpoon )  𓉐𓏤𓏏𓍃𓅓𓏏𓊖 Tell al-Maskhuta, God Atum @ ἀνατολή  
 NL9	[[𓈩]]	ninth, 󳙢󳌟󳌠 ‘Andjeti [[andro]] 𓉐𓏤𓊨𓁹𓎟𓊽𓂧𓅱𓊖 Djed/ Djedu [Iti] Busiris, Abu Sir Bara, God Osiris  
 NL10	[[𓈪]]	tenth, 𓃒𓆎 Ka-khem capital 𓉗𓏏𓉐𓇾𓁷𓄣𓊖 Hut-hery-ib (Athribis), God Horus  
 NL11	[[𓈫]]	eleventh 𓃒 𓐎 Ka-heseb, Goddess Isis  
@@ -69,3 +76,13 @@ Other nomes / houses / standards :
 
 Nomes proper
 󴭣 󴭤 󴭥 󴭦 󴭧 󴭨 󴭩 󴭪 󴭫 󴭬 󴭭 󴭮 󴭯 󴭰 󴭱 󴭲 󴭳 󴭴 󴭵 󴭶 󴭷 󴭸 󴭹 󴭺 󴭻 󴭼 󴭽 󴭾 󴭿 󴮀 󴮁 󴮂 󴮃 󴮄 󴮅 󴮆 󴮇 󴮈 󴮉 󴮊 󴮋 󴮌 󴮍 󴮎 󴮏 󴮐 󴮑 󴮒
+
+ Some scholars have suggested that a set of 
+ seven pyramids were constructed during the reign of Huni (in the Third Dynasty) which represented the main cities of 
+ seven Nomes: Hebenu , Abydos, Naqada, el-Kula (near Hierakonpolis), Edfu, Seila (Fayoum), and Elephantine (Aswan).
+
+ only the Upper Egyptian nomes were represented in the form of a standard.
+
+While the provinces of Upper Egypt did not change in number after the Old Kingdom, more nomes were added to Lower (northern) Egypt as the marshes were cultivated land and the branches of the Nile changed course. Under the system that prevailed for most of pharaonic Egypt’s history, the country was divided into 42 nomes.
+
+The nomes survived until the Roman Period when they minted “Nome coins” 

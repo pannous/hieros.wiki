@@ -1,8 +1,8 @@
 𓋴 𴂵 ſ S ⇔ SH 𓇓 𓋿 𓋾 ʌ ⅄ 𐩪 ሰ 𐪊 in [[Halaham]]  
 
 [𓋴](𓋴) S Γ ˢ -𐍃  󴚱 [[𓋿]]  
-[[𓈙]] Š S C  
 [[𓊃]] Z Ś ṣ ṡ ς σ Σ  
+[[𓈙]] Š S C  <>
 [[𓐠]] (late letter S against ambivalence) vs  
 [[𓆄]] ß s sh  
 [[𒋙]] ŠU2  

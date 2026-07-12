@@ -7,6 +7,8 @@
 𒄠𒄩𒍝 am.KU₆ZA "(I) cut, divide"
 
 𓆱 𓐍 𓏏 | wood | #kht хъӕд qæd чӏугъ č̣uɣ coxhe агаш koad @Breton [[cut]] [[tree]] trunk / branch > Holz
+𓆱 ≈ 𒄬 hal in 𓆱 𓐍 𓏏 | ʰwood | #ḫt Holtˢ Holz 𓐍 𓆱 𓏏 | branch | κλάδος kládos κλαδί clade 
+𒄬 half = demi “divide” 
 
 𓐍 𓏏 𓋩 | seal, close | #ẖtm | Ar. خَتَمَ ḫatama "to seal"; חָתַם ḥātam "to seal"; 
 𓐍 𓏏 𓋩 | seal, close |  𒅗𒆕 ka-du₃ kadu Akk. katāmu "to cover" <> claud- cut ; Pers. خاتمxātam "ring/seal" 

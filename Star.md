@@ -175,3 +175,5 @@ Meissa Orion's head Al-Maisan 'The Shining One'
 Aldebaran •tow'er @ Taur'us 𓏏 𓊪 𓇋 𓅱 𓃒 | ox |  Tapir > ταῦρος > távros
 Aldebaran الدَّبَران 'The Follower' 𓌞 is a star in the zodiac constellation of Taurus. in the Hyades 
 𒍝𒇴𒋫 sa3-lam-ta salvat slavat «slave» follower attendant
+
+𒀯 MUL •mur 𒈥𒁺  mar-du mardu ♂ "star(s)" @ [[elamite]] 𓏱 <> sterben 𓋴 𓃀 𓇼 𓏤

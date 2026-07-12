@@ -472,6 +472,16 @@ solopgang zonsopgang crăparea zilei
 𒅆𒈾 šina 
 𒋗𒉡 šunu 
 
+# High
+רָמָא rāmā "high, tall"
+Hel ≈ high(ly) 
+
+# holy
+Hel ≈ holy  ἱερός hierós ὅσιος hósios ἅγιος hágios 
+սուրբ surb
+𓂦 𓏛 ḏsr •ḏasura > sacer sacro 
+szent
+
 # nura?
 🟠 նարինջ narinǰ
 

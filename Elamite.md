@@ -1,6 +1,6 @@
-# Elamite
+# Elamite < proto-elamite
 
-[Download Linear-Elamite Font](http://files.pannous.com/Linear-Elamite.ttf)  
+[Download Linear-Elamite Font](http://files.pannous.com/Linear-Elamite.ttf) 
 
 [[Elamite-Corpus]] based on  [Corpus](https://hatamti-elam.uliege.be/docs) 
 

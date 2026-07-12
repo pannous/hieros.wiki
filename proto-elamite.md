@@ -1,5 +1,4 @@
 See [[Elamite]]
-𓈑 𳈑
 Already highly abstract, ligatured & numeric continuum
 𛵭𛵮𛵯𛵰𛵱𛵲𛵳𛵴𛵵𛵶𛵷𛵸𛵹𛵺𛵻𛵽𛵾𛵿𛶀𛶁𛶂𛵼𛶃𛶄𛶅𛶆𛶇𛶈𛶉𛶊𛶋𛶌𛶍𜍀𛶎𛶏𛶐𛶑𛶒𛶓𛶔𛶕𛶖𛶗𛶘𛶙𛶚𛶛𛶜𛶝𛶞𛶟𛶠𛶡𛶢𛶣𛶤𛶥𛶦𛶧𛶨𛶩𛶪𛶫𛶬𛶭𛶮𛶯𛶰𛶱𛶲𛶳𛶴𛶵𛶶𛶷𛶸𛶹𛶺𛶻𛶼𛶽𛶾𛶿𛷀𛷁𛷂𛷃𛷄𛷅𛷑𛷒𛷓𛷔𛷕𛷖𛷗𛷘 𛷊𛷋𛷌𛷍𛷎𛷏𜍖𛷐𛷙𛷚𛷛𛷜𛷝𛷞𛷟𛷠𛷡𛷢𛷣𛷤𛷥𛷦𛷧𛷨𛷩𛷪𛷫𛷬𛷭𛷮𛷯𛷰𛷆𛷇𛷈𛷉𛷱𛷲𛷳𛷴𛷵𛷶𛷷𛷸𛷹𛷺𛷻𛷼𛷽𛷾𛷿𛸀𛸁𛸂𛸃𛸄𛸅𛸆𛸇𛸈𛸉𛸊𛸋𛸌𛸍𛸎𛸏𛸐𛸑𛸒𛸓𛸗𛸘𛸙𛸚𛸛𛸜𛸝𛸞𛸟𛸠𛸡𛸢𛸣𛸤𛸥𛸦𛸔𛸕𛸖𜊤𜊥𛸧𛸨𛸩𛸪𛸫𛸬𛸭𛸮𛸯𛸰𛸱𛸲𛸳𛸴𛸵𛸶𛸷𛸸𛸹𛸺𛸻𛸼𛸽𛸾𛸿𛹀𛹁𛹂𛹃𛹄𛹅𛹆𛹇𛹈𛹉𛹊𛹋𛹌𛹍𛹎𛹏𛹐𛹑𛹒𛹓𛹔𛹕𛹖𛹗𛹘𛹙𛹚𛹢𛹜𛹝𛹞𛹟𛹠𛹡𛹣𜍡𛹛𛹤𛹥𛹦𛹧𛹨𛹩𛹪𛹫𛹬𛹭𛹮𛹯𛹰𛹱𛹲𛹳𛹴𛹵𛹶𛹷𛹸𛹹𛹺𛹻𛹼𛹽𛹾𛹿𛺀𛺁𛺂𛺃𛺄𛺅𛺆𛺇𛺈𛺉𛺋𛺊𛺌𛺍𛺎𛺏𛺐𛺑𛺒𛺓𛺔𛺕𛺖𛺗𛺘𛺙𛺚𛺛𛺜𛺝𛺞𛺟𛺠𛺡𛺢𛺣𛺤𛺥𛺦𛺧𛺨𛺩𛺪𛺫𛺬𛺭𛺮𛺯𛺰𛺱𛺲𛺳𛺴𛺵𛺶𛻋𛺷𛺸𛺹𛺺𛺻𛺼𛺽𛺾𛺿𛻀𛻁𛻂𛻃𛻄𛻅𛻆𛻇𛻈𛻉𛻊𛻌𛻍𛻎𛻏𛻐𛻑𛻒𛻓𛻔𛻕𛻖𛻗𛻘𛻙𛻚𛻛𛻜𛻝𛻞𛻟𛻠𛻡𛻢𛻣𛻤𛻥𛻦𛻧𛻨𛻩𛻪𛻫𛻬𛻭𛻮𛻯𛻰𛻱𛻲𛻳𛻴𛻵𛻶𛻷𛻸𛻹𛻺𛻻𛻼𛻽𛻾𛻿𛼀𛼁𛼂𛼃𛼄𛼅𛼆𛼇𛼈𛼉𛼊𛼋𛼌𛼍𛼎𛼏𛼐𛼑𛼒𛼓𛼔𛼕𛼖𛼗𛼘𛼙𛼚𛼛𛼜𛼝𛼞𛼟𛼠𛼡𛼢𛼣𛼤𛼥𛼦𛼧𛼨𛼩𛼪𛼫𛼬𛼭𛼮𛼯𛼰𛼱𛼲𛼳𛼴𛼵𛼶𛼷𛼸𛼹𛼺𛼻𛼼𛼽𛼾𛼿𛽀𛽁𛽂𛽃𛽄𛽅𛽆𛽇𛽈𛽉𛽊𛽋𛽌𛽍𛽎𛽏𛽐𛽑𛽒𛽓𛽔𛽕𛽖𛽗𛽘𛽙𛽚𛽛𛽜𛽝𛽞𛽟𛽠𛽡𛽢𛽣𛽤𛽥𛽦𛽧𛽨𛽩𛽪𛽫𛽬𛽭𛽮𛽯𛽰𛽱𛽲𛽳𛽴𛽵𛽶𛽷𛽸𛽹𛽺𛽻𛽼𛽽𛽾𛽿𛾀𛾁𛾂𛾃𛾄𛾅𛾆𛾇𛾈𛾉𛾊𛾋𛾌𛾍𛾎𛾏𛾐𛾑𛾒𛾓𛾔𛾕𛾖𛾗𛾘𛾙𛾚𛾛𛾜𛾝𛾞𛾟𛾠𛾡𛾢𛾣𛾤𛾥𛾦𛾧𛾨𛾩𛾪𛾫𛾬𛾭𛾮𛾯𛾰𛾱𛾲𜍙𜍉𛾳𛾴𛾵𛾶𛾷𛾸𛾹𛾺𛾻𛾼𛾽𛾾𛾿𛿀𛿁𛿂𛿃𛿄𛿅𛿆𛿇𛿈𛿉𛿊𛿋𛿌𛿍𛿎𛿏𛿐𛿑𛿒𛿓𛿔𛿕𛿖𛿗𛿘𛿙𛿚𛿛𛿜𛿝𛿞𛿟𜌯𛿠𛿡𛿢𛿣𛿤𛿥𛿦𛿧𛿨𛿩𛿪𛿫𛿬𛿭𛿮𛿯𛿰𛿱𛿲𛿳𛿴𛿵𛿶𛿷𛿸𛿹𛿺𛿻𛿼𛿽𛿾𛿿𜀀𜀁𜀂𜀃𜀄𜀅𜀆𜀇𜀈𜀉𜀊𜀋𜀌𜀍𜀎𜀏𜀐𜀑𜀒𜀓𜀔𜀕𜀖𜀗𜀘𜀙𜀚𜀛𜀜𜀝𜀞𜀟𜀠𜀡𜀢𜀣𜀤𜀥𜀦𜀧𜀨𜀩𜀪𜀫𜀬𜀭𜀮𜀯𜀰𜀱𜀲𜀳𜀴𜀵𜀶𜀷𜀸𜀹𜀺𜀻𜀼𜀽𜀾𜀿𜁀𜁁𜁂𜁃𜁄𜁅𜁆𜁇𜁈𜁉𜁊𜁋𜁌𜁍𜁎𜁏𜁐𜁑𜁒𜁓𜁔𜁕𜁖𜁗𜁘𜁙𜁚𜁛𜁜𜁝𜁞𜁟𜁠𜁢𜁡𜁣𜁤𜁥𜁦𜁧𜁨𜁩𜁪𜁫𜁬𜁭𜁮𜁯𜁰𜁱𜁲𜁳𜁴𜁵𜁶𜁷𜁸𜁹𜁺𜁻𜁼𜁽𜁾𜁿𜂀𜂁𜂂𜂃𜂄𜂅𜂆𜂇𜂈𜂉𜂊𜂋𜂌𜂍𜂎𜂏𜂐𜂑𜂒𜂓𜂔𜂕𜂖𜂗𜂘𜂙𜂚𜂛𜂜𜂝𜂞𜂟𜂠𜂡𜂢𜂣𜂤𜂥𜂦𜂧𜂨𜂩𜂪𜂫𜂬𜂭𜂮𜂯𜂰𜂱𜂲𜂳𜂴𜂵𜂶𜂷𜂸𜂹𜂺𜂻𜂼𜂽𜂾𜂿𜃀𜃁𜃂𜃃𜃄𜃅𜃆𜃇𜃈𜃉𜃊𜃋𜃌𜃍𜃎𜃏𜃐𜃑𜃒𜃓𜃔𜃕𜃖𜃗𜃘𜃙𜃚𜃛𜃜𜃝𜃞𜃟𜃠𜃡𜃢𜃣𜃤𜃥𜃦𜃧𜃨𜃩𜃪𜃫𜃬𜃭𜃮𜃯𜃰𜃱𜃲𜃳𜃴𜃵𜃶𜃷𜃸𜃹𜃺𜃻𜃼𜃽𜃾𜃿𜄀𜄁𜄂𜄃𜄄𜄅𜄆𜄇𜄈𜄉𜄊𜄋𜄌𜄍𜃽𜄎𜄏𜄐𜄑𜄒𜄓𜄔𜄕𜄖𜄗𜄘𜄙𜄚𜄛𜄜𜄝𜄞𜄟
 𜄭𜄮𜄯𜄰𜄱𜄲𜄳𜄴𜄵𜄶𜄷𜄸𜄹𜄺𜌴𜄻𜄼𜄽𜄾𜄿𜅀𜅁𜅂𜅃𜅄𜅅𜅉𜅆𜅇𜅈
@@ -93,8 +92,8 @@ Vʷ 	 | 𜐂𛸗	 | 𜎼𛿺	 | 𜎌𛷺	 | 𜎆𜊩	 	 | 𜑁𛹜	 | 𜎁𛴺  
 Wᵠ 	 | 𜐧𛷰	 | 𜐟𛷎	 | 𜒓𛽤	 | 𜒙𛽤	 | 𜏡𜁳	 | 𜎆𜊩𜋾 
 Tᴰ 	 | 𜏧𜀑	 | 𜏂𜀌	 | 𜏏𜀞	 | 𜏝𜀎	 | 𜑠𛷂	 | 𜎅𛵀  
 Sᵟ 	 | 𜐰𛽹	 | 𜒚𛽆	 | 𜎏𛸃	 | 𜏼𜀌	 | 𜐐𛺌	 | 𜑭𜑩𜑪𜉌
-Šʰ 	 | 𜑰𛶅	 | 𜎊𛸄	 | 𜓗𜀞	 | 𜓘𜀓	 | 𜑷𜑶𛶃 | 𜎗𛷉  𜑐𛿹?  
-Ḫˢ 	 | 𜑯𜉌	 | 𜎽𜃁 	 | 𜏇𜀖	 | 𜎼𛿺	 | 𜎺𜋒	 | 𜑐𛿹? 𛺺𜎳? 𜐾𛹧𜄭 𜎾𛹾𜇯𜇬𛹑ƒ  𛺺
+Šʰ 	 | 𜑰𛶅	 | 𜎊𛸄	 | 𜓗𜀞	 | 𜓘𜀓	 | 𜑷𜑶𛶃 | 𜎗𛷉  𜑐𛿹  
+Ḫˢ 	 | 𜑯𜉌	 | 𜎽𜃁 	 | 𜏇𜀖	 | 𜎼𛿺	 | 𜎺𜋒	 | 𜑐𛿹 𛺺𜎳? 𜐾𛹧𜄭 𜎾𛹾𜇯𜇬𛹑ƒ  𛺺
 Kᵍ 	 | 𜏌𜁑	 | 𜐩𜍏	 | 𜑳𛵷	 | 𜐺𛽑	 | 𜑤𜉍	 | 𜐳𜐲𜐵  𛹨𜄮 𒋡 𒧫 𒧊 𛸔𛸕 Kappa:  
 Pᴮ	 	 | 𜎯𜄍	 |𜑾𜑿𛸐𜌺| 𜑹𜉇	 | 𜒔𜄱	 | 𜎩𛷇	 | 𜐻𛹧𜄭𜄮  𜐣𛷯 𜎮𛵄 
 M 	 	 | 𜓚𛻭	 | 𜏠𜁲	 | 𜎎𛸇	 | 𜎷𛻧	 | 𜎥𛵏𛵋| 𜏐𜁆 𜏔𜁎  𜏚𜏩  
@@ -102,9 +101,7 @@ N 		 | 𜑊𜑎𛿩𛶺	| 𜎂𛴾	 | 𜎝𜈒	 | 𜎜𜈓	 | 𜐪𛸩	 | 𜒉 �
 L 		 | 𜐙𜌽	 | 𜎇𛵅 	 | 𜏻𜆛	 | 𜏿𜆄	 | 𜎫𜇵	 | 𜓟𜁚 𜁙
 R 		 | 𜒋𜂉	 | 𜏊𜀗	 | 𜎢𜊯	 | 𜏞𜁵	 | 𜏵𜅸	 | 𜏳𜆓    𜐀𜐁 𜅵 𜆻𜅹𜆝
 Zᶜ 	 | 𜑅𛵮  	 | 𜏥𜁺	 | 𜎄𛵓	 | 𜑇𛽑	 | 𜐇𜐎𛻛𛸛 | 𜒣𛺄  
-Some are highly likely, some probable, some very tenuous
-80% have (very) good matches, giving general good confidence, and few are unmatched.
-Some need 90º right rotation, some don't, few  90º left ⚡︎  
+Most need 90º right rotation, some don't, few  90º left ⚡︎  
 
 # Proto-Elamite Numbers 𜉇 ≠ 𒖪
 𛴄½𛴀1𛴆10𛴓 60𛴝 600𛴚 3600  Shared Sumerian Sexagesimal S inanimate
@@ -122,9 +119,9 @@ Some need 90º right rotation, some don't, few  90º left ⚡︎
 𛴊 1/20 𛴋 "1/10"
 𛴖 1/10 𛴗  "⅕" 1/𓎆
 𛴄 ¼ "½"
-𛴀 1 𒀸
+𛴀 1 𒀸 𓏺  <>  𒁹 daš dash double
 𛴆 10 (6) 𓎆
-𛴚 60(·60) 
+𛴚 60(·60) 󴪛
 𛴓 60  (180)
 𛴞 120 (𛴡 1000)
 𜋾 100   
@@ -132,7 +129,7 @@ Some need 90º right rotation, some don't, few  90º left ⚡︎
 𛴡 1000 𛴞  ≠ 𛴊  𜉈 borrowed from cuneiform with new values
 𛴢 1200 ≈
 𛴤 10000 
-𛴚 3600 𒊹 šar 𒐬 (𛴚 60²)  6·𛴝
+𛴚 3600 𒊹 šar 𒐬 (𛴚 60²)  6·𛴝   𓎆 𓂭 
 
 
 𛴺𛴾𛵓𛵀𛵜𛵪𛵤𛵥𛵝𛵞𛵩𛵦𛵟𛵫𛵡𛵢𛵠 𛵣𛵬
@@ -141,12 +138,12 @@ Some need 90º right rotation, some don't, few  90º left ⚡︎
 
 # factor 2?
 𛴞 12*10 and 𛴢 12*100 'centis' is familiar
-having 𛴆6 as base unit is at odds with our counting, where 12 dozen is an atom.
+having 𛴆6 as base unit is at odds with our counting, where 12 (dozen) is an atom.
 100 𜋾 centurion 10 gangs of 10 laborers plus 𒉺 ≈ 𜅇 "ugula" foremen 𛴀 ∑ 111 𜌓
-𛴆𛴀 Food rations always for two labour gangs with their foremen thus 22 
+𛴆𛴀 Food rations always for two labour gangs with their foremen 2 'ounces' of 11 thus 22  
 𛴆𛴀 = 6+1=11/22 =>𛴀/2 monthly(?) ration per person ≈ 12 liter? 24 units in Sumer
-𒇽𒆪 corvée workers
 12 = one per worker plus a double for the leader?
+𒇽𒆪 corvée workers
 
 
 𛶞𛶟𛶠𛶡𛶢𛶣𛶤𛶥𛶦𛶧𛶨𛶩𛶪𛶫𛶬 ≈ 𒃲 𒟞 𒟟 gal used in numbers __ (missing)

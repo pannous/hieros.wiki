@@ -3,7 +3,7 @@
 [[𒌋]] [[with]]  
 [[𒌋]] ≠ [[𐎓]]	ʿ  	ʕ 	𐤏 	ܥ 	ע 	ع •Eck @ Ugarit  
 [[𒌑]] •ver  
-	 
+[[𓏲]] whirling vortex 	 
 [[𒈠]] va 𒐺𒁹 ≈ 𒀾 [[𒆦]]  ⋍ 𒑓 ⋍ ⋍ 𒍩 ≈ 𒋗 ≈ 𒂠 ≈ 𒂊 •bar  
 [[𒈠]] va / ma "mit"  
 

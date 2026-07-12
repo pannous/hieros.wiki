@@ -15,7 +15,8 @@ The dating of inventions is very tentative, a 'first' find might point to the ge
 
 Archaic inventions are those that predate mankind: Singing, poking and building can already be observed in other animals;  
 
-One of the most important invention of mankind: bow-and-arrow is archeologically hard to distinguish from other arrow techniques, such as pygmy blow arrows. Arrowheads first appeared 70k BP in South Africa, 48k BP Sri Lanka, and became global after the last glacial. 9000 BC well preserved Holmegaard [[bow]] in Denmark.  
+One of the most important invention of mankind: bow-and-arrow is archeologically hard to distinguish from other arrow techniques, such as pygmy blow arrows. Arrowheads first appeared 70k BP in South Africa, 48k BP Sri Lanka, and became global after the last glacial. 9000 BC well preserved Holmegaard [[bow]] in Denmark. It may have been the break-out invention that allowed the coast hopping Out Of Africa group which arrived in the Arabian peninsular 115kya and spread to China 80kya, Australia (Sahul) 65kya to finally also conquer inland from the Persian Gulf Refugium. 
+Increased lethal range from 60ft spear to 100ft.
 
 
 Before the rise of the [Brotherhood of Copper Kings](home), the early farmers spread their culture, technology and inventions within well connected networks, here dubbed International Farming Society, sometimes the Megaliths.  

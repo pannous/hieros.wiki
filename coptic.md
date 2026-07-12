@@ -101,6 +101,9 @@ upon-  ⲉⲃⲟⲗ-
  ⲉϫⲉⲛ-  upon, up upon, reach  
 ϣⲧⲉⲙ-          𓏏𓍃𓅓𓂜 negative prefix of the infinitive, conjuctive, causative, conditional, temporal  
 ⲙⲁ- place 𒆳 mat  ⲙⲁ ⲛⲛⲟⲩⲧ 	 m. milling place, mill <  ⲛⲟⲩⲧ , ⲛⲟⲧ⳼ 	 	grind, pound 𓈖 𓆓 𓐩
+ⲙⲉⲧ "hood" 𓂟 𓉔 𓏏 𓅱 𓀀 𓏥 𓁐 | family | fatherhood
+ϧⲉⲛ syn / con / kin 𓌢 
+ϧⲉⲛⲓⲱⲧ 	 n. relative on the father's side,uncle  
 
 Coptic prefixes are often related to  
 ### Coptic prepositions and conjunctions

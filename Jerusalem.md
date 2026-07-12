@@ -60,3 +60,9 @@ Making plaster was a protracted, expensive and onerous process. The archaeologis
 City subsided after just 300 or 400 years . Maybe they couldn’t sustain their large settlement any more: pulses in particular require frequent crop rotation. “Trash was everywhere,” Khalaily says, “on the floors of the homes and in the streets.” That’s just begging for flies and bacteria, fungal infection etc. people of prehistoric Catalhöyük were ridden with parasites (=> rise of Medicine).  
 
 Despite modern sanitation and knowledge, even today at least a fifth of the world’s population has worms!  
+
+
+𓇋 𓋴 𓂋 𓆭 𓆱 | tamarisk | Esche@Israel?  
+𒅖𒊏 𒅋 iš-ra-il Israel "wrestles with God", "prevails with God" "God rules"  
+𐎊𐎌𐎗𐎛𐎍 yšrỉl  <> Yassir @ Jerusalem 
+𓇋𓇋 𓊃 𓏮 𓂋 𓇋 𓂝 𓄿 𓂋 𓌙  𓏤 𓀀 𓁐 Israelites

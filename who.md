@@ -1,6 +1,6 @@
 who ⇔ 𓅮 𓅯 of what [[article]]  
 
-𓊪 𓏲
+𓊪 𓏲 <> 𓆑 wer
 𓊪 𓍢 who ⇔ 𓃀 𓍢 𓇩 bu [[article]]  
 
 𒂊 	ᵇe    ≈ [[Sumerian]] ergative -by -of  lugal.e <> 𓊪𓏲 who, wer, welcher

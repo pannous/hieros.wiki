@@ -235,3 +235,5 @@ Hopeless endevour. The only thing pretty certain is that these words have seemin
 
 Mensch = slave vs aryan = [[slave]] ...
 𒆳 mãt < mont < mount 𒊩𒆳 minions 𒊩 MUNUS mons [[slave]]s  𜓚𒈠 𜎷𒈣
+
+𓂋 𓍿 𓀀 human ⇔ [[brother]]hood [[birth]]  ⲉⲣⲓⲱⲧ become father
