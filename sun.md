@@ -206,19 +206,31 @@ sunguard ☉𓀺 solgard 𓇳𓂤 shengri [[reanalysis]
 амра    ɑmrɑ    Sum.Ra  
 амра    ɑmrɑ    [[ma]]Ra  
 
-# sun dry
-𓋴 𓏲 𓈙 𓂋 𓇳 | dry | sunδry sušara 
+# sun dry drought
+𒋢𒌦𒆠 su-un-qi sonnig shunger
+𒋢𒌦𒆠 drought  ድርቅ dərḳ દુકાળ dukāḷ trocken <> dark Dreck?
+
+𓂋 𓇳 𓈙 𓏏  երաշտ erašt <> roast  
+𓂋 𓇳 រាំងរំហួត rĕəng rumhuət / រាំងរឹះ rĕəng rɨh
+
+aszály @ sol <> გვალვა gvalva galvanic galba “larva”ƒ 
+
+𓋴 𓏲 𓈙 𓂋 𓇳 | dry | sunδry sušara суша suša  सूखा sūkhā secco sanggau
 dry = 𒌓 šarag 𒌓𒊬	šaragₓ 𒋗𒊒𒊌 šu-ru-ug šurug 𓋴 𓏲 𓈙 𓂋 𓇳 scorch "dry out" @ सूर sū́ra સૂર્ય sū́rya 𑀲𑀽𑀭𑁆𑀬  
 dry = 𒌓 ցամաք żʰɑmɑkʰ < 𒀭𒌓 summer Šamaš  
 dry = გაშრება ɡɑ.ʃr.ɛbɑ 𓋴 𓏲 𓈙 𓂋 𓇳  ʃr < 𓇶 Sarah  
 dry ≈ ʃrɛ 𓈙 𓂋 𓇳  
-dry > day Tag •track trocken getrocknet  
+dry > day Tag •track trocken getrocknet   
 
 𒅗𒌝𒈪 zu-um-mi zūmi
 𒅗𒌝𒈪 cardinal
 ≈ 
 𒌑𒍝𒄠 𒈪 verᵇ za-am-mi zāmiᵍ ցամաք żʰɑmɑkʰ @ Samash 
 𒌑𒍝𒄠𒈪 dry
+
+коҥы koŋï ≈ ган gan ≈ gün 가뭄 gamum 𓏠?  旱魃 かんばつ, kanbatsu 旱灾 ˢhànzāi   kiangazi (sw), ukame
+
+secura ≈
 
 # sahara
 𒅖 sahar dust 𒊬	sahar₂	#šaharru 尘 шаң şañ саң sañ 尘土 chéntǔ sand!  ᓴᓂᖅ

@@ -30,7 +30,7 @@
 
 𒀯𒄖𒆷 mul gu-la "Great One" 𒄖 ᴬGUʳᵃ Aquarius ♒ ᴬGUˡᵃ Eagle  
 
-𓄿 eagle < 𓅀 αἰγυπιός aigupiós <  γύψ gúps Geier 𓅐  vulture
+𓄿 eagle < 𓅀 αἰγυπιός aigupiós <  γύψ gúps Geier 𓅐  vulture "ornji" ორბი orbi !
 
 𓄿 h₃érō < Geier Greif
 

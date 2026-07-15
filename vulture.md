@@ -4,6 +4,8 @@
 
 𓄿 eagle < 𓅀 αἰγυπιός aigupiós <  γύψ gúps Geier 𓅐  vulture
 
+𓅂 τόργος tórgos "vulture"
+
 Aelian describes the aegypius as "halfway between a vulture (gyps) and an eagle".  
 𓄿 Egyptian “vulture” Aegypius Accipitridae αἰγυπιός aigupiós “vulture” bearded vulture Gypaetus barbatus ?  
 𓄿 Egyptian “vulture” Neophron percnopterus  
@@ -12,6 +14,7 @@ Aelian describes the aegypius as "halfway between a vulture (gyps) and an eagle"
 
 # vulture ⇔ nature 𓈖 𓇑 𓇑 𓏏 𓇳 / 𓈖 𓏏 𓊖
 
+𓈖 𓂋 𓏏 𓏯 𓅭 | vulture | #nrt ≈
 𓈖 𓏏 𓂋 𓏯 𓅭 | vulture | nvulture@SEM ++  ⇔ Mutter [[nature]]  
 𓈖 𓏏 𓂋 𓏯 𓅭 | vulture | •nadzar نَظَر naẓar nazar (Semit, Turk, Malay!)  נשר nesher  
 𓈖 𓏏 𓂋 𓏯 𓅭 | vulture | •nadzar nattoraliusaq ⇔ nattoralik (“eagle”) @ Greenlandic  

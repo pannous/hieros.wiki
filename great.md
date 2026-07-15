@@ -1,5 +1,8 @@
 great < gravitu < 𒆏 𒌅 kab-tu [[capital]] ⇔ [[super]]™  ma.great => macro [[mega]]
 
+𒊑𒁀𒀀𒋾 ᵍri-ba-a-ti > great > gras grow greasy "fat"
+𒊑𒁀𒀀𒋾 fat
+
 𓐍 𓏏 𓅜 𓏥 | good, useful | χρηστός khrēstós gracious great  
 
 गुरु guru "great, grave" 𜕀 guru 𒅍 guru₃ 𜕟 grieve (according Upanishad) ⇔ agade  
