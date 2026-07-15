@@ -18,7 +18,8 @@
 
 𓈖 𓅘 𓎛 𓀏 | •Negro | Nubian  
 𓈖 𓅘 𓎛 𓋴 𓏮 𓌙 𓀀 | Nubians | Negros  
-𓈖 𓎛 𓋴 𓏮 𓌙 𓀏 | Nubian | Negro  
+𓈖 𓎛 𓋴 𓏮 𓌙 𓀏 | Nubian | Negro 
+𓈖 𓎛 𓋴 𓏮 𓌙 𓀏 | Nubian | 𒅘𒊑 nak-ri nakri "rebel" <> 𓂜 negator
 𓈖 𓅘 𓎛 𓃀 𓄹  | neck | neck-bone™  
 𓈖 𓅘 𓎛   | Nubia | •Nughbiast  ⇔ Negro.Beith ?  
 𓈖 𓎛 𓊃 𓏏    | Nubia | #Nḥst  strange corruption, explainable as two components:  

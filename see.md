@@ -65,3 +65,6 @@ nezaret (definite accusative nezareti, plural nezaretler)
 
 𓋴 𓄿 𓈎 | gather, collect | #sꜣq | Ar. سَاقَ sāqa "to drive, herd together"; שָׁקַק šāqaq "to rush together" 
 𓋴 𓄿 𓈎 | collect | #sꜣq | Lat. saccus "sack, bag" (< σάκκος < Semitic śaq "sack"); PIE *seh₂g-* "to seek" 
+
+𒆷𒉡𒅕 la naẓir  nulla-seer
+𒆷𒉡𒅕 disregard

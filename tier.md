@@ -176,3 +176,7 @@ animals of the steppe (Sahara)
 
 𓆏 Kröte  𓂋 𓅱 𓂧 𓆏 ᶜrud
 𓆏 Kröte 𒢷 𒆵 KʳUŠU₂ creature
+
+
+𒀭𒈾𒀀𒋾 anᵐna-a-ti
+𒀭𒈾𒀀𒋾 animals, things

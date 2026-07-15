@@ -381,11 +381,4 @@ Deklination in Keilschrift und Transliteration
 
 𒌝 -um -on superfluous Akkadian suffix ⇔ 𒍑 -uš -us  
 
-
-The Old Babylonian word for death is mūtum. 
-Over time the final -m would be dropped, leaving it as mūtu (morto) in later varieties.
-
-𒈬𒌅 muʳtu mwt morto death
-𒈬𒌈 muʳtum 
-𒈬𒌑𒌈 mu-úʳ-tum muerto
-sure there were numerous ways to write it logographically 
+see akkadian.txt for dictionary

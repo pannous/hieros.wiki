@@ -80,3 +80,8 @@ https://en.wiktionary.org/wiki/Reconstruction:Proto-West_Germanic/gabulu
 𒅅 𒊑𒈬 icᵃriᵃmu أَسَرَ  ʔasara "capture"
 𒅅 𒊑𒈬 ik-ri-mu erklimmen "capture"
 𒂊 𒁶 e-kim  erklimmen "capture"
+
+
+𒌑𒂟𒁉𒌅 u2-zab-bi-tu
+𒌑𒂟𒁉𒌅 u2-cab-bi-tuʳ < carpe @ Serben
+𒌑𒂟𒁉𒌅 capture!

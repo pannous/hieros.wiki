@@ -7,7 +7,7 @@
 
 𓇳 reign 𒀭 ʳan 𓂋 𓈖 reign 𓍷 regnum name of raj / Godkings  
 
-𒉆 NAM 𒈾𒄀𒂊 naᵐge-e nome [[name]]Gau
+𒉆 NAM 𒈾𒄀𒂊 naᵐge-e nome [[name]]Gau omen
 
 𓂋 𓐍 𓏜 reckon "know" ⇔ regency  
 𓂋 𓐍 𓏜 orúkọ  "name" @ Yoruba, Niger
@@ -19,6 +19,7 @@
 𓂋 𓈖 ernennen
 𓂋 𓈖 [[𓍷]] Erinnerung  
 𓂋 𓈖 [[𓍷]] 'Reimen' Ruhm renommiert renominated name reknown ≠ renounce  
+𓂋 𓈖 ῥῆμα rhêma λέξις "word" 𒅗 INIM  낱말 nanmal
 𓂋 𓈖 нэр ner @ Mongolian
 𓂋 𓈖 անուն 	àˈnun @ Armenian aˈnoun  "name"  
 𓂋 𓈖 riˢmn 𒊑 𒋧 ri-sum resumé ∑ sumero ≈ numero
@@ -35,12 +36,21 @@
 Un Got hot gerufn dem aysshprajtˢ himl.
 „Gott nannte das Gewölbe ‘Himmel’.“
 
+𒅆𒈬 ⁿlim-mu ⁿllamo 
+𒅆𒈬 ⁿlim-mu name, call, eponym
+
+
 # ʳomen
 𓂋 𓏠 𓈖 𓂢 | shoulder | rgmn [[rück]] [[main]] ≈ firm-back <> 𓋴 𓏠 𓈖 𓏌 𓍖 𓏥 / 𓈖 | support :    
 𓂋 𓏠 𓈖 𓂢 | shoulder | rgmn [[rück]] [[manu]] Cushitic -man- “strong” ’omen “support” ☑
 
 # sumero
-𓋴 𓅓 𓇋 | report, announce | #smj | Ar. سَمَّى sammā "to name, announce"; שָׁמַע šāmaʿ "to hear (report)" 
+𓋴 𓅓 𓇋 | report, announce | #smj | Ar. سَمَّى sammā "to name, announce"; שָׁמַע šāmaʿ "to hear (report)"  𓋴𓅓𓂸𓏏𓄔
+
+𒉆 SIM 𒋳 šumma ᶴomen, sign ~ sigma σῆμα sêma σημάδι simádi šīmtum οιωνός 𒄑𒁍 ĝiškim ≈ 𒄑𒁶𒈬  
+
+𒈬𒅗𒊐𒀀  sumi ka-rab-a
+𒈬𒅗𒊐𒀀  Thy great name 
 
 # The honorary conventions to add 𓇳 behind the name was not recorded by Greeks:
 𓊽 ˢtojdh in 𓇳𓊽𓆑 Ῥατοίσης Rá-toises Rhatoisēs Radjedef 𓇳𓊽𓆑 Djed-f-re Djedefre (modern)  
@@ -139,7 +149,7 @@ There are hundreds of euphemism for this 𓂸 delicate object.
 𓂋 𓐍 𓇋 𓇋 𓏏 𓏥 | subjects, common folk, mankind |  
 
 𒊏𒈠𒉌 ra-ma-ni  
-𒊏𒈠𒉌 reknown, own  
+𒊏𒈠𒉌 reknown, own   (𒉺𒊏𒊍 part/district) <> [[nome]]
 
 # Names
 Names with Egyptian origins
@@ -159,3 +169,8 @@ Sebastiānus, name of an early Christian saint, from ancient city of Sebaste in 
 
 Horus ≈ Kurios? "Prince Name" vs "King Name" ?
 𛶹𛻃   ≈ male prince? ≈ 𒉣 nun נָסִיךְ 󴇙 𜑊𜑎𛿩𛶺 ni ☑<> 𒂊;𒎏  𛶹𛶺𛶻𛶼 𒝿 𒤤𒫌 ≈ 󳲌
+
+
+
+𒐼𒉆𒈠 sa-nam-ma
+𒐼𒉆𒈠 someone else, another one 

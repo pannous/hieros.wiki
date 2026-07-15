@@ -57,3 +57,5 @@ HUL₂ hul2 𒄾 bibra ≈ 𒋙𒋗 ≈ 𒋙𒆦·𒐀 piper bird
 𒁍𒄴𒊑𒅎 puḫrim assembly
 
 ≠ 𒁍𒄴𒊑𒅎
+
+𒋙𒐀𒁹 sabtu   [missing]

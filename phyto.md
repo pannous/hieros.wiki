@@ -1,6 +1,8 @@
 # 𒇥 phyto botany biota 𒋾 bionta? 本 běn{ter} plant
 
-PAD 𒉻 paṭ phyto plant  
+𒉻 PAD  paṭ phyto plant  
+
+𒉿 piᵗ ≈ 𒟺 “bushel, ear” < phyto in 𒆠𒄑𒉿 ki-iz-piᵗ Kies-pit
 
 𓃀 𓃀 𓏏 𓆰 𓏥 | herbs | phyto βοτάνη botánē  botany biota पौधा paudhā plants   bhaṣaj "medicine/herb"
 

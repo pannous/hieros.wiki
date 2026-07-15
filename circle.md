@@ -26,8 +26,8 @@
 
 vs [[scar]]  *krītaną* “to scratch; carve” kratos ⲕⲁⲧⲟⲥ 🇬🇷 water-wheel  
 
-𓍲 𓈖 𓏌 𓍶  Schnörkel ≈ [[circle]] 𒉿𒌀𒌅 	string, cord(el)  
-
+𓍲 𓈖 𓏌 𓍶  gyronᵒˢ Kranz / Schnörkel ≈ [[circle]] 𒉿𒌀𒌅 	string, cord(el)  
+𓐍 𓈖 𓂧 𓌻 | round | *kround* > Kranz krenn krumm/rund  წრიული c̣riuli cruinn خِڕ xirr گرد gerd 근 geun …
 
 stone circles :  
 [[𒃵]] gur₂ gyro "circle" gyropath #kippatu  
@@ -514,3 +514,10 @@ Large family of words for shrimps, crayfish, [[scorpion]]s and crabs beginning w
 カニ kani 蟹 かに kani cancer < granchio < *kankros* *karkros* [[circle]] ⇔ таңқышаян (tañqışayan)  
 
 𒋓 'širᵏ 𓇋 𓋴 𓄯 𓏲 𓏥 𓄹  #iškum išekᵘᵐ  אֶשֶׁךְ éshekh <> circle
+
+𓍲 𓈖 𓏌 𓍶  gyronᵒˢ Kranz <> Chronos Χρόνος Khronos "Time" Circle of Life
+𓐍 𓂝 𓈍 | rise (of sun) | al'Garba, Cronus imprisoned in Tartarus:
+𓏏 𓂋 𓇋 𓆵 𓇳 | Tartarus | Titan Cronus ≈ Chronons(sic?) Chronus in Manetho, father of Osiris & Typhon <> 
+𓏏 𓂋 𓇋 𓆵 𓇳 | time, season | ϫⲟⲩⲕⲉⲣ εὐκαίρως cure ϫⲟⲕⲉⲣ καιρός χρόν threeson [[turn]] 
+Titan Cronus leader and youngest of the Titans, the children of Gaia (Earth) and Uranus (Sky)
+

@@ -342,3 +342,6 @@ sinna, súnmọ́ra [[syn]] "near" 	nso, nítòsí @ Niger
 𒆠𒄿 ki-iᵐ comme ...
 𒆠𒄿 ki-iⁿ quan ...
 𒆠𒄿 then ( when came ... )
+
+𒁶𒋾 kim-ti comty Kinder
+𒁶𒋾 kin, family

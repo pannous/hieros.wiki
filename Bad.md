@@ -226,4 +226,10 @@ bad5 	𒅆𒅆 	beat, defeat #dabdû
 
 𓃀 𓂧 𓈙 | become faint, weak | PIE *bʰedʰ- "to press, oppress"; Lat. dēbilis "weak" (reversed b-d); Gk. πάσχω páskhō "to suffer"; Ar. بائس bāʾis "miserable" | PIE/Semitic
 
+𒁉𒋾 bi-ti
+𒑙𒋾 bi-ti bad pest
+𒑙𒋾 suffering 
+
+
 𐎁𐎅𐎘 bhṯ "shame" <> bitch 𒌨 !
+

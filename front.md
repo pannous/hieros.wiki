@@ -84,3 +84,7 @@
 𒐊𒈾 𒈠𒄯 ina maḫar 𓅓 𓄂 𓏏 𓏤 | in front of, before | 𒈤 𒌨 maḫu 𓌳 𓄿 𓇋 𓃬 maru  
 
 1 / 𓄖 ≈ 𓂝 𓈖 𓈖 𓏏 | rump | anca @Portuguese +++  
+
+𒀀𒌨𒉺𒉌 ʷa-lik-pa-ni ≈ leo-pant 𓄂
+𒀀𒌨𒉺𒉌 ʷa-lik-paʳ-ni walk-paroni (front) 
+𒀀𒌨𒉺𒉌 "leader"  parancsnok

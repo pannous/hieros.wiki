@@ -32,6 +32,9 @@ and he added 6 days to the year, which thus comprised 365/366 days.
 
 [[𒎌]] meš moons  
 
+𒌍𒈦 ᵐuzzi might (𒈦 mas) <> month
+
+
 𒌓 UT ≈ 𒌙 MURₓ ≈ 𒄯 MUR ≈ 𒈬 MU ≈ 𒆦𒌓 murx ≈ 𒆦𒃰 ≈ 𒉠 MURUB₄  
 
 # 3 [[season]]s à 4 [[month]]s 𒌗 𒌚

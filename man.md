@@ -60,6 +60,12 @@ arē (pl. arisk) 'male individual' @ Brahui ⇔ Elamite 𒊒𒄴 ruh
 𓍿 𓂋 𓀀 𓁐 𓏥 | man, mankind | #ṯr
 𓍿 𓂋 𓀀 𓁐 𓏥 𓊪 𓏲 | man, mankind | ἄνθρωπος ánthrōpos ?
 
+𓍿 𓂋 𓀀 𓁐 𓏥 | man | geezer 𒄑𒍝 giš.za
+𒄑𒍝  ≈ 𒌦 < 𒍝 ṣa [[sir]] "man" #amēlu  
+𒌦 ≈ 𒆗𒉣 KAL.NUN #kalammu ᴷAllemannen "all man" 𓀀 <> 𒇽
+𒌦𒎌 ᵍnisi ᵐᵉnisi genus man "men"
+
+
 # man ⇔ manner
 instrumental [[ma]]-  
 

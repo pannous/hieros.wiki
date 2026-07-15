@@ -43,3 +43,12 @@ DON ⇔ دادن dâdan δίδωμι dídōmi дати **dativ** dot дават�
 𓂋 𓂞 𓁷 𓏤 𓈖||give commands to|  
 𓂋 𓂞 𓁷 𓏤||give in addition to|reich ob …  
 𓂋 𓂞||give, put, place, appoint, send (letter), cause, permit, grant|____ ← / grant / ger gä.fa : give / grth: cause / churn ➙ turn / churn ➙ charge / churn ➙ cause / reich! / reach / rent  
+
+𒆥𒀀𒋗 	qi-ᵛa-šu ~ give ++?
+𒆥𒀀𒋗 	qi-bu-šu gebe (es,zu)
+𒆥𒀀𒋗 	present, to give <> offers
+
+
+𒂊𒁍𒋙𒍑 e-bu-su2-us2
+𒂊𒁍𒋙𒍑 e-bu-su₂us₂ opus, emburse, é-pose
+𒂊𒁍𒋙𒍑 give

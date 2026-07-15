@@ -26,6 +26,9 @@ HAND 汉汗 < KANTE > 𒂵𒋾 qá-ti Quaddeln
 HAND 汉汗 < KANTE > kàn 看 gani ku.kan gucken  
 HAND 汉汗 < KANTE > 𒋗 qātu > يَد yad ⇔ হাত hat < हस्त hásta < *ȷ́ʰásta* *ǵʰés-to-* Geste  
 
+𒄿 𒡘   ᶜIᵐ  𓏾 •quimtha  خمسة ḵamsa חַמְסָה khámsa / quinte [[Kante]] 
+𒄿𒁲  𐀂 𐘚 Y yadi 𐤉  hands 
+
 𓂝 𓊪 𓆷 𓄿 𓇋 𓇋 𓆣 | beetle | ḫanphusae الخنفسة < خنافس خَنَافِس ḵanāfis  
 
 𒋡𒌅 	qa-tu 	hand, end, to come to an end, finish  

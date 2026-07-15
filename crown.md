@@ -186,3 +186,6 @@ Wanderwort : Taj тәж تاج تاج tāg թագ tʿag таж taž
 
 𒃞   GÁʳ × EN 𒂗 crown
 𒃞   GÁ × ME 𒈨 + EN 𒂗  𒃞;𒇘𒂗 #men garment (tiara, type of crown)  
+
+𒄖𒍝𒇻 	gu-za-lu 𒄑𒄖𒍝  ᴳᴵˢ GU.ZA kussī kuzzu chaisseˡ kursəyā כורסיא  कुर्सी kursī counsel
+𒄖𒍝𒇻 	throne-bearer Kanzel Kanzler 

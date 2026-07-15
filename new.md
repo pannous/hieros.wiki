@@ -95,3 +95,4 @@ new moon 𓊪 𓊃 𓂧 𓈖 𓇷 ⇔ 𓊪 𓋴 𓆓 “nine” •pičid > ви
 𓈖 𓃀 𓇋 𓏏 𓌟 𓆰 | reed | نی ney.phyto @nile neo? <> cañavera
 𓈖 𓅘 𓃀 𓏏 | lotus-bud sceptre | nilotus-bud
 
+𒌋𒌓𒆤 niĝin₃  niĝin   fetus   newgene •cutu{kid}      #kūbu 

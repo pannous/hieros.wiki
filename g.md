@@ -91,7 +91,7 @@ GI16	|	𒄃|
 GI17	|	𒍼|  
 GIB	|	𒄃|  
 GIBIL	|	𒉋|  
-GIBIL2	|	𒋙𒀾|  
+GIBIL2	|	𒋙𒀾|  KIBIR2
 GIBIL4	|	𒉈|  
 GID2	|	𒁍|  
 GIDIM	|	𒄇|  

@@ -1,4 +1,4 @@
-# set  
+# set
 
 see [[Seth]] [[𓃫]] [𓃩](𓃩) [[𓃪]] [[𓁣]]  
 
@@ -24,5 +24,11 @@ make someone else sit on your throne.
 𒅁𒊺𒁴 prepare, set up  
 
 
-# seed  
+# seed
 𒃻 šá Saat seed in 𒃻𒆥 šáᵗkin 𐍃𐌰𐍄𐌾𐌰𐌽 setzen : (who)put ⇔ 𒌚𒍩 Šabaṭu [[sit]]  
+
+
+𒌌𒍩 ul-ziz
+𒌌𒁁 ul-ziz5
+𒌌𒁁 ul-bad
+𒌌𒁁 put, set (up/down)

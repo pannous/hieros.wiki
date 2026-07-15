@@ -23,7 +23,14 @@ other words for small:
 [𓎡](𓎡)𓏏𓏏[𓅪](𓅪) kurz, குறு kuru[de] [𓎡](𓎡)𓏏𓏏[𓅪](𓅪), 𒆸 gud8 ⇔ [cut](cut)  
 [𓆼](𓆼)𓄿𓀔𓅪 klein  ( be young, little) < cul.on  
 
+𓆼 𓄿 𓀔 𓅪  klein  
+
 𒆷𒆪𒂊𒉡 laᵗkuˡe-nu little, klein
+
+𒋀 𒆷𒆠𒂊𒉡 ahu la-ke-e-nu
+𒋀 𒆷𒆠𒂊𒉡 Achim Lütken / Klein
+𒋀 𒆷𒆠𒂊𒉡 younger brother (La'Kain)
+
 
 𓎡 𓏏 𓏏 𓅪  𒁖𒆥𒆥 	daq-qi-qi  very tiny  ( 𓎡 𓏏 k ⇔ t flipped !)  
 

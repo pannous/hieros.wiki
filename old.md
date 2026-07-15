@@ -3,6 +3,10 @@
 𒌌 UL:DU old  
 𒌌𒉌 ul-li₂ 𒌌𒇷 ul-li #ulli ole' ol' [[old]] 𒌓 day: distant time  
 
+𒌌𒇻𒌋𒋾 ᵠul-lu-u-tiᵐ < ultimately : paleo 
+𒌌𒇻𒌋𒋾 ul-lu-u-ti uluti
+𒌌𒇻𒌋𒋾 old (time)
+
 𓀗 𓏏 𓈖 𓀘 alden alten  𒌌𒉌 •ul:du.ni •ulduni  
 𓏏 𓈖 𓀘 | old age | thenos Lat. senex "old"; Fr. sénile; PIE *sénos* "old" (with t/s shift)
 

@@ -8,13 +8,16 @@
 ܡܪܝܐ  māryā "Lord" ≈ Mark ≈ [[malik]] [[king]]  
 
 𓅓 𓂋 | overseer | mayor major mayer მმართველი mmartveli ⇔ admire mire miracle 𓁹 𓌵  
-𓅓 𓂋 | overseer | مُدِير mudīr مُدِيرَة f mudīra
+𓅓 𓂋 | overseer | مُدِير mudīr مُدِيرَة f mudīra መሪ märi "leader"
 
 𓅓 𓂝 𓎡 𓏜 | guard, protect | mꜥk | Ar. ملك malik "king/ruler"; מֶלֶך melek; Akk. malku; 
 𓅓 𓂝 𓎡 𓏜 | guard, protect | em.rakṣa "to guard" @Skt.  ;PIE *h₃reǵ-* "to rule" 
 
 𜎦𜒇𜑊𜏳 Menir “king” ⇔ 𓋊 [[Min]]  
 𜎦𜑊𜐶 ᵏMenik [[malik]] König “king”   ( 𓋊 Menes 𓋉 Khmin 𓃝 Khmun )  
+
+𒀀𒂇 a-mir emir
+𒀀𒂇 emissar, envoy!
 
 𓅖 𓐍 𓈖 | manager/master of the King | Mer.King Makron? Mark > Malik = King @ crown  
 
@@ -38,3 +41,7 @@
 𓅓 𓂋 𓋮 𓅱 𓀁 | caravan leader | Mir-e-Karwan (میر کاروان) Persian  
 
 𒄠𒊒 	ᶿamᵉruˡ "rule"  <> mayor
+
+
+𒌑𒈠𒄭𒅕 u2-ma-hi-ir a' mayor "command" (army)
+𒌑𒈠𒄭𒅕 ú-ma-ḫi-ir a'maschier "send" (march army)

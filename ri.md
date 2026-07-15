@@ -2,6 +2,7 @@
 𐋅 RI carian letter!  
 
 𐀪 ri 󲀀 𓂋 𓐍 𓇋 𓇋 𓏏 𓅛 𓀀 𓏥 𓁐 "mankind,  subjects, common folk"  
+𐀪 ri रईस raīs rex "regent, leader"
 
 IR [[𒅕]]  
 RI [[𒊑]]  

@@ -1,8 +1,11 @@
 𓈋  
 𓈉  
 
-𓈉 #ḫst šat 𓈋 dual  
+𓈉 #ḫst šat 𒐼𒁺 sa-duˡ saddle 𓈋 dual "mountain"  
 𓈉 #ḫasata ה.saddle 𒐼𒁕𒀀 sa-da-aˡ "mountains"  
+
+
+
 
 𒆳𒁕𒁲 sad-da-diˡ "saddle" 𓌝 chariot "(war) seat"
 

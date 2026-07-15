@@ -1,5 +1,7 @@
 󴣎󴣏 [[𓍷]] [[𓍸]] 𒀭 AN 𒂗 EN [[𒍙]] 󴣋 󴣌 󴣎󴣏 󴣍󴣐 󴥾 𓈆 (ma)ment  
 
+𒁹𒐀𒁹 ≈ 󴣎󴣏 ≈ 󴣎 𓇳 󴣏 in 𒁹𒀭𒄑𒋓𒈬𒄀𒈾 Saulmugina etc
+
 vs [[house]] of [[horus]] [[name]] 󳲌 󳲍 󳲎 󳲏 󳲐 󴈼 󴈽 󴈾 󴊁 󴉑 󴉒 󴉓 𓊁 𓊂  
 
 

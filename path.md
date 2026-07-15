@@ -1,4 +1,4 @@
-[𓈐](𓈐) path путь putʹ путь putĭ пѫть pǫtĭ ⱂⱘⱅⱐ pǫtĭ pod 𓃀 𓂾  
+[𓈐](𓈐) path путь putʹ путь putĭ пѫть pǫtĭ ⱂⱘⱅⱐ pǫtĭ  পথ pôth বাট bat bide <> pod 𓃀 𓂾  
 [[𓈘]] 𒦁 PA 𒦂 PA 𒉺 pa
 𒀀 𒚐 𒮩 𒮪 𒮫  𒮨 bu₄  water-way
 𒀀 𜎋 𜎌 𜎍 𜎔 𜎕 𜎖 o ≈ eau
@@ -12,6 +12,7 @@
 𒉺𒁕𒉡 	pa-da-nu pathing “path, way”  
 
 𒌨𒄷 𒉺𒁕𒉡 urᵗhu pa-da-nu "straight road pathing"  
+𒌨𒄷 𒉺𒁕𒉡 errepide "road"
 
 𒄊 GIR3 ĝiri3  𓌨 𓂋 •care, via, by means of, under the authority; foot; path  
 

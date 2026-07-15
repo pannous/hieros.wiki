@@ -345,3 +345,21 @@ Bone spoons @ Armenian
 
 𓂧 𓂋 𓄛 tail => 𓋴 𓂧 𓄢 stert/Sterz/Steert <> 𓊦 steer √ turn
 
+
+𒌑𒐼𒅆𒌅 u2-sa-si-tu
+𒌑𒐼𒅆𒌅 usher, set-up, cause to make 
+
+𒋃𒆲𒈾 sit-kun-na set-con
+𒋃𒆲𒈾 settle, fix (upon)
+
+
+𒌑𒐼𒆸  u2-sa-kil   s'ocul  aus-kill
+𒌑𒐼𒆸 caused to be eaten (... kalbi: by dogs)
+
+𒌑 𒉺𒅁𒁲𒆷  u-sab-di-la "cause to cease" √sub ab√teil
+
+𒍑 𒋰𒅆 uš-tab-ši establish
+𒍑𒋰𒅆 cause (to happen)
+
+𒍑𒋫𒈪𒀉  uš-ta-mi-it 
+𒍑𒋫 𒈪𒀉 cause to die  √muert 𓏱

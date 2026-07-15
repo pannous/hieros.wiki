@@ -3,11 +3,11 @@
 [[𓎟]] = [[𒆕]] kali olúkúlùkú kaːi  "Keil" vs Kerbe káː-k kuːmo common kún "full"
 [[𓎟]] = [[𒆸]] 𒆸𒆸 kilib kilib₃ [[total]]  
 
-
-
 all ողջ ołǰ [[whole]]
 
 𐀓𐀱𐀞	ku-su-pa	ξύμπαν >σύμπαν	whole  
+
+𒋡𒇺 qalis  ᑫalways
 
 全 quan ≈ 𓎟
 

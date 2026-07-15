@@ -11,9 +11,9 @@ END! used at the end of a list to indicate the last item
 𐀃-𐀅-𐀃	o-da-o and also, with, too  
 𐀃-𐀅-𐁀	o-da-a and/oder ⇔ weder 𐀃-𐀄-𐀤	o-u-qe		neither  
 
-ⲁⲩⲱ auō <> or 而	 ér àr और aur
+ⲁⲩⲱ auō <> 𒌑 úʳ or 而 ér àr और aur
 
-𒌑 ú [[𓏳]] [[carne]] ⇔ [[𓎛]]𓈖[[𓂝]] > KAR > [[or]]:  
+𒌑 ú [[𓏳]] [[carne]] ⇔ [[𓎛]]𓈖[[𓂝]] > KAR > और aur [[or]]:  
 𒌑 U ú < HY Heu [[𓆰]] Hier < 𒌑 [[KAR]] [[4]] > ⲕⲁⲓ και ϗ καί kaí 𐀤 qe [[que]] κι > [[𐌾]][[𐌰]][[𐌷]] jah y  
 𒌑 U ú ओ o < [[و ]] व [[𓍢]] va (with) < एवं evã ⲁⲩⲱ < [[𓍢]][[ϱ]] اور aur और я OR ⲟⲩⲟϩ (and) < অপৰ apara (apart) :  
 ![](https://user-images.githubusercontent.com/516118/114433073-adb13f80-9bc1-11eb-9a64-9681a2fadf03.png)  
@@ -32,7 +32,7 @@ END! used at the end of a list to indicate the last item
 𒅇 •ak •auch 𐌰𐌿𐌺 •Eck  
 𒅆 IGI  
 𒌋 •ECK [[𒌋]] ≈ [[𐎓]]	ʿ  	ʕ 	𐤏 	ܥ 	ע 	ع  
-च ca: que and  
+𐀤 qe च ca: [[que]] and  
 
 Ⰻ   I   I   И   /i/, /j/    I/ižei  I/izhey     and     Possibly shape of a fish[35]  
 

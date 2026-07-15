@@ -165,3 +165,6 @@ Old Irish tlacht "garment, cloak" — from Proto-Celtic, possibly connected to t
 𒀾 𒋺 𒅗𒉡 as2-tak-ka-nu stecken "tag, fix, attach"
 
 𒋺𒀩  TAK₄.ALAN   τεχνίτης tekhnítēs technician "craftsman" 厨工 tû-kang tukang  
+
+𒋺𒆗𒋾 tak-kal-ti textiles
+𒋺𒆗𒋾 "purples" 🟣

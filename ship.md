@@ -1,4 +1,4 @@
-𓂧 𓊪 𓏏 𓊛 chipot > coptic ship, pott, boat  
+𓂧 𓊪 𓏏 𓊛 chipot > coptic ship, pott, boat  <> separate
 𓊛 𳊛 𴂶𴂩 𓊃𓊪  𓐚𓏘 / 𴂭𴃣 𓂜 shiponaut
 𓊟 𳊟 ship 𓇓𓊪 
 

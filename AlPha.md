@@ -16,6 +16,10 @@ The Fe rune ᚠ (Old Norse fé; Old English feoh) represents the f-sound in the 
 
 𒀖 AP •alp alpha ≈ 𒀖 ≈ 𒌋𒋰 ≈ 𒌋𒑙 ≈ 𒀫 aˡbūru [[Apis]] [[bull]] [[𓃒]] water-buffalo  
 
+𒆗 KALᵇ calf in  𒀭𒆗 ᵏalapi "stone bull" <> 𒀭𒆘 "stone lion"
+𒆗 KAL in •angel 𒀭𒆗 an.kalᵐᵃ #lammař Lama, Lamma, Lamassu: protective parent-stars, [[Zodiac]]  
+
+
 𐤀𐤋𐤐 ʾlp, “bull, ox, head of cattle”  
 
 [𓃾](𓃾) α  al'pha : das Vieh,  

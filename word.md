@@ -2,7 +2,7 @@
 
 # word
 𒆀 mu13 𒅲 mu7 𒅗 INIM #awātum  كلمة kilma™
-𒀀𒉿𒌈  a-wa-tum awātum a'word
+𒀀𒉿𒌈  a-wa-tum awātum a'word 𐎅𐎆𐎚 hwt ha'woat
 𒀀𒉿𒀀𒀜 a-wa-a-at a' word  
 𒀀𒉿𒀀𒀜 mu-wa-a-at mot  
 𒀀𒉿𒀀𒀜 command  
@@ -25,3 +25,12 @@
 
 𒀀𒉿𒀀𒀜 𒈪𒊭𒊑𒅎 ᵐawât mīšarim  
 𒀀𒉿𒀀𒀜 𒈪𒊭𒊑𒅎 righteous commands @ Mose  
+
+ बात bāt
+
+ 𒌓𒋻 uttar utterance
+
+𓏲 𓋴 𓏏 𓍼 | letter | ასო aso™ אתא ʾāṯāh, “sign” אוֹת •ustᵃˡ ≈ ⴰⵙⴽⴽⵉⵍ askkil <> word scrit
+ 
+𓏛 𓏏 𓏤 | chisel | taltta daltë < դուր dur длето́ dletó <> letter! beitel <> meitel אִזְמֵל სატეხი ṭexi
+ 

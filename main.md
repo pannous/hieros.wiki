@@ -6,7 +6,7 @@
 
 [[𒂗]] EN  
 
-𒈪𒉡𒌋 me-nu-u remain, keep  
+𒈪𒉡𒌋 me-nu-u remain, keep 𓅓 𓂟 , 𓅓 𓂝 manu
 
 𓏠 𓈖 𓏛||remain|'main  gemein?  
 𓏠 𓈖 𓏛||be firm, established, enduring (of king)|ment,mend:fix  

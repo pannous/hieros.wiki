@@ -79,3 +79,8 @@ carpe gripe [[grab]] greif گرفتن gereftan
 𒁺 DU:kin ঢোকা ḍhōka to go into, to enter, to come into  [[take]] to  
 𒄊𒆪	ĝiri₃dab₅ to take to the road  
 𒋗𒋺;𒁆	šu taka₄;šu takaₓ(BALAG)	šu taka	  to send,	to take to  
+
+
+𒌨𒄷 𒄑𒁁𒌋𒉏𒈠 ur-huᵗ iz-bat-u-niv-va  ƒ
+𒌨𒄷 𒄑𒁁𒌋𒉏𒈠 ur-huᵗ iz-bat-u-nim-ma   road as'pode nehme  𓍯 𓏏 𓈐 𓃀? 𓎁
+𒌨𒄷 𒄑𒁁𒌋𒉏𒈠 take the road

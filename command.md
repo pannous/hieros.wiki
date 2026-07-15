@@ -1,4 +1,4 @@
-# command  
+# command
 
 𒆠𒁁𒀉 ki-be-it  
 𒆠𒁁𒀉 Gebot, command  
@@ -35,3 +35,6 @@
 𒀝𒁀𒀀 ag-ba-a Gebot "command"  
 𒋡𒁍 	qa-pu "Gebot" quopt  
 𒋡𒁍 	command, speak, to say 2. to fall down, collapse  
+
+𒌑𒈠𒄭𒅕 u2-ma-hi-ir a' mayor "command" (army)
+𒌑𒈠𒄭𒅕 ú-ma-ḫi-ir a'maschier "send" (march army)

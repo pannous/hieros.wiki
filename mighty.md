@@ -23,3 +23,9 @@
 
 𒊭𒂵𒁍𒊒 	ša-ga-pu-ru  
 𒊭𒂵𒁍𒊒 	majestic, mighty  
+
+𒌍𒈦 ᵐuzzi might (𒈦 mas) <> month
+
+
+𒂊𒈬𒆠 eʳmu-qi
+𒂊𒈬𒆠 armies, mighty forces

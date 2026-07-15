@@ -26,6 +26,7 @@
 [[𒃼]] 𒃼𒁺	gar₃-du	gardu guard, soldier	#qardu [[guerre]]  
 [[𒂦]]  UG5 ≈ 𒄿𒂵𒊒 	i-ga-ruʷ i'garu guard gare wehr wall 𓇥 𓂋 𓅱 𓅱 𓈒   𒂍𒋞;𒁀𒅈;𒁁𒄱 igur
 [[𒌶]] ʷURIN wehren "guard"  
+[[𒄘]] gùʳ guard in  𒄘𒇷 #tig-li protection 
 
 𐎐𐎙𐎗 en.guar™ nġr Neger
 
@@ -158,3 +159,8 @@ Kudurru "guard-stone" https://en.wikipedia.org/wiki/Kudurru ⇔ Gatter
 
 # 𒆪𒂉 ≈ 𓁹𓁺
 𒁀𒀜𒅕;𒆪𒂉	ba-at-ir; ku-dúr	  "herdsman"	Pater; wärter; cattler guarder
+
+
+𒄘𒇷 gùʳri guard қорғау gorag  •veil-li ὠφέλεια ōphéleia
+𒄘𒇷 tig-li დაცვა dacva defense
+𒄘𒇷 proTection  <>  پاڕێزگاری  parrêzgarî προστασία prostasía

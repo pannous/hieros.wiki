@@ -73,3 +73,6 @@ Könit "You, king"
 Köner "He, king"  
 
 𒅀 YA •ih-ah @ 𓃘 ḥimār because of 𒄿 ᶜIᵐ
+
+𒆠𒀀𒄠 ki-a-am 
+𒆠𒀀𒄠 "even I"  (G!)

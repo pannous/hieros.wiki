@@ -10,17 +10,18 @@
 𒊊 lābu 𓃬 ⋍ 𒊋 𓃮 leopard  
 
 𓌳 𓄿 𓇋 𓃬 •marubarᶝ > maru  
+𓌴 𓁹 𓄿 𓅱 𓄛 𓏥 | (pl.) lions |  ⲙⲟⲩⲓ ⲙⲟⲩⲉⲓ ⲙⲱⲟⲩⲓ mōouiʳ mayren-tiere : Mohren/Mauren-Tiere  ⴰⵢⵔⴰⴷ אַרְיָא mʾaryā™
 
 𓂋 𓏲 𓃭 #rw  >  𐀩-𐀺	 re-woⁿ > leo  
 𓂋 𓏲 𓃭 #rw[[ma]] 𒌨𒈤	ur-mah urmah roamer roar-mach [[make]]  
 𓂋 𓏲 𓃭 [[ma]]rw  
 
-𒈤 𒌨 maḫu  Maghā (Regulus)
+𒈤 𒌨 maḫu Maghā (Regulus)
 𓌳 𓅱 𓃬 maru [[𓅱]]  
 𓌳 𓄿 𓇋 𓃬 #mꜣj  
 
 
-𓌳 L 1. 𓌳 𓅱 𓃬 лъв ⲗⲁⲃⲟ 𒆷𒁍𒌝 lābum 𐌻𐌰𐌹𐍅𐌰 𐌋𐌄𐌖 Löwe lion < Räuber ܐܪܝܐ ʾaryā a'robber  
+𓌳 L 1. 𓌳 𓅱 𓃬 лъв ⲗⲁⲃⲟ 𒆷𒁍𒌝 lābum 𐌻𐌰𐌹𐍅𐌰 𐌋𐌄𐌖 Löwe ⲗⲉⲱⲛ leōn lion < Räuber ܐܪܝܐ ʾaryā a'robber  
 𓌳 M 2. 𓌳 𓅱 𓃬 maru mꜣj ⲙⲟⲩⲓ ⲙⲱⲟⲩⲓ ⲙⲟⲩⲉⲓ 𒌨𒈤 maḫu  "lion"  
 𓌳 N 3. 𓌳 𓅱 𓃬 𒌨𒉏 𒌨𒈤 nēšum "lion" 𓃬 ≈ 𓃮 nimrā נִמְרָא 𒉏𒊒 nim-ru 𒊊𒌉 nemur leopard 𒊌 𒊊 nūru "light"  
 𓌳 SIC  𓌳 𓄿 𓇋 𓃬 ṣecake सिंह sĩh "lion" ⇔ SUKKAL MAḪ 𒈛 𒈤 singa 𓌳 чин čin ⇔ Schnitt  
@@ -37,6 +38,8 @@
 # Panter parthian pard ⇔ [[bear]]
 𓍋 𓃀 𓃮 Leo Panter > lābuⁿ le'on𓄛 Untier  
 𓍋 𓃀 𓃰 El'Phanter  
+
+⚠️ ⲃⲉⲗⲑⲱⲛ belthōn "lion"
 
 𒉈𒋗 	pil-šu parthu lion, breach  
 

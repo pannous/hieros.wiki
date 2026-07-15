@@ -9,6 +9,7 @@ MURGU 𒈱𒋞 ⇔ मार्ग mārga (road) [march] δρόμος drómos �
 𓈙 𓅓 | go, walk | šm | Skt. चमति camati "to move" <> swim
 𓊃 𓅓 | go | Lat. sēmita "path"; PIE *sent-* "to head for"; senden "to send"
 
+𓅓 𓂝 𓃭 𓏤 𓎡 … 𓏲 𓍘 𓇋 𓆱 𓌝  <> მარხილი marxilit 𓅓 𓍃 𓏏 𓆱 “sledge” 
 
 𒄯𒊏 mur.ra [[march]]  
 𒈠𒋃 ma-lak march ⇔ 𒀀 𒋃 ᵐa-lak 𒀀𒋃 ʷa-lak walk "advance"  
@@ -85,3 +86,7 @@ or a commander of the army [will rule/march] over Byblos
 
 𓐛 𓊃 𓏏 𓂻 | course | ⇔ [[march]]  <> 𓐝 󴬯 󴬰 󴬱 march  
 𓐛 𓊃 𓂻 | speed, run | 1. maschier  [[march]]  
+
+
+𒌑𒈠𒄭𒅕 u2-ma-hi-ir a' mayor "command" (army)
+𒌑𒈠𒄭𒅕 ú-ma-ḫi-ir a'maschier "send" (march army)

@@ -151,7 +151,7 @@ having 𛴆6 as base unit is at odds with our counting, where 12 (dozen) is an a
 
 𒟻𒟹𒟺 GESHTU 𒉿 GEŠTU  𒉿 𒊇 𒊄 𒊅 𒊆 TODO align:
 𛶎𛶦 Grain measures 𒟺 ☑  (Dahl 2015) 𛶎𛶏𛶐𛶒𛶓𛶔𛶕𛶗𛶙𛶚𛶜𛶝𛶘𛶖𛶛𛶑 <> 𒉒 ƒ
-𛶎 ≠ 𜅇 overseer <> 𛶣 <>  𜅇𜅈<>  𜅂𜅃𜅄𜅅𜅉 𜅆  𜒿?
+𛶎 ≠ 𜅇 overseer <> 𛶣 <>  𜅇𜅈<>  𜅂𜅃𜅄𜅅𜅉 𜅆  𜒿?  𓇯 𓌔 | troop commander | 
 𜄱 𜄲𜄳   𜒔 pu "portion" (grain) rations ≈ 𒊺 ŠE  see 𒠵 capacity 𜄱 1/𜅸
 𜄳  ≈ 𜄱 ·𛴕 ≈ 𒊕·𛴕 ≈ 𒠵  𒅥 ≈ 𒅗𒃻 KU2 𒦘 𒟯 cup 𓎡 cup capacity 𒊔 𒅗 𒅤 
 𒖶𜈻 pot/bowl ≈ 𛴀𛴓 𒕐𒕫 in portion 𜎯 𜑿 B ≈ 𜑽 𐤐 P 𜈻 𜒀 󴃰 󴃱 󴃯 𒌓 pa 𒦎 yearly / daily?

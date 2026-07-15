@@ -128,3 +128,7 @@ Sascha Са́ша (Sáša, “Sasha”), a pet form of Алекса́ндра (A
 𓈙 𓐍 𓏏 | field , marsh | sḫt | Akk. šadû "field"; Ar. سَاحَة sāḥa "courtyard, field"; Skt. क्षेत्रkṣetra "field" 
 
 𓋴 𓐍 𓂋 | plan, counsel | #sḫr | Ar. شُورَى šūrā "consultation"; סָכַר sāḵar "counsel" (distant); Akk. šūru "oath" 
+
+𓏲 𓋴 𓏏 𓍼 | letter | ასო aso™ אתא ʾāṯāh, “sign” אוֹת •ustᵃˡ ≈ ⴰⵙⴽⴽⵉⵍ askkil <> word scrit
+
+𒍣𒋼𒀀 zi-kar scar ≈ scrit "word"

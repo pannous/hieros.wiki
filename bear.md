@@ -9,6 +9,8 @@
 𒊍 AZ #asu •ʰursu 𒍽 horse 𒀲𒆳𒊏𒍑 KUR.RA.US घोड़ा ghoṛāˢ ≈  󳧖 Karhuˢ "bear"  
 𒊍 AZ •ᶠURS bearˢ #asu ursu 𒄯𒁖𒂵𒀸 ḫartakkaš خرس xers ⇔ Aas AS aṣ  
 
+𒋚 SUB < DUB 󳧖 𒋚𒎌 #dabiʳ 𐎄𐎁 דבא debā ܕܒܐ debo ድብ dəb  = de'Bär 
+
 AlPheratz (al-faras) horse @ Pegasus  
 
 𓐍 𓊪 𓈙 𓄗 𓇼 𓀭 | the Great Bear | Karhu Phecda :  
@@ -21,6 +23,8 @@ AlPheratz (al-faras) horse @ Pegasus
 𓏎 bring  
 𓊄 𓃀 𓏏 𓏛 | burden | товар to'bear  
 𓍖 𓊌 ⲃⲁⲣⲟⲥ ⇔ πῠρός πέτρα pétra πῦρ 𒌨𒁉𒌅 ur-bi-tu ⇔ [[dense]]  
+
+𒉈 bar₇ne bring ≈ 𒉋 BIR₉ne  bear 𒀉𒁕𒉈 bring with (ʷit-ta)
 
 ⲃⲁⲣⲟⲥ 	 🇬🇷 weight, burden, load, heaviness  
 βαρύς barús baryo “heavy” => s'bar schwer *swer-* “heavy, grave, serious”  ⇔ super ?  

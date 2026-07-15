@@ -16,3 +16,6 @@ sakkanaku Saxon "High Priest"
 
 𒌑𒐼𒉺𒀀 u₂sa-paʳaᶥ
 𒌑𒐼𒉺𒀀 _ praise
+
+𒉌𒅖 ni-is @ naos ναός naós
+𒉌𒅖 worship  <> λατρεία

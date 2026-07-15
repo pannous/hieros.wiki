@@ -150,3 +150,5 @@ round 	𒅕𒉿	irpi; ir-pi
 🌕  Jahre "(12) moons"
 𒆳𒋾𒉚𒈠 san-ti sam-ma  ∑🌣 "every year"
 𒆳𒋾𒉚𒈠 •mont-ti sam-ma  ∑🌣 "every year"
+
+𒀭𒈾𒎌 annos years 𒀭年儿 nián  𒌗𒀭𒉌 ʸarah anni "this month"

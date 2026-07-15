@@ -23,7 +23,14 @@ IPA values
 
 /k/ as in come  
 /s/ as in center  
-/ts/ as in Center = Zentrum (German)  
+/ts/ as in Center = Zentrum (German)  :
+
+𒍝𒁁 za-bat 
+𒍝𒁁 capture 
+
+𒊻𒂟𒁉𒌅 uz-zab-bi-tuʳ
+𒊻𒂟𒁉𒌅 ac-cap-pi-tuʳ
+𒊻𒂟𒁉𒌅 capture <> accept
 
 /ç/ ch as in "Licht"  
 /x/ ch as in "Lachen"  

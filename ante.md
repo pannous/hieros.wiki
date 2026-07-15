@@ -1,7 +1,6 @@
 a¬ À- AT < [[𒀜]] ANTE < 𓂜  հանդի hɑntʰi < [[CONTRA]] [[𒈾]][[𒍪]] na-zu nahe zu nach next-to  
 
 𒀸 ãš ≈ ans < 𓈖 𓏏 ante  
-
 𓈖 ⲛ- an, in, 𒀸 , ina … [[preposition]] 𒀀 ã mû ≈ à / en 𓈖  "in, into" [[ante]]  locative <> 𓅓 im  <> 𓅖 from 
 
 [[𓏅]]𓈖𓏏 front [[Kante]] > *h₂ent* > ḫant > Sanskrit ánti, Latin [[ante]], Greek antí, ⲁⲑ 𓂜 𒀭𒋫 AN.TA (upper)  
@@ -14,6 +13,10 @@ a¬ À- AT < [[𒀜]] ANTE < 𓂜  հանդի hɑntʰi < [[CONTRA]] [[𒈾]][[�
 𒇷	en₃ 𒂗𒈾 #enna [[ante]] until #adi  
 
 𒀀𒁲 aⁿdi 𒁕 idi 𒀉 IT idû yad 𓂞 > 𐩺𐩵 yd 𐎊𐎄 yd in-di ante at ad to "before" ≈ Hante "hand"  
+
+𒌌𒌅 UL-TU onto [[ante]] "against" vs 𒌌𒌅 UL-TU ultima "from"
+
+𒀸𒆷 ina-la <> 𓂜 ante "against"
 
 𓈖 𓏏 | to | ante ⋍ anto ⋍ onto meta ?  
 𓈖 𓏏 ante, a [Pronouns](Pronouns) building particle  

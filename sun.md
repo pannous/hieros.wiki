@@ -376,7 +376,7 @@ solopgang zonsopgang crăparea zilei
 𒌓𒌓𒁺 sunrise 𒁺 RE₆ ri₆ ra₂ 𓍟 rise 𓇳 𓇶  
 𒌓𒌓𒁺 sunrise ಸೂರ್ಯೋದಯ sūryōdaya 𒁺 DU day [[dawn]]  
 [[east]]  
-𓐍 𓂝 𓈍 | rise (of sun) | al Garbe ƒ ⇔ Chronons  
+𓐍 𓂝 𓈍 | rise (of sun) | al Garbe ƒ ⇔ Chronos  
 𓐍 𓂝 𓈍 | rise (of sun), sunrise | •kuraq > شُرُوق šurūq זריחה \ זְרִיחָה zrikhá  
 𓐍 𓂝 𓈍 | rise (of sun), sunrise | सूर्योदय sūryoday सूर्योदय sūryodaya заря́ zarjá  
 𓐍 𓂝 𓈍 | rise (of sun), sunrise | πkura ≈ بُكُور bukūr  
@@ -480,6 +480,7 @@ Hel ≈ high(ly)
 Hel ≈ holy  ἱερός hierós ὅσιος hósios ἅγιος hágios 
 սուրբ surb
 𓂦 𓏛 ḏsr •ḏasura > sacer sacro 
+𐎖𐎄𐎌 qdš®
 szent
 
 # nura?

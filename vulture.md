@@ -1,15 +1,16 @@
-# 𓅐 𓄿 𓅀 𓅒 𓅂 tyw® 𓏏 𓂋 𓏯 طير ṭīr Tier tuer  
+# 𓅐 𓄿 𓅀 𓅒 𓅂 tyw® 𓏏 𓂋 𓏯 طير ṭīr Tier tuer
 
 𓅐 𓄿 𓅀 𓅒 󳵒 󳵓 󳵔 󳵕 󳳑 󳳒 󳳓 󳳔 󳳕 󳳖 󳳗 󳳘 󳳙 󳳚 󳳛 󳳜 󳳝 󳳞 󳳟 󳳠 󳳡 󳳢 󳳣 󳳤 󳳥 󳳦 󳳧 󳳨 󳙏  
 
-𓄿 eagle < 𓅀 αἰγυπιός aigupiós <  γύψ gúps 𓅐  
+𓄿 eagle < 𓅀 αἰγυπιός aigupiós <  γύψ gúps Geier 𓅐  vulture
+
 Aelian describes the aegypius as "halfway between a vulture (gyps) and an eagle".  
 𓄿 Egyptian “vulture” Aegypius Accipitridae αἰγυπιός aigupiós “vulture” bearded vulture Gypaetus barbatus ?  
 𓄿 Egyptian “vulture” Neophron percnopterus  
 
 𒄷 ḪU ಹಕ್ಕಿ hakki hawk 𒀝 *ʔak* 𓄿 𓋴 𓅯 aǧ… •αἰγυπιός Egyptian Vulture  
 
-# vulture ⇔ nature 𓈖 𓇑 𓇑 𓏏 𓇳 / 𓈖 𓏏 𓊖  
+# vulture ⇔ nature 𓈖 𓇑 𓇑 𓏏 𓇳 / 𓈖 𓏏 𓊖
 
 𓈖 𓏏 𓂋 𓏯 𓅭 | vulture | nvulture@SEM ++  ⇔ Mutter [[nature]]  
 𓈖 𓏏 𓂋 𓏯 𓅭 | vulture | •nadzar نَظَر naẓar nazar (Semit, Turk, Malay!)  נשר nesher  
@@ -28,6 +29,11 @@ Aelian describes the aegypius as "halfway between a vulture (gyps) and an eagle"
 𒍣𒁍 	zbi-bu სვავი svavi “vulture” +++  
 𒍣𒁍 	(designation of locust ), vulture  
 
+𒍣𒄿𒁉 𒄷 zi-i-bi-hu
+𒍣𒄿𒑙𒄷 zi-i-bi3-hu
+𒍣𒄿𒑙𒄷 ʒi-i-biᵗhu gypti
+𒍣𒄿𒑙𒄷 eagle 𓄿 < 𓅀 αἰγυπιός aigupiós <  γύψ gúps 𓅐  vulture
+
 
 𒅆𒍣 SI [[see]] [[spect]]  
 
@@ -43,5 +49,5 @@ nattoraq “eagle’s beak”  => “crookedly whittled bone, part of towlines f
 
 𓁹 𓄿  رَخَم raḵam, “Egyptian vulture”  
 
-# Zoroastarianism  
+# Zoroastarianism
 Vultures play an important role in Zoroastarianism by eating the dead.  

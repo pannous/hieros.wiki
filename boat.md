@@ -6,12 +6,13 @@
 
 𓅓 𓍑 𓄿 𓃀 𓏏 𓎟 | bailer (of boat) | mḏꜢbt √marin/boat
 
-𓅓 𓆞 𓄿 𓊛 | a boat | 
+𓅓 𓆞 𓄿 𓊛 | a boat | @ butt
 
 𐀡-𐀴-𐀫	po-ti-ro	boaters, sailors  
 
 𒄑𒈣 giš.MÁ  
-𒄑𒈣 boat  ≈ barge @ bark / [baum](tree) <> boat *bʰeyd- “to break, split” [[both]] [[part]] <> ship *skey- “to split” chip
+𒄑𒈣 boat  ≈ barge βάρκα बेड़ी beṛī बेड़ा beṛā @ bark / [baum](tree) 
+<> boat *bʰeyd- “to break, split” [[both]] [[part]] <> ship *skey-* “to split” chip
 
 𒄑𒈣 marine  
 𒄑𒈣𒋾𒆷	ĝeš ma₂ti-la lifeboat  
@@ -21,6 +22,7 @@
 𒣫 MAGUR 󴏿
 𒣬 MAGUR 󴎥 󴎤 󴏼  <> embarque 󴎒 𓏘
 
+𓈖 <> नाव nāv नौका naukā ναῦς naûs
 
 [Beden](https://en.wikipedia.org/wiki/Beden) Beden-seyed Beden-safar  
 
@@ -131,3 +133,8 @@ Kahn 𓎛 𓂝 𓅱 [[𓊞]]𓏥  кема kemə Kahn გემი ɡɛmi @𓆎(
 舫 *paŋs* “boat” 艕 “boat” พ่วง pûuang “pontoon”
 
 𒭁 𒭂  ?
+
+𓎟 ≈ 󴎤 󴎕 𒆠𒇷 ki-li “Kiel” boat < قَارِب qārib > Schale <> кеме keme кайык kayïk cayak >  καΐκι kaḯki gig
+𓎟 ≈ 󴎤 󴎕 𒆠𒇷 ki-li > ϫⲟⲓ joiʳ joiˡ jolle yawl jolly boat wherry ferry <> ϫⲟⲓ dinghy
+𓎟 ≈ 󴎤 󴎕 𒆠𒇷 ki-liᵒⁿ чълн čǎln člun > чо́вен Kahn  船 chuán чуан čuan чун čun
+кајче kajče  کَشْتی kaśtī @ coast

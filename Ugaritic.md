@@ -1,4 +1,4 @@
-[Ugaritic](https://en.wikipedia.org/wiki/Ugaritic_alphabet) [[ALPHABET]]  
+[Ugaritic](https://en.wikipedia.org/wiki/Ugaritic_alphabet) [[ALPHABET]]  <> [[Persian]]
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Ugaritic-alphabet-chart.svg/1104px-Ugaritic-alphabet-chart.svg.png)  
 

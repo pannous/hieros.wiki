@@ -1,7 +1,7 @@
 𒈾𒋙𒉌 na'šuni™ send / bring (an… / [[syn]] )  
 
 𓊄 𓃀 𓂻 | safari | 
-𒊭𒉺𒀸 šapārum 𓋴 𓉐 𓂻 “to send to” 
+𒊭𒉺𒀸 šapārum 𓋴 𓉐 𓂻 “to send to”  < 𒀠𒋰𒊏 al'tapra 𓃒 "send"
 𒀾𒁍𒊒 ašpúruᵗ 𓋴 𓉐 𓂻 transport "send"  <> spread spreu [[separate]]
 𒀾𒁍𒊏 ášpura 𓋴𓉐𓂻 spur™ aus-port  
 𒀾𒁓 ášpur 𓈙 𓃀 𓏴 | send (message, words, answer) | 

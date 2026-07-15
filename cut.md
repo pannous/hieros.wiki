@@ -336,3 +336,8 @@ slice”, kāt n. “round piece of sugar cane cut off”, kātlī f. “slice�
 
 
 𒀫𒋻	amar-kud	amarkud	castrated (animals, men) 	ամորձատել amorjatel! … cuts caster
+
+
+𒌑𒌑𒆤𒈠 u₂-šam-qit-ma
+𒌑𒌑𒆠𒌅 u₂-šam-ki-tu zusam-cut
+𒌑𒌑𒆠𒌅 destroy 

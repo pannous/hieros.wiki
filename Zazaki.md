@@ -2,15 +2,15 @@ see [[Iran]]
 
 Zazaki is a Northwestern Iranian language spoken in eastern Turkey by the Zazas [[𒅗]].  
 
-Zazaki has very strong connections to known forms:  
+Zazaki is spoken in the northern center of the Neolithic revolution, close to Göbekli Tepe, Taš Tepeler and [[Kurd]]s
+
+Unlike [[Georgian]], Zazaki has very strong connections to known forms:  
 
 𔐱 don ⇔ 𒌉 dumu doman diq  𔐱𔕬𔗬𔑰𔖱 daughter dú/tú-wa-ta-r дитя́ ditjá дете́ deté tut "child"  
 
-𒆏 KAB, GAB2, GUB3  𓎼 𓄿 𓃀 𓂢 (left) arm  çep@[[Zazaki]]  
+𒆏 KAB, GAB2, GUB3  𓎼 𓄿 𓃀 𓂢 (left) arm  çep@[[Zazaki]] ≈ biceps 
 
 𓈗 derya @ Zazaki •triamat [[3]]𒆳 Tiamat 𒋾𒊩𒆳 ti-amtu 𒌓𒁴 tam-tim  terramar™ 𓇾𓈗 ? meratom ?  
-
-𒆪𒄯𒊒 	ku-mur-ru amoren "count" @ Zazaki  ⇔ 𒈪𒉡 miʳnu  
 
 𓋴 𓐍 𓀒 | throw | çekerden @ Zazaki  
 
@@ -18,11 +18,15 @@ Zazaki has very strong connections to known forms:
 
 𓂾 ⲣⲁⲧ	 reez "knee" ⇔ רָץ rats ratz race "run" rest?  
 
-𒅆 ŠI çım "eye" (dual) 𒌋 qve 𒈨 me  
-
-𓃀 𓂓 𓁸 | lock of hair |  bu.khair bu.hair beard por	 "hair"@[[Zazaki]]  
+𓃀 𓂓 𓁸 | lock of hair |  bu.khair bu.hair beard por "hair"@[[Zazaki]]  
 
 𓈎 𓈖 𓄃 | fat | ᶜron ᶜruwen @ Zazaki  
+
+𒈧 maš₂ 𓃶 mêshin "goat" @ Zazaki
+
+𒄣 GUZ GAZ₂ ⇔ 𒄤 GAZ gazî "kill" @ Zazaki ϧⲁⲧ [[cut]] gas [[kill]] crash 𒄤 GUM×[[ŠE]]  
+
+𒅆 ŠI çım "eye" (dual) 𒌋 qve 𒈨 me  
 
 𒌑 vaᵒˢ vaş √wachs Gewächs "grass"  
 
@@ -30,12 +34,13 @@ Zazaki has very strong connections to known forms:
 
 [[𒌨]] ḪUL ⇔ 𓃡 Töle ⇔ [[tail]] / Tier / del @ [[Zazaki]]  
 
-dull (as a knife) 	kor	⇔ kirkiran @ Kush ⇔ кунд 	kund ?  
+𒆟 •ĝir •g̃ir •ñir 𒂈 #nīru #nīri niri nire@Zazaki 𓈖 𓅱 𓎛 𓃒 [[yoke]] ≈ 𒂇 𒂆  
 
-𒇷 LI lee "branch" @ Zazaki <> leaf
+𒄯 ara₃	#erû ariye @ Zazaki  𒎎𒄯	 "hand-mill"
 
-𒊹 𒊬  šar	totality, world  Schar Geor "shar, shah" @ Zazaki		#kiššatu;mâdu 
+𒇷 LI lee "branch" @ Zazaki <> leaf 林 lín
 
+𒊬  šar 𒊹 totality, world  Schar Geor "shar, shah" @ Zazaki		#kiššatu;mâdu 
 
 𒀍	ešgal	ešgal	earth, land; underworld	Earth #erşetu 		#erşetu 
 𒅆𒆳𒍝;𒅆𒆳	ganzer;ganzer₃	ganzer	earth, land; underworld, door to the underworld	Γῆ Gêᵒⁿ Geonᵘˢ Ganze Erde 		#erşetu;kanisurru 
@@ -57,15 +62,7 @@ dull (as a knife) 	kor	⇔ kirkiran @ Kush ⇔ кунд 	kund ?
 
 𒁔 BÚRᵘᵍ [[bright]]  𒀸𒌇𒁁 bař barg "light" @ [[Zazaki]] 
 
-𒄯 ara₃	#erû ariye @ Zazaki  𒎎𒄯	hand-mill 
-
 𒎎	ה'na₄ud ≈ hand in 𒎎 𒄯	hand-mill #ara₃	#erû ariye @ Zazaki
-
-𒆟 •ĝir •g̃ir •ñir 𒂈 #nīru #nīri niri nire@Zazaki 𓈖 𓅱 𓎛 𓃒 [[yoke]] ≈ 𒂇 𒂆  
-
-𒄣 GUZ GAZ₂ ⇔ 𒄤 GAZ gazî "kill" @ Zazaki ϧⲁⲧ [[cut]] gas [[kill]] crash 𒄤 GUM×[[ŠE]]  
-
-𒈧 maš₂ 𓃶 mêshin "goat" @ Zazaki
 
 𒌆 𒌋𒊕	tug₂ saĝšu shashik @ Kurdish "turban" 👳 #kubšuᶻ Kopfschutz
 𒌆 𒌋𒊕	tug₂ saĝšu "cover of a pot"  #kubšuᶻ "Sackzu;)"
@@ -76,6 +73,8 @@ dull (as a knife) 	kor	⇔ kirkiran @ Kush ⇔ кунд 	kund ?
 𒌉  𒃲  
 TUR GAL  
 young and old  
+
+dull (as a knife) 	kor	⇔ kirkiran @ Kush ⇔ кунд 	kund ?  
 
 𒆵𒄩	kušu₂ ku₆	snapping turtle	   কাছ kaso kusî  @ Kurd  <> কাছিম kachim কাটুয়া kaṭuẏa ksipa #kušû <> 𒆵 crocodile
 
@@ -103,3 +102,7 @@ young and old
 𒉈 bar₅ne 🔥 burn 𒉋 BIR₉ burn [[𓊮]] berdan @ Kurd  𒄭 @ 𒀊 oven  
 
 𒈥 mar ⋍ [[𓌸]] [[𓌻]] "shovel, spade"  mer @ Kurdish
+
+𓂓 KAⁿ ‘can’ "soul,spirit" @ [[Zazaki]] vs [[ba]] psyche vs Kraft
+
+𒆪𒄯𒊒 	ku-mur-ru amoren "count" @ Zazaki  ⇔ 𒈪𒉡 miʳnu  

@@ -79,3 +79,7 @@ lpp 𐤟 šbl (?)
 𓃹 𓈖 𓐍 𓏯 | roll of cloth | kifuniko DEEP!  <> 纺 fǎng
 
 𒀭 AN < ᵠAᶥN  𓅱 𓃀 𓈖 𓇳│ rise, shine      │ φαίνω phaínō, PIE *bʰeh₂*
+
+
+ 🟣 بَنَفْسَجِيّ  banafsajiyy "purple"
+ 

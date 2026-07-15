@@ -6,10 +6,10 @@
 
 𒈨  ≈ 𓄓 sema ≈ zu₂me 𒅗𒈨 inn 𒅴 <> [[hear]]
 
-𒅖𒈠𒀀 ʰiš 𐌷𐌰𐌿𐍃 hörs "hear" 𓄔 𓃹 
+𒅖𒈠𒀀 ʰiš 𐌷𐌰𐌿𐍃 hörs "hear" 𓄔 𓃹 < 𒅖 kuš₇ 
 
 𒄩𒋛𒋢 	ḫa-si-su հասկ hask  (𒋢 kuš ☑) “ear” +++
-𒄩𒋛𒋢 	•ḫa-ri-su •hears <> ко́лас kólas “ear”  (R-S switch)
+𒄩𒋛𒋢 	•ḫa-ri-su •hears <> ко́лас kólas “ear” 
 𒄩𒋛𒋢 	ear
 
 𒄑 ʰiš 𒄑 ≈ 𓂈 in 𒄑𒇲 listen 𒄑𒌇 hear  
@@ -119,3 +119,12 @@ sent ⇔ sondieren
 
 
 𒉿𒄿 PEᶜI / PE.Iᶜ face 𒉿𒋢 PEᶥṢU face почути počúty π.écute "hear"
+
+
+# sumero
+𓋴 𓅓 𓇋 | report, announce | #smj | Ar. سَمَّى sammā "to name, announce"; שָׁמַע šāmaʿ "to hear (report)" 
+
+𒉆 SIM 𒋳 šumma ᶴomen, sign ~ sigma σῆμα sêma σημάδι simádi šīmtum οιωνός 𒄑𒁍 ĝiškim ≈ 𒄑𒁶𒈬  
+
+𒈬𒅗𒊐𒀀  sumi ka-rab-a
+𒈬𒅗𒊐𒀀  Thy great name 

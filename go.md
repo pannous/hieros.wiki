@@ -21,17 +21,6 @@
 𒁺 re6  
 𒁻 re7  
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+[[walk]]
+𒀧𒌨𒄠𒈠 ʷil-lik-av-va
+𒀧𒌨𒄠𒑑 walk-away

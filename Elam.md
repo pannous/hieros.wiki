@@ -43,6 +43,7 @@ Much corruption of the name over the ages, but reconstructable via syllabaries:
 𜎾𜎅𜏂𜏔𜎅𜏧 Hatamtti  
 𜎽𜏂𜓝𜏧  Hatamti  La Medina 𜓟 [[𓋬]]  
 𜎽𜏂𜓝𜏧  Hatamti ≈ 𒉏𒈠𒆠 •Hut.MA 🛖  
+𜎽𜏂𜓝𜏧  Hatamti ≈ 𒀜𒋫𒈪𒌅 ᵛat-ta-mi-tu <> Vaterland 𒆳
 𜎽𜏂𜓝𜏧  Khuz.am.[[terra]]
 
 
@@ -265,3 +266,11 @@ Hishep-ratep Earliest historically verified Elamite king c.2350 BC
 Elam was in his reign invaded by Sargon of Akkad (r.2334–2279 BC)
 Puzur-Inshushinak c. 2100 BC 
 "creator of the first Iranian empire", Puzur-Inshushinak reunified Khuzestan and Elam and conquered large parts of southern Mesopotamia before being defeated by Ur-Nammu and Gudea. 
+
+# Elamite Names
+in Assurbanipal:
+𒌦𒁕𒋢 un-da-su
+𒍝𒍝𒊍  za-za-az
+𒉺𒊒𒌑  pa-ru-u2 
+𒀜𒋫𒈪𒌅 ᵛat-ta-mi-tu <> 𜎽𜏂𜓝𜏧 Hatamti = [[Elam]]
+𒉈𒋢 ne-su / persu

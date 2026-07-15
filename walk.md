@@ -23,6 +23,8 @@ https://en.wiktionary.org/wiki/%27-l-k
 𒅈𒁲 ᵐar-dj [[march]]  
 𒅈𒁲 ʷar-di warten > wade  
 
+𒀧𒌨𒄠𒈠 ʷil-lik-av-va
+𒀧𒌨𒄠𒑑 walk-away
 
 𓂾 leg vs regal  
 
@@ -32,7 +34,7 @@ https://en.wiktionary.org/wiki/%27-l-k
 
 
 
-# 𐤏𐤋𐤉 ʿly  
+# 𐤏𐤋𐤉 ʿly
 𐤅𐤕𐤌𐤀 𐤟 𐤌𐤇𐤍𐤕 𐤟 𐤏𐤋𐤉 𐤟 𐤂𐤁𐤋  
 w'tmʾ 𐤟 mḥnt 𐤟 ʿly 𐤟 gbl  
 or a commander of the army [will rule/ march] over Byblos  
@@ -56,3 +58,7 @@ cannot perform his father’s ilkum-service
 
 
 𒉿𒍣 waṣí vas goes out  
+
+
+𒀀𒌨𒉺𒉌 ʷa-lik-paʳ-ni walk-paroni (front)
+𒀀𒌨𒉺𒉌 "leader"   parancsnok

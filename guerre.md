@@ -161,3 +161,6 @@ guerre < courir •𓐍𓂻 < [[circle]]
 𒃮𒊑 gab-riᵛ Gegner "rival"
 
 𒄑𒐼 𒐼𒁕𒋾 gišsaʳ sadati "war seat" chariot
+
+𒅅𒆠𒊒 ik-ki-ru
+𒅅𒆠𒊒 revolt, deny, disagree ≈ ärger? √guerre

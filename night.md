@@ -132,3 +132,14 @@ Arabic: لَيْلَة f (layla), لَيْل (ar) (layl) (collective)
 
 𓈖 𓎡 𓈖 | harm, injure | nkn | Lat. nocēre "to harm"; noxious; PIE *neḱ-* "death, harm"; νεκρός nekró"dead"; naś "to perish"; نَكَّ nakka "to harm" "
 𓈖 𓐍 𓏏 | victory, strength | nxt | Akkadian nāqu "to be strong"; νίκη níkē "victory"; Lat. vincō "I conquer"; PI*weik-* "to fight, conquer"; vijaya "victory" "
+
+
+𒌑𒉌𒄴 úʳni-iḫ ruhen
+𒌑𒉌𒄴 ú-ni-iḫ nächtigen
+𒌑𒉌𒄴 rest @ night
+<>
+𒌑𒉌𒄴𒄷 ú-ni-iḫ-ḫu
+𒌑𒉌𒄴𒄷 satisfy, calm (hearts)
+
+
+⚫🟣 نهدي nahdi ليلكي lēlaki > lila "dark blue, purple" <> 𓐍🟣 ծիրանի cirani

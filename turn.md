@@ -54,3 +54,24 @@ turned ≠ [[gunu]]
 𒁲𒉺𒊒   torch  •*torca* [torque](turn) (ƒ)  
 
 𓅂 tir > [[turn]] 𒊑𒄩𒁵;𒅎𒋖;𒅐;𒉃;𒀰 tornado in storm < 𓅂 ˢtir.ma  
+
+𒋫𒉿 	ṭa-wu
+𒋫𒉿 	spin
+
+𒋫𒊒 	ta-ruⁿ turn
+𒋫𒊒 	censer, return, to turn
+
+𒋫𒀀𒀀𒅈𒋾 ta-ay-arⁿti return™
+
+𒌑𒌁𒌋 u2-tir-u
+𒌑𒌁𒌋 return
+
+𒌑𒋫𒅈𒊒 ú-ta-ar-ru
+𒌑𒋫𒅈𒊒 return (s.o.)
+
+𒄿𒌁𒊒 ʳi-tir-ruⁿ
+𒄿𒌁𒊒 turn (to place)
+
+turn <> circle?
+𓍲 𓈖 𓏌 𓍶  gyronᵒˢ Kranz <> Chronos Χρόνος Khronos "Time" Circle of Life
+𓏏 𓂋 𓇋 𓆵 𓇳 | time, season | 

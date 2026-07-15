@@ -99,3 +99,7 @@ nie überquerte das Meer
     𒈬𒌝𒈬 𒋾𒊩‍𒆳 𒈬𒀠𒇷𒁕𒀜 𒁶𒊑𒋗𒌦
     004. mu-um-mu ti-amat mu-al-li-da-at gim-ri-šú-un
  Matrix (the creative force 'Mummu') Tiamat, who gave birth to them all,
+
+𒌓𒋾𒀀𒀀 tam-ti-ai •tiamatiorᵒˢ •tiamaᵒⁿ 
+𒌓𒋾𒀀𒀀 Matrose, seaman 
+

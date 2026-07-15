@@ -81,3 +81,14 @@ see [[KUR]] [[𓉔]] [[𓊖]] [[𓈎]] 𓄿 [[𓆑]] [[𒆳]] [[𓈉]]
 quras grass @ court?
 
 𓏌 𓎡 𓇭 | vineyard | nwk | orchard < OE ortgeard; Lat. hortus "garden"; χόρτος khórtos "enclosure"
+
+
+𒁲𒅗𒄿 de-ka-i دەزگا dezga "institution" +++
+𒁲𒅗𒄿 di-ka-i democratic dictions
+𒁲𒅗𒄿 di-ka-i  机关 djīguān
+𒁲𒅗𒄿 di-ka-iᵐ drygaim ίδρυμα idryma  идара idara  اِدارِه
+𒁲𒅗𒄿 Institutions 
+𒆳𒂁𒆠 kar-duk-ki courtic > cultic
+𒆳𒂁𒆠 vad-duk-ki <> iнстыту́цыя instytúcyja
+𒆳𒂁𒆠 ḫsti-duk-ki
+𒆳𒂁𒆠 Institutions 

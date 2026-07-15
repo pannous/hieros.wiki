@@ -2,7 +2,7 @@
 
 󳡵 󴔽 󳠣 󳠤 󳠥 󳠦 󳠧 󳠨 󳠩 󳠪 󳠫 󳠬 󳠭 󳠮 󳠯 󳠰 󳡣 󳡤 󳛺 󳛻 󳛼 󳛽 󳛾 󳛿 󴔿  
 
-𓇐 ≈ 𓇏 ≈ [[𒃷]] ašag sadg 𒆳 šadû سَطْح saṭḥ səth ፂዖት ṣ́iʿot sḫt šꜣt site jꜣdt "field"  
+𓇐 ≈ 𓇏 ≈ [[𒃷]] ašag sadg 𒆳 šadû  שָׂדֶה sadé سَطْح saṭḥ səth ፂዖት ṣ́iʿot sḫt šꜣt site jꜣdt "field"  
 
 𓇏 𓏏 𓈇 sḫt 'scott'  क्षेत्र kṣetra खेत khet
 

@@ -4,6 +4,8 @@ war < [[guerre]] vs [[part]] separation 𒋛𒄭
 
 𓄤 𓆑 𓂋 𓀀 𓏥 | young men (of army), recruits | g̃e.vīra vir man, hero, warrior <> nvictory  
 
+𒄿𒊒 ᶠi-ru "make war?"
+
 𒃼𒊏𒁺 	qar-ra-du guerre Garde  
 𒃼𒊏𒁺 	hero, warlike, warrior  
 

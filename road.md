@@ -7,8 +7,14 @@
 
 𜊩 𜊪 𜊫 [[path]] 𜊮 𜊰 𜊱 𜊲 𜊳 𜊴 𜊵 
 
-𒌨𒄭 ur-hi™ rue
+𒌨𒄭 ur-hi™ rue 𒌓
 𒌨𒄭 road
+
+𒌨𒄷 ur-hu™ rue 𓅂
+𒌨𒄷 road <>  ৰাস্তা rasta 
+
+𒌨𒄷 𒉺𒁕𒉡 ur-hu pa-da-nu errepide "road [[path]]" @basque <> 𓄂 𓃭 𓃬 𓇳 rex kings road
+𒌨𒄷 ur-hu 
 
 𒈬𒊏𒀭 muᵍraᵈan ≈ murgu / roadᵒⁿ
 
@@ -53,3 +59,9 @@
 
 𒦓 𒦔 RI8
 
+
+
+𒌨𒄷 ḪUL-hu 𓅂 <> ὁδός ʳhodós
+
+𒌨𒄷 taš/ur-huᵏ 𓅂 طَرِيق ṭarīq декъӏ даро́га daróha সড়ক 
+𒌨𒄷 track

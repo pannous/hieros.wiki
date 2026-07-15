@@ -6,8 +6,11 @@
 
 𒃶 SAG₇ scatter, throw 𒉺𒃶	 sag₂ sag₃ strike (down)  
 
+𒄑𒇻𒌋 iz-lu-u slew schleudern geschleudert <
+𒄑𒇻𒌋 threw
+
 𓋴 𓐍 𓀒 | throw | 𒃶 SAG₇ scatter, throw  
-𓋴 𓐍 𓀒 | throw | çekerden @ Zazaki  
+𓋴 𓐍 𓀒 | throw | çekerden @ [[Zazaki]] Iran
 𓋴 𓐍 𓀒 | throw | •scrow 𒍏𒈫 ˢgurud  
 𓋴 𓐍 𓀒 | throw | •sqrt ≈ 𒈈 = 𒉩𒆠 ˢgurud 𒍏𒈫  
 𓋴 𓐍 𓀒 | throw | •sqir >  швыря́ть švyrjátʹ  

@@ -59,3 +59,7 @@ It may have been an abstract [[ablaut]] marker.
 
 ⇔ 𓃀𓍢 [[bu]] [[being]]- [[pro]]- -ung  
 ⇔ [[𒁴]] -tim ⋍ [[𒌈]] -tum abstract noun suffix ⇔ -tion -ty (Reichtum, freedom…)  
+
+
+𒌑𒌑𒈬 	sam-sam-mu
+𒌑𒌑𒈬 	a bird

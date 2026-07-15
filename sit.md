@@ -12,7 +12,7 @@ sit << (be)sibt sipt 𒀀𒅆𒁍𒋾 as in Geschäft, shop ⇔ [[separate]] but
 
 𓇋 𓋴 𓃀 𓏏 | throne, stool | isbt | Akkadian ašābu "to sit, dwell"; Heb. יָשַׁב yašab "to sit, dwell"; 
 
-[𓊨](𓊨) sit [[set]] [[stand]] [[steh]] vs [[cess]] 𓈞 𓋴 𓏏 𓁑 preside related megaroots  
+[𓊨](𓊨) sit [[set]] [[stand]] [[steh]] vs 𓊄 cess 𓈞 𓋴 𓏏 𓁑 preside related megaroots  
 
 𓈋 saddle [[𒆳]] šat 𓈉  #ḫst #ḫasata ה.saddle 𒐼𒁕𒀀 sa-da-aˡ "mountains"  
 
@@ -159,3 +159,9 @@ Berber əzdi "to sit"; PIE *sed-* "to sit" > Lat. sedēs "seat", sit; āsana "se
 
 𓊪 𓊃 𓈙 𓏏 𓏴 𓏛 𓏥 | portion | 𓎅 position 𓊨 𓀻
 𓊪 𓊃 𓈙 𓏏 𓏮 𓏴 𓏛 | part, division | 
+
+
+𒌌𒍩 ul-ziz
+𒌌𒁁 ul-ziz5
+𒌌𒁁 ul-bad
+𒌌 𒁁 put, set (up/down)

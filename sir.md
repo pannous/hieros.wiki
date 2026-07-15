@@ -16,6 +16,9 @@
 𓊃 𓇋 𓀀 •husband σύζυγος sýzygos !  
 𓊃 𓇋 𓏲 𓀀 𓏥  主人 zhǔrén masters 𓁷 𓂋 / 𓌂 / 𓎟 𓀀 
 
+𒂟
+𒂟𒎌 𒌇𒆷𒋾 zabi tug-la-ti "fighting men"  [[zir]] •Serben
+
 𓋴 𓂋 𓃱    | giraffe  | 𒁍 SÍR √groß high Hohes Tier  
 𓋴 𓂋 𓀔 𓀀 | nobleman, magistrate | граф Graf ≈ Giraffe  
 𓋴 𓂋 𓀔 𓀀 | nobleman, magistrate | सरदार sardar signore [[Syrer]] ™  
@@ -130,3 +133,5 @@
 𓊃 𓂋 𓏲 | officials |  Ar. سَيِّد sayyid "lord, sir"; שַׂר sar "prince"; Akk. šarru "king" 
 
 𓀬 amansir <> 𓀸 @ 𓃱  man-à-sir 𓏠 𓈖 𓃒 𓀸 ⲙⲁⲛⲉⲥⲱⲟⲩ manager
+
+𓎛 𓁷 𓂋 𓈐 | (adj.) distant | შორეული šoreuli < shair sir < √dura  -''-  +++

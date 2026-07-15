@@ -56,3 +56,4 @@ Qoph, Cobra, Käfer, Copper, Kopf, (ver)Käufter?, Schopf, Haupt, Koban, quib, g
 
 🜨 ≈ ♀ शुक्र śukra শুক্ৰ গ্ৰহ xukro groh သောကြာ sau:kra ዘሃራ zähara الزُّهَرَة az-zuhara Зөһрә Zöhrä 𒀭𒈹 Ištar "Venus"  
 
+𒄒 kib > sip in Sipara 𒑙𒑖 𒀸𒁹𒁹𒁹𒁹 ≈ 𒄒𒉣 ≈ 𒄒𒂍 Sipar Sippara < Zimbir / kip.para nagar 𒌓𒄒𒉣𒆠  𓋴 𓉐 𓊖 ?

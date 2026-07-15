@@ -3,11 +3,13 @@ DE2 𒌤
 DE3 𒉈 NE  
 DE6 𒁺 RE₆  
 
+𒋫 	ta 	≈ [[de]] "from" ablative ≠ 𓅖 	
+
+[[𒋫]] ta [[de]] out of, thanks to, from, since, by means of  
+
 [[𓏏]] to, at  
 
 [[𐀳]] te -θεν then [[de]] dannen "of, away from a place(ablative)"  
-
-𒋫 	ta 	≈ [[de]] "from" ablative ≠ 𓅖 	
 
 d- 𐀅 da 𐀆 de 𐀇 di 𐀈 do 𐀉 du  
 
@@ -15,7 +17,8 @@ genetive/possessive marker de [[的]] [[𐀆]] "of" (e.g. cul-de-sac)
 
 𒁕 DA (compound verb verbal element)  
 
-[[𒋫]] ta [[de]] out of, thanks to, from, since, by means of  
+[missing] Ta / Ultu ≈ 𒁕 ta2 𒀸𒐺𒈫  ≈ 𒀸𒐺𒐈 ≈ 𒐀𒋰𒐈 ≈ 𒋰𒋰𒐈 ≈ 𒋋? ≠  𒆤 𒋢 𒍇 𒌝 𒈩 𒋃 𒍚 𒂅 𒂆 𒄈 𒅍 𒈢𒐈 𒈣𒐈  𒊒 𒊏 𒍢  "from"
+
 
 [[Adjective]] -[[ty]] 𓆥 •nswt-bjtj "of the Sedge and Bee"  
  

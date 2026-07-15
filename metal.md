@@ -396,6 +396,8 @@ Metals are part of a syllable carousel, revolving around roots for 'shine':
 𒍝𒆳 zagin zerqîn @ Kurdish 𒎎𒍝𒆳 na4 za-gin3  "shining; lapis lazuli" #ᶻuqnû  
 𒎎𒍝𒆳 zagin ≈ 𓐍 𓋴 𓃀 𓂧 𓈒 𓏥 reverse  
 
+# Caspian
+𓂧 𓊃 𓌪 | flint | კაჟი ḳaži (χειρό) κασκάρα (kaskára)   cuts ≈ چخماق čaxmâq चक़मक़ caqmaq चकमक cakmak kovakő
 
 # Kaspian
 𓐍 𓊃 𓃀 𓂧 𓈓 Kaspian (silver, lapiz…)  

@@ -1,6 +1,7 @@
 abu-abu Opa > Papa  
 
 𒀊 ≈ 𒋰𒋰𒁹 ≈ 𒋰𒐺𒁹 ≈ 𒀜 #abu  
+𒀊 ≈ 𒋰𒋰𒁹 ≠ 𒋰𒋰⋅𒀹 𒋳 suv 
 
 𒀊 ab  
 𒀀𒁀 A.BA abu abum  

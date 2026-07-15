@@ -174,10 +174,10 @@ Unfortunately there were strong (linguistic) connections between child and serf 
 
 # [[Born]] > בֵּן ben
 ٻارُ ḇāru 𐌱𐌰𐍂𐌽 barn børn бер ber бала bala ٻال ḇāl Balg bocah putra 𓅭𓇳  
-
 𒍑𒂵 bunga "Bengel"  Akk. lagu; lakû; लड़का laṛkā बालक bālak Balg  
 𒇽𒌉𒁕  lu₂ banda₃da [puny](small) banda ben born Bengel @ band [[Bund]] ⇔ brat 𓋴 𓃀 𓇼 𓏤 banda₃ wendig "wise"  
 𒇽 𒌉 𒁕  lu₂ banda₃da  banda = child @ Kurdish <> Bengel 𒆕 #bani 𒌉 BAN3 ben [[born]]
+𒁀𒉌 ba-ni "begetter"  a -> bani -> b / b <- ben <- a
 
 𒁑 buluĝ 𒉽𒉽 buluĝ3 𒁆 buluĝ5 balag Plage-Balg 𓅡 𓎡 𓀀 Pfuck "foster child, novice"  
 

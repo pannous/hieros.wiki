@@ -8,3 +8,11 @@
 
 ⲛ ϧⲏⲧ⳼          prep. in, at, on; (of time) in, at, on; by, with  
 ϧⲉⲛ       prep. *DRIN* in, at, on; (of time) in, at, on; by, with  
+
+[[𓌨]]
+𒆥𒆗𒊭𒈨 	qe-reb ša-me <<< coreba
+𒆥𒆗𒊭𒈨 	the interior of heaven
+
+[[𓄚]] #ẖ 𔒕 #ẖn
+𓄚 𓈖 𓏏 𓄛 
+

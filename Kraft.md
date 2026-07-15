@@ -1,4 +1,4 @@
-# Kraft  
+# Kraft
 
 𓌂 #xrp Kraft  
 
@@ -16,6 +16,8 @@
 𓐍 𓂋 𓊪 𓂥 𓄣 𓏤 | having authority | κρατύς ← [[grab]] controll crown  
 
 𓐍 𒆜 𒄒 𒆙 𒉫 𒌩 力 lìrum •l'virum "force" ( KASKAL GIŠ%GIŠ KAL%KAL Kraft )  
+
+𓂓 KAʳ Kraft "vital force" 
 
 1. 𓆣 **Käfer** 𓐍 𓊪 𓂋 𓂋 𓆣 #k-ph-r-r Körper Kraft craft creation  
 
@@ -40,7 +42,7 @@
 Adjectives -[[ty]] күшті küşti -tüü күчтүү kräftig күштүг küştüg -tig -ig -y  
 Adjectives -[[like]] -lich -lig -ly 𐰛𐰈𐰲𐰠𐰈𐰏 küčlüg  كۈچلۈك küchlük -ig -y  
 
-# Kraft kräftig ⇔ [[HARD]] 𐌷𐌰𐍂𐌳𐌿𐍃 *kort-ús* *kret-* “strong, powerful”  κρατύς (kratús) क्रतु (krátu) 𐬑𐬭𐬀𐬙𐬎 (xratu)  
+# Kraft kräftig ⇔ [[HARD]] 𐌷𐌰𐍂𐌳𐌿𐍃 *kort-ús* *kret-* “strong, powerful”  κρατύς (kratús) क्रतु (krátu) 𐬑𐬭𐬀𐬙𐬎 (xratu)
 
 𓂋 𓅱 𓂧 𓌗 | hard | [[ה]]rigid < [kräftig](Kraft) (𓂋 corn)  
 

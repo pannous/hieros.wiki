@@ -72,3 +72,7 @@ MUR |   [[𒄯]]   |  Mauer
 𓋴 𓂧 𓄑 𓏴 𓂡 | break, break into, invade, breach (wall), break open (way) | steinen ?  
 
 𒀀𒋼𒂊𒋙 bu/a-te-e-shu₂ battlements "walls"
+
+
+𒅁𒊑𒋰𒄫𒂊𒀀 ip-ri tap-pe-e-a
+𒅁𒊑𒋰𒄫𒂊𒀀 earth wall

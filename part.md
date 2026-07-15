@@ -201,3 +201,12 @@ see [[𒁍]]
 𓊪 𓊃 𓈙 𓏏 𓏴 𓏛 𓏥 | portion | 𓎅 position 𓀻
 
 𒄑𒈣 boat  ≈ barge @ bark / [baum](tree) <> boat *bʰeyd- “to break, split” [[both]] [[part]]
+
+
+𒂵𒁺	ga-du	gadu	door jamb? 	gate
+𒂵𒁺	gaʳdu	•guard
+𒂵𒁺	ga-duˡ 2. geteil
+𒂵𒁺 part (of seed)
+
+𒉺𒊏𒊍 pa-ra-az
+𒉺𒊏𒊍 parts, districts
