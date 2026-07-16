@@ -16,6 +16,9 @@
 
 𓆼 𓄿 𓃭 𓏤 𓌙 𓈉 𓀀 | Syrians | #Kharu™ Kurd ⇔ chariot warrior  
 
+𒄥𒁲 qur-di great might <> 𒁍 SÍR 𓋴𓂋𓏮𓃱  Kraft guerre Kurd
+
 Kart- "Georgian" @ [[Kartvelian]] in SaKartvelo საქართველო
 
 Zazaki is spoken in the northern center of the Neolithic revolution, close to Göbekli Tepe, Taš Tepeler and [[Kurd]]s
+

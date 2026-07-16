@@ -65,3 +65,8 @@ magaling ma[[great]]
 𒈠𒄩𒊍 numerous 
 
 𒀀𒆗 mû.kal  "flood" 𓈗   #mû;mīlu;meli <> µfill 𒀯𒇻 mullu  𒌑𒂷𒇷 ú-mal-li malli 
+
+# mega ≈ might
+𒄥𒁲 qur-di
+𒄥𒁲 great might <> 𒁍 SÍR 𓋴𓂋𓏮𓃱  Kraft guerre Kurd
+[[mighty]]

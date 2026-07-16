@@ -21,6 +21,9 @@
 
 𒁍 SÍR 𓋴𓂋𓏮𓃱  
 
+𒄥𒁲 qur-di
+𒄥𒁲 great might
+
 𒊭𒂵𒁍𒊒 	ša-ga-pu-ru  
 𒊭𒂵𒁍𒊒 	majestic, mighty  
 

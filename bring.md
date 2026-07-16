@@ -28,6 +28,14 @@
 𒋢𒊒 	suᵏruᵛ | bring | 𓋴 𓐍 𓊪 𓂻  
 
 
+𒌑𒍣𒍣 u2-se-zi
+𒌑𒍣𒍣 •pro-ce-zi
+𒌑𒍣𒍣  process "bring"
+
+𒌑 𒍣𒍝𒄠 u2-se-za-av
+𒌑𒍣𒍝𒄠 •pro-ce-za-av process "brought"
+
+
 [[eigen]]  
 
 

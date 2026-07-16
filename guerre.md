@@ -17,6 +17,8 @@
 
 𒄥 ≈ 𒄨 = 𒆗  g̃uruš Göre kurio 𓂓 KAR "young man, adult male worker"  
 
+𒄥𒁲 qur-di great might <> 𒁍 SÍR 𓋴𓂋𓏮𓃱  Kraft guerre Kurd
+
 𒅈 ĝuruš [𒆗](https://github.com/pannous/hieros/wiki/%F0%92%86%97) Kurios @ [[guerre]]
 
 𒄯 ᵍḪAR guerre in 𒄯𒊏𒀭 ᵍḫar-ra-an  "campaign"  

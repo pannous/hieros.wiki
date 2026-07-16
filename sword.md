@@ -10,6 +10,9 @@
 𒄈 ˢĝir₂ 𓋴 𓂋 𓈎 𓏏 𓆫 scorpion  
 𒄈 ˢĝirᵈ [[sword]] razor  
 
+𒄈𒀭𒈦 gir2-parzil ger-ferosal @ 𒀭𒈦 Damasque
+𒄈𒀭𒈦 (iron,bronze) sword
+
 𒈦 MAŠ <> Messer меч meč 𒄈 ≈ 𒉽·𒀸·𒆕 <> 𒉽 KÚR "sword"
 
 𒅊 ŠEʳ •šar "sword" şāru 𒉆𒅊 #namşāru  

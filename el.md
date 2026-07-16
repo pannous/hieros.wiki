@@ -15,3 +15,13 @@ EL ⇧ vs ⇩ alight "grunden"
 
 # 𓍋 ≈ 𐀁 ᵍe [[mega]] [[el]] giant- in
 𐀁-𐀩-𐀞-𐀵 e-le-pa-to elephant  
+
+𒌌𒇷𒆷 ul-le-la elevate <
+𒌌𒇷𒆷 arise, rise, raise
+
+𒌌𒇷𒂊 ul-le-e “levee”
+𒌌𒇷𒂊 villa, tower
+
+𒇻𒄷𒌋𒋾 lu-hu-u-ti
+𒇻𒄷𒌋𒋾 •lofty
+

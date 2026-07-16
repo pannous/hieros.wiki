@@ -4,7 +4,6 @@
 
 vs [[house]] of [[horus]] [[name]] 󳲌 󳲍 󳲎 󳲏 󳲐 󴈼 󴈽 󴈾 󴊁 󴉑 󴉒 󴉓 𓊁 𓊂  
 
-
 󳲌 Archeology 󴄔 󴈼 󴈽 󴈾 󴅾 󴍻 󴍪 󴍫 …  𓊁 Serekh 󴇙 󴇚 󴇛 󴇜 󴇝 󴇞 => 󴊃 󴊇 𓉗  
 𓍷 Saqqara / 󴣎󴣏 Sakkara Tablet  
 󴣍󴣐 Karnak King List (3rd Dynasty …)  
@@ -19,6 +18,7 @@ Royal Annals 1st to 5th dynasties => Palermo & "Cairo Annals Stone"
 
 𒀭 AN ≈ 𓋹 ankh in 𒊓𒀭	sa-an	sangue 𓊃𓈖𓆑𓂐 𓏥 snám goni  
 
+𒁈 BARA2, barag Führer "Barak" [423x] ruler, king; dais, seat 𓏏 𓆤 debora •ba[sil](sultan)  bird-name
 
 𒆳𒂍𒁹 Bit  
 𒆳𒂍𒁹𒅀𒆠𒉌 𒆳𒂍𒁹𒀀𒈮𒅗𒀀𒉌 𒆳𒂍𒁹𒀀𒋻𒀀𒉌 𒆳𒂍𒁹𒊓𒀪𒀠𒇷 𒆳𒂍𒁹𒁖𒆪𒊑  

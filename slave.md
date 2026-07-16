@@ -46,7 +46,7 @@ Hurrian 𒄯 ḪAR Hure whore чура čura kurwa "maid, female slave"
 Kurd 𓈎 𓄿 𓏏 𓌙 𓀏 кулут kulut cult quarters (mountain people, foreign foes)  
 Kurd 𓌨 𓂋 чура čura [[𓂓]] 𓊖 kur Worker vergs ⇔ zwerge  
 Kurd 𓆱 𓐍 𓏏 𓏏 𓉐 𓏤  Knecht 𓆱 𓏏 𓉐 𓏤  
-Neger 𓈖𓅘𓎛𓀏 nikiri "yoked enemy"
+Neger 𓈖𓅘𓎛𓀏 nikiri "yoked enemy"  𒈾𒅗𒈠𒋾 na-kaʳma-ti @ 𓊖 𒆳 nagar / kar / mat  slavery !
 Neger 𓈖𓅘𓎛[[𓀏]] Negro Nubian 𓈖𓈗 dwarf nano νᾶνος נַנָּס naine “woman, wife” ⇔ [[gyne]] ne¬[[Ger]] 𓌨[[𓂋]] чура [[𓂓]] 𓊖 KurWorker ᶜvergs ⇔ Zwerge 𓈖𓌰𓅓 Mini :  
 Men მონა mona ⇔ אָמָה amá 𓌙𓅓𓀏  
 Mensch 𒊩𒆳 minions [[slave]]s 𜓚𒈠 𜎷𒈣 𒆳 mãt < mont 𒆳/𒊩 MUNUS mons 

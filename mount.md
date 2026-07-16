@@ -8,6 +8,8 @@
 
 [[𒄯]] [[𒃻]] [[𒌋𒌋]] mountains  (𒌋𒌋 man)  
 
+𒁵 MUN ⲁⲙⲙⲟⲛⲓ ammonia ⋍ [[salt]] 盐 皿 mǐn @ mine @ mount 
+
 𓇺 [[moon]]  
 
 # men

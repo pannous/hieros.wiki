@@ -159,6 +159,6 @@ Bulis Βοῦλ-ις long-beaked bird that pecks out the eyes of fish. =>  pounx
 
 to fear	тæрсын (tærsyn )		tearse dread  
 
-
-
  󳲌 󳲍 󳲎 󳲏 󳲐 󴈼 󴈽 󴈾 󴊁 bird name
+󳲌 Archeology 󴄔 󴈼 󴈽 󴈾 󴅾 󴍻 󴍪 󴍫 …  𓊁 Serekh 󴇙 󴇚 󴇛 󴇜 󴇝 󴇞 => 󴊃 󴊇 𓉗  
+𒁈 BARA2, barag Führer "Barak" [423x] ruler, king; dais, seat 𓏏 𓆤 debora •ba[sil](sultan)  𓅭𓇳

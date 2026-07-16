@@ -113,3 +113,5 @@ nike
 𓋴 𓅱 𓏏 𓊡  gut gust "wind-force"  
 𓋴 𓅱 𓏏 𓊡 ⇔ סַמְכוּת samkhút ⇔ कुवत kuvat  
 
+𒄥𒁲 qur-di
+𒄥𒁲 great might <> 𒁍 SÍR 𓋴𓂋𓏮𓃱  Kraft guerre

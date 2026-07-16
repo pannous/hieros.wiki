@@ -345,3 +345,5 @@ sinna, súnmọ́ra [[syn]] "near" 	nso, nítòsí @ Niger
 
 𒁶𒋾 kim-ti comty Kinder
 𒁶𒋾 kin, family
+
+𒌌 MUL₄DU₇ 𒀭 𒀮 𒀯  ∗ ⋆ * × ⋅ "multiply, accumulate"

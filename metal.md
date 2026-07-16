@@ -39,6 +39,9 @@
 𓃀 𓇋 𓄿 𓈅 𓈞 | metal (bronze ?, iron ?) | bronze ⇔ प्रातिहार्य prāṭihāri  
 𓃀 𓇋 𓈅 𓄑 𓊌 𓈓 | metal (bronze ?, iron ?) |  البرونز ał brounz  𓍖 𓈔 𓈓  parzil ferrosteel 
 
+𒄈𒀭𒈦 gir2-parzil ger-ferosal @ 𒀭𒈦 Damasque
+𒄈𒀭𒈦 (iron,bronze) sword
+
 𓊵/𓏛 ≈ 𒫤  vs  𒍏 𒫣 
 
 𒀜𒄬 ma.ad.hal metal, copper ores #erû

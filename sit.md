@@ -1,5 +1,7 @@
 [[𓀻]] 𓀼 𓁖 𓀻𓊃𓊃 𓈙𓊪𓋴𓋴𓀻𓏥  𔒔  
 
+𓈞 𓋴 𓀔 | sit |  𓀔 TUMU < batᵐ 𓅭
+
 subtil ≈ /suttle/ sibtil ≈ /settle/
 
 𒋢𒁁 su-bat subat su'at seat 𓊨 𓀻
@@ -165,3 +167,7 @@ Berber əzdi "to sit"; PIE *sed-* "to sit" > Lat. sedēs "seat", sit; āsana "se
 𒌌𒁁 ul-ziz5
 𒌌𒁁 ul-bad
 𒌌 𒁁 put, set (up/down)
+
+𒄿𒉺𒇻𒁍𒋾 iᵐ-sib-bu-ti 𓈟𓈞sibt
+𒄿𒉺𒇻𒁍𒋾 seat
+

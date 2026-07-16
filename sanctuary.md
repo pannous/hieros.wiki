@@ -4,7 +4,7 @@ Medical institutions, referred to as Houses of Life are known to have been estab
 𓍿 𓈖 𓈖 𓏏 𓉐||sanctuary at Memphis  
 [[𓄚]] σκ sek:cut secure section inner sanctuary  
 
-[[𒁈]] barack ⇔ [[baut]] [[𓉧]][[𓉨]][[𓊅]]  sanctuaries [[sanctuary]]  
+𒁈 #parakki barack "sanctuaries" ⇔ baut [[𓉧]][[𓉨]][[𓊅]]  [[sanctuary]]  
 
 𐀇𐀄𐀍	di-u-jo	Διύος	Zeus'  
 𐀇𐀄𐀊	di-u-ja	Διυία	Divia devine deus diva	priestess of god Zeus/goddess’s name  

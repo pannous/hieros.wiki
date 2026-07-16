@@ -2,11 +2,15 @@
 
 𒉺𒉌 pa-ni upon  
 
-𒌒 UB UP •qup  
-
 𒆤 KUP4  
 
-# semi unfamiliar suffix -up -ab [[part]]  
+𒌒 UB UP •qup  
+
+𒌒𒁉
+𒌒𒑙 ub-bi3 auf-bau
+𒌒𒑙 build up
+
+# semi unfamiliar suffix -up -ab [[part]]
 [[cut]] [[up]] [[chop]] …  
 
 כ־א־ב suffer @ cephal?  

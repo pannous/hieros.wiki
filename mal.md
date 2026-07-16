@@ -3,6 +3,9 @@
 𔖟 𐘼 ZE 𐀽 ze  •sick 𓌳  
 𔓀 wá/wíⁿ #BON •bon/bien win "good" •Biene 𓆤 insect:unsick  
 
+𒀯𒈭𒁺 mul-tah-du Malletäter
+𒀯𒈭𒁺 sinner
+
 𓊗 "mal" times ×  
 
 𓊗 [[sambet]] 𓊃𓊪𓊗  

@@ -210,3 +210,9 @@ see [[𒁍]]
 
 𒉺𒊏𒊍 pa-ra-az
 𒉺𒊏𒊍 parts, districts
+
+
+𒆷𒈾𒁖𒋢𒁲 la.na-par-su-di
+𒆷𒈾𒁖𒋢𒁲 la¬na parᵗsu.di
+𒆷𒈾𒁖𒋢𒁲 nulla-partsu'd
+𒆷𒈾𒁖𒋢𒁲 Not Removed 

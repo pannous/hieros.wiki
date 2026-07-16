@@ -213,3 +213,7 @@ süpürmək sauber-mach sweep  over
 𒅁 <> 
 𓋴𓊪𓂋𓄭
 
+
+𒅆𒁖
+𒅆𒌓 si-par √super
+𒅆𒌓 splendor! 

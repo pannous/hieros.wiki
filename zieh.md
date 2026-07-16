@@ -25,3 +25,6 @@
 𓃀 𓊃 𓆛 | enter | beziehen <<< vs kirib  
 
 𓂝 𓂋 𓈎 𓍼 𓏛 | don (a garment) |  
+
+𒌑𒍣 ú-zi aus-zieh verzieh 
+𒌑𒍣 escape

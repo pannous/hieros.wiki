@@ -26,6 +26,14 @@ all two shall be burned
 
 𓏌 urn < vrn < fireⁿ brenn [[burn]]  
 
+𒅎𒆪𒌓 ᵡIM-QU-UTU cremate! √charm chemo-
+𒅎𒆪𒌓 ᵡIM-KU-bir₂  
+𒅎𒆪𒌓 burn
+
+ adolere (“burn”)  altus (“high”)
+
+
+
 Cremation became dominant in Europe during the Late Bronze Age, particularly with the Urnfield culture (⋍1300–800 BCE), which covered Central Europe, extending from Hungary to France and northern Italy. This transition replaced earlier single inhumation customs, such as those of the Corded Ware and Nordic Bronze Age cultures.  
 
 Urnfield expansions are associated with bronze age collapse ≈1200BC! Religious cultural shifts!  
@@ -35,3 +43,4 @@ Cremation in Iran was never dominant due to early religious opposition, but some
 Avesta (Yasna 49.11, Vendidad 8:73–96):  
 •	Strongly forbids cremation, considering fire sacred.  
 •	This prohibition reflects a religious reform by Zarathustra (⋍1200–1000 BCE), likely opposing an older cremation tradition.  
+

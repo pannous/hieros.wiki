@@ -155,3 +155,7 @@ Stunde vs dhoura:
 𒂞	𒋁	EREN ŠEŠ2 Elam / Susa  
 
 耸立 sǒnglì
+
+
+𒀜 𒋫𒁲 atˢta-di
+𒀜𒋫𒁲 stand, place

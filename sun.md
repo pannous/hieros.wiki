@@ -207,8 +207,11 @@ sunguard ☉𓀺 solgard 𓇳𓂤 shengri [[reanalysis]
 амра    ɑmrɑ    [[ma]]Ra  
 
 # sun dry drought
-𒋢𒌦𒆠 su-un-qi sonnig shunger
-𒋢𒌦𒆠 drought  ድርቅ dərḳ દુકાળ dukāḷ trocken <> dark Dreck?
+𒋢𒌦𒆠 su-un-ki <  σπάνις
+𒋢𒌦𒆠 su-un-qi sun sonnig sans-  > სიღარიბე siɣaribe ínség
+𒋢𒌦𒆠 singe(ing), drought, dearth, ˢhunger
+
+𒌓 𓇳 𒌓 drought  ድርቅ dərḳ દુકાળ dukāḷ trocken <> dark Dreck dearth
 
 𓂋 𓇳 𓈙 𓏏  երաշտ erašt <> roast  
 𓂋 𓇳 រាំងរំហួត rĕəng rumhuət / រាំងរឹះ rĕəng rɨh

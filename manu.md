@@ -202,3 +202,9 @@ Arm ⇔ Amorites ⋍ Martu Mariners mortal [[𓀏]] [[man]]
 𒎙𒁕𒀜𒌅 man-da-at-tu mandate "tribute"
 
 𒆳 šat in 𒋡𒋾𒆳 qa-ti-šat 𒋗𓏻𒆳 qati-šat captured <> [[manu]]
+
+
+𒅎𒉡𒌋 𒋗𒈫 imᵃnu-u qātu
+𒅎𒉡𒌋 𒋗𒈫 ⁿim-nu-u qātu
+𒅎𒉡𒌋 𒋗𒈫 nehme / manu qātu 
+𒅎𒉡𒌋 𒋗𒈫 hold hand !
