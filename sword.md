@@ -13,6 +13,11 @@
 𒄈𒀭𒈦 gir2-parzil ger-ferosal @ 𒀭𒈦 Damasque
 𒄈𒀭𒈦 (iron,bronze) sword
 
+𒀸 𒄈 𒀭𒈦 𒄩𒀭𒁲 ina gir2 parzil ha-an-di
+𒀸 𒄈 𒀭𒈦 𒄩𒀭𒁲 ina gir₂ parᵒzil ʳha-an-di : in Ger Bronzel Rande
+𒀸 𒄈 𒀭𒈦 𒄩𒀭𒁲 ina gir₂ parᵒzil ᵏha-an-di : in gear ferosil Kante
+𒀸 𒄈 𒀭𒈦 𒄩𒀭𒁲 By/with the edge of the sword 
+
 𒈦 MAŠ <> Messer меч meč 𒄈 ≈ 𒉽·𒀸·𒆕 <> 𒉽 KÚR "sword"
 
 𒅊 ŠEʳ •šar "sword" şāru 𒉆𒅊 #namşāru  

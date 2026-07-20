@@ -22,6 +22,8 @@
 𔐕 #HEROS hero  
 𔐌 heroine?  
 
+𒌨 ʰUR Hero in  𒌨𒊕 ʰUR.SAG 𓋾 Herrscher 𓎛 𓂓 𓄿 𓀁 𓏪 
+
 # "Master of Animals"
 “Lord of Animals” "Master of beasts" "Tamer of two beasts" 
 𓀪 𓀫 𓀬 [[Tyrant]]  [[𒌨]][[𒊕]] hur-saĝ Lion-Sager [[saxa]] “mountain man” or “hero”  

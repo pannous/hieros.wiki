@@ -1,4 +1,4 @@
-𒄬 ḪAL half  
+𒄬 ḪAL half  𒄺 	HUB2 × HAL
 
 𓇷 𓇸 𔓷 ha "half" ☼ hel 𓇺 hill  
 

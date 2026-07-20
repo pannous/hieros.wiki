@@ -9,6 +9,8 @@
 𒅔𒈾𒄷 in-na-ḫu ἀναρχία anarchy نَخْر naḵr "decay"
 𒀭𒄷𒊻 an-hu-us 𓂜house : decay
 
+𒀕 •urn 𓏌 𒀍 en-grave nagar [[necro]] 
+
 𓈖 𓐍 𓃀 𓇑 𓏏 𓅐 | Nekhbet | •necro-ba'at  
 
 𓈖𓇥𓂋𓏏𓀜 underground 𓌨 ⇔ [[necro]]polis  

@@ -1,5 +1,5 @@
 man / mun = vir / wir ( 1PL plural form of "I") in Chadic German etc 
-
+𒁹 
 [[𒎙]] 𒌋𒌋 
 
 𓀀 𓀁 𓀂 𓀃 𓀄 𓀅 𓀆 𓀇 𓀈 𓀉 𓀊 𓀋 𓀌 𓀍 𓀎 𓀏 𓀐 𓀑 𓀒 𓀓 𓀔 𓀕 𓀖 𓀗 𓀘 𓀙 𓀚 𓀛 𓀜 𓀝 𓀞 𓀟 𓀠 𓀡 𓀢 𓀣 𓀤 𓀥 𓀦 𓀧 𓀨 𓀩 𓀪 𓀫 𓀬  
@@ -12,7 +12,7 @@ man / mun = vir / wir ( 1PL plural form of "I") in Chadic German etc
 𐦀		A	aI @ Meroitic
 𐦂		I	/ hE!
 
-𒌋𒌋 MAN 𒀭𒌋𒌋 = 𒀭𒉽 = Mars = 𒀯𒌋𒌋𒈠  
+𒌋𒌋 MAN 𒎙  𒀭𒎙 = 𒀭𒌋𒌋 = 𒀭𒉽 = Mars = 𒀯𒌋𒌋𒈠  
 
 𒌋𒌋 MAN 𓀀 & women 𓁐 = 𒌍 𒌋𒌋 sin-niš gynes female  
 [[𒌋𒌋]] [[king]] & 𒌍 𒌋𒌋 queen ≈ [[gyne]]  
@@ -463,3 +463,9 @@ Rest does not follow, maybe 𓂜 𓈖 𓃹 𓈖 𓊃 𓂋 𓅱 𓇋𓇋 𓂻 ⇔
 ⲣⲉϥⲑⲓϧⲓ   m. drunkard < ⲑⲓϧⲓ 𓏏 𓐍 𓏌 𓀜 | be drunk | dösig be'takelt ↔ tequilla ↔ torkeln sick thick  
 ⲣⲉϥⲙⲗⲁϧ   m. fighter < ⲙⲗⲁϧ , ⲉⲙⲗⲁϧ      fight,quarrel  ⇔ maloch? malik?  
 ⲣⲉϥⲙⲉⲛⲕ-   n. maker < ⲙⲁⲛⲕ ⲡ.ⲥ.ⲭ make  
+
+𒎙 man "king" ≈ 𒅇𒈬𒌦 u3-mu-un ùmun "Lord"
+
+
+𒅇 et & too ᵈu₃  in 𒅇𒁵;𒅇𒈬𒌦;𒌣	ᵈu₃-mun;ᵈu₃-mu-un	ᵈumun	#dāmu blood	⇔ Adam ܕܡܐ dəmā دَم
+𒅇𒁵 ùʳmun ≈ արիւն ariwn "blood" < darah < ᵈùʳmun @ man

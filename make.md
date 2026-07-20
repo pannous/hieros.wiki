@@ -80,3 +80,7 @@ A rare reflection of the common -mak (make) suffix may be found in
 𓏲 𓆼 𓄿 𓅪 | be foolish | wḥꜣ | ulkig "comical"; Arab. أحمق aḥmaq "foolish"
 
 𒈪 MI.GIG [[make]] in 𒌑𒍝𒄠𒈪 verb za-am-miᵏ ցամաք żʰɑmɑkʰ "dry" @ Samash 
+
+
+𒄢 𒇻 	gul-lu / 𒄢𒆷 gul-la kill(ed)  destroy(ed) =>
+𒈬𒁕𒄢 mu-da-gul made kill "Has been destroyed."

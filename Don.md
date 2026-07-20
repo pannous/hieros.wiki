@@ -147,3 +147,5 @@ Persian تنیدن (tanidan, “to weave”)
 𒀉𒆗 ᵍiᵛd-dan
 𒀉𒆗 id-dan
 𒀉𒆗 given-to, belonging
+
+𒁲 di deed decision deeming #dīnu  	lawsuit, trial; legal 

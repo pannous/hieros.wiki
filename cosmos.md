@@ -214,3 +214,5 @@ Tripartite [cosmology](cosmos) in Tengrism Trinity [𓈉](𓈉)[𓇾](𓇾)
 "Mongke Tengri" "Eternal Heaven"
 Etügen Eje "Mother Earth"
 Tamag Tam Tiamat "Underworld
+
+𒀭𒈾 𒌫𒁀 𒅤 an-na ur2-ba kana6 "at it's horizon"

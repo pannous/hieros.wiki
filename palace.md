@@ -22,6 +22,10 @@
     noun; <halientū⇨ palace complex  
 
 
+𒂍𒃲 ʰe-gal hagial <> heilig
+𒂍𒃲 e-kal holy hall
+𒂍𒃲 palace
+
 𒀀𒇧𒇻 	a-bul-lu  
 𒀀𒇧𒇻 	gate ⇔ 𒇧𒇻 palace  
 𒀀𒇧𒇻 	a-bul-lu ⇔ open pilon bull  

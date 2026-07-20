@@ -2,6 +2,8 @@
 
 𒄭 dub₃ dobroć доброта "good" 👌  𒄭 DUG3 дика dika "good"  
 
+𒅆𒎕𒁕   ŠI.PIR₂DA [[super]] supreme superior "good" super < duper dȍbar dobrý טוֹב tov top
+
 𓏏 𓀜 | good, profitable | טוֹב tov "good"; Akk. ṭābu "good, sweet"
 
 тӳпе tüp̬e "sky"

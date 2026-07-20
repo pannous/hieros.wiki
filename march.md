@@ -52,6 +52,7 @@ marsh ⇔ march :
 
 𓅓 𓍿 𓈖 𓈐 | way | [[march]]in'  
 
+𒈹  MUC3 march 𓅖 𓈙 𓂝 𓂻  / 𓈝 𓅓 𓂻 "abandon"
 
 𓃗𓌝 Marschiert  
 𒄑𒈥𒁍𒁕 (giš) MAR.SÍR.DA 𓃗𓌝 •cart ⇔ [[march]]  

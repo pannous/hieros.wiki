@@ -9,7 +9,7 @@ see [[sword]] : [[machete]] μάχαιρα mákhaira ma.ǧər μελία melía 
 𓋴 𓂧 𓄢 sida šida  ≈ 𓋴 𓄝 𓏏 𓀜 | shoot, spear |
 𓋴 𓂧 𓄢 sida šida < synid ≈ 𓎛 𓈖 𓇋 𓇋 𓏏 ?
 
-𓋴 𓂧 𓄢 •ǧida гида gida gidda 𒀉𒁍𒁕 a₂-gid₂da {arma}gidda  
+𓋴 𓂧 𓄢 •ǧida гида gida 𒄑𒁍𒁕 gidda 𒀉𒁍𒁕 a₂-gid₂da {arma}gidda  
 
 𓋴 𓂧 𓄢 •sidjar •sucheiro šukur 𒍏𒆕 ≈ 𒄑𒆕 "spear"  
 

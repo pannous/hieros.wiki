@@ -217,3 +217,5 @@ süpürmək sauber-mach sweep  over
 𒅆𒁖
 𒅆𒌓 si-par √super
 𒅆𒌓 splendor! 
+
+𒃻 𒋛𒀀 nij2 dirig  all-surpassing si.bu ≈ super

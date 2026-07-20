@@ -15,6 +15,7 @@
 
 𓏘 𓏘 𓏘 𓇤 | heap | 𒋫𒉘𒈬 ta-ram-mu taramu 𓇾 terra ϩⲟⲣϫ⳼ ⲑⲁⲗ > tell  
 
+𒌦 ≈ KALAM ≈ 𓎟 𓇾 𓏠 𓈉 (All men's) Land
 
 # 𓇾 ma.ter matter Modder Mutter Erde
 

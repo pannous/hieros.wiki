@@ -233,3 +233,6 @@ bad5 	𒅆𒅆 	beat, defeat #dabdû
 
 𐎁𐎅𐎘 bhṯ "shame" <> bitch 𒌨 !
 
+
+𒁀𒂊𒁕𒌀 ba-e-da-til perished
+𒁀𒂊𒁕𒄢𒂊 ba-e-da-gul-e destroyed

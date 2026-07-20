@@ -72,6 +72,9 @@ turned ≠ [[gunu]]
 𒄿𒌁𒊒 ʳi-tir-ruⁿ
 𒄿𒌁𒊒 turn (to place)
 
+𒄿𒊑𒄷 ᶜi-ri-huⁿ churn
+𒄿𒊑𒄷 turn (away from s.o.)
+
 turn <> circle?
 𓍲 𓈖 𓏌 𓍶  gyronᵒˢ Kranz <> Chronos Χρόνος Khronos "Time" Circle of Life
 𓏏 𓂋 𓇋 𓆵 𓇳 | time, season | 

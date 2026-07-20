@@ -1,5 +1,7 @@
 NUMBERS  
 
+𒉌𒄿𒁀 ni-iᵐba number(s)
+
 1 𓏤  
 2 𓏮 𓏭 𓏻  
 3 𓏥 𓏦 𓏧 𓏨  𓏩 𓏪  𓏫  𓏬  

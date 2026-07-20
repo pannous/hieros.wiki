@@ -6,6 +6,8 @@ Humans < Romans 𓂋 𓅓 𓍿 𓀀 | humans  | 𐦾  RMT @ Meroitic
 
 𓂋 𓅓 𓍿 𓀀 ≈ * u̯i(h)-ró-m ‘man; slave’ → ES erum ‘(male) slave; servant.’ 𒀴 ir3 ~ 𒀵 ir11 [[er]] 𓀂 𓀁
 
+𒌦𒂊 ≈ 𒆗𒉣 KAL.NUN #kalammu ᴷAllemannen 𒌦𒂊 "all man, the people" 𓀀 <> 𒇽
+
 ⲣⲁⲙⲁⲟ ↔ ⲣⲱⲙⲓ    rich man
 ⲣⲁⲙⲁⲟⲓ ↔ ⲣⲱⲙⲓ   rich men
 ⲣⲁⲙⲁⲱⲓ ↔ ⲣⲱⲙⲓ   rich men
@@ -237,3 +239,5 @@ Mensch = slave vs aryan = [[slave]] ...
 𒆳 mãt < mont < mount 𒊩𒆳 minions 𒊩 MUNUS mons [[slave]]s  𜓚𒈠 𜎷𒈣
 
 𓂋 𓍿 𓀀 human ⇔ [[brother]]hood [[birth]]  ⲉⲣⲓⲱⲧ become father
+
+𒅇𒈬𒌦 u3-mu-un 'man 𒎙 lord

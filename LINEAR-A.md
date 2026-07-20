@@ -39,6 +39,8 @@ z-	𐀼	za 	𐀽	ze 	𐀿	zo	𐁙	zu
 
 R/L S/Š P/B C/Z series are collapsed W≈V≈F  
 
+𐙂𐝁 𐙂𐘁 KU-RO kuro 𓎟 [[total]] only deciphered word, see there 𒌦 >  𒄥 ⋍ 𒄨 ≈ 𒆗 𒉣
+𐀓𐀱𐀞	ku-su-pa	ξύμπαν > σύμπαν	whole  (co)sympan
 
 Linear-A sign list | Linear-B after devider  :  
 

@@ -1,5 +1,5 @@
 [[𓌢]] 𓈖 syn 亲 qīn/qìng XIN 心 [[KIN]] ♡ 𓄡 
-𒆠𒉌 qi-ni kin  
+𒆥𒉡 qi-nu 𒆠𒉌 qi-ni 𒆥𒉡 kin <> Kinder
 [[𒁶]]𒋾 kim-ti  kimtu  𒁶𒌅 	kim-tu common comty Kinder kin'dom “family”  
 [[𒆥]] KIN	𒇐  𒢔 KIN
 [[syn]] [[con]] [[com]] [[gyne]]  οικογένεια oikogéneia  

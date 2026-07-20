@@ -16,7 +16,7 @@ GALAM   𒃴  [[𒃲]] gal.um height
 GALGA   𒃌  
 ĜIŠGAL  𒍇  
 
-𒃲 gal  
+𒃲 gal spelled out :
 𒄖𒆷 gu-la  
 𒄖𒌌 gu-ul  
 𒃲𒃲 gal-gal  

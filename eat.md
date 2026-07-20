@@ -18,7 +18,9 @@ eat eţ ečč šš essen @ Berber
 口 кхалла хӯрдан xal খাওয়া khaoa @ Romani
 口-लेना kǒu-lenā खाना khānā kaon [[carne]] 𓊔 ખાવું khāvũ kauen 𓃖 𓏳  
 
-𒂊𒆠𒇻 e-ki-lu eat  
+
+𒂊𒆠𒇻 e-ki-lu kill
+𒂊𒆠𒇻 eat  okul
 
 𒀀𒅗𒇻 	a-ka-lu  
 𒀀𒅗𒇻 	bread, food , loaf, to eat  

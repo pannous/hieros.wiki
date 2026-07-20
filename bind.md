@@ -109,3 +109,5 @@ zurig ⇔ √ר־כ־ב r-c-b rück-up
 𒪸 UMBIN 𒌢
 𒪹 UMBIN1 umbinde
 𒪺 UMBIN2
+
+𒃻𒇲 𒁀𒊏𒉈𒅔𒇲𒌍  niĝ2-la2 ba-ra-bi2-in-la2-eš not bound with bandages

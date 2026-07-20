@@ -119,3 +119,7 @@ Z zu⇨C
 
 𒑑 va / •qvam [[and]]
 𒑑 va/ma [[ambi]] ubiquitous Ambivalent letter in Akkadian 
+
+
+𒃶 𒂗𒂵𒈬𒌦𒁕𒇲𒌍  he2-en-ga-mu-un-da-la2-eš  √hang-together 𓎛 𓎸 𓈖 𓊃 𓎡 𓍢 𓂡 / 𓎛 𓈖 𓂝 𓐎 𓏏 𓀜 
+𒃶𒂗𒂵𒈬𒌦𒁕𒇲𒌍  he2-en-ga-mu-un-da-la2-eš  they both bound me together with  𓎛 𓏏 𓂋 𓍢

@@ -19,6 +19,8 @@ ponder in 𔑂 penta 5 𔐨 𓂬
 𓍿𓈖𓌙𓅯𓏌𓅱𓏜 taodin تعدين [[you]] count  
 𓊃𓈖𓏏𓍰 measure out, count², Schnitt² [[𓍰]]>[[𓍲]] [[𓍱]] [[𓁸]]  
 [[𓆎]] 𓅓 𓏜 complete, •compute (total up, amount to)  
+𐙂𐝁 kuroᵛ carve > graph = count see [[total]]
+
 
 𓎛 𓋴 𓃀 𓅱 𓐎 𓏛 | count, account, reckoning| հաշվել hašvel < [[ha]] safár סָפַר < 𐎒𐎔𐎗 spr  
 𓎛 𓋴 𓃀 𓅱 𓐎 𓏛 | ح س ب ḥ-s-b حَسَبَ ḥasaba ħseb հաշիւ hašiw ܚܫܒ kheshab חָשַׁב khasháv "calculate, compute"  

@@ -1,7 +1,11 @@
 queen ⇔ [[zar]]in [[shar]]iin  
 queen ⇔ [[gyne]]  
 
+𒎏𒆠 ki/nin queen
+
 queen [[𓆤]] ⇔ 𓃀 𓈖 𓅣 [[Venus]]  
+
+𒂵𒊭𒀭 ga-ša-an gašan •Geishane •qai'an queen
 
 𓇓 𓈞 𓏏 | queen | Sultan-Braut ⲟⲩⲣⲱ  
 𓇓 𓈞 𓏏 𓁐 | queen |   ⇔ ⲃⲁⲥⲓⲗⲓⲥ , -ⲓⲥⲥⲁ  

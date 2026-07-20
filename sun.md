@@ -491,6 +491,17 @@ solopgang zonsopgang crăparea zilei
 רָמָא rāmā "high, tall"
 Hel ≈ high(ly) 
 
+# heat, hate
+𒄭𒌓 hi.utu
+𒄭 ≈ 𓐍 in 
+𒄭𒀉 ḥi-id ḥid ḥīd hid hīd hate <  חֵטְא khet חטא khatá 
+𒄭𒀉 sin
+
+𒄭𒁕𒀀𒋾 hi-da-a-ti hate heat
+𒄭𒁕𒀀𒋾 hi-da-a-ti hidāti hidati hida'ati : ኀጢአት ḫäṭiʾät < خِطْء ḵiṭʔ خَطِيئَة ḵaṭīʔa חֵטְא khet
+𒄭𒁕𒀀𒋾 ˢhi-da-a-ti <> sodom <> •hadartía ≈ hamartía
+𒄭𒁕𒀀𒋾 sin <> sun sühne guna گُناہ ...
+
 # holy
 Hel ≈ holy  ἱερός hierós ὅσιος hósios ἅγιος hágios 
 սուրբ surb

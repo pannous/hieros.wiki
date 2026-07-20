@@ -2,6 +2,9 @@
 
 𓐍𓂋 𓊤 𓃭 𓅱 𓀁 | voice, noise | cry 𒅗  
 
+𓋴 𓂋 𓅓 𓁿 ϭⲓⲣⲓⲙⲓ "weep" <> cry Träne
+
+𒀀𒊺𒅕 a-še-er (aus)Schrei cry lament
 
 𒅗 KIR₄ gu₃ kiri₃ [[CRY]] 𒅗𒄯 “cry, sound, noise, voice”  
 
@@ -98,3 +101,5 @@ tear dakru lacrima ↔ ⲣⲓⲙⲓ ⲉⲣⲙⲱⲟⲩⲓ 𓁿	⇔ mir
 𒌋𒊊	kušum	kušum	to cry (out), wail	"𒊊 ≠ 𒄊	GIR3 𒌋𒊊 c.ursa cry some kušum"		#nâqu 
 
 𒃌  ˢGÁ·GAR 𓊃 𓐍 𓂋 𓅱 𓏛 | plan | •screma > σχῆμα scheme secret thinker
+
+𒍼 •girk in 𒍼𒂵 górki "bitter" <> [[cry]]

@@ -8,3 +8,7 @@
 转 zhuǎn 化 huàⁿ  
 折 shéⁿ/zhéⁿ  
 [[𒁍]] SÍR ⇔ Seil [[cord]] [[𓎛]] [[𓌗]]  
+
+
+𒄿𒊑𒄷 ᶜi-ri-huⁿ churn
+𒄿𒊑𒄷 turn (away from s.o.)

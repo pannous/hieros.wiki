@@ -12,6 +12,8 @@ ubiquitous particle
 𓉐 𓂋 𓏏 𓂻 𓅓 𓂋 | from ...to | prej protho *promo-* παρά pará -অৰ পৰা -or pora ἀπό apó ពី pii? frae  
 𓉐 𓂋 𓏏 𓂻 𓅓 𓂋 | from ...to | •protomar > fro'm … à  𓅓 𓂋 marh > nach  
 
+𒁀 ba by "that"  𒌓𒁀 ud-ba  on that day, when! [[para]] 𓊪𓏲 who 𒁉 bi by "its, that, which" 𒂊 ᵍE [[que]] quam
+
 𒅆 [[𒁇]]  
 igi...bar  
 to look at  
@@ -22,7 +24,7 @@ to look at
 
 𐀀-𐀢	a-pu	apo- off ab,from a-pi ἁπύ ἀπό ὑπό  
 
-### ubiquitous variants (todo: own article)  
+### ubiquitous variants (todo: own article)
 
 𐀟-𐀩-𐁚	pe-re-*82*  •theonym 'old man' ⇔ πρέσβυς  ⇔ 𐀞-𐀨-𐀍	pa-ra-joold (𐀞-𐀨 pa-ra fore…) ⇔ gero ⇔  
 𐀟-𐀬-𐀯-𐀝-𐀺	pe-ru-si-nu-wo	last years “Vor-Sonnen”  

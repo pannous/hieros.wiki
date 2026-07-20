@@ -13,16 +13,19 @@
 -𜑐 suffix -ich 𔕙 -ḫ [[ego]] I! :  
 -𜎗 suffix -X like Asterix≈/Asterich/!  
 
-# ego < enkwo
+# ego < enkwo / mego
 𒀀𒈾𒆪 a-na-ku  
+
+𒈨𒂊 meᵍe mich m'ego
+
+[[𓁹]] maako  mayk
 
 [[𓁹]] me=ego/eye/I  
 [[𓁹]] -oj Albanian verb suffix  
 
-[[𓁹]] maako  
 From Proto-Philippine *ʔakúʔ, from Proto-Malayo-Polynesian *(i-)aku, from Proto-Austronesian *(i-)aku.  
 
-[[𒌑]][[𒊌]] (ú-uk, “I” Ich, ego  
+[[𒌑]][[𒊌]] ú-uk, “I” Ich, ego  
 
 waga 我が "my; our" and ware 我 "I; oneself; thou" [[are]]  
 

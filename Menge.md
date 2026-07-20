@@ -3,7 +3,6 @@
 𓏠 𓈖 𓐍 𓍊 𓏛 | potent, excellent | mnḫ manig mächtig "mighty"; PIE *magʰ-* "to be able"; might
 𓏠 𓈖 𓃒  
 
-
 manûm	/maˈnuːm/ "count" 𓂧 𓂩 𓂪 𓃆 𓂬 
 
 曼 màn 皿 mǐn ming 又 [[manu]] [[moon]] 𓎔 𓎛 𓈗  µban 𓅱 𓃀 𓈖 𓇶 pan 𓃀 𓈖 𓈖 𓂺 
@@ -29,6 +28,8 @@ countless archers
 
 ⲙⲁⲗⲗⲟⲛ more… ⇔ ameliorate  
 mostly M+N Mengen:  
+
+𓏠 𓈖 𒌦 UNᵍ ≈ UĜ₃ in 𒌦𒂊 UĜ₃ᵍe "the people" <> negro menge
 
 𓏠 Gemenge Menge mnnaw many @ Berber  
 
@@ -238,3 +239,9 @@ iii 52 I carried off substantial booty, (which was) without number,
 
 𒈠𒄩𒊍 ma-ha-as
 𒈠𒄩𒊍 Numerous 
+
+
+𒈬𒊻𒍝 mu-uz-za Masse ≈ Menge Menschen
+𒈬𒊻𒍝 the whole (of people)
+
+𒅎𒈠𒀭𒃻𒃻 im-ma-an-ĝar-ĝar made pile  √ menge

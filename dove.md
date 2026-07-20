@@ -28,16 +28,13 @@
 𒋧𒈠𒌅 	šum-ma-tu saeampati < •çaˡampati > columbus  
 𒋧𒈠𒌅 	sum-ma-tu  حَمَامَة ˢḥamāma™ 🕊 saeampati ⇔ sympathy ☮ ?  
 𒋧𒈠𒌅 	(female) dove, pigeon 𓈗 mar-patgiᵒⁿ merpati  
-𒊩  
+  
 𒊓𒄠𒈬𒊏𒆳 Sammuramat Semiramis Σεμίραμις "beloved dove" according to greek ⇔ šmm rmm "high heavens"  
 
 𒌨𒌅 	ᵏur-ṭu® کۆتر kotir طير ṭīr 𓅂 tyw®   @ ᵏur 𓊖 Tier  
 𒌨𒌅 	TÚG-ṭu® dúgva dove (TÚG ⋍ dog ≠ Himmelsratte )  
 𒌨𒌅 	ur-ṭu •daš-ṭu ტორონჯი ṭoronǯi ?  
 𒌨𒌅 	ur-ṭu urpi ( Quechua too far )  
-𒌨𒌅 	a dove  
-
-𒌨𒌅 	ur-ṭu  
 𒌨𒌅 	a dove  
 ⇔  
 𒌨𒊭𒉡 	ur-ša-nu ⇔ יוֹנָה ˢyoná  
@@ -46,7 +43,7 @@
 ⇔  
 𒀀𒄯𒊓𒉡    a-ur₅-sa-nu  
 𒀀𒄯𒊓𒉡    a-mur-sa-nu  
-𒀀𒄯𒊓𒉡    a-mur-… mirahpati მტრედი mṭredi ϭⲣⲟⲟⲙⲡⲉ ϭⲣⲟⲙⲡⲓ crompi  
+𒀀𒄯𒊓𒉡    a-mur-… mirahpati მტრედი mṭredi ϭⲣⲟⲟⲙⲡⲉ ϭⲣⲟⲙⲡⲓ crompi   <> Σεμίραμις
 𒀀𒄯𒊓𒉡    a-mur-…  𓏠 𓈖 𓏌 𓅱 𓅭 𓇡  
 𒀀𒄯𒊓𒉡    wild pigeon ≈ dove  
 

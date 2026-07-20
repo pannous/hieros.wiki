@@ -22,9 +22,9 @@ Sumerian (𒅴[[𒆪]] EME.KU "pheme of Kur" 𒆪...𒂠 also with 2/3 middle st
 
 𒁺  
 
-K   | [[𒋡]] |  
+K   | [[𒋡]] |   
 KU	|	[[𒆪]] |  
-KA | [[𒅗]] | kǒu 口 𒅴 kʲap@Luri Klappe "mouth"  
+KA | [[𒅗]] | KU₂ kǒu 口 𒊨 kuš₂ 𒅴 kʲap@Luri Klappe "mouth"  
 KAL | 𒆗 | 𒄥 GUR 𒄨 GA2 confusion !  
 KU2 | 𒅥 | খা kau "eat"  
 KU3	|	[[𒆬]] | Kupfer  

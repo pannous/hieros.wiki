@@ -18,11 +18,25 @@
 
 𒌅 #tud tout 𒌅 du₂	dù todos  "all" @ Sumerian 𒄷𒋛 u₅ huʳsi "all" huʳs 𓂋 𓋴 𓋴 her összes 
 
+𒁕 ta₂da in 𒁕𒃶 totalit
+y  
 [[𓋬]] accumulate ∑ compile 𓋬 𓂋 total 𓋬 𓂧 𓏏 𓇳  
 
 ⲑⲱⲟⲩⲧⲥ ↔ ⲑⲱⲟⲩϯ 	ŧoutˢ assembly  
 
-𒁕 ta₂da in 𒁕𒃶 totality  
+# grand total
+
+𒌦 ≈ 𒆗𒉣 KAL... KUR.NUN  <>  𒆳𒆳𒊏𒁲 kur-kur-ra-ke4
+
+𐙂𐝁 𐙂𐘁 KU-RO kuro KU-LO kulo 𓎟 kuallo ≠ quality
+𐙂𐝁 kuroˢ ≈ gross @ court 𓊖
+𐙂𐝁 kuroⁿ ≈ grand @ crown [[count]] total ≈ quantity
+𐙂𐝁 kuroⁿ ≈ grant "allowance, fee"
+𐙂𐝁 kuroⁿ ≈ courant currency "running/round" 
+𐙂𐝁 kuroˢ ≈ Quer-Summe
+𐙂𐝁 kuroᵛ carve > graph = [[count]] kokonaismäärä σύνολο
+
+𐙂𐝁 ≈ ∑+ sum <> mas 𓏶 𒈦 𒈧 mass measure
 
 𒃶 GAN ganz [[con]] 𒃶 KÁM [[com]]  
 
@@ -31,6 +45,8 @@
 𒆧 Kish cosmos [[Geo]]s Geons #ganzer 𒅆𒆳𒍝 	#kanisurru "earth"  
 
 𒌋 GE₁₄ [[Geo]]s 𒄷𒋛 u₅ 𒌋	uᵃˡ [[all]] [[world]]  
+
+
 
 𒄷𒋛 ᵏhu.si #kiššatu cosmos, totality  
 
@@ -90,3 +106,5 @@ from tōtus “all, whole, entire”, of unknown origin. Perhaps related to Osca
 𓏲 𓎛 𓏲 𓏏 𓌙 𓀀 𓁐 𓏥 | family, kindred | 𓎛 old tr  
 
 𓎟 Kasse 𓎱 Total
+
+𐎚𐎂𐎎𐎗 tgmr tag?mere [[𓐝]] [[𓐛]] "total"

@@ -216,3 +216,9 @@ see [[𒁍]]
 𒆷𒈾𒁖𒋢𒁲 la¬na parᵗsu.di
 𒆷𒈾𒁖𒋢𒁲 nulla-partsu'd
 𒆷𒈾𒁖𒋢𒁲 Not Removed 
+
+um-ma ab-ba ᵇe₂ta  nu¬ e3 (par.du)   
+𒌝𒈠  𒀊𒁀 𒂍𒋫 𒉡  𒌓𒁺  
+Mothers and fathers (who) did not leave their(!) houses 
+
+𒁀𒊒 ba.RUᵗ part "abscond"  #bašub 

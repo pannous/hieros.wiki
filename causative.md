@@ -55,7 +55,8 @@ In Cuneiform it may be expressed via
 𒄩  kud : cod-fish ⇨  
 𒋗𒄩 šu'kud Catcher: Fisher  (causative/always [[reverse]])  
 𒀾𒆲𒋙  áš-kun-šú establish  
-𒀾𒆲   as2-kun  accomplish  
+𒀾𒆲   as2-kun  accomplish 
+𒀾𒆲 as-kun sagen causeᵍ [[s]]gene (defeat/misfortune) 
 𒀊𒆪𒉡  is-ku-nu accomplish  
 𒊍𒁁  az-bat 𓃀 expede  
 𒍑 in 𒍑𒋫𒈪𒀉 uš-ta-mi-it cause-to-die  

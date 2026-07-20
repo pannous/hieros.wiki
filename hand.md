@@ -168,3 +168,9 @@ miotag mitten 𓐇 𓏽
 # Pfote
 𓃀 boot ≈ foot 𓃀 əlcək əllik လက်အိတ် lak-it الدیون eldiven 𓂧 paw.d π.d 
 𓅘 𓎛 𓊪 𓊌 | potter's wheel | ᶜeqlu appāti (wheel of the hands) potu potkär PSM!
+
+# Pfand ≈ dahand
+𒁕𒄩𒀀𒌅 da-ha-a-tu data 𓂞
+𒁕𒄩𒌅 da-ha-tu data
+𒁕𒄩𒌅 da-ku-tu ducto
+𒁕𒄩𒌅 donation, bribe 𓂞

@@ -47,3 +47,5 @@ see [[title]]
 𓈖 𓄓 𓃀 | lap up, lick | nip @nipple !!
 
 𓅱 𓍿 𓏏 𓅱 𓂺 𓈓 | offspring | Mesuten @ tit
+
+𒋤 sug₄ in 𒋤𒌅 nipple, teat, udder 2. dream

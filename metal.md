@@ -315,8 +315,9 @@ arsenic bronze before tin bronze, all three likely related
 ♀ 𖧂 🜠 tin > arsenic copper  
 
 [[𒍐]] tu₃  tin  
-tin < ⲑⲣⲁⲛ ≈ tu₃.urudᵒⁿ  
-𒀭𒈾𒆪 an-na-ku  	lead, tin  ⇔ aqua [[𒀀]] ?  
+tin < ⲑⲣⲁⲛ ≈ tu₃.urudᵒⁿ ≈
+𒀭𒈾 Tingirᵃna Tin
+𒀭𒈾𒆪 an-na-ku #nagga 	lead, tin  ⇔ aqua [[𒀀]] ?  
 𒀭𒈾  an-na "tin or lead" #annaku ⇔ copper  
 𒀭𒈾 ᴰna *dinom* *tiną* tina tin ☑  
 𒀭𒈾 ⲑⲣⲁⲛ ⇔ stern star  
@@ -440,3 +441,8 @@ agugPI  [OBJECT]  𒀀𒈖 𒉿  a-gug2-PI / AB.GAR5.PE / A.LU3.WE  "a metal ite
 
 Hephaestus — the smith-god <> [[smite]]
 
+
+𒀸 𒄈 𒀭𒈦 𒄩𒀭𒁲 ina gir2 parzil ha-an-di
+𒀸 𒄈 𒀭𒈦 𒄩𒀭𒁲 ina gir₂ parᵒzil ʳha-an-di : in Ger Bronzel Rande
+𒀸 𒄈 𒀭𒈦 𒄩𒀭𒁲 ina gir₂ parᵒzil ᵏha-an-di : in gear ferosil Kante
+𒀸 𒄈 𒀭𒈦 𒄩𒀭𒁲 By/with the edge of the sword 

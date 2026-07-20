@@ -268,7 +268,7 @@ Even after the big simplification™ in Sumerian and Elamite many such modified 
 𒄴 	HI × NUN
 𒄵 	HI × SHE
 𒄶 	HI × U
-𒄹 	HUB2 × AN
+𒄹 	HUB2 × AN  𒄸
 𒄺 	HUB2 × HAL
 𒄻 	HUB2 × KASKAL
 𒄼 	HUB2 × LISH

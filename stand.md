@@ -23,6 +23,9 @@
 𒄿𒍣𒍪 i-zi-zu stand up seas@Irish seisuo seisoa seisma seistä @Uralic,Karelian  
 𒄿𒍪 	ˢi-zuz-zu  “to stand”  
 
+𒎙𒍝𒊍 man-za-az √sess
+𒎙𒍝𒊍 standing (in front of)
+
 𒇷𒅖𒍥𒄑 li'iš-zi-iz  
 𒇷𒅖𒍥𒄑 stand (victorious over)  
 

@@ -6,6 +6,8 @@
 𒄣𒇻 	qu-lu calm  
 𒄣𒇻 	silence  
 
+𒆗 KAL < 𒄥 𒄨 KUR > GUR [[guard]] guardian <> 𒆗 KALᵃᵐ [[calm]]
+𒆗 KAL in •angel 𒀭𒆗 an.kalᵃᵐᵃ #lammař Lama, Lamma, Lamassu: protective parent-stars, [[Zodiac]]  
 
 𒋡𒇻 	qa-lu qualm ⇔ kokeln  
 𒋡𒇻 	burn,  to roast  

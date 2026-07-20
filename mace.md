@@ -16,6 +16,8 @@
 [[𒈮]] MUG < 𒈠𒀭𒂵𒊏;𒁑	ma-an-ga-ra "chisel"	mangara	> mace	#maggaru  
 [[𓌄]] a'mace 𓄿 𓄟 𓋴 𓌄 | club, mace  
 
+𒄑𒆪𒅂 ĝišmitum ge'smite ĝiš'mitu > mace <> metzel
+
 𐇞	𔔿	MATTOCK 𔔾𔔿𔕁 "mini axe"
 𐇜	𔒨	CLUB •mi mace 𔔻𔓮𔘊𔓚𔓆𔒻𔒼𔒽
 

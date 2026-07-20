@@ -7,6 +7,10 @@ Nomes Süd [[𓈶]] [[𓈷]] [[𓈸]] [[𓈹]] [[𓈺]] [[𓈻]] [[𓈼]] [[𓈽
 
 𓈖𓅓𓋴 Nemes - striped head-dress [[crown]] of [[pharaoh]]s @ nomes  
 
+𒈾𒄀𒂊 na-ge-e
+𒈾𒄀𒂊 naᵐge-e
+𒈾𒄀𒂊 nome, district
+
 Greek “nomos” means “law”, forty-two provinces 
 The number of nomes changed through the various periods of the history of ancient Egypt.
 Location of some still remain uncertain. The ancient Egyptian term for nome was “sepat” maybe from [[separate]] "seven" 

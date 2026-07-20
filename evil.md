@@ -1,5 +1,7 @@
 evil ⇔ #Isfet [[false]] ⋍ wrong ⋍ [[bad]] ⇔ lies  
 
+𒅎𒅆𒌨 im-hul evil gale
+
 𓈋 𓅱 𓅪 evil 𒌨 ≠ 𒌷 ville  
 
 𓃀 𓈖 𓅨 Bane πονηρός ponērós  

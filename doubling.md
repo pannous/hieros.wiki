@@ -179,3 +179,5 @@ Gemini   ♊  𒀯𒈧𒋰𒁀𒃲𒃲  mul.maš₂-tab-ba.gal²(min) "Great Twi
 
 doubling: 𓉐 bab in 
 𒄵 ≈ part in 𒄵 ≈ 𒊳 ≈ 𒁉𒁉𒉘    bir;bi-bi-re;bir9 disperse √part  
+
+𒀀𒀀 a-bu va² => vata doubling

@@ -25,3 +25,4 @@ EL ⇧ vs ⇩ alight "grunden"
 𒇻𒄷𒌋𒋾 lu-hu-u-ti
 𒇻𒄷𒌋𒋾 •lofty
 
+𒉌𒅍 i3-il2 elevate, rise high (Sumerian!)

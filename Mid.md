@@ -23,3 +23,6 @@ mənt => met meat mit mutual [[mid]]
 
 # Messe
 𓅓 𓂝 𓈙 𓂋 𓅱 𓇰 | evening | mꜥšr | Ar. المساء al-masāʾ "evening"; mišlu "half-middle" meso
+
+
+𒌓 𒂇𒂇𒁕 𒉈𒈪𒂔𒈾 ʰud mir-mir-da ʰizi-ĝi6-edin-na The midday heat burns

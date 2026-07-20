@@ -341,3 +341,5 @@ enna  𒎎𒂗  NA.EN   𒉌𒌓𒂗  ennakku
 𒤹 NAM₂ 𒉇  ≈ 𓏠 𓋳
 
 𓈙 𓈖 𓆑 𓏏 𓆛 𓏥 | scales (of fish) | тәңкә reverse
+
+𒄮𒄮 ས་ཤུར sa shur "ditch"  séquia ,  𒄮 sur₃ rasa [[reverse]]

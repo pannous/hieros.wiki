@@ -25,6 +25,10 @@ Uraeus – Rearing Cobra
 𒋦 suhurᵒⁿ ≈ crown, canopy; tuft, plume; crown (of a tree)  
 𒄗 suhʳᵒⁿ ≈ crown  
 𒈹 suh₁₀ crown  
+𒈽 suku₅ 𒈽 suḫ su•corona 
+𒈽 suku₅ 𒈽 suḫ 𒈹 suḫ₁₀ “crown”  •sug < تاج tāg  թագ tʻag таж > taj
+
+𓍲 𓈖 𓏌 𓅱 𓍶 Kranz  krezë כּתר keser כֶּתֶר kéter
 
 # double crown
 𒄗 𒄖𒄖 confuse  

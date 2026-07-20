@@ -1,4 +1,5 @@
 care 𐌺𐌰𐍂𐌰 cura see [[KUR]] accurate 𓂝 𓈎 𓄿 𓂭 𓂭 𓏜 [[right]]  
+care of coreba 𒆠𒆗 ki-rib herab, in 𒉠 ᶜURUB₄  𒆠𒆗 qé-reb girmək "into, enter" 𒆭 ᵏerēbu  𓏘 𓂝 𓃀 𓄶 amid
 
 [[𓄣]] coeur core ⇔ [[guard]]  
 [[𓄣]] 𒊩𒅗  mi₂dug₄ [[mind]]  
@@ -57,3 +58,5 @@ Japanese: 気にする (ja) (ki ni suru), 気にかける (ki ni kakeru) care
 
 𒂵𒀜 qá-at •guard  
 𒂵𒀜 hand , care  
+
+𒆥𒆗	qe-reb

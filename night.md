@@ -143,3 +143,5 @@ Arabic: لَيْلَة f (layla), لَيْل (ar) (layl) (collective)
 
 
 ⚫🟣 نهدي nahdi ليلكي lēlaki > lila "dark blue, purple" <> 𓐍🟣 ծիրանի cirani
+
+𒉡𒆪𒆪𒉈 nu-ku-ku-de3 √night rest

@@ -59,7 +59,9 @@ Numushda (𒀭𒉡𒈲𒁕 nu-muš-da) was a Mesopotamian god best known as the 
 𒀭𒂍𒀀 Ea "House of Water" ≈  
 𒀭𒂗𒆠 DEN-KI Enki  Sumerian god of water, knowledge (gestú), crafts (gašam), and creation (nudimmud), and one of the ᵈAnunnaki  
 
-𒀭𒂗𒆤 DEN-LIL Wind / Storm  
+𒀭𒂗𒆤 DEN-LIL Enlil Wind / Storm  
+𒀭𒈬𒌌𒇸 Mu-ul-lil Enlil  <> 𒅎
+
 
 𓇷 𓈖 𓏏 𓅂 𓎱 | the new moon and its festival |  
 

@@ -44,3 +44,4 @@ Avesta (Yasna 49.11, Vendidad 8:73–96):
 •	Strongly forbids cremation, considering fire sacred.  
 •	This prohibition reflects a religious reform by Zarathustra (⋍1200–1000 BCE), likely opposing an older cremation tradition.  
 
+𒌓 𒂇𒂇𒁕 𒉈𒈪𒂔𒈾 ʰud mir-mir-da ʰizi-ĝi6-edin-na The midday heat burns

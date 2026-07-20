@@ -215,3 +215,4 @@ tavern < tabernaculum 𓎓 𓏏 𓉐 [[tent]] 𓄚 𓈖 𓋳 "tent" 𓎛 𓏏 �
 𒋼𒀀𒋰𒁍 	kar-tap-puʳ <> 𓏏 𓊪 𓇋 𓅱 𓃒
 𒋼𒀀𒋰𒁍 	(animal) driver
 
+𒉣 𒇬𒊏𒈾 tur3-ra-na Trenne Tenne "cow-pen"

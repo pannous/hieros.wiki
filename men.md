@@ -7,7 +7,7 @@
 𓉧 ⲙⲁⲛ- 𓅓 gerund locative, e.g. monastry  
 𓉧 ⲙⲁⲛⲥⲱⲛϩ 	 m. place of binding, prison ϫⲓⲛⲥⲱⲛϩ 	 m. binding, ⲥⲟⲛϩ⳼ ↔ ⲥⲱⲛϩ 	 to bind  
 
-
+𓉧 / 𓏠 𓈖 𓃒 mi-ni-in-ga mininga minīnga "sheepfold"
 
 𓄣 闷 [[mind]] myslь “idea, thought” 
 

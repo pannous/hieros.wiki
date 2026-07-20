@@ -3,3 +3,5 @@
 
 𒄑 bush π.iš in  
 𒉌 𒄑 ≈ 𒉌𒁀 (oliVe) oil έλαιο  
+
+𒇷 ᶜburāšu cypress

@@ -8,6 +8,8 @@
 
 [[𒌓]] LAH / UTU  
 
+𒌔 uh₂
+
 [[𒇻]] LU / udu  
 
 𒌓 [[Sun]] "UTU" Šamaš 𒀭𒌓  

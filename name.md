@@ -174,3 +174,7 @@ Horus ≈ Kurios? "Prince Name" vs "King Name" ?
 
 𒐼𒉆𒈠 sa-nam-ma
 𒐼𒉆𒈠 someone else, another one 
+
+𒈾𒄀𒂊 na-ge-e
+𒈾𒄀𒂊 naᵐge-e
+𒈾𒄀𒂊 nome , district

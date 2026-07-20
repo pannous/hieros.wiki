@@ -6,6 +6,8 @@
 𒄞 GUD 𒋭 good #LAL  
 𒄞 GUD ⋍ goods property  
 
+𒍥 ZID ≈ agade good innocent
+
 𓐍 𓏏 | all well and good | GUT < GREAT < akkurat ++  
 𓐍 𓅜 𓏏 𓏥 | what is good, profitable, useful |अच्छा acchā  agade ⲁⲅⲁⲑⲟⲥ agathos  
 𓅜 𓐍 𓏏 𓏥 | what is good, profitable, useful | great  > GUT  [[aha]]™  
@@ -29,9 +31,23 @@ Sachen = goods 𒐼𒂵 ŠA-GAⁿ Sachen "goods"
 
 𒋳	zil₂	шӏу šʷʼuᵃˡ swell "good; benificent"  
 
-𒀀𒀸𒋗𒍑 a-aš-šu-uš süß, sweet, good  
+bäh bad => به better (improve, make less bad!) battle “getting better; improving; fruitful; fertile” ƒ! beat!
 
-𒆗 sag8 sweet, good  
+𓆤 bien ≈ sweet ≈ meliārī ameliorate
+
+𓆤 debora deben *dwenos* bonus
+
+𒀀𒀸𒋗𒍑 a-aš-šu-uš süß, sweet, good  
+𒀀𒀸𒋗𒍑 bu-t-šuʳuš besser بهتر behtar [[ugaritic]] and 𓂧 χειρό  <> भ॒द्र bhadrá “blessed”
+𒀀𒀸𒋗𒍑 bu-ina-šuʳuš buenos "good"
+
+𓃀  𓇜  𓈖  bonus به "sweet, pleasant"
+
+𓆤 wasp ≈ *h₁wésus*  ἠΰς ēǘs  εὐ-  
+
+𐀁𐀄- eu- /jud/ < good   𐀁𐀄 <> 𐀁-𐀨 ʰe-ra Hera 𐀁𐀄 agade 𐀄 ᴳU 
+
+𒆗 sag8 sweet, good  "swag, swell"
 𒊷 sag9 sweet, good  
 𒅆 sag₁₀  sweet, good  
 𒅊	sag12 sweet, good  
@@ -61,7 +77,7 @@ Sachen = goods 𒐼𒂵 ŠA-GAⁿ Sachen "goods"
 𒊩𒅆𒌨𒌓 limᵇutu “bad” evil  
 𒊩𒅆𒎕 #damqati damn good  
 𒅆𒎕 #damiq™   damn good  
-𒅆𒎕𒁕   ŠI.PIR₂DA [[super]] superior "good"
+𒅆𒎕𒁕   ŠI.PIR₂DA [[super]]arm supreme superior "good" super < duper dȍbar dobrý טוֹב tov top
 𒌈𒆠 	dum-ki good (noun), goodness  
 𒌈𒄣 	dum-qu good (thing), goodness  
 𒅆𒎕𒁕 damqatu damn'good benefits (𒁕 droit:right)  

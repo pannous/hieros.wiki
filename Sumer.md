@@ -12,6 +12,8 @@ Because of the Spachbund between [[Sumerian]] and [[Akkadian]], see [there](Akka
 𒅴𒄀;𒅴𒂠	eme-gi;eme-ĝir₁₅	ˢemeĝir	 [[Sumerian]] #šumeritum šumerû  
 𒅴𒄀	 ˢemengi	сма́га smága •zemengir צימאון zimaon szomj ጥም ṭəmᶥⁿᵍ	#šurpītu 	thirst  
 
+𒌦 UNᵍ ≈ UĜ₃ in 𒌦𒂊 UĜ₃ᵍe "the people" <> negro menge 𒆠𒂗𒄀 EN-GI Sumer
+
 According to some data, the Sumerians are associated with the Hurrians and Urartians, and the Caucasus is considered their homeland.[26](https://scientificrussia.ru/articles/shumery-imeli-svjazi-na-kavkaze)[27](https://cdli.ucla.edu/pubs/cdlj/2014/cdlj2014_004.html)[28](https://unesdoc.unesco.org/ark:/48223/pf0000186004), coming via the [Samarra culture](https://en.wikipedia.org/wiki/Samarra_culture). 
 
 Sumerian’s grammatical profile is agglutinative and ergative, a structure it shares with the Hurrian and Urartian languages, as well as [[Uralic]]. Persian has some features of agglutination, as do Elamite Hattic Kassite Georgian and Proto-Uralic with most descendants.

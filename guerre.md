@@ -6,7 +6,7 @@
 
 𐇮 𓅄 •kur krieg > hor hawk
 
-𐎌𐎗𐎗 šrr "enemy"  
+𐎌𐎗𐎗 šrr "enemy"  𒂟 zirati  
 
 𒉬 akar	 a'gear "armor" @ guerre Akk. 𒀊𒈛𒌅 	ap-luḫ-tu apluhtu  
 

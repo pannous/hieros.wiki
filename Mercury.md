@@ -117,3 +117,8 @@ Venus is normally called either “the phoenix bird” or “the heron bird” a
 𒈥𒆠𒋾 refuge <> 𓃗 market mercy
 
 
+Geisha / Queen Markiʳ <> malik ?
+ga-ša-an mar.ki-ke4 eš3 gu2-ab-ba.ki-ke4 muš₃
+𒂵𒊭𒀭 𒈥𒆠𒁲𒀊𒄘𒀊𒁀 𒆠𒁲 𒈹 
+Nin-marki has abandoned the shrine Gu-aba
+

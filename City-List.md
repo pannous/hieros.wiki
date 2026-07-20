@@ -23,10 +23,10 @@ also see [[Regions]] and [[God-List]]
 𒄈𒋢𒆠 ĝir2-su 			Ĝirsu / Girsu  
 𒂦𒁾𒉄𒆠 bad₃tibira 	Bad-tibira  "Wall of the Copper Worker(s)" (Tell al-Madineh)  
 𒁁𒋛𒀊𒁀𒆠 BAD.SI.AB.BA Borsippa (𓉐 port) Birs Nimrud  
-𒂗𒆤𒆠 EN.LÍL 			Nippur Nibru •Nile-Port 𓉐  
+𒂗𒆤𒆠 EN.LÍL 			Nippur Nibru.ki •Nile-Port 𓉐   𒍍
 𒉢𒁓𒆷𒆠  buru₄LA.KI 	LAGAŠ (𓉐 port)  
 𒌓𒉣𒆠 UD.abad 			Adab (𓉐 port)  
-𒌓𒄒𒉣𒆠 PAR.QIP.abad 	Sippar (𓉐 port) Tell Abu ᴷHabbah ˢHabbah  
+𒌓𒄒𒉣𒆠 PAR.QIP.abad 	Sippar (𒉣≈𓉐 port) Tell Abu ᴷHabbah ˢHabbah  
 𒌓𒀕𒆠 LAH.iri₁₁.SA   	Larsa  Λαραγχων Laranchaᵒⁿ ∋ 𒂍𒌓 🟠  
 𒌓𒀕𒆠 LAH.iri₁₁.SA   	Larsa  𓇳 𓇶 Ellasar L'Sahar 𒌓 Sankarah Tell as-Senkereh  
 𒌓𒌓𒀝𒆠 LAH-AK  		Larak  (third of five cities to exercise kingship in the antediluvian)  
@@ -37,7 +37,7 @@ also see [[Regions]] and [[God-List]]
 𒄑𒆵𒆠 	GEME			ᴳUmma   ⇔ 𒆵 ≈ 𒊩 ≈ 𒌑𒂼 ummum "mom" 𒌝𒈨 ummeda "mother"  
 𒆠𒀭		KI.AN 			Gyne ≈ GEME ≈ 𒂼 GÁ.AN (site nearby ᴳUmma 𒄑𒆵𒆠)  
 𒌱𒆠 ÚR×Ú.KI  			Urum 𒌯  ÚR×ḪA URUM4 𒌬𒆠 ÚR×A.ḪA.KI  𒌫 𒀀𒄩 ÚR.A.ḪA  
-𒋀𒀕𒆠 ÙRU.UNUG.KI   	Ur •Nagar "city of cities" "abode of Nanna"𒋀∋ 𒌨𒀭𒇉 𓃭  
+𒋀𒀕𒆠 ÙRU.UNUG.KI   	Ur Urim •Nagar "city of cities" "abode of Nanna"𒋀∋ 𒌨𒀭𒇉 𓃭  
 𒀕𒆠  	UNUG.KI®  		Urukᶥ Warka "city of cities"  
 𒌷𒀕 		URU.UNUG  	Uruk = وركاء Warkāʾ  أوروك Auruk  
 𒌷𒀔 		URU.KIˣ 	Uruk = Ὀρχόη Ὠρύγεια Ōrúgeia ≈ Erāq ’yrg al-ʿIrāq Iraq Irak  
@@ -46,7 +46,7 @@ also see [[Regions]] and [[God-List]]
 𒂗𒄀𒆠 EN.GI.KI®  		Enegir ≈ Sumer! 𒈗𒆠𒂗𒄀𒆠𒌵𒆤  
 𒂗𒄄𒆠 EN.GI4.KI 		Enegir / Enegi  "Lost city"  Noble/native?  
 𒂗𒁶𒍼 EN.DIM2.GIG  	Enegi at Sargon and Ur III  
-𒍝𒈽𒀕𒆠 šuba.UNUG.KI	Zabala  Tell Ibzeikh (also Tell el-Buzekh or Tell Ibzaykh)  
+𒍝 𒈽 𒀕𒆠 ZA/šuba.UNUG.KI 	Zabala  Tell Ibzeikh (also Tell el-Buzekh or Tell Ibzaykh)  
 𒀸𒁁𒂦𒆠 ?				Dilbat  Tell ed-Duleim or Tell al-Deylam  
 𒄖𒂃𒀀𒆠 Gû.du8.a.KI 	Gudua Kûtu كُوثَا Kutha 	𒄘𒂃𒀀𒆠  Gû gu4? NW of Kish  
 𒅗𒉌𒇻𒆠 Ka-zal-lu 	Kazallu  

@@ -27,7 +27,7 @@
 
 𒈿𒀀 nu₂a new < negra in 𒌓𒈿𒀀 ud-nu₂a udnua "New Moon, Dark Moon" ⇔ noir negro 𒈿 NAX Nyx Nacht 𒈿 NUD night  
 
-
+𓏠 𓈖 𒌦 UNᵍ ≈ UĜ₃ in 𒌦𒂊 UĜ₃ᵍe "the people" <> negro menge
 
 Aa1  𓐍 Na.Ӄyr NeGro gray kara kala colour (black ink)  
 
@@ -105,6 +105,8 @@ T34 𓌰⚫NG@AR/EN! INK messING n-k=sleep𓇰@AR/EN!
 𒉡𒄑𒊬 gardener  
 
 𒌋𒌓𒆤;𒌋𒌓𒆤𒃻	niĝar  cella, shrine	negro : dark		#kummu 
+
+𒃻𒂵 nig̃₂ga possessions
 
 
 Vinkors Vinktoris 𓋹 𓏪 "victors" Sieger = Überlebende <> sklavankros = slave an cross 𓐍 𓋴 𓆑 𓍚   𓋴 𓈎 𓀠  𓌘  

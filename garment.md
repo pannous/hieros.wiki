@@ -6,6 +6,7 @@
 
 𐂧  
 
+𒌆 ⋍ 𒉇 TÚG² Tuch textile [[garment]] 𓄥𓏏𓉻𓏏 Samt? 𓋳  
 𒌆 I₆ 	衣 yī yǐ Tuch "cloth" [[garment]]  
 
 𒀉𒃻  a2-ĝar "part of garment"  ĝar𓂟ment (𒀉 manu)  

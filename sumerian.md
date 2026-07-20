@@ -7,7 +7,13 @@ Only after the invention and normalization to phonetic syllables was it locked i
 While the writing system was linear the Sumerian language(s) might not have been (strictly) agglutinative!
 The spoken language likely exhibited fluid morphophonology, cliticization, and prosodic bonding.
 
+um-ma ab-ba ᵇe₂ta  nu¬ e3 (par.du)   
+𒌝𒈠  𒀊𒁀 𒂍𒋫 𒉡  𒌓𒁺  
+Mothers and fathers (who) did not leave their(!) houses 
+
 Also the boundaries of prepositions and prefixes and post fixes are soft.
+
+𒉡 nu¬ not  𒁀𒊏 ba-ra not, part, apart
 
 Sumerian (noun) case marker / -postfixes! / prepositions
 𒅗 -ka "genitive" "-con, of"

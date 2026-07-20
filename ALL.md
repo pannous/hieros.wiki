@@ -5,7 +5,8 @@
 
 all ողջ ołǰ [[whole]]
 
-𐀓𐀱𐀞	ku-su-pa	ξύμπαν >σύμπαν	whole  
+𐙂𐝁 𐙂𐘁 KU-RO kuro 𓎟 [[total]] only deciphered word, see there 𒌦 >
+𐀓𐀱𐀞	ku-su-pa	ξύμπαν > σύμπαν	whole  (co)sympan
 
 𒋡𒇺 qalis  ᑫalways
 

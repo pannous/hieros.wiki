@@ -3,7 +3,11 @@ who ⇔ 𓅮 𓅯 of what [[article]]
 𓊪 𓏲 <> 𓆑 wer
 𓊪 𓍢 who ⇔ 𓃀 𓍢 𓇩 bu [[article]]  
 
-𒂊 	ᵇe    ≈ [[Sumerian]] ergative -by -of  lugal.e <> 𓊪𓏲 who, wer, welcher
+𒁀 ba by "that"  𒌓𒁀 ud-ba  on that day, when!
+
+𒂊 ᵇe  [[Sumerian]] ergative -by -of  lugal.e <> 𓊪𓏲 who, wer, welcher  𒂊 ᵍE [[que]] quam
+
+𒁉 bi by "its, that, which" 𒁉𒂠 bi-še3 whose, diese, that
 
 𐀠 -pi -φι who wer wie was wem wen [[von]] [[of]] instrumental/ablative case  
 

@@ -1,6 +1,8 @@
 [𓆓](𓆓)[𓆑](𓆑) / 𓆓𓋴 / 𓆓𓊃  
 
-𒐼𒀀𒌅 saˡᵛa-tu self selbst  
+𒐼𒀀 𒋙 saˡaᵇsuᵗ selbst, self 
+𒐼𒀀 𒌅 saˡaᵇtu selbst, self  ☑
+
 𓆓𓆑𓊃  
 𓆓𓆑 εαυτός (el) [ε](ε)aˡftós ⋍ selvt selbst sebstvo < si-próprio  
 𓆓𓆑 δφ ⋍ self / δψ selbst'n / sel[ber](𓆑)  себя́ sebjá себе́ sebé собо́й sobój  
@@ -20,6 +22,7 @@
 
 𒋗𒌑 šu-u he (himself) / this / said… ⇔ 𒊭 ša 𓇓 su 𒋗 šu [[que]]  
 𒅆𒐊 ši-i she (herself) / this / said / self / aforesaid  
+
 
 𓆓𓆑 εαυτός selbst ⇔ ipso ipsa itse пос pos pats pati  
 sadiri selber [[bd]]  

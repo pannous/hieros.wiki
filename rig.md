@@ -23,3 +23,5 @@ rechnen mit knoten
 ⲣⲓⲕⲓ , ⲣⲉⲕ	 , rak   (q)	 	i. bend, turn
 
 𒌑𒆳𒊑𒍝 vasat.riza <> fast[[rig]] rögzít "fixate, fasten"
+
+𒋃 #rit in 𒋃𒋾 right foot 𓂋 𓂧 𓂾  ⇔ ⲣⲁⲧ regel regal رجل rijil

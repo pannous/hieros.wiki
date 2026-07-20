@@ -94,3 +94,8 @@ Definative reanalysis between bud, पत्ता pattā पत्ती pattī
 𓎼 𓋴 𓐛 𓏏 𓂻 | speed, run, course | course [[Ge]]-... ?
 
 𒄑𒂞 GIŠ.ERIN GeRinde ≈ عَارِضَة f ʕāriḍa "plank"
+
+
+# 𒂊 	ᵇe  be- [[ge]]- praefix shift
+𒂊𒅆𒅕 ᵇe-si-irᵍ 
+𒂊𒅆𒅕 besiege

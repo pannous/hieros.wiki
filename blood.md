@@ -14,6 +14,11 @@
 
 𓂧 𓈙 𓂋 𓂐 “blood” *ᵟésHr̥* @PIE dúšr *h₁ésh₂r̥* असृज् asṛj ēshar 𒂊𒌍𒄯 e-eš-ḫar 𒅖 𒄯 𒅘 úš 𒁁 uš₂ √red 𒁱  
 
+𒅇 u₃ᵈ  in 𒅇𒁵 üᵈmun ⵉⴷⴰⵎⵎⵏ idammn 𒄷𒄭 dāmu "blood" [[𒍖]] => [[𒁁]] uš₂ 
+
+𒅇𒁵 ùʳmun ≈ արիւն ariwn "blood" < darah < ᵈùʳmun @ man 血 ≈ 皿 mǐn 𒅓	IMIN
+
+
 [[𒍖]] => [[𒁁]] uš₂ āsharsa @ Luwian “blood” MUNSUB ματώνω matóno 𒄷𒄭 dāmu adam  
 
 𒁱 DARA4 | red | •DAŠRA™ 𓂧 𓈙 𓂋 𓂐 / 𓂧 𓈙 𓂋 𓅟 das Rot રુધિર rudhir  

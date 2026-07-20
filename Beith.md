@@ -51,3 +51,8 @@ Baias Box "stall"
 𓋹 𓇾 𓇾 𓏭 Ꜥnḫ•biter doubling  
 
 𓇋 𓆛 𓈖 𓃀 𓊅 𓌉 𓏏 𓊖 ı͗nbwḥḏ ≈ Ꜥnḫ•biter new phonetic rendering + [[PSM]] 𒀭 Beith  
+
+
+um-ma ab-ba ᵇe₂ta  nu¬ e3 (par.du)   
+𒌝𒈠  𒀊𒁀 𒂍𒋫 𒉡  𒌓𒁺  
+Mothers and fathers (who) did not leave their(!) houses 
