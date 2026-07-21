@@ -1,4 +1,4 @@
-𓋴 𓅓 𓏏 | cloth, garment | smt Samt Lat. camisa "shirt"; PIE *ḱam-* "to cover" قَمِيص qamīṣ "shirt" 
+𓋴 𓅓 𓏏 | cloth, garment | smt Samt Lat. camisa "shirt"; PIE *ḱam-* "to cover" قَمِيص qamīṣ "shirt"  
 
 [𓋳](𓋳)  
 
@@ -13,5 +13,5 @@
 
 𒀉𒄞𒄷𒌝  a2-gu4-hu-um aguhum "an item of clothing, sash?, blanket?" #patinnu  
 
-𒃞   GÁʳ × EN 𒂗 crown
+𒃞   GÁʳ × EN 𒂗 crown  
 𒃞   GÁ × ME 𒈨 + EN 𒂗  𒃞;𒇘𒂗 #men garment (tiara, type of crown)  

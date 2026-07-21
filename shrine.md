@@ -14,13 +14,13 @@ O21	𓉯			façade of shrine
 𓊃 𓐍 𓅓 𓉐 | •shrine | zykrime sacrarium škrȉnja  
 𓐍 𓊃 𓅓 𓉐 | shrine | chrisme Wegekreuz  
 
-# [[court]]
+# [[court]]  
 
 𒍠𒃻𒊏  zag-ĝar-ra zagĝarra 𓂓 𓂋 𓇋 𓉬 "shrine" √sacret Schrank /ĝ/ ⇔ ziggurat 𒅆𒂍𒉪  
 
 زیارتگاه zeyâratgâh  
 
-𒀊𒂊 eš₃ᵍe shrine
+𒀊𒂊 eš₃ᵍe shrine  
 
 𓎡 𓄿 𓂋 𓉯 | shrine | charine > ἱερόν hierón  
 𓎡 𓄿 𓂋 𓎅 𓉐 | shrine | court  
@@ -36,10 +36,10 @@ O21	𓉯			façade of shrine
 𒌒𒆤𒇲 KIT.LA ចេតិយ chaetdəy  
 𒌒𒆤𒇲 KIT.LA ⇔ kuil ⇔ reliquiario  
 
-# school
+# school  
 𒌒𒆤𒇲 SUḪ.LA SUḪ.RAᵒⁿ shrine, edicola  
 
-# door 𓉐 𓏌 𓉐
+# door 𓉐 𓏌 𓉐  
 𓇋 𓏏 𓂋 𓏏 𓊀 | chapel | 𐎀𐎘𐎗 ảṯr ʾaṯru أَثَر ʔaṯar  
 
 ⲑⲟⲩⲱⲧ ⲑⲟⲩⲟϯ  shrine, idol, pillar  ( ⲑⲟⲩⲱⲧ⳼ ↔ ⲑⲱⲟⲩϯ 	 to gather )  
@@ -48,7 +48,7 @@ O21	𓉯			façade of shrine
 
 ⲑⲟⲩⲱⲧ ⲑⲟⲩⲟϯ ἄδυτον áduton (ἄ ⇔ [[bu]] )  
 
-# sanctuary
+# sanctuary  
 
 𓌢 𓌢 𓌢 𓈖 𓏏 𓉮 | shrine | santuario  
 
@@ -64,12 +64,12 @@ svatyně
 𓆑 𓇋 𓇋 𓏏 𓀋 | portable shrine |  
 𓆑 𓄿 𓇋 𓇋 𓀋 𓏏 𓆱 | portable shrine |  
 
-# porch
+# porch  
 𓊪 𓏏 𓉬 pyhättö porch pyhäkkö  in 𓄟 𓋴 𓏏 𓊪 𓏏 𓆱 | portable shrine  
 𓊪 𓏏 𓎛 𓉘 𓂓 | chapel (in tomb, temple) |  
 𓊏 𓊪 𓏏 𓉐 | chapel, summer-house, bedroom | chapter  
 
-# [[moses]] Messe
+# [[moses]] Messe  
 
 𓅓 𓋴 𓍿 𓊪 𓏏 | portable shrine | mastaba™  
 𓄟 𓋴 𓏏 𓊪 𓏏 𓆱 | portable shrine | [[Moses]] 𓊪 𓏏 𓆱 =porta…?  
@@ -77,12 +77,12 @@ svatyně
 
 𓃛 𓅱 𓈖 𓇱 ⲕⲉϩⲛⲓ shrine, porch  
 
-# Mal, Denkmal
+# Mal, Denkmal  
 ⲙⲁ , ⲙⲁⲓ , ⲙⲟⲩ 	 	m. place; dwellingplace; chamber; monk's cell; temple,shrine, monastery; part, district; duty  
 
 ⲣⲉⲙⲫⲙⲁ 	 m. man of the place, native ⇔ roman human  
 
-# Khem Menes
+# Khem Menes  
 
 𓐍 𓋉 𓅓 𓉮 | shrine | Kamin < 'crimine  
 𓐍 𓋉 𓉐 | shrine | Kamin ++ DE !! / ⇔ Khmon? Widder  
@@ -93,7 +93,7 @@ svatyně
 
 𓏠 𓈖 𓈎 𓃀 𓉐 | chapel | monk's  
 
-# crimina cross
+# crimina cross  
 
 𓐍 𓊃 𓅓 𓂜 𓉐 | shrine | ka'zim'n ⋍ crzimne ⋍ skrin/shrine ⇔ DIR/DAR!?  capitèl vs car'simon ?  
 𓐍 𓊃 𓅓 𓉐 | shrine | crossᵐ Wegekreuz  
@@ -106,7 +106,7 @@ svatyně
 𓂢 𓈖 𓉪 | processional shrine | ⇔ doom  
 
 
-# chapel
+# chapel  
 𓂋 𓏤 𓉐 𓊖 | temple, chapel | relicário ра́ка ráka 𓂓 𓂋 𓉬  
 
 𓌈 𓏤 𓉐 | chapel |  

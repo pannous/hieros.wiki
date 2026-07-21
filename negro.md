@@ -1,8 +1,8 @@
-# negro
+# negro  
 
-𒊕𒈪 "Black headed people" Sumer [[ethnonym]]
+𒊕𒈪 "Black headed people" Sumer [[ethnonym]]  
 
-𓈖 𓆓 𓐩 𓋴 𓅪  𓀀 | commoner, citizen | negro nieder native neutral normal 𓈖𓆓𓀀 - 𓐩𓋴𓅪𓀀 Christian? Bürger? Leute
+𓈖 𓆓 𓐩 𓋴 𓅪  𓀀 | commoner, citizen | negro nieder native neutral normal 𓈖𓆓𓀀 - 𓐩𓋴𓅪𓀀 Christian? Bürger? Leute  
 
 𒀴 níta, nitaḫ √[[nieder]] underling "man" [Nutte](nu) ⇔ mnakku  
 
@@ -18,8 +18,8 @@
 
 𓈖 𓅘 𓎛 𓀏 | •Negro | Nubian  
 𓈖 𓅘 𓎛 𓋴 𓏮 𓌙 𓀀 | Nubians | Negros  
-𓈖 𓎛 𓋴 𓏮 𓌙 𓀏 | Nubian | Negro 
-𓈖 𓎛 𓋴 𓏮 𓌙 𓀏 | Nubian | 𒅘𒊑 nak-ri nakri "rebel" <> 𓂜 negator
+𓈖 𓎛 𓋴 𓏮 𓌙 𓀏 | Nubian | Negro  
+𓈖 𓎛 𓋴 𓏮 𓌙 𓀏 | Nubian | 𒅘𒊑 nak-ri nakri "rebel" ⇔ 𓂜 negator  
 𓈖 𓅘 𓎛 𓃀 𓄹  | neck | neck-bone™  
 𓈖 𓅘 𓎛   | Nubia | •Nughbiast  ⇔ Negro.Beith ?  
 𓈖 𓎛 𓊃 𓏏    | Nubia | #Nḥst  strange corruption, explainable as two components:  
@@ -27,25 +27,25 @@
 
 𒈿𒀀 nu₂a new < negra in 𒌓𒈿𒀀 ud-nu₂a udnua "New Moon, Dark Moon" ⇔ noir negro 𒈿 NAX Nyx Nacht 𒈿 NUD night  
 
-𓏠 𓈖 𒌦 UNᵍ ≈ UĜ₃ in 𒌦𒂊 UĜ₃ᵍe "the people" <> negro menge
+𓏠 𓈖 𒌦 UNᵍ ≈ UĜ₃ in 𒌦𒂊 UĜ₃ᵍe "the people" ⇔ negro menge  
 
 Aa1  𓐍 Na.Ӄyr NeGro gray kara kala colour (black ink)  
 
 𓐍 чёрный chernuigh  
 
-| '+ nʿrt נַעֲרָ ה Norah ‘girl’ @ Halaham
+| '+ nʿrt נַעֲרָ ה Norah ‘girl’ @ Halaham  
 
 
 𒈾𒂷𒄴 na-ĝa₂ah Neger negro "barbarian" #nuᵍwā'u 𒉢𒉿? 𒉡𒉿?  
 
 𒈾𒆠𒊑 na-ki-ri "enemy"  
 
-𐎐𐎋𐎗 nkr "foreigner"
+𐎐𐎋𐎗 nkr "foreigner"  
 
-𓌔 𓏏 𓌙 𓀀 𓁐 𓏥 | (collective n.) foreigners |
-𓌒 𓏏 𓏮 𓌙 𓀀 | foreigner | 
-𓈙 𓌳 𓀂 | foreigners | xeno ξένος xénos ξένη xénē strangers?
-𓈙 𓌳 𓀂 | foreigners | šn ğn əcnəbi ecnebî أجنبي ʔagnabi আজনবি ajnobi  外國人 ngoi… @Nubia
+𓌔 𓏏 𓌙 𓀀 𓁐 𓏥 | (collective n.) foreigners |  
+𓌒 𓏏 𓏮 𓌙 𓀀 | foreigner |  
+𓈙 𓌳 𓀂 | foreigners | xeno ξένος xénos ξένη xénē strangers?  
+𓈙 𓌳 𓀂 | foreigners | šn ğn əcnəbi ecnebî أجنبي ʔagnabi আজনবি ajnobi  外國人 ngoi… @Nubia  
 
 
 
@@ -56,7 +56,7 @@ Aa1  𓐍 Na.Ӄyr NeGro gray kara kala colour (black ink)
 𓂧 𓈖 𓎼 𓄔 𓀀 | pygmy, dwarf | dnergh > dwergh [[dwarf]] dwindle?  
 𓂧 𓈖 𓎼 𓄔 𓀀 | pygmy, dwarf | dunkel √negro ⇔ dengue dinga(hot)   ⇔ гном gnom  
 
-# negro ⇔ [[necro]]
+# negro ⇔ [[necro]]  
 [𓊻](𓊻) KurNugia netherworld necropolis 𒀭𒆠𒁴 anecearth 𓃶𓋹 curse=bury  
 [𓊹](𓊹)𓌨𓂋𓈉 Negro  netherworld > nTr nighter  
 [𓊹](𓊹)𓌨𓂋𓈉 Grab negro necropolis नगर nagar vs शहर śahar Naukratis? netherworld khell⇔kill? քաղաք 𓈖𓌰𓅓𓂝𓁀 nächten  
@@ -104,10 +104,10 @@ T34 𓌰⚫NG@AR/EN! INK messING n-k=sleep𓇰@AR/EN!
 𒉡𒄑𒊬 nóng 农  
 𒉡𒄑𒊬 gardener  
 
-𒌋𒌓𒆤;𒌋𒌓𒆤𒃻	niĝar  cella, shrine	negro : dark		#kummu 
+𒌋𒌓𒆤;𒌋𒌓𒆤𒃻	niĝar  cella, shrine	negro : dark		#kummu  
 
-𒃻𒂵 nig̃₂ga possessions
+𒃻𒂵 nig̃₂ga possessions  
 
 
-Vinkors Vinktoris 𓋹 𓏪 "victors" Sieger = Überlebende <> sklavankros = slave an cross 𓐍 𓋴 𓆑 𓍚   𓋴 𓈎 𓀠  𓌘  
-Vinktoris 𓈖 𓆱 𓐍 𓏏 𓂡 hostages ¬𓋹𓐍𓏏 "Besiegte" <> nikiri negro
+Vinkors Vinktoris 𓋹 𓏪 "victors" Sieger = Überlebende ⇔ sklavankros = slave an cross 𓐍 𓋴 𓆑 𓍚   𓋴 𓈎 𓀠  𓌘  
+Vinktoris 𓈖 𓆱 𓐍 𓏏 𓂡 hostages ¬𓋹𓐍𓏏 "Besiegte" ⇔ nikiri negro  

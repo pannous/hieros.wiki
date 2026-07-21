@@ -1,4 +1,4 @@
-𓇾 𓈋  𓈉 𓈇 𓊖  related: 𓇿 𓈄 𓈅 𓊔 𓊕
+𓇾 𓈋  𓈉 𓈇 𓊖  related: 𓇿 𓈄 𓈅 𓊔 𓊕  
 
 There are four words for 'land':  
 2. [𓈇](𓈇)  taui : two lands / towns  
@@ -11,12 +11,12 @@ There are four words for 'land':
 
 𜐾𜏳𜎅 ḫurt "land" [[Elamite]] / Iranian ?  
 
-𓐍 𓅜 𓏏 𓈅 | arable land |  𜐾𜏳𜎅 ḫurt 𒆳 court 
+𓐍 𓅜 𓏏 𓈅 | arable land |  𜐾𜏳𜎅 ḫurt 𒆳 court  
 
-𓐍 𓃭 𓈇 𓏥 | low-lying land |  <> katha katar
+𓐍 𓃭 𓈇 𓏥 | low-lying land |  ⇔ katha katar  
 
-𒅗𒈾𒉘 ka-na-aĝ2 Canaan "Land"
-𒅗𒈾𒉘 𒈬 ka-na-aĝ2.ĝu1 My Land 
+𒅗𒈾𒉘 ka-na-aĝ2 Canaan "Land"  
+𒅗𒈾𒉘 𒈬 ka-na-aĝ2.ĝu1 My Land  
 
 𓈖 𓂧 𓃀 𓅱 𓏏 𓈇 𓏥 𓏤 | area, extent | l'ande-baut  
 𓂧 𓈖 𓃀 𓅱 𓈅 𓏥 | territories |  

@@ -7,40 +7,40 @@ Linear-A sign |
 Linear CH [[Cretan]] Hieroglyphs ≠  
 Linear CY [[Cypro-Minoan]] ≠ Cypriotic Syllabary ≠ [[Anatolian]] Hieroglyphs  
 
-Syllabary	Linear-A:				
-A-	𐘇	A		𐘡	E		𐘚	I		𐘵	O	𐘉	U		𐙆	
-D-	𐘀	DA	𐘦	DE	𐘆	DI 	𐚋•DO	𐚩	DU₂
-J-	𐘱	JA	𐘧	JE	𐙎	•JI	𐙽•JO	𐙏•JU	
-K-	𐘾	KA	𐘥	KE	𐘸	KI 	𐘺	KO	𐙂	KU
-M	𐙁	MA	𐘋	ME	𐘒	MI 	𐙗•MO	𐘕	MU		
-N-	𐘅	NA	𐘗	NE!	𐘝	NI 	𐘩	nwa	𐘯	NU
-P-	𐘂	PA	𐙠•PE	𐘢	PI 	𐘊	PO	𐘫	PU
-Q-	𐘌	QA	𐘿	QE	𐘏	QI 	𐙴	•QO	/QU
-R-	𐘴	RA	𐘙	RE	𐚌•RI 	𐝁𐘁	RO	𐘘	RU
-S-	𐘞	SA	𐘈	SE	𐘤≈𐙛•SI	𐙰•SO	𐘲	SU
-T-	𐘳	TA	𐘃	TE	𐘠	TI 	𐘄	TO	𐘹	TU	
-W	𐘮	WA	𐘽•WR	𐘣	WI	𐙚•WO	𐚊•WU
-Z-	𐘍	ZA	𐘼	ZE	/	ZI 	𐘎	ZO	𐙀	ZU	
+Syllabary	Linear-A:  
+A-	𐘇	A		𐘡	E		𐘚	I		𐘵	O	𐘉	U		𐙆  
+D-	𐘀	DA	𐘦	DE	𐘆	DI 	𐚋•DO	𐚩	DU₂  
+J-	𐘱	JA	𐘧	JE	𐙎	•JI	𐙽•JO	𐙏•JU  
+K-	𐘾	KA	𐘥	KE	𐘸	KI 	𐘺	KO	𐙂	KU  
+M	𐙁	MA	𐘋	ME	𐘒	MI 	𐙗•MO	𐘕	MU  
+N-	𐘅	NA	𐘗	NE!	𐘝	NI 	𐘩	nwa	𐘯	NU  
+P-	𐘂	PA	𐙠•PE	𐘢	PI 	𐘊	PO	𐘫	PU  
+Q-	𐘌	QA	𐘿	QE	𐘏	QI 	𐙴	•QO	/QU  
+R-	𐘴	RA	𐘙	RE	𐚌•RI 	𐝁𐘁	RO	𐘘	RU  
+S-	𐘞	SA	𐘈	SE	𐘤≈𐙛•SI	𐙰•SO	𐘲	SU  
+T-	𐘳	TA	𐘃	TE	𐘠	TI 	𐘄	TO	𐘹	TU  
+W	𐘮	WA	𐘽•WR	𐘣	WI	𐙚•WO	𐚊•WU  
+Z-	𐘍	ZA	𐘼	ZE	/	ZI 	𐘎	ZO	𐙀	ZU  
 
-Linear-B	:		(tab	4/8)
-a-	𐀀	a  	𐀁	e  	𐀂	i	𐀃	o  	𐀄	u	𐃂		
-d-	𐀅	da	𐀆	de	𐀇	di	𐀈	do	𐀉	du		
-j-	𐀊	ja  	𐀋	je  	𐀍	jo	𐀎	ju		
-k-	𐀏	ka 	𐀐	ke 	𐀑	ki	𐀒	ko 	𐀓	ku		
-m	𐀔	ma	𐀕	me	𐀖	mi	𐀗	mo	𐀘	mu
-n-	𐀙	na	𐀚	ne	𐀛	ni	𐀜	no	𐀝	nu		
-p-	𐀞	pa	𐀟	pe	𐀠	pi	𐀡	po	𐀢	pu		
-q-	𐀣	qa	𐀤	qe	𐀥	qi	𐀦	qo	𐀒	qoo		
-r-	𐀨	ra 	𐀩	re 	𐀪	ri	𐀫	ro 	𐀬	ru		
-s-	𐀭	sa 	𐀮	se 	𐀯	si	𐀰	so 	𐀱	su		
-t-	𐀲	ta 	𐀳	te 	𐀴	ti	𐀵	to 	𐀶	tu		
-w-	𐀷	wa	𐀸	we	𐀹	wi	𐀺	wo		vir		
-z-	𐀼	za 	𐀽	ze 	𐀿	zo	𐁙	zu		
+Linear-B	:		(tab	4/8)  
+a-	𐀀	a  	𐀁	e  	𐀂	i	𐀃	o  	𐀄	u	𐃂  
+d-	𐀅	da	𐀆	de	𐀇	di	𐀈	do	𐀉	du  
+j-	𐀊	ja  	𐀋	je  	𐀍	jo	𐀎	ju  
+k-	𐀏	ka 	𐀐	ke 	𐀑	ki	𐀒	ko 	𐀓	ku  
+m	𐀔	ma	𐀕	me	𐀖	mi	𐀗	mo	𐀘	mu  
+n-	𐀙	na	𐀚	ne	𐀛	ni	𐀜	no	𐀝	nu  
+p-	𐀞	pa	𐀟	pe	𐀠	pi	𐀡	po	𐀢	pu  
+q-	𐀣	qa	𐀤	qe	𐀥	qi	𐀦	qo	𐀒	qoo  
+r-	𐀨	ra 	𐀩	re 	𐀪	ri	𐀫	ro 	𐀬	ru  
+s-	𐀭	sa 	𐀮	se 	𐀯	si	𐀰	so 	𐀱	su  
+t-	𐀲	ta 	𐀳	te 	𐀴	ti	𐀵	to 	𐀶	tu  
+w-	𐀷	wa	𐀸	we	𐀹	wi	𐀺	wo		vir  
+z-	𐀼	za 	𐀽	ze 	𐀿	zo	𐁙	zu  
 
 R/L S/Š P/B C/Z series are collapsed W≈V≈F  
 
-𐙂𐝁 𐙂𐘁 KU-RO kuro 𓎟 [[total]] only deciphered word, see there 𒌦 >  𒄥 ⋍ 𒄨 ≈ 𒆗 𒉣
-𐀓𐀱𐀞	ku-su-pa	ξύμπαν > σύμπαν	whole  (co)sympan
+𐙂𐝁 𐙂𐘁 KU-RO kuro 𓎟 [[total]] only deciphered word, see there 𒌦 >  𒄥 ⋍ 𒄨 ≈ 𒆗 𒉣  
+𐀓𐀱𐀞	ku-su-pa	ξύμπαν > σύμπαν	whole  (co)sympan  
 
 Linear-A sign list | Linear-B after devider  :  
 
@@ -70,7 +70,7 @@ Linear-A sign list | Linear-B after devider  :
 𐝓 𐝂 𐝃 𐝄 𐝅 𐝆 𐝇 𐝈 𐝉 𐝊 𐝋 𐝌 | 𐀸 𐁚 𐂵 𐃔 𐁓 𐁌  
 𐝀 𐝁 𐝒 𐝍 𐝎 𐚶 𐝑 𐚷 𐝏 𐝐  𐝔 𐝕 𐝓 | 𐀞 𐀫  
 
-𐀜 𐘜 𐘪 pu2
+𐀜 𐘜 𐘪 pu2  
 𐁊  
 𐂤 LB156 TURO2 cheese 𐀶𐁊  
 𐂚 bronze 𐘰 PA₃ 𐙩?  
@@ -78,7 +78,7 @@ Linear-A sign list | Linear-B after devider  :
 𐚩 𐚫 𐚪 𐚨 𐃠 TRI 𐃦 tripod 𐀴 ti •tri Topf 𐀉 du drei vs 𐀢 𐁕 𐚄 𐃦  
 
 
-# Syllabic signs
+# Syllabic signs  
 ( appearing within proper words, but are often ommited in matrix ) :  
 
 𐝥 looks like wavy flag ≈ 𐊥 /r/ @ Carian  
@@ -108,7 +108,7 @@ Linear-A sign list | Linear-B after devider  :
 prefix and suffix signs are ignored since they may be [[determinant]]s  
 Other signs which do not appear within known words yet but fit the matrix nicely:  
 
-# suggested matches
+# suggested matches  
 
 Since the syllabic correspondence between Linear-A and [[Linear-B]] seems near perfect regardless of the underlying language of Linear-A (possibly some Luwian dialect?), the following resemblances are proposed:  
 
@@ -124,7 +124,7 @@ Since the syllabic correspondence between Linear-A and [[Linear-B]] seems near p
 𐀸 we 𐘽 •WR > RA₂  
 𐀺 wo 𐙚•WO 𐚊•WU ⇔ woman, vir [[gender]] 𐙪𐙚 ≈ 𐚌𐙚  
 𐀯 si 𐙛 •SI₂ ⇔ 𐘤  
-𐘤 ≈ 𐘈 se ≈ 𐘚 i
+𐘤 ≈ 𐘈 se ≈ 𐘚 i  
 𐙆 ⇔ 𔗷 A 𔗸 ar •arm 𐀖 mi [[manu]]  
 𐀟 pe 𐙠 •PE ⇔ 𐚓 𐚀 ⇔  
 𐘟 𜑾 PA 𜑿  𜑹  
@@ -151,7 +151,7 @@ Many animal [[gender]] series are identical to [[Linear-B]] :
 𐂊  SAU  die Sau  𓆄 𓅱 𓃟 shoat 𒋰𒋾𒆲 #šahītu 𓃟 𓏏 sod 𓁣 sog gilt  
 𐂋  ESAU der Eber 𓇋 𓊪 𓎛 𓃟 boar pig pork [[bull]] 𒋚 SHUBUR / ŠUBUR > εber  
 
-# dictionary
+# dictionary  
 The [dictionary](https://github.com/pannous/hieros/blob/master/dicts/Linear-A.tsv) gives very little to work with https://lineara.xyz/ but the entries on top are:  
 𐘇𐘬 		AⁿDU	andu andro 𐀪  
 𐘾 𐘂 		KA-PA	𐀏𐀡 ka-po καρπός karpós	"fruit" ⇔ 𐚰𐘾𐘁𐘰 KA-RO-PA₃  
@@ -243,12 +243,12 @@ AEGEAN Numbers:
 
 Numbers  
 
-# Cretian
+# Cretian  
 󲅈 󲅉 󲍔 󲍖 󲉟 󲌐 󲅆 󲅇 󲇉 󲀴 󲉵 󲆚 󲀲 󲋐 󲍽 󲀳 󲆠 󲆡  
 󲆢 󲆣 󲈲 󲀵 󲀶 󲈸 󲈪 󲈫 󲈬 󲈹 󲀷 󲈷 󲈰 󲈱 󲆛 󲆜 󲆞  
 󲆴 󲆵 󲆶 󲆷 󲈻 󲈳 󲈴  󲈭 󲉷 󲆥 󲈾 󲈿 󲊃 󲊄 󲊂  
 
-# Fractions 𓂋 󳚢 󳚣 󳚤 󳚥 󳚦 󳚧 󳚨 󳚩 󳝧 󲀊
+# Fractions 𓂋 󳚢 󳚣 󳚤 󳚥 󳚦 󳚧 󳚨 󳚩 󳝧 󲀊  
 ⅟ ½ ⅓ ⅔ ¼ ¾ ⅕ ⅖ ⅗ ⅘ ⅙ ⅚ ⅐ ⅛ ⅜ ⅝ ⅞  
 
 𐝐  𐝃 𐙽 𐘭 𐝅 in 𐛴 𐛵 𐛶  
@@ -281,7 +281,7 @@ _ 1/3  ?
 𐄇 one '1' an article 'a' may often well be word separator  
 
 
-𐙉 GRA 𐂎 GRA "grain" 𐙯 𐘢 󲅼 , units of measurement:
+𐙉 GRA 𐂎 GRA "grain" 𐙯 𐘢 󲅼 , units of measurement:  
 𐛭 𐛴  𐛵	𐛶	𐛷	𐛸	𐛹  …  
 Through extension, the following might denote numbers too: 𐘀 𐘯 𐘿 𐙂  
 𐛬  𐙉𐘀 GRA+DA ?  
@@ -294,7 +294,7 @@ On the other hand:
 𐛮 𐙉𐘐 ⇔ 𐘏 𐘑 𐚽 sheep rations?  
 
 
-# Gender
+# Gender  
 𐀥 qi ⋍ 𐘏 QI similar series in Linear B/A orthography  
 𐁒  
 𐘏 𐘑 𐚽 𐘐 see [[gender]]  
@@ -304,7 +304,7 @@ On the other hand:
 𐘖 amar bull 𐘋  ME mäh mun 𒊩 feminine  
 
 
-# Ligatures
+# Ligatures  
 𐙫 𐘇 𐘇 | 𐘂 𐀞 | 𐘠 𐀴 | 𐘡 𐙛 𐘠𐘂  
 𐘑 𐘏𐘂 qi.pa [[capre]] bull ram  
 𐚽 𐘏𐘤 qi•cow [[capre]] cow ewe  
@@ -312,7 +312,7 @@ On the other hand:
 𐙭  𐙱·𐘂 … ?  
 𐙉 ≈ 𐘆 ≈ 𐘺 ≈ 𐙲 ≈ 𐙱 ≈ 𐘌 = 𐀣 ≈ 𐘍 = 𐀼	≈ 𐙹 ≈ 𐚇 ≈ 𐙵  !? :  
 
-𐙉 GRA 𐂎 GRA "grain" 𐙯 𐘢 󲅼 , units of measurement:
+𐙉 GRA 𐂎 GRA "grain" 𐙯 𐘢 󲅼 , units of measurement:  
 𐛬 	𐛭 	𐛮 𐛯 𐛰 	𐛱 	𐛲 	𐛳 	𐛴 	𐛵 	𐛶 	𐛷 	𐛸 	𐛹  
 𐛴 𐙉𐝃 GRA·¼  
 𐛭  𐙉𐘂 GRA+PA (1/6)  
@@ -430,7 +430,7 @@ consonant series:
 OTHER:  
 𐙌 ≈ 𐂑	LB123 SPICE aroma ☑  
 𐙵 ?≈ 𐂏 	LB121 BARLEY  
-𐘹 ?≈ 𐂎	LB120 WHEAT  ⇔ 𐚈 𐚘  𐀯	si seed 𐀵	
+𐘹 ?≈ 𐂎	LB120 WHEAT  ⇔ 𐚈 𐚘  𐀯	si seed 𐀵  
 
 𐛺 𐜡  
 𐝂 𐝧 𐝓  
@@ -534,7 +534,7 @@ Prefix
 𐘆 DI 𐚸 town circle?  
 𐚞 Pan 𐂚 band? 𐘜 PU ? 𐘪  
 
-# Special
+# Special  
 𐘜 𐘪 𐁕 ⇔ 𐁆	PU2 phish ⋍ Ψ ψ psi  
 
 𐚄 𔔓 	kī₄ court of cobra 𐚄 𓆑 𔔓 𓆓𓆕𓆔𓆘𓇴  
@@ -542,7 +542,7 @@ Prefix
 
 𐘹 TU 𐠮 te 𐂎 ? 𐚙 𐙯 𐘢 𐙊 𐙉 𐘤 𐙭 𐙹 𐚅 𐚇 ?  
 
-# Signs explained
+# Signs explained  
 𐙁 MA 𔓬 #MONS mountain ⇔ munus 𒊩 𐀴 𐘠 mon.ta feminine [[gender]]  
 𐛣  𐙁𐙁 MA.MA  
 𐛢  𐙁𐘘  MA.RU *580*  
@@ -550,48 +550,48 @@ Prefix
 
 𐘸 KI 𐀑 ki 𐘍·𐚠 ⇔ 𓋹 𓈖 𓐍  𐘹 TU  
 
-# Dictionary Lexical Words
-𐙂𐘁 ku-ro 𐙂𐝁  "total, debit/credit?" difference≠0 => have,had,give,gave,expected,expecting
+# Dictionary Lexical Words  
+𐙂𐘁 ku-ro 𐙂𐝁  "total, debit/credit?" difference≠0 => have,had,give,gave,expected,expecting  
 
-𐙁𐘳 ma-ta mother/mount 
-𐘚𐘀 𐙁𐘳 I-da mother/mount Ida/Judea/Jutta/Demeter/
+𐙁𐘳 ma-ta mother/mount  
+𐘚𐘀 𐙁𐘳 I-da mother/mount Ida/Judea/Jutta/Demeter/  
 
-A-ta-na-po-ti-ni-ja
+A-ta-na-po-ti-ni-ja  
 
-𐘇𐘳𐘅  A-ta-na Athena vs Adonis
-𐘇𐘳𐘩 A-ta-no Atano = Sun (Luwian: Astanus) astraᵒⁿ 
-𐘇𐘳𐘩 A-ta-no Athena Adana Eden (Sun Goddess, Sun city) 𒌓 Aten 𓇳 𓇋 𓏏 𓈖 Ariadne Arinna Arianna 
-𐀀𐀲𐀙 𐀡𐀴𐀛𐀊 A-ta-na po-ti-ni-ja Athena Potnija 𓎛 𓏌 𓏏 𓁐 Πότνια "mistress" see 𓏌 [[Linear-B]]
+𐘇𐘳𐘅  A-ta-na Athena vs Adonis  
+𐘇𐘳𐘩 A-ta-no Atano = Sun (Luwian: Astanus) astraᵒⁿ  
+𐘇𐘳𐘩 A-ta-no Athena Adana Eden (Sun Goddess, Sun city) 𒌓 Aten 𓇳 𓇋 𓏏 𓈖 Ariadne Arinna Arianna  
+𐀀𐀲𐀙 𐀡𐀴𐀛𐀊 A-ta-na po-ti-ni-ja Athena Potnija 𓎛 𓏌 𓏏 𓁐 Πότνια "mistress" see 𓏌 [[Linear-B]]  
 
-𐘮𐘡 WA-Eʳ 𒌷 URU "city" Hittite suffix wa in its vocative form denotes "city's" (Adithyan Madhu)
+𐘮𐘡 WA-Eʳ 𒌷 URU "city" Hittite suffix wa in its vocative form denotes "city's" (Adithyan Madhu)  
 
-_𐘮𐘡 dju-wa-e diva 𐀇𐀺𐀊 diwija 𐌃𐌄𐌝𐌅𐌀𐌝 deívaí Δίϝια Δίια Δία Δί Δίη diwia "goddess (of city)"
+_𐘮𐘡 dju-wa-e diva 𐀇𐀺𐀊 diwija 𐌃𐌄𐌝𐌅𐌀𐌝 deívaí Δίϝια Δίια Δία Δί Δίη diwia "goddess (of city)"  
 
-𐘱𐘞𐘞𐘴𐘋 Ja-sa-sa-ra-me Jasasarame Hittite Ishasarasmis "my lady"
-𐘱𐘞𐘞𐘴𐘋 Ja-sa-sa-ra-me "Isis" Ištar 𓊨 𓏣 𓇳 𓇶 𓇲 ?
-𐘇𐘞𐘞𐘴𐘋 ᶥa-sa-sa-ra-me Asasarame "Isis" Astarte <> 𓊨 𓂀 Osiris 𓁹 𓊩
-𐘱𐘞𐘞𐘴𐙁𐘅 Ja-sa-sa-ra-ma-na Jasasaramana …𒊩 Minne
+𐘱𐘞𐘞𐘴𐘋 Ja-sa-sa-ra-me Jasasarame Hittite Ishasarasmis "my lady"  
+𐘱𐘞𐘞𐘴𐘋 Ja-sa-sa-ra-me "Isis" Ištar 𓊨 𓏣 𓇳 𓇶 𓇲 ?  
+𐘇𐘞𐘞𐘴𐘋 ᶥa-sa-sa-ra-me Asasarame "Isis" Astarte ⇔ 𓊨 𓂀 Osiris 𓁹 𓊩  
+𐘱𐘞𐘞𐘴𐙁𐘅 Ja-sa-sa-ra-ma-na Jasasaramana …𒊩 Minne  
 
-𐘲 𐘸 𐚌 𐘳 su-ki-ri-ta ?
-𐘲 𐘸 𐚌 𐘃 𐘚 𐘇 su-ki-ri-te-i-ja
+𐘲 𐘸 𐚌 𐘳 su-ki-ri-ta ?  
+𐘲 𐘸 𐚌 𐘃 𐘚 𐘇 su-ki-ri-te-i-ja  
 
-𐘇𐘳𐘩 _𐘮𐘡 𐘱𐘞𐘞𐘴𐘋 A-ta-no dju-wa-e Ja-sa-sa-ra-me  Athena diva Ur "Isis"
-𐘇𐘳𐘩 _ 𐘦𐘾 A-ta-no dju de-ka  ( 𐘮 ≈ 𐘦 but not phonetically 𐘦𐘾 deka ≈ 𓊖 medina / demos 
-𐘇𐘳𐘅 _  A-ta-na dju tu-ru-sa  𐘹𐘘𐘞 Troys? (… du-ra-re i-da)
+𐘇𐘳𐘩 _𐘮𐘡 𐘱𐘞𐘞𐘴𐘋 A-ta-no dju-wa-e Ja-sa-sa-ra-me  Athena diva Ur "Isis"  
+𐘇𐘳𐘩 _ 𐘦𐘾 A-ta-no dju de-ka  ( 𐘮 ≈ 𐘦 but not phonetically 𐘦𐘾 deka ≈ 𓊖 medina / demos  
+𐘇𐘳𐘅 _  A-ta-na dju tu-ru-sa  𐘹𐘘𐘞 Troys? (… du-ra-re i-da)  
 
-I-pi-na-ma ἴφιος íphio-name "Mighty-Name" <> 𓂋 𓈖 ⲣⲁⲛ ( 𓂋 pu'r 𒅤 pheme "famous" )
-I-pi-na-ma Epinomis Ἐπινομίς On the Laws
+I-pi-na-ma ἴφιος íphio-name "Mighty-Name" ⇔ 𓂋 𓈖 ⲣⲁⲛ ( 𓂋 pu'r 𒅤 pheme "famous" )  
+I-pi-na-ma Epinomis Ἐπινομίς On the Laws  
 
-wi, we-a  Hittite adverbial suffix 
-a-na-ne ananéo "renew"
+wi, we-a  Hittite adverbial suffix  
+a-na-ne ananéo "renew"  
 
-𐘇𐚋 A-du / A-do "add, adds-up-to" <> Anatolian A-ru = "There are" (Hittite, Luwian, Hattic)
+𐘇𐚋 A-du / A-do "add, adds-up-to" ⇔ Anatolian A-ru = "There are" (Hittite, Luwian, Hattic)  
 
-𐘌𐘙𐘄 qa-re-to •quart 田 "field, lease of land"  ≈ 𐀑𐀴𐀕𐀙 ki-ti-me-na kitimena @ Linar-B
+𐘌𐘙𐘄 qa-re-to •quart 田 "field, lease of land"  ≈ 𐀑𐀴𐀕𐀙 ki-ti-me-na kitimena @ Linar-B  
 
-# Speculation
-𐘱𐘞 		JA-SA Yasser Yasir 𐘇𐘞𐘞𐘴𐙱 A-SA-SA-RA Ashur 𓂀 Osiris 𓁹 𓊩 because of 𐘱 eye 'secret, bound'
-𐘇𐘳𐘩 𐘮𐘡 𐘱𐘞𐘞𐘴𐘋 A-ta-no dju-wa-e Ja-sa-sa-ra-me  Athena diva Ur Jerusalem
+# Speculation  
+𐘱𐘞 		JA-SA Yasser Yasir 𐘇𐘞𐘞𐘴𐙱 A-SA-SA-RA Ashur 𓂀 Osiris 𓁹 𓊩 because of 𐘱 eye 'secret, bound'  
+𐘇𐘳𐘩 𐘮𐘡 𐘱𐘞𐘞𐘴𐘋 A-ta-no dju-wa-e Ja-sa-sa-ra-me  Athena diva Ur Jerusalem  
 
 
 𐘁 𐘂 𐘃 𐘄 𐘅 	𐘆 𐘇 𐘈 𐘉 𐘊 𐘋 𐘌 𐘍 𐘎 𐙫  

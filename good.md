@@ -1,4 +1,4 @@
-# good < gaudi < grand / great < akkurat  𓅜 𓐍 𓏏
+# good < gaudi < grand / great < akkurat  𓅜 𓐍 𓏏  
 
 𐀁-𐀄	ᵍe-u good gaudi კეთილება ketileba  
 𐀁-𐀄	ᵍe-u good  
@@ -6,13 +6,13 @@
 𒄞 GUD 𒋭 good #LAL  
 𒄞 GUD ⋍ goods property  
 
-𒍥 ZID ≈ agade good innocent
+𒍥 ZID ≈ agade good innocent  
 
 𓐍 𓏏 | all well and good | GUT < GREAT < akkurat ++  
 𓐍 𓅜 𓏏 𓏥 | what is good, profitable, useful |अच्छा acchā  agade ⲁⲅⲁⲑⲟⲥ agathos  
 𓅜 𓐍 𓏏 𓏥 | what is good, profitable, useful | great  > GUT  [[aha]]™  
 𓐍 𓈖 𓏛 𓄤 | good | grand ⇔ [[great]] & [[fair]]  
-𓐍 𓏏 𓏛 𓏥 | things, property | ḫt  Gut/Güter "goods"; PIE *gʰedʰ-* "to seize, take"
+𓐍 𓏏 𓏛 𓏥 | things, property | ḫt  Gut/Güter "goods"; PIE *gʰedʰ-* "to seize, take"  
 
 ⇔ (m)ächtig mighty [[Macht]] [[mega]]  
 
@@ -31,23 +31,23 @@ Sachen = goods 𒐼𒂵 ŠA-GAⁿ Sachen "goods"
 
 𒋳	zil₂	шӏу šʷʼuᵃˡ swell "good; benificent"  
 
-bäh bad => به better (improve, make less bad!) battle “getting better; improving; fruitful; fertile” ƒ! beat!
+bäh bad => به better (improve, make less bad!) battle “getting better; improving; fruitful; fertile” ƒ! beat!  
 
-𓆤 bien ≈ sweet ≈ meliārī ameliorate
+𓆤 bien ≈ sweet ≈ meliārī ameliorate  
 
-𓆤 debora deben *dwenos* bonus
+𓆤 debora deben *dwenos* bonus  
 
 𒀀𒀸𒋗𒍑 a-aš-šu-uš süß, sweet, good  
-𒀀𒀸𒋗𒍑 bu-t-šuʳuš besser بهتر behtar [[ugaritic]] and 𓂧 χειρό  <> भ॒द्र bhadrá “blessed”
-𒀀𒀸𒋗𒍑 bu-ina-šuʳuš buenos "good"
+𒀀𒀸𒋗𒍑 bu-t-šuʳuš besser بهتر behtar [[ugaritic]] and 𓂧 χειρό  ⇔ भ॒द्र bhadrá “blessed”  
+𒀀𒀸𒋗𒍑 bu-ina-šuʳuš buenos "good"  
 
-𓃀  𓇜  𓈖  bonus به "sweet, pleasant"
+𓃀  𓇜  𓈖  bonus به "sweet, pleasant"  
 
 𓆤 wasp ≈ *h₁wésus*  ἠΰς ēǘs  εὐ-  
 
-𐀁𐀄- eu- /jud/ < good   𐀁𐀄 <> 𐀁-𐀨 ʰe-ra Hera 𐀁𐀄 agade 𐀄 ᴳU 
+𐀁𐀄- eu- /jud/ < good   𐀁𐀄 ⇔ 𐀁-𐀨 ʰe-ra Hera 𐀁𐀄 agade 𐀄 ᴳU  
 
-𒆗 sag8 sweet, good  "swag, swell"
+𒆗 sag8 sweet, good  "swag, swell"  
 𒊷 sag9 sweet, good  
 𒅆 sag₁₀  sweet, good  
 𒅊	sag12 sweet, good  
@@ -77,7 +77,7 @@ bäh bad => به better (improve, make less bad!) battle “getting better; impr
 𒊩𒅆𒌨𒌓 limᵇutu “bad” evil  
 𒊩𒅆𒎕 #damqati damn good  
 𒅆𒎕 #damiq™   damn good  
-𒅆𒎕𒁕   ŠI.PIR₂DA [[super]]arm supreme superior "good" super < duper dȍbar dobrý טוֹב tov top
+𒅆𒎕𒁕   ŠI.PIR₂DA [[super]]arm supreme superior "good" super < duper dȍbar dobrý טוֹב tov top  
 𒌈𒆠 	dum-ki good (noun), goodness  
 𒌈𒄣 	dum-qu good (thing), goodness  
 𒅆𒎕𒁕 damqatu damn'good benefits (𒁕 droit:right)  
@@ -114,7 +114,7 @@ bäh bad => به better (improve, make less bad!) battle “getting better; impr
 𒂊𒋼𒊒 	ᵍe-ṭe-ru ge[[tear]] ⇔ Güter  
 𒂊𒋼𒊒 	save, to take away  
 
-# [[pro]] +
+# [[pro]] +  
 𒁍𒋗 	bu-šu •pros “property, goods”  
 𒁉𒋗 	bi-šu böse “bad”  
 𒁁𒋗 	BÀD-šu be-ʾəd be-šu böse “bad”  
@@ -127,7 +127,7 @@ great > ortho ⲁⲣⲉⲧⲏ    🇬🇷 f. goodness, virtue, valor,excellence,
 good > ğⲉⲩ > εὐ > eu ⇔ yay, joy  
 𒌵𒆤 uri-ke = uri.kid Agade / Akkat ⇔ heureka heureux 𓎛 𓊵 𓏏 𓊪  
 
-# top
+# top  
 𓏏 𓀜 | what is good, profitable, useful | top  *ṭāb-* טבא …  
 טבא ṭābā  
 טוב טוֹב tov   (to be good)  
@@ -149,7 +149,7 @@ good > ğⲉⲩ > εὐ > eu ⇔ yay, joy
 
 𓁹 𓃀 𓇋 𓈞 𓄑 𓏛 𓏥 | set a good example | > besser best = good@Persian  
 
-# bene bien bon
+# bene bien bon  
 𒁀𒉡   ba-nu  
 𒁀𒉡 	beautiful, begetter, brick mold, build, creator, engender, good, to be(come) good, to create  
 
@@ -158,9 +158,9 @@ good > ğⲉⲩ > εὐ > eu ⇔ yay, joy
 𓃀 𓈖 𓂋 | sweet, pleasant | bener / beiner / biener / GOOD  
 𓃀 𓇜 𓈖 | sweet, pleasant | bien / bon / bene +++  
 
-𓃀 𓅱 𓄤 𓆑 𓂋 | good, goodness | beneficiar 
+𓃀 𓅱 𓄤 𓆑 𓂋 | good, goodness | beneficiar  
 
-𓃀 𓅱 𓄤 𓆑 𓂋 beauty  beauty-faire beautifier beautiful 
+𓃀 𓅱 𓄤 𓆑 𓂋 beauty  beauty-faire beautifier beautiful  
 𓃀 𓄤 | good | bonito bona bunã bun bom  
 𓃀 𓄤 | good | باهي bāhi  
 𓃀 𓄤 | good | բարի bari добъ́р dobǎ́r до́бры dóbry ⇔ top 𓏏 𓀜 !  
@@ -257,24 +257,24 @@ good vs mean
 𒃻𒊬	niĝ₂sakar	šásakar niĝsakar (sic)	tool	…sakar Sache		#išqarrurtu 	tool  
 𒃻𒋗	niĝ₂šu	šášu niĝšu (sic)	goods	šášu Sachen (cheiro)		#būšu 	goods  
 𒃻𒋗𒅅	niĝ₂šu-ĝal₂	šášuĝal niĝšuĝal (sic)	goods 	šášu Sachen (cheiro)			goods  
-<>
-𒌋𒌋𒄣 	nis-qu
-𒌋𒌋𒄣 	best quality, of animals, stones, textiles, trees
+⇔  
+𒌋𒌋𒄣 	nis-qu  
+𒌋𒌋𒄣 	best quality, of animals, stones, textiles, trees  
 
 धर्मः (dharmaḥ): virtue अधमः (adhamaḥ): vile/wretched  
 
 
-𓅓 𓊵 𓏏 𓊪 𓄤 𓆑 𓂋 𓅨 𓂋 𓏏 | in very good peace (a greeting) | im ה'top ᶴøn'fair gvreat > greet
+𓅓 𓊵 𓏏 𓊪 𓄤 𓆑 𓂋 𓅨 𓂋 𓏏 | in very good peace (a greeting) | im ה'top ᶴøn'fair gvreat > greet  
 
-იყავი კარგად (iqavi kargad)   “be well”
+იყავი კარგად (iqavi kargad)   “be well”  
 
-God ≈ Good/Sweet ᵍatum 𒁺𒄘 du-gu2 ~ ku7 > 𒆯𒁺 du-ug ~ 𒊌𒁺 du-k(a) > 𒅗𒁺𒌑 du-u2.
+God ≈ Good/Sweet ᵍatum 𒁺𒄘 du-gu2 ⋍ ku7 > 𒆯𒁺 du-ug ⋍ 𒊌𒁺 du-k(a) > 𒅗𒁺𒌑 du-u2.  
 
-𓄤 𓂋 𓏏 𓃒 𓏥 | cattle | <> good
+𓄤 𓂋 𓏏 𓃒 𓏥 | cattle | ⇔ good  
 
-𓊵 𓏏 𓊪
-Юу байна? Тайван байна.
-Juu bajna? Tajvan bajna.
-How are you? I’m fine.
+𓊵 𓏏 𓊪  
+Юу байна? Тайван байна.  
+Juu bajna? Tajvan bajna.  
+How are you? I’m fine.  
 
-𒄞𒉈𒀀𒈾𒀭𒁺	gud-de₃-a-na-an-DU	gudeanandu	low quality animal 	𒄞
+𒄞𒉈𒀀𒈾𒀭𒁺	gud-de₃-a-na-an-DU	gudeanandu	low quality animal 	𒄞  

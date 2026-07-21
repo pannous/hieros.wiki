@@ -1,9 +1,9 @@
 𓂒𓂒  [[breast]]  
 𓂑𓂑  
-𓂑 mammal™  mnḏ “breast” mnꜥt “wet nurse”  colored yellow
+𓂑 mammal™  mnḏ “breast” mnꜥt “wet nurse”  colored yellow  
 𓏏𓏏 tits τιτθός titthós teta 𐎘𐎄 ṯid Zitze 𓂒𓂒 ثَدْي ṯady ديد dēd ⇔ 𓃀 𓈖 𓏏 𓏏 𓂒 𓄹 𓏥  
 𓏏 tell ≈ #tulû 𓏏𓏏 [[tit]] (bosom)  
-𐇖 ti @ phaistos
+𐇖 ti @ phaistos  
 
 [𓆴](𓆴) Zeit at [[𒌓]] ... a.d.  
 [[𒃮]] ≠ 𒂃  TUḪ, DU₈ (𐎔𒊺 DUDŠE ) tits 𓏏𓏏  
@@ -22,7 +22,7 @@
 
 vs  ممه mame @ mum,mammals  
 
-# 𒌓 tit : Zeit (time)
+# 𒌓 tit : Zeit (time)  
 𓏏 𓄿 𓄿 𓏏 𓏯 𓇳 ta'at 𒌓 tit Zeit "this time" ⇔ 𓄿 horus hour hawk  
 
 𓎟𓆴 πάντοτε always, at all times ⇔ [[total]]  
@@ -44,8 +44,8 @@ see [[title]]
 𓋆 𓏏 𓏏 𓏌 | milk, cream | latte@tit liquor@Luxor 𓋆  
 𓋆 𓏏 𓏏 𓂦 𓂋 𓏏 𓎸 | milky wine ? |  
 
-𓈖 𓄓 𓃀 | lap up, lick | nip @nipple !!
+𓈖 𓄓 𓃀 | lap up, lick | nip @nipple !!  
 
-𓅱 𓍿 𓏏 𓅱 𓂺 𓈓 | offspring | Mesuten @ tit
+𓅱 𓍿 𓏏 𓅱 𓂺 𓈓 | offspring | Mesuten @ tit  
 
-𒋤 sug₄ in 𒋤𒌅 nipple, teat, udder 2. dream
+𒋤 sug₄ in 𒋤𒌅 nipple, teat, udder 2. dream  

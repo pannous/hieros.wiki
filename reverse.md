@@ -6,7 +6,7 @@ Todo: merge [[RTL]] [[right-to-left]] [[mirrored]] rotated [reverse](reverse)d
 While permutations themselves can simply be genetic mutations of words, something deeper seems to go on.  
  One reason for perfectly reversed orthography might be that during the foundation period of writing the reading order of phrases and compound signs was not set in stone. Between cultures there might have been confusion between left to right and [right to left](right-to-left) readings.  
 
-See rotated / [[permuted]] words / [[phrases]]
+See rotated / [[permuted]] words / [[phrases]]  
 
 [[article]] as [[ortho]][[cul]] orthographic little orientation a'rotation markers see [[ma]]  
 
@@ -110,7 +110,7 @@ kern : nukleus 𓂋 semi-permutation because n.𓂋 𓂋.n is atomic
 
 𒊍𒁺𒁉𒌅  as'qub-bi-tu | gibb™ ⇔ कूबड़ kūbaṛ гъ́рбица gǎ́rbica бүкір bükir Buckel  reverse  
 
-# RE prefix indicating reading direction vs [[µ]] ?
+# RE prefix indicating reading direction vs [[µ]] ?  
 𒊏𒈠𒆪   ra-ma-ku kumbah “wash”  
 
 𒆧𒊒  kis-ru | ריכוז rikuz "concentration"  
@@ -307,39 +307,39 @@ enna  𒎎𒂗  NA.EN   𒉌𒌓𒂗  ennakku
 
 𓈙 𓈖 𓍶 | ring | ᶴunazë  ᶴআঙুঠি aṅuthi [[reverse]] ?  
 
-𓋴 𓃹 𓈖 𓉿 𓂡 | open | <> ἀνοικτός anoiktós reverse
+𓋴 𓃹 𓈖 𓉿 𓂡 | open | ⇔ ἀνοικτός anoiktós reverse  
 
-𒅕𒁍  ir-bu | locust | אַרְבֶּה arbé  (straight forward!) <> 𒉅 BURU₅ [[reverse]]
-
-
-𓇆 𓎡 𓄿 𓅱 qaruⁿ <> warqu  𓅱 𓄿 𓎡 𓇆  "green
-
-𓅓 𓄡 𓏏 𓏲 𓈓 | intestines | matsu@Aromanian <> Mast Mark&Bein <>  Darm  𓏏 𓄡 𓅓 𓏲 𓈓 reverse
-
-ⲁⲗⲁⲕ ↔ ϩⲁⲗⲁⲕ   ring <<  छल्ला challāᶜ چلہ callaᶜ ≈ ቀለበት ḳäläbät လက်စွပ် lakcwap
-
-𓇳 𑀅𑀭𑀼𑀱𑀫  aruṣam  𑀫𑀱𑀭𑀼𑀅  reverse
-
-𓂝 𓈖 𓏏 𓂷 | finger/toe nail, claw | ≠ 丁 ting reverse
-
-𒍣 ZI ≈ Zeh 𒍣𒑙 ZI.BI 𒋛 SIᵇ "finger" 7? ܨܸܒܥܬܵܐ ṣibʿta asba إِصْبَع ʔiṣbaʕ 𒋗𒋛  <> 𒍮𒁍 zum-bu finger-nail ?
-𒍣 ZI ≈ Zeh 𒍣𒑙 ZI.BI biz "finger"
-
-𒊩𒍠 mi₂za₃ music  [[reverse]] 𓇖 śamar 𒍝𒈠𒊒 za-ma-ru zamár זַמָּר  ܙܡܪܐ zmārā
+𒅕𒁍  ir-bu | locust | אַרְבֶּה arbé  (straight forward!) ⇔ 𒉅 BURU₅ [[reverse]]  
 
 
-𒂈 [[yoke]] ⇔  𒆟 •ĝir •g̃ir •ñir 𒂈 #nīru 𒉌𒄿𒊒 nīru #nīri niri 𓈖 𓅱 𓎛 𓃒 [[yoke]] ≈ 𒂇 𒂆  𒄑𒂟 erin₂ [[reverse]]
+𓇆 𓎡 𓄿 𓅱 qaruⁿ ⇔ warqu  𓅱 𓄿 𓎡 𓇆  "green  
 
-𒀭𒆠  an-ki anki  the universe, heaven and earth  uniquei  kainat كَائِن kāʔin أكوان ʔakwān  mirrored  duniya ≈ dingir    
+𓅓 𓄡 𓏏 𓏲 𓈓 | intestines | matsu@Aromanian ⇔ Mast Mark&Bein ⇔  Darm  𓏏 𓄡 𓅓 𓏲 𓈓 reverse  
 
-𒇻;𒈜 lug;lugₓ  to live, dwell (of animals), pasture  live lighe (enough) liege! <> 𒂊𒇻  ᵏe-lu  reverse
+ⲁⲗⲁⲕ ↔ ϩⲁⲗⲁⲕ   ring <<  छल्ला challāᶜ چلہ callaᶜ ≈ ቀለበት ḳäläbät လက်စွပ် lakcwap  
+
+𓇳 𑀅𑀭𑀼𑀱𑀫  aruṣam  𑀫𑀱𑀭𑀼𑀅  reverse  
+
+𓂝 𓈖 𓏏 𓂷 | finger/toe nail, claw | ≠ 丁 ting reverse  
+
+𒍣 ZI ≈ Zeh 𒍣𒑙 ZI.BI 𒋛 SIᵇ "finger" 7? ܨܸܒܥܬܵܐ ṣibʿta asba إِصْبَع ʔiṣbaʕ 𒋗𒋛  ⇔ 𒍮𒁍 zum-bu finger-nail ?  
+𒍣 ZI ≈ Zeh 𒍣𒑙 ZI.BI biz "finger"  
+
+𒊩𒍠 mi₂za₃ music  [[reverse]] 𓇖 śamar 𒍝𒈠𒊒 za-ma-ru zamár זַמָּר  ܙܡܪܐ zmārā  
+
+
+𒂈 [[yoke]] ⇔  𒆟 •ĝir •g̃ir •ñir 𒂈 #nīru 𒉌𒄿𒊒 nīru #nīri niri 𓈖 𓅱 𓎛 𓃒 [[yoke]] ≈ 𒂇 𒂆  𒄑𒂟 erin₂ [[reverse]]  
+
+𒀭𒆠  an-ki anki  the universe, heaven and earth  uniquei  kainat كَائِن kāʔin أكوان ʔakwān  mirrored  duniya ≈ dingir  
+
+𒇻;𒈜 lug;lugₓ  to live, dwell (of animals), pasture  live lighe (enough) liege! ⇔ 𒂊𒇻  ᵏe-lu  reverse  
 
 𒌆𒃰 (TUG₂.GADA)  
 
 𒇻 LUck in 𒠽 𒠾 𒠿 𒡀  🐑  𒄾 GUKKAL ≈ Glück(lich)  卐 卍 ࿕ ࿖ ࿗ ࿘  
 
-𒤹 NAM₂ 𒉇  ≈ 𓏠 𓋳
+𒤹 NAM₂ 𒉇  ≈ 𓏠 𓋳  
 
-𓈙 𓈖 𓆑 𓏏 𓆛 𓏥 | scales (of fish) | тәңкә reverse
+𓈙 𓈖 𓆑 𓏏 𓆛 𓏥 | scales (of fish) | тәңкә reverse  
 
-𒄮𒄮 ས་ཤུར sa shur "ditch"  séquia ,  𒄮 sur₃ rasa [[reverse]]
+𒄮𒄮 ས་ཤུར sa shur "ditch"  séquia ,  𒄮 sur₃ rasa [[reverse]]  

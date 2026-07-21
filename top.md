@@ -1,18 +1,18 @@
-[𓁶](𓁶) atop [[super]]ior 
+[𓁶](𓁶) atop [[super]]ior  
 
 𒄭 dub₃ dobroć доброта "good" 👌  𒄭 DUG3 дика dika "good"  
 
-𒅆𒎕𒁕   ŠI.PIR₂DA [[super]] supreme superior "good" super < duper dȍbar dobrý טוֹב tov top
+𒅆𒎕𒁕   ŠI.PIR₂DA [[super]] supreme superior "good" super < duper dȍbar dobrý טוֹב tov top  
 
-𓏏 𓀜 | good, profitable | טוֹב tov "good"; Akk. ṭābu "good, sweet"
+𓏏 𓀜 | good, profitable | טוֹב tov "good"; Akk. ṭābu "good, sweet"  
 
-тӳпе tüp̬e "sky"
+тӳпе tüp̬e "sky"  
 
 𓊵 𓏏 𓊪 太平 tàipíng 泰平 tàipíng тайбан tajban тайван taivan peace  √top [[good]]  
 
 𐤈 ≈ +𒄭 ≈ [[𓄤]] ṭab "good" @ Sinaitic  
 
-𓊨 stabil stable s'ḍabi @ Asurbanipal  𒁺𒌒 ˢdu-ub.al "sound" 𒉋 bil₂ <> 𒎗𒋰𒐈𒑊 ≈ 𒎗𒂵 ≈ 𒂶 ḍabiˡ stabil
+𓊨 stabil stable s'ḍabi @ Asurbanipal  𒁺𒌒 ˢdu-ub.al "sound" 𒉋 bil₂ ⇔ 𒎗𒋰𒐈𒑊 ≈ 𒎗𒂵 ≈ 𒂶 ḍabiˡ stabil  
 
 𒋸 tibir₄ ≈ top in  
 
@@ -32,7 +32,7 @@
 
 𓊵 𓏏 𓊪 𓏏 𓏛 #ţubtu 𒌑	u₂ peace √top [[good]] 𒋫 TA  𒋭 [[top]]  
 
-𓏏 𓊪 𓇯 𓀭 [[top]] [[reverse]] 𒋫𒀊𒉺𒀸𒊭		ta-ab-pa-aš-ša /tappassa/ heaven, sky  天边 tiānbiān
+𓏏 𓊪 𓇯 𓀭 [[top]] [[reverse]] 𒋫𒀊𒉺𒀸𒊭		ta-ab-pa-aš-ša /tappassa/ heaven, sky  天边 tiānbiān  
 
 𒋼 TE tête Θθ theta [[𒉭]]  𒌒  
 
@@ -55,7 +55,7 @@
 
 𓋴 𓃀 𓇼 | scolars | super duper ⇔ 𒁾𒉿  ṭup-pi 𒁾𒊬𒊒 tup-šar-ru  
 
-# top = good
+# top = good  
 𓏏 𓀜 | what is good, profitable, useful | top  *ṭāb-* טבא …  
 
 טבא ṭābā  
@@ -81,16 +81,16 @@
 
 𓏛 𓏏 𓏤  | book | [[kitab]] : 𓏛 que/qui 𓏏 𓏤 [[top]]  
 
-# top ⇔ taboo
+# top ⇔ taboo  
 good things were forbidden for slaves  
 𒋭 ţābu 𒋫𒁍 ṭabu good, sweet  𒋫𒄭 ṭābum “pleasant”  
 👍 : 👎  
 
-# top ⇔ tip
+# top ⇔ tip  
 𒃶𒁾𒉿 	qan ṭup-pi  
 𒃶𒁾𒉿 	stylus, writing reed 𒄀 kí=GI 𒃶 •karám 𐌲𐌰𐍂𐌳𐌰 garda  karsina  
 
-# top 𓁶 𓊪 ⇔ Haupt [[𓁷]]
+# top 𓁶 𓊪 ⇔ Haupt [[𓁷]]  
 
 𓄋 𓏏 𓊪 𓏴 | [[top]] | reverse 𓄋 𓊪 𓏴 | open | 𓅱 𓊪 𓄋 | 𒀊 𒌅 	ap-tu apertūra  
 
@@ -125,16 +125,16 @@ top vs mean
 𒂍𒊕𒅍𒆷 devine tepe, "temple whose top is lofty"  
 
 
-𓅓 𓊵 𓏏 𓊪 𓄤 𓆑 𓂋 𓅨 𓂋 𓏏 | in very good peace (a greeting) | m hotep nfr wrt
-𓅓 𓊵 𓏏 𓊪 𓄤 𓆑 𓂋 𓅨 𓂋 𓏏 | in very good peace (a greeting) | im ה'top ᶴøn'fair gvreat > fare…greet 
+𓅓 𓊵 𓏏 𓊪 𓄤 𓆑 𓂋 𓅨 𓂋 𓏏 | in very good peace (a greeting) | m hotep nfr wrt  
+𓅓 𓊵 𓏏 𓊪 𓄤 𓆑 𓂋 𓅨 𓂋 𓏏 | in very good peace (a greeting) | im ה'top ᶴøn'fair gvreat > fare…greet  
 
 
-𒁖 DAG/DAK *dax* Dach ≈
-𒁖 طاغ ṭağ “a mountain, a hill” Dağı dağlar tāɣ <> top
+𒁖 DAG/DAK *dax* Dach ≈  
+𒁖 طاغ ṭağ “a mountain, a hill” Dağı dağlar tāɣ ⇔ top  
 
 
-—Юу байна?—Тайван байна.
-—Juu bajna?—Tajvan bajna.
-—How are you?—I’m fine.
+—Юу байна?—Тайван байна.  
+—Juu bajna?—Tajvan bajna.  
+—How are you?—I’m fine.  
 
-𒁺𒌒𒁀𒀀𒋾 du-ub-ba-a-ti top debit put "Benefits"
+𒁺𒌒𒁀𒀀𒋾 du-ub-ba-a-ti top debit put "Benefits"  

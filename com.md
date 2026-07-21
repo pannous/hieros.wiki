@@ -2,7 +2,7 @@ SYM/SYN/CON/…/JOIN megaroot [[cluster]] represented in Egyptian as 𓎛𓈖�
 𓎆 ≈ Ո ≈ 𐏓 decim ≈ cum com "with"  
 𓎆 ≈ Ո ≈ 𐏓 ten tóng 同 > con "with"  
 
-ù 𒌋 ≈ , comma 𒅇  [[com]]
+ù 𒌋 ≈ , comma 𒅇  [[com]]  
 
 [[𓌢]]𓈖𓏮 [[kin]] ⇔ 𓊃 𓈖 𓆑 𓅱 [𓂐](𓂐) sangue (blood) 血 xuèn  
 [[𓌢]]𓈖𓏮 ⲥⲛⲁⲩ = two 2 ⇔ ⲥⲛⲁⲩϩ ↔ ⲥⲱⲛϩ bind 𓊃  
@@ -41,7 +41,7 @@ SYM/SYN/CON/…/JOIN megaroot [[cluster]] represented in Egyptian as 𓎛𓈖�
 [[𓇦]] [[𓇧]]  δέσμη désmi 𓂧 𓇦 𓌳 bundle of flax!  
 [[𓏠]] 𓈖 •Gemein common in 𓏠 𓈖 𓎂 𓎿 container …  
 [[𓋬]] accumulate ∑ compile 𓋬 𓂋 total 𓋬 𓂧 𓏏 𓇳  
-[[𓎟]] cwm "valley"
+[[𓎟]] cwm "valley"  
 
 𓎛𓈖𓂝 #hna ḫna ξύν! con hand > and  (𓂝𓂝⇔𓂞) 𐏃𐎭𐎠 h-d-a /hadā/ with  
 
@@ -56,7 +56,7 @@ SYM/SYN/CON/…/JOIN megaroot [[cluster]] represented in Egyptian as 𓎛𓈖�
 
 [[𔐟]]  
 
-# companion
+# companion  
 𜏥𜎂 zana žaná жана́ зан@Tajik gyne san 𓊃 𓏏 𓁐 zant жанчы́на žančýna Jeanne Jana ⇔ жаңа "new" "and"  
 
 𓐍 𓈖 𓌰 𓅓 𓋴 𓀙 𓀀 | friend, relative | [[KIN]] … 𓅓 𓋴 𓁒 𓀀 Moses [[𓄟]] con-amigo… com-[[sophie]]r  
@@ -90,8 +90,8 @@ SYM/SYN/CON/…/JOIN megaroot [[cluster]] represented in Egyptian as 𓎛𓈖�
 [[𒃶]] KÁM [[com]] GAN KAN 𒃶 ḪÉ  𓎛 𓈖 𓂝  
 [[𒌍]] sin  
 [[𒈀]] kamû hanāqu  "to bind" 𒈀 𒂠𒇽𒇲 ᶠEŠ₂LU₂ Fessel ᶠešela  
-[[𒂡]] ʲEZEN جشن ǰašᶕn 1. Gesang 2. festival" জশন jośon जश्न  √syn 𓎱 KEŠᵒⁿ  <> Kish 
-[[𒆧]] Kišᵐ Gesamt zusammen cosmos
+[[𒂡]] ʲEZEN جشن ǰašᶕn 1. Gesang 2. festival" জশন jośon जश्न  √syn 𓎱 KEŠᵒⁿ  ⇔ Kish  
+[[𒆧]] Kišᵐ Gesamt zusammen cosmos  
 
 
 𒁶 𒋾𒁍𒌓  𒉅𒄭𒀀  
@@ -148,22 +148,22 @@ shang 世 shi4    ZOO 生 shēng live 𓋹 (together)
 
 xun2 循  Con ∑   to follow/to adhere to/to abide by  
 tong2 同     TO/CON  TO/CON/SAM/same/like/similar/together/alike/with  
-tóng yàng 同样  𓏇 𓏏 𓇋 𓇋  equally 
-tiān jiā 添加 'add to'
+tóng yàng 同样  𓏇 𓏏 𓇋 𓇋  equally  
+tiān jiā 添加 'add to'  
 tong3 统     TONG 𓍿 同 通  to gather/to unite/to unify/whole   tǒng:统:⿰纟充 mì chōng  
 tian1 添     Tian > ton/con  to add/to increase/to replenish  
-tuán 团 turn, ting, group 团结 unite
+tuán 团 turn, ting, group 团结 unite  
 cong1 囱 chimney ...?  
 zai4 再  Zai#2 second    again/once more/re-/second/another  RE: 冉 rǎn  
 带   dai4    δon dzone < SYN/TONG    band/belt/girdle/ribbon/area/zone/region/wear/carry/lead/bring/consists of/show/and  
 => dao, to …  
 
-# TONG / TAM > con / com > jam join
+# TONG / TAM > con / com > jam join  
 ضَمَّ ḍamma جَمَعَ jamaʕa  
 [[𓆎]] cιm < tim in 𓆎 𓅓 𓊃 𓎛 𓆊 timsah !  
 𒍑𒌓𒍝 uš-tam-za "gather" ∑𓊃  
 
-# HAM
+# HAM  
 համատեղել hamateġel combine > îmbina  
 
 
@@ -250,7 +250,7 @@ kъ(n) to, towards √con [[com]]
 
 𒆪𒄯𒊒 	ku-mur-ru com+more addition  
 
-# con κινέω kinéō gather ?
+# con κινέω kinéō gather ?  
 From Proto-Indo-European *key-d-*, a dental extension of the root Proto-Indo-European *key-* (“to move, to impel”). Cognate with Ancient Greek κινέω (kinéō, “to set in motion, to arouse”), Latin cieō (“to set in motion, to summon”), Sanskrit च्यवते (cyavate, “to come forth, to fall down”), Albanian qoj (“to wake up”). Perhaps the original notion was "to summon", i.e. "to order someone to come" (cf. the parallel usage of English cite (“to summon (someone)”), from the cognate Latin root).  
 
 𓈙 𓈖 𓆓 𓅱 𓏏 | loincloth | šnḏwt ⇔ ζῶμα zôma  
@@ -290,62 +290,62 @@ From Proto-Indo-European *key-d-*, a dental extension of the root Proto-Indo-Eur
 𓂧 𓌗 𓌳 𓀀 𓏥 | groups, classes | δyn 등급(等級) deunggeup 종류(種類) jongnyu  
 𓂧 𓌗 𓌳 𓀀 𓏥 | groups, classes | 种类 zhǒnglèi  
 
-# δym > Sym
+# δym > Sym  
  𓆓 𓅓 𓋬 𓂧 𓏛 │ ḏmꜥ  │ unite          │ Ar. jamaʿa "gather", Heb. ṣāmad         │ Pan-Semitic *jmʿ*  
 𓂧 𓋬 𓏜 | join , unite | δym > Sym, chym > cym, com ⇔ common commune coine ⲕⲟⲓⲛⲱⲛⲓⲁ  
- 𓇋 𓆛 𓈖 𓈎   │ jnq  │ unite, yoke    │ PIE *yewg*  Lat. iungō, Skt. yuj   
+ 𓇋 𓆛 𓈖 𓈎   │ jnq  │ unite, yoke    │ PIE *yewg*  Lat. iungō, Skt. yuj  
 
-𓏠 𓈖 𓏛 | establish | ʾāman → amen Ar. ʾamina  < 𓋴 𓅓 𓈖 +++
+𓏠 𓈖 𓏛 | establish | ʾāman → amen Ar. ʾamina  < 𓋴 𓅓 𓈖 +++  
 
-𓊃 𓌳 𓈖 | establish, make firm | smn سَمَّنَ sammana "to fatten/firm up" 
+𓊃 𓌳 𓈖 | establish, make firm | smn سَمَّنَ sammana "to fatten/firm up"  
 
-𓋬 | total, unite | dmḏ | Ar. دَمَجَ damaja "to merge"; δέμω démō "to build" <> harbor?
-𓋬 | total, unite | dmḏ | צָמַד ṣāmad "to yoke together"; 
+𓋬 | total, unite | dmḏ | Ar. دَمَجَ damaja "to merge"; δέμω démō "to build" ⇔ harbor?  
+𓋬 | total, unite | dmḏ | צָמַד ṣāmad "to yoke together";  
 
-𓋴 𓈖 | brother | #sn | Lat. sonus "companion" (distant); Sohn "son"; PIE *suHnú-* "son"; υἱός huiós 
+𓋴 𓈖 | brother | #sn | Lat. sonus "companion" (distant); Sohn "son"; PIE *suHnú-* "son"; υἱός huiós  
 
-𓋴 𓏠 𓈖 𓃒 sumun₂ 𒄢 "wild cow"   𓋴 𓅓 𓄿 | wild bull | #smꜣ  Sumer 𒅇𒄢 ⇔ senior  ?
+𓋴 𓏠 𓈖 𓃒 sumun₂ 𒄢 "wild cow"   𓋴 𓅓 𓄿 | wild bull | #smꜣ  Sumer 𒅇𒄢 ⇔ senior  ?  
 
-𓎛 𓆰 𓈖 𓎡 𓂠 | make offering | ḥnk | schenken "to give"; PIE *skenk-* "to pour"; skink connect
+𓎛 𓆰 𓈖 𓎡 𓂠 | make offering | ḥnk | schenken "to give"; PIE *skenk-* "to pour"; skink connect  
 
-𓏏 𓍃 𓅓 | complete, everything | tm | Fr. tout "all, everything"; Lat. tōtus "whole"; PIE *tewt-* "people"
-𓏏 𓍃 𓅓 𓅱 𓀀 𓏥 𓁐 | totality, everyone | tm | Fr. tout le monde "everyone"; Lat. tōtālitās
+𓏏 𓍃 𓅓 | complete, everything | tm | Fr. tout "all, everything"; Lat. tōtus "whole"; PIE *tewt-* "people"  
+𓏏 𓍃 𓅓 𓅱 𓀀 𓏥 𓁐 | totality, everyone | tm | Fr. tout le monde "everyone"; Lat. tōtālitās  
 
-# comparative
-celtic ken see [[con]] com
-gwashoc'h "worse" 	<> ken gwazh "as bad"
-ken gleb "as wet"
-ken drouk "as bad"
+# comparative  
+celtic ken see [[con]] com  
+gwashoc'h "worse" 	⇔ ken gwazh "as bad"  
+ken gleb "as wet"  
+ken drouk "as bad"  
 
-Celtic Inflected Prepositions:
-1sg 	ganin "with me" 	evidon "for me"
-2sg 	ganit "with you" 	evidout "for you"
-3sg 	m. 	gantañ "with him" 	evitañ "for him"
-f. 	ganti "with her" 	eviti "for her"
-1pl 	ganimp "with us" 	evidomp "for us"
-2pl 	ganeoc'h "with you" 	evidoc'h "for you"
-3pl 	ganto, gante "with them" 	evito, evite "for them"
-impersonal 	ganeor "with one" 	evidor "for one" 
+Celtic Inflected Prepositions:  
+1sg 	ganin "with me" 	evidon "for me"  
+2sg 	ganit "with you" 	evidout "for you"  
+3sg 	m. 	gantañ "with him" 	evitañ "for him"  
+f. 	ganti "with her" 	eviti "for her"  
+1pl 	ganimp "with us" 	evidomp "for us"  
+2pl 	ganeoc'h "with you" 	evidoc'h "for you"  
+3pl 	ganto, gante "with them" 	evito, evite "for them"  
+impersonal 	ganeor "with one" 	evidor "for one"  
 
-sinna, súnmọ́ra [[syn]] "near" 	nso, nítòsí @ Niger	 
+sinna, súnmọ́ra [[syn]] "near" 	nso, nítòsí @ Niger  
 
-跟 艮 gēn [[con]] 垦	kěn 艰	jiān 限	xiàn 很	hěn  眼	yǎn
+跟 艮 gēn [[con]] 垦	kěn 艰	jiān 限	xiàn 很	hěn  眼	yǎn  
 
-# cosmos
-𒆧𒆳𒅕𒋛𒋾    kiš-šat er-se-ti | totality, world  <> 𒆧𒆠  Kish 𓎟 свят earth  աշխարհ ašxarh   
-𒆧𒆳𒅕𒋛𒋾    kiš-mat kišmat ⲕⲟⲥⲙⲟⲥ κόσμος [[cosmos]] 
-𒆧𒐼𒋾 kis-saᵐti "nations" (≈𒍨) ≈ gesamter cosmos
+# cosmos  
+𒆧𒆳𒅕𒋛𒋾    kiš-šat er-se-ti | totality, world  ⇔ 𒆧𒆠  Kish 𓎟 свят earth  աշխարհ ašxarh  
+𒆧𒆳𒅕𒋛𒋾    kiš-mat kišmat ⲕⲟⲥⲙⲟⲥ κόσμος [[cosmos]]  
+𒆧𒐼𒋾 kis-saᵐti "nations" (≈𒍨) ≈ gesamter cosmos  
 
-𒃶 𒋗𒋾 kan-šuˡti 
-𒃶 𒋗𒋾 submissive  <> insult consult 
+𒃶 𒋗𒋾 kan-šuˡti  
+𒃶 𒋗𒋾 submissive  ⇔ insult consult  
 
-𒆠𒄿 ki-iᵐ comme ...
-𒆠𒄿 ki-iⁿ quan ...
-𒆠𒄿 then ( when came ... )
+𒆠𒄿 ki-iᵐ comme ...  
+𒆠𒄿 ki-iⁿ quan ...  
+𒆠𒄿 then ( when came ... )  
 
-𒁶𒋾 kim-ti comty Kinder
-𒁶𒋾 kin, family
+𒁶𒋾 kim-ti comty Kinder  
+𒁶𒋾 kin, family  
 
-𒌌 MUL₄DU₇ 𒀭 𒀮 𒀯  ∗ ⋆ * × ⋅ "multiply, accumulate"
+𒌌 MUL₄DU₇ 𒀭 𒀮 𒀯  ∗ ⋆ * × ⋅ "multiply, accumulate"  
 
-𒃶 KÁM ḪE₂  in 𒃶𒂗𒂵𒈬𒌦𒁕𒇲 hang / bind together [[and]] [[com]]
+𒃶 KÁM ḪE₂  in 𒃶𒂗𒂵𒈬𒌦𒁕𒇲 hang / bind together [[and]] [[com]]  

@@ -8,7 +8,7 @@
 
 [[𒌓]] LAH / UTU  
 
-𒌔 uh₂
+𒌔 uh₂  
 
 [[𒇻]] LU / udu  
 

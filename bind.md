@@ -1,4 +1,4 @@
-# bind  => [[band]]  wend
+# bind  => [[band]]  wend  
 
 𔐠 bind bi'hand #LIGARE  
 
@@ -9,16 +9,16 @@
 𓊹𓏏𓂋𓏲𓆱 πⲛⲟⲩϯ panji بنديرة bandēra **banner** [banner](https://en.m.wiktionary.org/wiki/banner) [Bander](Bund) 󴔿 bind ⇔ 𓊾 󴔽  
 
 
-𒁉𒊑𒌅  bi-ri-tu  ≈
+𒁉𒊑𒌅  bi-ri-tu  ≈  
 𒁉𒊑𒋾 biⁿ-ri-ti bonds  
 𒁉𒊑𒌓  biⁿ-ri-tu  bonds  
-𒑙𒊑𒌓 biⁿri-tu bonds   @ Bein bilincs  vincolo béklyó więzy fetters
+𒑙𒊑𒌓 biⁿri-tu bonds   @ Bein bilincs  vincolo béklyó więzy fetters  
 
 Akk. 𒂊𒁁𒌅 	e'be-ṭu ebēţu ‘bind’   (𒁁 Bein [[𓃀]] )  
 ⇔   𒂊𒁉𒄷 	e-bi-ḫu a rope or girdle  
 
 
-ⲙⲟⲩⲣ , ⲙⲉⲣ, ⲙⲏⲣ, ⲙⲟⲣ- moore   𒑙 ambi 𒑙𒊑𒌓 µbi-ri
+ⲙⲟⲩⲣ , ⲙⲉⲣ, ⲙⲏⲣ, ⲙⲟⲣ- moore   𒑙 ambi 𒑙𒊑𒌓 µbi-ri  
 
 𓄲 𓄳 𓄴 𓄵 𓄶 𓄷  
 
@@ -74,9 +74,9 @@ bind ⇔ [[cord]]
 𒋆𒌅 rik-tu ⋍ right ⇔ writ?  
 𒋆𒌅 	will  
 
-# other notable roots
+# other notable roots  
 
-## rig [[𓌗]]
+## rig [[𓌗]]  
 𒋆𒋢 	rik-su rigging PIE √reyg- “to bind”  
 𒋆𒋢 	binding, bond, knot  
 
@@ -97,7 +97,7 @@ bind ⇔ [[cord]]
 𒇲;𒆷;𒇳 la₂;la;lal₂ la  to bind, binding  lotu lidh lier ligi lligar ligāre PIE √leyǵ “to bind” رَبَطَ rabaṭa ⇔ lasso  lligar ≈ nugar ⇔ yoke! <++  
 
 
-## zurren
+## zurren  
 zurgi ზურგი = [[back]] zurück #sꜣrꜣq sark@Tocharian > ʃark  ⇔ 𓋴𓐠𓂋 Rück:Grat  
 zurig ⇔ √ר־כ־ב r-c-b rück-up  
 𓌗 rig rigga ⇔ ligare (bind) ⇔ [[ride]]  
@@ -106,8 +106,8 @@ zurig ⇔ √ר־כ־ב r-c-b rück-up
 
 𒈀𒇲 ešela		¬Seil		#hanāqu;kalû;kamû "bound"  
 
-𒪸 UMBIN 𒌢
-𒪹 UMBIN1 umbinde
-𒪺 UMBIN2
+𒪸 UMBIN 𒌢  
+𒪹 UMBIN1 umbinde  
+𒪺 UMBIN2  
 
-𒃻𒇲 𒁀𒊏𒉈𒅔𒇲𒌍  niĝ2-la2 ba-ra-bi2-in-la2-eš not bound with bandages
+𒃻𒇲 𒁀𒊏𒉈𒅔𒇲𒌍  niĝ2-la2 ba-ra-bi2-in-la2-eš not bound with bandages  

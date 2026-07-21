@@ -1,16 +1,16 @@
-𓎟 𴄬
+𓎟 𴄬  
 [[𓎟]] = [[𒆗]] kall  [[𒌦]] kalam  𒅗𒆷𒈠 	ka-la-maⁿ כֹּל kol kéh₂ilos @ PIE allemann all  
-[[𓎟]] = [[𒆕]] kali olúkúlùkú kaːi  "Keil" vs Kerbe káː-k kuːmo common kún "full"
+[[𓎟]] = [[𒆕]] kali olúkúlùkú kaːi  "Keil" vs Kerbe káː-k kuːmo common kún "full"  
 [[𓎟]] = [[𒆸]] 𒆸𒆸 kilib kilib₃ [[total]]  
 
-all ողջ ołǰ [[whole]]
+all ողջ ołǰ [[whole]]  
 
-𐙂𐝁 𐙂𐘁 KU-RO kuro 𓎟 [[total]] only deciphered word, see there 𒌦 >
-𐀓𐀱𐀞	ku-su-pa	ξύμπαν > σύμπαν	whole  (co)sympan
+𐙂𐝁 𐙂𐘁 KU-RO kuro 𓎟 [[total]] only deciphered word, see there 𒌦 >  
+𐀓𐀱𐀞	ku-su-pa	ξύμπαν > σύμπαν	whole  (co)sympan  
 
-𒋡𒇺 qalis  ᑫalways
+𒋡𒇺 qalis  ᑫalways  
 
-全 quan ≈ 𓎟
+全 quan ≈ 𓎟  
 
 𓎟 pan | nap 𒆗 nap 𓎟 ≈ 𓋞 kal-du ☑  
 
@@ -18,9 +18,9 @@ all ողջ ołǰ [[whole]]
 
 𐌷𐌰𐌹𐌻𐍃  heilig / healed / healthy wealthy whole well < *kóh₂ilus*  
 
-𒄷𒋛 u₅, u5 "all" @ Sumerian
-𒄷𒋛 huʳsi "all" huʳs 𓂋 𓋴 𓋴  her összes
-𒌅 du₂	dù all~u, todos 
+𒄷𒋛 u₅, u5 "all" @ Sumerian  
+𒄷𒋛 huʳsi "all" huʳs 𓂋 𓋴 𓋴  her összes  
+𒌅 du₂	dù all⋍u, todos  
 
 𒀭𒊬 [[𒂵]]𒉌 𒈗𒌷, *Shar-kali-Sharri*   king of [[all]] kings  
 
@@ -33,7 +33,7 @@ hail halelujah
 kyrie eleison ἐλέησον eléēson  
 from ἐλεέω eleéō, “to have pity, to be merciful” PSM  
 
-https://en.wiktionary.org/wiki/all#Translations
+https://en.wiktionary.org/wiki/all#Translations  
 
-# ma.all
-𒂷 mal ≈𒈠 ma ≈ 𒋛 	 𒈠𒀠 ma-al mal malen! "fill, complete" <> paint ∊ pan
+# ma.all  
+𒂷 mal ≈𒈠 ma ≈ 𒋛 	 𒈠𒀠 ma-al mal malen! "fill, complete" ⇔ paint ∊ pan  

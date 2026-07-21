@@ -1,6 +1,6 @@
-man / mun = vir / wir ( 1PL plural form of "I") in Chadic German etc 
-𒁹 
-[[𒎙]] 𒌋𒌋 
+man / mun = vir / wir ( 1PL plural form of "I") in Chadic German etc  
+𒁹  
+[[𒎙]] 𒌋𒌋  
 
 𓀀 𓀁 𓀂 𓀃 𓀄 𓀅 𓀆 𓀇 𓀈 𓀉 𓀊 𓀋 𓀌 𓀍 𓀎 𓀏 𓀐 𓀑 𓀒 𓀓 𓀔 𓀕 𓀖 𓀗 𓀘 𓀙 𓀚 𓀛 𓀜 𓀝 𓀞 𓀟 𓀠 𓀡 𓀢 𓀣 𓀤 𓀥 𓀦 𓀧 𓀨 𓀩 𓀪 𓀫 𓀬  
 
@@ -9,26 +9,26 @@ man / mun = vir / wir ( 1PL plural form of "I") in Chadic German etc
 󳍉 󳍊 󳍋 󳍌 󳍍 󳍎 󳍏 󳍐 󳍑 󳍒  
 󳍓 󳑓 󳑔 󳑕 󳑖 󳑗 󳑘 󳑙 󳑚 󳑛 󳑜 󳑝 󳔁 󳔂 󳔃 󳔄 󳔅 󳔆 󳔇 󳔈 󳔉 󳅝 󳅞 󳅟 󳅠 󳅡  
 
-𐦀		A	aI @ Meroitic
-𐦂		I	/ hE!
+𐦀		A	aI @ Meroitic  
+𐦂		I	/ hE!  
 
 𒌋𒌋 MAN 𒎙  𒀭𒎙 = 𒀭𒌋𒌋 = 𒀭𒉽 = Mars = 𒀯𒌋𒌋𒈠  
 
 𒌋𒌋 MAN 𓀀 & women 𓁐 = 𒌍 𒌋𒌋 sin-niš gynes female  
 [[𒌋𒌋]] [[king]] & 𒌍 𒌋𒌋 queen ≈ [[gyne]]  
 
-𒆳 mãt < mont < mount 𜌓 ≈ 𓂸  in 𜊣 vs 𜊢𒊩  𜊡𒀭  "der Berg"
+𒆳 mãt < mont < mount 𜌓 ≈ 𓂸  in 𜊣 vs 𜊢𒊩  𜊡𒀭  "der Berg"  
 
 𒈫 𒐖 𒌋𒌋 "man" companion companion, partner  man 2ⁿᵈ 𒌋𒌋 #tappû 𒋰  
 
-𒌉 DUMUⁿ doman @ Zazaki @Turkey@IE !
+𒌉 DUMUⁿ doman @ Zazaki @Turkey@IE !  
 
 𒉇 NAM₂ 𒌋𒌋 MAN "lord"  
 
 𒉌𒉌	mu₅ni “man”	𒉌𒉌 i₃-li₂	ilí 𒉌𒉌 ≈ 𒇽 LÚ “man”	 ≈ mãli ≈	#amēlu “man”  
 
 𓏠 𓈖 𓃒 𓀸 ⲙⲁⲛⲉⲥⲱⲟⲩ man@ⲉⲥⲱⲟⲩ "sheep" => shepherd  
-𓏠 𓈖 𓏛 𓀀 | someone, so-and-so | man "one"; man; PIE *man-* "man, person"
+𓏠 𓈖 𓏛 𓀀 | someone, so-and-so | man "one"; man; PIE *man-* "man, person"  
 
 𓀀 man ⋍ andro 2nd partner of [[𓊹]] mono  
 𓀀 𓀀 men man@Pers me,my,mein,mine 𒈠𒅕 ma-ir "two" [[dual]] @ Elamite  
@@ -36,7 +36,7 @@ man / mun = vir / wir ( 1PL plural form of "I") in Chadic German etc
 𓀀 𓀀 𓀀 𓀀 𔖭𔖭𔖭𔖭 miⁿ 𓏠 macciT	manche™ "few" ≈ much many  
 𓀀 𓌙 మనిషి maniṣi மனிதன் maṉitaṉ "human" @ Dravidian  
 
-muArivadi “ArvadiAN Arvadite”
+muArivadi “ArvadiAN Arvadite”  
 
 𓂠 𓂟 𓀀  
 𒌣 umun Amun  "ruler" [[rex]] 𓇋 𓏠 𓈖 𓅆 right(hand) 𒅇𒈬𒌦 u₃-mu-un Ammon  
@@ -57,22 +57,22 @@ arē (pl. arisk) 'male individual' @ Brahui ⇔ Elamite 𒊒𒄴 ruh
 
 [[𓂜]] manu ≠ 𓇋 𓏠 もの𓈖 𓊿  
 
-𓍿 𓂋 𓀀 𓁐 𓏥 | man, mankind | #ṯr
-𓍿 𓂋 𓀀 𓁐 𓏥 𓊪 𓏲 | man, mankind | ἄνθρωπος ánthrōpos ?
+𓍿 𓂋 𓀀 𓁐 𓏥 | man, mankind | #ṯr  
+𓍿 𓂋 𓀀 𓁐 𓏥 𓊪 𓏲 | man, mankind | ἄνθρωπος ánthrōpos ?  
 
-𓍿 𓂋 𓀀 𓁐 𓏥 | man | geezer 𒄑𒍝 giš.za
+𓍿 𓂋 𓀀 𓁐 𓏥 | man | geezer 𒄑𒍝 giš.za  
 𒄑𒍝  ≈ 𒌦 < 𒍝 ṣa [[sir]] "man" #amēlu  
-𒌦 ≈ 𒆗𒉣 KAL.NUN #kalammu ᴷAllemannen "all man" 𓀀 <> 𒇽
-𒌦𒎌 ᵍnisi ᵐᵉnisi genus man "men"
+𒌦 ≈ 𒆗𒉣 KAL.NUN #kalammu ᴷAllemannen "all man" 𓀀 ⇔ 𒇽  
+𒌦𒎌 ᵍnisi ᵐᵉnisi genus man "men"  
 
 
-# man ⇔ manner
+# man ⇔ manner  
 instrumental [[ma]]-  
 
 𓅓 𓂙 𓈖 𓏏 𓊛 𓍘 𓇋 𓅆 | ferryman | maⁿ Kanute  
 
 
-# man ⇔ many ⇔ Menge
+# man ⇔ many ⇔ Menge  
 
 𓏠 𓈖 𓃒 𓀸 ⲙⲁⲛⲓ , ⲙⲁⲛⲉⲥⲱⲟⲩ manager man'of'sheep ⲉⲥⲱⲟⲩ sheep => shepherd  
 
@@ -149,7 +149,7 @@ https://maximumeffort.substack.com/p/a-brief-history-of-dik
 
 [[𓏛]] < nomen > [[NAM]] 𒉆 omen [[name]]  
 
-𓄤 𓆑 𓂋 𓀀 𓏥 | young men (of army), recruits | vīra man, hero, warrior [[new]]
+𓄤 𓆑 𓂋 𓀀 𓏥 | young men (of army), recruits | vīra man, hero, warrior [[new]]  
 
 man=bir 1  
 men=vir  
@@ -434,13 +434,13 @@ If a man has knocked out the tooth of a man of his own rank, his tooth will be k
 
 𓏏 𓇋 𓂇, 𓏏 𓅱 𓏏 𓀾 title  
 
-# pêre person
+# pêre person  
 𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 #ṯay taɣe, tae "der Mann" @ Hurrian ⇔ tiša:heart tiye:name  
 𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 | male, man | parai.sen पुरुष puruṣa පුරුෂ puruṣa < *pŕ̥Hṣas* “man”  
 𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 | male, man | parai.sen ἄρσην ᵖársēn ⇔ person pêre pria @ Malay  
 𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 | male, man | #ṯay πата ata ⇔ [[father]] π.taršuwa-ni @ Hurrian  
 
-# Herdsmen
+# Herdsmen  
 …  the knowledgeable of the herdsman reciting the boat song of water:  
 
 Water Song in The Herdman's Tale:  
@@ -464,8 +464,8 @@ Rest does not follow, maybe 𓂜 𓈖 𓃹 𓈖 𓊃 𓂋 𓅱 𓇋𓇋 𓂻 ⇔
 ⲣⲉϥⲙⲗⲁϧ   m. fighter < ⲙⲗⲁϧ , ⲉⲙⲗⲁϧ      fight,quarrel  ⇔ maloch? malik?  
 ⲣⲉϥⲙⲉⲛⲕ-   n. maker < ⲙⲁⲛⲕ ⲡ.ⲥ.ⲭ make  
 
-𒎙 man "king" ≈ 𒅇𒈬𒌦 u3-mu-un ùmun "Lord"
+𒎙 man "king" ≈ 𒅇𒈬𒌦 u3-mu-un ùmun "Lord"  
 
 
-𒅇 et & too ᵈu₃  in 𒅇𒁵;𒅇𒈬𒌦;𒌣	ᵈu₃-mun;ᵈu₃-mu-un	ᵈumun	#dāmu blood	⇔ Adam ܕܡܐ dəmā دَم
-𒅇𒁵 ùʳmun ≈ արիւն ariwn "blood" < darah < ᵈùʳmun @ man
+𒅇 et & too ᵈu₃  in 𒅇𒁵;𒅇𒈬𒌦;𒌣	ᵈu₃-mun;ᵈu₃-mu-un	ᵈumun	#dāmu blood	⇔ Adam ܕܡܐ dəmā دَم  
+𒅇𒁵 ùʳmun ≈ արիւն ariwn "blood" < darah < ᵈùʳmun @ man  

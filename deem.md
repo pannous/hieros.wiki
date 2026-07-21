@@ -1,4 +1,4 @@
-# deem obdúmat [[DOM]] doom ⇔ [[don]]
+# deem obdúmat [[DOM]] doom ⇔ [[don]]  
 
 𒁮 dam deem "believe" ≈ 𒌓 TAM τῑμάω tīmáō “honour” "to trust; to believe"  
 
@@ -41,5 +41,5 @@
 𓂧 𓅓 𓌪 𓀁 | pronounce, proclaim (name), mention (by name), be renowned (of office) | deem  
 𓂧 𓅓 𓋬 𓏛 | pronounce, proclaim (name), mention (by name), be renowned (of office) |  
 
-𒀭𒂍𒅎𒈨 dé-im-me deem, deify, hail
-𒌤𒅎𒈨 dé-im-me deem, deify, hail
+𒀭𒂍𒅎𒈨 dé-im-me deem, deify, hail  
+𒌤𒅎𒈨 dé-im-me deem, deify, hail  

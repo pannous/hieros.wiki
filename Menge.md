@@ -1,11 +1,11 @@
 𓏠 ⲙⲏϣ Menge  
 𓏠 [Numbers](Numbers) have a strong [𓏶](𓏶) M/N/BR component  
-𓏠 𓈖 𓐍 𓍊 𓏛 | potent, excellent | mnḫ manig mächtig "mighty"; PIE *magʰ-* "to be able"; might
+𓏠 𓈖 𓐍 𓍊 𓏛 | potent, excellent | mnḫ manig mächtig "mighty"; PIE *magʰ-* "to be able"; might  
 𓏠 𓈖 𓃒  
 
-manûm	/maˈnuːm/ "count" 𓂧 𓂩 𓂪 𓃆 𓂬 
+manûm	/maˈnuːm/ "count" 𓂧 𓂩 𓂪 𓃆 𓂬  
 
-曼 màn 皿 mǐn ming 又 [[manu]] [[moon]] 𓎔 𓎛 𓈗  µban 𓅱 𓃀 𓈖 𓇶 pan 𓃀 𓈖 𓈖 𓂺 
+曼 màn 皿 mǐn ming 又 [[manu]] [[moon]] 𓎔 𓎛 𓈗  µban 𓅱 𓃀 𓈖 𓇶 pan 𓃀 𓈖 𓈖 𓂺  
 
 𒌣 umun₂ [[main]] body, bulk, life-giving force 𓋹 𓈖 𓐍 ⲱⲛϧ umunḫ  
 
@@ -13,7 +13,7 @@ manûm	/maˈnuːm/ "count" 𓂧 𓂩 𓂪 𓃆 𓂬
 
 𒈨𒉌 mì-ni Menge [[numbers]]  
 
-𓎔 𓈗 #mḥʳ [[mar]] 满 mǎn [[many]] full flood 
+𓎔 𓈗 #mḥʳ [[mar]] 满 mǎn [[many]] full flood  
 
 𒆷 𒈨𒉌  𒇽𒂟𒎌 𒄑𒉼  
 la mì-ni LÚ.ERIM.MEŠ GIŠ.PAN  
@@ -21,7 +21,7 @@ countless archers
 
 𒈠𒆷 ma-la mal "however much"  
 
-𒆷𒈪𒉌 la¬me-ni innumerable
+𒆷𒈪𒉌 la¬me-ni innumerable  
 𒆷 𒈨𒉌 | countless | անհամար anhamar  বেশুমার beśumar 不∑ számtalan  
 𒆷 𒈨𒉌 | countless | αμέτρητος amétritos nenumărabil innumerable എണ്ണമറ്റ eṇṇamaṟṟa sin número  
 𒆷 𒈨𒉌 | countless | lukematon!  
@@ -29,7 +29,7 @@ countless archers
 ⲙⲁⲗⲗⲟⲛ more… ⇔ ameliorate  
 mostly M+N Mengen:  
 
-𓏠 𓈖 𒌦 UNᵍ ≈ UĜ₃ in 𒌦𒂊 UĜ₃ᵍe "the people" <> negro menge
+𓏠 𓈖 𒌦 UNᵍ ≈ UĜ₃ in 𒌦𒂊 UĜ₃ᵍe "the people" ⇔ negro menge  
 
 𓏠 Gemenge Menge mnnaw many @ Berber  
 
@@ -234,14 +234,14 @@ iii 52 I carried off substantial booty, (which was) without number,
 𒈬𒈾𒄴𒄭𒅖 mu-na-aḫ-ḫi-iš  
 𒈬𒈾𒄴𒄭𒅖 make prosper  
 
-𒌉𒐈𒀀𒀭 3 children 𓃹 -am3 
+𒌉𒐈𒀀𒀭 3 children 𓃹 -am3  
 
 
-𒈠𒄩𒊍 ma-ha-as
-𒈠𒄩𒊍 Numerous 
+𒈠𒄩𒊍 ma-ha-as  
+𒈠𒄩𒊍 Numerous  
 
 
-𒈬𒊻𒍝 mu-uz-za Masse ≈ Menge Menschen
-𒈬𒊻𒍝 the whole (of people)
+𒈬𒊻𒍝 mu-uz-za Masse ≈ Menge Menschen  
+𒈬𒊻𒍝 the whole (of people)  
 
-𒅎𒈠𒀭𒃻𒃻 im-ma-an-ĝar-ĝar made pile  √ menge
+𒅎𒈠𒀭𒃻𒃻 im-ma-an-ĝar-ĝar made pile  √ menge  

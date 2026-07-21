@@ -17,7 +17,7 @@
 𒐊𒃲𒇻𒌑𒅆 i-ḳal-lu-u2.ši iqallûši  
 𒐊𒃲𒇻𒌑𒅆 burn (a woman) ⇔ έγκαυ călŏr “heat” ⇔ Ikarus  
 
-# both
+# both  
 𒆠𒆷𒇷 𒋗𒉡 𒐊𒃲𒇻𒌑 𒋗𒉡𒋾  
 kalali  sunu i'ḳallū  sunt  
 all two shall be burned  
@@ -26,11 +26,11 @@ all two shall be burned
 
 𓏌 urn < vrn < fireⁿ brenn [[burn]]  
 
-𒅎𒆪𒌓 ᵡIM-QU-UTU cremate! √charm chemo-
+𒅎𒆪𒌓 ᵡIM-QU-UTU cremate! √charm chemo-  
 𒅎𒆪𒌓 ᵡIM-KU-bir₂  
-𒅎𒆪𒌓 burn
+𒅎𒆪𒌓 burn  
 
- adolere (“burn”)  altus (“high”)
+ adolere (“burn”)  altus (“high”)  
 
 
 
@@ -44,4 +44,4 @@ Avesta (Yasna 49.11, Vendidad 8:73–96):
 •	Strongly forbids cremation, considering fire sacred.  
 •	This prohibition reflects a religious reform by Zarathustra (⋍1200–1000 BCE), likely opposing an older cremation tradition.  
 
-𒌓 𒂇𒂇𒁕 𒉈𒈪𒂔𒈾 ʰud mir-mir-da ʰizi-ĝi6-edin-na The midday heat burns
+𒌓 𒂇𒂇𒁕 𒉈𒈪𒂔𒈾 ʰud mir-mir-da ʰizi-ĝi6-edin-na The midday heat burns  

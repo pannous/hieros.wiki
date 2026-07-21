@@ -1,31 +1,31 @@
-# guerre
+# guerre  
 
 𒉽 KUR₂ (Kreuz/cross/guerre) ⚔ 𒄈 [GÍR](GER)  
 
 𓋴 𓂋 𓃱 𓀁 𓂚 𓀜 | challenge to battle | guerre ≈ giraffe ≈ anGriff  
 
-𐇮 𓅄 •kur krieg > hor hawk
+𐇮 𓅄 •kur krieg > hor hawk  
 
 𐎌𐎗𐎗 šrr "enemy"  𒂟 zirati  
 
 𒉬 akar	 a'gear "armor" @ guerre Akk. 𒀊𒈛𒌅 	ap-luḫ-tu apluhtu  
 
 𒃪 GA₂×U guerre Krieg "battle"  warre > war ula₂ #ula₂  
-𒂿 GÁʳBAD  guerre "battle" #sabad₂  GÁ > SA
+𒂿 GÁʳBAD  guerre "battle" #sabad₂  GÁ > SA  
 
-𒄥 GUR Göre kurio guerrero warrior
+𒄥 GUR Göre kurio guerrero warrior  
 
 𒄥 ≈ 𒄨 = 𒆗  g̃uruš Göre kurio 𓂓 KAR "young man, adult male worker"  
 
-𒄥𒁲 qur-di great might <> 𒁍 SÍR 𓋴𓂋𓏮𓃱  Kraft guerre Kurd
+𒄥𒁲 qur-di great might ⇔ 𒁍 SÍR 𓋴𓂋𓏮𓃱  Kraft guerre Kurd  
 
-𒅈 ĝuruš [𒆗](https://github.com/pannous/hieros/wiki/%F0%92%86%97) Kurios @ [[guerre]]
+𒅈 ĝuruš [𒆗](https://github.com/pannous/hieros/wiki/%F0%92%86%97) Kurios @ [[guerre]]  
 
 𒄯 ᵍḪAR guerre in 𒄯𒊏𒀭 ᵍḫar-ra-an  "campaign"  
 
 𒄑𒀉𒃸 ĝeš'a₂kar₂ = 𒉬 akar "gear"  
 
-𓐍 𓊪 𓈙 | battle | Turk. kapak <> ḫpš Kerb-beil "notched axe"; Baltic kirvis "axe"; 
+𓐍 𓊪 𓈙 | battle | Turk. kapak ⇔ ḫpš Kerb-beil "notched axe"; Baltic kirvis "axe";  
 
 [[𒆕]] KAK ≈ Krieg in 𒄑𒆕 Kriegsgerät [[weapon]] 𒅗𒀝𒆕 #kakku цирхъ cirq [[guerre]]  
 
@@ -33,17 +33,17 @@
 
 𒂆 𒂇 āšĝar 𒍏𒀉𒀸𒃻 axe  
 
-𒄑𒆪 ʕES'KUʳ  عسكري ʕaskari аскер asker "soldier" ☑
+𒄑𒆪 ʕES'KUʳ  عسكري ʕaskari аскер asker "soldier" ☑  
 
-𒄑𒆪 #kakki စစ်သား cacsa: "soldier" ☑
+𒄑𒆪 #kakki စစ်သား cacsa: "soldier" ☑  
 
-𒄑𒆪 •kaʳkiʳ  черӱчи čerüči ᠴᠡᠷᠢᠭ čerig Krieger חַיָּל
+𒄑𒆪 •kaʳkiʳ  черӱчи čerüči ᠴᠡᠷᠢᠭ čerig Krieger חַיָּל  
 
-𓅱 𓂝 𓅱 𓂡 | warriors | kakki 𒄑𒆪 Krieger черӱчи čerüči 𒉽 ⚔ 𒄈 guerre > war 𓅱 ᶜwo 
+𓅱 𓂝 𓅱 𓂡 | warriors | kakki 𒄑𒆪 Krieger черӱчи čerüči 𒉽 ⚔ 𒄈 guerre > war 𓅱 ᶜwo  
 
 𒍽 ≈ 𓃗 घोड़ा ghoṛāˢ 𓎼 𓄿 𓍯 𓄿 𓄛  𓏪  Ghauras 𓃗  “horse“ ⇔ γοργός gorgós उग्र  [[𒀲]][[𒆳]][[𒊏]] kur+ra  
 
-𒉠 #qabal 𒂵𒁀𒀠 gaʳba-al qabal 𒂵𒁀𒀠 Kabale, cabal, strife [[guerre]]
+𒉠 #qabal 𒂵𒁀𒀠 gaʳba-al qabal 𒂵𒁀𒀠 Kabale, cabal, strife [[guerre]]  
 
 𒂟𒍽 battle #ᵍerimhuš  
 
@@ -64,8 +64,8 @@
 𒃼𒊏𒁺𒌝 gar-ra-du-um qarrādum "warrior"  
 
 𒃸 KAR₂ ≈ guerre in  
-𒂇𒃸;𒂆𒃸  aga-kar₂;aga₃kar₂ aga kar #kalû ;  kaşāru    "conquer; surround; besiege; to defeat;"  <> axe gear 		
-𒂇𒃸𒋧	agakar sig  besiege <> sig₁₀ ≈ Sieg		
+𒂇𒃸;𒂆𒃸  aga-kar₂;aga₃kar₂ aga kar #kalû ;  kaşāru    "conquer; surround; besiege; to defeat;"  ⇔ axe gear  
+𒂇𒃸𒋧	agakar sig  besiege ⇔ sig₁₀ ≈ Sieg  
 
 
 𒈙	GUG5 "Krieg, Kampf" (𒈗 King vs King)  
@@ -76,9 +76,9 @@
 akar	¿ 	gear "armor" @ guerre Akk. 𒀊𒈛𒌅 	ap-luḫ-tu apluhtu  
 akar  ¿   gear "util"  
 
-𓄤 𓆑 𓂋 𓀀 𓏥 | young men (of army), recruits | g̃e.vīra vir war man, hero, warrior <> new nvictory
+𓄤 𓆑 𓂋 𓀀 𓏥 | young men (of army), recruits | g̃e.vīra vir war man, hero, warrior ⇔ new nvictory  
 
-# guerre & gram
+# guerre & gram  
 𓈍 𓂝 𓏲 𓆱 𓏥 | weapons, arms | 𓂝 𓏲 arms!  
 
 𓈍 𓂝 𓂋 𓂡 | rage | •curiva ≈ zuřivost  
@@ -154,15 +154,15 @@ guerre < courir •𓐍𓂻 < [[circle]]
 𓎡 𓆑 𓂝 𓅱 | warrior | Kapthar ⇔ Kämpfer ++  
 𓎡 𓆑 𓂝 𓁹 | warrior | kephayn ⇔ captain ++ 𓆑 phyton ok  
 
-𒆠𒆘	garaš₂	garaš	military camp 	guerre 𓊖 Kreis		
-𒆠𒆘	karaš	karaš	military camp	•Kreis @Kriegs guerre		#karāšu 
-≈
-𒅗𒊏𒋗 	ka-ra-šu
-𒅗𒊏𒋗 	catastrophe, disaster, leek, military camp
+𒆠𒆘	garaš₂	garaš	military camp 	guerre 𓊖 Kreis  
+𒆠𒆘	karaš	karaš	military camp	•Kreis @Kriegs guerre		#karāšu  
+≈  
+𒅗𒊏𒋗 	ka-ra-šu  
+𒅗𒊏𒋗 	catastrophe, disaster, leek, military camp  
 
-𒃮𒊑 gab-riᵛ Gegner "rival"
+𒃮𒊑 gab-riᵛ Gegner "rival"  
 
-𒄑𒐼 𒐼𒁕𒋾 gišsaʳ sadati "war seat" chariot
+𒄑𒐼 𒐼𒁕𒋾 gišsaʳ sadati "war seat" chariot  
 
-𒅅𒆠𒊒 ik-ki-ru
-𒅅𒆠𒊒 revolt, deny, disagree ≈ ärger? √guerre
+𒅅𒆠𒊒 ik-ki-ru  
+𒅅𒆠𒊒 revolt, deny, disagree ≈ ärger? √guerre  

@@ -2,9 +2,9 @@
 𓁹 ⇔ 𒄿𒉡 	eyeⁿ, job  
 𓁹 ⲓⲣⲓ [[faire]]  
 
-𓏴 𓀜 macı maker in 𓌦 𓏏 𓐍 𓏴 𓀜   Turkish: dokumacı see [[tuch]]-maker
+𓏴 𓀜 macı maker in 𓌦 𓏏 𓐍 𓏴 𓀜   Turkish: dokumacı see [[tuch]]-maker  
 
-𒈮 MUG might ≈ 𓍊 mönktum 'potence'   𓌂 𓀭 <> PIE *mag* *meh₂gʰ-* (able) > magic machine
+𒈮 MUG might ≈ 𓍊 mönktum 'potence'   𓌂 𓀭 ⇔ PIE *mag* *meh₂gʰ-* (able) > magic machine  
 
 𒈠 MA ≈ 目	 mù ≈ 𓁹 moy/mir in -𒈠 [[make]] [[𒈠]] suffix [[𓌵]]  
 
@@ -35,12 +35,12 @@ mai- Hausa adjective prefix:  mai dauɗa = dirty
 [marr](https://en.wiktionary.org/wiki/marr#Albanian)  
 
 
-ⲣⲉϥ-  𐀪- see human [[man]]
-ⲣⲉϥⲑⲓϧⲓ   m. drunkard < ⲑⲓϧⲓ 𓏏 𓐍 𓏌 𓀜 | be drunk | dösig be'takelt ↔ tequilla ↔ torkeln sick thick
-ⲣⲉϥⲙⲗⲁϧ   m. fighter < ⲙⲗⲁϧ , ⲉⲙⲗⲁϧ      fight,quarrel  <> maloch? malik?
-ⲣⲉϥⲙⲉⲛⲕ-   n. maker < ⲙⲁⲛⲕ ⲙⲟⲛⲕ ⲡ.ⲥ.ⲭ make 
-ⲙⲁⲛⲕϩⲁⲧ 	 m. silversmith
-ⲙⲁⲛⲕⲁⲛⲟⲛ ⳼ ⲙⲁⲍⲍⲁⲛⲟⲛ 	 catapult cannon ++
+ⲣⲉϥ-  𐀪- see human [[man]]  
+ⲣⲉϥⲑⲓϧⲓ   m. drunkard < ⲑⲓϧⲓ 𓏏 𓐍 𓏌 𓀜 | be drunk | dösig be'takelt ↔ tequilla ↔ torkeln sick thick  
+ⲣⲉϥⲙⲗⲁϧ   m. fighter < ⲙⲗⲁϧ , ⲉⲙⲗⲁϧ      fight,quarrel  ⇔ maloch? malik?  
+ⲣⲉϥⲙⲉⲛⲕ-   n. maker < ⲙⲁⲛⲕ ⲙⲟⲛⲕ ⲡ.ⲥ.ⲭ make  
+ⲙⲁⲛⲕϩⲁⲧ 	 m. silversmith  
+ⲙⲁⲛⲕⲁⲛⲟⲛ ⳼ ⲙⲁⲍⲍⲁⲛⲟⲛ 	 catapult cannon ++  
 
 -𒈠 -ma -𒈦 -maš 𒎌 @ Elamite  
 𒋻𒈠 terminate  
@@ -52,7 +52,7 @@ mai- Hausa adjective prefix:  mai dauɗa = dirty
 marr frymë  ⋍ make breath ⇔ πνεῦμα  [[RN]]  
 
 
-# bound suffix -𓅓
+# bound suffix -𓅓  
 -mak -mek -ma as bound verb form:  
 𓈝 𓅓 𓂻  S-ar.ma 𔑙 /SARMA/ 𔑚 /SARMA₂/ ⇔ [[march]]  𓐛 𓊃 𓂻 march  
 𓋴 𓆓 𓄔 𓅓 #sḏmᵃ hear < 𓄔 /tummān/ 𒌈𒈠𒀀𒀭 ear@Luwian [[causative]]  
@@ -77,10 +77,10 @@ süpürmək sauber-mach sweep
 A rare reflection of the common -mak (make) suffix may be found in  
 𒋾𒆪𒋾𒆪𒈠𒂊	ti-ku-ti-ku-ma-e	tikutikumae	bird-cry  
 
-𓏲 𓆼 𓄿 𓅪 | be foolish | wḥꜣ | ulkig "comical"; Arab. أحمق aḥmaq "foolish"
+𓏲 𓆼 𓄿 𓅪 | be foolish | wḥꜣ | ulkig "comical"; Arab. أحمق aḥmaq "foolish"  
 
-𒈪 MI.GIG [[make]] in 𒌑𒍝𒄠𒈪 verb za-am-miᵏ ցամաք żʰɑmɑkʰ "dry" @ Samash 
+𒈪 MI.GIG [[make]] in 𒌑𒍝𒄠𒈪 verb za-am-miᵏ ցամաք żʰɑmɑkʰ "dry" @ Samash  
 
 
-𒄢 𒇻 	gul-lu / 𒄢𒆷 gul-la kill(ed)  destroy(ed) =>
-𒈬𒁕𒄢 mu-da-gul made kill "Has been destroyed."
+𒄢 𒇻 	gul-lu / 𒄢𒆷 gul-la kill(ed)  destroy(ed) =>  
+𒈬𒁕𒄢 mu-da-gul made kill "Has been destroyed."  

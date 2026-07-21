@@ -2,16 +2,16 @@
 
 𓏠 𓈖 𓃒  ≈ 󱁕 𔒁 𔑾 miⁿ  
 
-𓉧 mansion 𒤋 MEN 𒤌 MEN 𒃞 MEN 𒤍 MES mesa 𒤎 MIR 𒤏 MIR Mayor
+𓉧 mansion 𒤋 MEN 𒤌 MEN 𒃞 MEN 𒤍 MES mesa 𒤎 MIR 𒤏 MIR Mayor  
 𓉧 mason maison 𓉔 ⋍ mansion manzil@AR 𓉧 ⲙⲟⲛⲏ < ⲙⲁ ⲛⲟⲩⲱϩ > מָעוֹן ma'ón  
 𓉧 ⲙⲁⲛ- 𓅓 gerund locative, e.g. monastry  
 𓉧 ⲙⲁⲛⲥⲱⲛϩ 	 m. place of binding, prison ϫⲓⲛⲥⲱⲛϩ 	 m. binding, ⲥⲟⲛϩ⳼ ↔ ⲥⲱⲛϩ 	 to bind  
 
-𓉧 / 𓏠 𓈖 𓃒 mi-ni-in-ga mininga minīnga "sheepfold"
+𓉧 / 𓏠 𓈖 𓃒 mi-ni-in-ga mininga minīnga "sheepfold"  
 
-𓄣 闷 [[mind]] myslь “idea, thought” 
+𓄣 闷 [[mind]] myslь “idea, thought”  
 
-𓌃 𓂧 mot mythos מלתא melthā meltho "word" < #mn̩d < [[mund]] [[mind]] [[manu]] 𓂧 
+𓌃 𓂧 mot mythos מלתא melthā meltho "word" < #mn̩d < [[mund]] [[mind]] [[manu]] 𓂧  
 
 [[𓄣]] -men noun-forming suffix ⇔ manner [[ment]] [[𒎌]] mes e.g. bitumen  
 
@@ -26,7 +26,7 @@
 
 [[𒃞]] MEN •gmen g+m+en  
 
-[[min]] / [[men]] 门門  [[dual]] dolmen 闷 𓄣 [[mind]]
+[[min]] / [[men]] 门門  [[dual]] dolmen 闷 𓄣 [[mind]]  
 
 [[𒈫]] MIN 门 門 [[menge]] [[2]]  
 
@@ -35,10 +35,10 @@
 𒈨𒁲𒇻 	me-de-lu  
 𒈨𒁲𒇻 	bar, bolt  
 
-# [[manner]]
+# [[manner]]  
 
 𒁍𒉡 	bu-nu | appearance, face | φαινό in phenomena φαινόμενον phenomenon  
 
-𒌝𒈬𒄣 um-mu-qu deep-thinking
+𒌝𒈬𒄣 um-mu-qu deep-thinking  
 
-μένος (ménos) “strength, force.”  men-, “to think, be strong”
+μένος (ménos) “strength, force.”  men-, “to think, be strong”  

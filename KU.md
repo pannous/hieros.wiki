@@ -1,11 +1,11 @@
-𜑳	ku 𜐺 kuʳ [[kur]]
-𒆪 𒢥 𒢦 𒢧 KU Krug 
-𒄩 𒢪 𒢫 𒢬 𒢭 KU₂ cod
+𜑳	ku 𜐺 kuʳ [[kur]]  
+𒆪 𒢥 𒢦 𒢧 KU Krug  
+𒄩 𒢪 𒢫 𒢬 𒢭 KU₂ cod  
 𒆬 𒢨 KU₃ KÙ KUʳ  
 
-𒆳 𒢮 𒢯 𒢰 𒢱 𒢲 KUR
+𒆳 𒢮 𒢯 𒢰 𒢱 𒢲 KUR  
 
-KA 𒅗
+KA 𒅗  
 ŠAR 𒊬 < •[[SCAR]] (in) scribe  सब्ज़ sabz  
 ḪI | [[𒄭]] | ≠ [[𒆸]]  
 
@@ -22,7 +22,7 @@ Sumerian (𒅴[[𒆪]] EME.KU "pheme of Kur" 𒆪...𒂠 also with 2/3 middle st
 
 𒁺  
 
-K   | [[𒋡]] |   
+K   | [[𒋡]] |  
 KU	|	[[𒆪]] |  
 KA | [[𒅗]] | KU₂ kǒu 口 𒊨 kuš₂ 𒅴 kʲap@Luri Klappe "mouth"  
 KAL | 𒆗 | 𒄥 GUR 𒄨 GA2 confusion !  

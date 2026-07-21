@@ -13,12 +13,12 @@
 -𜑐 suffix -ich 𔕙 -ḫ [[ego]] I! :  
 -𜎗 suffix -X like Asterix≈/Asterich/!  
 
-# ego < enkwo / mego
+# ego < enkwo / mego  
 𒀀𒈾𒆪 a-na-ku  
 
-𒈨𒂊 meᵍe mich m'ego
+𒈨𒂊 meᵍe mich m'ego  
 
-[[𓁹]] maako  mayk
+[[𓁹]] maako  mayk  
 
 [[𓁹]] me=ego/eye/I  
 [[𓁹]] -oj Albanian verb suffix  
@@ -61,7 +61,7 @@ Hungarian ego:
 
 https://en.wiktionary.org/wiki/Appendix:Hungarian_possessive_suffixes  
 
-# wo we wir   connected to ich ego via
+# wo we wir   connected to ich ego via  
 𜏼𜑐𜑞𜏳 suhter "cabinet" save<ша́фа šáfa< שאַפֿע shafe שאַפֿקע shafke < szafa  
 
 
@@ -75,7 +75,7 @@ König "I, king"
 Könit "You, king"  
 Köner "He, king"  
 
-𒅀 YA •ih-ah @ 𓃘 ḥimār because of 𒄿 ᶜIᵐ
+𒅀 YA •ih-ah @ 𓃘 ḥimār because of 𒄿 ᶜIᵐ  
 
-𒆠𒀀𒄠 ki-a-am 
-𒆠𒀀𒄠 "even I"  (G!)
+𒆠𒀀𒄠 ki-a-am  
+𒆠𒀀𒄠 "even I"  (G!)  

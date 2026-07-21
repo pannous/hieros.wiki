@@ -1,10 +1,10 @@
-# cosmos
+# cosmos  
 
-𓇯 Air
-𓊃 «zement» timen  𒁴 𒈨𒂗  tim-me-en™ tim-mi-in #timin •timber zimmer təməl θεμέλῐος "foundation"
-𓇾 Terre
-𓎟    𓎸 𓋬 cosm 𓋴 𓌳 𓄿 𓄥 𓏜 ?
-𓈋
+𓇯 Air  
+𓊃 «zement» timen  𒁴 𒈨𒂗  tim-me-en™ tim-mi-in #timin •timber zimmer təməl θεμέλῐος "foundation"  
+𓇾 Terre  
+𓎟    𓎸 𓋬 cosm 𓋴 𓌳 𓄿 𓄥 𓏜 ?  
+𓈋  
 
 𒆧 𒆳 kiš-mat kišmat cosmos  
 
@@ -24,7 +24,7 @@
 
 𒆜𒐋  zikura [[circle]] "earth" #erşetu  
 
-𓊃 «zement» timen  𒁴𒈨𒂗  tim-me-en™ tim-mi-in #timin •timber zimmer təməl θεμέλῐος "foundation"
+𓊃 «zement» timen  𒁴𒈨𒂗  tim-me-en™ tim-mi-in #timin •timber zimmer təməl θεμέλῐος "foundation"  
 
 
 𒇉 engur “underground (waters)” 𒀀𒇉  ID₂ water nārum  
@@ -181,7 +181,7 @@ Uruk-period worldview: water enables agriculture and animal husbandry, thus feed
 𒆧𒊭𒌅   kiš-ušmû-tu cosmos  
 𒆧𒊭𒌅   totality, world  
 
-𒆧𒐼𒋾 kis-saᵐti "nations" (≈𒍨)
+𒆧𒐼𒋾 kis-saᵐti "nations" (≈𒍨)  
 
 𒆧 𒆳 𒅕𒋛𒋾    kiš-šat er-se-ti | totality, world  
 𒆧𒆳𒅕𒋛𒋾    kiš-šat er-se-ti | 𒆧𒆠  Kish earth  
@@ -191,14 +191,14 @@ Uruk-period worldview: water enables agriculture and animal husbandry, thus feed
 𒆧𒆳𒅕𒋛𒋾    kiš-šat ⇔ 世界 sṳ-kie  
 𒆧𒆳𒅕𒋛𒋾    kiš-mat kišmat ⲕⲟⲥⲙⲟⲥ κόσμος cosmos [[𒆳]]  
 
-𒆧𒐼𒋾 kis-saᵐti "nations" (≈𒍨)
+𒆧𒐼𒋾 kis-saᵐti "nations" (≈𒍨)  
 
 
 𒌋𒂵 zahān 𓊃 ≈  𒌑𒋫𒄴 u-ta-ah utu 𒌓 ≈ 𒊓𒈬𒌋 sa-mu-u ˢHimmel sky heavens  
 
 𒀭𒁹𒀭 [[street]] visually [[milky way]] 𒋻 callaˣ ≈ galaxis  @ [[cosmos]] ?  
 
-# other possible galactic identifications
+# other possible galactic identifications  
 
 𒌶 URIN orion? (hunter) ⇔ 𒌨𒉏  
 
@@ -211,8 +211,8 @@ Uruk-period worldview: water enables agriculture and animal husbandry, thus feed
 𒆣 kislah₂ 𒆠𒌓 kislah 𒆠𒆗 kislah₃   uncultivated, uninhabited, cleared land; empty house lot  
 
 Tripartite [cosmology](cosmos) in Tengrism Trinity [𓈉](𓈉)[𓇾](𓇾)  
-"Mongke Tengri" "Eternal Heaven"
-Etügen Eje "Mother Earth"
-Tamag Tam Tiamat "Underworld
+"Mongke Tengri" "Eternal Heaven"  
+Etügen Eje "Mother Earth"  
+Tamag Tam Tiamat "Underworld  
 
-𒀭𒈾 𒌫𒁀 𒅤 an-na ur2-ba kana6 "at it's horizon"
+𒀭𒈾 𒌫𒁀 𒅤 an-na ur2-ba kana6 "at it's horizon"  

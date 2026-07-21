@@ -1,8 +1,8 @@
 [[Geo]] [[Geb]] [[𓅠]] ge- 𐌲𐌰- გა- 𐍅𐌰- ver ubiquitive [[causative]] prefix  
 
-𓋴- Γ ge
+𓋴- Γ ge  
 
-𒅅 ig- ik- ex- -ige- 
+𒅅 ig- ik- ex- -ige-  
 
 𒌋 GE₁₄  𒁹 𒀹 𒀸 𒍻 ge3 … gash [[graph]] copy ⇔  
 
@@ -83,19 +83,19 @@ Definative reanalysis between bud, पत्ता pattā पत्ती pattī
 𒄩𒆷𒀝 ḫa-la-aḳ lack  
 𒄩𒆷𒀝 loss (of city)  
 
-𓋴 𓃀 𓐍 𓏏 𓉵 | pectoral |s'pectoral <> 𓍑 𓅱 𓆦 ?
+𓋴 𓃀 𓐍 𓏏 𓉵 | pectoral |s'pectoral ⇔ 𓍑 𓅱 𓆦 ?  
 
-𓐍 𓃀 𓋴 𓇋 𓇋 𓄢  [[Ge]]Puschel պոչ 	počʿ pɔt͡ʃʰ <> Buschel / Büschel "tail"
+𓐍 𓃀 𓋴 𓇋 𓇋 𓄢  [[Ge]]Puschel պոչ 	počʿ pɔt͡ʃʰ ⇔ Buschel / Büschel "tail"  
 
-𓋴 𓈖 𓏏 | knot | •ge-not Lat. nodus "knot"; PIE *ned-* "to bind, knot"; net; Netz; νῆμα nēma "thread" 
+𓋴 𓈖 𓏏 | knot | •ge-not Lat. nodus "knot"; PIE *ned-* "to bind, knot"; net; Netz; νῆμα nēma "thread"  
 
 
 𓐛 𓊃 𓂻 | speed, run | 1. maschier  [[march]]  
-𓎼 𓋴 𓐛 𓏏 𓂻 | speed, run, course | course [[Ge]]-... ?
+𓎼 𓋴 𓐛 𓏏 𓂻 | speed, run, course | course [[Ge]]-... ?  
 
-𒄑𒂞 GIŠ.ERIN GeRinde ≈ عَارِضَة f ʕāriḍa "plank"
+𒄑𒂞 GIŠ.ERIN GeRinde ≈ عَارِضَة f ʕāriḍa "plank"  
 
 
-# 𒂊 	ᵇe  be- [[ge]]- praefix shift
-𒂊𒅆𒅕 ᵇe-si-irᵍ 
-𒂊𒅆𒅕 besiege
+# 𒂊 	ᵇe  be- [[ge]]- praefix shift  
+𒂊𒅆𒅕 ᵇe-si-irᵍ  
+𒂊𒅆𒅕 besiege  

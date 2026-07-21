@@ -1,10 +1,10 @@
 𓃒 𒋫 𓈋 ⇔ 𓃾 𓄀 𓃒 𓃓 𓃽 𒋫 [[Taur]]/[[cattle]] [[𒄞]] gudeal [[cow]]® үгеҙ ügeð  𓃖 𓃕  
 
-𔑼 𔒁 𔒃 𔑺 𔑾 𔒀 𔑻 Vieh 𔑿 Muh 𓏠 𓈖 𓃒 ≠ 𓃝 [[bull]] ≠ [[bock]] 𓃜
+𔑼 𔒁 𔒃 𔑺 𔑾 𔒀 𔑻 Vieh 𔑿 Muh 𓏠 𓈖 𓃒 ≠ 𓃝 [[bull]] ≠ [[bock]] 𓃜  
 
-𒠖 𒠗 𒠘 𒠙 𒠚 𒠛 𒠜 𒠝 𒄊 GIR₃
+𒠖 𒠗 𒠘 𒠙 𒠚 𒠛 𒠜 𒠝 𒄊 GIR₃  
 
-# Taurᵘˢ  [[𒋫]] [[☽]] [[𓄋]] 󲁢 󲁣 [[𐘄]] TO 𐀵 toʳ
+# Taurᵘˢ  [[𒋫]] [[☽]] [[𓄋]] 󲁢 󲁣 [[𐘄]] TO 𐀵 toʳ  
 
 𒋼 ≈ 𓃾 𓄀 in 𒋼𒋼 η Tauri …  
 
@@ -14,9 +14,9 @@ Taur ⇔ 𓂧 𓂋 𓄛 𓄜 𓄝 Tier 𒋾 TIʳ 𐠯 ti ≈ 󲀕 󲀖 󲀗 tîr
 
 [[𒋫]] [[𒀫]] ZUR < Taur 𓃒 𒆳𒀫𒊑  KUR.ṣur-ri Tyre ⇔ Stier  
 
-𓄜 ≈ 𒋾𒆷	tila; ti-la теля́ teljá теле teľa teļš vitulus, vitula, vitellus, vitella "calf" < taur
+𓄜 ≈ 𒋾𒆷	tila; ti-la теля́ teljá теле teľa teļš vitulus, vitula, vitellus, vitella "calf" < taur  
 
-𒚵 AMAR·TAR 𒀫 būru ≈ 𒊒 RU ≈ 𒚴 AMARᵘ ≈ 𒈥 MARᵘ in [[Proto-Cuneiform]]  𒚶
+𒚵 AMAR·TAR 𒀫 būru ≈ 𒊒 RU ≈ 𒚴 AMARᵘ ≈ 𒈥 MARᵘ in [[Proto-Cuneiform]]  𒚶  
 
 Taurᵘˢ ≈ Saurᵘˢ 𓂧 𓂋 𓄛 [[𓆈]] “Beast”  ⇔ bos 𓃾 [[Tier]]  
 
@@ -130,7 +130,7 @@ Unusual consistent reading 𓌻 AmaTa ?
 ⲧⲱⲣϣ tuschreϣ 𓂧 𓈙 𓂋 𓅟 red  (ⲱ soft ∑ ok)  
 ⲧⲱⲣϣ tomars   𓏏 𓄟 𓋴 𓏞 𓏜 de.mars ⲙⲟⲣϣ red ☑  
 
-# [[cheese]]
+# [[cheese]]  
 τυρί tyrí τυρός turós 𐀶-𐀫	tu-ro	Mycenaean: 𐀶𐁊 tu-ryo 𐂤 sīrs  
 
 Taur ⇔ Bauer > bull  
@@ -195,24 +195,24 @@ alpha 𐤀𐤋𐤐 ʾlp al'phallos [[𓂹]]
 
 𒋩𒇀𒃻𒍇 ŠUR-GIGIR-ša₂-ULU₃  𒋩 ŠUR ≈ ša₂uru17 ≈ ζ Tauri  
 
-𒉺𒁣	rig₁₀  	sheepfold, animal stall	*rik-* (“to bind”)		#isru;tarbaşu :
-𒉣𒇬;𒂍𒉣𒇬	tur₃;e₂ tur₃ 	tur 𓃓	animal stall < stier store ≈es'tur	#tarbaşu תָּא taʳ  <> آخور âxur
+𒉺𒁣	rig₁₀  	sheepfold, animal stall	*rik-* (“to bind”)		#isru;tarbaşu :  
+𒉣𒇬;𒂍𒉣𒇬	tur₃;e₂ tur₃ 	tur 𓃓	animal stall < stier store ≈es'tur	#tarbaşu תָּא taʳ  ⇔ آخور âxur  
 𒂍𒉣𒇬 e₂ tur₃ ≈ étable < tabir 𓏏 𓊪 𓇋 𓅱 𓃒 | ox |  Tapir > ταῦρος > távros > Taur > 𒋗𒌑𒊒 šūru cowr < capri:cattle  
 
-tavern < tabernaculum 𓎓 𓏏 𓉐 [[tent]] 𓄚 𓈖 𓋳 "tent" 𓎛 𓏏 𓍔 or [[hut]] 𓉗
+tavern < tabernaculum 𓎓 𓏏 𓉐 [[tent]] 𓄚 𓈖 𓋳 "tent" 𓎛 𓏏 𓍔 or [[hut]] 𓉗  
 
-𒋻𒁀𒋢 	tar-ba-su Tier base 
-𒋻𒁀𒋢 	animal stall <> staple stapel(feld)
+𒋻𒁀𒋢 	tar-ba-su Tier base  
+𒋻𒁀𒋢 	animal stall ⇔ staple stapel(feld)  
 
-𒁭;𒁦	utuwa;utuwa₂	stud ((male) animal kept for breeding)	<> Stute  siitoseläin (fi); siitoskarja 		#puhālu 
+𒁭;𒁦	utuwa;utuwa₂	stud ((male) animal kept for breeding)	⇔ Stute  siitoseläin (fi); siitoskarja 		#puhālu  
 
 
-𒇟	šuš₅	bedding or feed for animals	@sus Streu < s'taur < stratum		#zirqu 
-𒋢𒋛𒅅	su-si-ig	susig	animal flayer	excoriātor scorticatore sintér  šȋnter Schinder corium #šusikkum 
+𒇟	šuš₅	bedding or feed for animals	@sus Streu < s'taur < stratum		#zirqu  
+𒋢𒋛𒅅	su-si-ig	susig	animal flayer	excoriātor scorticatore sintér  šȋnter Schinder corium #šusikkum  
 
-𒇲 ;𒂟	sur₅;surₓ to harness, tie up; suspend; harness tea	𒂡 šir₃ serra zerren 𒊬𒁳𒁍 šar… harness #šuqallulu 
+𒇲 ;𒂟	sur₅;surₓ to harness, tie up; suspend; harness tea	𒂡 šir₃ serra zerren 𒊬𒁳𒁍 šar… harness #šuqallulu  
 
-𒋼𒀀𒋰𒁍 	kar-tap-puʳ <> 𓏏 𓊪 𓇋 𓅱 𓃒
-𒋼𒀀𒋰𒁍 	(animal) driver
+𒋼𒀀𒋰𒁍 	kar-tap-puʳ ⇔ 𓏏 𓊪 𓇋 𓅱 𓃒  
+𒋼𒀀𒋰𒁍 	(animal) driver  
 
-𒉣 𒇬𒊏𒈾 tur3-ra-na Trenne Tenne "cow-pen"
+𒉣 𒇬𒊏𒈾 tur3-ra-na Trenne Tenne "cow-pen"  

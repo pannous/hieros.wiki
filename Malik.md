@@ -1,6 +1,6 @@
 王 ≈	 A̲̅  𓌺̲ "mark" מָרָא mārā marquis Markus  
 
-𓅓 𓂝 𓎡 𓏜 | guard, protect | mꜥk | Ar. ملك malik "king/ruler"; מֶלֶך melek; Akk. malku; 
+𓅓 𓂝 𓎡 𓏜 | guard, protect | mꜥk | Ar. ملك malik "king/ruler"; מֶלֶך melek; Akk. malku;  
 
 መራ mära = lead ⇔ 𒁈 BÁRA Führ…  
 መርሐ märḥä  
@@ -38,10 +38,10 @@ myakã
 
 𒊮𒊨𒅇	šag₄kuš₂u₃	šag kušu	soothe, counsel "to soothe  to take counsel with"	#malāku @ malik  
 
-𜐌 ≈  [[𓋭]] ≈ [[𓊃]] in  𜐌𜏐𜎅 zemt "lord" 𓊃 𓇋 𓀀 •zemate 主 •zhǔmator <> मालिक [[malik]]
+𜐌 ≈  [[𓋭]] ≈ [[𓊃]] in  𜐌𜏐𜎅 zemt "lord" 𓊃 𓇋 𓀀 •zemate 主 •zhǔmator ⇔ मालिक [[malik]]  
 
-Geisha / Queen Markiʳ <> malik ?
-ga-ša-an mar.ki-ke4 eš3 gu2-ab-ba.ki-ke4 muš₃
-𒂵𒊭𒀭 𒈥𒆠𒁲𒀊𒄘𒀊𒁀 𒆠𒁲 𒈹 
-Nin-marki has abandoned the shrine Gu-aba
+Geisha / Queen Markiʳ ⇔ malik ?  
+ga-ša-an mar.ki-ke4 eš3 gu2-ab-ba.ki-ke4 muš₃  
+𒂵𒊭𒀭 𒈥𒆠𒁲𒀊𒄘𒀊𒁀 𒆠𒁲 𒈹  
+Nin-marki has abandoned the shrine Gu-aba  
 

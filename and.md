@@ -1,8 +1,8 @@
 𓎛𓈖𓂝 #hna ḫna ξύν! con hand > and  (𓂝𓂝⇔𓂞) 𐏃𐎭𐎠 h-d-a /hadā/ with  
 
-𒃰 GADA co-add "with" 𓎛 𓂞 <> 𓎛 𓈖 𓂝
+𒃰 GADA co-add "with" 𓎛 𓂞 ⇔ 𓎛 𓈖 𓂝  
 
-𒃰 GADAƒ 𓐍 𓏏 𓆑 ḫet 	հետ het hɛt	"with" @ Armenian
+𒃰 GADAƒ 𓐍 𓏏 𓆑 ḫet 	հետ het hɛt	"with" @ Armenian  
 
 
 [AND](https://en.wiktionary.org/wiki/and#Translations)  
@@ -11,7 +11,7 @@ END! used at the end of a list to indicate the last item
 𐀃-𐀅-𐀃	o-da-o and also, with, too  
 𐀃-𐀅-𐁀	o-da-a and/oder ⇔ weder 𐀃-𐀄-𐀤	o-u-qe		neither  
 
-ⲁⲩⲱ auō <> 𒌑 úʳ or 而 ér àr और aur
+ⲁⲩⲱ auō ⇔ 𒌑 úʳ or 而 ér àr और aur  
 
 𒌑 ú [[𓏳]] [[carne]] ⇔ [[𓎛]]𓈖[[𓂝]] > KAR > और aur [[or]]:  
 𒌑 U ú < HY Heu [[𓆰]] Hier < 𒌑 [[KAR]] [[4]] > ⲕⲁⲓ και ϗ καί kaí 𐀤 qe [[que]] κι > [[𐌾]][[𐌰]][[𐌷]] jah y  
@@ -19,7 +19,7 @@ END! used at the end of a list to indicate the last item
 ![](https://user-images.githubusercontent.com/516118/114433073-adb13f80-9bc1-11eb-9a64-9681a2fadf03.png)  
 𒌑 U ú vs [[aug]] [[𒅇]] u. & आणि āṇi and  
 
-𒌑 U եւ, ու  jɛv, u "and" @ Armenian y yě 也 yet 而	ʸér 又 you yad 他
+𒌑 U եւ, ու  jɛv, u "and" @ Armenian y yě 也 yet 而	ʸér 又 you yad 他  
 
 [[𓂢]] [[𒌑]] Ú #ammatum "Elle" #KÙŠ  
 
@@ -27,7 +27,7 @@ END! used at the end of a list to indicate the last item
 
 𒈠 maˢ moreover "and"  
 
-# auch 𐌰𐌿𐌺
+# auch 𐌰𐌿𐌺  
 𒀝 AK 𒀀𒀝;𐎹𒀝;𒄿𒀝;𒀀𒀀𒀝  ayak; a-ak; ya-ak 𐌰𐌿𐌺 auk auch ye'ek	 "and" @ Elamite  
 𒅇 •ak •auch 𐌰𐌿𐌺 •Eck  
 𒅆 IGI  
@@ -63,7 +63,7 @@ H hen/het/hag/her -𐌿𐌷 -uh 和 hé/hām [𓁷](𓁷) ḥr [𓎛](𓎛)[𓈖
 G ⇨ C  
 I ir y իսկ isk ja yet 就 jiù 𐌾𐌰𐌷 jah және jäne  
 J ⇨ I,Y ja  
-K ⇨ C ⲕⲉ ⲕⲁⲓ ⲕⲉⲧⲓⲍⲉ ⲕⲁⲓⲧⲟⲓ ⲕⲁⲓⲥⲓ ⲕⲱⲥ que ga gar 𒂵 GAʳ que kar "and"
+K ⇨ C ⲕⲉ ⲕⲁⲓ ⲕⲉⲧⲓⲍⲉ ⲕⲁⲓⲧⲟⲓ ⲕⲁⲓⲥⲓ ⲕⲱⲥ que ga gar 𒂵 GAʳ que kar "and"  
 N но نو no < noch < (h)und-doch/auch [ante](ante) and [an](an) នឹង nɨng  
 O [و](و) or اور (aur) ⲟⲩⲟϩ  
 P /  
@@ -78,7 +78,7 @@ Y y や ya 与 yǔ
 Z zu⇨C  
 
 
-# [[com]] companion
+# [[com]] companion  
 𓌢 𓈖 𓏮  
 𜏥 𜎂 zana žaná жана́ зан [[gyne]] ⇔ жаңа "new" жана "and"  
 𓊃 𓏏 𓁐 zant ξανθός xanthos: blond 𓈎 𓈖 𓇋 𓏏 𓈒 𓏥  
@@ -117,9 +117,9 @@ Z zu⇨C
 𓎛𓂝 hidaka@Elamite  < 𓎛𓈖𓂝 > 𓎛𓂝 hidaka with.que  
 
 
-𒑑 va / •qvam [[and]]
-𒑑 va/ma [[ambi]] ubiquitous Ambivalent letter in Akkadian 
+𒑑 va / •qvam [[and]]  
+𒑑 va/ma [[ambi]] ubiquitous Ambivalent letter in Akkadian  
 
 
-𒃶 𒂗𒂵𒈬𒌦𒁕𒇲𒌍  he2-en-ga-mu-un-da-la2-eš  √hang-together 𓎛 𓎸 𓈖 𓊃 𓎡 𓍢 𓂡 / 𓎛 𓈖 𓂝 𓐎 𓏏 𓀜 
-𒃶𒂗𒂵𒈬𒌦𒁕𒇲𒌍  he2-en-ga-mu-un-da-la2-eš  they both bound me together with  𓎛 𓏏 𓂋 𓍢
+𒃶 𒂗𒂵𒈬𒌦𒁕𒇲𒌍  he2-en-ga-mu-un-da-la2-eš  √hang-together 𓎛 𓎸 𓈖 𓊃 𓎡 𓍢 𓂡 / 𓎛 𓈖 𓂝 𓐎 𓏏 𓀜  
+𒃶𒂗𒂵𒈬𒌦𒁕𒇲𒌍  he2-en-ga-mu-un-da-la2-eš  they both bound me together with  𓎛 𓏏 𓂋 𓍢  

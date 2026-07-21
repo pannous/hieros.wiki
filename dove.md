@@ -11,7 +11,7 @@
 
 𒌨𒌅 	TÚG-ṭuʳ Tauch[[Tier]] 𓅂  
 
-# polyvalent completion:
+# polyvalent completion:  
 
 𒋢𒃶𒉌𒉡 	•pi-kan-ni-nu ( 𒋢 pelt )  
 𒋢𒃶𒉌𒉡 	pigeon  
@@ -28,7 +28,7 @@
 𒋧𒈠𒌅 	šum-ma-tu saeampati < •çaˡampati > columbus  
 𒋧𒈠𒌅 	sum-ma-tu  حَمَامَة ˢḥamāma™ 🕊 saeampati ⇔ sympathy ☮ ?  
 𒋧𒈠𒌅 	(female) dove, pigeon 𓈗 mar-patgiᵒⁿ merpati  
-  
+
 𒊓𒄠𒈬𒊏𒆳 Sammuramat Semiramis Σεμίραμις "beloved dove" according to greek ⇔ šmm rmm "high heavens"  
 
 𒌨𒌅 	ᵏur-ṭu® کۆتر kotir طير ṭīr 𓅂 tyw®   @ ᵏur 𓊖 Tier  
@@ -43,7 +43,7 @@
 ⇔  
 𒀀𒄯𒊓𒉡    a-ur₅-sa-nu  
 𒀀𒄯𒊓𒉡    a-mur-sa-nu  
-𒀀𒄯𒊓𒉡    a-mur-… mirahpati მტრედი mṭredi ϭⲣⲟⲟⲙⲡⲉ ϭⲣⲟⲙⲡⲓ crompi   <> Σεμίραμις
+𒀀𒄯𒊓𒉡    a-mur-… mirahpati მტრედი mṭredi ϭⲣⲟⲟⲙⲡⲉ ϭⲣⲟⲙⲡⲓ crompi   ⇔ Σεμίραμις  
 𒀀𒄯𒊓𒉡    a-mur-…  𓏠 𓈖 𓏌 𓅱 𓅭 𓇡  
 𒀀𒄯𒊓𒉡    wild pigeon ≈ dove  
 
@@ -51,4 +51,4 @@
 𓆈 | dove | ⋍ •salampati 🕊 sarampati! > columbus saeampati 𒋧𒈠𒌅 sum-ma-tu “dove” ⇔  
 𒋎 ŠEMBULUGX 𒆪𒋗 	ku-šu => 𒋎 ŠEMBULUGX 𓋴 𓃀 𓎡 𓆌 !  
 
-𒆜𒄷;𒆜𒊕𒄷  KASKAL mušen;ir₇-saĝ mušen  irsaĝ   pigeon  እርግብ ʾərgəb <<      #uršānu 
+𒆜𒄷;𒆜𒊕𒄷  KASKAL mušen;ir₇-saĝ mušen  irsaĝ   pigeon  እርግብ ʾərgəb <<      #uršānu  

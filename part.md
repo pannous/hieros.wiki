@@ -1,10 +1,10 @@
 IE *part-* 'to divide' > separate ⇔ [[break]]  
 
-𜑹𛴞𜉇 #po 𜊊 𓄋 𓃜 𓃝 𓃵 𓃶 𓃒 [[bull]] [[bock]]
-𜐻 p. 𜑺 𜑼 𜑻 𜑾 𜑿 pa 𜑹 pu 𜑿 π perimeter
+𜑹𛴞𜉇 #po 𜊊 𓄋 𓃜 𓃝 𓃵 𓃶 𓃒 [[bull]] [[bock]]  
+𜐻 p. 𜑺 𜑼 𜑻 𜑾 𜑿 pa 𜑹 pu 𜑿 π perimeter  
 [[𒁁]] bař / BÀD ⋍ [[𓄋]] part 𓄋𓊪𓏲𓏏𓏴𓀁 open  
 [[𒄬]] bur₈ buru₈ buruˢ pars buru™ part  
-[[𒉺]] pir  𒉺 半  pàn / ban  八  *par* [[part]] 畔 banks
+[[𒉺]] pir  𒉺 半  pàn / ban  八  *par* [[part]] 畔 banks  
 [[𒁖]] PAR 𒌓 𒆪 par-ku [[part]]ed 𒎕𒆪 ≈ 𒑊𒁹𒆪  
 [[𒁓]] bur part #pašāru #šuparruru separate "spread"  
 [[𒌍]] ba3 part  "half; thirty" šalāšā  
@@ -16,13 +16,13 @@ IE *part-* 'to divide' > separate ⇔ [[break]]
 [[𒁍]] púʳ in  
 [[𒉽]] pa₄ 𒉽𒂊 pa5 𒉽𒅖	pa6	par	parit @Malay "(small) canal, irrigation ditch" ⇔ Bach փոս pʿos  
 
-𜒔 𜄲 𜄱 pu 𓊪 𒆸 𒇥 ≈ 𒅤 𒉻 portion 𓊪 parcel 
+𜒔 𜄲 𜄱 pu 𓊪 𒆸 𒇥 ≈ 𒅤 𒉻 portion 𓊪 parcel  
 
 𒈦 MAŠ ≈ 𒈦 mišlu "half" 𒌍 ba3 𒈦 ba7 𒁇 bar part  
 
- 八 “to divide” + 牛 =	半  *parᵗ* Proto-Sino-Tibetan  畔 bank 半 *paːns* “half” lit. "be separated from". 
+ 八 “to divide” + 牛 =	半  *parᵗ* Proto-Sino-Tibetan  畔 bank 半 *paːns* “half” lit. "be separated from".  
 
-𐦈		PA	𓊪·𐀞 @ Meroitic
+𐦈		PA	𓊪·𐀞 @ Meroitic  
 
 [[𓉐]]  𓉐 𓂋 𓂻  
 [[𓐝]] [[𓐛]] mere mǣre (border, part) 𒈥  
@@ -41,10 +41,10 @@ IE *part-* 'to divide' > separate ⇔ [[break]]
 
 ⲫⲁⲧⲥⲓ , ⲡⲁⲧⲥⲓ 	 	f. thing divided, split off, plank  
 
-# Tor ≈ Teil <> port ≈ part
-𓇋 𓃀 𓃙 𓉐 | refuge, shelter | υπόθαλψη ypóthalpsi Abteil 
+# Tor ≈ Teil ⇔ port ≈ part  
+𓇋 𓃀 𓃙 𓉐 | refuge, shelter | υπόθαλψη ypóthalpsi Abteil  
 
-𜐻 p₂ Φ phι 𔗬 wi 𓊪|𓊪 φ ψ 𜑹	𜑾 𜑿 𜎮 𜒔  𛹦 𛹧 ≈ 𜒢 𜐼 𜐻  vs [[cut]] 𜐲 𜐵 𜐶 𛹢 ≈ 𒄞 GUD 
+𜐻 p₂ Φ phι 𔗬 wi 𓊪|𓊪 φ ψ 𜑹	𜑾 𜑿 𜎮 𜒔  𛹦 𛹧 ≈ 𜒢 𜐼 𜐻  vs [[cut]] 𜐲 𜐵 𜐶 𛹢 ≈ 𒄞 GUD  
 𓅬 הpūr hipūr 𒄭𒁍𒌨 𒅁𒁍𒌨	 hi-pu-ur; ip-pu-ur	"goose"  
 𓅭  •puer parrulo papero Erpel drake  
 𓅭𓏏 part duck!  
@@ -59,7 +59,7 @@ IE *part-* 'to divide' > separate ⇔ [[break]]
 part > parça porción portion palte (spalte) bulk? бүлек bülek bölek  pedazo  
 بخش baxš جزء joz پاره pâre भाग bhāg Maltese: parti  
 
-# part ⇔ half
+# part ⇔ half  
 13.240 	half 	𒎕𒉌;𒎕𒉡𒋗;𒎕𒉡𒁀	pír-ni; pír-nu-šu; pír-nu-ba	portions parⁿ phần 分 vier 4 𓇷 new noon  
 𓐝 𓐛 mere mǣre (border, part)  
 𓐝 𓐛 meso medi "half"  
@@ -83,20 +83,20 @@ parta- (part of a body) @ Luwian
 
 𒁔 BÚR [[bright]], [[break]], [[part]], release  
 
-# PAIR ⇔ PART
+# PAIR ⇔ PART  
 𓃀 ⲫⲁⲧ ⋍ ⲣⲁⲧ [p](ⲣ)rat  
 𓃀 پیر pair | Urdu  
 𓃀 पैर [[pair]] | Hindi  
 𓃀 perna Latin  => pierna Spanish  
 
-# bárd beil
+# bárd beil  
 𒉺𒋗 	pa-šu bárd √[[part]]  
 𒉺𒋗 	adze, axe  
 
-# PART => separate [[causative]]
+# PART => separate [[causative]]  
 𐀭-𐀞-𐀝-𐀺-𐀕-𐀜	 sa-pa-nu-wo-me-no •separated  
 
-# break, fract, fork
+# break, fract, fork  
 
 • Arabic فلق (flq) [to split] with Sanskrit परशु (paraśu) [Axe], probably related to PIIr paraću. Also, πέλεκυς (pélekys) [Axe] but it is probably from Pre-Greek βέλεκκος [Pulse] influenced by the semitic pronounciation.  
 
@@ -125,7 +125,7 @@ parta- (part of a body) @ Luwian
 
 see [[𒁍]]  
 
-# separate
+# separate  
 𒉺𒋫𒊒 	pa-ṭa-ru √part vapautus  
 𒉺𒋫𒊒 	release, to loosen  
 ⇔  
@@ -136,7 +136,7 @@ see [[𒁍]]
 𒌓𒊑𒊒 par-ri-ru (dis)perse  
 
 
-# [bard](axe) (Beil)
+# [bard](axe) (Beil)  
 
 𒉻𒋫𒊒 	pat-ta-ru  
 𒉻𒋫𒊒 	(battle) mace?  
@@ -147,14 +147,14 @@ see [[𒁍]]
 𒉺𒌅 	pa-tu  bat  
 𒉺𒌅 	pa-tu  scepter, stick  
 
-# border
+# border  
 𒉺𒌅 	pa-tu border √part  
 𒉺𒌅 	border, edge, rim  
 
 𒉿𒌅𒊭𒉿 	pe-tu ša pi “open the mouth”  
 𒉿𒌅𒊭𒉿 	to talk ⇔ parle:speak  
 
-# peculiar [[cut]]
+# peculiar [[cut]]  
 𒀜𒌅	at-tu  to dig 	< 𓄞 𓂧 𓀜, 𓆷 𓂧 𓂡, 𓆷 𓄿 𓂧 𓁃 , 𓆷 𓄿 𓂧 𓂡  
 1. 𒁁𒁕𒀀𒄿 páddāi 파다 pada => [[part]] ⇔ Spaten  
 2. ᶴattu < 𓆷 𓄿 𓂧 𓂡  < 𓄞 𓂧 𓀜  < ขุด khùt cut  
@@ -167,7 +167,7 @@ see [[𒁍]]
 
 𒄵 ≈ part in 𒄵 ≈ 𒊳 ≈ 𒁉𒁉𒉘 	bir;bi-bi-re;bir9	disperse √part  
 
-𒄵𒋾 BIR-TI "border"
+𒄵𒋾 BIR-TI "border"  
 
 𒄵 𒊳 bir part disperse ≈  
 𒊮 𒊶 𒊳	bir7;bir6;bir9 √part break  
@@ -177,7 +177,7 @@ see [[𒁍]]
 
 𒇽𒈨𒂗	 daparu ≈	defeat, annihilation; (to be) resistant, obstinate	daparu ≈ dispair	#kamāru;karašû;šapşu  
 
-# break > frag
+# break > frag  
 парче́ parčé fragment  
 фрагмент fragment  
 פָּרוּר parur fragment  
@@ -191,34 +191,34 @@ see [[𒁍]]
 
 𓐍 𓊪 𓂧 󳺹 | hind part | #ḥepd decan “Under the hind part of the Sheep”  
 
-[[fruit]] < part of plant
+[[fruit]] < part of plant  
 
 
-𒁇𒁕;𒁇𒆕	bar-da;bar-da₃	barda	crossbar	𒁇 balance ≈ bar in crossbar <<		#mušelû 
-𒄑 𒊑 	ĝeš dal	ĝešdal	crossbar, beam, dividing line	𒊑 tal Teil dalᶥⁿ the line		
+𒁇𒁕;𒁇𒆕	bar-da;bar-da₃	barda	crossbar	𒁇 balance ≈ bar in crossbar <<		#mušelû  
+𒄑 𒊑 	ĝeš dal	ĝešdal	crossbar, beam, dividing line	𒊑 tal Teil dalᶥⁿ the line  
 
-𓊪 𓊃 𓈙 𓏏 𓏮 𓏴 𓏛 | part, division | 
-𓊪 𓊃 𓈙 𓏏 𓏴 𓏛 𓏥 | portion | 𓎅 position 𓀻
+𓊪 𓊃 𓈙 𓏏 𓏮 𓏴 𓏛 | part, division |  
+𓊪 𓊃 𓈙 𓏏 𓏴 𓏛 𓏥 | portion | 𓎅 position 𓀻  
 
-𒄑𒈣 boat  ≈ barge @ bark / [baum](tree) <> boat *bʰeyd- “to break, split” [[both]] [[part]]
-
-
-𒂵𒁺	ga-du	gadu	door jamb? 	gate
-𒂵𒁺	gaʳdu	•guard
-𒂵𒁺	ga-duˡ 2. geteil
-𒂵𒁺 part (of seed)
-
-𒉺𒊏𒊍 pa-ra-az
-𒉺𒊏𒊍 parts, districts
+𒄑𒈣 boat  ≈ barge @ bark / [baum](tree) ⇔ boat *bʰeyd- “to break, split” [[both]] [[part]]  
 
 
-𒆷𒈾𒁖𒋢𒁲 la.na-par-su-di
-𒆷𒈾𒁖𒋢𒁲 la¬na parᵗsu.di
-𒆷𒈾𒁖𒋢𒁲 nulla-partsu'd
-𒆷𒈾𒁖𒋢𒁲 Not Removed 
+𒂵𒁺	ga-du	gadu	door jamb? 	gate  
+𒂵𒁺	gaʳdu	•guard  
+𒂵𒁺	ga-duˡ 2. geteil  
+𒂵𒁺 part (of seed)  
 
-um-ma ab-ba ᵇe₂ta  nu¬ e3 (par.du)   
+𒉺𒊏𒊍 pa-ra-az  
+𒉺𒊏𒊍 parts, districts  
+
+
+𒆷𒈾𒁖𒋢𒁲 la.na-par-su-di  
+𒆷𒈾𒁖𒋢𒁲 la¬na parᵗsu.di  
+𒆷𒈾𒁖𒋢𒁲 nulla-partsu'd  
+𒆷𒈾𒁖𒋢𒁲 Not Removed  
+
+um-ma ab-ba ᵇe₂ta  nu¬ e3 (par.du)  
 𒌝𒈠  𒀊𒁀 𒂍𒋫 𒉡  𒌓𒁺  
-Mothers and fathers (who) did not leave their(!) houses 
+Mothers and fathers (who) did not leave their(!) houses  
 
-𒁀𒊒 ba.RUᵗ part "abscond"  #bašub 
+𒁀𒊒 ba.RUᵗ part "abscond"  #bašub  

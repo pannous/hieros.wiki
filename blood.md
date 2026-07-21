@@ -10,13 +10,13 @@
 
 𒀊𒌁  paršu < βρότος brótos ab-tir #abtir "gore" Brut > Blut blood  
 
-𓇋 𓆑 𓄻 𓏥, 𓇋 𓅱 𓆑 𓄹 𓄹 𓄹, 𓇋 𓃀 𓃔 𓎛 jabar yawar blood @ [[Quechua]] 		
+𓇋 𓆑 𓄻 𓏥, 𓇋 𓅱 𓆑 𓄹 𓄹 𓄹, 𓇋 𓃀 𓃔 𓎛 jabar yawar blood @ [[Quechua]]  
 
 𓂧 𓈙 𓂋 𓂐 “blood” *ᵟésHr̥* @PIE dúšr *h₁ésh₂r̥* असृज् asṛj ēshar 𒂊𒌍𒄯 e-eš-ḫar 𒅖 𒄯 𒅘 úš 𒁁 uš₂ √red 𒁱  
 
-𒅇 u₃ᵈ  in 𒅇𒁵 üᵈmun ⵉⴷⴰⵎⵎⵏ idammn 𒄷𒄭 dāmu "blood" [[𒍖]] => [[𒁁]] uš₂ 
+𒅇 u₃ᵈ  in 𒅇𒁵 üᵈmun ⵉⴷⴰⵎⵎⵏ idammn 𒄷𒄭 dāmu "blood" [[𒍖]] => [[𒁁]] uš₂  
 
-𒅇𒁵 ùʳmun ≈ արիւն ariwn "blood" < darah < ᵈùʳmun @ man 血 ≈ 皿 mǐn 𒅓	IMIN
+𒅇𒁵 ùʳmun ≈ արիւն ariwn "blood" < darah < ᵈùʳmun @ man 血 ≈ 皿 mǐn 𒅓	IMIN  
 
 
 [[𒍖]] => [[𒁁]] uš₂ āsharsa @ Luwian “blood” MUNSUB ματώνω matóno 𒄷𒄭 dāmu adam  
@@ -30,13 +30,13 @@
 𒁕𒈬 	da-mu •doom  ደም däm دَم dam demm  
 𒁕𒈬 	blood, dark  
 
-𓍘 𓅓 𓋴 𓏞 | red, ruddy, violet | #ṯms damsè𓏞 dānsè 丹色 vs crimson! [[𓍖]]  <> blood
+𓍘 𓅓 𓋴 𓏞 | red, ruddy, violet | #ṯms damsè𓏞 dānsè 丹色 vs crimson! [[𓍖]]  ⇔ blood  
 
 
-# iron
+# iron  
 h₁ésh₂r̥ > īsarną > eisern > iron  
 
-# barzel “iron”
+# barzel “iron”  
 𓃀 𓇋 𓈞 𓊌 | metal (bronze ?, iron ?) |  
 𓃀 𓇋 𓄿 𓈅 𓈞 | metal (bronze ?, iron ?) |  
 𒌓𒉣𒇻 	par-zil-lu | iron | 𐤁𐤓𐤆𐤋 brzl /barzel/ “iron” פַּרְזְלָא ܦܪܙܠܐ parzəlā 𐎁𐎗 𐎏 𐎍 brḏl ⇔ bronzeˡ  

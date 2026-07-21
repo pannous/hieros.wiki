@@ -1,6 +1,6 @@
-𒍣𒀪𒊒𒋾 zi-hi-ru-ti
-𒍣𒀪𒊒𒋾 ziᵐhal-ru-ti
-𒍣𒀪𒊒𒋾 smaller
+𒍣𒀪𒊒𒋾 zi-hi-ru-ti  
+𒍣𒀪𒊒𒋾 ziᵐhal-ru-ti  
+𒍣𒀪𒊒𒋾 smaller  
 
 𒌉 #zihruti ≈ chird ≈ Göre ⋍ 𓂧 χειρό ≈ 𓄡 krakki ≈ 𒋓𒊒 šer-ru  
 𒌉 cul.de ≈ child  
@@ -29,11 +29,11 @@ other words for small:
 
 𓆼 𓄿 𓀔 𓅪  klein  
 
-𒆷𒆪𒂊𒉡 laᵗkuˡe-nu little, klein
+𒆷𒆪𒂊𒉡 laᵗkuˡe-nu little, klein  
 
-𒋀 𒆷𒆠𒂊𒉡 ahu la-ke-e-nu
-𒋀 𒆷𒆠𒂊𒉡 Achim Lütken / Klein
-𒋀 𒆷𒆠𒂊𒉡 younger brother (La'Kain)
+𒋀 𒆷𒆠𒂊𒉡 ahu la-ke-e-nu  
+𒋀 𒆷𒆠𒂊𒉡 Achim Lütken / Klein  
+𒋀 𒆷𒆠𒂊𒉡 younger brother (La'Kain)  
 
 
 𓎡 𓏏 𓏏 𓅪  𒁖𒆥𒆥 	daq-qi-qi  very tiny  ( 𓎡 𓏏 k ⇔ t flipped !)  

@@ -1,42 +1,42 @@
-# 𓏏 𓏏 𓏝 total
+# 𓏏 𓏏 𓏝 total  
 
 [[𓏏]] [[𓏏]] [[𓏝]] total  
 
-𓈋 [[toTal]]ity dual tot[[all]]
+𓈋 [[toTal]]ity dual tot[[all]]  
 
 [[𓎟]] = [[𒆸]] 𒆸𒆸 kilib kilib₃ "total"  
-[[𓎟]] = [[𒆕]] kali *kéh₂ilos* *h₂el-* [[all]]
-[[𓎟]] ⲟⲩⲟϫ ↔ ⲟⲩϫⲁⲓ  	to be whole <> one
-𓏏𓎟 ⲧⲟⲩϫⲟ , ⲧⲟⲩϫⲉ	#toujo	 	make whole, save
+[[𓎟]] = [[𒆕]] kali *kéh₂ilos* *h₂el-* [[all]]  
+[[𓎟]] ⲟⲩⲟϫ ↔ ⲟⲩϫⲁⲓ  	to be whole ⇔ one  
+𓏏𓎟 ⲧⲟⲩϫⲟ , ⲧⲟⲩϫⲉ	#toujo	 	make whole, save  
 
-𓏏 𓍃 𓅓 | complete, everything | tm | Fr. tout "all, everything"; Lat. tōtus "whole"; PIE *tewt-* "people"
-𓏏 𓍃 𓅓 𓅱 𓀀 𓏥 𓁐 | totality, everyone | tm | Fr. tout le monde "everyone"; Lat. tōtālitās
+𓏏 𓍃 𓅓 | complete, everything | tm | Fr. tout "all, everything"; Lat. tōtus "whole"; PIE *tewt-* "people"  
+𓏏 𓍃 𓅓 𓅱 𓀀 𓏥 𓁐 | totality, everyone | tm | Fr. tout le monde "everyone"; Lat. tōtālitās  
 
-☽☽ duo 多	 duō  => tout total 
+☽☽ duo 多	 duō  => tout total  
 
 𒆕 DÙ ≈ 𓎟 tout tous todos total all #kali  
 
-𒌅 #tud tout 𒌅 du₂	dù todos  "all" @ Sumerian 𒄷𒋛 u₅ huʳsi "all" huʳs 𓂋 𓋴 𓋴 her összes 
+𒌅 #tud tout 𒌅 du₂	dù todos  "all" @ Sumerian 𒄷𒋛 u₅ huʳsi "all" huʳs 𓂋 𓋴 𓋴 her összes  
 
-𒁕 ta₂da in 𒁕𒃶 totalit
+𒁕 ta₂da in 𒁕𒃶 totalit  
 y  
 [[𓋬]] accumulate ∑ compile 𓋬 𓂋 total 𓋬 𓂧 𓏏 𓇳  
 
 ⲑⲱⲟⲩⲧⲥ ↔ ⲑⲱⲟⲩϯ 	ŧoutˢ assembly  
 
-# grand total
+# grand total  
 
-𒌦 ≈ 𒆗𒉣 KAL... KUR.NUN  <>  𒆳𒆳𒊏𒁲 kur-kur-ra-ke4
+𒌦 ≈ 𒆗𒉣 KAL... KUR.NUN  ⇔  𒆳𒆳𒊏𒁲 kur-kur-ra-ke4  
 
-𐙂𐝁 𐙂𐘁 KU-RO kuro KU-LO kulo 𓎟 kuallo ≠ quality
-𐙂𐝁 kuroˢ ≈ gross @ court 𓊖
-𐙂𐝁 kuroⁿ ≈ grand @ crown [[count]] total ≈ quantity
-𐙂𐝁 kuroⁿ ≈ grant "allowance, fee"
-𐙂𐝁 kuroⁿ ≈ courant currency "running/round" 
-𐙂𐝁 kuroˢ ≈ Quer-Summe
-𐙂𐝁 kuroᵛ carve > graph = [[count]] kokonaismäärä σύνολο
+𐙂𐝁 𐙂𐘁 KU-RO kuro KU-LO kulo 𓎟 kuallo ≠ quality  
+𐙂𐝁 kuroˢ ≈ gross @ court 𓊖  
+𐙂𐝁 kuroⁿ ≈ grand @ crown [[count]] total ≈ quantity  
+𐙂𐝁 kuroⁿ ≈ grant "allowance, fee"  
+𐙂𐝁 kuroⁿ ≈ courant currency "running/round"  
+𐙂𐝁 kuroˢ ≈ Quer-Summe  
+𐙂𐝁 kuroᵛ carve > graph = [[count]] kokonaismäärä σύνολο  
 
-𐙂𐝁 ≈ ∑+ sum <> mas 𓏶 𒈦 𒈧 mass measure
+𐙂𐝁 ≈ ∑+ sum ⇔ mas 𓏶 𒈦 𒈧 mass measure  
 
 𒃶 GAN ganz [[con]] 𒃶 KÁM [[com]]  
 
@@ -105,6 +105,6 @@ from tōtus “all, whole, entire”, of unknown origin. Perhaps related to Osca
 
 𓏲 𓎛 𓏲 𓏏 𓌙 𓀀 𓁐 𓏥 | family, kindred | 𓎛 old tr  
 
-𓎟 Kasse 𓎱 Total
+𓎟 Kasse 𓎱 Total  
 
-𐎚𐎂𐎎𐎗 tgmr tag?mere [[𓐝]] [[𓐛]] "total"
+𐎚𐎂𐎎𐎗 tgmr tag?mere [[𓐝]] [[𓐛]] "total"  

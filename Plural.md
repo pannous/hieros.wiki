@@ -2,9 +2,9 @@ Standard reading:
 
 𓏥 𓏼 III 𴃕 𴃖 𴴃 𴃤 𴃗 [[Terminal]] 𴃑 𓏛  𴃒 𓏛 𓏥 ≈ 𓈖 𴂭   symbol for plural nouns, verbs etc  
 
-𓏲 ≈ 𓅱 ≈ 𒂊 in plural [[𒌦]]𒂊 [[𒎌]]
+𓏲 ≈ 𓅱 ≈ 𒂊 in plural [[𒌦]]𒂊 [[𒎌]]  
 
-Plural [[𓈖]] Pronouns:  man / mun = vir / wir [[dual]] ( 1PL plural form of "I") in Chadic German etc
+Plural [[𓈖]] Pronouns:  man / mun = vir / wir [[dual]] ( 1PL plural form of "I") in Chadic German etc  
 Plural [[𓅱]] w < -wn -wouns -**wren** -wr > -er > -[ae](alumnae) > [i](alumni)/[a](medium-media)  
 [Dual](Dual) ᵗj 𓏭 [𓏮](𓏮)  
 [Determinant](determinant) [𓏥](𓏥) or  𓏪 𓏤𓏤𓏤 𓏼 𓏨  
@@ -21,7 +21,7 @@ Plural wren 𓅱 see atypical form child ⇨ child**ren**
 
 𒀀𒃼𒎌 a-gar-i Äcker acres  
 
-# doubling
+# doubling  
 
 𒀀𒇉 𒀀𒇉 ÍD-ÍD (nârâti) rivers  
 
@@ -91,6 +91,6 @@ Suffix -k (plural suffix) -s, -es
 
 
 
-𒄑𒆸𒉡     giš-rin-nu <> grain?
-𒄑𒆸𒉡     giš-kil-nu scaleⁿ
-𒄑𒆸𒉡     scales
+𒄑𒆸𒉡     giš-rin-nu ⇔ grain?  
+𒄑𒆸𒉡     giš-kil-nu scaleⁿ  
+𒄑𒆸𒉡     scales  

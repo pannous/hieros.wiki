@@ -23,7 +23,7 @@ also see [[Regions]] and [[God-List]]
 𒄈𒋢𒆠 ĝir2-su 			Ĝirsu / Girsu  
 𒂦𒁾𒉄𒆠 bad₃tibira 	Bad-tibira  "Wall of the Copper Worker(s)" (Tell al-Madineh)  
 𒁁𒋛𒀊𒁀𒆠 BAD.SI.AB.BA Borsippa (𓉐 port) Birs Nimrud  
-𒂗𒆤𒆠 EN.LÍL 			Nippur Nibru.ki •Nile-Port 𓉐   𒍍
+𒂗𒆤𒆠 EN.LÍL 			Nippur Nibru.ki •Nile-Port 𓉐   𒍍  
 𒉢𒁓𒆷𒆠  buru₄LA.KI 	LAGAŠ (𓉐 port)  
 𒌓𒉣𒆠 UD.abad 			Adab (𓉐 port)  
 𒌓𒄒𒉣𒆠 PAR.QIP.abad 	Sippar (𒉣≈𓉐 port) Tell Abu ᴷHabbah ˢHabbah  

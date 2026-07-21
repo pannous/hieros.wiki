@@ -1,8 +1,8 @@
-𒄬 ḪAL half  𒄺 	HUB2 × HAL
+𒄬 ḪAL half  𒄺 	HUB2 × HAL  
 
 𓇷 𓇸 𔓷 ha "half" ☼ hel 𓇺 hill  
 
-𛴄 ½ (¼?)
+𛴄 ½ (¼?)  
 
 𔓷 ha half •hel 🌕🌞☼  
 ⵀ h b 	ھ ب 	h b 	yah = Tuareg yab	Halb  
@@ -10,9 +10,9 @@
 𓇷 halb half-moon  𓊪 𓊃 𓂧 𓈖 𓇷 | the new moon and its festival | Fasten Fest passover  
 𓇸 ¼ quarter-moon?  
 
-𒈦 #mišlu mišil meso ⇔ [[middle]] 𒈨 𝈩 me
+𒈦 #mišlu mišil meso ⇔ [[middle]] 𒈨 𝈩 me  
 
-𝈜 ⊥ ⟂ ⟘ ┴ ≈ 𝈩 ╃ sic ≈ ሀ 𐩠 ≈ 𓀠 !? visually [[half]] 0ᵗʰ/1ˢᵗ letter in [[Halaham]]
+𝈜 ⊥ ⟂ ⟘ ┴ ≈ 𝈩 ╃ sic ≈ ሀ 𐩠 ≈ 𓀠 !? visually [[half]] 0ᵗʰ/1ˢᵗ letter in [[Halaham]]  
 
 𒄮 sur₃ 𒋩 surᵐᵃ	semi #šinnû  
 

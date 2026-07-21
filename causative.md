@@ -11,10 +11,10 @@ In Egyptian the causative is marked by prefix 𓋴 's' or 𓅨(faire) or suffix 
 
 𓋴- causa- cause- cess- syn- sym- set- zu- zum- con- 𓋴𓈖- 𓋴[𓅱](𓅱)- sich- self- se- ge- Γ  
 𓋴- Γ- s- 𓐍- 𓊃- causative vs s⇨h⇨ø erosion !  
-𓋴- Γ 𒅅 ig- ik- ex- -ige- [[ge]]
+𓋴- Γ 𒅅 ig- ik- ex- -ige- [[ge]]  
 
 
-𓋴 | causative prefix | s-* | Akk. š-* (šaphel causative); Berber s-* causative  הִ-* hi-* (hiphil causative); 
+𓋴 | causative prefix | s-* | Akk. š-* (šaphel causative); Berber s-* causative  הִ-* hi-* (hiphil causative);  
 
 𓋴- ϭⲓ sei be…  
 
@@ -55,8 +55,8 @@ In Cuneiform it may be expressed via
 𒄩  kud : cod-fish ⇨  
 𒋗𒄩 šu'kud Catcher: Fisher  (causative/always [[reverse]])  
 𒀾𒆲𒋙  áš-kun-šú establish  
-𒀾𒆲   as2-kun  accomplish 
-𒀾𒆲 as-kun sagen causeᵍ [[s]]gene (defeat/misfortune) 
+𒀾𒆲   as2-kun  accomplish  
+𒀾𒆲 as-kun sagen causeᵍ [[s]]gene (defeat/misfortune)  
 𒀊𒆪𒉡  is-ku-nu accomplish  
 𒊍𒁁  az-bat 𓃀 expede  
 𒍑 in 𒍑𒋫𒈪𒀉 uš-ta-mi-it cause-to-die  
@@ -136,7 +136,7 @@ hand ⇨ send
 equal ⇨ sequel ?  
 quest ⇨ sequester  
 rub ⇨ scrub  
-weich ⇨ schwach (s'weak) <= swing sway <> winkel wing *weyk- “to bend, wind” wickel
+weich ⇨ schwach (s'weak) <= swing sway ⇔ winkel wing *weyk- “to bend, wind” wickel  
 nose ⇨ nâšam 👃 (breath) 𓂊  
 nose نَفَا nafā ⇨ 𒉆 SÍN sniff schnief schnupf 👃 ⇔ smell  
 eat ⇨ seat,sit  
@@ -212,7 +212,7 @@ AN [[𒀭]] [𓇼](𓇼) ⇨ 𓇶 Sun 三 𓋴𓌈𓇶 [[shine]] 𓋴𓌌𓇳
 𓋴 𓂝 𓂋 𓈐 𓂻 | cause to ascend, make to rise (in rank) |  
 𓋴 𓂝 𓂋 𓏮 𓈐 𓂻 | cause to approach (of death), bring to an end, forward (pleas, affairs) |  
 𓋴 𓂝 𓂋 𓏮 𓈐 𓂻 | cause to ascend, make to rise (in rank) | SORTIR!!  
-𓋴 𓂝 𓍯 𓄿 𓐎 | cause to go bad | ϩⲙⲟϫ +++  𓈙 𓂋 𓅪 شَرَّ šarra "bad"
+𓋴 𓂝 𓍯 𓄿 𓐎 | cause to go bad | ϩⲙⲟϫ +++  𓈙 𓂋 𓅪 شَرَّ šarra "bad"  
 𓋴 𓄲 𓂋 𓂻 𓏛 | cause to circulate, brandish (weapons) | stirr++++ ⇔ circul specific!  
 𓋴 𓄲 𓂋 𓂻 | cause to circulate, brandish (weapons) | circul ⇔ 𓋴 𓄲 𓂋 +++  
 𓋴 𓅧 𓈎 𓂻 | cause to enter, bring to land, bring, send in, drive (animals) | ⇔ send? mission?  
@@ -227,11 +227,11 @@ AN [[𒀭]] [𓇼](𓇼) ⇨ 𓇶 Sun 三 𓋴𓌈𓇶 [[shine]] 𓋴𓌌𓇳
 𓋴 𓏏 𓎡 𓈖 𓂻 | cause to approach, induct (into), cut short, bring on (doom), execute (judgements) | (voll)strecken  
 𓋴 𓐪 𓂧 𓈒 𓀨 | cause to build | s'parta s'builda  
 
-### Egyptian causative forms without known correspondence:
+### Egyptian causative forms without known correspondence:  
 𓋴 𓌴 𓁹 𓄿 𓅱 | renovate, renew | < 𓌴 new  shine?  
 𓋴 𓌴 𓁹 𓄿 𓂋 𓌗 | impoverish | ϩⲏⲕⲓ ?  
 
-### Coptic prefixes
+### Coptic prefixes  
 zu- ⲉ-  to  
 à- ⲉ-  to  
 er- ⲉ-  to  
@@ -243,7 +243,7 @@ er- ⲉ-  to
 [[main]] => remain  
 main => [[ϫⲓⲛ]]ⲁⲙⲟⲛⲓ   arrest, restrain  
 
-# 𒋗 šu
+# 𒋗 šu  
 𒄩kud:cod-fish ⇨ 𒋗𒄩 šu'kud Catcher: Fisher  (causative/always [[reverse]])  
 
 ge-…  german prefix (Gesicht, Gehör, Glaube)  
@@ -251,7 +251,7 @@ be-…  german prefix (Begriff, believe)
 q’…  q’nosva 𓂉 ყნოსვა q̇nosva (smell) 𓐍.[[nose]]𓂉  
 𓐍…   𓐍𓈖[[𓌰]]𓂉𓏥   q’nosva 𓂉 ყნოსვა q̇nosva (smell) ☑  
 
-# Compare passive/abstract marker
+# Compare passive/abstract marker  
 be- [[bu]]-…  бу бо пу [[turk]]ish prefix (the/this) 𓂧 𓂋 𓄛||bat (mammal)| bat < বাদুড় baduṛ < bu.𓂧𓂋[[𓄛]]  
 
 𓄋 𓊪 𓀁 | judge(ing) |  
@@ -259,7 +259,7 @@ be- [[bu]]-…  бу бо пу [[turk]]ish prefix (the/this) 𓂧 𓂋 𓄛||bat
 
 𓋴 𓂧 𓈙 𓂋 𓅱 𓅪  𓏥 | reddening | se'dasher (causative)  
 
-# 𒉆 [[nam]]
+# 𒉆 [[nam]]  
 𒉆𒊑 nam-ri ار nawru "light" like ray 𓇳 !  
 
 𓈖 𓆑 𓏏 𓊡 𓏲 | breath | naut? ( atem [[reverse]] )  ⇨  
@@ -299,7 +299,7 @@ Naht => स्नायति snāyati Schneider √νέω néō, Näher, Naht, 
 
 𓊪 𓈖 𓏏 | (seagoing) ship | phønit 𓊡 @ 𓊝 ⇔ causative سفينة sphynea ⇔ shipphoineat  
 
-# Akkadian bound causative úš… 𓋴
+# Akkadian bound causative úš… 𓋴  
 𒌑𒊺𒆗𒈠 ú-še-rib-ma I made enter (úš)√erēbu "enter"  
 𒌑𒃻𒄭𒍪 ú-šá-ḫi-zu (úš)√ahāzu take, instruct  
 𒌑𒊬𒁍𒌑 úšarbuú  magnify √rabû "big" 𓅆 [[rabe]]  
@@ -308,7 +308,7 @@ Naht => स्नायति snāyati Schneider √νέω néō, Näher, Naht, 
 
 क्षेपयति kṣepayati “to cause to be thrown”  
 
-# ablaut causatives
+# ablaut causatives  
 fall ⇔ fell  
 Haut ⇔ häuten  
 …  
@@ -325,42 +325,42 @@ Haut ⇔ häuten
 
 yoke => s'jockel ≈ Zügel  
 
-𓅓 𓌳 𓏏 𓅱 𓏜 | newly, anew | מחדש me'khadash / megint 𓌳 sic  ismét 
+𓅓 𓌳 𓏏 𓅱 𓏜 | newly, anew | מחדש me'khadash / megint 𓌳 sic  ismét  
 
-𓄋 𓊪 𓏲 𓏏 պոզ pɔz potz "Horn" <> 𓐨 Spitze 𓋴 𓊪 𓂧 𓏏 𓇮 /  𓋴 𓃀 𓍿 𓄑 𓀁
+𓄋 𓊪 𓏲 𓏏 պոզ pɔz potz "Horn" ⇔ 𓐨 Spitze 𓋴 𓊪 𓂧 𓏏 𓇮 /  𓋴 𓃀 𓍿 𓄑 𓀁  
 
-Bone spoons @ Armenian
+Bone spoons @ Armenian  
 
-𓆓 𓆑 𓄿 𓅰 𓏛 | provisions, sustenance, victuals | devoir> eväs आहार ahaar < πόρος 
-𓊃 𓆓 𓆑 𓄿 𓅰 𓏛 | provide (for someone),endow (altars) | sustenance !? causative
-
-
-𓎡 𓏏 𓎡 𓏏 𓀁 | quiet | =>
-𓋴 𓉔 𓏏 𓊪 | pacify, satisfy | #sḥtp | שָׁקַט šāqaṭ "to be quiet"; Ar. سَكَتَ sakata "to be silent"; Akk. šuḫtupu "pacify" 
-
-# amen
-𓋴 𓅓 𓈖 | establish, make firm | #smn | אָמַן ʾāman "to be firm, faithful" > amen; Ar. أَمِنَ ʾamina "to besafe"; Akk. emēnu 
-𓊃 𓌳 𓈖 | establish, make firm | smn سَمَّنَ sammana "to fatten/firm up" 
-
-𓋴 𓈖 𓏏 | knot | •ge-not Lat. nodus "knot"; PIE *ned-* "to bind, knot"; net; Netz; νῆμα nēma "thread" 
-
-𓂧 𓂋 𓄛 tail => 𓋴 𓂧 𓄢 stert/Sterz/Steert <> 𓊦 steer √ turn
+𓆓 𓆑 𓄿 𓅰 𓏛 | provisions, sustenance, victuals | devoir> eväs आहार ahaar < πόρος  
+𓊃 𓆓 𓆑 𓄿 𓅰 𓏛 | provide (for someone),endow (altars) | sustenance !? causative  
 
 
-𒌑𒐼𒅆𒌅 u2-sa-si-tu
-𒌑𒐼𒅆𒌅 usher, set-up, cause to make 
+𓎡 𓏏 𓎡 𓏏 𓀁 | quiet | =>  
+𓋴 𓉔 𓏏 𓊪 | pacify, satisfy | #sḥtp | שָׁקַט šāqaṭ "to be quiet"; Ar. سَكَتَ sakata "to be silent"; Akk. šuḫtupu "pacify"  
 
-𒋃𒆲𒈾 sit-kun-na set-con
-𒋃𒆲𒈾 settle, fix (upon)
+# amen  
+𓋴 𓅓 𓈖 | establish, make firm | #smn | אָמַן ʾāman "to be firm, faithful" > amen; Ar. أَمِنَ ʾamina "to besafe"; Akk. emēnu  
+𓊃 𓌳 𓈖 | establish, make firm | smn سَمَّنَ sammana "to fatten/firm up"  
+
+𓋴 𓈖 𓏏 | knot | •ge-not Lat. nodus "knot"; PIE *ned-* "to bind, knot"; net; Netz; νῆμα nēma "thread"  
+
+𓂧 𓂋 𓄛 tail => 𓋴 𓂧 𓄢 stert/Sterz/Steert ⇔ 𓊦 steer √ turn  
 
 
-𒌑𒐼𒆸  u2-sa-kil   s'ocul  aus-kill
-𒌑𒐼𒆸 caused to be eaten (... kalbi: by dogs)
+𒌑𒐼𒅆𒌅 u2-sa-si-tu  
+𒌑𒐼𒅆𒌅 usher, set-up, cause to make  
 
-𒌑 𒉺𒅁𒁲𒆷  u-sab-di-la "cause to cease" √sub ab√teil
+𒋃𒆲𒈾 sit-kun-na set-con  
+𒋃𒆲𒈾 settle, fix (upon)  
 
-𒍑 𒋰𒅆 uš-tab-ši establish
-𒍑𒋰𒅆 cause (to happen)
 
-𒍑𒋫𒈪𒀉  uš-ta-mi-it 
-𒍑𒋫 𒈪𒀉 cause to die  √muert 𓏱
+𒌑𒐼𒆸  u2-sa-kil   s'ocul  aus-kill  
+𒌑𒐼𒆸 caused to be eaten (... kalbi: by dogs)  
+
+𒌑 𒉺𒅁𒁲𒆷  u-sab-di-la "cause to cease" √sub ab√teil  
+
+𒍑 𒋰𒅆 uš-tab-ši establish  
+𒍑𒋰𒅆 cause (to happen)  
+
+𒍑𒋫𒈪𒀉  uš-ta-mi-it  
+𒍑𒋫 𒈪𒀉 cause to die  √muert 𓏱  

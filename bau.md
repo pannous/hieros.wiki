@@ -9,8 +9,8 @@ Proto-Indo-European *bʰúHt, from *bʰuH-.
 [[𒅁]]𒉌  ib.ni bauen build ≠ ebenen √[[bau]]  
 [[𒂍]] 𒂍𒊒 	pit-ru | pit-raw plot  “(mythical) unbuilt plot, waste space”  
 [[𓅙]] 𓃀 𓏏 𓊌 brick ⲧⲱⲃⲉ tōbe ጡብ ṭub طُوبَة ṭūba 𑐀𑐟𑐥𑐵 atapā adobe tubali tube > τούβλο toúvlo = Tölpel (blockhead) ☑  
-بِنَاء bināʔ  בנייה / בְּנִיָּה bauen to build
-بِنَاء bināʔ building 
+بِنَاء bināʔ  בנייה / בְּנִיָּה bauen to build  
+بِنَاء bināʔ building  
 
 𓋴 𓃀 𓏏 𓏮 𓊅 | rampart | GeBaute Wälle ⇔ parapeito de terra, baluarte, bastion  
 
@@ -92,16 +92,16 @@ bâtisseux builder
 𒅁𒉌𒌑 ib-ni-u ebenen- erbauen  
 𒅁𒉌𒌑 create  
 
-壁 bì 辟 bau wall 𡰪辛 辛 bitter (xīn) <> 𠂤 阝 *peɡ* Proto-Tocharian *pəkənte* “hindering, obstacle”
+壁 bì 辟 bau wall 𡰪辛 辛 bitter (xīn) ⇔ 𠂤 阝 *peɡ* Proto-Tocharian *pəkənte* “hindering, obstacle”  
 
 
-𒅁𒁀𒌅 ib-ba-tu ab-baut / up-beat
-𒅁𒁀𒌅 destroy
+𒅁𒁀𒌅 ib-ba-tu ab-baut / up-beat  
+𒅁𒁀𒌅 destroy  
 
-𒀀𒋼𒂊𒋙 bu/a-te-e-shu₂ battlements "walls"
+𒀀𒋼𒂊𒋙 bu/a-te-e-shu₂ battlements "walls"  
 
-𒆷𒁉𒅔 la-bi-in Building  <> AnBau <> stone
+𒆷𒁉𒅔 la-bi-in Building  ⇔ AnBau ⇔ stone  
 
-𒂊𒁍𒋙 eʳpuˡšúᵗ erbaut / gebaut vs [[opus]]™ 𓊨
+𒂊𒁍𒋙 eʳpuˡšúᵗ erbaut / gebaut vs [[opus]]™ 𓊨  
 
-𒂍𒀀 e2-a/bu abode
+𒂍𒀀 e2-a/bu abode  

@@ -1,11 +1,11 @@
-𓈖 𴂭 [[𓈖]] 𓂜 ŋ ƞ ɲ ɳ n̥ ñ n̩ ⁿ 𐦊 𒑖 𐎐 𒐀 𒀸     
+𓈖 𴂭 [[𓈖]] 𓂜 ŋ ƞ ɲ ɳ n̥ ñ n̩ ⁿ 𐦊 𒑖 𐎐 𒐀 𒀸  
 
-𓈖 N 𜎂 na 𐦋	NA₂ nile 𐦊 NAU 𜎃 𜎌 𒀀
+𓈖 N 𜎂 na 𐦋	NA₂ nile 𐦊 NAU 𜎃 𜎌 𒀀  
 𐦊𓏤 ≈ 𒿡 ≈ 𐠙 na ≈ 𐦊𓏤𓏤 ni 𐦊𓏤𓏤𓏤𓏤 ne 𒾑 ≈ 𒾫 ≈ 𐠚 ne ⵏ n 𜎂 na  
 𐦊 ≈ 𓋞 ♒︎ [[Nabu]] 𒀭𒀝  
 𐦊 nauti 𐊾 ND carian letter  
-[[𓂜]]  no not none
-[[𓇑]]  nam  𐦌	NE	𓇑𓇑 Nature 𒉆
+[[𓂜]]  no not none  
+[[𓇑]]  nam  𐦌	NE	𓇑𓇑 Nature 𒉆  
 [[𓌴]] ⲛⲁⲩ 𓌵, 𓌴 𓁹 𓄿 𓄿,, 𓈖 𓍯 𓄿 𓁺 < 𓈖 𓍇 𓏌 𓁹 nadzar (see)  
 [[𓌳]] ⲛⲁⲩ < mire [[𓌵]]  
 [[𔗐]] niᶜ in Anatolian (former Elamite value revised)  
@@ -20,10 +20,10 @@
 [[𒊩]] nun nin  
 [[𒉣]] NUN 𒉪 难 男 nán/nán strong / male 𒉣 •MAN 𒉩 ≈ 𒈑  ≈ 𒇽 in  𒈈 = 𒉩𒆠  
 [[𒉈]] NE  
-[[𒃻]] NINDA
-[[𒉒]]  NINDA₂	
+[[𒃻]] NINDA  
+[[𒉒]]  NINDA₂  
 [[𔕴]] NEG 𔕶 NEG₂ ná 𔕵 NEG₃ negation 𔓙 𓅐 𓇳 𓆃 ⲛⲟϣⲉⲣ نَسْر nasr  
-𜎂 most helpful ligature in Linear-B Cypriotic 𐠚 Elamite 𜎂 and Indus :   
+𜎂 most helpful ligature in Linear-B Cypriotic 𐠚 Elamite 𜎂 and Indus :  
 
 𜎂𓊖𜎂 ≈ Nagar 𒈾 ≈ [[𒆠]] [[𓊖]]  
 
@@ -31,7 +31,7 @@
 𜪜  𜪕 •boat / kahn   𓊪/口  
 𜪜  𜪕 •path / course 𓊪/口  
 𜝁  𜜤 •nau 𐊵 N @ Carian 𓈖  
-𜝁  𜜤 [[Rhein]] *ruŋ ~ ruuŋ ~ ruəŋ “river” > Vietic *k-roːŋ “river”  ကြုၚ် krɜŋ “creek” sông
+𜝁  𜜤 [[Rhein]] *ruŋ ⋍ ruuŋ ⋍ ruəŋ “river” > Vietic *k-roːŋ “river”  ကြုၚ် krɜŋ “creek” sông  
 𜝁  𜜤 river fork, mouth, delta?  
 𜤼  𜤻 ≈ 𜎂𜎂𓌹𜎂𜎂 𓈗 mar •Marine given the water connection, mr+n  
 𜤼 ≈ 𜎂𜎂𓌹𜎂𜎂 Apin ≈ 𓎛 𓃀 𓃀 𓈅 𓈗 h₂ep-  ( 𒀳 )  

@@ -1,6 +1,6 @@
 𒃲 [[𒃲]] [𓅨](𓅨)[𓅪](𓅪) vor fore- former  
-𒟞 GAL < Gabel 𒆏𒑙 GAB Gabel, Giebel, Gipfel, Gebail "roof, (mountain) top"
-𒟟 Gabel ≈ Gebail 𒃮𒇻𒑙𒂊  𒁺𒆷 GUB.LA #Gubla גבל  𐤂𐤁𐤋 GBL Gebail جُبَيْل Jubayl [[𐤋]] NL   个 gè  戈 ge    𓎼 
+𒟞 GAL < Gabel 𒆏𒑙 GAB Gabel, Giebel, Gipfel, Gebail "roof, (mountain) top"  
+𒟟 Gabel ≈ Gebail 𒃮𒇻𒑙𒂊  𒁺𒆷 GUB.LA #Gubla גבל  𐤂𐤁𐤋 GBL Gebail جُبَيْل Jubayl [[𐤋]] NL   个 gè  戈 ge    𓎼  
 𒅅 GAL ĝal2  
 𒉣𒈨 ABGAL sage  
 
@@ -16,7 +16,7 @@ GALAM   𒃴  [[𒃲]] gal.um height
 GALGA   𒃌  
 ĜIŠGAL  𒍇  
 
-𒃲 gal spelled out :
+𒃲 gal spelled out :  
 𒄖𒆷 gu-la  
 𒄖𒌌 gu-ul  
 𒃲𒃲 gal-gal  

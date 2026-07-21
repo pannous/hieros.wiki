@@ -1,7 +1,7 @@
-# Babylon
+# Babylon  
 
 𓃀 𓃀 𓂋 𓏤 𓈉 Babylon Babarion Barbar/Baba.land 𓈉  
-𓅡 𓅡 𓃭 | Babylonia | Orthography at the time of Darius 
+𓅡 𓅡 𓃭 | Babylonia | Orthography at the time of Darius  
 
 𒆍 𒀭𒊏𒆠 Bāb.Iraⁿ 𓇼𓊹 An.ra Inri "Gate of God(s)" ⇔ Theran 𓊹 𓏏 𓂋  𓊹 𓈖  
 𒆍𒀭𒊏𒆠 Bab.Iluⁿ [[PSM]]  
@@ -14,8 +14,8 @@
 
 𒁮𒀭𒊏 	dam an-ra "the wife of An"  
 
-# alternative readings:
-𒆳𒆍𒀭𒊏𒆠  káʳᵗ AnRa.ki® vs 𓊖 Ankara [[kar]] Inri  𓐍 𓏏 𓅓 𓉐 gate 𓄚 inner?
+# alternative readings:  
+𒆳𒆍𒀭𒊏𒆠  káʳᵗ AnRa.ki® vs 𓊖 Ankara [[kar]] Inri  𓐍 𓏏 𓅓 𓉐 gate 𓄚 inner?  
 𒆳𒆍𒀭𒊏𒆠 KUR káʳ Bāb.Iran "Gate to Iran/Elam"  
 𒆳𒆍𒀭𒊏𒆠 Bāb𒀭raⁿ  𒊏 ra /raḫ/ rap “to hit” ⇔ 𓅆 𒀀𒊑𒁍 a-ri-bu Rabe rabi rabû "big gate"  
 𒆳𒆍𒀭𒊏𒆠 Bāb𒀭raᶥⁿ ⇔ Bahrain ?  
@@ -26,7 +26,7 @@
 
 𒋗𒀭𒈾𒆠 Šuanna ≠ Susanna Susa !?!  
 
-# Byblos
+# Byblos  
 
 𒂦𒁾𒉄𒆠 bad3-tibira > Παντιβίβλος Pantibiblos ≠ Biblos by the river ≠ جُبَيْل Jebeil Byblos by the sea  
 

@@ -2,23 +2,23 @@ Because of the Spachbund between [[Sumerian]] and [[Akkadian]], see [there](Akka
 
 [[𒋗]][[𒈨]][[𒊒]]  Šumeru (Akkadian)  [Hand](ante) of the Maru/Swamp/Reed  
 
-𒊕𒈪 SAĝ-MEʳ Sumer   
+𒊕𒈪 SAĝ-MEʳ Sumer  
 [[𒊕]][[𒈪]] saĝ-gíg  'head' + 'black' [[schwarz]]  
 
-𒅴 𒅗·𒈨 ZU₂MEʳ 𒊕 𒅴 EME in
+𒅴 𒅗·𒈨 ZU₂MEʳ 𒊕 𒅴 EME in  
 
 [[𒅴]][[𒄀]] [[Sumerian]] eme.gi7  Pheme Gir 𓂋𓏤[[𒂠]]  
 
 𒅴𒄀;𒅴𒂠	eme-gi;eme-ĝir₁₅	ˢemeĝir	 [[Sumerian]] #šumeritum šumerû  
 𒅴𒄀	 ˢemengi	сма́га smága •zemengir צימאון zimaon szomj ጥም ṭəmᶥⁿᵍ	#šurpītu 	thirst  
 
-𒌦 UNᵍ ≈ UĜ₃ in 𒌦𒂊 UĜ₃ᵍe "the people" <> negro menge 𒆠𒂗𒄀 EN-GI Sumer
+𒌦 UNᵍ ≈ UĜ₃ in 𒌦𒂊 UĜ₃ᵍe "the people" ⇔ negro menge 𒆠𒂗𒄀 EN-GI Sumer  
 
-According to some data, the Sumerians are associated with the Hurrians and Urartians, and the Caucasus is considered their homeland.[26](https://scientificrussia.ru/articles/shumery-imeli-svjazi-na-kavkaze)[27](https://cdli.ucla.edu/pubs/cdlj/2014/cdlj2014_004.html)[28](https://unesdoc.unesco.org/ark:/48223/pf0000186004), coming via the [Samarra culture](https://en.wikipedia.org/wiki/Samarra_culture). 
+According to some data, the Sumerians are associated with the Hurrians and Urartians, and the Caucasus is considered their homeland.[26](https://scientificrussia.ru/articles/shumery-imeli-svjazi-na-kavkaze)[27](https://cdli.ucla.edu/pubs/cdlj/2014/cdlj2014_004.html)[28](https://unesdoc.unesco.org/ark:/48223/pf0000186004), coming via the [Samarra culture](https://en.wikipedia.org/wiki/Samarra_culture).  
 
-Sumerian’s grammatical profile is agglutinative and ergative, a structure it shares with the Hurrian and Urartian languages, as well as [[Uralic]]. Persian has some features of agglutination, as do Elamite Hattic Kassite Georgian and Proto-Uralic with most descendants.
+Sumerian’s grammatical profile is agglutinative and ergative, a structure it shares with the Hurrian and Urartian languages, as well as [[Uralic]]. Persian has some features of agglutination, as do Elamite Hattic Kassite Georgian and Proto-Uralic with most descendants.  
 
-Other languages that use the ergative case are Georgian, Chechen, and other Caucasian languages, as well as Basque, Burushaski in Pakistan and Tibetan. Among all Indo-European languages, only Yaghnobi, Kurdish languages and Pashto from the Iranian languages and Hindi/Urdu, along with some other Indo-Aryan languages, are ergative. 
+Other languages that use the ergative case are Georgian, Chechen, and other Caucasian languages, as well as Basque, Burushaski in Pakistan and Tibetan. Among all Indo-European languages, only Yaghnobi, Kurdish languages and Pashto from the Iranian languages and Hindi/Urdu, along with some other Indo-Aryan languages, are ergative.  
 
 ![susa-egypt.png](susa-egypt.png)  
 Near identical building plans of the early Sumerian, [[Elamite]] and Egyptian temples, strongly linked iconography and similar [ceremonies](Hieros-gamos) clearly demonstrate that these are not mere trade-artefacts, but in fact proof of a common anchestry of these higher civilizations.  
@@ -26,7 +26,7 @@ Near identical building plans of the early Sumerian, [[Elamite]] and Egyptian te
 𓌢 𓎼 𓂋 𓈉 Egyptian Sngr [[𓌢]] Hebrew שִׁנְעָר [Šinʿar](china) [[ע]] , and Hittite Šanhar(a), all referring to southern Mesopotamia, could be western variants of Sumer.  
 
 micro semantic:  
-𓌢 𓎼 𓂋 𓈉  Sunger = Sumer < •Symger…
+𓌢 𓎼 𓂋 𓈉  Sunger = Sumer < •Symger…  
 𓌢 𓎼 𓂋 𓈉  Syneger [Black/Silent](𓎼𓂋) [Twins/Brothers/Kin](𓌢) ⇔ [[negro]]  
 𓌢 𓎼 𓂋 𓈉  S'neger [[𓆙]] [[𓆚]] [[𓆘]] [[𓋵]] ϩⲟϥ snoq snake  
 𓌢 𓎼 𓂋 𓈉  [Tigris](Tiger) [[𒄑]][[𒂞]]  
@@ -40,9 +40,9 @@ Ger component Explicit spelling: 𓌨 𓂋 / 𓊖 / 𓂚 𓄿 ˁḥȝ guerre "wa
 
 The geographical term mat.eme.KU, or land of the Sumerian language also occurs in the late period  
 
-Kengir, the 'Country of the noble lords' (𒆠𒂗𒄀, k-en-gi(-r), lit. 'country' + 'lords' + 'noble')
+Kengir, the 'Country of the noble lords' (𒆠𒂗𒄀, k-en-gi(-r), lit. 'country' + 'lords' + 'noble')  
 
-𒅎𒈨𒊒 	im-me-ru sheep 𒇻 ᵡimmeru χίμαιρα khímaira “female goat ” from χίμαρος khímaros goat 𓃶
+𒅎𒈨𒊒 	im-me-ru sheep 𒇻 ᵡimmeru χίμαιρα khímaira “female goat ” from χίμαρος khímaros goat 𓃶  
 
 
 𒂗𒄀 Engir Negro ⇔ Egyptian Sngr=Sumer  
@@ -105,9 +105,9 @@ Early Sumerian epics indicate an unusually intimate relationship between Sumer a
 
 𒊕𒈪 SAĝ-MEʳ Sumer "Mohren-Kopf" ≈ 𒇽  
 
-𒋗𒈨𒊒   Sumeria(n)
-𒄿𒈨𒊒 	ᶜi-me-ru
-𒄿𒈨𒊒 	donkey
-𒅎𒈨𒊒 	im-me-ru sheep 𒇻 ᵡimmeru χίμαιρα khímaira “female goat ” from χίμαρος khímaros goat 
+𒋗𒈨𒊒   Sumeria(n)  
+𒄿𒈨𒊒 	ᶜi-me-ru  
+𒄿𒈨𒊒 	donkey  
+𒅎𒈨𒊒 	im-me-ru sheep 𒇻 ᵡimmeru χίμαιρα khímaira “female goat ” from χίμαρος khímaros goat  
 
 𓋴 𓏠 𓈖 𓃒 sumun₂ 𒄢 "wild cow"   𓋴 𓅓 𓄿 | wild bull | Sumer 𒅇𒄢 ⇔ senior  

@@ -1,13 +1,13 @@
 who ⇔ 𓅮 𓅯 of what [[article]]  
 
-𓊪 𓏲 <> 𓆑 wer
+𓊪 𓏲 ⇔ 𓆑 wer  
 𓊪 𓍢 who ⇔ 𓃀 𓍢 𓇩 bu [[article]]  
 
-𒁀 ba by "that"  𒌓𒁀 ud-ba  on that day, when!
+𒁀 ba by "that"  𒌓𒁀 ud-ba  on that day, when!  
 
-𒂊 ᵇe  [[Sumerian]] ergative -by -of  lugal.e <> 𓊪𓏲 who, wer, welcher  𒂊 ᵍE [[que]] quam
+𒂊 ᵇe  [[Sumerian]] ergative -by -of  lugal.e ⇔ 𓊪𓏲 who, wer, welcher  𒂊 ᵍE [[que]] quam  
 
-𒁉 bi by "its, that, which" 𒁉𒂠 bi-še3 whose, diese, that
+𒁉 bi by "its, that, which" 𒁉𒂠 bi-še3 whose, diese, that  
 
 𐀠 -pi -φι who wer wie was wem wen [[von]] [[of]] instrumental/ablative case  
 
@@ -17,17 +17,17 @@ who ⇔ 𓅮 𓅯 of what [[article]]
 
 𓊪𓍢 who wannan@[[Hausa]]  
 𓊪𓍢 wan  
-𓊪𓍢 װאָס wos which @ yiddish
+𓊪𓍢 װאָס wos which @ yiddish  
 𓊪𓅱 who, [[the]] [[one]]  
 𓊪𓅱 who > [[ha]]  
 
 𓏲 𓏥 | (suffix prn.) they, them, their |  
 
-װאָס wos which @ yiddish
+װאָס wos which @ yiddish  
 
-The Who?
+The Who?  
 
-𓏏 𓊪 𓏮 𓆵 𓀁 | who?, what? | #tp  τί tí "what?" τῐ́ς tĭ́s, “what” <> Lat. quis; PIE *kʷi-* "who, what"
+𓏏 𓊪 𓏮 𓆵 𓀁 | who?, what? | #tp  τί tí "what?" τῐ́ς tĭ́s, “what” ⇔ Lat. quis; PIE *kʷi-* "who, what"  
 
 
 𒀀𒁀 a'ba ≈ a'pu 𓇋 𓊪 𓅱 a'who 𒀀𒁀𒀀 a-ba-a abâ [[ergative]]  
@@ -43,10 +43,10 @@ the
 𓇋 𓏲 यानि yāni: which who jene  
 
 
-# who wie one
+# who wie one  
 𓊪 𓄡 𓂋 𓏏 𓄶 𓇳  𓊪 𓏲  𓋹 𓈖 𓐍 •pukraḍ ᵠwho ˢank "Life is a circle"  
 
-# by ב
+# by ב  
 𓊪 𓏲 ⇔ ubiquitous semitic ב  
 
 -p plural Delokutiv [[who]] 𓊪𓍢 in Elamite ⇔ article  
@@ -76,7 +76,7 @@ sunki-p (sie, die) Könige
 # haben / heissen / hatten הָיְתָ֣ה  
 𒅁 ʰIB 𒅁𒁀𒅆 ʰib-ba-ši 𓃹 habes (be/is)  
 𒁀𒋙𒌋 ba-šú-u was-sei  
-𒁀𒊺𒂊 ba-se-e was-sei (gewesen)
-𒁀𒍣𒂊 ba-se-e was-sei (gewesen)
-𒀀𒈾𒆪 ᵇᵘa-naᶥku “an-Ik” "I am" «bin ich»
-𒀀𒈾𒆪 ᶥa-na ≈ ien 𓇋 𓏲 / 𓇋 𓅱  <> were / we are / [[who]]
+𒁀𒊺𒂊 ba-se-e was-sei (gewesen)  
+𒁀𒍣𒂊 ba-se-e was-sei (gewesen)  
+𒀀𒈾𒆪 ᵇᵘa-naᶥku “an-Ik” "I am" «bin ich»  
+𒀀𒈾𒆪 ᶥa-na ≈ ien 𓇋 𓏲 / 𓇋 𓅱  ⇔ were / we are / [[who]]  

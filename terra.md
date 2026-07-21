@@ -1,4 +1,4 @@
-[𓇾](𓇾) 󴌅 𔓤  <> 𓏛
+[𓇾](𓇾) 󴌅 𔓤  ⇔ 𓏛  
 
 𒋻 ≈ 𒐀𒀹 TAR  
 
@@ -15,9 +15,9 @@
 
 𓏘 𓏘 𓏘 𓇤 | heap | 𒋫𒉘𒈬 ta-ram-mu taramu 𓇾 terra ϩⲟⲣϫ⳼ ⲑⲁⲗ > tell  
 
-𒌦 ≈ KALAM ≈ 𓎟 𓇾 𓏠 𓈉 (All men's) Land
+𒌦 ≈ KALAM ≈ 𓎟 𓇾 𓏠 𓈉 (All men's) Land  
 
-# 𓇾 ma.ter matter Modder Mutter Erde
+# 𓇾 ma.ter matter Modder Mutter Erde  
 
 𒀝𒁍𒋢   𒈪𒈲 𒆳𒈬𒀫  
 ak-bu-su   mi-ṣir KUR.mu-ṣur  

@@ -1,6 +1,6 @@
 𓈍 crown CROWN ⲕⲗⲟⲙ ⲭⲗⲟⲙ > clom ⇔ circle 𓌤 Kranz 𓎝 ⇔ throne 𓈏  
 
-𓋔	𳋔 𓋕	𳋕 𓋖	𳋖 𓋗 𳋗 𓋙	𳋙 𓋒	𳋒 𓋑	𳋑 
+𓋔	𳋔 𓋕	𳋕 𓋖	𳋖 𓋗 𳋗 𓋙	𳋙 𓋒	𳋒 𓋑	𳋑  
 
 𓋑 𓋒 𓋓 𓋔 𓋖 𓋘 𓋙 𓋚 𓋛  
 󴘂 󴘃 󴘄 󴘅 󴘆 󴘇 󴘈 󴘉 󴘊 󴘋 󴘌 󴘍 󴘎 󴘏 󴘐 󴘑 󴘒 󴘓 󴘔 󴘕 󴘖 󴘗 󴘘 󴘙 󴘚 󴘛 󴘜 󴘝 󴘞 󴘟 󴘠  
@@ -8,7 +8,7 @@
 
 𐀒𐀫𐀜𐀸𐀭 ko-ro-no-we-sa  κορωνόFεσσα (κορωνός  •curve •crook •crown   (pot decoration)‘ko-ro-nο-’ like: (κορωνός= curved,crooked/κορώνη= sea-crow  
 
-𒃲𒌺;𒆥𒃲	kingal;kin-gal	kingal	grandee; crown authority
+𒃲𒌺;𒆥𒃲	kingal;kin-gal	kingal	grandee; crown authority  
 
 
 https://en.wikipedia.org/wiki/Crowns_of_Egypt  
@@ -25,12 +25,12 @@ Uraeus – Rearing Cobra
 𒋦 suhurᵒⁿ ≈ crown, canopy; tuft, plume; crown (of a tree)  
 𒄗 suhʳᵒⁿ ≈ crown  
 𒈹 suh₁₀ crown  
-𒈽 suku₅ 𒈽 suḫ su•corona 
-𒈽 suku₅ 𒈽 suḫ 𒈹 suḫ₁₀ “crown”  •sug < تاج tāg  թագ tʻag таж > taj
+𒈽 suku₅ 𒈽 suḫ su•corona  
+𒈽 suku₅ 𒈽 suḫ 𒈹 suḫ₁₀ “crown”  •sug < تاج tāg  թագ tʻag таж > taj  
 
-𓍲 𓈖 𓏌 𓅱 𓍶 Kranz  krezë כּתר keser כֶּתֶר kéter
+𓍲 𓈖 𓏌 𓅱 𓍶 Kranz  krezë כּתר keser כֶּתֶר kéter  
 
-# double crown
+# double crown  
 𒄗 𒄖𒄖 confuse  
 𒄗 sah₄ στέφανος stéphanos ( binary )  
 𒄗 διάδημα diádēma титэм titem കിരീടം kirīṭaṁ tiara  
@@ -55,7 +55,7 @@ Uraeus – Rearing Cobra
 
 𒈦𒄘𒃼 ring crown dalla dallagù ≈ թագ tʿag tac таж taj تَاج tāj тид tid  ዘውድ zäwd cepter  #kamkammatu  
 
-# crown ≈ throne
+# crown ≈ throne  
 
 𒄘𒂗  gu₂en guʳen throne room, assembly room ⇔ 𒈦𒄘𒃼  
 
@@ -181,15 +181,15 @@ Wanderwort : Taj тәж تاج تاج tāg թագ tʿag таж taž
 
 𒀭 AN 𒀉𒀭 a₂an date spadix (σπᾱ́δῑξ spā́dīx, “palm branch”) ⇔ koçan Kolben tandan Tanne crown ?  
 
-𓌂 𓐍 𓏏 𓏮 𓋘 | the Double-Crown | মুকুট mukuṭ  မကိုဋ် ma.kuit
+𓌂 𓐍 𓏏 𓏮 𓋘 | the Double-Crown | মুকুট mukuṭ  မကိုဋ် ma.kuit  
 
-𓅨 𓂋 𓂋 𓏏 𓋘 | crown | കിരീടം kirīṭaṁ
-𓅨 𓂋 𓂋 𓏏 𓋒 | crown | great bright white
+𓅨 𓂋 𓂋 𓏏 𓋘 | crown | കിരീടം kirīṭaṁ  
+𓅨 𓂋 𓂋 𓏏 𓋒 | crown | great bright white  
 
-𓎡 𓄿 𓋒 | (locality) Kush | <> 𓈍 crown CROWN ⲕⲗⲟⲙ ⲭⲗⲟⲙ
+𓎡 𓄿 𓋒 | (locality) Kush | ⇔ 𓈍 crown CROWN ⲕⲗⲟⲙ ⲭⲗⲟⲙ  
 
-𒃞   GÁʳ × EN 𒂗 crown
+𒃞   GÁʳ × EN 𒂗 crown  
 𒃞   GÁ × ME 𒈨 + EN 𒂗  𒃞;𒇘𒂗 #men garment (tiara, type of crown)  
 
-𒄖𒍝𒇻 	gu-za-lu 𒄑𒄖𒍝  ᴳᴵˢ GU.ZA kussī kuzzu chaisseˡ kursəyā כורסיא  कुर्सी kursī counsel
-𒄖𒍝𒇻 	throne-bearer Kanzel Kanzler 
+𒄖𒍝𒇻 	gu-za-lu 𒄑𒄖𒍝  ᴳᴵˢ GU.ZA kussī kuzzu chaisseˡ kursəyā כורסיא  कुर्सी kursī counsel  
+𒄖𒍝𒇻 	throne-bearer Kanzel Kanzler  

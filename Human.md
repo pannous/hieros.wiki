@@ -2,19 +2,19 @@ Human race 人 Adam 𐀪 ris 𓂋 𓍿 𓀀
 
 𒌝 ʰUM in human 𒌝𒈠𒀭 ʰum-ma-an "workmen"  
 
-Humans < Romans 𓂋 𓅓 𓍿 𓀀 | humans  | 𐦾  RMT @ Meroitic
+Humans < Romans 𓂋 𓅓 𓍿 𓀀 | humans  | 𐦾  RMT @ Meroitic  
 
-𓂋 𓅓 𓍿 𓀀 ≈ * u̯i(h)-ró-m ‘man; slave’ → ES erum ‘(male) slave; servant.’ 𒀴 ir3 ~ 𒀵 ir11 [[er]] 𓀂 𓀁
+𓂋 𓅓 𓍿 𓀀 ≈ * u̯i(h)-ró-m ‘man; slave’ → ES erum ‘(male) slave; servant.’ 𒀴 ir3 ⋍ 𒀵 ir11 [[er]] 𓀂 𓀁  
 
-𒌦𒂊 ≈ 𒆗𒉣 KAL.NUN #kalammu ᴷAllemannen 𒌦𒂊 "all man, the people" 𓀀 <> 𒇽
+𒌦𒂊 ≈ 𒆗𒉣 KAL.NUN #kalammu ᴷAllemannen 𒌦𒂊 "all man, the people" 𓀀 ⇔ 𒇽  
 
-ⲣⲁⲙⲁⲟ ↔ ⲣⲱⲙⲓ    rich man
-ⲣⲁⲙⲁⲟⲓ ↔ ⲣⲱⲙⲓ   rich men
-ⲣⲁⲙⲁⲱⲓ ↔ ⲣⲱⲙⲓ   rich men
-ⲣⲁⲙⲁⲱⲟⲩ ↔ ⲣⲱⲙⲓ     rich men
+ⲣⲁⲙⲁⲟ ↔ ⲣⲱⲙⲓ    rich man  
+ⲣⲁⲙⲁⲟⲓ ↔ ⲣⲱⲙⲓ   rich men  
+ⲣⲁⲙⲁⲱⲓ ↔ ⲣⲱⲙⲓ   rich men  
+ⲣⲁⲙⲁⲱⲟⲩ ↔ ⲣⲱⲙⲓ     rich men  
 
-𓍿 𓂋 𓀀 𓁐 𓏥 | man, mankind | #ṯr
-𓍿 𓂋 𓀀 𓁐 𓏥 𓊪 𓏲 | man, mankind | ἄνθρωπος ánthrōpos ?
+𓍿 𓂋 𓀀 𓁐 𓏥 | man, mankind | #ṯr  
+𓍿 𓂋 𓀀 𓁐 𓏥 𓊪 𓏲 | man, mankind | ἄνθρωπος ánthrōpos ?  
 
 [[VIR]] wir [[man]]  
 
@@ -224,20 +224,20 @@ Hopeless endevour. The only thing pretty certain is that these words have seemin
 
 𒂠 HUN ≈ 𒂠 SUMUNX •human ≈ Arian in 𒀯𒇽𒂠𒂷 Aries ♈ ⇔ Romaⁿ Sinti •Zigeuner  
 
-𓋴 𓏠 𓈖 𓅭 | goose | gamensen : gämse gänse <> Gemenschen 𓅭 𓇳 common
+𓋴 𓏠 𓈖 𓅭 | goose | gamensen : gämse gänse ⇔ Gemenschen 𓅭 𓇳 common  
 
-ⲣⲉϥ-  𐀪- see human
-ⲣⲉϥⲑⲓϧⲓ   m. drunkard < ⲑⲓϧⲓ 𓏏 𓐍 𓏌 𓀜 | be drunk | dösig be'takelt ↔ tequilla ↔ torkeln sick thick
-ⲣⲉϥⲙⲗⲁϧ   m. fighter < ⲙⲗⲁϧ , ⲉⲙⲗⲁϧ      fight,quarrel  <> maloch? malik?
-ⲣⲉϥⲙⲉⲛⲕ-   n. maker < ⲙⲁⲛⲕ ⲡ.ⲥ.ⲭ make
+ⲣⲉϥ-  𐀪- see human  
+ⲣⲉϥⲑⲓϧⲓ   m. drunkard < ⲑⲓϧⲓ 𓏏 𓐍 𓏌 𓀜 | be drunk | dösig be'takelt ↔ tequilla ↔ torkeln sick thick  
+ⲣⲉϥⲙⲗⲁϧ   m. fighter < ⲙⲗⲁϧ , ⲉⲙⲗⲁϧ      fight,quarrel  ⇔ maloch? malik?  
+ⲣⲉϥⲙⲉⲛⲕ-   n. maker < ⲙⲁⲛⲕ ⲡ.ⲥ.ⲭ make  
 
-𓏏 𓍃 𓅓 | complete, everything | tm | Fr. tout "all, everything"; Lat. tōtus "whole"; PIE *tewt-* "people"
-𓏏 𓍃 𓅓 𓅱 𓀀 𓏥 𓁐 | totality, everyone | tm | Fr. tout le monde "everyone"; Lat. tōtālitās
+𓏏 𓍃 𓅓 | complete, everything | tm | Fr. tout "all, everything"; Lat. tōtus "whole"; PIE *tewt-* "people"  
+𓏏 𓍃 𓅓 𓅱 𓀀 𓏥 𓁐 | totality, everyone | tm | Fr. tout le monde "everyone"; Lat. tōtālitās  
 
 
-Mensch = slave vs aryan = [[slave]] ...
-𒆳 mãt < mont < mount 𒊩𒆳 minions 𒊩 MUNUS mons [[slave]]s  𜓚𒈠 𜎷𒈣
+Mensch = slave vs aryan = [[slave]] ...  
+𒆳 mãt < mont < mount 𒊩𒆳 minions 𒊩 MUNUS mons [[slave]]s  𜓚𒈠 𜎷𒈣  
 
-𓂋 𓍿 𓀀 human ⇔ [[brother]]hood [[birth]]  ⲉⲣⲓⲱⲧ become father
+𓂋 𓍿 𓀀 human ⇔ [[brother]]hood [[birth]]  ⲉⲣⲓⲱⲧ become father  
 
-𒅇𒈬𒌦 u3-mu-un 'man 𒎙 lord
+𒅇𒈬𒌦 u3-mu-un 'man 𒎙 lord  

@@ -1,5 +1,5 @@
 care 𐌺𐌰𐍂𐌰 cura see [[KUR]] accurate 𓂝 𓈎 𓄿 𓂭 𓂭 𓏜 [[right]]  
-care of coreba 𒆠𒆗 ki-rib herab, in 𒉠 ᶜURUB₄  𒆠𒆗 qé-reb girmək "into, enter" 𒆭 ᵏerēbu  𓏘 𓂝 𓃀 𓄶 amid
+care of coreba 𒆠𒆗 ki-rib herab, in 𒉠 ᶜURUB₄  𒆠𒆗 qé-reb girmək "into, enter" 𒆭 ᵏerēbu  𓏘 𓂝 𓃀 𓄶 amid  
 
 [[𓄣]] coeur core ⇔ [[guard]]  
 [[𓄣]] 𒊩𒅗  mi₂dug₄ [[mind]]  
@@ -8,7 +8,7 @@ care of coreba 𒆠𒆗 ki-rib herab, in 𒉠 ᶜURUB₄  𒆠𒆗 qé-reb girm�
 [[𓐍]] 𓂋  care(of) [[preposition] :  with, near, under (a king), speak (to), by (of agent)  
 [[𓏌]] 𓏤 'o'  (masc. pl.) of, belonging to  ⇔ [[𓂋]] care  
 [[𓌨]] ground cêr  
-[[𓉯]] shrine 𓎡 𓄿 𓂋 𓉯 | shrine | #kꜣr  Lat. cārīna "keel/shrine"; < √KUR PIE *ḱer-* "to shelter"; shrine < Lat. scrīnium 
+[[𓉯]] shrine 𓎡 𓄿 𓂋 𓉯 | shrine | #kꜣr  Lat. cārīna "keel/shrine"; < √KUR PIE *ḱer-* "to shelter"; shrine < Lat. scrīnium  
 
 𓐍 𓇋 𓇋 𓀔 gyerek chired [[child]] ⇔ [[care]] chérie  
 
@@ -59,4 +59,4 @@ Japanese: 気にする (ja) (ki ni suru), 気にかける (ki ni kakeru) care
 𒂵𒀜 qá-at •guard  
 𒂵𒀜 hand , care  
 
-𒆥𒆗	qe-reb
+𒆥𒆗	qe-reb  

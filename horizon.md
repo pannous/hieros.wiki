@@ -1,4 +1,4 @@
-# horizon
+# horizon  
 [[𓈌]]	Axt	Achter  
 
 𓈌 󴄔 horizon ⇔ red desert ⇔ mars ⇔ [[𓐝]] [[𓐛]] mere mǣre (border, part) 󳠡  
@@ -19,7 +19,7 @@
 
 𒀭𒍠 an-zag "horizon, border of heaven"  
 
-𒀭𒈾 𒌫𒁀 𒅤 an-na ur2-ba kana6 "at it's horizon"
+𒀭𒈾 𒌫𒁀 𒅤 an-na ur2-ba kana6 "at it's horizon"  
 
 𓇥 𓂋 𓂝 𓅱 𓏮 | limit |  ὅρος hóros ὅριον hórion ⇔ horizon  
 
