@@ -92,3 +92,5 @@ quras grass @ court?
 𒆳𒂁𒆠 vad-duk-ki <> iнстыту́цыя instytúcyja
 𒆳𒂁𒆠 ḫsti-duk-ki
 𒆳𒂁𒆠 Institutions 
+
+# [[cult]]

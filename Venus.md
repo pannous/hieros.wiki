@@ -192,3 +192,4 @@ In der klassischen Fünf-Elemente-Lehre (五行, wǔxíng) wird Venus dem Metall
 
 𓋴 𓃀 𓄿 𓇼 𓇳  ⇔ چوبان çoban çupan çoban ⇔ Copper 金 jīn Cobain Kopernik Copernicus Kepler  
 
+𒉺𒀭 pa-an  "rites" #ĝarza
