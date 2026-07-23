@@ -1,6 +1,6 @@
 𓁹 ⲙⲟⲛⲕ ⲙⲁⲛⲕ ⲙⲟⲩⲛⲕ  to make  
 𓁹 ⇔ 𒄿𒉡 	eyeⁿ, job  
-𓁹 ⲓⲣⲓ [[faire]]  
+𓁹 ⲓⲣⲓ [[faire]]  𓁹 ops [[opus]] 
 
 𓏴 𓀜 macı maker in 𓌦 𓏏 𓐍 𓏴 𓀜   Turkish: dokumacı see [[tuch]]-maker  
 
@@ -52,7 +52,7 @@ mai- Hausa adjective prefix:  mai dauɗa = dirty
 marr frymë  ⋍ make breath ⇔ πνεῦμα  [[RN]]  
 
 
-# bound suffix -𓅓  
+# bound suffix -𓅓
 -mak -mek -ma as bound verb form:  
 𓈝 𓅓 𓂻  S-ar.ma 𔑙 /SARMA/ 𔑚 /SARMA₂/ ⇔ [[march]]  𓐛 𓊃 𓂻 march  
 𓋴 𓆓 𓄔 𓅓 #sḏmᵃ hear < 𓄔 /tummān/ 𒌈𒈠𒀀𒀭 ear@Luwian [[causative]]  

@@ -17,6 +17,8 @@ Also the boundaries of prepositions and prefixes and post fixes are soft.
 𒄷 huh indeed 𒃶 he2- truly  see Gothic 
 𒄩𒁀 haba have has was were ( Auxiliary Hilfs-Verb / prefix ) 𓃹
 
+𓅓 ⲙⲟⲛⲕ , ⲡ.ⲥ. ⲙⲁⲛⲕ- 	 to [[make]], form; qual. to be made,formed, worked  
+
 Sumerian (noun) case marker / -postfixes! / prepositions  
 𒅗 -ka "genitive" "-con, of"  
 𒆤  -ke    ≈ que genitive "of"  

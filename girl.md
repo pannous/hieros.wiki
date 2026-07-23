@@ -53,3 +53,7 @@ pedo ⇔ pedagoge  π[[DUMU]]
 
 Kerl vs Girl  
 𓅱;feminine; female counterpart of the KA 𓂓  
+
+
+# 𒆠≈𒆳 in girl
+𒆠𒂖 KI.SIKIL "maid"

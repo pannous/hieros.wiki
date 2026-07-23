@@ -22,6 +22,12 @@
 𒂊𒁍𒍑 e-bu-us gebaut (he)built ⇔ opus  
 𒂊𒁍𒊻𒍑 e-bu-us erbaut (he)built 𓊅 𒁶 𓐪  
 
+𒅁 bau opus in 
+𒅁𒍑 ibus2 
+𒅁𒆕 ibdu 
+𒅁𒃻 ibšá (build, settle, make nest)
+𒅁𒃻 ib-ĝar perform 𓁹
+
 ᵏopus [[𓆣]] schaffe shop opera opfer operation  
 
 # [[𓂡]] opus in

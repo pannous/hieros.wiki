@@ -1,5 +1,7 @@
 fill < pull (out) < [[pour]] (out)  
 
+full ≈ ample ≈ poly [[ambi]]
+
 [𓎕](𓎕)  
 
 𒉺𒇻 	pa-lu pour (out) ⇔ pull, fill  
@@ -24,3 +26,5 @@ ii 23 … ša AN.ŠÁR u d15 ú-mal-lu-u qa-a-tu-u-a
 ii 23 … that Aššur and Ištar had placed in my hands  
 
 𒂷 mal ≈𒈠 ma ≈ 𒋛 	 𒈠𒀠 ma-al mal malen! "fill, complete"
+
+𒃶𒈠𒀠𒆷 he2-ma-al-la abundance @ Himalaya? <> mal = fill !

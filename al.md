@@ -6,6 +6,8 @@
 
 𒀠  [[al]]  "(compound verb nominal element)"  
 
+𒉌 lí lui/la his/her [[al]]
+
 𒈤 maḫ "great" > 𒎏𒀠𒈤 nin al-maḫᵃˡ "the lady is great" <> [megalo](mega)
 
 ⲁⲗ / ⲁⲗⲁ al- à'la see (greek) [[coptic]]

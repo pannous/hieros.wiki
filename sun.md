@@ -171,7 +171,7 @@ R ⵕ ⵔ Ra 𓇳 日
 [[𓇳]] 𓁛	Sahara  
 [[𓇳]] 𓁜	Shora [𒋢𒊑𒄿𒀀𒀾](https://en.wiktionary.org/wiki/%F0%92%8B%A2%F0%92%8A%91%F0%92%84%BF%F0%92%80%80%F0%92%80%BE) Šuriaš ☑  
 [[𓇳]] Sarah [[𒊓]][[𒄴]] [sa-aḫ](https://en.wiktionary.org/wiki/%F0%92%8A%93%F0%92%84%B4#Kassite)  
-[[𓇳]] SoRal > sorelh! серло serlo > soleil solar > sōl  Sol year  
+[[𓇳]] SoRal > sorelh! серло serlo > soleil solar > sōl  Sol year  𒌓 𒉌𒇷 ud zal-le zalle zale ṣalle  breaking dawn
 [[𓇳]] Sarah > արևայի ᴴareway > ἡλια ἥλιος hḗlio helio ⇔ hell  
 [[𓇳]] RaSul Rays ruz (days) ray ri 日  
 [[𒀭]][[𒊹]] [Aššur](https://en.wikipedia.org/wiki/Ashur_%28god%29) austral astra star vs [Nippur](https://en.wikipedia.org/wiki/Nippur)  

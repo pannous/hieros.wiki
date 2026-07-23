@@ -160,3 +160,5 @@ Muskeril ≈ Buscarello Tengri letter see [[Tian]]
 
 Kazakh: болат (bolat) <> bronze bolt
 Khakas: молат (molat) <> [[metal]] mold
+
+full ≈ ample ≈ poly [[ambi]] mal
