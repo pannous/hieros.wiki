@@ -71,3 +71,7 @@ de lape تعلب taʿlab תעלא taʿlā ([[fox]])[[tail]]
 𒋫𒇷𒀉𒌓 young animals <<
 
 𒄾 𒠽 𒠾 𒠿 𒡀  🐑  GUKKAL 𒇻𒄾𒌈𒇲 fat-tailed sheep #gukkalibla
+
+
+𒊕𒂷 saj-ja2 bow (head of boat) vs
+𒂕𒊏 ejer-raⁿ stern 𓋴 𓂧 𓄢 (tail of boat)

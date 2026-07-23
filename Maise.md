@@ -1,4 +1,4 @@
-# Maisen, Mäuse  
+# Maisen, Mäuse
 
 Small animals, children  
 1. titmouse [[MUSEN]] 𒄷 MUŠEN  
@@ -10,3 +10,7 @@ Small animals, children
 𓂧 𓂋 𓄛 | bat (mammal) | Leder-[[MUSEN]] muricec  
 𓂧 𓂋 𓄛 | bat (mammal) | ляту́чая мыш ljatúčaja myš ⇔  méšenonetsénóne (night-mice)  
 𓂧 𓂋 𓄛 | bat (mammal) | pirçemek berçemik balçimok baçermok …  
+
+𒀭𒅎𒂂 AN.TU₁₅DUGUD #Anzud 
+𒀭𒅎𒈪𒄷 AN.TU₁₅ MI.ḪUʳ  #Anzu [[Maise]]
+

@@ -259,3 +259,4 @@ rızgar @ Zazaki
 
 𓃹 𓈖 𓐍 𓏯 | roll of cloth | #wnkh𓏯
 
+𒀉 𒍇𒇻  The force of the south wind

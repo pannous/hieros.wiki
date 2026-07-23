@@ -37,3 +37,5 @@ gerere : gebären ⇔
 
 
 𓈎 𓅱 𓂋 𓏤  ([you](𓎡) [[are]] 𓇋𓎡[[𓀗]] [[serf]])  
+
+𒁀𒉌 𒅔𒆭𒊑 ba-ni-in-kur9-re bring in, carry in

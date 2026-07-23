@@ -1,4 +1,4 @@
-# [[𓁶]] 𓊪 top ⇔ Haupt [[𓁷]] [[capital]]  
+# [[𓁶]] 𓊪 top ⇔ Haupt [[𓁷]] [[capital]]
 
 𓄂 𓏏 𓏤 head / cat  
 
@@ -45,13 +45,16 @@ tèːt-à	tête toːy-ˈa	dȅb Top huːpʼ-e Haupt @ Omotic
 
 ϫⲱϫ , ⲁⲛϫⲱϫ , ϫⲁϫ- 	 	head, capital 𐌷𐌰𐌿𐌱𐌹𐌸 Schopfs ⇔ djvd dutt djead > head  
 
-# ratio  
+# ratio
 𒊑𒋗 	re-šu rēšu 𒊕 RIŠ راس rās 𐤓𐤀𐤔 𒊕 Rassel 𓁶 Rüssel 𓂉 𓂊  
 
 𓂋𓎡[[𓄯]]  
 
 𒀀 •HA in 𒀀𒍝𒀜 ha.a.ad head < Haupt < cept 𒍝𒀀𒀜 capital  
 
-# pro  
+# pro
 𓃾 𓄀 par  
 𓁶 𓊪  paɣi [[head]] @ Hurrian  
+
+𒊕 𒂷 saj-ja2 bow (head of boat) vs
+𒂕𒊏 ejer-raⁿ stern 𓋴 𓂧 𓄢 (tail of boat)

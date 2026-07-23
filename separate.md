@@ -114,3 +114,6 @@ The ancient Egyptian term for nome was “sepat” maybe from [[separate]] "seve
 𓂧 𓊪 𓏏 𓊛 chipot > coptic ship, pott, boat <> chip break ☑
 
 𒅁 •BRˡ ⇔ 𓈞 > bowl in 𒉺𒅁𒌅 šapᵃˡtu spalt 𓋴 𓊪 𓏏 𓂏 < separate
+
+𒁀𒁕𒁁𒁺𒀀𒁀 ba-da-ba9-ra2-a-ba parta-parta-ba parted, separated
+𒁀𒁕𒁍𒄮𒊏𒀀𒁀 ba-da-sur-ra-a-ba parta-su/pur-ra-a-ba parted, separated, delimited

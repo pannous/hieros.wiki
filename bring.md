@@ -48,3 +48,5 @@
 𓋴 𓈙 𓌬 | conduct |  
 
 𒄒 #bura ⲡⲉⲣⲉ 𒁓 [[fruit]] offering 𒌓𒄒𒉣 bring
+
+𒁀𒉌 𒅔𒆭𒊑 ba-ni-in-kur9-re bring in, carry in

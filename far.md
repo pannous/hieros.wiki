@@ -39,3 +39,5 @@
 
 𓊪 𓆓 𓌒 𓁷 𓏤 | unwrinkled, far-sighted, prescient |  
 𓅠 𓅓 𓎛 𓁹 𓍯 𓄿 𓈐 | far-sighted, perspicaceous |  
+
+𒈪 𒁁𒁺 𒊑𒀀 ĝi6 ba9-ra2 re-a in those remote nights,

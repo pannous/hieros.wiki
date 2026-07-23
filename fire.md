@@ -132,3 +132,5 @@ charcoal was a main trade item in wood deplored centers, as it carries a much hi
 # flame
 𒇷 ᵠLI in flame 𒅆;𒇷𒅎;𒇷𒈪𒅔 ᵠlim ᵠlīm ᵠlimin "fire"
 𒅆;𒈝;𒇷𒅎𒈠𒀸𒉿;𒇷𒅎𒈠𒀝;𒇻𒈬𒌦𒊏	lim-; lum-; li-im-ma-áš-pi; li-im-ma-ak; lu-mu-un-ra <> illuminare flame glimmen "burn"
+
+furnace փուռ pʻuṙ فُرْن furn fornu վառարան vaṙaran  

@@ -19,3 +19,4 @@
 
 𓅷 <> 𓅂 "Greif"
 𓅷 𓄿 𓂋 𓂘 𓂡 | make fast, fasten | ṯꜣr धृ (dhṛ – hold, fix)  𓂧𓐍 dḫʳ — fix, secure ɗaure 
+

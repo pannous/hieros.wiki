@@ -16,3 +16,5 @@
 [[𓄚]] #ẖ 𔒕 #ẖn
 𓄚 𓈖 𓏏 𓄛 
 
+# 𒅔 in- en-
+𒁀𒉌 𒅔𒆭𒊑 ba-ni-in-kur9-re bring in, carry in

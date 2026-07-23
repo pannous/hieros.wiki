@@ -9,6 +9,8 @@
 
 𒂁 	kurun √grün "good" √grund?  
 
+𒄑𒊬 𒄀𒆸 ĝiš.kiri₆ gi-rin green garden, luxuriant garden
+
 𓎡 𓄿 𓅱|carun|GREEN/GRÜN|kore@Hausa κρῑ́νω 𒊬kiri 𒊬šar/sharun [[𒅊]]  
 𓎼 𓈖 𓏌 𓏲 𓆱 𓏥 | branch | grein@Norse ⇔ “green” 𓂋 𓈖  
 𓂋 𓈖 𓊪 𓇋 𓇋 𓏏||herbs, vegetables|green-phyto! < corn-pit  
@@ -39,6 +41,4 @@ Kurdish: kesk (ku) 𓎡...
 Kyrgyz: жашыл (ky) (caşıl), көк (ky) (kök)  
 Thai: เขียว (th) (kǐao)  
 Lao: ຂຽວ (lo) (khiāu)  
-
-
 

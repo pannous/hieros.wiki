@@ -62,6 +62,15 @@ Sumerian (noun) case marker / -postfixes! / prepositions
 •	eli “on, over”  
 •	arki / arkātu “after, behind”  
 
+Auxiliary verb (prefix / component)
+𒁀𒉌 ba-ni 
+𒁀𒀭 ba-an 
+𒁀𒀭𒁕 ba-an-da
+𒁀𒂊𒁕 ba-e-da
+𒁀𒁕 ba-da
+
+𒁀𒉌 𒆪𒉈𒂗   𒉈𒅔𒅗 ba-ni.tuc-de3-en bi2-in-dug4 on which I can take a seat?
+𒁀𒉌 𒈿𒉈𒂗 𒉈𒅔𒅗 a-ni.nu2-de3-en bi2-in-dug4 on which I can lie down?"
 
 The early Uruk texts contain almost no grammatical information. For instance, there are no case endings attached to the individual words, which are expected on the basis of what we know of Sumerian grammar, and verbs are written logographically, i.e., with a sign standing for the naked root alone. Whereas numerical syntax is almost invariably fixed – larger units coming first, smaller units coming last – all other linguistic elements are freely placed within the individual boxes.  
 

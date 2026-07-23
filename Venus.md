@@ -28,6 +28,8 @@
 
 April Aprīlis “month of Venus” Etruscan 𐌀𐌐𐌓𐌖 Ἀφροδίτη Aphrodítē “Venus”  
 
+𓄤 𓆑 𓂋 𓇍 𓏏 𓆇 𓏭 𓁐 # 𒀭 ⁿAphrodite @ Aphroditopolis nbt-tꜣwj @ Nubia / Lybia / Africa 𒌓 aperiō open, sunny  𐤏𐤐𐤓 dusty
+
 𒐊𒅆 God  
 
 𐀷 𐀙𐀭 wa-na-sa Fάνασσα Phoenicia Φάνης Phánēs Vanessa Venus "queen"  

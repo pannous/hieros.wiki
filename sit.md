@@ -172,3 +172,5 @@ Berber əzdi "to sit"; PIE *sed-* "to sit" > Lat. sedēs "seat", sit; āsana "se
 𒄿𒉺𒇻𒁍𒋾 seat
 
 𒆪𒅇𒉈 tuš-u3-de3 tušude (to)sit
+𒆪𒉈𒂗 tuc-de3-en sitzen (sit) ≈
+𒈿𒉈𒂗 nu2-de3-en nächtigen (lie down)

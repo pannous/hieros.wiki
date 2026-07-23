@@ -132,3 +132,5 @@ NL7	[[𓈦]]	nome six, Khaset, capitals Khasu ⲥϦⲱⲟⲩ 𓆼𓋴𓅱𓅱�
 鬥 dou double-door-wing 𓉿 door-leaf 󲁄 󲁆 janah جناح 󲁅 󲁇 𓆓 𓈖 𓎛 𓆃  (door) wing 𓂧 𓈖 𓎛 𓆃 ⲧⲉⲛϩ tᵊnh ডানা ḍana :  
 
 𒂅𒇲	du₅-la₂	dula	depth; part of a door (lower pivot?)	thellësi 		#šuplu;mušpalu Schwelle
+
+𓇑 𳇑 ≈ 𓇔 𴟇   𒊑𒀀  re-a "those" [[dual]]

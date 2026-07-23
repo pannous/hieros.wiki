@@ -1,4 +1,4 @@
-# Babylon  
+# Babylon
 
 𓃀 𓃀 𓂋 𓏤 𓈉 Babylon Babarion Barbar/Baba.land 𓈉  
 𓅡 𓅡 𓃭 | Babylonia | Orthography at the time of Darius  
@@ -11,10 +11,9 @@
 𓉐 باب bāb  
 𓅸[[𓉐]] | nest | ⲃⲏⲃ m. cave, hole, den, nest  
 
-
 𒁮𒀭𒊏 	dam an-ra "the wife of An"  
 
-# alternative readings:  
+# alternative readings:
 𒆳𒆍𒀭𒊏𒆠  káʳᵗ AnRa.ki® vs 𓊖 Ankara [[kar]] Inri  𓐍 𓏏 𓅓 𓉐 gate 𓄚 inner?  
 𒆳𒆍𒀭𒊏𒆠 KUR káʳ Bāb.Iran "Gate to Iran/Elam"  
 𒆳𒆍𒀭𒊏𒆠 Bāb𒀭raⁿ  𒊏 ra /raḫ/ rap “to hit” ⇔ 𓅆 𒀀𒊑𒁍 a-ri-bu Rabe rabi rabû "big gate"  
@@ -26,7 +25,22 @@
 
 𒋗𒀭𒈾𒆠 Šuanna ≠ Susanna Susa !?!  
 
-# Byblos  
+# Barbarian wolfs
+Hindu: भेड़िया bheṛiyā  <> 𓃡 perro [[dog]]
+Karachay-Balkar: бёрю (börü)  
+Bashkir: бүре (büre)  
+Khakas: пӱӱр (püür)  
+Akkadian: 𒌨 𒁇𒊏 m (barbaru [UR.BAR.RA]) ‘outer dog’  
+Akkadian: 𒁇𒁀𒊒 	bar-ba-ru wolf  
+Bats: ბჺორწ (bʿorc̣) barker  
+Ingush: борз borz "wolf" barker
+Punjabi: ਬਘਿਆੜ (pa) (baghiāṛ) ⇔ бага (bāgā) = [[FOX]]  
+
+Beirut Bērytós Βηρυτός bēʾrūt 𐤁𐤀𐤓𐤕 bʾrt Bi-ru-ta Biruta Brunnen "wells" @ Amarna letters
+
+# Byblos
+Berbara Burbarah @ Akkar, Lebanon 𒀭 Alah / Ali @ Alawite ≈ 𒀭 Ansaris Nusayri
+Berbara al-Barbara ≈ Byblos, Lebanon <> Barbara  βάρβαρος “strange, foreign” 48km Beirut
 
 𒂦𒁾𒉄𒆠 bad3-tibira > Παντιβίβλος Pantibiblos ≠ Biblos by the river ≠ جُبَيْل Jebeil Byblos by the sea  
 

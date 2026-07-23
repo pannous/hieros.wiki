@@ -121,3 +121,5 @@ abigal  [FUNCTIONARY]  𒀀𒁉𒃲;𒀀𒉈𒀀𒃲;𒀀𒁉𒅅;𒀉𒁉𒅅  
 
 
 𓆐 γυρῖνος gurînos ≈ [[grand]] 10000
+
+𒄀𒆸 gi-rin green, grand, luxurious

@@ -2,7 +2,7 @@
 
 𓂧 𓏏 𓅟 𓈉 | the Red Land, desert |  
 
-𓂧 𓈙 𓂋 𓏏 𓊖│ dšrt  │desert, Red Land دشت dasht "plain/steppe"
+𓂧 𓈙 𓂋 𓏏 𓊖│ dšrt │desert, Red Land دشت dasht "plain/steppe"
 
 𓋴 𓈙 𓂋 | dry out | #sšr | Ar. صَحْرَاء ṣaḥrāʾ Sahara "desert" (< dry) <> Akk. šarābu "to dry" 
 𓋴 𓈙 𓂋 | dry | #sšr | Lat. siccus "dry"; PIE *seykʷ-* "to pour out/dry"; ξηρός xērós "dry"; Skt. शुष्क śuṣka 
@@ -10,16 +10,19 @@
 𓏏 𓈙 𓅱 𓀀 | deserter |  
 
 # Sahara
+𓂧 𓈙 𓂋 𓏏 𓊖│ dšrt │desert | dusharat "desert, dust" 
 𒅖 saḫar صحرة ṣaḥara "desert" 𒃻𒁺𒌋 šá-du-u šádū •de'šárdū ⇔ 𒑙𒈫  
 𒅖 saḫar чөл сүл шӧл sül soil, earth, dust, dirt, desert  
 𒅖𒎌 ṣaḥrāʾmes ˢérimos έρημος  
 
 𒂔 ẓir 𒅖 saḫar Sahara™ "desert" 𒋰𒊺𒎕 di.še.zir≈ut  
 
+𒀭𒇋 ᵈšara Šara ≠ ishtar 𒀭𒌓𒅖𒊏 ᵈud-sahar-ra <> 𒌓
+
 𓊃 𓏏 𓈉 | desert, necropolis | 𒃻𒁺𒌋 šá-du-u šádū "desert"  
 𓊃 𓏏 𓈉 | desert, necropolis | Sand δath death sad place ⇔ sun set ?  
 𓊃 𓅓 𓏏 𓈉 𓏥 | owners of a desert tomb | Zombies@tombit? / saints?  
-𓊃 𓅓 𓏏 𓈉 | desert, necropolis | √muert 𓏱  
+𓊃 𓅓 𓏏 𓈉 | desert, necropolis | se√muert 𓏱  <> mizraim
 𓊃 𓅓 𓏏 𓈉 | desert, necropolis | sand! ++ / spirit  
 𓊃 𓅓 𓇋 𓇋 𓏏 𓈉 | desert, necropolis | Semit…?  
 𓋴 𓏏 𓅓 𓐕 𓏏 𓈅 𓏤 𓈉 | desert, necropolis | Stätte Mortis 𓏱 "dead place"  

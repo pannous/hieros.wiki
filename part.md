@@ -224,3 +224,5 @@ Mothers and fathers (who) did not leave their(!) houses
 𒁀𒊒 ba.RUᵗ part "abscond"  #bašub  
 
 𒀠 •halberd  𒄑𒀠𒂊 𒄩𒁀𒊏 smitten by pickaxes
+
+𒁀𒁕𒁁𒁺𒀀𒁀 ba-da-ba9-ra2-a-ba parta-parta-ba parted, separated

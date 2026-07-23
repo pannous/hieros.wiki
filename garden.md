@@ -1,5 +1,7 @@
 𒊬 ŠAR < •GAR : [[garden]]² 𒊬𒊬 kirûm [[𓈙]] 𓏤 𓈉,  [[𓋴]] 𓋴 𓂋 𓂧 𓇝,  [[𓏅]]𓏏 𓈙 𓏤 𓈅  ⇔ 𓋴 𓆣 𓂋 < zard  
 
+𒄑𒊬 𒄀𒆸 ĝiš.kiri₆ gi-rin green garden, luxuriant garden
+
 𓈙 𓏤 𓈉||garden|! ← sha1den? 𓈉 den > shan?  
 𓈙 𓈇 𓏤||lake, garden, pool, basin (for liquids), sea| sha2deen : garden 𓈙𓈇𓏤 chad SEA ⇔ ocean?  
 𓈙 𓈇 𓁷 𓂋 𓇯 𓏏||tomb garden|Stier ⇔ MinoTaurus Labyrinth?  

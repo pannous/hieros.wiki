@@ -67,3 +67,8 @@ der < ter : aeternus “eternal”  aeviternus  *h₂eyu-* ewig-[[turn]]ing
 𒁱 durahₓ 𒌅𒊏𒄷 	tu-ra-ḫu "mountain goat" [[deer]]
 
 𒄙 𒝹  bond, knot, rope <> dura
+
+
+𒌓 𒋤𒁺 𒊑𒀀
+ud su3-ra2 re-a
+in those distant days,   𓇔 𴟇 ≈ 𓇑 𳇑   √dura
