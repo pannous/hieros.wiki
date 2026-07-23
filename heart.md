@@ -31,6 +31,8 @@
 all three containing the Northwest Caucasian word for “heart”, Adyghe гу g° агəы	ɑɡəɨ  
 გული	ɡuli < гуʳ couere	սիրտ	siɾt	couert	дог	doɡ	агəы	ɑɡəɨ	cirt couert quart siɾt  
 
+# cheer
+𒊮𒂵𒉌 𒀠𒄾 ... ᵛal.hul2  his heart voll-heil ≈ whole cheerful
 
 𒄭𒁲𒀀𒌅 	ḫi-di-a-tu χαρά kharáditum? “joy, rejoicing”  
 𒄭𒁲𒀀𒌅 	•ḫa-di-a-ˢtu ра́дість rádistʹ “joy” +++  

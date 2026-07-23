@@ -91,3 +91,5 @@ or a commander of the army [will rule/march] over Byblos
 
 𒌑𒈠𒄭𒅕 u2-ma-hi-ir a' mayor "command" (army)  
 𒌑𒈠𒄭𒅕 ú-ma-ḫi-ir a'maschier "send" (march army)  
+
+𓐍 𓈖 𓌰 𓅓 𓋴 𓁒 𓀀 | friend | con-ⲙⲉⲧϣⲫⲏⲣ मित्रं mitraṁ friend  

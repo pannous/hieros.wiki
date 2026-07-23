@@ -11,6 +11,8 @@ END! used at the end of a list to indicate the last item
 𐀃-𐀅-𐀃	o-da-o and also, with, too  
 𐀃-𐀅-𐁀	o-da-a and/oder ⇔ weder 𐀃-𐀄-𐀤	o-u-qe		neither  
 
+𒉈 bar₇ apart "and" ne
+
 ⲁⲩⲱ auō ⇔ 𒌑 úʳ or 而 ér àr और aur  
 
 𒌑 ú [[𓏳]] [[carne]] ⇔ [[𓎛]]𓈖[[𓂝]] > KAR > और aur [[or]]:  
@@ -27,7 +29,7 @@ END! used at the end of a list to indicate the last item
 
 𒈠 maˢ moreover "and"  
 
-# auch 𐌰𐌿𐌺  
+# auch 𐌰𐌿𐌺
 𒀝 AK 𒀀𒀝;𐎹𒀝;𒄿𒀝;𒀀𒀀𒀝  ayak; a-ak; ya-ak 𐌰𐌿𐌺 auk auch ye'ek	 "and" @ Elamite  
 𒅇 •ak •auch 𐌰𐌿𐌺 •Eck  
 𒅆 IGI  
@@ -78,7 +80,7 @@ Y y や ya 与 yǔ
 Z zu⇨C  
 
 
-# [[com]] companion  
+# [[com]] companion
 𓌢 𓈖 𓏮  
 𜏥 𜎂 zana žaná жана́ зан [[gyne]] ⇔ жаңа "new" жана "and"  
 𓊃 𓏏 𓁐 zant ξανθός xanthos: blond 𓈎 𓈖 𓇋 𓏏 𓈒 𓏥  

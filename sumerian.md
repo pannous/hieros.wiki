@@ -53,6 +53,7 @@ Sumerian (noun) case marker / -postfixes! / prepositions
 # adjective -al
 [[𒀠]]  [[AL]] ال  "(compound verb nominal element)"  ≈ adjective -al as prefix!  
 𒈤 maḫ "great" > 𒎏𒀠𒈤 nin al-maḫᵃˡ "the lady is great" ⇔ [megalo](mega)  
+𒆪 šed₆ / TUŠ "sit" 𒀠𒆪 al'tuš 'sitting' (on Ziegeln 𒋞 𒁹𒁹𒀀 sig4 2-a )
 
 [[Akkadian]] prepositions ?  
 𒂇 AGA 𒂆 AGA₃ 𒀀𒂵 a-gaʳ achter "after, (be)hind…"  ≈  

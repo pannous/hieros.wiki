@@ -1,6 +1,6 @@
 [Ratha](Ratha)  
 
-# 7 orders of magnitude  
+# 7 orders of magnitude
 10⁰ = 𐄇 ≈ 𓏤  
 10¹ = 𐄐 ≈ 𓏏  
 10² = 𐄙 ≈ 𓏲  
@@ -17,3 +17,4 @@
 100000  6ᵗʰ  
 1000000  7ᵗʰ  
 
+𒀉 AR.ID 𒀉𒉘𒂷  a₂ağ₂ğa₂ "order"

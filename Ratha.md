@@ -1,4 +1,4 @@
-## Right and Order  
+## Right and Order
 
 Right and Order are strong Indo-Germanic [root](root)s! ⇔ [HERD](HERD)/[RISE](RISE)  
 
@@ -89,3 +89,5 @@ order < worda [𓌃](𓌃)𓂧𓏏𓀁
 
 
 𓌻 𓂋 𓅱 𓏏 ⇔ [Hermes](Hermes) ?  
+
+𒀉 AR.ID 𒀉𒉘𒂷  a₂ağ₂ğa₂ "order"

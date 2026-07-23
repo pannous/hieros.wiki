@@ -10,6 +10,8 @@
 𒌒𒑙 ub-bi3 auf-bau
 𒌒𒑙 build up
 
+𒌈 ᵘIB up in 𒌈𒆪 ib-šed₆ aufsitz : sit (on throne)
+
 # semi unfamiliar suffix -up -ab [[part]]
 [[cut]] [[up]] [[chop]] …  
 

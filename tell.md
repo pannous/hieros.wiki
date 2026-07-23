@@ -13,3 +13,6 @@
 𒋾𒇻 	ti-lu tell (ruin) mound  
 
 𓏘 𓏘 𓏘 𓇤 | heap | 𒋫𒉘𒈬 ta-ram-mu taramu 𓇾 terra ϩⲟⲣϫ⳼ ⲑⲁⲗ > tell  
+
+𒈬𒊏      𒀊𒁉𒂗 mu-ra.ab-be2-en        I tell you ! (open mouth 𓂋 ?)
+𒉡𒍑𒈠  𒀊𒁉𒂗 nu-uš-ma.ab-be2-en  If only you would tell me 

@@ -10,6 +10,8 @@ Misir ⋍ Egypt
 
 Mizraim מצרין miṣrēn ܡܨܪܝܢ miṣrēn "reign" lost end form  
 
+𓐍 𓈖 𓌰 𓅓 𓋴 𓁒 𓀀 | friend | con-ⲙⲉⲧϣⲫⲏⲣ मित्रं mitraṁ friend  
+
 Mit Rahina ميت رهينة mjt-rhnt 𓏠𓈖𓄤𓆑𓂋𓉴𓊖 "Memphis" meaning "Road of the Ram-Headed Sphinxes"  
 
 [[𓄟]] [[𓇓]] [[𓇳]] [[𓏥]] Mes-su-ra-(im)  

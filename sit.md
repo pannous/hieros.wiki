@@ -171,6 +171,11 @@ Berber əzdi "to sit"; PIE *sed-* "to sit" > Lat. sedēs "seat", sit; āsana "se
 𒄿𒉺𒇻𒁍𒋾 iᵐ-sib-bu-ti 𓈟𓈞sibt
 𒄿𒉺𒇻𒁍𒋾 seat
 
+# 𒆪 TUŠ šed₆ [[sit]] @ Tisch
+𒍝𒂊 𒆪 𒀀 za-e tuš-a I shall sit down at
+𒁀𒁕𒀭𒆪 ba-da-an.tuš sit down (an Tisch?)
 𒆪𒅇𒉈 tuš-u3-de3 tušude (to)sit
 𒆪𒉈𒂗 tuc-de3-en sitzen (sit) ≈
 𒈿𒉈𒂗 nu2-de3-en nächtigen (lie down)
+𒀠𒆪 al'tuš  he sits (at Ziegeln 𒋞 𒁹𒁹𒀀 sig4 2-a )
+𒌈𒆪 ib-šed₆ aufsitz : sit (on throne)

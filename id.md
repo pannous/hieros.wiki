@@ -1,7 +1,8 @@
 𒀉 ID 𓂞 idû [[𓂧]] DON IDUM yeet ject ↷  
 𒀀𒇉 ÍD iter 𓇋𓏏𓂋𓈘 water/river  #nar 𓈖  
 𒀀𒇉 ÍD Ida Eider Oder Water Gewässer  
-𒀀 𒇉
+𒀀𒇉 ÍD iter water 💧 𒀀𒅆 er2 tear 💦  𓁹 𓁿
+
 
 𒀀𒇉 ≈ 𓈘 ≈ 𒀜 in 𒀜𒆤 adkit ≈ ткач tkač 𓈘 𓏏 𓏥 ≈ 𓈘 𓈇 𓀀 𓏥 𓁐 ʳweaver  
 

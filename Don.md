@@ -12,7 +12,9 @@ don "give" ⇔ tend, tenēō "hold, contain" ⇔ tense (stretch) ⇔ [extend](ht
 
 𒀜𒁷 ad+din "give" 
 
-𒁕𒄩𒌅 da-ha-tu data
+𒁲 di deed decision deeming #dīnu  	lawsuit, trial; legal 
+
+𒁕𒄩𒌅 da-ha-tu data 𒁲𒁕 (to) judgments @ Sumerian !
 𒁕𒄩𒌅 da-ku-tu ducto (@doctor)
 𒁕𒄩𒌅 donation, bribe
 
@@ -149,3 +151,4 @@ Persian تنیدن (tanidan, “to weave”)
 𒀉𒆗 given-to, belonging
 
 𒁲 di deed decision deeming #dīnu  	lawsuit, trial; legal 
+𒁲𒁕 𒄑 𒁀𒌇 di-da ĝiš ba-tuku listen to judgments

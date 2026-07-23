@@ -14,6 +14,7 @@
 𔕭 tùᵇ 𒁾𒊬 dubsar/ṭupšarrum "scribe"  
 𔕭 tù 𐀇 di 𐀇𐁇𐀨 di-pte-ra 𒋰𒁾 διφθέρᾱ diphthérā  
 
+𓊵 𓏏 𓊪 kitab "book" > hotep "settled" ?
 
 # le der letter
 𓏛 𓏏 𓏤𓏤𓏤  | letters| le'ter t.𓏤𓏤𓏤  
@@ -153,7 +154,7 @@ V18	𓎄	Schelter	shal	shelter of papyrus			Schale
 
 # Kitab
 𓏛 𓏏 𓏤  | book | 𓏛 que 𓏏 𓏤 [[top]] [[𒁾]]  
-𓏛 𓏏 𓏤  | book | Kitav > 𐎈 HOTA Häute ?  
+𓏛 𓏏 𓏤  | book | Kitav > 𐎈 HOTA Häute 𓊵 𓏏 𓊪 kitab ≈ hotep ?
 
 From Proto-West Semitic *katab-* "to prick, cut, scratch, scrape", secondary:  
 כ־ת־ב • (k-t-b)  ك ت ب (k-t-b). (strong root) forming words pertaining to writing  

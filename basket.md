@@ -2,7 +2,7 @@
 [[𓎯]] Basket ≈ 𓃀 𓅡 𓋴 𓎯 | devour | βιβρώσκω bibrṓskō <> ᵠfressen
 [[𓎯]] Basket ≈ 𓎯 𓏏 𓏏 | (divinity) Bastet | 𓎯 𓏏 𓊖 Bubastis 
 [[𓎯]] Kübel  𓈎 𓃀 𓎛 𓎯 ≈ 
-[[𓇥]]  Korb 𓇥 𓂋 ≈ 𓎛 𓎡 𓏌 𓎯 
+[[𓇥]]  Korb 𓇥 𓂋 ≈ 𓎛 𓎡 𓏌 𓎯 καλάθι kaláthi კალათა ḳalata [[cult]]
 [[𓏋]] [[port]] 𓇋 𓃀 𓂋 𓎯 𓏋 𓏥 ?
 [[𓎅]] mand 𓏠 𓈖 𓇛 𓎅 | basket | 𓇛 nut / net
 [[𓐡]] tânaph™ 𓂧 𓈖 𓇋 𓏏 𓐡 | basket | tânaph™ טנף basket taw-naf > θῖβις thîbis

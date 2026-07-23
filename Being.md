@@ -21,3 +21,5 @@ Auxiliary verb (prefix / component)
 
 𒁀𒉌 𒆪𒉈𒂗   𒉈𒅔𒅗 ba-ni.tuc-de3-en bi2-in-dug4 on which I can take a seat?
 𒁀𒉌 𒈿𒉈𒂗 𒉈𒅔𒅗 a-ni.nu2-de3-en bi2-in-dug4 on which I can lie down?"
+
+𒉈𒅔 𒅗 bi2-in.dug4 being talk "he said"

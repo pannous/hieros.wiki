@@ -90,3 +90,7 @@ im/am < hym < sym > [[syn]] ϫⲓⲛ- ⋍ -ing
 ⲉⲡⲙⲁⲛ	 , pma n place 'where`, direction ⲯtoⲯ; indefinitely `anywhere`  
 
 ⲙⲁⲛ 	 	(in pavman -yman -tman ), adj. certain (person or thing)  
+
+
+𒀠  [[al]]  "(compound verb nominal element)" 𒎏𒀠𒈤 nin al-maḫᵃ "the lady is great" ≈ adjective -al
+𒀠  [[al]]  "(compound verb nominal element)" 𒆪 šed₆ 𒀠𒆪 al'tuš 'sitting' 𓅓

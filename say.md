@@ -14,3 +14,6 @@
 बूर्यते būryate > bedō petition gebet > gʷʰedʰ > [[quest]]  
 
 𒂊 [[dice]]/Deich (𒂊 hay/hill)  
+
+𒈬𒈾 𒌤𒂊  mu-na.de2-e draw (water for her)
+𒈬𒈾 𒌤𒂊  mu-na-de2-e draw (𒅗 gu3) words => mund dice "say"

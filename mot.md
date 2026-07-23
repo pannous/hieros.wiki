@@ -52,3 +52,7 @@ mot < mond "say, tell!" ⇔ ment 𓄣 mind
 
 𒈠𒌀 ma-mit <> 𓌃 mot
 𒈠𒁁 ᵐoath
+
+
+𒈬𒈾 𒌤𒂊  mu-na.de2-e draw (water for her)
+𒈬𒈾 𒌤𒂊  mu-na-de2-e draw (𒅗 gu3) words => mund dice "say"

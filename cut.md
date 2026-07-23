@@ -19,6 +19,11 @@
 
 [[𒋃]] ŠID Schnitt < 𒋃 kid₄ 𒋺 kid₂ 𒆤 ‘cut’  χιτών khitṓn "tunic" Akkadian kutīnu "linen"
 
+# cult > cut
+𔕿 #culter knife  𔕺𔕻𔕼𔕽𔕾𔖀𔖁  
+𓌪 𓏏 𓏤 | knife | ḫꜣt | Lat. culter "knife"; PIE *skel-* "to cut"; σκάλλω skállō "to hoe/dig"; Akk. ḫaṣṣinnu "axe"
+𒃲𒋼𒂊  kal-te-e coillteán >  galte geldingur cult(ic) cut "eunuch" 고제 ⲥⲓⲟⲩⲣ #tiru @palace ☑
+
 # 𓋴 SECT
 
 𓋴 𓎝 𓎡 𓆱 | fell (trees) | skácet √sectio
@@ -90,7 +95,6 @@ over a thousand words with √CUT root, with sub-clusters in all [[Eurasian]] la
 …  
 …  
 
-𔕿 #culter knife  𔕺𔕻𔕼𔕽𔕾𔖀𔖁  
 
 # (under)cut ⇔ reduce (lower) :
 𓌨𓂋 ϧⲁⲧⲁⲣ⳼ katar κατά katá κάτω káto cata- (ϧ Khai) ʱunder, downwards  

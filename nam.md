@@ -1,6 +1,10 @@
 𒉆 ≈ 𒉅𒊺 ≈ 𒄷𒀹𒑋  
+𒉆 NAM nam nämlich “im Namen von” "for the sake of"
 𒉆 nam nämliche(s) : this ⇔ [[name]] nomen any [[number]]  
 𒉆 nam nämlich 𓈖 𓈟 𓅓 𓂝 𓈖 | (non enclitic part.) surely, assuredly  
+𒉆 NAM name omen ≈ 𒈾𒉘 na-aĝ₂ᵐ nāĝᵐ destiny 
+𒉆 NAM  ≈ 𒃻 niĝ₂ in 𒊷𒂵 niĝ₂sag₉-ga goodness
+
 𒉆 nam ≈ 𓈖  in  𒉆𒊑𒊑 nam.ri.ri 𓈖 𓂋 𓅱 𓅐 𓀝 :  
 𒉆 •der •ter in  𒉆𒊑𒊑 terror ذُعْر ḏuʿr tmerr  
 𒉆 •ha ה in 			𒉆𒊑𒊑 horror هَوْل hawl  
