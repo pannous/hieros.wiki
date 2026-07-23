@@ -34,6 +34,10 @@
 
 𓎡 𓈖 𓂻 ⇔ vicinity [[con]]  
 
+𓃀 𓍿 𓂻 | abandon, forsake | 𒁀𒂊𒉌 𒋳 ba-e-ni tag 𓎁 vs [[near]]
+
+𒋳 tak ≈ 𒁖 ták / dag ≈ 𒌆𒃡	tug₂ur₃ 	tuku @ Malay  تَرك  tark "abandon" ⚠️ 
+
 𓐍 𓂋 | (preposition) with, near, under (a king), speak (to), by (of agent) | care  
 𓐍 𓂋 𓀒 | (non-enclitic part.) and, further | car  
 

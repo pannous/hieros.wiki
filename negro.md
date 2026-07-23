@@ -1,4 +1,4 @@
-# negro  
+# negro
 
 𒊕𒈪 "Black headed people" Sumer [[ethnonym]]  
 
@@ -11,6 +11,11 @@
 𒉌𒆳 ni-kar negro black ( [[𒉌]] [[𒆳]] ṣal-mat Sumer [[schwarz]] sic! wth! ⇔ 𒉌 oil )  
 
 𒉭 negro in 𒍼 g̃ig ≈ 𒉭𒈪 𒂗𒉭𒁶 ennigi₂ #ennigûʳ  "a priest"  
+
+
+𒆠𒂗𒄀 ki-en-giʳ Sumer Land of black-headed people. 
+
+𓈖 𓅘 𓎛 𓀏 | Nakiri | 𒈾𒆠𒊑 na-ki-ri enemy  
 
 𓈖 𓐍 / 𓇑 𓐍  en-kara / [[na]][[kara]] > night ⇔ [[𓌰]] Ink  
 
@@ -56,7 +61,7 @@ Aa1  𓐍 Na.Ӄyr NeGro gray kara kala colour (black ink)
 𓂧 𓈖 𓎼 𓄔 𓀀 | pygmy, dwarf | dnergh > dwergh [[dwarf]] dwindle?  
 𓂧 𓈖 𓎼 𓄔 𓀀 | pygmy, dwarf | dunkel √negro ⇔ dengue dinga(hot)   ⇔ гном gnom  
 
-# negro ⇔ [[necro]]  
+# negro ⇔ [[necro]]
 [𓊻](𓊻) KurNugia netherworld necropolis 𒀭𒆠𒁴 anecearth 𓃶𓋹 curse=bury  
 [𓊹](𓊹)𓌨𓂋𓈉 Negro  netherworld > nTr nighter  
 [𓊹](𓊹)𓌨𓂋𓈉 Grab negro necropolis नगर nagar vs शहर śahar Naukratis? netherworld khell⇔kill? քաղաք 𓈖𓌰𓅓𓂝𓁀 nächten  

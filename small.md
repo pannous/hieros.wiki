@@ -49,3 +49,8 @@ other words for small:
 
 
 𒉋	bil₂	sour	(to be)sour	bil	ଆମ୍ବିଳିଆ ambiḷia आंबट āmbaṭ ≈ amber hapu herb ≈ bar ປ້ຽວ piāu reverse  
+
+
+buru5ḪU ḪU.ĝu10 hu.mu-dal-dal 
+𒉅𒄷 𒄷𒈬 𒄷𒈬𒊑𒊑      
+My small birds and fowl have flown away 

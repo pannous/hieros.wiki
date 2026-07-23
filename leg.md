@@ -8,7 +8,6 @@
 𒜞 𒜟 𒞅 𒜠 𒁺
 𜇝𜇖𜇛𜇗𜇘𜇙𜇚𜇜𜇞?
 
-
 Coptic: ϭⲁⲗⲁⲩϫ calauč  
 Finnish: jalka  
 Estonian: jalg leg ⇔ walk  

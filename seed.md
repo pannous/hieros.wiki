@@ -14,6 +14,8 @@
 
 𒀾 ZIZ₂ seeds “emmer” kiššātum Gesaatᵘᵐ kunāšum gynesᵘᵐ  
 
+𒊺 še seed grain
+
 𒀭𒊺𒌁 ŠE.TIR ≈ Saturn (agricultural deity) σιτάρι sitári [[wheat]]  
 𒀭𒊺𒌁 ŠE.TIR ≈ 𓊨 𓁹 ≈ Osiris ≈ Ceres ≈ Cronus ≈ Kronos ≈ 𒃶 KAN •Korn  
 𒀭𒊺𒌁 The Grain ⇔ 𒀭𒁕𒃶 DA.GAN Dagan 𐤃𐤂𐤍 דָּגוֹן Dāgōn  

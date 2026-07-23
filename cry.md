@@ -1,3 +1,5 @@
+𓁿
+
 𓐍𓂋[[𓊤]] “cry“, abundant root, related to [[call]] [[howl]] [[kuon]] 犬 quǎn (dog,wolf) [[口]]丂 koǔ (+[[cow]])  
 
 𓐍𓂋 𓊤 𓃭 𓅱 𓀁 | voice, noise | cry 𒅗  
@@ -83,12 +85,12 @@ tear dakru lacrima ↔ ⲣⲓⲙⲓ ⲉⲣⲙⲱⲟⲩⲓ 𓁿	⇔ mir
 𒇻𒆠𒆕	zarah	zarah	wailing, lamentation	 𓃙💧  𒇻 Lamm > lamentation  𒆠≈𒆳 mont  
 𒍥𒅗 zi-kir  zikir zikr "name, mention" @ Kurdish  
 
-# crying ceremony  
+# crying ceremony
 𒄀𒊏𒈝	gi-ra-num₂	giranum	wailing, wailing ceremony	gram ceremony la'cryma		#gerrānu  
 𒄊·𒃷@t	girid₂	girid	to wail?	cry  
 𒃟	gagig GA₂×MI	gagig	to cry (out), wail	GA₂×MI cryme @ greek		#nâqu  
 
-# wail  
+# wail
 𒅇𒀀𒇷	u₃-a-li	uali 	wailer, 	mourner	#lallāru Heuler!  
 𒅇𒇷𒇷;𒅇𒇷	u₃-li-li;u₃-li	uli	lamentation	"wail(ing) ⇔ 𒅇𒌅 #walādu وَلَدَ walada 𒌅𒌓 "werfen"	#lallarātu  
 
@@ -103,3 +105,6 @@ tear dakru lacrima ↔ ⲣⲓⲙⲓ ⲉⲣⲙⲱⲟⲩⲓ 𓁿	⇔ mir
 𒃌  ˢGÁ·GAR 𓊃 𓐍 𓂋 𓅱 𓏛 | plan | •screma > σχῆμα scheme secret thinker  
 
 𒍼 •girk in 𒍼𒂵 górki "bitter" ⇔ [[cry]]  
+
+𒀀𒅆 üb.er2 over 𒀀𒅆 ᵗer2 tear  💦  𐍄𐌰𐌲𐍂  δάκρυ
+𒅖𒄩𒀪𒊒 išᶜḫaḫru Schreierei 

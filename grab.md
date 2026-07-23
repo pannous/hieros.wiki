@@ -85,3 +85,5 @@ https://en.wiktionary.org/wiki/Reconstruction:Proto-West_Germanic/gabulu
 𒌑𒂟𒁉𒌅 u2-zab-bi-tu
 𒌑𒂟𒁉𒌅 u2-cab-bi-tuʳ < carpe @ Serben
 𒌑𒂟𒁉𒌅 capture!
+
+𒆏𒁇 kab-bar "shepherd boy" keeper @ capre

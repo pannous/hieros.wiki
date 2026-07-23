@@ -7,7 +7,7 @@
 
 𓇶 𓇳 𒋩 sur 𒇡	sur₈  ዝናብ zənab usan 
 
-𓇶 rāduⁿ ≈ 𓇲 rain  
+𓇶 rāduⁿ ≈ 𓇲 rain 𓁿 𒀀𒅆	 
 
 𓇶 para [[Quechua]] parain plörre plluvia@Peru 'river' π.ra 𓇶 @ 𓊪 𓏏 𓇯 𓀭  Pere  
 

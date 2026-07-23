@@ -1,9 +1,12 @@
 [[𓇔]] [[𓇗]] [𓇘](𓇘)  
 
+south ≈ 𒋝𒋫 sig-ta sigta southern from south-[[de]]  vs 𒉏
+
 south ≈ šūti šūtu in  
 
 𒊬𒈤𒋗𒋾 	šar'meḫ šu-ti  
 𒊬𒈤𒋗𒋾 	south wind  
+
 
 𓇔 𓂋𓇓 R·SU #rsw ⲣⲏⲥ [[raš]] 𓁶 𓏤 𓇔 | the South | [[𓁶]] vs [[rück]]  
 

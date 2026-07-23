@@ -19,7 +19,9 @@ Egyptian pronouns seem to hint at a linguistic Bridge between Semitic/Berber- la
 # plural 𓈖𓏥 -n
 Note the International [plural](Plural) marker -n 𓈖𓏥  
 Straßen… children… -𒉈𒉈 seine…  
-𓏤 on 𒂊𒉈 e-ne; 𒀀𒉈  a-ne "he, she" 3ʳᵈ case ⇔ 𒂊𒉈𒉈 e-ne-ne 𒀀𒉈𒉈 a-ne-ne "they"  
+𓏤 on "man" 𒂊𒉈 e-ne; 𒀀𒉈  a-ne "he, she" 3ʳᵈ case ⇔ 𒂊𒉈𒉈 e-ne-ne 𒀀𒉈𒉈 a-ne-ne "they"  
+𒈨𒂗𒉈𒂗 me-en-de₃-en /menden/ me.ante.nu 𓈖 𓏏 𓈖 𓏦 we are << 𒈨𒂊 me-e me "I" [[ego]] [[𒂊]] meᵍe mich [[am]]
+𒈨𒂗𒍢𒂗 me-en-ze₂-en /menzen/ me.ante.thine 𓈖 𓏏 𓍿 𓈖 𓏥 you are (plural)
 
 # bound plural:
 𒉿𒄿𒋙𒉡 pi-i-šú-nu Phressen "their mouths"  ( bound plural pronouns )  
@@ -283,3 +285,6 @@ all two shall be burned
 
 [[𓃹]] bunny ich = bin @ Turk
 𒀀𒈾𒆪 ᵇᵘa-naᶥku “an-Ik” "I am" [[being]] «bin ich» 
+
+𒈨𒂗𒉈𒂗 me-en-de₃-en /menden/ me.ante 𓈖 𓏏 I am see [[𒈨]]
+

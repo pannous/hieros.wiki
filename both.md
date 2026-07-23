@@ -23,6 +23,8 @@
 𒋰 di²bi ¦ [[beide]] [[both]] [[reverse]]  
 𒋰 tab two twins  
 
+𒁀𒁕𒀭 𒋰 ba-da-an.tab redouble
+
 𓃀 𓃀 بدا bada "begin" 𒋰 tab  
 
 # binary
@@ -47,3 +49,4 @@
 𓇋 𓂧 𓎛 𓅱 𓈇 | the Delta marshes |  •ᵛidhu ביצה bitza 𓈇 bitzwo both parts  
 
 𒄑𒈣 boat  ≈ barge @ bark / [baum](tree) <> boat *bʰeyd- “to break, split” [[both]]
+

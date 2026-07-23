@@ -42,6 +42,11 @@
 
 𒆜 casa-calla  
 
+[[𒋻]] esirra :  
+𒋻 SILA calla < 𒌵 tilla 𒀭𒀹𒀭 tilla₅ <  
+𒋻 TAR track > شَارِع šāriʕ ⇔ 𒂊 𒁍 ;𒂊 𒋓  e-sir₂ e-sir spreet ≈ street?  
+𒋻 KU course  
+
 𓍯𓄿𓏏𓈐 ᵍroad > 𓍯𓏏𓈐 ὁδός hodós 𓈘  
 [𓈐](𓈐)  󴂬 󴂭 󴂮 󴂯 󴂰 󴂱 󴂲 󴂳 󴂴 󴂵 󴂶 󴄝 󴄞 󴄟 󴄠 󴄡 󴄢 󴄣 󴄤 󴄥 󳽻 󳽼  
 [[𒊒]] round radians 𓏹 󴩛  𒊒𒁺 rudu "chariot" @ road  

@@ -3,6 +3,10 @@
 
 𓏃 𓏄 𓏅 𓏆 𓈖 𓏏 #π.ḫnt / front  
 
+𒁇𒊏 bar-ra fore 𓉐 outside (city)
+𒁇𒋫 bar-ta barta 𓉐 warte (wait) outside (of city)
+𒁀𒁕𒁺 ba-da-du warte wait, stand (outside of city)
+
 𓐍 𓂋 care : before  
 
 It belongs to the Eurasian [[PROTO]] pro per for für … preposition cluster with slightly different connotations.  

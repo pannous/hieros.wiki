@@ -1,4 +1,4 @@
-# SUPER sûr[[pro]]  
+# SUPER sûr[[pro]]
 
 𓁷 𓁶 [[Top]]® > Cop [[Super]] guber kabir الكبير greater (upper) govern Duper Hyper über over up ob  
 
@@ -150,7 +150,7 @@ Jumper Jumbo < •TCMPAR
 
 𒂊𒇷 eᵛli oᵛri over #eli @ Semite վրա vra فوق 𐌿𐍆𐌰𐍂 ὑπέρ hyper  အပေါ် pau …위에 wi-e …우에 u-e  
 
-# ŠI.PIR super good  
+# ŠI.PIR super good
 𒊩𒅆𒎕 #damqati damn good  
 𒅆𒎕𒁕 damqatu damn'good benefits (𒁕 droit:right)  
 𒅆𒎕𒁕   ŠI.PIR₂DA [[super]] superior "good"  
@@ -160,7 +160,7 @@ Jumper Jumbo < •TCMPAR
 
 𒇽𒁺𒁀	lu₂gub-ba	ecstatic super duper (𒁺 du)  
 
-# Sumerian reading?  
+# Sumerian reading?
 𒊕 SAG 𒊕 𒊮𒂵𒉈𒆤 SAG ŠÀ-GA-NE-GÈ "on top of his heart" ⇔ super  
 
 
@@ -172,7 +172,7 @@ Jumper Jumbo < •TCMPAR
 
 𓊶 𓊪 𓈖 𓏏 𓊛 | (seagoing) ship | Shiponit++ Kypanaut ←  
 
-# super > sûr :  
+# super > sûr :
 𓋴 𓂋 𓃱 | giraffe | GIR.affe: Γroß  G+R=GIR! ? | giraffer / zarrafa @AR  
 𓋴 𓂋 𓀙 | nobleman, magistrate | Syrer™ सरदार sardar signore  
 𓋴 𓂋 𓀔 𓀀 | nobleman, magistrate | граф Graf ≈ Giraffe  
@@ -199,7 +199,7 @@ Subartu < Šúbaritum < ṯupartu > Parthia … Persia see [[Iran]]
 
 
 
-# p>b>v WELL attested in  
+# p>b>v WELL attested in
 𒅗  cyper > super > hyper > über > over > ovli > [[eli]] (sic!)  
 𒌋𒅗 •über 𒌋𒀸𒋰𒁹𒋰𒁹 ≈ 𒅗 PU 𒀸𒋰𒁹𒋰𒁹 ≈ 𒀸𒋰𒁹 𒁀 BA / 𒌋 V !  
 
@@ -219,3 +219,6 @@ süpürmək sauber-mach sweep  over
 𒅆𒌓 splendor!  
 
 𒃻 𒋛𒀀 nij2 dirig  all-surpassing si.bu ≈ super  
+
+𒋗𒁍𒂊 šu.pur.e  (super) abundant 
+𒉡 𒈬𒊏 𒋗𒁍𒂊 nu¬ mu-ra.dulu-e not made (super) abundant (for you.)

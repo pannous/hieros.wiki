@@ -61,3 +61,8 @@ gymne •gymene sym-[[man]]
 
 𓎼 𓈖 𓄡 𓇼 | serve (someone) |
 𓎼 𓈖 𓄡 𓏏 𓇼 | star | •günϧẖatra नक्षत्र nakṣatra [[night]] child/servant/ruler
+
+gyne ≈ nation :
+𒅗𒈾𒉘 ka-na-aĝ2 Canaan "Land"  
+𒅗𒈾𒉘 𒈬 ka-na-aĝ₂.ĝu1 My Land  
+𒅗𒈾𒉘 𒅗 ka-na-aĝ₂.zu  your Land 

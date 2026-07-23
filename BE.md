@@ -8,6 +8,7 @@
 
 𒁉𒅎 bi-im bīm "it is / I am?"
 
+𓃹 <> baeda > was 𒁀𒂊𒁕 𒋻 baeda tar "(has been) torn" ( 𒋻 TAR tear )
 
 From Proto-Indo-European *bʰuH-*  
 

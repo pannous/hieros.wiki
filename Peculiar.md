@@ -165,3 +165,7 @@ qırmısqa ≈ formaica  ( [[ant]] )
 𓅱 pollo pollino pollito 🐥 🐣 who  
 
 𓐓 𴵋 𴵌 𓐔  sqr/spr (smite) Smiting-Blade  
+
+
+𒃡 ᵍur₃ 𐌲𐌰𐍂𐌰𐌶𐌽𐌰 garazna  granne "Grenzner" 𒉽 kur
+𒃡 ᵖur₃ पड़ोसी paṛosī पड़ोसिन paṛosin "neighbor" peculiar 

@@ -16,10 +16,17 @@
 
 𒀭𐏓𒐊 Phoenitian ≈ 𐏓𒐊 Phüniᶠten 5+10 Fünfzehn 𓎆𓏾 fifteen vijftien 𓋹 Panj.dah …  
 
+𒀭𒄙 Evening Star  ᵛan-usanₓ(DUR) Susanna ≈ 𒄙 usanₓ ≈ 𒄝 usan ਸੰਝ sañjh evening (vaning sun) <> sink senk
+
+𒀭𒌑𒋜𒀭; ᵛan-u₂sa₁₁an Venus
+
+𒀭𒈾 ᵛAN-NA Venus >  Yvonne Jana Anna "Inana" Inanna ≠  𒀭𒋀 ᵈnanna  Nanna Dionysos
+
+𒀭𒈹 Ištar
+
 𓃀 𓈖 𓅣 / 𓄤 𓆑 𓂋 Phoeʳnice Berenice Fairness Veronica > Ve'nice :  
 
 April Aprīlis “month of Venus” Etruscan 𐌀𐌐𐌓𐌖 Ἀφροδίτη Aphrodítē “Venus”  
-
 
 𒐊𒅆 God  
 
@@ -30,6 +37,8 @@ April Aprīlis “month of Venus” Etruscan 𐌀𐌐𐌓𐌖 Ἀφροδίτη 
 𜎯𜐪𜏌𜏵 Pinikir "Venus" = ᵛInanna  
 𒑙 𒉈 𒄀 𒌷 pi2-ne-ki-ri2 Pinekiri https://en.wikipedia.org/wiki/Pinikir  orthography??  
 𒁉 𒉈 𒄀 𒌷  … Pinekir Pinikir Pinigir Pirengir and Parakaras in this form also in Hurrian Anatolia !  
+Venus <> Janus : Pinikir sometimes male!
+kikki galirra 'mistress of heaven' @ Elam
 
 ♀ 𓃀 𓈖 𓅣 | ☿ 𓈖 𓃀 [[Nabu]] 𒀭𒀝  [[reverse]] complement pair !  
 

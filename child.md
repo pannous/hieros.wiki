@@ -258,3 +258,12 @@ abaĝara  [FETUS]  𒀀𒁀𒃻𒊏  a-ba-ĝar-ra  "fetus" #kūbu gaba abag reve
 𒄷𒊒𒌝;𒄷𒊒;𒀀𒄯𒀸;𒄷𒀸;𒄯   hu-ru-um;hu-ru;a-hur-rum;hu-rum;huru   hurum junior, social inferior; children   𓐍 𓇋 𓇋 𓀔 छोरी chorī 𒄷𒊒 ḫu.ru 𒄯 ḫuru     #ahurrû;lillidu 
 𒄩𒊑𒅖𒋫;𒄩𒊑𒅖𒌈   ha-ri-iš-ta;ha-ri-iš-tum   harištum woman in childbirth  christa(dame)?    #harištu 
 <> 𓈟𓏏𓁐 ḫīrat heirat- "wife" < šarat 𒊬𒋥 šar-rat "queen" 
+
+
+# Nonne
+𒉡𒉭 nunus niñas women  
+[[𒎏]] [NIN](nun) мла̑да  
+[[𒊩𒈠]] NIN  nu nun niña   (feminine)  
+𒉣𒈨 NUN.ME sage  𒀊𒃲 ʳABGAL ab “elder” => eldest 𓂋 rabi 𒀊𒆗𒈝 ap-kal-lum apkalluᵐ abgalluᵐ √𒈨 magic
+𒊩𒈨 ≈ 𒉣𒈨 NUN.ME nun Nonne “cloistered woman” “celibate priestess” @monastry #lukur #nadītum ≠ Nutte
+𒊩𒈨 niña "wife of a deified king" #lukur लड़की laṛkī

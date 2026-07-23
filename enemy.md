@@ -4,10 +4,18 @@ enemy ≈ un¬amigo ≈ inimīcus ⇔ anemigu ≈ nemìg ≈ anmik
 
 󳇕 󳇖 󳇗 󳇘 󳇙 󳇚 󳇛 󳇜 󳇝 󳇞 󳇟 󳇠 󳇡 󳇢 󳇣 󳇤 󳇥 󳇦 󳇧 󳇨 󳇩 󳇪 󳇫  
 
+# [[guerre]]ro
 𓐍 𓂋 𓅱 𓀒 𓀐 | enemy | 𓐍 𓏏 𓆑 𓀀 critic κριτικός ≈ judged @ [[court]]  
 𓐍 𓂋 𓅱 𓀒 𓀐 | enemy | criminal 𒉽𒎌 kur₂mes @ guerre  
 𓐍 𓂋 𓅱 𓀒 𓀐 | enemy | 𐎌𐎗𐎗 šrr "enemy" شَرّ šarr “true evil” शत्रुः (śatruḥ): enemy  
 𓐍 𓂋 𓅱 𓀒 𓀐 | enemy | @ 𓐍 𓂋 𓅱 𓀒 𓈇 𓏤 𓏪 | low-lying land | 𓌨 ⇔ foreigner  
+𓐍 𓋴 𓍙 𓆑 | opponent | خَصْم ḵaṣm ⇔ chasm  
+
+𒉽 kur₂ quer 𒄥 gur queer "strange" 𓀡  
+𒉽𒊏 kur2-ra cedere:  alienate, estrange  ניכר nikér 
+
+# anger [[negro]]
+𓈖 𓅘 𓎛 𓀏 | enemy | 𒈾𒆠𒊑 na-ki-ri Nakiri "enemy"  
 
 𓌨 ϧⲁⲣⲟ⳼ ϧⲁⲧⲁⲣ⳼ 𓐍 𓏏 𓆑 𓀀  
 𒁽	gir₅ queer "strange" in 𒉆 𒁽	nam-gir₅	ˢʸnamgir	status as stranger  
@@ -17,9 +25,12 @@ enemy ≈ un¬amigo ≈ inimīcus ⇔ anemigu ≈ nemìg ≈ anmik
 𒄘𒉈𒊒	gu₂erim₂	√[[guerre]] hostile, enemy  
 𒇽𒉽𒉽𒊏	lu₂kur₂kur₂ra kurkura 𓇥 𓂋 𓇥 𓂋 𓅱 𓀢 𓏥 𓀀 stranger  
 𒇽𒉽	lu₂kur₂	stranger  
+𒇽𒉈𒊒 enemy #erim2 𒂟 𒌿 𒉈 bíʳ φí “Feind” in 
 𒂵𒊑 ga-ri guerry ≠ garrison "enemies"  
 𒂵𒊑𒅀 ga-re-ia gareia™ "enemy"  
 𒂵𒊑𒅀 gatrivia :  
+
+𓇋 𓏏 𓈖 𓏌 𓏲 𓀜 | opponent | vidnur ~ feind 
 
 𓐍 𓏏 𓆑 ceteri : [[other]] "4th" outside of biblical trinity?  
 
@@ -39,10 +50,6 @@ enemy ≈ un¬amigo ≈ inimīcus ⇔ anemigu ≈ nemìg ≈ anmik
 𓐍 𓏏 𓆑 𓁷 𓏤 | in front of, in the presence of|κᾰτᾰ́  (against, towards, into … ) ⋍court  
 𓐍 𓏏 𓆑 | (adv.) accordingly|καθό according съответно sǎotvetno соотве́тственно sootvétstvenno  
 
-𓐍 𓋴 𓍙 𓆑 | opponent | خَصْم ḵaṣm ⇔ chasm  
-
-𓈖 𓅘 𓎛 𓀏 | Nakiri | 𒈾𒆠𒊑 na-ki-ri "enemy"  
-
 
 𒀀𒀀𒁉 aⁿaᵐbi
 𒀀𒀀𒁉 enemy <>  אָיַב (“to hate, be hostile to”)
@@ -51,8 +58,8 @@ enemy ≈ un¬amigo ≈ inimīcus ⇔ anemigu ≈ nemìg ≈ anmik
 թշնամի  tʰəʃnɑmi > tusnemy դուշման dušman [[2nd]] fiend⇔friend  
 opponent ⇔ partner ⇔ nemesis (retribution)  
 
-𓐍 𓋴 𓍙 𓆑 | opponent|Caspians  
-𓐍 𓋴 𓍙 𓆑 | opponent|coursan ≠ courtesan / רר shârar shaw-rar' enemy / courtesanƒ / Kassend ?? / Katzent? / Cousin? / Jason? / קים qîym keem ƒ  
+𓐍 𓋴 𓍙 𓆑 | opponent | Caspians  
+𓐍 𓋴 𓍙 𓆑 | opponent | coursan ≠ courtesan / רר shârar shaw-rar' enemy / courtesanƒ / Kassend ?? / Katzent? / Cousin? / Jason? / קים qîym keem ƒ  
 
 𓊤 𓇋 𓇋 𓀜 𓀏 enemy ⇔ opponent [[contra]]hent:  
 
@@ -66,6 +73,10 @@ opponent ⇔ partner ⇔ nemesis (retribution)
 𒀀𒀀𒁉 aⁿaᵐbi  
 𒀀𒀀𒁉 enemy  ⇔  אָיַב (“to hate, be hostile to”)  
 
+# guerre
+𓊤 𓅱 𓂡 | enemy | gWarrier
+𓊤 𓅱 𓀐 | enemy | Feind
+𓊤 𓅱 𓇋 𓇋 | war | guerre +++
 
 𓐍 𓂋 𓅱 𓀒 𓀐 | enemy | •qvru > वैरी vairī < बैरी bairī , विरोधी (hi) m (virodhī)  
 𓐍 𓂋 𓅱 𓀒 𓀐 | enemy | > gelyn Gegner  
@@ -100,6 +111,7 @@ opponent ⇔ partner ⇔ nemesis (retribution)
 𒇽𒉆𒊏	lu₂nam-ra	lunamra	captive 
 
 # negro
+𒆠𒂗𒄀 ki-en-giʳ Sumer , Land of black-headed people. 
 𓈖 𓅘 𓎛 𓀏 | Nakiri | 𒈾𒆠𒊑 na-ki-ri "enemy"  
 𒉡 ≈ 𒀸·𒀹 ≠ 𐎙 GHAIN 𒃵 kein ¬ "no"
 𒇽𒉡 lu.nuᵍ #nakir "enemy" #nakiri "enemies"

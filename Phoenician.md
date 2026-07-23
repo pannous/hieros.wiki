@@ -80,6 +80,19 @@ lpp 𐤟 šbl (?)
 
 𒀭 AN < ᵠAᶥN  𓅱 𓃀 𓈖 𓇳│ rise, shine      │ φαίνω phaínō, PIE *bʰeh₂*
 
+𒉺𒀭 𒆬𒂵 pa.an kug-ga hagia phoenix?
+𒉺𒀭 𒆬𒂵 ĝarza kug-ga holy rites
 
- 🟣 بَنَفْسَجِيّ  banafsajiyy "purple"
+𒉺𒀭 pa.an 𓇋 𓁹 𓅱 𓀾 פולחן \ פֻּלְחָן pulkhán "rite"  
+
+
+🟣 بَنَفْسَجِيّ  banafsajiyy "purple"
  
+🔴 ≈ 🟣 qirmizi
+𒄭𒈨𒁕 ḫe-me-da /ḫemeda/ purple => Hemd  जामुनी jāmunī™ шәмәхә şämäxä chrome™ ծիրանի cirani  
+
+
+ĝarza kug-ga šu bi2-ib2-la2-a re
+𒉺𒀭 𒆬𒂵 𒋗 𒉈𒌈 𒇲𒀀𒊑
+which laid hands on the holy rites, 
+

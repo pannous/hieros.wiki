@@ -9,6 +9,8 @@ who ⇔ 𓅮 𓅯 of what [[article]]
 
 𒁉 bi by "its, that, which" 𒁉𒂠 bi-še3 whose, diese, that  
 
+𓊪 𓅮 𓄿 | this, that | Luwian : apa- [IE *ebho-* (that), Hittite, Palaic apa-] ⇔ epi?  
+
 𐀠 -pi -φι who wer wie was wem wen [[von]] [[of]] instrumental/ablative case  
 
 𐀃 ᴴOᵐ / ʷOⁿ  
@@ -43,10 +45,10 @@ the
 𓇋 𓏲 यानि yāni: which who jene  
 
 
-# who wie one  
+# who wie one
 𓊪 𓄡 𓂋 𓏏 𓄶 𓇳  𓊪 𓏲  𓋹 𓈖 𓐍 •pukraḍ ᵠwho ˢank "Life is a circle"  
 
-# by ב  
+# by ב
 𓊪 𓏲 ⇔ ubiquitous semitic ב  
 
 -p plural Delokutiv [[who]] 𓊪𓍢 in Elamite ⇔ article  

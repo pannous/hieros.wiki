@@ -162,3 +162,11 @@ Stunde vs dhoura:
 
 𒀜 𒋫𒁲 atˢta-di
 𒀜𒋫𒁲 stand, place
+
+
+𒁇𒋫 bar-ta barta 𓉐 warte (wait) outside (of city)
+𒁀𒁕𒁺 ba-da-du warte wait, stand (outside of city)
+
+
+𒆪𒅇𒉈 tuš-u3-de3 tušude (to)sit
+𒁺𒁍𒉈 du-bu-de3 dubude (to)stand  in where can I stand? 

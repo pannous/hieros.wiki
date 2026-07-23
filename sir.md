@@ -135,3 +135,5 @@
 𓀬 amansir <> 𓀸 @ 𓃱  man-à-sir 𓏠 𓈖 𓃒 𓀸 ⲙⲁⲛⲉⲥⲱⲟⲩ manager
 
 𓎛 𓁷 𓂋 𓈐 | (adj.) distant | შორეული šoreuli < shair sir < √dura  -''-  +++
+
+𒋗𒉾 šuʳpeš 𒋗𒉾 manu-peš [[sir]]-peš fisherman

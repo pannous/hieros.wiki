@@ -154,3 +154,6 @@ The role played by Susa, in southwestern Iran, is an intriguing one in the histo
 
 In some instances, sugar and sugar cane have been given as the meaning of Khuz.
 Khūzī @ Khuzestan خوزستان > Susiana Susa chuzian≈chuzistan? [[Elam]]
+
+𒈬𒂊 𒅆𒆥𒆥 muʸe ši-kiĝ2-kiĝ2  𓌵 𓁹 mire seek  𒆠𒅊𒀩 ki-igi-na₂ √Kucken appearance #ulutim2 
+𒈬𒂊 𒅆𒋁𒋁   muʸe ši-še8-še8 𓋴 𓂋 𓅓 𓁿 ϭⲓⲣⲓⲙⲓ "weep" ⇔ cry Träne Heulsuse @ Susa

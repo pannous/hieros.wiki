@@ -8,9 +8,13 @@
 
 𓃀 𓍢 𓇩 [abstract](abstract) 𓃀 𓅱 [[𓇩]] Buch marker to turn adjectives into verbs or [nouns](Nouns)  
 
+𓃀 𓍢 𓇩 -ship via ϣⲟⲡ šop 𒄊 šēp šēpum ше́па šépa шепа "paw" 𓋴𓃀𓏘 šepíqa
+
 𓃀 𓍢 𓇩  ⋍ 𓊪 𓅮 𓄿 ⋍ Ⲡ ⲡ ⋍ [[π]]  
 
-𓃀 𓍢 𓇩 be- **being-** -पनि / भाव (bhāva) truely:
+𓃀 𓍢 𓇩  ⋍ 𒉆 BIR₅ ≈ 𒉆 PIR₅ e.g. Pi-Ramesses
+
+𓃀 𓍢 𓇩 be- **being-** 𓃹 -पनि / भाव (bhāva) truely: 
 
 𓃀 𓅱 𓌴 𓐙 | truth | Lat. vēritās; Slavic pravda; PIE *weh₁ro-* "true" + mꜣꜥt [[math]]
 

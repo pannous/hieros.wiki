@@ -45,3 +45,7 @@ vs:
 𒁆 balaj µbalad compose/composition? ⇔  
 𒈠𒇲 𒇲 ma-la2-la2 malad melody : hang heavy on me  
 𒈠𒀠𒈠𒀠𒆷 ma-al-ma-al-la malmala 𓁹𓁹 made, came to be  
+
+𒄩𒁀 𒄢𒄢 ha-ba.gul-gul  haba Keule  were destroyed
+
+ 𒅎𒅎 tum9-tum9 winds tumult wind

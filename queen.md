@@ -3,9 +3,10 @@ queen ⇔ [[gyne]]
 
 𒎏𒆠 ki/nin queen  
 
+𒂵𒊭𒀭 ga-ša-an 𒎏 gašan •Geishane •qai'an queen 𒎏 "nin"
+
 queen [[𓆤]] ⇔ 𓃀 𓈖 𓅣 [[Venus]]  
 
-𒂵𒊭𒀭 ga-ša-an gašan •Geishane •qai'an queen  
 
 𓇓 𓈞 𓏏 | queen | Sultan-Braut ⲟⲩⲣⲱ  
 𓇓 𓈞 𓏏 𓁐 | queen |   ⇔ ⲃⲁⲥⲓⲗⲓⲥ , -ⲓⲥⲥⲁ  

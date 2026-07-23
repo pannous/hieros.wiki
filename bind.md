@@ -1,4 +1,4 @@
-# bind  => [[band]]  wend  
+# bind  => [[band]]  wend
 
 𔐠 bind bi'hand #LIGARE  
 
@@ -74,9 +74,9 @@ bind ⇔ [[cord]]
 𒋆𒌅 rik-tu ⋍ right ⇔ writ?  
 𒋆𒌅 	will  
 
-# other notable roots  
+# other notable roots
 
-## rig [[𓌗]]  
+## rig [[𓌗]]
 𒋆𒋢 	rik-su rigging PIE √reyg- “to bind”  
 𒋆𒋢 	binding, bond, knot  
 
@@ -97,7 +97,7 @@ bind ⇔ [[cord]]
 𒇲;𒆷;𒇳 la₂;la;lal₂ la  to bind, binding  lotu lidh lier ligi lligar ligāre PIE √leyǵ “to bind” رَبَطَ rabaṭa ⇔ lasso  lligar ≈ nugar ⇔ yoke! <++  
 
 
-## zurren  
+## zurren
 zurgi ზურგი = [[back]] zurück #sꜣrꜣq sark@Tocharian > ʃark  ⇔ 𓋴𓐠𓂋 Rück:Grat  
 zurig ⇔ √ר־כ־ב r-c-b rück-up  
 𓌗 rig rigga ⇔ ligare (bind) ⇔ [[ride]]  
@@ -111,3 +111,10 @@ zurig ⇔ √ר־כ־ב r-c-b rück-up
 𒪺 UMBIN2  
 
 𒃻𒇲 𒁀𒊏𒉈𒅔𒇲𒌍  niĝ2-la2 ba-ra-bi2-in-la2-eš not bound with bandages  
+
+𒁀𒀭𒆪 ba-an-dab5 bind seize
+
+
+ud saĝ gig2-ga a2 bi2-ib-la2-a re
+𒌓 𒊕 𒈪𒂵 𒀉 𒉈𒅁𒇲𒀀𒊑
+the storm which pinioned the arms of the black-headed people. (bind fessel)

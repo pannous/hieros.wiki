@@ -28,6 +28,16 @@ e.g. Heroine Ina Inge Anna
 
 nő (“woman”) → nők (“women”) (Hungarian)  
 
+
+# Nonne
+𒉡𒁖 nun ≈ 𒉡𒍼 ḳadištam qadištam holy-woman
+𒉡𒉭 nunus niñas women  
+[[𒎏]] [NIN](nun) мла̑да  
+[[𒊩𒈠]] NIN  nu nun niña   (feminine)  
+𒉣𒈨 NUN.ME sage  𒀊𒃲 ʳABGAL ab “elder” => eldest 𓂋 rabi 𒀊𒆗𒈝 ap-kal-lum apkalluᵐ abgalluᵐ √𒈨 magic
+𒊩𒈨 ≈ 𒉣𒈨 NUN.ME nun Nonne “cloistered woman” “celibate priestess” @monastry #lukur #nadītum ≠ Nutte
+𒊩𒈨 niña "wife of a deified king" #lukur लड़की laṛkī
+
 # [[mother]] [[nature]]
 Nutte (sex)[[slave]]  
 níta [[𒀴]]  nitaḫ (sex)[[slave]]  
@@ -59,6 +69,5 @@ woman ,эмэгтэй (emegtej),"MAGT, oma.ta"
 ⇔ [[con]]sort [[kin]]  ⇔ youth, gymnasium  
 
 𓎼 𓂜 𓈖 𓀉||weak|⇔ 𓈖 𓐍 𓈖 𓀔 𓀀 children ⇔ niño new youth  
-
 
 𒀀𒉿𒅋𒌓 a-wi-il-tam awīltam woman vs [[vir]]  

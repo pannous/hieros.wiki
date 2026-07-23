@@ -1,5 +1,7 @@
 [𓇍](𓇍)  
 
+𒉆 SIM < [[com]] come 
+
 𐀁-𐀒-𐀕-𐀜	e-ko-me-no …kommen comming (zu- …)  
 
 𒀠𒆷𒄰𒈠 ʷal-la-kam-ma walk-come(me)  I will come  

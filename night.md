@@ -99,7 +99,7 @@ dare = dark night @ Hausa
 𓎛 𓈖 𓏌 𓏏 𓁐 | mistress | •conute  
 
 
-# Lila late ¬light  
+# Lila late ¬light
 Akkadian: 𒆥𒋝 (liliātu)  
 Amharic: ሌት (let), ሌሊት (lelit)  
 Arabic: لَيْلَة f (layla), لَيْل (ar) (layl) (collective)  
@@ -145,3 +145,8 @@ Arabic: لَيْلَة f (layla), لَيْل (ar) (layl) (collective)
 ⚫🟣 نهدي nahdi ليلكي lēlaki > lila "dark blue, purple" ⇔ 𓐍🟣 ծիրանի cirani  
 
 𒉡𒆪𒆪𒉈 nu-ku-ku-de3 √night rest  
+
+𒉎 NI angst
+𒉎 NI night in  𒉎 𒉡 𒂀𒁍𒁺 ní nu¬ dub₂bu-ĝen  I can find no rest. 
+
+𒁀𒌓𒁺𒉈 𒈿𒅇𒉆  ba-e3-de3 nu2-u3.sim  I shall lie down alongside you.   √bed √bode √night √sym

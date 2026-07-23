@@ -294,3 +294,7 @@ adag  [RAFT]  𒄀𒀀𒁖  gi ʷa-dag ᠠᡩᠠ ada "water raft" 𒀀𒁖 ba.da
 𒆒 𒡲  𒡳 𓏁
 𒆒 peš₅ “wash” "clean, comb" 𒆒   kam₃
 
+
+𒆬 𒈹𒁲          𒀀𒅆 𒂊𒉈 𒁀𒋁𒋁
+kug dinana-ke4 er2  e-ne   ba-ce8-ce8
+But holy Inana cried!

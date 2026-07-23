@@ -110,6 +110,7 @@ Other words for wind:
 𓅱 𓃀 𓈖 𓏌 𓌙 𓉐 | wound | ← bane, pain, bend  
 
 
+𓊡 𓏲 #TAw  𒅎 𒅎 tum9-tum9 winds tumult 
 𓊡 #TA[w](w) Tauen 𓏲   ⇔ [𓍲](𓍲)𓈖𓍢 schnur  
 𓊡 #TA[w](w) storm-wind  𒂈 DUN4 (wind; north; storm)  
 

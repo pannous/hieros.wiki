@@ -1,4 +1,4 @@
-𓁹 𓁺 𓁻 𓁼 𓂀 𓂁 𓂂 𓂃 𓂄 𓂆 𓂇 𓂅 vs 󴑂  
+𓁹 𓁺 𓁻 𓁼 𓁿 𓂀 𓂁 𓂂 𓂃 𓂄 𓂆 𓂇 𓂅 vs 󴑂  
 󲀅 󲏓 󲃧 󲍘 󲊚 󲈟 󲀇 󲈓 󲃦 𐙀 𐁙 !  
 𒧉󵑒󺍒 
 
@@ -8,9 +8,10 @@
 [[𓁹]] aja- (to make) [Hittite aia-]  
 [[𓁹]] ⲙⲟⲛⲕ ⲙⲁⲛⲕ- [[make]]  
 [[𓁹]] mii @ Barunggam
-[[𓁺]]  
-[[𓁻]]  
-[[𓁼]]  
+[[𓁿]] 𓋴 𓂋 𓅓 𓁿 ϭⲓⲣⲓⲙⲓ "weep" scream ⇔ cry la'crima Träne  
+[[𓁺]] 𓃀 𓂧 𓏏 / 𓃀 𓄫 both / beide 𓁹 ⲃⲁⲗ balls Barbary ibex
+[[𓁻]]  𓍿 𓂋 𓅓 𓁻 | wink | grimace 
+[[𓁼]]  𓊪 𓏏 𓁼 вот vidět pozoro 𓊪 𓏏 𓂋 𓇋 𓁻 photor ‘see’  video
 [[𓁹]] 𓁺 𓁻 𓁼 𓂋 ≈ 𓎫 𜏳 𜏴 𜏵 𜏶 𜏷 re/ri/ir in Elamite ≠ 𜏿 𔐙  
 [[𓂂]] [[𓂋]] iris  
 [[𓏗]]𓏗 iris [[eye]]r/n  

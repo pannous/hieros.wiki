@@ -14,6 +14,7 @@
 
 𒈠𒊒𒊻𒌅 ma-ru-us-tu malus(tum) (sea)sick(ness)  
 
+𒈨𒇷𒂊𒀀 me-li-e-a Woe is me
 
 𐍆𐌹𐌳𐌿𐍂𐍆𐌰𐌻𐌸𐍃 	 fιdurfalƌs	fourfold ⇔ 𓊪𓊗 poly 𐍆𐌹𐌻𐌿 viel?  
 

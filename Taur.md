@@ -4,7 +4,7 @@
 
 𒠖 𒠗 𒠘 𒠙 𒠚 𒠛 𒠜 𒠝 𒄊 GIR₃  
 
-# Taurᵘˢ  [[𒋫]] [[☽]] [[𓄋]] 󲁢 󲁣 [[𐘄]] TO 𐀵 toʳ  
+# Taurᵘˢ  [[𒋫]] [[☽]] [[𓄋]] 󲁢 󲁣 [[𐘄]] TO 𐀵 toʳ
 
 𒋼 ≈ 𓃾 𓄀 in 𒋼𒋼 η Tauri …  
 
@@ -130,7 +130,7 @@ Unusual consistent reading 𓌻 AmaTa ?
 ⲧⲱⲣϣ tuschreϣ 𓂧 𓈙 𓂋 𓅟 red  (ⲱ soft ∑ ok)  
 ⲧⲱⲣϣ tomars   𓏏 𓄟 𓋴 𓏞 𓏜 de.mars ⲙⲟⲣϣ red ☑  
 
-# [[cheese]]  
+# [[cheese]]
 τυρί tyrí τυρός turós 𐀶-𐀫	tu-ro	Mycenaean: 𐀶𐁊 tu-ryo 𐂤 sīrs  
 
 Taur ⇔ Bauer > bull  
@@ -215,4 +215,5 @@ tavern < tabernaculum 𓎓 𓏏 𓉐 [[tent]] 𓄚 𓈖 𓋳 "tent" 𓎛 𓏏 �
 𒋼𒀀𒋰𒁍 	kar-tap-puʳ ⇔ 𓏏 𓊪 𓇋 𓅱 𓃒  
 𒋼𒀀𒋰𒁍 	(animal) driver  
 
-𒉣 𒇬𒊏𒈾 tur3-ra-na Trenne Tenne "cow-pen"  
+𒉪 ŠER₇ 𒉣𒁀 TÙR ≈ 𒉣𒇬 TUR3 
+𒉣𒇬𒊏𒈾 tur3-ra-na Trenne Tenne "his cow-pen"  

@@ -12,6 +12,9 @@ Proto-Indo-European *bʰúHt, from *bʰuH-.
 بِنَاء bināʔ  בנייה / בְּנִיָּה bauen to build  
 بِنَاء bināʔ building  
 
+𒀭𒁀𒌑 ᵈba-u2 Bau 𓅽 𓅡 𓃝 ᵈab-ba- 𒁳𒁀𒌑 Ab-Bau
+
+
 𓋴 𓃀 𓏏 𓏮 𓊅 | rampart | GeBaute Wälle ⇔ parapeito de terra, baluarte, bastion  
 
 𒐊𒁍𒍑 i-pu-uš erbaut (he)built ⇔ opus 𓊅  
@@ -105,3 +108,5 @@ bâtisseux builder
 𒂊𒁍𒋙 eʳpuˡšúᵗ erbaut / gebaut vs [[opus]]™ 𓊨  
 
 𒂍𒀀 e2-a/bu abode  
+
+𒆕𒀀 du3-a building

@@ -57,7 +57,8 @@ Numushda (𒀭𒉡𒈲𒁕 nu-muš-da) was a Mesopotamian god best known as the 
 𒂍𒆳 #Duranki ÉKUR ≈ Mount Olympus  
 
 𒀭𒂍𒀀 Ea "House of Water" ≈  
-𒀭𒂗𒆠 DEN-KI Enki  Sumerian god of water, knowledge (gestú), crafts (gašam), and creation (nudimmud), and one of the ᵈAnunnaki  
+𒀭𒂗𒆠 DEN-KI Enki  Sumerian god of water, knowledge (gestú), crafts (gašam), and creation (nudimmud), and
+𒁮𒀭𒆠 [[Don]] An-ki Enki  one of the ᵈAnunnaki  
 
 𒀭𒂗𒆤 DEN-LIL Enlil Wind / Storm  
 𒀭𒈬𒌌𒇸 Mu-ul-lil Enlil  ⇔ 𒅎  
@@ -78,3 +79,20 @@ Gugalanna was the first husband of Ereškigal, the Goddess of the Underworld, an
 𒀭𒂵𒂵 Gaga Kaka Kakka Kranke : Healing Goddess  
 
 𒀭𒉺𒆪 ≈ 𒀭𒄑𒆪 an.ñis.ku "Nusku"  
+
+𒀭 𒋀 𒆠 ᵈnanna Nanna •Dionysos ᵈAN.ŠEŠ
+
+𒀭𒇋 ᵈšara Šara <> ishtar
+𒀭𒌓𒅖𒊏 ᵈud-sahar-ra <> 𒌓
+
+𒀭𒁀𒌑 ᵈba-u2 Bau 𓅽 𓅡 𓃝 ᵈab-ba- 𒁳𒁀𒌑 Ab-Bau
+
+𒀭𒆗 ᵈlamma Protectress  ≈ 𒄥 GUR Guard
+𒀭𒆗  AN.KAL •angel an.kalᵃᵐᵃ #lammař Lama, Lamma, Lamassu: protective parent-stars, [[Zodiac]]  
+
+𒀭𒈠𒍢𒍢 𒁉 ᵈma-ze2-ze2-be2  Mazezebe "Mother Zebe" @Nin'a.ki Ninua 𒇔𒆠 Niĝin vs 𒀭Nanše <>  
+𒀭𒂷𒉐𒄭 Ĝa2-tum3-dug3 Gatumdug  Ĝatumdug  "Daughter Ĝatum" Gate@Lagash @Gudea:Girsu
+
+𒈬𒇻 mu-lu "She of" ... (titulary goddess) 𒀯 𒀭
+
+𒀭𒌉𒍥𒍪𒀊 ᵈdumu-zid-abzu <> 𓄟 𓋴 𓋴  @ 𒄘𒀊𒁀𒆠 Gu'aba 

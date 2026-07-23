@@ -1,4 +1,4 @@
-# dictum  
+# dictum
 𒅗𒂵	dug₄-ga	duga	command	, talk 	#qibītu gebiete Gebot  
 
 𓆓 𓂧    𒂊 ᵈīkum “dyke, ditch”  
@@ -7,7 +7,7 @@
 
 𒊕 SAĜ •SAKA < •DUKA 𒅗 DUG/KA δ!  
 
-# directions  
+# directions
 𒁲𒊑𒁕;𒋾𒊑𒁕;𒋼𒊑𒋫	di-ri-da;ti-riᶜda;te-riᶜta 	dirida	directions, (divine) instruction, order			#têrtu  
 
 𒁕𒀊𒁀𒆪 da-ab-ba-ku 𓆓𓃀𓂧 δabaku > speak 𓆓𓂧 davk talk  
@@ -62,7 +62,7 @@ QUOTH < [[𒅗]][[𒆤]] kiti <
 [𒆠𒁉𒋾](kur) qí-bi-ti **Gebot** 𐌲𐌰𐌱𐌰𐌹𐌳 !!!  
 𒆠𒉈𒈠 qí-bí-ma [quoth](chat)  
 
-# Dictum 𓂧 𓏏 𓏜 ditum [[ma]]dita :  
+# Dictum 𓂧 𓏏 𓏜 ditum [[ma]]dita :
 𓌃 𓂧 𓏏 𓏜  MATTER  
 𓌃 𓂧 𓏏 𓏜 | matter, affair |  
 𓌃 𓂧 𓏏 𓈓 | 𐌼𐌰𐌸𐌻𐌴𐌹𐌽 “speech,discourse” | [[mouth]]eln mauscheln  masln ⇔ [quasseln](chat)  
@@ -144,3 +144,6 @@ VOICE   ձայն    δɑjn    "sayin ⇔ տոն     tɔn   Ton"
 𓂧 𓋬 | proclaim, be renowned | ḏd | deem; Lat. dīcere "to say, proclaim"; PIE *deyḱ-* "to show, point out";δείκνυμι  
 
 𓈙 𓂧 | read, recite | šd | שַׁדָּר šiddēr "to recite"; Ar. شَرَدَ šarada "to narrate"; Skt. शद् śad "to recite"  
+
+𒋛𒀀𒁺 dirig-ĝen make claims
+𒋛𒀀𒁺 si-a-gen "sagen" make claims

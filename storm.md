@@ -1,6 +1,9 @@
 𒅎 ˢtumu "storm, tumult, tornado"  
 
-𒊓 𒀀𒊑 sa-a-ri sāriᵐ "storm wind" = 𒆤 LIL =  
+𒌓 ʷUT white ʷḫad₂ 𒌓𒁕 ʷud.daʳ Weather 𒌓𒉈 ʷud.deʳ Wüter "Storm" < 𒌓 per pêre father [[peter]] 𓊪 𓏏 𓇯 𓀭 π.utuʳ >
+𒌓 ᴴUD Hadad 𒌓𒁕 ᴴutu.da 𒌓𒉈 ᴴutu.de 𒀭𒅎 Haddad 𐎅𐎄 Adād Adad  "Storm" Iškurᵐ
+
+𒊓𒀀𒊑 sa-a-ri sāriᵐ "storm wind" = 𒆤 LIL ≈ 𒅖 sahar-ra dust
 𒍢𒆠𒆪 zi-qi-qu® 𓈎 𓂋 𓊡 ქარი kʰɑri കാറ്റ് kāṟṟŭ காற்று kāṟṟu kari ჰაერი कोहरा kohrād coort@LAT  
 
 𒋛 ≈ 𒋝 in storm  
@@ -9,11 +12,10 @@
 
 𒋖𒅎 šitaʳim storm = 𒊑𒄩𒁵 dal-ha-mun 𒅑 dalhamun  
 
-𓈎 𓂋 [[𓊡]] | storm, storm-cloud | coort@LAT!!  cort>cloud ++ 𐍃𐌺𐌿𐍂𐌰 skuram > Sturm  
-𓈎 𓂋 𓂋 𓊡 | storm, storm-cloud | coort@LAT!! ქარი (kari) +++  कोहरा kohrād > cloud Grotten-Wetter:  
-𓈎 𓂋 𓂋 𓊡 | storm, storm-cloud | coort@LAT!! ++  
-𓈎 𓂋 𓇋 𓇲 | storm, storm-cloud | coort@LAT!! ++  
-𓈎 𓂋 𓇋 𓃫 𓀜 | storm, storm-cloud | coort@LAT!! ++ / Kuri / churn / current / carry / Kurrain ⇔ koun(dog)?  
+𓈎 𓂋 [[𓊡]] | storm, storm-cloud | coort@LAT  cort>cloud ++ 𐍃𐌺𐌿𐍂𐌰 skuram > Sturm  
+𓈎 𓂋 𓂋 𓊡 | storm, storm-cloud | coort@LAT ქარი (kari) +++  कोहरा kohrād > cloud Grotten-Wetter:  
+𓈎 𓂋 𓇋 𓇲 | storm, storm-cloud | coort@LAT Kuriˢ ≈ Iškurᵐ
+𓈎 𓂋 𓇋 𓃫 𓀜 | storm, storm-cloud | coort@LAT  Kuri / churn / current / carry / Kurrain ⇔ koun(dog)?  
 
 𒅎 IM  ᵡIMᶥ քամի kʿami < 𓈎 𓂋 𓊡 qarmi  
 𒅎 IM  ᵡIMᵘˢ  χειμάζ wind, storm  

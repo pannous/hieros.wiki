@@ -164,3 +164,9 @@ Kudurru "guard-stone" https://en.wikipedia.org/wiki/Kudurru ⇔ Gatter
 𒄘𒇷 gùʳri guard қорғау gorag  •veil-li ὠφέλεια ōphéleia
 𒄘𒇷 tig-li დაცვა dacva defense
 𒄘𒇷 proTection  <>  پاڕێزگاری  parrêzgarî προστασία prostasía
+
+𒆏𒁇 kab-bar "shepherd boy" keeper @ capre
+𒈾 𒃰 na-gada en-guard herdsman 
+
+𒀭 𒆗 ᵈlamma Protectress  ≈ 𒄥 GUR Guard
+𒀭𒆗  AN.KAL •angel an.kalᵃᵐᵃ #lammař Lama, Lamma, Lamassu: protective parent-stars, [[Zodiac]]  

@@ -45,7 +45,12 @@ KÙ.GI  ḪUŠ.A    rosen-gold
 
 𓍿 𓅓 𓋴 𓏞 ⋍ crimson ≈ 𒄭𒈨𒁕 	he-me-da hemeda purple  
 
-# SIʳ < ᶜhorn ≈ chrome
+🔴 ≈ 🟣 qirmizi 
+𒄭𒈨𒁕 ḫe-me-da /ḫemeda/ purple => Hemd  जामुनी jāmunī™ шәмәхә şämäxä chrome™ ծիրանի cirani  
+
+🟣 بَنَفْسَجِيّ  banafsajiyy purple @ [[phoenician]]
+
+# SIʳ < ᶜhorn ≈ chrome 🟠
 𒋜;𒋛𒀀;𒌋 su₄;sa₅;šu₄ saʳ sor “red” PIE √ser- *sar-* “red, pink”  
 𒋜;𒋛𒀀;𒌋 su₄;sa₅;šu₄ ᶜhor 𒋢 червенина červenina  
 𒋜;𒋛𒀀;𒌋 su₄;sa₅;šu₄ ᶜhor|su crimson red brown ⇔ 𒍽 𒄊	ʳhuš 𒀤 	#ruššû "red"  

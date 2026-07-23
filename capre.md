@@ -8,6 +8,8 @@
 
 𒇻 ≈ 𒆸𒈦 ≈ 𒟵 ≈ 回 ≈ 𒨔 ≈ 𒊮 SHÀ Schaf in [[Gender]] 𒧵 ...
 
+𒊮 ≈ 𓄚 <> 𒇻 ≈ 𓃙 𓃚 󳧓 󳧔 !  Zicke? [[capre]] <> coreba
+
 𒡱 KAB 𒆏 carpe 𓐍 𓂋 𓊪 𓂥 | 𓌂 𓂝 𓂬 𓂫 𓂪  𓂓 kar   
 𒠽 capre in  𒪧 = 𒇻 ≈ 𒪤 ≈ 𒠽 𒠾 𒠿  𒡀
 
@@ -64,3 +66,5 @@ Capella in Auriga, Latin for "little goat" Zicklein ≈ Ziplein !?
 𒫰 𒫲 𒪤𒡕 ʷUTUA 𒇻 ʷUDU widder  𒫱 < [[goat]]
 𒫰 𒫲 𒪤𒡕 ᵍUTUA 𒇻 ᵍUDU goat  𒫱 [[kur]]
 𒪪 𒪨 𒪩 𒪤𒡓 𒇻𜏃  males (adult wool sheep)
+
+𒆏𒁇 kab-bar "shepherd boy" keeper @ capre

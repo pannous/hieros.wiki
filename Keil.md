@@ -1,8 +1,10 @@
 # Keil < Kerb ⇔ [[scrape]] ⇔ [[mace]]
 
-Keil ≈ quoin coign key 𓂸 𓍛 Keule @ cult 𒆰
+𓈔 Keil ≈ quoin coign key 𓂸 𓍛 Keule @ cult 𒆰
 
 𒈮 𓍊 𓍛 𓍐 𓌂 𓌉 𓌑 𓌃  
+
+𓇿 𓈄 𓈅 𓊔 𓊕 𓇾 𓈋  𓈉 𓈇 𓊖  Kalam ≈ [okul](food)
 
 𐠊 ka < 𒾣 ka < 𐀏 ka < 𐘾 KA  ⇔ 𒾥 ≈ 𐙛•SI 𐀯 si 𐠪 si sword 𒾤 ≈ 𐃉 𐘢 PI pugnale 𓃀 𓎼 𓇓 𓅱 𓌑 dagger  
 
@@ -20,7 +22,7 @@ Keil ≈ quoin coign key 𓂸 𓍛 Keule @ cult 𒆰
 
 𒄢 gul keilᵉⁿ "to carve, cut; to engrave; to destroy; to break; to flatten;"  
 
-𒄢 ≈ 𒌌 in 𒄖𒌌 gu-ul gul keilᵉⁿ  
+𒄢 ≈ 𒌌 in 𒄖𒌌 gu-ul gul keilᵉⁿ keulᵉⁿ kill "distroy"
 
 𒆕 kali [[all]] 𓎟  
 𒉌 ZAL  NA/LI •nail •Nagel •Nagezahn ⇔ [[negro]] [[𒉌]][[𒆳]] !  

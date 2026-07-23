@@ -67,7 +67,7 @@ sunki-p (sie, die) Könige (who)
 [𓃾](𓃾) α  al'pha ال'𓅮 double bound article :  
 
 [[𓅮]] of [[who]] which  
-𓃀𓍢𓇩 [[bu]] what wer 𓃀𓍢 being- -पनि / भाव bhāva  
+𓃀 𓍢 𓇩 [[bu]] what wer 𓃀𓍢 being- -पनि / भाव bhāva  
 𓊪 𓅮 𓄿 | this, that | Luwian : apa- [IE *ebho-* (that), Hittite, Palaic apa-] ⇔ epi?  
 𓊪 𓅮 𓄿 | (demon. and def. art.) this, the | whoδer : wessen welcher / what was der the  
 𓊪 𓅮 𓄿 | (demon. and def. art.) this, the | whoaer : whoa, wer, where, qua, que? /  

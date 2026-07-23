@@ -1,6 +1,6 @@
 [𓂜](𓂜) no vs 𒈾 na ≈ ναί naí "yes"  
 [[𒉡]] < [[𒉌]]  
-[[𔕴]] NEG 𔕶 NEG₂ ná 𔕵 NEG₃ negation 𔓙 𓅐 𓇳 𓆃 ⲛⲟϣⲉⲣ نَسْر nasr  
+[[𔕴]] NEG 𔕶 NEG₂ ná 𔕵 NEG₃ negation 𔓙 𓅐 𓇳 𓆃 ⲛⲟϣⲉⲣ نَسْر nasr  nu¬ĝen 𒉡𒁺 not be 
 𒅔𒈾;𒅎𒈠;𒅔𒉌 in-na; im-ma; in-ni	"no"  
 𒅔𒄀 in-gi negative  
 

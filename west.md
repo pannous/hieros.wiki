@@ -6,10 +6,11 @@
 
 𒌓𒋙 utu-šuš2 𒌓𒋙𒍑 utu-šu₂uš    ʷutušuš  "the West" "sunset" #šamši #ereb Europe  
 
-
 𒌓 vs 𒌗 moon 🌕 in  
 
-𓇋 𓏠 𓈖 𓏏 𓈉||the West|[[Immen]](https://dict.leo.org/german-english/Immen)-Tal [[Goth]] : 'Land of Beest/wasps/vest'  
+𓇋 𓏠 𓈖 𓏏 𓈉 | the West | [[Immen]](https://dict.leo.org/german-english/Immen)-Tal [[Goth]] : 'Land of Beest/wasps/vest'  
+𒉏𒋫 Elamite mountain highlands ⚠️ vs NIM "The East" 𓋁 ( in astronomy) vs 𒋝𒋫 sig-ta southern
+
 [[𒍠]] ⇔ 𓂋 𓏠 𓈖 𓂢 | shoulder, arm, uprights (of ladder), side |  
 𒍠   imittu ܝܡܝܢܐ   yammīnâ የመን  yaman Yemen 𓇋𓏠𓈖𓏏𓈉 ( right side west )   ⇔ [[Maat]] ™  
 
@@ -34,7 +35,7 @@
 𓇋 𓏠 𓈖 𓊿 | right(hand)| 𐎊𐎎𐎐 ymn 𒍠 imnum יַמִּינָא yammīnā ܝܡܝܢܐ yammīnā  יָמִין yāmîn  
 𓇋 𓏠 𓈖 𓅆 | Amun | ⇔ [[amen]] (right!) Oh Jemine / Herr Jemine < o Jesu Domine  
 
-𓆄𓅱𓏏𓁸||feather| 𓆄v𓅱t𓏏3[[𓁸]] vs shoot [[𓄝]] ⇔ Scots  
+𓆄𓅱𓏏𓁸 | feather| 𓆄v𓅱t𓏏3[[𓁸]] vs shoot [[𓄝]] ⇔ Scots  
 𓆄 𓏏 𓏤 feather 𓆄 𓅱 𓏏 𓆃  
 𓆄 𓏏 𓅂 west / right(side/doing)  
 [[𓆄]][[𓏏]]⋍𓋀 փետուր pʿetur թեպուր >  [[feather]] पश्चिम paści باختر bāxtár > вест, vest > West ⇔ vast  
@@ -89,21 +90,21 @@ The modern connotations of 'Lybians' have little to do with the Egyptian [[ethno
 𓏏 𓅓 𓋴 𓏞 𓏜 [[red]] ⋍ तांबडा tāmbḍā ⇔ אָדוֹם adom 𓋴𓏞 > 丹 dan1 tan tin Ton taint > ແດງ dǣng  
 𓏏 𓅓 𓋴 𓏞 𓏜 [[red]] *tyrmis* > qırmızı, kirmiz > kirsch,cherries ⇔ [[𓌙]] tan 𓍘 tyr Troy?  
 𓏏 𓅓 𓎛 𓌆 Libyans ⇔  .T.M.Hr  aDaMaH? Ti[[Moor]]?  @ Mali<Moor < 𓅓[[𓎛]] < Miger > Niger  
-𓍿 𓅓 𓎛 𓌙 𓀀||Libyan| ⇔ Timber, Timbuktu ⵜⵏⴱⴾⵜⵓ, ⵜⵉⵏⴱⵓⴽⵜⵓ bâkhtàr باختر = Sun-Set vs 旦 dan4 = dawn  
-𓍿 𓅓 𓎛 𓌙 𓀀||Libyan| Red Khmer, Zimmermann?  
-𓍿 𓅓 𓎛 𓌙 𓀀||Libyan| Domehr ⇔ Demos 'Free Folks' @Liberia ?  
-𓍿 𓅓 𓎛 𓌙 𓀀||Libyan| Commoner ⇔ [[Human]]  
-𓍿 𓅓 𓎛 𓌙 𓀀||Libyan| Cimbri vs Karsaha?  
-𓍿 𓅓 𓎛 𓌙 𓀀||Libyan| Cembri > 𐤏𐤓𐤁 ʿereb > **Serbian**?  
-𓍿 𓅓 𓎛 𓌙 𓀀||Libyan| Cambretan vs Saxons? ⇔ [[tin]] !  
-𓍿 𓌙 𓎛 𓏌 𓏌 𓈀 𓏌||(locality) Libya|⋍Sahara!  
-𓍘 𓅓 𓎛 𓇋 𓌙 𓀀 𓏥 𓁐||Libyans| *Admahians* ? Tamericans? ⲙⲉϩⲓ=feather  
-𓍘 𓎛 𓈖 𓏌 𓏲 𓌙 𓈉 𓏥||(locality) Libya| ⇔ Tunesia Denizen  
-𓍘 𓋴 𓆮||tree? ⇔ 𓏏 𓅓 Troyam  
-𓇾 𓍿 𓅓 𓎛 𓌙||(locality) southern Libya| Terra 𓇾 Troya < Dhromar  
-𓋣 𓈖 𓏌 𓏲 𓌙 𓀀 𓏥 𓁐||Libyans| 3 𓋣 Troyaner  
-𓌙 𓏌 𓏌 𓏌 𓈉||(locality) Libya| 3𓏌𓏌𓏌 Troya  
-𓌙 𓏌 𓈀||(locality) Libya  
+𓍿 𓅓 𓎛 𓌙 𓀀 | Libyan| ⇔ Timber, Timbuktu ⵜⵏⴱⴾⵜⵓ, ⵜⵉⵏⴱⵓⴽⵜⵓ bâkhtàr باختر = Sun-Set vs 旦 dan4 = dawn  
+𓍿 𓅓 𓎛 𓌙 𓀀 | Libyan| Red Khmer, Zimmermann?  
+𓍿 𓅓 𓎛 𓌙 𓀀 | Libyan| Domehr ⇔ Demos 'Free Folks' @Liberia ?  
+𓍿 𓅓 𓎛 𓌙 𓀀 | Libyan| Commoner ⇔ [[Human]]  
+𓍿 𓅓 𓎛 𓌙 𓀀 | Libyan| Cimbri vs Karsaha?  
+𓍿 𓅓 𓎛 𓌙 𓀀 | Libyan| Cembri > 𐤏𐤓𐤁 ʿereb > **Serbian**?  
+𓍿 𓅓 𓎛 𓌙 𓀀 | Libyan| Cambretan vs Saxons? ⇔ [[tin]] !  
+𓍿 𓌙 𓎛 𓏌 𓏌 𓈀 𓏌 | (locality) Libya|⋍Sahara!  
+𓍘 𓅓 𓎛 𓇋 𓌙 𓀀 𓏥 𓁐 | Libyans| *Admahians* ? Tamericans? ⲙⲉϩⲓ=feather  
+𓍘 𓎛 𓈖 𓏌 𓏲 𓌙 𓈉 𓏥 | (locality) Libya| ⇔ Tunesia Denizen  
+𓍘 𓋴 𓆮 | tree? ⇔ 𓏏 𓅓 Troyam  
+𓇾 𓍿 𓅓 𓎛 𓌙 | (locality) southern Libya| Terra 𓇾 Troya < Dhromar  
+𓋣 𓈖 𓏌 𓏲 𓌙 𓀀 𓏥 𓁐 | Libyans| 3 𓋣 Troyaner  
+𓌙 𓏌 𓏌 𓏌 𓈉 | (locality) Libya| 3𓏌𓏌𓏌 Troya  
+𓌙 𓏌 𓈀 | (locality) Libya  
 
 丹	dan1	TON 丹 pellet (Ton = clay / red taint / tan)  
 弹 dan4/tan2 DON 𓂟	shot / bullet  

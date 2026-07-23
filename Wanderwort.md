@@ -319,3 +319,7 @@ Nagel ongla ungla ungula ных (nyx) ନଖ (or) (nôkhô)  ناخن nâhun د�
 
 𓋴 𓈖 𓈎 | suckle, nurse | #snq | יָנַק yānaq "to suckle"; Akk. enēqu "to suckle" nuckel
 𓋴 𓈖 𓈎 | suckle | #snq | Lat. sugere "to suck"; PIE *sewk-* > suck; saugen; Skt. स्तन stana "breast" 
+
+𒌨𒈨 مته mete “moth” 𒈨 meᵗ 𒈮 𓍊 metz "drill" عُثَّة ᵐʕuṯṯa Motte motyl ćma 
+𒌨𒈨 𐌼𐌰𐌻𐍉 malō מאָל mol' moʻl myłm mal мољац мо́лец mólec molie ...
+𒌨𒈨 “moth” #sāsum סָס ܣܣܐ sāsā <  sits@Basque цӏецӏ c̣ec̣ ցեց cʻecʻ көйә couza ಚಿಟ್ಟೆ ciṭṭe gegat كوكه güğe 蛾 ᵍé

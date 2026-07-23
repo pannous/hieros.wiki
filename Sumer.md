@@ -3,7 +3,7 @@ Because of the Spachbund between [[Sumerian]] and [[Akkadian]], see [there](Akka
 [[𒋗]][[𒈨]][[𒊒]]  Šumeru (Akkadian)  [Hand](ante) of the Maru/Swamp/Reed  
 
 𒊕𒈪 SAĝ-MEʳ Sumer  
-[[𒊕]][[𒈪]] saĝ-gíg  'head' + 'black' [[schwarz]]  
+[[𒊕]][[𒈪]] saĝ-gígᵍ  'head' + 'black' [[schwarz]] √kaka
 
 𒅴 𒅗·𒈨 ZU₂MEʳ 𒊕 𒅴 EME in  
 
@@ -12,7 +12,11 @@ Because of the Spachbund between [[Sumerian]] and [[Akkadian]], see [there](Akka
 𒅴𒄀;𒅴𒂠	eme-gi;eme-ĝir₁₅	ˢemeĝir	 [[Sumerian]] #šumeritum šumerû  
 𒅴𒄀	 ˢemengi	сма́га smága •zemengir צימאון zimaon szomj ጥም ṭəmᶥⁿᵍ	#šurpītu 	thirst  
 
-𒌦 UNᵍ ≈ UĜ₃ in 𒌦𒂊 UĜ₃ᵍe "the people" ⇔ negro menge 𒆠𒂗𒄀 EN-GI Sumer  
+𒌦 UNᵍ ≈ UĜ₃ in 𒌦𒂊 UĜ₃ᵍe "the people" ⇔ [[negro]] menge 𒆠𒂗𒄀 EN-GI Sumer  
+
+𒆠𒂗𒄀 ki-en-giʳ Sumer Land of black-headed people. 
+
+𓈖 𓅘 𓎛 𓀏 | Nakiri | 𒈾𒆠𒊑 na-ki-ri "enemy"  
 
 According to some data, the Sumerians are associated with the Hurrians and Urartians, and the Caucasus is considered their homeland.[26](https://scientificrussia.ru/articles/shumery-imeli-svjazi-na-kavkaze)[27](https://cdli.ucla.edu/pubs/cdlj/2014/cdlj2014_004.html)[28](https://unesdoc.unesco.org/ark:/48223/pf0000186004), coming via the [Samarra culture](https://en.wikipedia.org/wiki/Samarra_culture).  
 

@@ -38,3 +38,5 @@ niaon
 𒋀 𒆷𒆠𒂊𒉡 ahu la-ke-e-nu
 𒋀 𒆷𒆠𒂊𒉡 Achim Lütken / Klein
 𒋀 𒆷𒆠𒂊𒉡 younger brother (La'Kain)
+
+𒌉𒁕 ban3-da young

@@ -21,3 +21,5 @@ hoch > hieven
 
 
 /x/ > ∅ (silent) — night, light, right, through, dough, high, though, daughter
+
+𒉘 ag₂ ÁG AG2 AĜ2 EĜ3 EM3 IĜ3  אַהֲבָה l'ahavá love < lagh [[gh]]

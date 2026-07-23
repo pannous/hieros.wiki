@@ -25,6 +25,8 @@ fish ≈ [[vessel]]
 
 𒄫 piš ⇔ 𒄩 fish    (𒈦𒄷𒌋𒉿𒄿𒀀𒀸 parḫūwayas ⋍ fish ) > ዓሣ ʿaśa fish @ wasser  
 
+𒉾 peš fish in 𒋗𒉾 šuʳpeš 𒋗𒉾 manu-peš [[sir]]-peš fisherman
+
 𒍑𒄩  ᶠuš'ku₆  "a fish" ( 𒍑  ᶠuš ≈ Fuß )  
 
 

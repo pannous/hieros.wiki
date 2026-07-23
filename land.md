@@ -15,9 +15,12 @@ There are four words for 'land':
 
 𓐍 𓃭 𓈇 𓏥 | low-lying land |  ⇔ katha katar  
 
-𒅗𒈾𒉘 ka-na-aĝ2 Canaan "Land"  
-𒅗𒈾𒉘 𒈬 ka-na-aĝ2.ĝu1 My Land  
+𒅗𒈾𒉘 ka-na-aĝ2 Canaan "Land"  <> [[gyne]] nation
+𒅗𒈾𒉘 𒈬 ka-na-aĝ₂.ĝu1 My Land  
+𒅗𒈾𒉘 𒅗 ka-na-aĝ₂.zu  your Land 
 
 𓈖 𓂧 𓃀 𓅱 𓏏 𓈇 𓏥 𓏤 | area, extent | l'ande-baut  
 𓂧 𓈖 𓃀 𓅱 𓈅 𓏥 | territories |  
 𓂧 𓈖 𓇋 𓇋 𓏏 𓍼 𓏤 | land-register |  
+
+𒈗 𒆳𒆳𒊏𒁲 lugal kur-kur-ra-ke4  king of all the lands

@@ -110,7 +110,7 @@ kern : nukleus 𓂋 semi-permutation because n.𓂋 𓂋.n is atomic
 
 𒊍𒁺𒁉𒌅  as'qub-bi-tu | gibb™ ⇔ कूबड़ kūbaṛ гъ́рбица gǎ́rbica бүкір bükir Buckel  reverse  
 
-# RE prefix indicating reading direction vs [[µ]] ?  
+# RE prefix indicating reading direction vs [[µ]] ?
 𒊏𒈠𒆪   ra-ma-ku kumbah “wash”  
 
 𒆧𒊒  kis-ru | ריכוז rikuz "concentration"  
@@ -343,3 +343,5 @@ enna  𒎎𒂗  NA.EN   𒉌𒌓𒂗  ennakku
 𓈙 𓈖 𓆑 𓏏 𓆛 𓏥 | scales (of fish) | тәңкә reverse  
 
 𒄮𒄮 ས་ཤུར sa shur "ditch"  séquia ,  𒄮 sur₃ rasa [[reverse]]  
+
+𒉆 NAM in 𓇳 𓍷 regnum 𓂋 𓈖 reign 𒉆𒈗 reverse

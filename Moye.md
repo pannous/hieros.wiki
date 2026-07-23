@@ -81,3 +81,7 @@ D7  𓁿 creye rain rayn rays
 𓁹 𒈠𒈾𒀀𒋾	ma-na-a-ti /manāti/ see, to look at, to experience   Proto-Anatolian *manā-* PIE √mn-eh₂- ?  
 
 ⲙⲁϩ⳼ ↔  ⲙⲟϩ malû מָלֵא malé መልአ mälʾä مَلَأَ malaʾa 弥 mí 满 mǎn "fill" <> (aus)malen? 🖌 𓁺 𓁻 𓁼
+
+
+𒆠𒅊𒀩 #ulutim2(ki-igi-na₂) √Kucken appearance 
+𒈬𒂊 𒅆𒆥𒆥 muʸe ši-kiĝ2-kiĝ2 seek

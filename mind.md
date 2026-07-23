@@ -51,3 +51,5 @@
 𒈠𒌀 ma-mit "oath" memed mot  يَمِين yamīn "oath" Schwur√mind  serment assurement xuramentu sacramentum
 𓋴 𓆓 𓆑 𓄿 𓅰 𓀁 𓏏 𓂋 𓇋 𓇋 𓏏 𓆵 𓀢 𓅪  𓏥 | oath of allegiance | Schwur/swear! 𓋴𓆑𓄿! ++?
 <> sapiens शपथ śapath សបថ saʼpaʼthaʼ שבועה \ שְׁבוּעָה shvuá Schwur sumpah серт sert assertion assertment
+
+𒊮𒅗 𒀀𒁶 𒆕𒈬𒌦  šag4-zu a.gin7 du3-mu-un 𓄣  how is your heart ......!

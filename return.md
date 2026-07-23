@@ -31,3 +31,5 @@
 𓈖 𓍇 𓏌 𓅱 𓇋 𓇋 𓂻 | return | ⇔ 𓂝 𓈖 𓈖 𓂻 | turn back | un¬wend 𓂜  
 
 𓅱 𓂻 | home | come, return | 回 hui 归cui µGoir / UM-kehren  
+
+𒅗𒂠 ka-še3 √casa home : return

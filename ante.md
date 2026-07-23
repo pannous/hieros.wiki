@@ -7,6 +7,7 @@ a¬ À- AT < [[𒀜]] ANTE < 𓂜  հանդի hɑntʰi < [[CONTRA]] [[𒈾]][[�
 
 𒀭 AN ante in 𒀭𒉌 an.niᵏ ante'I [[ego]] me man moon 𒀭  
 𒀭 AN ante in 𒀭𒌫 ant.UR₂ einder "horizon"  
+𒀭𒅆 an-ši ante [[front]] facing "before"
 
 𓇑 𒀭𒉡𒋾 an-nu-ti 𓈖 𓏏 ante "those" [[article]]  
 
@@ -140,6 +141,7 @@ Tocharian A [nātäk](ntr) “lord” (female counterpart nāśi “queen”; cf
 
 𓂝 𓈖 𓂧 𓅪 | few, scarcity, fewness, be diminished |  
 
+𒈨𒂗𒉈𒂗 me-en-de₃-en /menden/ me.ante 𓈖 𓏏 I am
 
 ⲁⲛⲓⲧ⳼	 	bring bear
  ⲉ- 	 bring to, bring for

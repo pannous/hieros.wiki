@@ -56,7 +56,7 @@ SYM/SYN/CON/…/JOIN megaroot [[cluster]] represented in Egyptian as 𓎛𓈖�
 
 [[𔐟]]  
 
-# companion  
+# companion
 𜏥𜎂 zana žaná жана́ зан@Tajik gyne san 𓊃 𓏏 𓁐 zant жанчы́на žančýna Jeanne Jana ⇔ жаңа "new" "and"  
 
 𓐍 𓈖 𓌰 𓅓 𓋴 𓀙 𓀀 | friend, relative | [[KIN]] … 𓅓 𓋴 𓁒 𓀀 Moses [[𓄟]] con-amigo… com-[[sophie]]r  
@@ -92,6 +92,7 @@ SYM/SYN/CON/…/JOIN megaroot [[cluster]] represented in Egyptian as 𓎛𓈖�
 [[𒈀]] kamû hanāqu  "to bind" 𒈀 𒂠𒇽𒇲 ᶠEŠ₂LU₂ Fessel ᶠešela  
 [[𒂡]] ʲEZEN جشن ǰašᶕn 1. Gesang 2. festival" জশন jośon जश्न  √syn 𓎱 KEŠᵒⁿ  ⇔ Kish  
 [[𒆧]] Kišᵐ Gesamt zusammen cosmos  
+[[𒉆]] SIM < [[com]] come 
 
 
 𒁶 𒋾𒁍𒌓  𒉅𒄭𒀀  
@@ -158,12 +159,12 @@ zai4 再  Zai#2 second    again/once more/re-/second/another  RE: 冉 rǎn
 带   dai4    δon dzone < SYN/TONG    band/belt/girdle/ribbon/area/zone/region/wear/carry/lead/bring/consists of/show/and  
 => dao, to …  
 
-# TONG / TAM > con / com > jam join  
+# TONG / TAM > con / com > jam join
 ضَمَّ ḍamma جَمَعَ jamaʕa  
 [[𓆎]] cιm < tim in 𓆎 𓅓 𓊃 𓎛 𓆊 timsah !  
 𒍑𒌓𒍝 uš-tam-za "gather" ∑𓊃  
 
-# HAM  
+# HAM
 համատեղել hamateġel combine > îmbina  
 
 
@@ -250,7 +251,7 @@ kъ(n) to, towards √con [[com]]
 
 𒆪𒄯𒊒 	ku-mur-ru com+more addition  
 
-# con κινέω kinéō gather ?  
+# con κινέω kinéō gather ?
 From Proto-Indo-European *key-d-*, a dental extension of the root Proto-Indo-European *key-* (“to move, to impel”). Cognate with Ancient Greek κινέω (kinéō, “to set in motion, to arouse”), Latin cieō (“to set in motion, to summon”), Sanskrit च्यवते (cyavate, “to come forth, to fall down”), Albanian qoj (“to wake up”). Perhaps the original notion was "to summon", i.e. "to order someone to come" (cf. the parallel usage of English cite (“to summon (someone)”), from the cognate Latin root).  
 
 𓈙 𓈖 𓆓 𓅱 𓏏 | loincloth | šnḏwt ⇔ ζῶμα zôma  
@@ -290,7 +291,7 @@ From Proto-Indo-European *key-d-*, a dental extension of the root Proto-Indo-Eur
 𓂧 𓌗 𓌳 𓀀 𓏥 | groups, classes | δyn 등급(等級) deunggeup 종류(種類) jongnyu  
 𓂧 𓌗 𓌳 𓀀 𓏥 | groups, classes | 种类 zhǒnglèi  
 
-# δym > Sym  
+# δym > Sym
  𓆓 𓅓 𓋬 𓂧 𓏛 │ ḏmꜥ  │ unite          │ Ar. jamaʿa "gather", Heb. ṣāmad         │ Pan-Semitic *jmʿ*  
 𓂧 𓋬 𓏜 | join , unite | δym > Sym, chym > cym, com ⇔ common commune coine ⲕⲟⲓⲛⲱⲛⲓⲁ  
  𓇋 𓆛 𓈖 𓈎   │ jnq  │ unite, yoke    │ PIE *yewg*  Lat. iungō, Skt. yuj  
@@ -311,7 +312,7 @@ From Proto-Indo-European *key-d-*, a dental extension of the root Proto-Indo-Eur
 𓏏 𓍃 𓅓 | complete, everything | tm | Fr. tout "all, everything"; Lat. tōtus "whole"; PIE *tewt-* "people"  
 𓏏 𓍃 𓅓 𓅱 𓀀 𓏥 𓁐 | totality, everyone | tm | Fr. tout le monde "everyone"; Lat. tōtālitās  
 
-# comparative  
+# comparative
 celtic ken see [[con]] com  
 gwashoc'h "worse" 	⇔ ken gwazh "as bad"  
 ken gleb "as wet"  
@@ -331,7 +332,7 @@ sinna, súnmọ́ra [[syn]] "near" 	nso, nítòsí @ Niger
 
 跟 艮 gēn [[con]] 垦	kěn 艰	jiān 限	xiàn 很	hěn  眼	yǎn  
 
-# cosmos  
+# cosmos
 𒆧𒆳𒅕𒋛𒋾    kiš-šat er-se-ti | totality, world  ⇔ 𒆧𒆠  Kish 𓎟 свят earth  աշխարհ ašxarh  
 𒆧𒆳𒅕𒋛𒋾    kiš-mat kišmat ⲕⲟⲥⲙⲟⲥ κόσμος [[cosmos]]  
 𒆧𒐼𒋾 kis-saᵐti "nations" (≈𒍨) ≈ gesamter cosmos  

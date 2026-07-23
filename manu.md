@@ -9,6 +9,9 @@
 
 𓈖 𓅓 𓂝 | (int.) who ?, what ? | 𒀀𒈾 ana…ma? nam.who? nämlich? mnwo?  vs	 nwer? nur@Basque  
 
+
+𒈨𒀀 𒅗 𒅎𒈨 me-a.zu im-me "Where are you?" jammer
+
 𐀗 moⁿ PIE √mon-u- manu- 𔑿 mu 𔖻 mi [[4]] [[finger]]s   󵆣  
 
 文 man4 mun3 "manner, hand" 攵 ㄆ 夊 夂  
@@ -208,3 +211,5 @@ Arm ⇔ Amorites ⋍ Martu Mariners mortal [[𓀏]] [[man]]
 𒅎𒉡𒌋 𒋗𒈫 ⁿim-nu-u qātu
 𒅎𒉡𒌋 𒋗𒈫 nehme / manu qātu 
 𒅎𒉡𒌋 𒋗𒈫 hold hand !
+
+𒈬𒌦𒂵 mu-un.gur11 possessions (?) 𓅓 𓂝  many 𓐍 𓏳 𓏥  Menge 𓏠 𓈖 𓃒 many 𓌨 𓂋 𓏏 𓏛 𓏥 

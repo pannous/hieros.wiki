@@ -13,10 +13,10 @@
 -𜑐 suffix -ich 𔕙 -ḫ [[ego]] I! :  
 -𜎗 suffix -X like Asterix≈/Asterich/!  
 
-# ego < enkwo / mego  
+# ego < enkwo / mego
 𒀀𒈾𒆪 a-na-ku  
 
-𒈨𒂊 meᵍe mich m'ego  
+𒈨𒂊 meᵍe mich m'ego "me, I"
 
 [[𓁹]] maako  mayk  
 
@@ -61,7 +61,7 @@ Hungarian ego:
 
 https://en.wiktionary.org/wiki/Appendix:Hungarian_possessive_suffixes  
 
-# wo we wir   connected to ich ego via  
+# wo we wir   connected to ich ego via
 𜏼𜑐𜑞𜏳 suhter "cabinet" save<ша́фа šáfa< שאַפֿע shafe שאַפֿקע shafke < szafa  
 
 

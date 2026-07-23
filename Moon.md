@@ -279,3 +279,6 @@ Moon God Almaqah Almuqh @ Yemen  ⇔ mich :
 
 
 𓏠 𓈖 𓃒  ≈ 󱁕 𔒁 𔑾 miⁿ   According to Plutarch's natural order of attribution of the vowels to the planets, alpha was connected with the Moon. 
+
+𒄘 gù gold gun₂ coin 💰🥇🌞 "talent" vs 𒈠 𒈾 ma-na mina 🪙🌑
+mine

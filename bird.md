@@ -32,6 +32,7 @@
 𒉢𒅕 buru15 	 	bird of prey  
 𒉢𒁓𒄀𒄷 buru4-sig17 'burusig  < 𒀉𒉢𒁓𒄀𒄷 a2-buru4-sig17 mušen  "a bird"  
 𒉢𒁓𒂂	buru₄dugud	bird…flock	(of crows) 	burudugud  
+𒉢𒁓𒄷𒂂 flock of rooks (crows)
 
 𒉅𒄷	ˢburu₅ sparrow #işşᵇūru 𓅨 𓅩 𓅪 𓅫  
 
@@ -162,3 +163,7 @@ to fear	тæрсын (tærsyn )		tearse dread
  󳲌 󳲍 󳲎 󳲏 󳲐 󴈼 󴈽 󴈾 󴊁 bird name
 󳲌 Archeology 󴄔 󴈼 󴈽 󴈾 󴅾 󴍻 󴍪 󴍫 …  𓊁 Serekh 󴇙 󴇚 󴇛 󴇜 󴇝 󴇞 => 󴊃 󴊇 𓉗  
 𒁈 BARA2, barag Führer "Barak" [423x] ruler, king; dais, seat 𓏏 𓆤 debora •ba[sil](sultan)  𓅭𓇳
+
+buru5ḪU ḪU.ĝu10 hu.mu-dal-dal 
+𒉅𒄷 𒄷𒈬 𒄷𒈬𒊑𒊑      
+My small birds and fowl have flown away 

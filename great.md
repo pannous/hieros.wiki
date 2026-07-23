@@ -87,6 +87,9 @@ g-r-b g-b-r s-b-r s-r
 # gerabi
 𒆏𒇻𒑙𒂊  GAB.LU.BI.E Gabel, Giebel, Gipfel, Gebail "roof, (mountain) top" <> gravita great
 
+# Berg
+𒉆𒃲 greatness  bir₅gal बड़ा baṛāī <>  كبر kiber
+
 # turm vs tiny
 𒌉 TUR तरुण taruṇ / tinir tiny, young  
 𒌉 TUR צָעִיר tsa'ir *ṣaɣir-* "small, young”  

@@ -16,6 +16,7 @@
 
 󴋯 󳡷 Baat 󲍥 󲎟 󲏮 󲋛 󲁩  | Widder  
 
+𒀭𒁀𒌑 ᵈba-u2 Bau 𓅽 𓅡 𓃝
 
 𓃀 _? 𓅣  Venus /Ba'ah/ later form [[Ba]] ???  
 𓃀 𓈖 𓅣 Venus ≈ [[phoenix]]  

@@ -423,6 +423,8 @@ solopgang zonsopgang crăparea zilei
 
 # summer time
 𒂍𒎌 ˢemeš 	𒉊 ˢemeš₂ 	SUMMER 𒂍𒎌 ˢe₂-me-eš semester  Akk. 𒉊 ˢummuʳ (𒂍 ˢe •SE ⋍ [[𒊓]] SA )  
+𒂍𒈨𒌍 summers 𒌍 ušuʳty thirty  𒌍 •erš < •ert R 𒐈
+
 𓋴 𓂋 𓅱 𓇳 | day | #srw | Lat. sōl < *séh₂wl̥* "sun"; Skt. सूर्य sūrya > jour
 时	shí season
 
@@ -515,3 +517,5 @@ szent
 𒈾𒄷𒋼	na-hu-te nahute "sun"  𒀭𒌓  𒉆𒌓  𒉈𒌓  𓇑𒌓  𓇑☼  ""The Hot One"" ""God Utu""  Nahunte God@ Anatolian!:"	!!					Shutruk-Nakhunte  𒄷 khun <> güne 
 
 𒀭𒌓 => 𒈾𒌓 God prefix in Elamite
+
+𒄘 gù gold gun₂ coin 💰🥇🌞 "talent" vs 𒈠 𒈾 ma-na mina 🪙🌑

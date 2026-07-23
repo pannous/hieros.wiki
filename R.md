@@ -1,6 +1,7 @@
 𒊑 𓂋 ꝛ 𴂯 ≠ 𓏏 𴂻
 𒅕 IR ≈ 𐘡 EЯ 
 𐎠 ā® in 𐎧𐏁𐎠𐎹𐎰𐎡𐎹 xšāyaθiya •xsaratyan [[sultan]]  
+[[𒐈]] ≈ 𐎍 Ugarit Letter R/L 
 r ≈ l   ɽ ƪ ł ƚ ɿ  
 r ≈ ǧḫ  ˁ ⲩ ɤ ɾ Ր ɼ ŕ  
 𓂋 ⋍ 𜏳 𜏴 𜏶 𜏷 𜏵 𓇳 re/ri/ir in Elamite  
@@ -32,6 +33,7 @@ r- 𐀨 ra 𐀩 re 𐀪 ri 𐀫 ro 𐀬 ru
 𒋒  
 𒊒 ≈ 𒑊𒐈̲ RU ≈ 𒊑 ≈ 𒀸𐎍 RI 𐎍 R/L 𐎠 āʳ IR 𒅕 𒀼 𐎼 	Ra 𒋤 𒋃 ≈ 𒋰𐎍̲ 𒄛  ≠ 𒅁 ≈ 𒁹𒀸𒁹𒁹 IB… hyper?  
 𒌴 ≈ 𒐈𒆕 ≈ 𒈫𒌇 ≈ 𒐈̲𒀸 UR₄  
+𒌍 ušuʳty thirty  𒌍 •erš < •ert R in 𒂍𒈨𒌍 summers
 
 [[𐎠]] āʳ in 𐎧𐏁𐎠𐎹𐎰𐎡𐎹 xšāyaθiya •xsaratyan [[shar]] [[sultan]]  
 
