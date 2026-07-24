@@ -1,1 +1,1 @@
-/Users/me/uruk_egypt/abc/Meroitic.tsv
+../abc/Meroitic.tsv
