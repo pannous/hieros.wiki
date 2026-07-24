@@ -1,1 +1,1 @@
-/Users/me/Documents/uruk_egypt/docs/repair-links.js
+../repair-links.js
