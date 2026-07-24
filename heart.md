@@ -61,3 +61,5 @@ ii 75 I seized that city (Memphis) (and then) made my troops enter (and) reside 
 # navel napis
 𒈜 𒁍 	nar-bu
 𒈜𒁍 	greatness, heart, inner body, soft
+
+𒆠𒉘 kiʳaĝ 𒆥 kiĝ₂ каха́ць kaxácʹ "to love"  

@@ -38,9 +38,9 @@ It is important to note that after the [[inventions]] of rowing and [[sailing]] 
 ![https://user-images.githubusercontent.com/516118/34747856-4410ad5c-f59a-11e7-9487-09e0edb096f6.png](https://user-images.githubusercontent.com/516118/34747856-4410ad5c-f59a-11e7-9487-09e0edb096f6.png)  
 
 5000BC - 3000BC  
-A brief summary of the two millenia leading to historic dynastic civilization.  
+A brief summary of the two millenia leading to historic dynastic civilizations.  
 
-After some millenia of cold hammering metals, around 5000BC the Danube [Vinča civilization](https://en.wikipedia.org/wiki/Vin%C4%8Da_culture) pioneered advanced copper technology. The spread of this smelting technology spread so fast through the Black Sea trade corridor, that the origin might as well have been anywhere else on or near the axis from the Danube to [[Susa]]. In 4200BC Romanian [Varna](https://en.wikipedia.org/wiki/Varna_culture) hordes contain more gold artifacts than all other sites of that time combined, turning a formerly egalitarian society into a more violent one lead by an elite. We have less evidence of the evolution of wooden construction, but a detailed chronology of the architectural development in the Near East of the [[Ubaid]] period. As noted in [Beyond The Ubaid](https://www.amazon.com/Beyond-Ubaid-Transformation-Integration-Civilizations/dp/188592366X/ref=sr_1_1?keywords=Beyond+The+Ubaid) the “Ubaid” phenomenon was a polycentral network of overlapping cultures and technologies, not at all restricted or centered around Southern Mesopotamia (where it was first discovered).  
+After some millenia of cold hammering metals, around 5000BC the Danube [Vinča civilization](https://en.wikipedia.org/wiki/Vin%C4%8Da_culture) pioneered advanced copper technology. The spread of this smelting technology spread so fast through the Black Sea trade corridor, that the origin might as well have been anywhere else on or near the axis from the Danube to [[Susa]]. In 4200BC Romanian [Varna](https://en.wikipedia.org/wiki/Varna_culture) hordes contain more gold artifacts than all other sites of that time combined, turning a formerly more egalitarian society into a more violent one lead by an elite. We have less evidence of the evolution of wooden construction, but a detailed chronology of the architectural development in the Near East of the [[Ubaid]] period. As noted in [Beyond The Ubaid](https://www.amazon.com/Beyond-Ubaid-Transformation-Integration-Civilizations/dp/188592366X/ref=sr_1_1?keywords=Beyond+The+Ubaid) the “Ubaid” phenomenon was a polycentral network of overlapping cultures and technologies, not at all restricted or centered around Southern Mesopotamia (where it was first discovered).  
 
 We cannot know much about the languages of these people but it is certain that they strongly influenced the arising Proto-Indo-European and Semitic languages. After all, [all humans are related after a couple millenia](paradoxon); the most important [[paradoxon]] of history to keep in mind. In this continuum of genetic flow, some clusters warrants special heedfulness: The Anatolians giving rise to Early European Farmers and [Caucasian](CHG) Hunter-Gatherers, the latter being a misnomer since by 4000BC they were no longer hunter-gatherers and not restricted to the Caucasus, but instead contributed the majority of the gene pool in the Yamnaya and Iranian bronze age. Before the invention of modern states, the correlation between genes and languages presumably was still even higher than it is today.  
 
@@ -89,7 +89,7 @@ Here, we investigate how deeply the roots go and how the Egyptian system, its [c
 
 The Egyptian Hieroglyphic writing system started as an extended [syllabary](https://en.wikipedia.org/wiki/Syllabary) but soon converged to a rather small set of frequent signs and sounds plus [determinants](Determinants) (like [𓈉](𓈉) for land).  
 
-One of the most recognizable letters is '𓃀' with phonetic value 'b' (in Roman times):  
+One of the most recognizable letters is '𓃀' with phonetic value 'b' and mnemonic 'boot':  
 
 Babylon is written [𓃀](𓃀)[𓃀](𓃀)[𓂋](𓂋)[𓏤](𓏤)[𓈉](𓈉) b.b.l.[1](Numbers)(𓈉land) (or b.b.r)  
 
@@ -99,45 +99,43 @@ Using the conventional Egyptian [alphabet](Alphabet) in its late form, which is 
 
 Open collection of most frequent signs  
 
-(The mnemonics can be ignored if knowledge of German is absent)  
-
-|letter|glyph|mnemonic|  
-|-----|----|-------|  
-a|[𓄿](𓄿)|[Aar](https://dict.leo.org/englisch-deutsch/aar) [air](Air)|  
-A|[𓂝](𓂝)|Arm|  
-b|[𓃀](𓃀)|Bein|  
-c|[𓍿](𓍿)|ⵛeh/Tau|  
-D|[𓏏](𓏏)|Delle/dent|  
-δ|[𓂧](𓂧)|Daum/dast|  
-E|[𓇋](𓇋)|fEather|  
-F|[𓇋](𓇋)|Feather 𓆑Viper|  
-G|[𓎼](𓎼)|Ɠiebel  
-h|[𓉔](𓉔)|House  
-I|[𓇋](𓇋)|fIeder 𓏭|  
+|letter|glyph|mnemonic  
+|-----|----|-------  
+a|[𓄿](𓄿)|[Aar](https://dict.leo.org/englisch-deutsch/aar) [air](Air)  
+A|[𓂝](𓂝)|arm  
+b|[𓃀](𓃀)|bein  
+c|[𓍿](𓍿)|ⵛeh/Tau  
+D|[𓏏](𓏏)|Delle/dent  
+δ|[𓂧](𓂧)|dast  
+E|[𓇋](𓇋)|fEather  
+F|[𓇋](𓇋)|feather 𓆑Viper  
+G|[𓎼](𓎼)|ɠiebel  
+h|[𓉔](𓉔)|house  
+I|[𓇋](𓇋)|fIeder 𓏭  
 J|[𓆓](𓆓)|djungle  
-Ky|[𓎡](𓎡)|Kelle/cup|  
+Ky|[𓎡](𓎡)|cup  
 Kr|[𓐍](𓐍)|Kreis [𓊖](𓊖)court  
-L|[𓃭](𓃭)[𓏯](𓏯)|Leo  
+L|[𓃭](𓃭)[𓏯](𓏯)|leo  
 M|[𓅓](𓅓)|[Musen](Musen)  
-N|[𓈖](𓈖)|Nil  
+N|[𓈖](𓈖)|nile  
 ϱO|[𓍯](𓍯)|rogue  
 Po|[𓊪](𓊪)|pool  
 Q|[𓏘](𓏘)|kurgan  
 R|[𓂋](𓂋)|rim  
-S|[𓋴](𓋴)|Sit  
-T|[𓏏](𓏏)|Tell 𓏏𓏏tit  
-U|[𓅱](𓅱)[𓍢](𓍢)𓏲|Woun/Huhn=100  
-V|[𓆑](𓆑)|Viper worm / phython  
-W|[𓅳](𓅳)|uu  
-X|[𓎛](𓎛)|Ḫairlix  
+S|[𓋴](𓋴)|sit  
+T|[𓏏](𓏏)|tell 𓏏𓏏tit  
+U|[𓅱](𓅱)[𓍢](𓍢)𓏲|wren
+V|[𓆑](𓆑)|viper
+W|[𓅳](𓅳)|wren  
+X|[𓎛](𓎛)|helix  
 Y|[𓏭](𓏭)|𓇌ee  
-Z|[𓊃](𓊃)|Zusym  
+Z|[𓊃](𓊃)|zusym  
 
 With this alphabet, which linguist deciphered 200 years ago, and which received only minor modifications since then, we can start to decipher words:  
 
 [𓃀](𓃀)[𓇋](𓇋)[𓅱](𓅱)[𓆤](𓆤)𓏨  [𓃀](𓃀)=b [𓇋](𓇋)≈j/i/e [𓅱](𓅱)≈[𓍢](𓍢) bee [𓆤](𓆤)  
 
-One similar word might be coincidence, especially one with so few syllables, whole clusters of words hints at connections which need refreshed investigations:  
+One similar word might be coincidence , especially one with so few syllables, whole clusters of words hints at connections which need refreshed investigations:  
 
 # [[preserved]] roots
 
