@@ -15,15 +15,29 @@ baseurl: "/hieros" # the subpath of your site, e.g. /blog
 markdown: kramdown  
 theme: minima # or another theme as you choose  
 
-exclude:  
-  - xx/  
-  - attachments/  
-  - auto/  
-  - gardinger/  
-  - notes/  
-  - voynich/  
+exclude:
+  - xx/
+  - attachments/
+  - auto/
+  - gardinger/
+  - notes/
+  - voynich/
 
-
-
-# plugins:  
-#   - jekyll-redirect-from  
+# Explicit plugin whitelist for the github-pages gem.
+# jekyll-github-metadata is deliberately omitted: it queries the GitHub API
+# for repo/commit/contributor metadata at build time, which stalls out for
+# minutes (observed 10+ min hangs in CI) on a repo this size (~4900 pages,
+# 13000+ commits). None of its data (page.github.*) is used by this site.
+plugins:
+  - jekyll-relative-links
+  - jekyll-optional-front-matter
+  - jekyll-readme-index
+  - jekyll-default-layout
+  - jekyll-titles-from-headings
+  - jekyll-paginate
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-coffeescript
+  - jekyll-commonmark-ghpages
+  - jekyll-gist
+# - jekyll-redirect-from
