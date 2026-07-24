@@ -9,7 +9,8 @@
 [[𓁹]] ⲙⲟⲛⲕ ⲙⲁⲛⲕ- [[make]]  
 [[𓁹]] mii @ Barunggam
 [[𓁿]] 𓋴 𓂋 𓅓 𓁿 ϭⲓⲣⲓⲙⲓ "weep" scream ⇔ cry la'crima Träne  
-[[𓁺]] 𓃀 𓂧 𓏏 / 𓃀 𓄫 both / beide 𓁹 ⲃⲁⲗ balls Barbary ibex
+[[𓁺]] 𓃀 𓂧 𓏏 / 𓃀 𓄫 both / beide Barbary ibex
+[[𓁺]] ⲃⲁⲗ balls  𒄿𒉈 i-bil eye(ball), face, front (Emesal)
 [[𓁻]]  𓍿 𓂋 𓅓 𓁻 | wink | grimace 
 [[𓁼]]  𓊪 𓏏 𓁼 вот vidět pozoro 𓊪 𓏏 𓂋 𓇋 𓁻 photor ‘see’  video
 [[𓁹]] 𓁺 𓁻 𓁼 𓂋 ≈ 𓎫 𜏳 𜏴 𜏵 𜏶 𜏷 re/ri/ir in Elamite ≠ 𜏿 𔐙  
@@ -105,3 +106,7 @@ Vega eye of Eagle(≈Swan) polar star 12000 BC!
 𒔑 	LAK-648·IGI GUNU
 
 𒁲 𒄭 𒋰  𒜔  𒜕 di?
+
+
+𒄿𒉈 i-bi2 eye, face, front (Emesal)
+𒄿𒉈 i-bi2 frequent auxiliary in lament_of_ur.con "for, before, over from, off to" ? (Emesal)

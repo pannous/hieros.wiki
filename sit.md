@@ -179,3 +179,9 @@ Berber əzdi "to sit"; PIE *sed-* "to sit" > Lat. sedēs "seat", sit; āsana "se
 𒈿𒉈𒂗 nu2-de3-en nächtigen (lie down)
 𒀠𒆪 al'tuš  he sits (at Ziegeln 𒋞 𒁹𒁹𒀀 sig4 2-a )
 𒌈𒆪 ib-šed₆ aufsitz : sit (on throne)
+
+# chair
+𒆪 KUʳˢ 𓈞 𓋴 𓀔 <> 𒆪 ≈  𓈟 ≈ 𓈞  TUŠ šed₆ [[sit]] 
+𒄑𒄖𒍝  ᴳᴵˢ GU.ZA kussī chaisseˡ **[[chair]]**s*  
+𒄑𒄖𒍝  ᴳᴵˢ GU.ZA kussī kursəyā כורסיא  कुर्सी kursī كُرْسِيّ καρέκλα karékla  
+𒄑𒄖𒍝  ᴳᴵˢ GU.ZA kussī كُرْسِيّ kursiyy kyrios [[𓋞]] kakkīya 𒄑𒄖𒍝 kussī  

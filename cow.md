@@ -75,3 +75,6 @@ gɀouʢ-ró- ‘bovine (adj.)’ → gara4 unglossed value of the bovine sign
 𒊑𒈬  ri-mu [[ram]]  
 𒊑𒈬  wild bull  
 
+# 𒉌 gnu 牛 niú ngưu
+𒉌𒉣 i-nun NI ≈ நெய் ney నెయ్యి neyyi •ñhee ≈ "ghee" ঘি ghi گی gi גהי @ cow
+

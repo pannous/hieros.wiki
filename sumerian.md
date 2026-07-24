@@ -34,6 +34,7 @@ Sumerian (noun) case marker / -postfixes! / prepositions
 𒋫 	ᵉta 	≈ ad "in addition to"/"with" 		ablative  
 𒁕 ᵉda  	≈ et  "with, together with"  ʷᶥda  √yad 	comitative  𓂞 ≈ 𓎛 𓈖 𓂝 •ḫanda ≈ 𓐍 𓏏 𓆑 ḫada𓆑  
 𒁕 da   	≈ da "with that, because of!" causative (so-da) / comitative  
+𒁺 du ?
 𒁺 GIN ≈ con comme "like, as" equative / similative  
 𒁶 KIM ≈ comme "like, as" equative / similative #gen7  
 
@@ -310,7 +311,7 @@ BUT id-da-sú ba-an-sum-mu  into the river they shall throw him
 zu-en za-en ≈ sen @ Turk  
 • you as pluralis majestatis  
 
-# [[PREPOSITIONS]]
+# [[preposition]]
 
 𒂊 E -o- of lugal-e-dub king's inscription 𒁾  
 
@@ -583,3 +584,5 @@ The /a/ of 𒀀𒉈𒉈 a-ne-ne /anēnē/ contracts with a preceding vowel:
 # compound nouns
 compound noun order is inverse to Germanic etc:  
 𒆠𒆤 place(of)mat(s) matted place  
+
+𒄿𒉈 i-bi2 frequent auxiliary prepositions "for, over from, off to" ?

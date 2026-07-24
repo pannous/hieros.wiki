@@ -30,7 +30,7 @@ Uraeus – Rearing Cobra
 
 𓍲 𓈖 𓏌 𓅱 𓍶 Kranz  krezë כּתר keser כֶּתֶר kéter  
 
-# double crown  
+# double crown
 𒄗 𒄖𒄖 confuse  
 𒄗 sah₄ στέφανος stéphanos ( binary )  
 𒄗 διάδημα diádēma титэм titem കിരീടം kirīṭaṁ tiara  
@@ -55,7 +55,7 @@ Uraeus – Rearing Cobra
 
 𒈦𒄘𒃼 ring crown dalla dallagù ≈ թագ tʿag tac таж taj تَاج tāj тид tid  ዘውድ zäwd cepter  #kamkammatu  
 
-# crown ≈ throne  
+# crown ≈ throne
 
 𒄘𒂗  gu₂en guʳen throne room, assembly room ⇔ 𒈦𒄘𒃼  
 
@@ -193,3 +193,5 @@ Wanderwort : Taj тәж تاج تاج tāg թագ tʿag таж taž
 
 𒄖𒍝𒇻 	gu-za-lu 𒄑𒄖𒍝  ᴳᴵˢ GU.ZA kussī kuzzu chaisseˡ kursəyā כורסיא  कुर्सी kursī counsel  
 𒄖𒍝𒇻 	throne-bearer Kanzel Kanzler  
+
+𒊕 Kopf in 𒊕𒁺 qaqadu qaqqadum 𐎖𐎄𐎖𐎄 •qpr/qdqd qoḏqōḏ קָדְקוֹד [[peculiar]] crown (of head)

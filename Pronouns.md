@@ -47,6 +47,11 @@ Berber Pronouns
 𓈖 𓏥    nchny - نحن nous we  
 𓋴 𓈖 𓏪   sizissane - منهم them  
 
+# them
+𓋴 𓈖 𓏪 ≈ 𒌍𒀀𒀭 ešam₃
+𒈾 𒈠𒉌𒅔 𒃻𒊑 𒌍𒀀𒀭 
+na¬ ma-ni-in.ĝar-re.eš-am3  they did not grant
+
 
 # sein
 𓋴 𓈖 𓏪  ενέενσι  
@@ -288,3 +293,4 @@ all two shall be burned
 
 𒈨𒂗𒉈𒂗 me-en-de₃-en /menden/ me.ante 𓈖 𓏏 I am see [[𒈨]]
 
+𒀀𒈾𒁶 𒀭𒀝 a-na-gin7 an-ak "How does he fare?"

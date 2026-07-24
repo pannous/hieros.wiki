@@ -2,6 +2,8 @@
 
 𓋏 Ba’at Belet beloved belived Belit Polit- 𓅒 𓆥 paladin @ Palace 
 
+𒁄 BAL / PAL palî palê "rule, reign" @ Baal 
+
 𒉈 BIL ≈ Bel / Baal in 𒉈𒉿𒄩𒋾 bel piˡḫa-ti polit-commisioner
 
 𒁈 BÁRA Führer "Barak" 𓏏 𓆤 debora •ba[sil](sultan)  𒉆𒁈   bir₅barag  royalty  π.regal <> מלוכה meluchá 𒉆𒈗

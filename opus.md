@@ -3,6 +3,8 @@
 𒀀 opus #epēšu 𒂊𒉿𒅖  
 𒀀 faire [[𒀝]] AK “act” [[do]] [[make]]  
 
+𓄋 𓊪 𓏲 𓏏 | job | opus (Tale of Sinuhe)
+
 𒂊 𒉿𒋗 ᵍepēšu 𓐍 𓊪 𓂋 𓂋 𓆣 Käfers ⲥⲓⲡ / ⲥⲉⲣⲫⲱⲧ
 𒂊𒁍𒋙 eʳpuˡšú erbaut / gebaut 
 
@@ -75,3 +77,4 @@ baculum (“staff”), Latvian bakstît (“to poke”), Ancient Greek βάκτ�
 ⇔ 𒅁𒋾𒁴 ep-ti-tim 𐭠𐭡𐭠𐭣𐭠𐭭𐭩𐭤 ʾbʾdʾnyh /ābādānīh/ opus  
 
 𒆕 DÙᵍ 𒆕𒋙 DÙᵍSU [[duce]] rule <> [[opus]]
+

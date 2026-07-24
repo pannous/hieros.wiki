@@ -2,10 +2,25 @@
 
 Only five consonants in hard / weak form:  
 
-## one sign generating all words 'PTRM=VCLN'
+## one sign generating all words 'PTRM≈VCLN'
 
 𒌓 Values:	a₁₂, ah₃, al₅, amna, ara₇, ayaₓ, bab₂, babar, babbar, bar₆, baraₓ, ber₂, beš₁₂, bir₂, da₇, dadagₓ, dag₂, dam₂, e₈, gal₈, ha₅, had₂, hada₂, haš₃, heš, his, hiš, hud₂, kum₄, la₇, lah, lih, luhₓ, par, para, per, peš₁₂, pir, pirig₂, piriŋ₂, ra₃, sa₁₆, salah, siki₂, šamaš, šara₉, šarag, ta₅, tam, tama, tu₂, ṭam₂, u₄, ud, ug₄, ul₆, um₂, un₅, ut, uta, utu, uṭ, waṣitₓ, zalaₓ, zalag, zalaga, zalah, zalaqaₓ  
 
+𒁺 DU, TU3, ṬU3, TUM2,  GIN, ĜEN, G̃EN, KIN7, KAŠ5, kub, kup, GUB, RA2, RI6, RE6, ŠA4
+
+𒉈 NE, BI₂, BIL, BIR₉, BAR₇, GIBIL₄, gir₁₀, DE₃, IZI, KUM₂, LI₉, ŠEG₆ [[wildcard-fallacy]]  
+
+# smoke
+𒄿𒉈 i-bí lʻbi лгӏва lʻʷa "smoke"
+𒄿𒉈 i-bil ბოლი boli, obol, bel "smoke" @ Malay  
+𒄿𒉈 Iʼgir₁₀ кӏур kʼur "smoke" [[wildcard-fallacy]]
+𒄿𒉈 ᶜIᵐgir₁₀ "smoker"  म्हेःकुः hmeʔkuʔ 
+𒄿𒉈 ᶜIᵐNE kannò @ chimney ⲭⲣⲉⲙⲧⲥ καπνός עָשָׁן ashán ashen 𒉈 ŠEG₆
+𒄿𒉈 ᶜI-KUM₂ качамо kačamo კვამლი ḳvamli Qualm 
+𒄿𒉈 ᶜIᵐNE धूम dhūma дим dim "smoke" 𐌳𐌰𐌿𐌽𐍃 Dunst 𒉈 DE₃
+𒄿𒉈 ᵠIᵐbar₇ fume fumu fum "smoke"
+𒄿𒉈 I-NE ñi² ñe 네 ne "smoke" (too far)  
+𒄿𒉈 I-IZI ыс ıs "smoke"
 
 TODO: rewrite  
 

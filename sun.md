@@ -45,6 +45,8 @@
 # SOL > HEL
 𒉌	sul in sulim 𒋢𒅆; 𒋢𒉌𒅎	su-lim; su-li₂im #šalummatu;	“radiance”		 #rašubbatu 𓇳 𓋴 𓃀 𓄿 𓇼 𓇳  
 
+𒆬𒌓 kug-[sol]bar Silber
+
 𒁲 solᶥᵐ silim [[salam]] ☮ 𒊩  
 𒄭𒀭 HA •Hel  
 𒀭 ʸAN yón in 𒀭𒈾 'elyón עֶלְיוֹן "upper" 𒀭 John, the prophet 𒀭𒀭 Anu ܐܵܢܘܿ ʾānū ano "Jupiter"  
