@@ -10,6 +10,7 @@
 [Text Corpus](https://mjn.host.cs.st-andrews.ac.uk/egyptian/texts/corpus/pdf/)  
 
 [Axioms](Axioms)  
+[[Theory]]
 [Grammar](Grammar)  
 [Pronouns](Pronouns)  
 [Numbers](Numbers)  
