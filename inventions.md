@@ -66,11 +66,11 @@ The following list gives estimates of carbon dating, the true inventions might h
 
 * 800.000 ? Rafts using bamboo, logs or reeds see [[boat]]s  
 * 170 kya cooked starchy rizomes (root tubers) Science 3.1.2020 367/6473/p.87 South Africa!
-* ⋍ 12,000 ya ? Dugout canoes require more advanced tools, like axes, adzes and chisels, initially made from flint  
-* ⋍ 10,000 BCE ![Petroglyph of boat near Caspian Sea](https://www.iro.umontreal.ca/⋍vaucher/History/Ships/Prehistoric_Craft/img/Gobustan_petroglyph_small.jpg)  
-* ⋍ 9,500 BCE ? (cirumstancial evidence) Coracles use wicker baskets for the frame.  
+* ∼ 12,000 ya ? Dugout canoes require more advanced tools, like axes, adzes and chisels, initially made from flint  
+* ∼ 10,000 BCE ![Petroglyph of boat near Caspian Sea](https://www.iro.umontreal.ca/∼vaucher/History/Ships/Prehistoric_Craft/img/Gobustan_petroglyph_small.jpg)  
+* ∼ 9,500 BCE ? (cirumstancial evidence) Coracles use wicker baskets for the frame.  
 * In Europe leather (reindeer) hide is used to hunt swimming reindeer  
-* ⋍ 8040 BC - 7510 BC  first proven boat! 3 meter wood ['Pesse' canoe](https://en.wikipedia.org/wiki/Pesse_canoe)  
+* ∼ 8040 BC - 7510 BC  first proven boat! 3 meter wood ['Pesse' canoe](https://en.wikipedia.org/wiki/Pesse_canoe)  
 * In North America, Indians developped the birchbark canoe  
 * Kayak is a traditional boat made by stretching seal skins over a framework of light driftwood or whalebone and then coating it with whale fat.  
 * 6,500 BCE, Northern Nigeria 8 meter [Dafuna canoe](https://en.wikipedia.org/wiki/Dufuna_canoe)  
@@ -218,13 +218,15 @@ either worn as necklaces, headdresses, sewn onto clothing or attached to other a
 * 9000 BC-7000 BC: Domestication of rice in China  
 * 8500 BC: **millet** 米 cultivation 南庄头 Nánzhuāngtóu (& pottery)  
 * 8500 BC: **corral** 𓊖 pen 𓊪 Ain Ghazal for captured [[capre]] 𓃶 𓃙  󳧓 󳧔 < desert kites, fences, closures
+* 8500 BC — Cold-hammered native copper — Çayönü (SE Türkiye)
+* 8000 BC — Copper chisel-axes — Gre Fılla (Upper Tigris, SE Türkiye)
 * 8000 BC: polished granite and [alabaster jars](https://en.wikipedia.org/wiki/Pre-Pottery_Neolithic_B) (in Near East before pottery)  
 * 8000 BC: [Gesher](https://en.wikipedia.org/wiki/Gesher_(archaeological_site)) basalt axes and various other tools, exported  
 * 8000 BC Byblos arrowheads replaced the Mureybetian types, and other technological improvements  
 * 8000–7500 BC: **Proto-city** – large permanent settlements, such as [Tell es-Sultan](https://en.wikipedia.org/wiki/Tell+es-Sultan) (Jericho) and Çatalhöyük, Turkey.  
 * 8000 BC: Patriarchic society [Aşıklı Höyük](https://en.wikipedia.org/wiki/Aşıklı+Höyük)??  
 * 8000 BC: **Oversea** settlement of Mediteranian islands  
-* 8th millennium bark cloth Çatalhöyük bast fibers from oak => **barkcloth** Guangxi ⋍5900 BC => [[Austronesia]] 3000 BC  
+* 8th millennium bark cloth Çatalhöyük bast fibers from oak => **barkcloth** Guangxi ∼5900 BC => [[Austronesia]] 3000 BC  
 * 7900 BC: **deep* sea fishing** (tuna), [Franchthi](https://en.wikipedia.org/wiki/Franchthi) Greece... see Whaling  
 * 7500 BC: stone walled water **well** Atlit Yam (-12 m < NN)  
 * 7500 BC: **planned** hunt & work camp : **trading* outpost**(Umm Dabaghiya)  
@@ -238,7 +240,6 @@ either worn as necklaces, headdresses, sewn onto clothing or attached to other a
 * 7000-6700 BC pottery reaching Hassuna, stone vessels and White Ware were still being used  
 * 7000 BC **two* level houses** in [Çayönü](https://en.wikipedia.org/wiki/Çayönü) Mureybet [Beidha ](https://en.wikipedia.org/wiki/Beidha_(archaeological_site))  
 * 7000 BC kitchen & living **rooms** separated,  upper levels used as **granaries**/**workshops**  
-* 7th Millennium: **__copper* hammering__** in Tell Sotto and Maghzaliyah  
 * 7000-5000 BC [Peiligang culture](https://en.wikipedia.org/wiki/Peiligang_culture) one of the oldest pottery in ancient China  
 * 6500 BC Proper **windows** and **doors** in Basta near Beidha  
 * 6500 BC Fulani lactase persistence 13910*T* "NE-Africa 9686 BP"  
