@@ -1,5 +1,5 @@
 “Prepositions are among the most idiosyncratic words of any language. Often it is impossible to translate the prepositions of one language exactly into those of another.”  
-Given this observation by a wise Egyptologist it is even more astonishing that we can grasp most Egyptian prepositions just by looking at their alphabetic phonetic values, at least if we know some German and very basic Spanish and (à) French:  
+Given this observation by a wise Egyptologist it is even more astonishing that we can grasp most Egyptian prepositions just by looking at their alphabetic phonetic values, at least if we know some German and very basic Spanish and French (à) :  
 
 [𓏏](𓏏) **t**	to, at, ata  
 [𓈖](𓈖) **n**	an (of, belonging to, for), on, na’ (nach, to), in (time), ana 𒀀𒈾 ,ina 𒀸,𓈖  
@@ -112,6 +112,7 @@ All related to greek and german '**gar**', see also [Interrogatives](Question)
 
 # Akkadian prepositions
 𒁕 da de 的（to,at,et,of,with) attribute prefix or suffix  
+
 
 
 # Coptic prepositions
