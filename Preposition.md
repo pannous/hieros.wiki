@@ -99,7 +99,7 @@ All related to greek and german '**gar**', see also [Interrogatives](Question)
 
 𒈬 mu um … im Namen 𒈬𒁉𒀀 "um seinetwillen; in seinem Namen"  
 
-𒌓 ud at ante da … "when"  
+𒌓 ud at ante da … "on the day that, when"  
 𒌓 ude -''-  
 𒂗…𒌓 en…uda "when that …" while  
 𒂗…𒀸 ena…áš "in (der Zeit) als"  
