@@ -286,3 +286,13 @@ sultan 𓇓 𓏏 𓈖 𒈗𒀀𒉌𒅕 lugal-anir HIS king
 he 	𒅔 𒉌	in, ni	hin, on, neutral,  𓆑 natter
 
 𓋹 ≈ 𓃶 ≈ 羊 ≈ 央 in 英 noble hero <> 王 ᵏWáng 皇 ᵏhuáng 国 guóⁿ 主 zhǔᵒⁿ 全 quán 𓎟 玉玊⺩匡 kuāng ☑
+
+𐀞𐀪𐀐𐀵𐀩
+pa-si-le-wo-se
+king
+𐀞𐀪𐀐𐀄
+pa-si-le-u
+reign
+𐀰𐀀𐀡𐀒𐀛
+to-a-po-lo-ni
+to apollo
