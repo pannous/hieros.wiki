@@ -11,9 +11,14 @@ repository: pannous/hieros
 # If your GitHub Pages site is served from the root domain (e.g., username.github.io), leave this blank  
 baseurl: "/hieros" # the subpath of your site, e.g. /blog  
 
-# Build settings  
-markdown: kramdown  
-theme: minima # or another theme as you choose  
+# Build settings
+# CommonMark instead of kramdown: kramdown's span-level regexes hit
+# catastrophic backtracking on files with dense repeated patterns like
+# "ASH%ASH%ASH" (see e.g. %.md), taking minutes to render a 1KB file.
+markdown: CommonMarkGhPages
+commonmark:
+  extensions: ["table", "strikethrough", "autolink"]
+theme: minima # or another theme as you choose
 
 exclude:
   - xx/
