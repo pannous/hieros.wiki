@@ -133,3 +133,5 @@ lower town (Akkadian karum, where the Assyrian traders lived)
 𒄊 GÌR ⇔ 𒀲 ghoṛā 𒆧 KIŠ ghost ⇔ 𒍽 ḪUŠ horse ⇔ 𒈜 KA5 •KAŠ  𓃗 𒊮 ŠÀʳ  𒌓 šora
 
 𒮴
+
+Jarmo Çermo Charmo (Kurdish)

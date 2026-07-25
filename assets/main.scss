@@ -1,0 +1,11 @@
+---
+---
+
+@import "minima";
+
+.wikilink-missing {
+  color: #b00020;
+  border-bottom: 1px dashed #b00020;
+  text-decoration: none;
+  cursor: help;
+}

@@ -159,7 +159,8 @@ Also see late [[paleolithic-inventions]]
 * 23 ka Ohalo II oak & willow brush huts 4.5m long 5-13 m² with grass bedding lowered floors
 * 23 ka Ohalo II **basalt* bowls**  
 * 23 ka Ohalo II , Ein Gev, Azariq and Mal'ta **huts** ([brushwood](https://en.wiktionary.org/wiki/brushwood), tamarisk, ivory) half below ground: base camp?  
-* 23 ka - 19 ka Ohalo II **Grinding* stones and mortars** for **flour**
+* 23-19 ka Ohalo II **Grinding* stones and mortars** for **flour**
+* 23-18 ka domesticated [[dog]] North Eurasia 
 * 22 ka stone **mortar* and pestle** (Kerbaran culture levante) “intentional cultivation” gardens  
 * 22 ka Karaneh 1000 **pierced* shells** from Mediterranean and Red Seas ( 130 km and 270 km distance)  
 either worn as necklaces, headdresses, sewn onto clothing or attached to other artifacts (put on burned hut)  
@@ -172,7 +173,7 @@ either worn as necklaces, headdresses, sewn onto clothing or attached to other a
 * 20-10 ka: Zarzian / Natufian : Domed **oven/hearth** structures, **storage* pits**  
 * 20-10 ka: Zarzian / Natufian *Broad-spectrum* revolution* nuts, legumes, small game, fish, mollusks  
 * 16 ka **shaft* straighteners**  (Çakmaktepe Khiamian culture)  
-* 16 ka Wadi Hammeh 27 **circular* stone buildings** 14m radius, pole support  
+* 16 ka Wadi Hammeh 27 **circular* stone buildings** 14m radius, wooden pole support  
 * 14 ka Shubayqa Jordan **baked* bread**  
 * 13 ka:  **beer** in Haifa, [Natufian](https://en.wikipedia.org/wiki/Natufian_culture)  
 * 13 ka: dentistry in italy (bitumen fillings) ⇨ 7000 BC in Baluchistan drill  

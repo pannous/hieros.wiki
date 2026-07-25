@@ -17,23 +17,22 @@ Verb suffixes [[𓏏]] -tu -[[do]] [[𓂻]] -ir  [[𓉐]]𓏏𓂻  partir (to pa
 [[Nouns]] and [[Determinants]] [[𓏛]]  
 [[Quantors]] 𓎡[[𓎟]]kAlle 𓇋𓈖 ∃n/ein [[𓃹]]san [[𓂜]]non/null/not [[𓆈]]𓏥exa many[[𓏠]]  
 [[Numbers]] 𓈋[[dual]] **-di** 𓏮 = 𓍘𓇋 twi𓈇 3. 𓐍𓏏 cird 4. 𓆑𓂧𓅱четꙑр 6 𓋴𓇋𓋴 sis 7 𓋴𓆑𓎛𓅱 sevhen […](Numbers)  
-[[Pronouns]] singular ante* [[𓇋]]=I [[𓎡]]=kyou [[𓆑]]=φhe [[𓋴]]she/es  
+[[Pronouns]] singular [[ante]] [[𓇋]]=I [[𓎡]]=kyou [[𓆑]]=φhe [[who]] [[𓋴]]she/es  
 [[Pronouns]] plural [[𓈖]]𓏪nōs [[𓍿]][[𓈖]]𓏪thine [[𓋴]][[𓈖]]𓏤𓏤𓏤them  
-[Interrogatives / Reflexive](Questions) questions  [[𓊪]][[𓍢]]who/one 𓊪𓏏𓂋𓆵 whether …  
+[Interrogatives / Reflexive](Questions) questions  [[𓊪]][[𓍢]] [[who]] / [[one]] 𓊪𓏏𓂋𓆵 whether …  
 [[Imperative]] / Subjunctive  𓅖𓈙𓂻 𓋴 marche-she! She (should/may/...) go!  
-[[Conjunction]] implicit 𓅓𓅱𓏏𓅐 𓇋𓏏𓆑𓀀  Muta 𓇋atav :  Mother (and) Father  
-Conjunction explicit 𓅓𓅱𓏏𓅐 𓎛𓈖𓂝 𓇋𓏏𓆑𓀀 … Muta ḫand Fatav   Mother and/con Father …  
+[[Conjunction]] implicit 𓅓𓅱𓏏𓅐 𓇋𓏏𓆑𓀀  Muta 𓇋atav :  Mother [[and]] Father  
+Conjunction explicit 𓅓𓅱𓏏𓅐 𓎛𓈖𓂝 𓇋𓏏𓆑𓀀 … Muta ḫanᵈ Fatav   Mother and/con Father …  
 [[Gerund]] prefix 𓅓 **am** Tanzen / **im** Tanze —> danc**ing**  ϫⲓⲛ- present participle  
 [[Particles]] and Interjections 𓄿 ah!   𓎛 𓄿 ha! ...  
-[[Plural]] [[𓅱]] ‘w’ wə ⋍ ən marche=>marchons⋍marchə ⋍ Sonne⇨Sonnen  
-[[Plural]] [[𓏲]]/[[𓍢]] •wr/wn  
+[[Plural]] [[𓅱]] ‘w’ wə ⋍ ən  [[𓏲]] / [[𓍢]] •wr/wn  children marche=>marchons⋍marchə ⋍ Sonne ⇨ Sonnen 
 
 Todo suffixes 𓅱𓏏𓏪 -ness -[[mes]] -[[tum]] -[[tion]] -ter [[𓏛]]  
 
-Some authors, notoriously James P. Allen, project 'a few' more grammatical categories on the very limited set of suffixes, but the set given above covers approximately 95% of all texts.  
+Some authors, notoriously James P. Allen, project 'a few' more grammatical categories on the very limited set of suffixes, but the set given above covers approximately >95% of all sentences.  
 
 To get a feeling for the grammatical flow try an excerp of the [Tale of the shipwrecked Sailor](Tale of the shipwrecked Sailor)  
 
-Is important to remember that alignments between ancient Egyptian and Semitic languages do not contradict alignments between ancient Egyptian and European languages, since both may share common roots.  
+Is important to remember that alignments between ancient Egyptian and Semitic languages do not contradict alignments between ancient Egyptian and European languages, since both may share common roots or were subject to incensive [contact](theory). 
 
 Even James Allen, the master of projecting plethorae of modern linguistic concepts onto literary a handful of word endings, often remarks its similarity with English.  

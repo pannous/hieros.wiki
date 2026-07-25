@@ -10,6 +10,11 @@
 𒌨 TEŠ₂, taš, •tağ "dog 𒌨𒂠 •tağ.gi₇ dogge, •tağ.gir₁₅ dogger <> tusge?
 𒌨 ʰURʷ, ʷḪULᵉᵒ lig/lik/liq 𓃢 "lion" 𓃭 󳢴 / 𓃡 <> wolf
 
+~23–18 ka: initial domestication somewhere in northern Eurasia.
+~16–15 ka: people carrying domesticated dogs move into the Americas.
+~14.5 ka: Eynan provides one of the earliest symbolic human–dog burials.
+~10 ka: earliest securely identified archaeological dogs in the Americas.
+
 # Anubis
 󳒅 󳒆 󳒇 󳒈 󳒉 󳒊 󳒋 󳒌 󳒍 󳒎 󳒏 󳒐 󳒑 󳒒 󳒓 󳒔 󳒕 󳒖 󳒗 󳒘 󳒙 󳒚 󳒛 󳒜 󳒝 󳒞 󳒟 󳒠  
 𓁢 󳐬 󳐭 󳐮 󳐯 󳐰 󳐱 󳐲 󳐳 vs [[Seth]] 𓁣 󳐴 󳐵 󳐶 󳐷 󳐸 󳐹 󳐺  
