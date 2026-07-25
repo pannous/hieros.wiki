@@ -12,13 +12,15 @@ repository: pannous/hieros
 baseurl: "/hieros" # the subpath of your site, e.g. /blog  
 
 # Build settings
-# CommonMark instead of kramdown: kramdown's span-level regexes hit
-# catastrophic backtracking on files with dense repeated patterns like
-# "ASH%ASH%ASH" (see e.g. %.md), taking minutes to render a 1KB file.
-markdown: CommonMarkGhPages
-commonmark:
-  extensions: ["table", "strikethrough", "autolink"]
+markdown: kramdown
 theme: minima # or another theme as you choose
+
+# Minima's default header nav falls back to ALL site.pages when this is
+# unset, then does an O(n) `where` lookup per path -- an O(n^2) scan
+# executed on EVERY page render. With ~4900 pages that made the build
+# take minutes per page (confirmed: switching markdown engines had zero
+# effect on render time, so it was never the markdown parser at fault).
+header_pages: []
 
 exclude:
   - xx/
