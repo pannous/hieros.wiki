@@ -111,9 +111,9 @@ some prominent examples are:
 𓎛 [𓆰](𓆰) 𓈖 cannabis κάνναβος Hanf hemp 𒋆𒄣𒌦𒈾𒁍 qunnapu ܩܢܦܐ qnpʾ قِنَّب qinnab կանեփ kanepʿ kenevir  
 𓃹 𓈖 𓃀 𓆰 | flower, plant | نَبَات [na](article)bāt ⇔ 𓅘𓎛𓃀𓏏𓆸 bud 𓆹 phyto 𓆰  
 
-𓐍 𓈖 𓂋 𓇋 𓍕 𓅪 |  criminal , prisoner|Gauner գողանալ ɡɔʁɑnɑl ganove +++  
-𓐍 𓃀 𓈖 𓏏 𓏮 𓀀 | criminal| εγκληματικός εcrimãticos < εcribnãticos  
-𓃀 𓈖 𓏏 𓏮 𓀀 | criminal|bandit  
+𓐍 𓈖 𓂋 𓇋 𓍕 𓅪 |  criminal , prisoner | Gauner գողանալ ɡɔʁɑnɑl ganove  
+𓐍 𓃀 𓈖 𓏏 𓏮 𓀀 | criminal | εγκληματικός εcrimãticos < εcribnãticos  
+𓃀 𓈖 𓏏 𓏮 𓀀 | criminal | bandit  
 
 𓇋 𓈖 𓂝 | chin | ចង្កា jonggaa ⋍ chin çənə чана čana סַנְטֵר santér 𒅾 sum چەناگە çenage ჩენგე čenge zenî Kinn ຄາງ khāng ⇔ 𒂅  
 

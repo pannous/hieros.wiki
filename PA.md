@@ -1,4 +1,4 @@
-𒉺 PA 𐠞 pa 𐘂 PA 𐀞 pa 𐎔 PA π pi 𐎲	B	󲃉  ( Mesopotamian, Aegean…, Ugaritic)  
+𒉺 PA 𐠞 pa 𐘂 PA 𐀞 pa 𐎔 PU 𐎲 B	󲃉 π pi   ( Mesopotamian, Aegean…, Ugaritic)  
 
 💡 very strong sign/syllable throughout early writing systems  
 
