@@ -1,0 +1,15 @@
+---
+layout: default
+---
+<header class="sticky-page-header">
+  <h1 class="sticky-page-title">{{ page.title | default: page.name | remove: ".md" | escape }}</h1>
+  <a class="sticky-edit-link"
+     href="https://github.com/{{ site.repository }}/wiki/{{ page.name | remove: '.md' | uri_escape }}/_edit"
+     target="_blank" rel="noopener noreferrer">✎ Edit</a>
+</header>
+
+<article class="post">
+  <div class="post-content">
+    {{ content }}
+  </div>
+</article>

@@ -9,3 +9,34 @@
   text-decoration: none;
   cursor: help;
 }
+
+.sticky-page-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1em;
+  background: $background-color;
+  border-bottom: 1px solid $grey-color-light;
+  padding: 0.6em 0;
+  margin-bottom: 1em;
+}
+
+.sticky-page-title {
+  margin: 0;
+  font-size: 1.4em;
+  overflow-wrap: anywhere;
+}
+
+.sticky-edit-link {
+  font-size: 0.85em;
+  white-space: nowrap;
+  text-decoration: none;
+  color: $brand-color;
+}
+
+.sticky-edit-link:hover {
+  text-decoration: underline;
+}
