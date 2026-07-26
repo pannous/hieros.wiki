@@ -1,28 +1,33 @@
 Source: 
 
+
+
+
+
+
 ARKH 1a   𐘳𐘢 𐘌 𐘸 𐘇𐘴 𐘇𐘲𐘻𐙈 𐘗 𐘇𐘂? 𐘻𐘸𐘞𐘗  
-ta-pi AB16 ki a-ra a-su-mi-dwo AB24 a-pa-? mi-ki-sa-ne  
+ta-pi •qa ki a-ra a-su-mi-dwo •ne a-pa-? mi-ki-sa-ne  
 
 ARKH 1b   𐘇 𐘱𐘙 𐘰 𐘅  
 a ja-re •nü na  
 
 ARKH 2   𐘤𐘀𐘃 𐙂𐘴𐙎 𐘇𐘤𐘀𐘄𐘚 𐙀𐙕𐘈𐘦𐘐𐙈 𐘇𐘲𐘫𐘮 𐘘𐘻  
-si-da-te ku-ra-•ji a-si-da-to-i •zu-A301-se-de-qif-dwo a-su-pu-wa ru-mi  
+si-da-te ku-ra-•ji a-si-da-to-i •zu-A301-se-de-qi-dwo a-su-pu-wa ru-miᶻ  
 
-ARKH 3a   𐘾𐘗 [AB120b]𐙋𐙎𐙩 𐘸𐘯 𐙉𐙩𐙢 𐙂  
-ka-ne AB120/GRAb-AB122/OLIV-AB131/VINb-A317 ki-nu AB120/GRA-A317-A312 ku  
+ARKH 3a   𐘾𐘗 𐙊𐙋𐙎𐙩 𐘸𐘯 𐙉𐙩𐙢 𐙂  
+ka-ne GRAINᵇ-OLIVE-VINEᵇ-A317 ki-nu GRAIN-A317-A312 ku  
 
 ARKH 3b   ?𐘱𐘢 𐙉 𐘢𐙦 𐙉𐙖𐙍  
-?-ja-pi AB120/GRA pi-A314 AB120/GRA-AB302/OLE-AB131/VINa  
+?-ja-pi GRAIN pi-A314 GRAIN-AB302/OLE-VINᵃ  
 
 ARKH 4a   ?𐘝𐘳 𐘳 𐘙 𐘇??𐘶 𐘦𐘲?𐘨𐘃 𐘢𐘠𐘗𐘇?  
-?-ni-ta ta AB27 a-?-?-ju de-su-?-•kah-te pi-ti-ne-a-?  
+?-ni-ta ta re a-?-?-ju de-su-?-•kah-te pi-ti-ne-a-?  
 
 ARKH 4b   ?𐘙 𐘉 𐘦𐘻 𐘚𐘨 𐘇𐘸𐘁 𐘍𐘤𐙀  
-?-re u de-mi i-•kah a-ki-ro za-si-•zu  
+?-re u de-miᶻ i-•kah a-ki-ro za-si-•zu  
 
 ARKH 5   𐘇𐘬𐘝𐘳𐘅 𐘇𐘀𐘁 𐙉𐙎 𐘇  
-a-duʳ-ni-ta-na a-da-ro AB120/GRA-AB131/VINb a  
+a-duʳ-ni-ta-na a-da-ro GRAIN-VINE a  
 
 ARKH 6   𐘀𐘅𐘹 𐙂 ?𐘭  
 da-na-tu ku ?-ri  
@@ -40,7 +45,7 @@ GO Wc 1a   𐘇𐘞𐘲𐙁𐘚𐘈
 a-sa-su-ma-i-se  
 
 GO Wc 1b   𐘖  
-AB23/BOSm  
+BOSᵐ  
 
 HT 1   𐘿𐘽𐘉 𐘸𐘁 𐙀𐘲 𐘆𐘆𐘍𐘥 𐙂𐘰𐘯 𐘇𐘴𐘅𐘙  
 qe-ra₂-u ki-ro •zu-su di-di-za-ke ku-•nü-nu a-ra-na-re  
@@ -61,13 +66,13 @@ HT 6a   𐘾𐘂 𐘀𐘳𐘴 𐘃 𐘝 𐘢𐘳𐘱 𐛑 [A717] 𐙁𐙭 𐘵�
 ka-pa da-ta-ra AB04 FIC pi-ta-ja A538 A717 ma-A321 o-ra₂-di-ne ka-pa-qe ½-A704 da-qe-ra qe-pi-ta ½-A704 FIC ½  
 
 HT 6b   𐘮𐘬𐘝𐘻 𐝅 𐘴𐘠𐘈 𐙁𐘭?𐘚 𐘬𐘀𐙁 𐘬𐘸 𐝃 𐘞𐙁 𐘰𐘝𐘅 𐝆  
-wa-duʳ-ni-mi 𐝅 ra-ti-se ma-ri-?-i du-da-ma du-ki A704 sa-ma •nü-ni-na ½  
+wa-duʳ-ni-miᶻ 𐝅 ra-ti-se ma-ri-?-i du-da-ma du-ki A704 sa-ma •nü-ni-na ½  
 
 HT 7a   𐘿𐘠 𐙇 𐘚𐘘𐘱 𐘬𐘱 𐘳𐘅𐘠 𐘀𐘙 𐘃𐘹  
 qe-ti VIR i-ru-ja du-ja ta-na-ti da-re te-tu  
 
 HT 7b   𐘐𐘹𐘗 𐘀𐘘𐙵  
-qif-tu-ne da-ru-A329  
+qi-tu-ne da-ru-A329  
 
 HT 8a   𐘧𐘆 𐜓 𐘰𐘾𐘴𐘠 𐝆 𐘂 𐝆 𐘃𐙕 𐘌𐙠𐘚 𐝆𐝃 𐘤𐘸𐘴 𐝃 𐘸𐘙 ? 𐘳𐘅 𐝆  
 je-di A618 •nü-ka-ra-ti ½ AB03 ½ te-A301 qa-•pe-i ½-A704 si-ki-ra A704 ki-re ? ta-na ½  
@@ -76,7 +81,7 @@ HT 8b   𐘲𐘜𐙓 𐘰𐙓 𐘌𐙠𐘚 𐝃𐝄 𐘾𐘂 𐝆 𐘂𐘱𐘙 �
 su-pu₂-•ur •nü-•ur qa-•pe-i A704-A705 ka-pa ½ pa-ja-re A705 A565 ½-½  
 
 HT 9a   𐘞𐘁 𐘃 𐙍 𐘂𐘦 𐝆𐝃 𐙚𐘹 𐘆𐘅𐘉 𐘿𐘫 𐙰𐘆𐘴 𐝆 𐘳𐘚𐙌 𐝆 𐘇𐘘 𐝃 𐙂𐘁 𐝆𐝃  
-sa-ro AB04 AB131/VINa pa-de ½-A704 A306-tu di-na-u qe-pu A324-di-ra ½ ta-i-•ʰo ½ a-ru A704 ku-ro ½-A704  
+sa-ro AB04 VINᵃ pa-de ½-A704 A306-tu di-na-u qe-pu A324-di-ra ½ ta-i-•ʰo ½ a-ru A704 ku-ro ½-A704  
 
 HT 9b   𐘰 𐘮𐘱𐘢? 𐘾𐙙 𐘂𐘦 𐘇𐘤 𐙚𐘹 𐙰𐘆𐘴 𐘿𐘫 𐘳𐘚𐙌 𐘆𐘅𐘉 𐙂𐘁  
 AB56 wa-ja-pi-? ka-A305 pa-de a-si A306-tu A324-di-ra qe-pu ta-i-•ʰo di-na-u ku-ro  
@@ -94,40 +99,40 @@ HT 11b   𐘦𐘯 𐘘𐘽 𐙅 𐘾𐘾𐘾 𐘘𐙀𐘅 𐘾 𐘞𐘿𐘭 𐘾
 de-nu ru-ra₂ •πo AB77-AB77-AB77 ru-•zu-na AB77 sa-qe-ri AB77 ku-ro  
 
 HT 12   𐘌𐘠𐘀𐘃 𐜉𐙘 𐘿𐘹𐘗 𐚻𐘡𐛢𐙈𐜚𐘝𐚼 𐝇 𐘀𐘚  
-qa-ti-da-te A608-A304 qe-tu-ne A510-AB38-A559-AB118-A626-FIC-A511 A708 da-i  
+qa-ti-da-te OLᵗ-A304 qe-tu-ne A510-AB38-A559-AB118-A626-FIC-A511 A708 da-i  
 
 HT 13   𐘾𐘉𐘦𐘳 𐙍 𐘃 𐘙𐘍 𐝆 𐘃𐘹 𐘃𐘸 𐝆 𐙂𐙀𐘝 𐘀𐘤𐙈 𐘚𐘬𐘗𐘤 𐙂𐘁 𐝆  
-ka-u-de-ta AB131/VINa AB04 re-za ½ te-tu te-ki ½ ku-•zu-ni da-si-dwo i-duʳ-ne-si ku-ro ½  
+ka-u-de-ta VINᵃ AB04 re-za ½ te-tu te-ki ½ ku-•zu-ni da-si-dwo i-duʳ-ne-si ku-ro ½  
 
 HT 14   𐘫𐙍 𐘇 𐘃 𐙉𐜗𐜉𐙘𐙋 𐘇𐘜𐘅𐘬 𐙉𐜗𐜉𐙘𐙋  
-pu-•jo AB08 AB04 AB120/GRA-A622-A608-A304-AB122/OLIV a-pu₂-na-duʳ AB120/GRA-A622-A608-A304-AB122/OLIV  
+pu-•jo AB08 AB04 GRAIN-A622-OLᵗ-A304-OLIVE a-pu₂-na-duʳ GRAIN-A622-OLᵗ-A304-OLIVE  
 
 HT 15   𐘉𐘟𐘤 𐙉 𐘬𐙌𐘇 𐛹 𐙓 𐘸𐘁 𐘙  
-u-•pe₂-si AB120/GRA du-•ʰo-a A586 AB188 ki-ro AB27  
+u-•pe₂-si GRAIN du-•ʰo-a A586 AB188 ki-ro re  
 
 HT 16   𐘾𐙂𐘂 𐘆𐘅𐘉 𐝄 𐘮 𐝁 𐜇 𐝃𐝄 𐘞𐘊 𐘼 𐝇  
 ka-ku-pa di-na-u A705 AB54/TELA 𐝁 A604/KUR A704-A705 sa-po AB74 A708  
 
 HT 17   𐘴𐙐𐘠 𐘃 ? 𐙍 𐘞𐘁 𐘤𐘀𐘙  
-ra-•o-ti AB04 ? AB131/VINa sa-ro si-da-re  
+ra-•o-ti AB04 ? VINᵃ sa-ro si-da-re  
 
 HT 18   𐘂𐘈 𐛱𐜓𐙘 𐘞𐘽 𐙉𐘝 ??  
-pa-se A578-A618-A304 sa-ra₂ AB120/GRA-FIC ?-?  
+pa-se A578-A618-A304 sa-ra₂ GRAIN-FIC ?-?  
 
 HT 19   𐘴𐙐𐘠 𐘃 𐙍 𐘞𐘁 𐝆 𐘬𐘋𐘆 𐝆  
-ra-•o-ti AB04 AB131/VINa sa-ro ½ du-me-di ½  
+ra-•o-ti AB04 VINᵃ sa-ro ½ du-me-di ½  
 
 HT 20   𐘂𐘁𐘲 𐙂𐙁𐘶 𐝃 𐘿𐙂𐘙 𐘆 𐝆 𐘔 𐝄 𐘞𐘙𐘶 𐝄 𐘮 𐝃 [A684] 𐝆  
 pa-ro-su ku-ma-ju A704 qe-ku-re AB07 ½ AB22/CAPm A705 sa-re-ju A705 AB54/TELA A704 A684 ½  
 
 HT 21   𐘢𐘳𐘾𐘈 𐘃 𐙉𐜋𐜎 𐝆𐝃 𐙘 𐝆𐝃 𐙋 𐝃  
-pi-ta-ka-se AB04 AB120/GRA-A610-A613 ½-A704 A304 ½-A704 AB122/OLIV A704  
+pi-ta-ka-se AB04 GRAIN-A610-A613 ½-A704 A304 ½-A704 OLIVE A704  
 
 HT 22   𐛸𐜣  
 A585-A643  
 
 HT 23a   𐘾𐘅 𐙗 𐝁 𐙜 𐝅 𐜍 𐝅 𐜖 𐝅 𐜏 𐝅 𐛚 𐝅 𐙍𐚻𐚹𐘡 𐘐𐘭𐘹𐘌 𐝇 𐘞𐘞𐘋 𐝇 𐛊 𐘺𐘘    # Linear-B ???
-ka-na A303 𐝁 A308 𐝅 A612 𐝅 A621 𐝅 A614 𐝅 A550 𐝅 AB131/VINa-A510-A508-AB38 qif-ri-tu-qa A708 sa-sa-me A708 A530 ko-ru  
+ka-na A303 𐝁 A308 𐝅 A612 𐝅 A621 𐝅 A614 𐝅 A550 𐝅 AB131/VINᵃ-A510-A508-AB38 qi-ri-tu-qa A708 sa-sa-me A708 A530 ko-ru  
 
 HT 23b   𐘝𐘴 𐙗 𐝁 𐙖 𐝁 𐛚 𐘕 𐘫 𐚹 ? 𐘡  
 ni-ra A303 𐝁 AB302/OLE 𐝁 A550 mu pu A508 ? AB38  
@@ -145,43 +150,43 @@ HT 25b   ? 𐙂𐘁 𐘣𐘃𐘁 𐘚𐘠 𐙇𐙇 𐙂𐘁
 ? ku-ro wi-te-ro i-ti VIR-VIR ku-ro  
 
 HT 26a   𐜮 𐙢𐘃𐘃 𐘳𐘠 𐘻𐘸𐘈𐘅 𐘉𐘯𐘐  
-A656 A312-te-te ta-ti mi-ki-se-na u-nu-qif  
+A656 A312-te-te ta-ti mi-ki-se-na u-nu-qi  
 
 HT 26b   ? 𐜮𐙇 𐘂𐘁𐘝 𐘾𐘉𐙀𐘝 𐛖 𐘚𐙜 𐙓𐙅  
-? A656-VIR pa-ro-ni ka-u-•zu-ni A545 i-A308 •ur-•πo  
+? A656-VIR pa-ro-ni ka-u-•zu-ni CATTLE i-A308 •ur-•πo  
 
 HT 27a   𐘠𐘝𐘳 𐙛 𐙇𐙅𐘙 𐘚𐘻𐘞𐘴 𐘿 𐘸𐘀 𐘸𐙠 𐙂𐙙 𐘞𐘴𐘆 𐙇 𐙂𐘁 𐙗 𐝆𐝃𐝁 𐘝 𐝁 𐙍  
-ti-ni-ta A307 VIR-AB86-AB27 i-mi-sa-ra qe ki-da ki-•pe ku-A305 sa-ra-di VIR ku-ro A303 ½-A704-𐝁 FIC 𐝁 AB131/VINa  
+ti-ni-ta A307 VIR-AB86-re i-mi-sa-ra qe ki-da ki-•pe ku-A305 sa-ra-di VIR ku-ro A303 ½-A704-𐝁 FIC 𐝁 VINᵃ  
 
 HT 27b   𐘻𐘀 𐛾 𐘞 [A597] 𐘞𐘙 [A590] ?? 𐘂𐘈 𐛽 𐘞𐘙 [A597] 𐘞𐘙  
-mi-da A592 AB31 A597 AB31-AB27 A590 ?-? pa-se A591 AB31-AB27 A597 AB31-AB27  
+mi-da A592 sa A597 sa-re A590 ?-? pa-se A591 sa-re A597 sa-re  
 
-HT 28a   𐘇𐘤𐘱𐘾 𐘱𐘐 𐛱𐜋𐜓 𐝆 𐜗𐜖 [A7092] 𐘞[AB72] 𐜉𐘝𐙍𐛧𐙍 𐘇𐘘𐘀𐘴 𐙉𐙘𐜉 𐘚𐘳𐘱 𐜉  
-a-si-ja-ka ja-qif A578-A610-A618 ½ A622-A621 A7092 sa-*72 A608-FIC-AB131/VINa-A568-AB131/VINa a-ru-da-ra AB120/GRA-A304-A608 i-ta-ja A608  
+HT 28a   𐘇𐘤𐘱𐘾 𐘱𐘐 𐛱\𓏾 ¦𐜋𐜓 𐝆 𐜗𐜖 [A7092] 𐘞[AB72] 𐜉𐘝𐙍𐛧𐙍 𐘇𐘘𐘀𐘴 𐙉𐙘𐜉 𐘚𐘳𐘱 𐜉  
+a-si-ja-ka ja-qi A578-A610-A618 ½ A622-A621 A7092 sa-*72 OLᵗ-FIC-AB131/VINᵃ-A568-VINᵃ a-ru-da-ra GRAIN-A304-OLᵗ i-ta-ja OLᵗ  
 
 HT 28b   𐘇𐘤𐘱𐘾 𐘉𐘻𐘅𐘤 𐘞𐘽 𐙉𐜉𐘝𐙍 𐘫𐘽 𐘝 𐘱𐘐 𐙍 𐘆 𐘣𐘆𐘅 𐜉𐙍? 𐝃  
-a-si-ja-ka u-mi-na-si sa-ra₂ AB120/GRA-A608-FIC-AB131/VINa pu-ra₂ FIC ja-qif AB131/VINa AB07 wi-di-na A608-AB131/VINa-? A704  
+a-si-ja-ka u-mi-na-si sa-ra₂ GRAIN-OLᵗ-FIC-VINᵃ pu-ra₂ FIC ja-qi VINᵃ AB07 wi-di-na OLᵗ-AB131/VINᵃ-? A704  
 
 HT 29   𐘘𐙁𐘳 ? 𐘂𐘱𐘙 ? 𐘆𐘱 ? 𐘚 𐘞𐙯𐘻 𐚀𐘸𐘳 𐘸𐘳𐘤 𐘇𐘙𐘀 ? 𐘚 𐘾𐘬 ? 𐙁𐘗  
-ru-ma-ta ? pa-ja-re ? di-ja ? i sa-A323-mi A340-ki-ta AB67-AB59-AB41 a-re-da ? i ka-duʳ ? ma-ne  
+ru-ma-ta ? pa-ja-re ? di-ja ? i sa-A323-miᶻ A340-ki-ta AB67-AB59-AB41 a-re-da ? i ka-duʳ ? ma-ne  
 
 HT 30   𐘤 𐘞𐘽 𐙗 𐝆 𐘝 𐝂 𐙍 𐝆 𐜐 𐝂𐝂 𐚻 𐝂 𐘞𐘴𐘴 𐝆 𐘖 𐘸𐘁 𐙗𐘝 𐝂𐝂 𐙍 𐝆 𐘖?𐜐 𐝂 ?  
-AB41 sa-ra₂ A303 ½ FIC A703 AB131/VINa ½ A615 A703-A703 A510 A703 sa-ra-ra ½ AB23/BOSm ki-ro A303-FIC A703-A703 AB131/VINa ½ AB23/BOSm-?-A615 A703 ?  
+AB41 sa-ra₂ A303 ½ FIC 𐝂 VINᵃ ½ A615 𐝂-𐝂 A510 𐝂 sa-ra-ra ½ BOSᵐ ki-ro A303-FIC 𐝂-𐝂 VINᵃ ½ BOSᵐ-?-A615 𐝂 ?  
 
 HT 31   ?𐘠𐘞 𐘫𐘺 [A410][A402] 𐘌𐘰 [A415] 𐘲𐘫 [A416] 𐘾𐘁𐘰 𐘞𐘱𐙁 𐘸𐘦𐙁𐙯𐘅 [A402][A402] 𐘲𐘰𐘴 [A402] 𐘂𐘳𐘿  
 ?-ti-sa pu-ko A410VAS-A402VAS qa-•nü A415VAS su-pu A416VAS ka-ro-•nü sa-ja-ma ki-de-ma-A323-na A402VAS-A402VAS su-•nü-ra A402VAS pa-ta-qe  
 
 HT 32   𐙛 𐘞𐘽 𐙜 𐝆 𐜍 𐝆𐝇 𐚻 𐝇 𐚹𐛚 𐘲𐘙 𐘆𐜍𐘙𐘆  
-A307 sa-ra₂ A308 ½ A612 ½-A708 A510 A708 A508-A550 su-re AB07-A612-AB27-AB07  
+A307 sa-ra₂ A308 ½ A612 ½-A708 A510 A708 A508-A550 su-re AB07-A612-re-AB07  
 
 HT 33   ? 𐘞𐘽 𐜫𐚺 𐝃 𐚹 [A7092][A7094] 𐛆 𐝃[A7092] 𐛜 𐝂 𐙙𐜦𐛐  
-? sa-ra₂ A653-A509 A704 A508 A7092-A7094 A526 A704-A7092 A552 A703 A305-A646-A537  
+? sa-ra₂ A653-A509 A704 A508 A7092-A7094 A526 A704-A7092 A552 𐝂 A305-A646-A537  
 
 HT 34   𐘀𐘶𐘃 𐘤𐛀 𐘞𐘽 𐛜 𐝁 𐘡 𐙉𐛅 𐝅𐝇 𐚻 [A701] 𐚹 𐝃 𐛚𐛂𐘰 ? 𐘸𐘁 ? 𐛆 𐝇 𐘫 𐝄  
-da-ju-te si-A516 sa-ra₂ A552 𐝁 AB38 AB120/GRA-A525 𐝅-A708 A510 A701 A508 A704 A550-A521-AB56 ? ki-ro ? A526 A708 AB50 A705  
+da-ju-te si-A516 sa-ra₂ A552 𐝁 AB38 GRAIN-A525 𐝅-A708 A510 A701 A508 A704 A550-A521-AB56 ? ki-ro ? A526 A708 AB50 A705  
 
 HT 35   𐘠𐘠𐙂 𐙲 𐘚𐙂𐘳 𐙗𐛚 𐝁 𐜏 𐝁 𐙜 𐝁 𐜐?𐘡𐚻 𐝇 𐙍 𐝂  
-ti-ti-ku A326 i-ku-ta A303-A550 𐝁 A614 𐝁 A308 𐝁 A615-?-AB38-A510 A708 AB131/VINa A703  
+ti-ti-ku A326 i-ku-ta A303-A550 𐝁 A614 𐝁 A308 𐝁 A615-?-AB38-A510 A708 VINᵃ 𐝂  
 
 HT 36   𐘧𐘆 𐜠𐛱 𐙉 ?? 𐝆 𐘬𐙀𐘮 𐝆 ?  
 je-di A638-A578 AB120 ?-? ½ du-•zu-wa ½ ?  
@@ -196,10 +201,10 @@ HT 39   𐘳𐘚𐙌 𐙂𐘙𐘶 𐙂 𐘞𐙁𐘠 𐙂𐘙 𐙂𐘁 𐜯𐛤�
 ta-i-•ʰo ku-re-ju ku sa-ma-ti ku-re ku-ro A657-A564-A534  
 
 HT 40   𐘯𐘬𐙷 𐘃 𐙉 𐘸𐘀𐘳 𐙉 𐙂𐘁 𐙂  
-nu-duʳ-A331 AB04 AB120/GRA ki-da-ta AB120/GRA ku-ro ku  
+nu-duʳ-A331 AB04 GRAIN ki-da-ta GRAIN ku-ro ku  
 
 HT 41a   𐘿𐘹 𐙙 𐙘 𐘙 𐙘 𐘻𐘀𐘝 𐘂𐘱 𐝂𐝂  
-qe-tu A305 A304 AB27 A304 mi-da-ni pa-ja A703-A703  
+qe-tu A305 A304 re A304 mi-da-ni pa-ja 𐝂-𐝂  
 
 HT 41b   ?  
 ?  
@@ -211,7 +216,7 @@ HT 43   𐙁𐘤𐘬 𐘂𐚂𐘚 [A517]
 ma-si-duʳ pa-A342-i A517  
 
 HT 44a   𐘚𐘌𐙈 ? 𐘚 𐙉𐜒𐜋𐜑𐙋𐘝𐙍  
-i-qa-dwo ? AB28 AB120/GRA-A617-A610-A616-AB122/OLIV-FIC-AB131/VINa  
+i-qa-dwo ? AB28 GRAIN-A617-A610-A616-OLIVE-FIC-VINᵃ  
 
 HT 44b   𐘱 𐘃 𐛵𐘝  
 ja AB04 A582-FIC  
@@ -220,7 +225,7 @@ HT 45a   [A7092] 𐘂 𐙅 𐙙𐙪𐙙
 A7092 pa AB86 A305-A318-A305  
 
 HT 45b   𐝂𐝂 𐚺 [A7092] 𐙂 𐝃 𐙪 𐙙𐚺 [A7092] 𐘁?𐘇 𐝁 𐙂 𐝃 𐙂 𐝃 ?  
-A703-A703 A509 A7092 ku A704 A318 A305-A509 A7092 ro-?-a 𐝁 AB81 A704 AB81 A704 ?  
+𐝂-𐝂 A509 A7092 ku A704 A318 A305-A509 A7092 ro-?-a 𐝁 AB81 A704 AB81 A704 ?  
 
 HT 46a   𐘕𐘘 ? 𐙂𐘁 𐝆  
 mu-ru ? ku-ro ½  
@@ -229,7 +234,7 @@ HT 46b   𐝆 ?
 ½ ?  
 
 HT 47a   𐘾 𐛗 𐙂𐘰𐘅𐘹 𐘬 𐘉 𐘢 𐘸𐘀𐘁 ? 𐘻𐘯𐘻  
-ka A547 ku-•nü-na-tu du u pi ki-da-ro ? mi-nu-mi  
+ka A547 ku-•nü-na-tu du u pi ki-da-ro ? mi-nu-miᶻ  
 
 HT 47b   𐘴𐘅𐘙  
 ra-na-re  
@@ -241,10 +246,10 @@ HT 49b   𐙂 𐘚 𐘳 ? 𐘾 ? ?
 ku i ta ? ka ? ?  
 
 HT 50a   ? 𐙉 𐝃 𐜓 𐝃 𐜗 𐝆 𐜎 𐝆 𐙘 𐝆 𐙋𐛺 𐝃𐝄  
-? AB120/GRA A704 A618 A704 A622 ½ A613 ½ A304 ½ AB122/OLIV-A587 A704-A705  
+? GRAIN A704 A618 A704 A622 ½ A613 ½ A304 ½ OLIVE-A587 A704-A705  
 
 HT 50b   ? 𐜓 ? 𐜉  
-? A618 ? A608  
+? A618 ? OLᵗ  
 
 HT 51a   𐘝 𐘃 ?? 𐘠𐘝 ?𐘙  
 FIC AB04 ?-? ti-ni ?-re  
@@ -256,7 +261,7 @@ HT 52a   𐘞𐙁 𐘃 ? 𐘆𐘾𐘹
 sa-ma AB04 ? di-ka-tu  
 
 HT 52b   𐘗 𐙉  
-ne AB120/GRA  
+ne GRAIN  
 
 HT 53a   ? 𐘞𐘗 ? ? 𐙖 𐘴  
 ? sa-ne ? ? AB302/OLE ra  
@@ -289,16 +294,16 @@ HT 57b   𐙙
 A305  
 
 HT 58   𐘿𐘠𐘴𐘬 ?𐜋𐜗𐜎𐙋 𐘉  
-qe-ti-ra-duʳ ?-A610-A622-A613-AB122/OLIV u  
+qe-ti-ra-duʳ ?-A610-A622-A613-OLIVE u  
 
 HT 60   𐜏 𐝇 𐛙 𐝇 𐙍 𐝇 ?𐚹𐚻 [A7092]  
-A614 A708 A549 A708 AB131/VINa A708 ?-A508-A510 A7092  
+A614 A708 A549 A708 VINᵃ A708 ?-A508-A510 A7092  
 
 HT 61   𐘻𐘠 𐛲  
 mi-ti A579  
 
 HT 62+73   ?𐘞𐘴 𐘃 𐙍 ?𐘅 𐙉 𐝃 𐘾𐙂 [AB28b]𐘠? 𐘆 𐝃 𐘾 𐙇? 𐘺 𐘯 𐙂 𐘂𐘚𐘸 𐘞𐘁𐘿  
-?-sa-ra AB04 AB131/VINa ?-na AB120/GRA A704 ka-ku ib-ti-? AB07 A704 AB77 GRA·KU-? ko nu ku pa-i-ki sa-ro-qe  
+?-sa-ra AB04 VINᵃ ?-na GRAIN A704 ka-ku ib-ti-? AB07 A704 AB77 GRA·KU-? ko nu ku pa-i-ki sa-ro-qe  
 
 HT 63   𐙙𐘃 𐘾𐘠 𐘲𐘜 𐙀  
 A305-AB04 ka-ti su-pu₂ •zu  
@@ -310,7 +315,7 @@ HT 65   𐜤 𐝇
 A644 A708  
 
 HT 66   𐙀 𐙇 𐘆 𐘳 𐘳𐘻 𐘙  
-AB79 VIR di ta ta-mi re  
+AB79 VIR di ta ta-miᶻ re  
 
 HT 68   𐘶 𐙇  
 ju VIR  
@@ -346,37 +351,37 @@ HT 82   𐛮 𐝇 ? 𐜫 𐝃
 A575 A708 ? A653 A704  
 
 HT 84   𐘐𐘱𐘬 ? 𐘯𐘠 𐙇  
-qif-ja-duʳ ? nu-ti VIR  
+qi-ja-duʳ ? nu-ti VIR  
 
 HT 85a   𐘇𐘬 𐜠𐙇 𐘀𐘭𐘀 𐘰𐘝 𐘉𐙱𐘍 𐘀𐘤𐙈 𐙂𐙀𐘝 𐘃𐘥 𐘀𐘙 𐙂𐘁  
 a-duʳ A638-AB100 da-ri-da •nü-ni u-A325-za da-si-dwo ku-•zu-ni te-ke da-re ku-ro  
 
 HT 85b   𐘸𐘸𐘴𐘱 𐘸𐘙𐘷 𐘿𐘾 𐘂 𐘃𐘹? 𐘾 𐘆𐘈𐘮 𐘆 𐘋𐘍 𐘙𐘆𐘈 𐘮𐘬𐘝𐘻 𐙁𐘆 𐘌𐙠𐘚  
-ki-ki-ra-ja ki-re-ta₂ qe-ka AB03 te-tu-? AB77 AB07-AB09-AB54 AB07 me-za re-di-se wa-duʳ-ni-mi ma-di qa-•pe-i  
+ki-ki-ra-ja ki-re-ta₂ qe-ka AB03 te-tu-? AB77 AB07-AB09-AB54 AB07 me-za re-di-se wa-duʳ-ni-miᶻ ma-di qa-•pe-i  
 
 HT 86a   𐘇𐘾𐘘 𐙂𐘝𐘲 𐛷 𐘞𐘘 𐘆𐘦𐘘 𐘌𐘽𐘮 𐘇𐘬 𐘀𐘋 𐛳 𐘻𐘯𐘃 𐘞  
-a-ka-ru ku-ni-su A584 sa-ru di-de-ru qa-ra₂-wa a-duʳ da-me A580 mi-nu-te AB31  
+a-ka-ru ku-ni-su A584 sa-ru di-de-ru qa-ra₂-wa a-duʳ da-me A580 mi-nu-te sa  
 
 HT 86b   𐘇𐘾𐘘 𐙂𐘝𐘲 𐛷 𐘞𐘘 ? 𐘆𐘦 ??  
 a-ka-ru ku-ni-su A584 sa-ru ? di-de ?-?  
 
 HT 87   𐘐𐘹𐘗 𐙁𐘾𐘭𐘃 𐘢𐘳𐘥𐘤 𐘱𐘙𐘻 𐘆𐘸𐘈 𐘿𐘲𐘫 𐙂𐘘𐙂 𐘇𐘴?𐘇𐘹  
-qif-tu-ne ma-ka-ri-te pi-ta-ke-si ja-re-mi di-ki-se qe-su-pu ku-ru-ku a-ra-?-a-tu  
+qi-tu-ne ma-ka-ri-te pi-ta-ke-si ja-re-miᶻ di-ki-se qe-su-pu ku-ru-ku a-ra-?-a-tu  
 
 HT 88   𐘇𐘬 𐛧 𐘙 ? 𐘍 𐘞 𐘸𐘸𐘅 𐘸𐘁 𐙂𐘰𐘰 𐘾𐘶 𐙂𐘰𐘯 𐘂𐘱𐘙 𐘞𐙁𐘁 𐘀𐘳𐘙 𐙂𐘁  
-a-duʳ A568 re ? za AB31 ki-ki-na ki-ro ku-•nü-•nü ka-ju ku-•nü-nu pa-ja-re sa-ma-ro da-ta-re ku-ro  
+a-duʳ A568 re ? za sa ki-ki-na ki-ro ku-•nü-•nü ka-ju ku-•nü-nu pa-ja-re sa-ma-ro da-ta-re ku-ro  
 
 HT 89   𐘇𐘞𐘽 𐙛 𐙙𐛕 𐙁𐘚𐘻 𐛩 𐘳𐘴 𐙂𐘁 𐙗 𐝆𐝃 𐘝 𐝃 𐙍  
-a-sa-ra₂ A307 A305-A542 ma-i-mi A570 ta-ra ku-ro A303 ½-A704 FIC A704 •jo  
+a-sa-ra₂ A307 A305-A542 ma-i-miᶻ A570 ta-ra ku-ro A303 ½-A704 FIC A704 •jo  
 
 HT 90   𐘚𐙂𐘭𐘅 𐘞𐘽 𐙉𐘝𐜉 𐘤𐘘𐙁𐘭𐘷 𐙉𐘝𐜗𐙘 ?  
-i-ku-ri-na sa-ra₂ AB120/GRA-FIC-A608 si-ru-ma-ri-ta₂ AB120/GRA-FIC-A622-A304 ?  
+i-ku-ri-na sa-ra₂ GRAIN-FIC-OLᵗ si-ru-ma-ri-ta₂ GRAIN-FIC-A622-A304 ?  
 
 HT 91   𐘚𐘾 𐙲 𐙉 [A711] 𐙘 [A701] 𐜓 [A701] 𐜋 [A701] 𐜗 [A701] 𐙋 [A701] 𐘝 [A701] 𐙍 [A701] 𐘡 𐘃𐘭 𐜗 [A701] 𐘡  
-i-ka A326 AB120/GRA A711 A304 A701 A618 A701 A610 A701 A622 A701 AB122/OLIV A701 FIC A701 AB131/VINa A701 AB38 te-ri A622 A701 AB38  
+i-ka A326 GRAIN A711 A304 A701 A618 A701 A610 A701 A622 A701 OLIVE A701 FIC A701 VINᵃ A701 AB38 te-ri A622 A701 AB38  
 
 HT 92   𐘃 𐘇𐘬 𐙉 𐙉 𐙘  
-AB04 a-duʳ AB120/GRA AB120 A304  
+AB04 a-duʳ GRAIN AB120 A304  
 
 HT 93a   𐘰𐘝𐘅 𐛰𐚿 𐘆𐘭𐘅 𐚴 𐝆 𐘸𐘆𐘝 𐝆𐝅 𐘇𐘈 [A517] 𐝆𐝃 𐘞𐘽 𐘌𐘌𐘘 [A517] 𐙇𐘚 𐘦𐘶𐙂 𐝆 𐘵𐘠? 𐘀𐘭𐘀 [A406]𐚃 𐘰𐘝𐘅 𐘂𐘈𐘱 𐙇 𐝄 ?𐘾  
 •nü-ni-na A577-A515 di-ri-na A502 ½ ki-di-ni ½-𐝅 a-se A517 ½-A704 sa-ra₂ qa-qa-ru A517 GRA·KU-i de-ju-ku ½ o-ti-? da-ri-da A406VAS-A343 •nü-ni-na pa-se-ja VIR A705 ?-ka  
@@ -385,22 +390,22 @@ HT 93b   𐝅 𐘸𐘁
 𐝅 ki-ro  
 
 HT 94a   𐘾𐘂 𐙇𐙅𐛃𐛪𐘳 𐙂𐘁 𐘞𐘽 𐙗𐘝 𐝅 𐙪𐙚 𐙗 𐝂𐝂 𐘝 𐝂𐝂 ? 𐝆 𐘝 𐝂  
-ka-pa VIR-AB86-A523-A571-AB59 ku-ro sa-ra₂ A303-FIC 𐝅 A318-A306 A303 A703-A703 FIC A703-A703 ? ½ FIC A703  
+ka-pa VIR-AB86-A523-A571-AB59 ku-ro sa-ra₂ A303-FIC 𐝅 A318-A306 A303 𐝂-𐝂 FIC 𐝂-𐝂 ? ½ FIC 𐝂  
 
 HT 94b   𐘸𐘁 𐘹𐙁 𐘂𐘳𐘗 𐘦𐘆 𐘥𐘸𐘘 𐘞𐘘 𐙂𐘁 𐙅 𐘴?𐘦𐘋𐘃 𐘐𐘹  
-ki-ro tu-ma pa-ta-ne de-di ke-ki-ru sa-ru ku-ro AB86 ra-?-de-me-te qif-tu  
+ki-ro tu-ma pa-ta-ne de-di ke-ki-ru sa-ru ku-ro AB86 ra-?-de-me-te qi-tu  
 
 HT 95a   𐘀𐘬𐙁𐘳 𐙉 𐘀𐘋 𐘻𐘯𐘃 𐘞𐘘 𐙂𐘝? 𐘆𐘦𐘘𐘿𐘽𐘉 ?????  
-da-duʳ-ma-ta AB120/GRA da-me mi-nu-te sa-ru ku-ni-? di-de-ru-qe-ra₂-u ?-?-?-?-?  
+da-duʳ-ma-ta GRAIN da-me mi-nu-te sa-ru ku-ni-? di-de-ru-qe-ra₂-u ?-?-?-?-?  
 
 HT 95b   𐘇𐘬 𐘞𐘘 ? 𐘀𐘍 𐘻𐘯𐘃 𐙂𐘝𐘲 𐘆𐘦𐘘 𐘿𐘽𐘉  
 a-duʳ sa-ru ? da-za mi-nu-te ku-ni-su di-de-ru qe-ra₂-u  
 
 HT 96a   𐘚𐘠𐘠𐙂𐘝 𐘇𐘂𐘴𐘗 𐘇𐙌𐘃 𐘤𐘻𐘳 𐙉 𐘘𐘞 𐙯 𐙩 𐘢𐘳𐘴 ? 𐙯 𐚄 ? 𐙂𐙁𐘁 𐘃 𐘝𐘝  
-i-ti-ti-ku-ni a-pa-ra-ne a-•ʰo-te si-mi-ta AB120/GRA ru-sa A323 A317 pi-ta-ra ? A323 A344 ? ku-ma-ro AB04 FIC-FIC  
+i-ti-ti-ku-ni a-pa-ra-ne a-•ʰo-te si-mi-ta GRAIN ru-sa A323 A317 pi-ta-ra ? A323 A344 ? ku-ma-ro AB04 FIC-FIC  
 
 HT 96b   𐘇𐘂𐘴𐘗 𐘌𐙈𐘴𐘙 𐛀 𐙉 𐝆𐝃 𐜋𐘞 𐝇 ? [N800] 𐝆 ?  
-a-pa-ra-ne qa-dwo-ra-re A516 AB120/GRA ½-A704 A610-AB31 A708 ? N800 ½ ?  
+a-pa-ra-ne qa-dwo-ra-re A516 GRAIN ½-A704 A610-sa A708 ? N800 ½ ?  
 
 HT 97a   𐘾𐘘 𐜠 𐛧𐙳 𐘾𐘯𐘠 𐘂𐘚𐘄 𐘆 𐘅𐘠𐙁𐘆 𐘶𐘸𐙀 𐘳𐘠 𐘦? 𐘇 ?  
 ka-ru A638 A568-A327 ka-nu-ti pa-i-to AB07 na-ti-ma-di AB65-AB67-AB79 ta-ti de-? a ?  
@@ -412,22 +417,22 @@ HT 98a   ? ?𐘦 𐘹 𐘳𐘅𐘠 𐝆𐝃 𐘆𐘙𐘆𐘅 𐝆 𐘃𐙕 𐝆�
 ? ?-de tu ta-na-ti ½-A704 di-re-di-na ½ te-A301 ½-A704 ro-ke ½ ka-ri-•pe-i A704  
 
 HT 98b   𐙓𐙍 𐝆𐝃 𐘀𐘘𐘗𐘃 𐝇  
-AB188-AB131/VINa ½-A704 da-ru-ne-te A708  
+AB188-VINᵃ ½-A704 da-ru-ne-te A708  
 
 HT 99a   𐘇𐘬 𐘞𐘽 𐙗𐘝𐙍 𐝅 𐛱  
-a-duʳ sa-ra₂ A303-FIC-AB131/VINa 𐝅 A578  
+a-duʳ sa-ra₂ A303-FIC-VINᵃ 𐝅 A578  
 
 HT 99b   𐛉𐘝 𐘀𐘤𐙈 𐙀𐘬 𐘘𐙁𐘳  
 A529-FIC da-si-dwo •zu-duʳ ru-ma-ta  
 
 HT 100   𐛧𐜝𐛃𐘸𐙙𐛩 𐙂𐘁 𐘞𐘽 𐙗 𐝃 𐘝 𐝂𐝂 𐙍 𐝆 𐜋 𐝅 𐜗𐜍 𐝆𐝃  
-A568-A629-A523-AB67-A305-A570 ku-ro sa-ra₂ A303 A704 FIC A703-A703 AB131/VINa ½ A610 𐝅 A622-A612 ½-A704  
+A568-A629-A523-AB67-A305-A570 ku-ro sa-ra₂ A303 A704 FIC 𐝂-𐝂 VINᵃ ½ A610 𐝅 A622-A612 ½-A704  
 
 HT 101   𐙀𐘓𐘆 𐛱𐜋𐜗𐜓 𐘞𐘽 𐙉𐙖 𐜋[N800] 𐚸 𐙂 𐘰 𐜋𐙘𐜓𐜗𐙋 𐝃 𐛺  
-•zu-*22f-di A578-A610-A622-A618 sa-ra₂ AB120/GRA-AB302/OLE A610-N800 A506 ku •nü A610-A304-A618-A622-AB122/OLIV A704 A587  
+•zu-*22f-di A578-A610-A622-A618 sa-ra₂ GRAIN-AB302/OLE A610-N800 A506 ku •nü A610-A304-A618-A622-OLIVE A704 A587  
 
 HT 102   𐘾𐘂 𐘞𐘽 𐙉 𐘰𐘝 𐛭 𐝄 𐙇𐛭 [N800] 𐘆𐘭𐘅 𐙁𐙀 𐘣 𐘚𐘾 𐙂𐘁  
-ka-pa sa-ra₂ AB120/GRA •nü-ni A574 A705 VIR-A574 N800 di-ri-na ma-•zu AB40 i-ka ku-ro  
+ka-pa sa-ra₂ GRAIN •nü-ni A574 A705 VIR-A574 N800 di-ri-na ma-•zu AB40 i-ka ku-ro  
 
 HT 103   𐘉𐘷 𐘝 𐘰𐘀𐙂𐘈𐘗 𐝆 𐙓 𐘀𐙂𐘅 𐘀𐙂𐘈𐘗 𐘸𐘴 𐝆  
 u-ta₂ FIC •nü-da-ku-se-ne ½ AB188 da-ku-na da-ku-se-ne ki-ra ½  
@@ -445,13 +450,13 @@ HT 109   𐘙 ? 𐘳 𐙂𐘁 𐘇𐘴𐘶
 re ? ta ku-ro a-ra-ju  
 
 HT 110a   𐘤𐘬𐘟𐙂𐘻 𐜚 𐙂𐘂 𐙂𐘁 𐘝 ?  
-si-duʳ-•pe₂-ku-mi A626 ku-pa ku-ro FIC ?  
+si-duʳ-•pe₂-ku-miᶻ A626 ku-pa ku-ro FIC ?  
 
 HT 110b   𐙉 ? 𐘁 𐜧?𐙁 𐝆 𐘝 𐝆 ?𐘝𐙕 𐝆𐝃  
-AB120/GRA ? ro A648-?-AB80 ½ FIC ½ ?-FIC-A301 ½-A704  
+GRAIN ? ro A648-?-AB80 ½ FIC ½ ?-FIC-A301 ½-A704  
 
 HT 112a   𐘐 ? 𐘹𐘂  
-AB21/OVISf ? tu-pa  
+EWE ? tu-pa  
 
 HT 112b   𐙗 ?  
 A303 ?  
@@ -463,28 +468,28 @@ HT 113 ter   𐘻?
 mi-?  
 
 HT 114a   𐘸𐘭𐘷 𐘞𐘽 𐙉𐙖𐘝𐙍𐘖  
-ki-ri-ta₂ sa-ra₂ AB120/GRA-AB302/OLE-FIC-AB131/VINa-AB23/BOSm  
+ki-ri-ta₂ sa-ra₂ GRAIN-AB302/OLE-FIC-AB131/VINᵃ-BOSᵐ  
 
 HT 114b   [A522]  
 A522  
 
 HT 115a   𐘨𐘯𐘴𐘰 𐘚 𐛯 𐘭𐘳𐙁𐘯𐘣 𐙕𐘉𐘴 𐘅𐘐𐘗𐘻𐘅 𐘈𐙂𐘹 𐝆 𐘂𐘴𐘗 𐘇𐘈𐘱[A718] 𐘾𐘊𐘘 𐘭𐘲𐙁 ? 𐘲 𐝂 ?  
-•kah-nu-ra-•nü AB28 A576 ri-ta-ma-nu-wi A301-AB10-AB60 na-qif-ne-mi-na se-ku-tu ½ pa-ra-ne a-se-ja-A718 ka-po-ru AB53-AB58-AB80 ? AB58 A703 ?  
+•kah-nu-ra-•nü AB28 A576 ri-ta-ma-nu-wi A301-AB10-AB60 na-qi-ne-mi-na se-ku-tu ½ pa-ra-ne a-se-ja-A718 ka-po-ru AB53-AB58-AB80 ? AB58 𐝂 ?  
 
 HT 115b   𐘘 𐘂𐘴𐘗 𐝆 𐘠 ? 𐘯𐘱 𐘯𐘣 𐙉 𐝆 𐘬𐘰𐘅 𐙂 ? 𐘘𐙁 𐘚 𐝆 𐙚𐘹𐘱 𐘇𐘚?? 𐜞 𐙂𐘳  
-ru pa-ra-ne ½ ti ? nu-ja nu-wi AB120/GRA ½ du-•nü-na ku ? ru-ma AB28 ½ A306-tu-ja a-i-?-? A634 ku-ta  
+ru pa-ra-ne ½ ti ? nu-ja nu-wi GRAIN ½ du-•nü-na ku ? ru-ma AB28 ½ A306-tu-ja a-i-?-? A634 ku-ta  
 
 HT 116a   𐘉𐘳𐘁 𐘃 𐙂𐘂𐘱 𐙉 𐘫𐘽 𐙉𐜉𐛉𐙉𐜓𐜗𐙋 𐘢𐘟𐘃 𐙉𐜓𐜗𐛺 𐘤𐘸𐘗 𐙉𐙘 𐘌𐘯𐙁 𐙉𐙘  
-u-ta-ro AB04 ku-pa-ja AB120/GRA pu-ra₂ AB120/GRA-A608-A529-AB120/GRA-A618-A622-AB122/OLIV pi-•pe₂-te AB120/GRA-A618-A622-A587 si-ki-ne AB120/GRA-A304 qa-nu-ma AB120/GRA-A304  
+u-ta-ro AB04 ku-pa-ja GRAIN pu-ra₂ GRAIN-OLᵗ-A529-GRAIN-A618-A622-OLIVE pi-•pe₂-te GRAIN-A618-A622-A587 si-ki-ne GRAIN-A304 qa-nu-ma GRAIN-A304  
 
 HT 116b   𐙂𐘁 𐙉𐙘𐙖  
-ku-ro AB120/GRA-A304-AB302/OLE  
+ku-ro GRAIN-A304-AB302/OLE  
 
 HT 117a   𐙁𐘾𐘭𐘃 𐘸𐘁 𐘉𐘻𐘅𐘤 𐘉𐘲 𐘻𐘹 𐙂𐘴𐘕 𐙁𐘘 𐙂𐘰𐘯 𐘹𐘶𐙁 𐘉𐘆𐘻 𐘻𐘘𐘳𐘴𐘙 𐘃𐘰𐘙 𐘅𐘀𐘙 𐙂𐘁 𐘞𐘳 𐙂𐙂𐘀𐘴 𐘺𐘞𐘚𐘠 𐘀𐘻𐘯 𐘀𐘗𐙂𐘠 𐘸𐘀𐘁  
-ma-ka-ri-te ki-ro u-mi-na-si u-su mi-tu ku-ra-mu ma-ru ku-•nü-nu tu-ju-ma u-di-mi mi-ru-ta-ra-re te-•nü-re na-da-re ku-ro sa-ta ku-ku-da-ra ko-sa-i-ti da-mi-nu da-ne-ku-ti ki-da-ro  
+ma-ka-ri-te ki-ro u-mi-na-si u-su mi-tu ku-ra-mu ma-ru ku-•nü-nu tu-ju-ma u-di-miᶻ mi-ru-ta-ra-re te-•nü-re na-da-re ku-ro sa-ta ku-ku-da-ra ko-sa-i-ti da-mi-nu da-ne-ku-ti ki-da-ro  
 
 HT 117b   𐘐𐘹𐘗 𐙂𐘙𐘶 𐘆𐘸𐘈  
-qif-tu-ne ku-re-ju di-ki-se  
+qi-tu-ne ku-re-ju di-ki-se  
 
 HT 118   𐙄 𐛀 𐙁𐘆 𐘸 𐘌𐘌𐘘 𐘸 𐘇𐘭𐘲 𐘸 𐘭𐘘𐙁 𐙂𐘁 𐘸  
 AB85/SUS A516 ma-di AB67 qa-qa-ru AB67 a-ri-su AB67 ri-ru-ma ku-ro AB67  
@@ -493,10 +498,10 @@ HT 119   𐙳𐙇 𐘭𐘻𐘤 𐘺𐘱 𐙂𐘰𐘅𐘹 𐘠 𐘱𐚅 𐙚𐘹 
 A327-VIR ri-mi-si ko-ja ku-•nü-na-tu AB37 ja-A345 A306-tu A327-ju ku-ro  
 
 HT 120   𐘀𐘿𐘴 𐘀𐘋 𐛷𐛭 𐝆[A701] 𐘀𐘉𐘪 [A517] 𐘸𐘙𐘳𐘅 𐛳𐛭 𐘂𐘚𐘄 𐝂  
-da-qe-ra da-me A584-A574 ½-A701 da-u-•pu₃ A517 ki-re-ta-na A580-A574 pa-i-to A703  
+da-qe-ra da-me A584-A574 ½-A701 da-u-•pu₃ A517 ki-re-ta-na A580-A574 pa-i-to 𐝂  
 
 HT 121   𐘸𐘭𐘷 𐜘 𐘞𐘽 𐙉𐙖𐘝𐙍𐘖  
-ki-ri-ta₂ A623 sa-ra₂ AB120/GRA-AB302/OLE-FIC-AB131/VINa-AB23/BOSm  
+ki-ri-ta₂ A623 sa-ra₂ GRAIN-AB302/OLE-FIC-AB131/VINᵃ-BOSᵐ  
 
 HT 122a   𐘴𐘭 𐘉𐘦𐘍 𐘀𐘤𐙈 𐘂 𐘆 𐘃𐘸 𐘌𐙠𐘚 𐘱𐘻𐘀𐘙 𐘤𐘀𐘙 𐙰𐘆𐘴 𐘂𐘦 𐙂𐘰𐘯 𐘂𐘭𐘗 𐙚𐘹 𐘬 𐙂𐘰𐘯 𐘀𐘭𐘀 𐙂𐘁 𐙂𐘀  
 ra-ri u-de-za da-si-dwo pa di te-ki qa-•pe-i ja-mi-da-re si-da-re A324-di-ra pa-de ku-•nü-nu pa-ri-ne A306-tu du ku-•nü-nu da-ri-da ku-ro ku-da  
@@ -505,7 +510,7 @@ HT 122b   𐘧𐘆 𐚆 𐙇 𐙚𐘸𐘷 ? 𐘇𐘴𐘶𐘉𐘦𐘍 𐘌𐘌�
 je-di A346 VIR A306-ki-ta₂ ? a-ra-ju-u-de-za qa-qa-ru AB07 da-re ku-ro po-to-ku-ro  
 
 HT 123a   𐘸𐘳𐘚 𐙋 𐙜 𐝃 𐘸 𐘱 𐘁 [A711] 𐘫𐙍 𐙋 𐝆 𐙜 𐝃 𐘸 𐘸 𐘁 [A711] 𐘞𐘘 𐙋 ? 𐙜 [A701] 𐘸𐘁 𐝆𐝃 𐘀𐘸 𐙋𐙜 ? 𐝃 𐘸 ? 𐘁 𐝆𐝃 𐙂𐘁 𐙋 𐝆 𐙜 𐙂𐘁 𐝅 𐘸𐘁  
-ki-ta-i AB122/OLIV A308 A704 ki AB57 ro A711 pu-•jo AB122/OLIV ½ A308 A704 ki AB67 ro A711 sa-ru AB122/OLIV ? A308 A701 ki-ro ½-A704 da-ki AB122/OLIV-A308 ? A704 ki ? ro ½-A704 ku-ro AB122/OLIV ½ A308 ku-ro 𐝅 ki-ro  
+ki-ta-i OLIVE A308 A704 ki AB57 ro A711 pu-•jo OLIVE ½ A308 A704 ki AB67 ro A711 sa-ru OLIVE ? A308 A701 ki-ro ½-A704 da-ki OLIVE-A308 ? A704 ki ? ro ½-A704 ku-ro OLIVE ½ A308 ku-ro 𐝅 ki-ro  
 
 HT 123b   𐙓𐙜𐙢 𐝆𐝃 𐘠𐘀𐘳 ? 𐘢𐘞 𐙓 𐙓 𐘬 𐘹𐘁𐘆𐘀 𐝆[A7092] 𐘾𐘅 𐘤𐘬 [A701] 𐘬𐙁𐘚𐘅 𐝃𐝄 𐙂𐘁 𐘸𐘁  
 AB188-A308-A312 ½-A704 ti-da-ta ? pi-sa AB188 AB188 du tu-ro-di-da ½-A7092 ka-na si-duʳ A701 du-ma-i-na A704-A705 ku-ro ki-ro  
@@ -514,55 +519,55 @@ HT 126a   𐘀𐘅𐘤 𐙪 𐘇𐘅? 𐘉 𐝆 𐘤𐘆𐘱 𐘉𐘪 𐘢
 da-na-si A318 a-na-? u ½ si-di-ja u-•pu₃ pi  
 
 HT 126b   𐙙𐙆𐘐?𐙆𐘹  
-A305-AB87-AB21/OVISf-?-AB87-AB69  
+A305-AB87-EWE-?-AB87-AB69  
 
 HT 127a   𐘬𐘗𐘻 𐜝𐘀𐘨𐙂  
-du-ne-mi A629-da-•kah-ku  
+du-ne-miᶻ A629-da-•kah-ku  
 
 HT 127b   𐘗 𐙂𐘁 𐙛𐙂𐛫𐛖𐙕 ? 𐙂𐘁  
-ne ku-ro A307-AB81-A572-A545-A301 ? ku-ro  
+ne ku-ro A307-AB81-A572-CATTLE-A301 ? ku-ro  
 
 HT 128a   𐙲 𐘂𐘴 𐘹𐘘𐘰𐘈𐘋 𐙉 𐘮𐘹𐙁𐘙 𐛲 𐘻𐘳 𐛭 𐝆 𐛲 𐘆 𐛲 𐙁𐘭  
-A326 pa-ra tu-ru-•nü-se-me AB120/GRA wa-tu-ma-re A579 mi-ta A574 ½ A579 di A579 ma-ri  
+A326 pa-ra tu-ru-•nü-se-me GRAIN wa-tu-ma-re A579 mi-ta A574 ½ A579 di A579 ma-ri  
 
 HT 128b   𐛲 𐙇𐙵 𐛲 𐘘? 𐛲  
 A579 GRA·KU-A329 A579 ru-? A579  
 
 HT 129   𐘹𐘘𐘷 𐙉 𐝆𐝁 𐙘𐘝 𐘹𐘐𐘭𐘅 𐙉 𐝆 𐜉𐜓  
-tu-ru-ta₂ AB120/GRA ½-𐝁 A304-FIC tu-qif-ri-na AB120/GRA ½ A608-A618  
+tu-ru-ta₂ GRAIN ½-𐝁 A304-FIC tu-qi-ri-na GRAIN ½ OLᵗ-A618  
 
 HT 130   𐘤 𐘞𐘽 𐙗 𐘽 𐘁 𐘤𐙗𐙍  
-AB41 sa-ra₂ A303 ra₂ ro AB41-A303-AB131/VINa  
+AB41 sa-ra₂ A303 ra₂ ro AB41-A303-VINᵃ  
 
 HT 131a   𐘝 ? 𐘚𐘌𐙈 𐙉𐙖 𐝆 𐙘 𐝆𐝃  
-FIC ? i-qa-dwo AB120/GRA-AB302/OLE ½ A304 ½-A704  
+FIC ? i-qa-dwo GRAIN-AB302/OLE ½ A304 ½-A704  
 
 HT 131b   ? 𐘝𐙋𐛼 𐘊𐘄𐙂𐘁 𐝆  
-? FIC-AB122/OLIV-A589 po-to-ku-ro ½  
+? FIC-OLIVE-A589 po-to-ku-ro ½  
 
 HT 132   𐘇𐘈 𐙫 𐘌𐘙𐘄 𐘐 𐘰 𐙙  
-a-se A319 qa-re-to AB21/OVISf AB56 A305  
+a-se A319 qa-re-to EWE AB56 A305  
 
 HT 133   𐘇𐘬 𐘃 𐛬  
 a-duʳ AB04 A573  
 
 HT 135a   𐘗𐘻𐘅 𐘻𐘹 𐘻𐘾 𐘅𐘐𐘗 𐘻  
-ne-mi-na mi-tu mi-ka na-qif-ne mi  
+ne-mi-na mi-tu mi-ka na-qi-ne mi  
 
 HT 135b   ?𐘟𐘳𐘗  
 ?-•pe₂-ta-ne  
 
 HT 136a   ?? 𐘐  
-?-? AB21/OVISf  
+?-? EWE  
 
 HT 136b   -  
 -  
 
 HT 137   ? ? 𐘷 𐙉𐜗𐙖  
-? ? ta₂ AB120/GRA-A622-AB302/OLE  
+? ? ta₂ GRAIN-A622-AB302/OLE  
 
 HT 139   ?𐘫𐙁𐙂 𐙉𐙖 𐝆 𐘾𐘽  
-?-pu-ma-ku AB120/GRA-AB302/OLE ½ ka-ra₂  
+?-pu-ma-ku GRAIN-AB302/OLE ½ ka-ra₂  
 
 HT 140   𐘉𐘟𐘤 𐙅𐘤𐘝 𐘧𐘆 ? 𐜓 𐝆 𐘉𐘟𐘤 ?𐙈𐘾 𐘾𐙁 ? 𐘾𐘾𐜋𐘾𐜋𐘾𐜋 𐘾𐘂 𐝆 𐜋 𐝆  
 u-•pe₂-si •πo-si-ni je-di ? A618 ½ u-•pe₂-si ?-dwo-ka ka-ma ? AB77-AB77-A610-AB77-A610-AB77-A610 ka-pa ½ A610 ½  
@@ -586,13 +591,13 @@ HT 154   𐛀 𐘠 𐘸
 A516 ti ki  
 
 HT 154A   𐘹𐘋𐘂𐘱 ? 𐙋 ? 𐙉𐙂𐘳  
-tu-me-pa-ja ? AB122/OLIV ? AB120/GRA-AB81-AB59  
+tu-me-pa-ja ? OLIVE ? GRAIN-AB81-AB59  
 
 HT 154B   𐙉  
-AB120/GRA  
+GRAIN  
 
 HT 154C   𐘅𐘻 𐝆 ?  
-na-mi ½ ?  
+na-miᶻ ½ ?  
 
 HT 154E   ?? 𐘝 𐝃  
 ?-? FIC A704  
@@ -1060,7 +1065,7 @@ HT Wc 3005b   𐘈
 AB09  
 
 HT Wc 3006a   𐘮𐘵𐘻  
-wa-o-mi  
+wa-o-miᶻ  
 
 HT Wc 3006b   𐘴𐙦𐘴  
 ra-A314-ra  
@@ -1153,7 +1158,7 @@ HT Zd 155   𐘇𐘶 𐘅𐙁𐙁𐘠𐘠𐙫
 a-ju na-ma-ma-ti-ti-A319  
 
 HT Zd 156   𐘗𐘗 𐝆 𐙫 𐝃 𐙫 𐝃𐝄 𐘳𐘱 𐝇  
-AB24-AB24 ½ A319 A704 A319 A704-A705 ta-ja A708  
+•ne-•ne ½ A319 A704 A319 A704-A705 ta-ja A708  
 
 HT Zd 157   𐘣𐘱𐘲 𐙁𐘠𐘠𐙫  
 wi-ja-su ma-ti-ti-A319  
@@ -1177,7 +1182,7 @@ KE Zb 5   𐜀
 A595  
 
 `KE Wc 2a   𐝂  
-A703  
+𐝂  
 
 `KE Wc 2b   𐝁𐝁  
 𐝁-𐝁  
@@ -1207,16 +1212,16 @@ KH 7b   𐘉𐘳𐘚𐘈 𐜙 𐘂𐘅𐘹 𐜙𐜝𐘤𐜛
 u-ta-i-se A624 pa-na-tu A624-A629-AB41-A627  
 
 KH 8   𐘙? ?𐘳 𐜙𐘝 ? 𐙉𐙘 𐘝 𐙗[A567]𐘝𐙢𐚻  
-re-? ?-ta A624-FIC ? AB120/GRA-A304 FIC A303-A567-FIC-A312-A510  
+re-? ?-ta A624-FIC ? GRAIN-A304 FIC A303-A567-FIC-A312-A510  
 
 KH 9   𐘇𐘤𐘲𐘊𐘇 𐛨𐘝𐘻 𐘚𐘤 𐜙𐙗𐙍𐙗𐛌𐙘  
-a-si-su-po-a A569-FIC-AB73 i-si A624-A303-AB131/VINa-A303-A532-A304  
+a-si-su-po-a A569-FIC-AB73 i-si A624-A303-AB131/VINᵃ-A303-A532-A304  
 
 KH 10   ? 𐙉 𐘚𐘂𐘞𐘱 𐘌𐙈 𐘇𐘸𐘢𐘡𐘃 𐙉  
-? AB120/GRA i-pa-sa-ja qa-dwo a-ki-pi-e-te AB120/GRA  
+? GRAIN i-pa-sa-ja qa-dwo a-ki-pi-e-te GRAIN  
 
 KH 11   𐘇𐘬?𐘍 𐙗𐘲𐜚𐙍𐙚𐙗[A647] ? 𐘇𐘄𐚉𐘄𐘚 ? 𐜚𐘝𐙍 ? 𐘇𐘳𐚊 𐙕𐙚[A533] ?  
-a-duʳ-?-za A303-AB58-A626-AB131/VINa-A306-A303-A647 ? a-to-A349-to-i ? A626-FIC-AB131/VINa ? a-ta-A350 A301-A306-A533 ?  
+a-duʳ-?-za A303-AB58-A626-AB131/VINᵃ-A306-A303-A647 ? a-to-A349-to-i ? A626-FIC-VINᵃ ? a-ta-A350 A301-A306-A533 ?  
 
 KH 12   𐙗𐙜𐛚𐙻𐛀𐜫𐜩 𐜩  
 A303-A308-A550-A335-A516-A653-A651 A651  
@@ -1321,7 +1326,7 @@ KH 45   𐘇
 a  
 
 KH 46   𐙍  
-AB131/VINa  
+VINᵃ  
 
 KH 47   𐘌𐘗 𐘤 𐘴 𐙚  
 qa-ne si ra A306  
@@ -1342,7 +1347,7 @@ KH 53   𐘇𐘋𐙌 𐘗
 a-me-•ʰo ne  
 
 KH 54   𐜚𐙉  
-A626-AB120/GRA  
+A626-GRAIN  
 
 KH 55   𐜐𐘝  
 A615-FIC  
@@ -1420,7 +1425,7 @@ KH 79+89   𐘻𐘅 𐘂𐘳 𐘇𐘴 ?𐘂𐘀𐘝
 mi-na pa-ta a-ra ?-pa-da-ni  
 
 KH 80   ? 𐝂 𐙖  
-? A703 AB302/OLE  
+? 𐝂 AB302/OLE  
 
 KH 81   ? 𐛛 ?  
 ? A551 ?  
@@ -1435,22 +1440,22 @@ KH 84   𐙗 𐝆 𐙕𐙚𐜩 ?
 A303 ½ A301-A306-A651 ?  
 
 KH 85   𐜐 𐝆 𐙜𐜩 𐝇 [AB131c][A633] 𐝂 𐙖  
-A615 ½ A308-A651 A708 AB131/VINc-A633 A703 AB302/OLE  
+A615 ½ A308-A651 A708 AB131/VINc-A633 𐝂 AB302/OLE  
 
 KH 86   𐘙𐘍 𐙗𐙗 [A701]𐝁𐝁 𐘢𐘯 𐙗 𐝆𐝃 ?  
 re-za A303-A303 A701-𐝁-𐝁 pi-nu A303 ½-A704 ?  
 
 KH 88   𐘌𐘯𐙁 𐘐𐙈 𐘝 𐘫𐘦  
-qa-nu-ma qif-dwo FIC pu-de  
+qa-nu-ma qi-dwo FIC pu-de  
 
 KH 90   ?𐘱? 𐙁𐘳𐘭𐘳  
 ?-ja-? ma-ta-ri-ta  
 
 KH 91   𐙉𐙍𐙨 𐝆[A7092] 𐙀 [A701] 𐘹 𐝇 𐘝𐜩 𐝇 𐜪  
-AB120/GRA-AB131/VINa-A316 ½-A7092 •zu A701 AB69 A708 FIC-A651 A708 A652  
+GRAIN-AB131/VINᵃ-A316 ½-A7092 •zu A701 AB69 A708 FIC-A651 A708 A652  
 
 KH 92   𐘇𐘀𐘐𐘭 𐙂𐘝𐘃 𐘅𐘸 𐘇?  
-a-da-qif-ri ku-ni-te na-ki a-?  
+a-da-qi-ri ku-ni-te na-ki a-?  
 
 KH 93a   -  
 -  
@@ -1468,7 +1473,7 @@ KH 96   [A709]𐝁𐝁
 A709-𐝁-𐝁  
 
 KH 97   ? [A7092] 𐙚 𐝆 𐘖  
-? A7092 A306 ½ AB23/BOSm  
+? A7092 A306 ½ BOSᵐ  
 
 KH 97a   𐘙 𐘇𐘱 𐘅  
 re a-ja na  
@@ -1480,19 +1485,19 @@ KH 99   𐘂𐘭𐘦 ? 𐘇𐘤𐙈 𐙂𐘾?
 pa-ri-de ? a-si-dwo ku-ka-?  
 
 KH 100   𐚌𐙚 𐘁 ? 𐙍 𐘦 𐝃  
-A352-A306 ro ? AB131/VINa de A704  
+A352-A306 ro ? VINᵃ de A704  
 
 KH 101   ? 𐙗 𐝆𐝃  
 ? A303 ½-A704  
 
 KH 102   𐘇𐘻  
-a-mi  
+a-miᶻ  
 
 KH 103   ?𐛘𐜐𐙗𐙍?  
-?-A548-A615-A303-AB131/VINa-?  
+?-A548-A615-A303-AB131/VINᵃ-?  
 
 KH 104   ? 𐘈 𐙉 𐝆 𐘂𐘨 𐘀𐘙 𐙉 ?  
-? se AB120/GRA ½ pa-•kah da-re AB120/GRA ?  
+? se GRAIN ½ pa-•kah da-re GRAIN ?  
 
 KH 105   ?𐘸𐘠  
 ?-ki-ti  
@@ -1680,32 +1685,32 @@ o
 KH Wc 2036   𐜈  
 A606  
 
-KH Wc 2037   [AB164d]  
-AB164d  
+KH Wc 2037   [•qa4d]  
+•qa4d  
 
-KH Wc 2038   [AB164d]  
-AB164d  
+KH Wc 2038   [•qa4d]  
+•qa4d  
 
-KH Wc 2039   [AB164d]  
-AB164d  
+KH Wc 2039   [•qa4d]  
+•qa4d  
 
-KH Wc 2040   [AB164b]  
-AB164b  
+KH Wc 2040   [•qa4b]  
+•qa4b  
 
-KH Wc 2041   [AB164c]  
-AB164c  
+KH Wc 2041   [•qa4c]  
+•qa4c  
 
 KH Wc 2042   𐙐  
-AB164a  
+•qa4a  
 
 KH Wc 2043   𐙐  
-AB164a  
+•qa4a  
 
 KH Wc 2044   𐙐  
-AB164a  
+•qa4a  
 
-KH Wc 2045   [AB164d]  
-AB164d  
+KH Wc 2045   [•qa4d]  
+•qa4d  
 
 KH Wc 2046   𐜈  
 A606  
@@ -1774,7 +1779,7 @@ KH Wc 2068   𐙾
 A338  
 
 KH Wc 2069   𐘖  
-AB23/BOSm  
+BOSᵐ  
 
 KH Wc 2070a   𐛀  
 A516  
@@ -1821,8 +1826,8 @@ KH Wc 2109   ?
 KH Wc 2110   𐘵  
 AB61  
 
-KH Wc 2111   [AB164d]  
-AB164d  
+KH Wc 2111   [•qa4d]  
+•qa4d  
 
 KH Wc 2113   𐜈  
 A606  
@@ -1861,7 +1866,7 @@ KN 22c   𐙁𐘲𐘻?𐘅?
 ma-su-mi-?-na-?  
 
 KN 28a   𐘐𐙠?𐙉  
-AB21/OVISf-•pe-?-AB120/GRA  
+EWE-•pe-?-GRAIN  
 
 KN 28b   ?𐘃 [A7093] ? 𐛓 [A7093]  
 ?-te A7093 ? A540 A7093  
@@ -2023,7 +2028,7 @@ MY Zf 2   [AB43]
 *43  
 
 PK 1a   𐘇?𐘗𐘠 𐘾𐘌 𐘇𐘬𐘍 𐘷𐘳𐘙 𐘷𐘠𐘃 𐘵𐘾𐘻𐘍𐘚𐘅 𐘵𐘃𐘱 𐘴𐘅𐘹𐘲 𐘝𐘻 𐘹𐘲 𐙁𐘠𐘍𐘚𐘃 𐙁𐘃𐘠 𐙁𐘾𐘚𐘳 ?  
-a-?-ne-ti ka-qa a-duʳ-za ta₂-ta-re ta₂-ti-te o-ka-mi-za-i-na o-te-ja ra-na-tu-su ni-mi tu-su ma-ti-za-i-te ma-te-ti ma-ka-i-ta ?  
+a-?-ne-ti ka-qa a-duʳ-za ta₂-ta-re ta₂-ti-te o-ka-mi-za-i-na o-te-ja ra-na-tu-su ni-miᶻ tu-su ma-ti-za-i-te ma-te-ti ma-ka-i-ta ?  
 
 PK 1b   𐘤  
 si  
@@ -2035,7 +2040,7 @@ PE 1   𐘉𐘾𐘙 𐘇𐘈𐘤𐘅 𐙂𐘂𐘭 𐙇𐛭 𐘡𐘾 𐙇𐛭
 u-ka-re a-se-si-na ku-pa-ri VIR-A574 e-ka VIR-A574  
 
 PE 2   ? 𐝁 𐘘𐘢? 𐝁 𐘞𐙙𐘻 𐝄 𐘇𐙱𐘍 𐝃 𐘇𐘭𐘂 𐝃 𐘌𐘌𐘀 𐝆 𐘄𐘋 𐝁 𐘄𐘪 ? 𐘙  
-? 𐝁 ru-pi-? 𐝁 sa-A305-mi A705 a-A325-za A704 a-ri-pa A704 qa-qa-da ½ to-me 𐝁 to-•pu₃ ? re  
+? 𐝁 ru-pi-? 𐝁 sa-A305-miᶻ A705 a-A325-za A704 a-ri-pa A704 qa-qa-da ½ to-me 𐝁 to-•pu₃ ? re  
 
 PE 6   𐘚𐘅?𐘃 𐘳𐘅𐙁𐘧  
 i-na-?-te ta-na-ma-je  
@@ -2047,7 +2052,7 @@ PH 1b   ?𐘅 𐘂𐘝
 ?-na AB03-FIC  
 
 PH 2   𐘇𐘈𐘹𐘐 𐘴𐘵𐘆𐘸 𐘢𐘘𐘡𐘶 𐘈𐘞𐘰  
-a-se-tu-qif ra-o-di-ki pi-ru-e-ju se-sa-•nü  
+a-se-tu-qi ra-o-di-ki pi-ru-e-ju se-sa-•nü  
 
 PH 3a   𐛠𐘳 ? 𐛡𐛣[A558] 𐘂𐘴 ??  
 A556-AB59 ? A557-A563-A558 pa-ra ?-?  
@@ -2074,7 +2079,7 @@ PH 9a   𐙩𐘿𐚍
 A317-qe-A353  
 
 PH 9b   [A412]𐙍  
-A412VAS-AB131/VINa  
+A412VAS-VINᵃ  
 
 PH 10   𐚏𐘡𐚎 𐙒  
 A355-e-A354 AB180  
@@ -2101,7 +2106,7 @@ PH 14a   𐘱𐙘 𐘝
 ja-A304 FIC  
 
 PH 14b   𐘇𐘻  
-a-mi  
+a-miᶻ  
 
 PH 15a   𐙁𐘃𐘙 𐙿  
 ma-te-re A339  
@@ -2140,7 +2145,7 @@ PH 24   𐘁𐘡
 ro-e  
 
 PH 25   𐙍 ?  
-AB131/VINa ?  
+VINᵃ ?  
 
 PH 26   ?𐙦  
 ?-A314  
@@ -2164,10 +2169,10 @@ PH 30   ?𐘠𐘭 𐙁𐘙𐘭𐘻𐘦
 ?-ti-ri ma-re-ri-mi-de  
 
 PH 31a   ?𐘇? 𐘘 𐚾 𐙁𐘆 𐘑𐘐𐘗 𐙂𐘰𐘯 [A1000] 𐘂𐘳𐘀 𐙂𐘁 𐚾𐘑𐘐  
-?-a-? ru A513 ma-di AB21/OVISm-AB21/OVISf-AB24 ku-•nü-nu A1000/SUS+SI+RE pa-ta-da ku-ro A513-AB21/OVISm-AB21/OVISf  
+?-a-? ru A513 ma-di AB21/OVISm-EWE-•ne ku-•nü-nu A1000/SUS+SI+RE pa-ta-da ku-ro A513-AB21/OVISm-EWE  
 
 PH 31b   𐘓𐘐 𐘬𐘭 𐘔 𐘹? 𐘗 𐘔𐘓 𐘃𐘭 𐘑 𐘭𐘘𐙁𐘠 𐘑[A1001] ? 𐘇𐘻𐘀𐘵 𐘑  
-AB22/CAPf-AB21/OVISf du-ri AB22/CAPm tu-? ne AB22/CAPm-AB22/CAPf te-ri AB21/OVISm ri-ru-ma-ti AB21/OVISm-A1001/SUS+SI ? a-mi-da-o AB21/OVISm  
+AB22/CAPf-EWE du-ri AB22/CAPm tu-? ne AB22/CAPm-AB22/CAPf te-ri AB21/OVISm ri-ru-ma-ti AB21/OVISm-A1001/SUS+SI ? a-mi-da-o AB21/OVISm  
 
 PH 54   𐘚𐘞𐘭𐘥 𐘬𐘠?  
 i-sa-ri-ke du-ti-?  
@@ -2212,16 +2217,16 @@ PH Wc 40b   𐘁
 AB02  
 
 PH Wc 41   𐙍 𐝆  
-AB131/VINa ½  
+VINᵃ ½  
 
 PH Wc 42   𐙍  
-AB131/VINa  
+VINᵃ  
 
 PH Wc 43   𐙍  
-AB131/VINa  
+VINᵃ  
 
 PH Wc 44   𐘐  
-AB21/OVISf  
+EWE  
 
 PH Wc 45   ???  
 ?-?-?  
@@ -2236,7 +2241,7 @@ PS Za 2   𐘳𐘅𐘚𐙕𐘠 ? 𐘱𐘠 𐘱𐘞𐘞𐘴𐘋 𐘙𐘚𐘥
 ta-na-i-A301-ti ? ja-ti ja-sa-sa-ra-me re-i-ke  
 
 PYR 1   𐘠𐙁𐘘𐘣𐘃 [A639]𐙍  
-ti-ma-ru-wi-te A639-AB131/VINa  
+ti-ma-ru-wi-te A639-VINᵃ  
 
 PYR 2   𐙘 𐝆  
 A304 ½  
@@ -2245,7 +2250,7 @@ SY Za 4   𐘇𐘳𐘚𐙕𐘮𐘱 𐘱𐘚𐘩𐘍 𐘰𐘝𐘣
 a-ta-i-A301-wa-ja ja-i-nwa-za •nü-ni-wi  
 
 THE 7a   ?𐘐  
-?-AB21/OVISf  
+?-EWE  
 
 THE 7b   ?  
 ?  
@@ -2269,16 +2274,16 @@ TY 2   𐙞?𐘟𐘫𐘢 𐙝? 𐙞?𐘸𐘫 𐙝?𐘀𐘫 ? 𐘂𐘀𐘘 𐙝�
 A309b-?-•pe₂-pu-pi A309a-? A309b-?-ki-pu A309a-?-da-pu ? pa-da-ru A309a-ju-ki A309a-ri-ju A309a-? VIR A309c-ri-da-?-ju A309c-ri-ka-ru A309b-ri-?-wa-ju A309b-ri-ju-? A309b  
 
 TY 3a   𐘍𐙭 𐜓 𐝃 𐜋 [A514] 𐜌 𐝆 𐜗𐜋 𐝆 𐘇𐘬?? 𐜓𐜔 𐝂 𐜕𐜌 𐝆 𐙋 𐘇𐘀 𐜋𐜗 𐘺𐘇𐘬𐘮 𐙖 𐝂 𐘇𐙂𐘹𐚕 𐘸𐜖  
-za-A321 A618 A704 A610 A514 A611 ½ A622-A610 ½ a-duʳ-?-? A618-A619 A703 A620-A611 ½ AB122/OLIV a-da A610-A622 ko-a-duʳ-wa AB302/OLE A703 a-ku-tu-A361 AB67-A621  
+za-A321 A618 A704 A610 A514 A611 ½ A622-A610 ½ a-duʳ-?-? A618-A619 𐝂 A620-A611 ½ OLIVE a-da A610-A622 ko-a-duʳ-wa AB302/OLE 𐝂 a-ku-tu-A361 AB67-A621  
 
 TY 3b   𐘸𐘭𐘤 𐜗? 𐘢𐙂𐙀 𐜓𐜗𐙉𐜍 𐘂𐘻  
-ki-ri-si A622-? pi-ku-•zu A618-A622-AB120/GRA-A612 pa-mi  
+ki-ri-si A622-? pi-ku-•zu A618-A622-GRAIN-A612 pa-miᶻ  
 
 ZA 1a   𐛀 𐘸𐘙𐘍 𐘝𐘍  
 A516 ki-re-za FIC-AB17  
 
 ZA 1b   𐘡𐘻? 𐘁 𐙉  
-e-mi-? ro AB120/GRA  
+e-mi-? ro GRAIN  
 
 ZA 4a   𐘡 𐘢?𐘈 𐘱𐘄𐘱 𐘇𐘠𐘘 𐘱𐘂 𐘹𐘋𐘈 𐘿𐘤𐙀𐘡 [AB28b]𐘯𐙁𐘙 𐘤𐘢𐘸 𐘡𐙃 𐘾𐘆  
 AB38 pi-?-se ja-to-ja a-ti-ru ja-pa tu-me-se qe-si-•zu-e ib-nu-ma-re si-pi-ki e-*82 ka-di  
@@ -2287,19 +2292,19 @@ ZA 4b   [AB131]
 AB131/VIN  
 
 ZA 5a   𐘐𐙈 [A593] 𐘸𐘝𐙁 𐘵𐘳𐘝𐘍𐘈 𐘞𐘻𐘀𐘡  
-qif-dwo A593 ki-ni-ma o-ta-ni-za-se sa-mi-da-e  
+qi-dwo A593 ki-ni-ma o-ta-ni-za-se sa-mi-da-e  
 
 ZA 5b   [AB28b]𐘯𐙁𐘙 𐘤𐘢𐘸 𐙁𐘾𐘚𐘳  
 ib-nu-ma-re si-pi-ki ma-ka-i-ta  
 
 ZA 6a   𐙙𐘮𐘅 𐙑 𐘟𐘶𐘃𐘻 𐘚𐘈 𐙋𐙋 𐘚 𐘜𐘽 𐛭𐙋𐙘 𐘚𐘈  
-A305-wa-na AB171 •pe₂-ju-te-mi i-se AB122/OLIV-AB122/OLIV i pu₂-ra₂ A574-AB122/OLIV-A304 i-se  
+A305-wa-na AB171 •pe₂-ju-te-miᶻ i-se OLIVE-OLIVE i pu₂-ra₂ A574-OLIVE-A304 i-se  
 
 ZA 6b   𐘚𐙂𐘶𐘠[AB28b] 𐛭𐛿𐜁 𐙢𐘷 𐛭 𐘂𐘍 𐘚𐙁  
 i-ku-ju-ti-ib A574-A594-A596 A312-ta₂ A574 pa-za i-ma  
 
 ZA 7a   𐘉𐘶 𐘇𐘴𐘹 𐘇𐘙𐘹𐘻  
-u-ju a-ra-tu a-re-tu-mi  
+u-ju a-ra-tu a-re-tu-miᶻ  
 
 ZA 7b   𐘇𐙁  
 a-ma  
@@ -2308,16 +2313,16 @@ ZA 8   𐘸𐘴 𐘇𐘳𐘙 𐘝 𐙂𐘹𐘺𐘙 𐘇𐘭𐘝𐘳 𐘳𐘚𐘯
 ki-ra a-ta-re FIC ku-tu-ko-re a-ri-ni-ta ta-i-nu-ma-pa ma-ka-i-se da-i-pi-ta ka-i-ro  
 
 ZA 9   ?𐘯𐘠 𐘍? ?𐘴 𐚽 ? 𐘁𐘤𐘴 𐚽 𐘇𐘳𐘅? 𐚽 ?𐙁𐘶 𐘐 𐘣𐘴𐘙𐘻𐘃 𐘐  
-?-nu-ti za-? ?-ra A512 ? ro-si-ra A512 a-ta-na-? A512 ?-ma-ju AB21/OVISf wi-ra-re-mi-te AB21/OVISf  
+?-nu-ti za-? ?-ra A512 ? ro-si-ra A512 a-ta-na-? A512 ?-ma-ju EWE wi-ra-re-mi-te EWE  
 
 ZA 10a   𐘳𐘅𐘃 𐘂 𐘇𐙂𐘻𐘅 𐘇𐘳𐘅𐘃 𐘇𐘻𐘀𐘉 𐘇𐘬𐙂𐘻𐘅 𐘀𐘚𐘢𐘳 𐘬𐘙𐘍𐘈  
 ta-na-te AB03 a-ku-mi-na a-ta-na-te a-mi-da-u a-duʳ-ku-mi-na da-i-pi-ta du-re-za-se  
 
 ZA 10b   𐘮𐚖 𐘬𐘙𐘍𐘈 𐙎 𐘉𐘪 𐙁𐘍 𐙁𐘸𐘦𐘃 𐘞𐙁 𐘇𐘦 𐘇𐘻𐘳 𐘽𐘁𐘙 𐘂𐘱𐘙 𐘾𐙂𐘗𐘃 𐘳𐘬  
-wa-A362 du-re-za-se AB131/VINb u-•pu₃ ma-za ma-ki-de-te sa-ma a-de a-mi-ta ra₂-ro-re pa-ja-re ka-ku-ne-te AB59-AB51  
+wa-A362 du-re-za-se VINE u-•pu₃ ma-za ma-ki-de-te sa-ma a-de a-mi-ta ra₂-ro-re pa-ja-re ka-ku-ne-te AB59-AB51  
 
 ZA 11a   𐘆𐘆𐘺𐘴𐘋𐘷 𐛀𐛭 𐘴𐙁𐘤 𐘡𐙂𐘘 𐘶 𐙍𐛟 𐙂𐘂 𐛭 𐘢𐙠𐘇 𐙋  
-di-di-ko-ra-me-ta₂ A516-A574 ra-ma-si e-ku-ru AB65 AB131/VINa-A555 ku-pa A574 pi-•pe-a AB122/OLIV  
+di-di-ko-ra-me-ta₂ A516-A574 ra-ma-si e-ku-ru AB65 AB131/VINᵃ-A555 ku-pa A574 pi-•pe-a OLIVE  
 
 ZA 11b   𐘡𐘄𐘭 𐛀 𐘞𐙕𐘭 𐛭[A518] 𐘚𐘦 𐘴 𐙂𐘂 𐛭  
 e-to-ri A516 sa-A301-ri A574-A518 i-de AB60 ku-pa A574  
@@ -2332,19 +2337,19 @@ ZA 13   ?𐘲𐘂
 ?-su-pa  
 
 ZA 14   𐘋𐘸𐘆 𐘐𐙈 𐘫𐘝𐘾𐚗 𐘌𐘠𐘶 𐙂𐘢 𐘹𐘻𐘠𐘍𐘈 𐘂𐘯𐘿 𐘱𐘣  
-me-ki-di qif-dwo pu-ni-ka-A363 qa-ti-ju ku-pi tu-mi-ti-za-se pa-nu-qe ja-wi  
+me-ki-di qi-dwo pu-ni-ka-A363 qa-ti-ju ku-pi tu-mi-ti-za-se pa-nu-qe ja-wi  
 
 ZA 15a   𐘨𐙂𐘅 𐘞𐙍 𐘿𐘤𐙀𐘡 𐘚𐘠𐘝𐘞 [A507] 𐘻𐘍𐘈 [AB28b]𐘯𐙁𐘙 𐘤?𐘸 𐘱𐘞𐘕 𐘻𐘀𐘡 𐚘𐘥𐙁𐘈  
-•kah-ku-na AB31-AB131/VINa qe-si-•zu-e i-ti-ni-sa A507 mi-za-se ib-nu-ma-re si-?-ki ja-sa-mu mi-da-e A364-ke-ma-se  
+•kah-ku-na sa-VINᵃ qe-si-•zu-e i-ti-ni-sa A507 mi-za-se ib-nu-ma-re si-?-ki ja-sa-mu mi-da-e A364-ke-ma-se  
 
 ZA 15b   𐘾𐘆 𐙍 𐙂𐘁 𐙍𐛿  
-ka-di AB131/VINa ku-ro AB131/VINa-A594  
+ka-di VINᵃ ku-ro AB131/VINᵃ-A594  
 
 ZA 16   ?𐘤 𐘂𐘲 ? ?  
 ?-si AB03-AB58 ? ?  
 
 ZA 18a   𐘀𐘙𐙂 𐙂𐙭 𐛭𐛭𐜓𐙋  
-da-re-ku ku-A321 A574-A574-A618-AB122/OLIV  
+da-re-ku ku-A321 A574-A574-A618-OLIVE  
 
 ZA 18b   -  
 -  
@@ -2356,13 +2361,13 @@ ZA 20   ? 𐘬𐘙𐘍𐘈 𐘻?? 𐘤𐘃𐘹 𐘤𐘹 𐘃𐙌 𐘘𐙁𐘳�
 ? du-re-za-se mi-?-? si-te-tu si-tu te-•ʰo ru-ma-ta-se ku-ra  
 
 ZA 21a   ?𐘋 𐘢𐘕 𐙁 𐘃 𐘳𐘥 𐘂 𐘳𐙁𐘢 𐘇 𐙈𐘻  
-?-me pi-mu ma te ta-ke pa ta-ma-pi a dwo-mi  
+?-me pi-mu ma te ta-ke pa ta-ma-pi a dwo-miᶻ  
 
 ZA 21b   𐘚𐘀 𐘸 𐘞𐘭 ? ? 𐘋  
 i-da ki sa-ri ? ? me  
 
 ZA 22   𐘐𐘑 𐘴 𐘐 𐘬𐘶 𐘐  
-AB21/OVISf-AB21/OVISm ra AB21/OVISf du-ju AB21/OVISf  
+EWE-AB21/OVISm ra EWE du-ju EWE  
 
 ZA 23   𐘃𐘃 𐘻𐘙  
 te-te mi-re  
@@ -2377,13 +2382,13 @@ ZA 25   ?
 ?  
 
 ZA 26a   𐘤𐘃 𐘆𐘆 𐘐 𐘱𐘸 ?  
-si-te di-di AB21/OVISf ja-ki ?  
+si-te di-di EWE ja-ki ?  
 
 ZA 26b   𐘐  
-AB21/OVISf  
+EWE  
 
 ZA 27   𐘆𐘸 𐘵𐘻  
-di-ki o-mi  
+di-ki o-miᶻ  
 
 ZA 28   𐛭  
 A574  
@@ -2404,4 +2409,4 @@ ZA 33   -
 -  
 
 ZA Wc 2   𐘇𐘠𐘾 𐘇𐘬𐘺𐘻 ?  
-a-ti-ka a-duʳ-ko-mi ?  
+a-ti-ka a-duʳ-ko-miᶻ ?  

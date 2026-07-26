@@ -39,10 +39,11 @@ z-	𐀼	za 	𐀽	ze 	𐀿	zo		𐁙	zu
 
 R/L S/Š P/B C/Z series are collapsed W≈V≈F  
 
-𐙂𐘁 KU-RO kuro 𓎟 [[total]] only deciphered word, see there 𒌦 >  𒄥 ∼ 𒄨 ≈ 𒆗 𒉣  
+𐙂𐘁 KU-RO ≠ 𐝁 kuro 𓎟 [[total]] only deciphered word, see there 𒌦 >  𒄥 ∼ 𒄨 ≈ 𒆗 𒉣  
 𐘺𐘘 ko-ru koru ≈ kuro But without number at end of document 
 𐀓𐀱𐀞	ku-su-pa	ξύμπαν > σύμπαν	whole  (co)sympan  
-𐘞𐘽 sa-ra₂ 
+𐘞𐘽 sa-ra₂  before quantities
+
 
 Linear-A sign list | Linear-B after devider  :  
 
@@ -51,7 +52,7 @@ Linear-A sign list | Linear-B after devider  :
 𐘃 𐝠 𐚎 𐘄 𐘅 𐘆 𐘇 𐘘 𐚿 𐚴 𐘈 𐘤 𐘙 𐘚 𐘛 𐙊 𐘩 𐘝 𐙴 𐙋 𐚕 𐛃 | 𐀳 𐀵 𐁀 𐀀 𐀇 𐀂 𐀙 𐀩 𐀚 𐀛 𐃓 𐀬 𐀮 𐂐 𐁅 𐀗 𐂕 𐂏 𐂒 𐀦 𔘼 𔕭  
 𐘶 𐘻 𐘼 𐙧 𐚋 𐚉 𐙆 𐘊 𐚈 𐚒 𐚝 𐛀 𐚗 𐚘 𐚂 𐙃 𐙗 𐙨 𐝦 𐝧 𐜙 𐜚 𐜛 | 𐀍 𐀈 ≠ 𐀰 ≈ 𐀡 ≈ 𐘊 ≠ 𐙰 𐁈 𐃊 𐂦 𐀖 𐂕 𐂏 𐂒 𐀓 𐁁 𐀮 𐂩  
 𐙖 𐙸 𐝃 𐙰 𐙽 𐙺 𐝅 𐘭 𐜏 𐜑 𐘴 𐝢 𐝥 𐙕 𐛝 𐜈 𐜟 𐚵 𐛁 𐛔  𐛓 𐚞 | 𐀍 𐀨 𐀽  
-𐜌 𐜉 𐜊 𐜋 𐜍 𐜎 𐜒 𐜏 𐜉 𐜐 𐜑 𐜘 𐜗 𐜞 𐜓 𐜔 𐜕 𐜖  
+𐜌 𐜉 𐜊 𐜋 𐜍 𐜎 𐜒 𐜏 𐜐 𐜑 𐜘 𐜗 𐜞 𐜓 𐜔 𐜕 𐜖  
 𐛌 𐘷 𐚜 𐘿 𐚸 𐘆 𐘺 𐙲 𐙱 𐘌 𐘍  𐙹 𐙭 𐚅 𐚇 𐙵 𐙉 𐘅 𐘄 𐘎 𐙘 𐜝 𐚙 𐜜 𐙢 𐙜 𐚍 | 𐃉 𐃋 𐀒 𐁃 𐀣 = 𐘌 𐀼 𐀿  
 𐙊 𐙉 𐛬 𐛭 𐛟 𐛱 𐛮 𐛯 𐛰 𐛲 𐛳 𐛴 𐛵 𐛶 𐛷 𐛸 𐛹  
 𐘥 𐘨 𐘧 𐘬 𐛍 𐚊 𐙚 𐙇 𐛧 𐛨 𐛩 𐛪 𐛫 𐙣 𐙤 𐙥 𐘤 𐙂 𐙙 𐛤 | 𐀭 𐀋 𐁅 𐂛 𐁔 𐂀 𐀪 𐁐 𐁑 𐂁 𐀺 𐃇 𐃘 𐃆 𐃈  
@@ -104,21 +105,30 @@ Linear-A sign list | Linear-B after devider  :
 𐙛 ⇔ 𐙯·𐘂 •sip  
 𐙯 ⇔ 𐙯·𐙫 𐘢 PI 𐀠 pi  
 𐙯 ⇔ 𐀴 ti 𓏏 t  
-𐘐 ewe? αἶγες? ⲱⲛϧ? sheep capre?  ⇔  𐘏 qi∼goat | 𐘑 bock  | 𐚽 she-goat| 𐘏 qi ∼ 𐘕 cattle  
+𐘐 OVISf ewe αἶγες? ⲱⲛϧ? sheep capre?  ⇔  𐘏 qi∼goat | 𐘑 bock  | 𐚽 she-goat| 𐘏 qi ∼ 𐘕 cattle  
 
 𐘬 DU dude ⇔ 𐂁 𐂩 ?  
 
 prefix and suffix signs are ignored since they may be [[determinant]]s  
 Other signs which do not appear within known words yet but fit the matrix nicely:  
 
-# Free standing
-## Syllabic double use
+# DOUBLE use syllabic / free
 𐘝 NI 𐀛 ni νικύλεον "fig" accepted value ni, but when often standing alone read as FIC/FICUS 
 𐘃 te 𐀳 te ⇔ three 𐂷 •tree  
+𐙢 ≈ 𐘦 DE 𐘠 TI  𐀴	ti other tree? dagger => •de₂ •dæ ?
 𐙓 •ur 𒌷 city/palace/...? cargo@boat? 𐛥 𐙓𐙅  𐁜 󴏼 𓏘·𓊟 [[𓊛]] boat 𐛦
 𐘁 ro roe ≈ 𒇻 ram / deer 𓃴 𔑳 𔑴  𔑵 	rú ru@ Anatolian HT 23b passt nicht!   𐘝𐘴 𐙗 𐝁 𐙖 𐝁 𐛚 𐘕 𐘫 𐚹 ? 𐘡 (𐙖 = oil)
 𐝁 •1/3 part of numeric series  𐝁𐝁 𐝍 ? 𐝑 𐝒 𐝎 𐚶 𐚳 𐜋 
-𐘼 ze 𐀽 ZE ?
+𐘼 ze 𐀽 ZE ? ≈ 𐘻 mi !?!
+𐙎 VINE 𐀷 wa 𐘮	WA 𐀸 we 𐘽•WR taken we 
+
+# Free standing
+𐙩 𐜡 𐛕 in  𐙊𐙋𐙎𐙩 GRAIN-OLIVE-VINE-A317
+𐙊
+𐙋
+𐙢
+𐙩 GRAIN-OLIVE-VINE-A317
+𐙜 female somethings together with. 
 
 # suggested matches
 
@@ -143,6 +153,9 @@ Since the syllabic correspondence between Linear-A and [[Linear-B]] seems near p
 𐀟 pe 𐙠 •PE ⇔ 𐚓 𐚀 ⇔  
 𐘟 𜑾 PA 𜑿  𜑹  
 𐘊 PO 𐚒 P 𜎮  
+𐙦 ≈ 𐀉 du ?
+𐙦 ≈ 𐀢	pu  𐘫 PU 𒉻 PAD ≈ 𒃻 ? 
+𐙦 ≈ 𓆰 cane?
 𐙦 𜎑 𜎏 𜎎 SO / MO ?  
 𐝆 𓐞 ½  ⇔ 𓐝 𓂋 mere / meso  
 
@@ -203,6 +216,7 @@ Refinements:
 𐘉 ≈ H open  
 𐘇 longer shaft and curved blades 󲀹 󲀸 ☑  
 𐄈 ≈ ¦ ⇔ 𐄊!  
+𐘗 often has a squiggly line <> 𐀝
 𐘥 ≈ 𒊑	𒀸 disconnects other lines, so 1+6 strokes 󳻄 󳻖 𓆣 vs 󲂂 󲏊 󲋜 󲋞 󲏶 🕷  
 𐘭 ≈ 𓂾 with dot (knee) in middle  
 𐙗 ≈ 𐂒 CYP cyperus looks much like the Linear-B form 𐂒 not 𐙗 similar to 𐀗  
@@ -266,10 +280,10 @@ Numbers
 ⅟ ½ ⅓ ⅔ ¼ ¾ ⅕ ⅖ ⅗ ⅘ ⅙ ⅚ ⅐ ⅛ ⅜ ⅝ ⅞  
 
 𐝐  𐝃 𐙽 𐘭 𐝅 in 𐛴 𐛵 𐛶  
-𐝆 1/2 ½  𐝆𐙕 ?  󲉟 󲅈 󲅉 󲍔  
+𐝆 1/2 ¹⁄₂ ½  𐝆𐙕 ?  󲉟 󲅈 󲅉 󲍔  
 _ 1/3  𐝁?  <<< 
 𐝃 1/4 ¼
-𐝂 1/5 ⅕ ≠ 𐀸 𐘽  
+𐝂 1/5 ¹⁄₅ ⅕ ≠ 𐀸 𐘽   MINA
 𐝀 1/6		󲉵 󲆚  
 𐝅 1/7 ?  󲆥 󲈾 󲈿  
 𐝄 1/8  󲀵 󲀶 󲈲 󲈬 󲈹 󲀷 󲈷 󲈰 󲈱  
@@ -295,7 +309,7 @@ _ 1/3  𐝁?  <<<
 𐄇 one '1' an article 'a' may often well be word separator  
 
 𐙲 free standing ≈ 
-𐙉 GRA 𐂎 GRA "grain" 𐙯 𐘢 󲅼 , units of measurement:  
+𐙉 GRA 𐂎 GRA "grain" 𐙯 𐘢 󲅼 , units of measurement capacity 𓎡𓆼 [[kilo]] rations :  
 𐛭 𐛴  𐛵	𐛶	𐛷	𐛸	𐛹  …  
 Through extension, the following might denote numbers too: 𐘀 𐘯 𐘿 𐙂  
 𐛬  𐙉𐘀 GRA+DA ?  
@@ -354,11 +368,16 @@ On the other hand:
 𐚎  𐝇·𐝇 ?  
 𐙫 	𐘇 NU  
 
-
+𐙱 𐘌 QA₂
 𐚻 𐙱 𐘫 QA₂PU  𐘍𐘫 ZA.PU ? 𐙹  
 𐚼 𐘌𐘫𐘙 QA₂PU·RE  
+𐚹 	 QA₂·RE  
+𐚺
+𐚖 ?
 
 𐜡 𐙩𐘸 .ki 
+
+𐛚
 
 𐜇 𐙓𐙂 •uru.ku [[kar]] 𒌷
 𐜥  𐙓𐙽 •uru.jo ≈ jarmo ?
@@ -371,26 +390,37 @@ On the other hand:
 consonant series:  
 
 𐙖 OLE 𐂐	LB122 OLIVE oil  
-𐜊 		𐙖𐘇 OLE+A  
-𐜎  𐙖𐘡 OLE+E  
-𐜋  𐙖𐘉 OLE+U (sic?)  
-𐜓  𐙖𐘸 OLE+KI  
-𐜉  𐙖𐘆 OLE+DI  
-𐜋  𐙖𐝁 OLE+RO vs 'U' !?  
-𐜋  𐙖𐝇  
-𐜌  
+𐜉 	LA608	OLE+DI 𐙖𐘆
+𐜊 	LA609	OLE+A 𐙖𐘇
+𐜋 	LA610	OLE+RO 𐙖𐘁 ≠ 𐙖𐝁 ⅓ vs 𐙖𐘉 OLE+U (sic) !?  
+𐜌 	LA611	OLE+OVISf 	𐙖𐘐 OLE+EWE ƒ??
+𐜍 	LA612	OLE+NE 𐙖𐘗
+𐜎 	LA613	OLE+E 𐙖𐘡
+𐜏 	LA614	OLE+RI 𐙖
+𐜐 	LA615	OLE+TA 𐙖𐘳
+𐜑 	LA616 	OLE+RA 𐙖𐘴 
+𐜒	LA617	OLE+KI 𐙖𐘸
+𐜓	LA618	OLE+KI 𐙖𐘸
+𐜔 	LA619	OLE+KI+U 𐙖𐘸𐘉
+𐜕 	LA620	OLE+KI+ME 𐙖𐘸
+𐜖 	LA621	OLE+TU 𐙖𐘹
+𐜗 	LA622	OLE+MI 𐙖𐘻 ≈ 𐘼	ZE 𐙚ƒ
+𐜘 	LA623	OLE+QE+DI 𐙖𐘿𐘆
+𐜞
+
+
+
 
 𐝃 𐙽 𐘭 𐝅 in 𐛴 	𐛵 𐛶  
 𐘭 𐝃·𐘴 𐜑 ☑  
 𐜏 𐀽 𐀨 ☑  
-𐙖 𐙸 𐝃 𐘭 𐜑 𐘴 arm :  
-𐜉 𐜊	𐜋	𐜍 	𐜎	𐜍 	𐜎 𐜏 𐜉 𐜐 𐜑 𐜗 𐜞  
+𐙖 𐙸 𐝃 𐘭 𐜑 𐘴 arm :𐙖 𐙸 OLE 𓂢 Elle OLIVE/OIL 
+𐜉 𐜊	𐜋	𐜍 	𐜎	𐜍 	𐜎 𐜏 𐜐 𐜑 𐜗 𐜞  OL·DI OL·RU OL·PA ... 𓂝 𓂞 𓂡 𓂠 𓂦 𓂟 𓂤 𓂢 ?
 𐜒 𐜓 𐜔 𐜕  
 𐜖 𐜘 𐜌  
 𐘈 𐝡 𐚴  
 𐘈 SE 𐀮 se 𐀰 so 𐙰 •ŠOP 𓋴π ϣⲱⲃϣ 𓂡 šōbš 𒆏 GÙB  
 𐚿 𐘘 𐘙 𐙴 𐘤 ≈ 𐙂 KU  
-𐙖 𐙸 OLE 𓂢 Elle?  
 𐘤 𐘘 𐘙 𐘚 𐘛  𓂧 𓂨 𓂬 𐘤 ≈ 𐙂 KU :  
 𐙅 𔗧 ka 𔐾 ká 𓂧 cheiro  
 𐘶 𐚋 𐚉 𐙽 	𐚝 𐚘 𐙧 𐙅  𓂝 𓂞 𓂡 𓂠 𓂦 𓂟 𓂤 𓂢  ?  
@@ -412,7 +442,8 @@ consonant series:
 𓎃 𓎄 𓋹 sank  
 𓎛 𓎝 𐠦 #ro  
 
-𐙘 𐘎 𐜝 𐚙 𐜜 𐙣 	𐙤 	𐙥  
+𐙘 part of 'olive' list:  𐜉 𐄉 𐙘 𐄏 𐙋 𐄐𐄉 OL·DI 3 •zo₂ 9 OLIVE 13 
+𐙘 𐘎 𐜝 𐚙 𐜜 𐙣 	𐙤 	𐙥   𐀴	ti	𐀵	to 𐘄	TO	𐘹	TU 𐘎	 ZO •zo₂    [[𒋾]] TIʳ tîr [[𒉼]] تیر tir তীর tīr [[𓌕]] til₃ ⇔ 𓉻 dart  
 𐙗 𐜙 	𐜚 𐜛 	𐙨 	𐝦 𐝧 𐚘 𐚈  
 𐙎 •JO 𐙏 •JU yard 𐂸 𐀎 ju 𐙍  
 𐘮 wa ward wanax wohn port 𓊪 𒇥 pool ⇔ abstract!  
@@ -435,7 +466,7 @@ consonant series:
 
 
 𐙒 𐝤  𐜃 	𐜄 	𐜅 	𐜆 HIDEs  
-𐛘 	𐛙 	𐛚 	𐛛 	𐛜 vs 𐙔  
+𐛘 	𐛙 	𐛚 	𐛛 	𐛜 vs 𐙔     𐛚 MI+JA+RU
 𐚠  𐜧  𐚡  	𐜨 	𐜩 	𐜪 	𐜫	𐚠𐝃 𐚡𐘘 𐚡𐘴 𐚡𐙘  
 𐚥 𐚧		𐚦 𐜯 𐚱 𐜵  
 
@@ -724,10 +755,10 @@ a-na-ne ananéo "renew"
 𐙖	LA302 A302 AB302
 𐙗	LA303 A303 AB303
 𐙘	LA304 A304 AB304
-𐙙	LA305 A305 AB305
+𐙙	LA305 A305 AB305 ≈ 𐙂
 𐙚	LA306 A306 AB306
 𐙛	LA307 A307 AB307
-𐙜	LA308 A308 AB308
+𐙜	LA308 A308 AB308 *308 
 𐙝	LA309A A309A AB309A
 𐙞	LA309B A309B AB309B
 𐙟	LA309C A309C AB309C
@@ -820,16 +851,22 @@ a-na-ne ananéo "renew"
 𐚶	LA504 A504 AB504
 𐚷	LA505 A505 AB505
 𐚸	LA506 A506 AB506
+𐘋𐙍	LA507	AB013+AB131A
 𐚹	LA508 A508 AB508
 𐚺	LA509 A509 AB509
 𐚻	LA510 A510 AB510
 𐚼	LA511 A511 AB511
 𐚽	LA512 A512 AB512
 𐚾	LA513 A513 AB513
+𐘗𐘸	LA514	AB024+AB067
 𐚿	LA515 A515 AB515
 𐛀	LA516 A516 AB516
+𐘚𐙉𐘂	LA517	AB028+AB120+AB003
+𐘚𐙋	LA518	AB028+AB122
+𐘚𐙕	LA519	AB028+A301
 𐛁	LA520 A520 AB520
 𐛂	LA521 A521 AB521
+𐘞𐙍	LA522	AB031+AB131A
 𐛃	LA523 A523 AB523
 𐛄	LA524 A524 AB524
 𐛅	LA525 A525 AB525
@@ -840,6 +877,7 @@ a-na-ne ananéo "renew"
 𐛊	LA530 A530 AB530
 𐛋	LA531 A531 AB531
 𐛌	LA532 A532 AB532
+𐘤𐙗	LA533	AB041+A303
 𐛍	LA534 A534 AB534
 𐛎	LA535 A535 AB535
 𐛏	LA536 A536 AB536
@@ -849,7 +887,9 @@ a-na-ne ananéo "renew"
 𐛓	LA540 A540 AB540
 𐛔	LA541 A541 AB541
 𐛕	LA542 A542 AB542
+𐘷𐙗	LA543	AB066+A303
 𐛖	LA545 A545 AB545
+𐘸𐙁𐘘	LA546	AB067+AB080+AB026
 𐛗	LA547 A547 AB547
 𐛘	LA548 A548 AB548
 𐛙	LA549 A549 AB549
@@ -861,11 +901,21 @@ a-na-ne ananéo "renew"
 𐛟	LA555 A555 AB555
 𐛠	LA556 A556 AB556
 𐛡	LA557 A557 AB557
+𐙁𐘘	LA558	AB080+AB026
 𐛢	LA559 A559 AB559
+𐙁𐘘	LA560	AB080+AB026
+𐙁𐘘𐘋	LA561	AB080+AB026+AB013
+𐙁𐘘𐘋	LA562	AB080+AB026+AB013
 𐛣	LA563 A563 AB563
 𐛤	LA564 A564 AB564
 𐛥	LA565 A565 AB565
 𐛦	LA566 A566 AB566
+𐙇	LA567	A100-102
+𐛧	LA568
+𐛨	LA569
+𐛩	LA570
+𐛪	LA571
+𐛫	LA572
 𐛧	LA568 A568 AB568
 𐛨	LA569 A569 AB569
 𐛩	LA570 A570 AB570
@@ -888,18 +938,24 @@ a-na-ne ananéo "renew"
 𐛺	LA587 A587 AB587
 𐛻	LA588 A588 AB588
 𐛼	LA589 A589 AB589
+𐙍𐘤	LA590	AB131A+AB041
 𐛽	LA591 A591 AB591
 𐛾	LA592 A592 AB592
+𐙍𐘲	LA593	AB131A+AB058
 𐛿	LA594 A594 AB594
 𐜀	LA595 A595 AB595
 𐜁	LA596 A596 AB596
+A597 𐄍 / 𐄖 7/70 !
+𐙍𐙉	LA597	AB131A+AB120
 𐜂	LA598 A598 AB598
 𐜃	LA600 A600 AB600
 𐜄	LA601 A601 AB601
 𐜅	LA602 A602 AB602
 𐜆	LA603 A603 AB603
 𐜇	LA604 A604 AB604
+𐙕𐘽	LA605	A301+AB076
 𐜈	LA606 A606 AB606
+𐙕𐚋	LA607	A301+A351
 𐜉	LA608 A608 AB608
 𐜊	LA609 A609 AB609
 𐜋	LA610 A610 AB610
@@ -917,21 +973,32 @@ a-na-ne ananéo "renew"
 𐜗	LA622 A622 AB622
 𐜘	LA623 A623 AB623
 𐜙	LA624 A624 AB624
+𐙗𐝂𐙘𐘂	LA625	A303+A703+A304+AB003
 𐜚	LA626 A626 AB626
 𐜛	LA627 A627 AB627
 𐜜	LA628 A628 AB628
 𐜝	LA629 A629 AB629
-𐜞	LA634 A634 AB634
-𐜟	LA637 A637 AB637
-𐜠	LA638 A638 AB638
-𐜡	LA640 A640 AB640
-𐜢	LA642 A642 AB642
+𐙘𐘂𐙗𐝂	LA630	A304+AB003+A303+A703
+𐙘𐘂𐙨𐝂	LA631	A304+AB003+A316+A703
+𐙘𐙗	LA632	A304+A303
+𐙘𐙗	LA633	A304+A303
+𐜞	LA634 ≈ 𐜗 not  A306+MI ƒ
+𐙚𐙇𐙛	LA635	A306+A100-102+A307
+𐙚𐙗𐝃	LA636	A306+A303+A704
+𐜟	LA637
+𐜠	LA638
+𐙨𐘁𐙍	LA639	A316+AB002+AB131A
+𐜡	LA640
+𐙩𐘸𐙺	LA641	A317+AB067+A334
+𐜢	LA642
 𐜣	LA643 A643 AB643
 𐜤	LA644 A644 AB644
 𐜥	LA645 A645 AB645
 𐜦	LA646 A646 AB646
-𐜧	LA648 A648 AB648
+𐚈𐙗	LA647	A348+A303
+𐜧	LA648 A648 AB648 ≈ A401 𐚡
 𐜨	LA649 A649 AB649
+𐚡𐘇	LA650	A401+AB008
 𐜩	LA651 A651 AB651
 𐜪	LA652 A652 AB652
 𐜫	LA653 A653 AB653
