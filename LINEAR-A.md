@@ -12,7 +12,7 @@ A-	𐘇	A		𐘡	E		𐘚	I		𐘵	O	𐘉	U		𐙆
 D-	𐘀	DA	𐘦	DE	𐘆	DI 	𐚋•DO	𐚩	DU₂  
 J-	𐘱	JA	𐘧	JE	𐙎	•JI	𐙽•JO	𐙏•JU  
 K-	𐘾	KA	𐘥	KE	𐘸	KI 	𐘺	KO	𐙂	KU  
-M	𐙁	MA	𐘋	ME	𐘒	MI 	𐙗•MO	𐘕	MU  
+M	𐙁	MA	𐘋	ME	𐘻	MI 	𐙗•MO	𐘕	MU 
 N-	𐘅	NA	𐘗	NE!	𐘝	NI 	𐘩	nwa	𐘯	NU  
 P-	𐘂	PA	𐙠•PE	𐘢	PI 	𐘊	PO	𐘫	PU  
 Q-	𐘌	QA	𐘿	QE	𐘏	QI 	𐙴	•QO	/QU  
@@ -42,7 +42,8 @@ R/L S/Š P/B C/Z series are collapsed W≈V≈F
 𐙂𐘁 KU-RO ≠ 𐝁 kuro 𓎟 [[total]] only deciphered word, see there 𒌦 >  𒄥 ∼ 𒄨 ≈ 𒆗 𒉣  
 𐘺𐘘 ko-ru koru ≈ kuro But without number at end of document 
 𐀓𐀱𐀞	ku-su-pa	ξύμπαν > σύμπαν	whole  (co)sympan  
-𐘞𐘽 sa-ra₂  before quantities
+𐘞𐘽 sa-ra₂  before quantity (lists) 𐘞𐘽 𐙉 𐄋  𐘞𐘽 𐙗 𐄊 
+𐘞𐘘 𐄑 sa-ru (mostly 20;) / 𐘾𐘞𐘘 𐄌
 
 
 Linear-A sign list | Linear-B after devider  :  
@@ -87,7 +88,7 @@ Linear-A sign list | Linear-B after devider  :
 𐝥 looks like wavy flag ≈ 𐊥 /r/ @ Carian  
 𐝥 𔖰 𔖲 ra @ [[Anatolian]]  
 𐝥 𐙕  •R / •L ⇔ 𐀪 ri 𒇽 LÚ  
-𐘴 𐝢  RA / LA  
+𐘴 𐝢  RA / LA  <> 𐀖 𐘻 mi ≠ 𐘼 𐀽 ze
 
 𐘬 •ri *du* why is the 'almost accepted value' •du?
 𐚌 𐙪 •RI 𐀪 𐂀 ri 𓎝 𓎛 𐠦 #ro or :  
@@ -119,7 +120,7 @@ Other signs which do not appear within known words yet but fit the matrix nicely
 𐙓 •ur 𒌷 city/palace/...? cargo@boat? 𐛥 𐙓𐙅  𐁜 󴏼 𓏘·𓊟 [[𓊛]] boat 𐛦
 𐘁 ro roe ≈ 𒇻 ram / deer 𓃴 𔑳 𔑴  𔑵 	rú ru@ Anatolian HT 23b passt nicht!   𐘝𐘴 𐙗 𐝁 𐙖 𐝁 𐛚 𐘕 𐘫 𐚹 ? 𐘡 (𐙖 = oil)
 𐝁 •1/3 part of numeric series  𐝁𐝁 𐝍 ? 𐝑 𐝒 𐝎 𐚶 𐚳 𐜋 
-𐘼 ze 𐀽 ZE ? ≈ 𐘻 mi !?!
+𐘼 ze 𐀽 ZE ? ≈ 𐘻 mi 𐀖 MI !?!
 𐙎 VINE 𐀷 wa 𐘮	WA 𐀸 we 𐘽•WR taken we 
 
 # Free standing
@@ -167,7 +168,7 @@ Since the syllabic correspondence between Linear-A and [[Linear-B]] seems near p
 
 
 Linear A sits firmly in the context of contemporary writing systems:  
-𒉺 PA 𐠞 pa 𐘂 PA 𐀞 pa 𐎔 PA π pi 𐎲	B		( Mesopotamian, Aegean…, Ugaritic, [[Anatolian]] [[Elamite]] )  
+𒉺 PA 𐠞 pa 𐘂 PA 𐀞 pa 𐎔 PA π pi 𐎲	B		( Mesopotamian, Ugaritic, [[Anatolian]] [[Elamite]] )  
 
 The semantics can often be explained much earlier than the phonetics or the underlying  	LAnguage.  
 Many animal [[gender]] series are identical to [[Linear-B]] :  
@@ -219,7 +220,7 @@ Refinements:
 𐘗 often has a squiggly line <> 𐀝
 𐘥 ≈ 𒊑	𒀸 disconnects other lines, so 1+6 strokes 󳻄 󳻖 𓆣 vs 󲂂 󲏊 󲋜 󲋞 󲏶 🕷  
 𐘭 ≈ 𓂾 with dot (knee) in middle  
-𐙗 ≈ 𐂒 CYP cyperus looks much like the Linear-B form 𐂒 not 𐙗 similar to 𐀗  
+𐙗 ≈ 𐂒 ≈ 𐙨 CYP cyperus looks much like the Linear-B form 𐂒 not 𐙗 similar to 𐀗   𐙨 𐝦 𐝧 𐜙 𐜚 𐜛 𐙗 •GRAIN₂
 𐙭 ≈ 𓄡 / 𓏇 180° with two strikes and line below  
 𐙀 ≈ 𓄡 / 𓏇 180° with two strikes and line below  
 𐙋 ≈ 󲆆 󲉥 …  in https://lineara.xyz/charts/ even though we have 𐙋 ≈ 󲇖 󲄓 󲄕 … in [[Cretan]] split?  
@@ -279,34 +280,40 @@ Numbers
 # Fractions 𓂋 󳚢 󳚣 󳚤 󳚥 󳚦 󳚧 󳚨 󳚩 󳝧 󲀊
 ⅟ ½ ⅓ ⅔ ¼ ¾ ⅕ ⅖ ⅗ ⅘ ⅙ ⅚ ⅐ ⅛ ⅜ ⅝ ⅞  
 
+NO AGREEMENT on all the values of the signs yet!!
+| B 𐝁 | 1/12, 1/6, 1/10, 1/3 | current: 1/5 |
+| D 𐝂 | 2/3, 1/5 | current: 1/6 |
+| K 𐝇 | 1/16, <1/8 | 1/10 ? |
+| H 𐝅 | 1/3, 1/6, 3/10 | 1/16? |
+| A 𐝀 | ?  compare   𐝁 | B 1/5
+
+| Sign | Code | Proposed value | Assessment |
+|---|---|---:|---|
+| 𐝆 | J | 1/2 ½ | secure |
+| 𐝃 | E | 1/4 ¼ | secure | <>  𐝕 3/4 = 𐝆𐝃 = 𐝆 1/2 + 𐝃 1/4 ☑   
+| 𐝁 | B | 1/5 ⅕ | Strong |  <>  𐝍 𐝒 𐝁𐝁 ⅖   𐝀 ⁿ⁄₅ 𐝑  ⁿ⁄₅
+| 𐝂 | D | 1/6 ⅙ | Strong | in 𐝓=1/3 ≠ 𐀸 𐘽   MINA => 𐝂𐝂𐝂𐝂=2/3 (4/6)
+| 𐝄 | F | 1/8 ⅛ | secure |   𐝃𐝄 ³⁄₈ ( 1/4 + 1/8 ☑)  󲀵 󲀶 󲈲 󲈬 󲈹 ⅛  󲆴 󲆶 󲆷 󲈻 󲈳 󲈴 󲈭 󲉷 ⅜ 󲆵    󲀷 󲈷 ⅜  󲈰 󲈱  ⁴⁄₈ ƒ? 
+| 𐝓  | DD | 1/3 ⅓ | secure | 𐝂𐝂 1/6+1/6 ≠ 𐘽 "double mina"  
+| 𐝇 | K |  ?  | strongƒ! | ƒ! <> 𐝁 1/5 𐝍 2/5? 𐝀  n⁄5? 1/10
+| 𐝈 | L | 1/10 | Based on:
+| 𐝉 | L2 | 1/20 | Strong recent proposal |
+| 𐝊 | L3 | 1/30 | Probable |
+| 𐝋 | L4 | 1/40 | Probable |
+| 𐝌 | L6 | 1/60 | Probable | 𐝈𐝈  
+| 𐝀 | A | ⁿ⁄₅? | Tentative | 𐝀 1/6	 1/24ƒ?	󲉵 󲆚  
+| 𐝍 | W | perhaps BB = 2/5 | 𐝒 𐝁𐝁 𐝑
+| 𐝎 | X | perhaps AA = 1/12 | Tentative |
+| 𐝅 | H | 1/16 | Tentative | see 𐝃 ¼   󲆥 󲈾 󲈿  
+| 𐝏 | Y | unknown |  𐝔 ⅐ 𐝃 ¼ + 
+| 𐝐 | Ω | unknown | see 𐝆 ½  𐝄 ⅛   3/2  ?
+
+Old readings
 𐝐  𐝃 𐙽 𐘭 𐝅 in 𐛴 𐛵 𐛶  
-𐝆 1/2 ¹⁄₂ ½  𐝆𐙕 ?  󲉟 󲅈 󲅉 󲍔  
-_ 1/3  𐝁?  <<< 
-𐝃 1/4 ¼
-𐝂 1/5 ¹⁄₅ ⅕ ≠ 𐀸 𐘽   MINA
-𐝀 1/6		󲉵 󲆚  
-𐝅 1/7 ?  󲆥 󲈾 󲈿  
-𐝄 1/8  󲀵 󲀶 󲈲 󲈬 󲈹 󲀷 󲈷 󲈰 󲈱  
-𐝇 1/16  
-𐝕 3/4 ( 𐝆 1/2 + 𐝃 1/4 ☑ )  
-𐝃𐝄 ³⁄₈ ( 1/4 + 1/8 ☑)	󲆴 󲆵 󲆶 󲆷 󲈻 󲈳 󲈴 󲈭 󲉷  
-𐝁𐝁 𐝍 ?  
-𐝑  
-𐝒  
-𐝎  
-𐝏  
-𐝈  
-𐝉  
-𐝊  
-𐝋  
-𐝌  
-𐝈𐝈  
-𐝔  
 
-𐝓 ≈ 𐝂𐝂 ≠ 𐘽 "double mina"  
 
-𐄁 word separator may often well be 𐄙 100  
-𐄇 one '1' an article 'a' may often well be word separator  
+𐄁 word separator may often well be 𐄙 100 or 𐄁 one! 
+𐄇 one '1' an article 'a' may often well be word separator or 𐄁 may be one!!!
 
 𐙲 free standing ≈ 
 𐙉 GRA 𐂎 GRA "grain" 𐙯 𐘢 󲅼 , units of measurement capacity 𓎡𓆼 [[kilo]] rations :  
@@ -338,7 +345,7 @@ On the other hand:
 𐚽 𐘏𐘤 qi•cow [[capre]] cow ewe  
 𐘐 𐘏𐙛 qi.si [[capre]] sheep 𐘏𐀴 qi.ti  
 𐙭  𐙱·𐘂 … ?  
-𐙉 ≈ 𐙲 ≈ 𐘆 ≈ 𐘺 ≈ 𐙱 ≈ 𐘌 = 𐀣 ≈ 𐘍 = 𐀼	≈ 𐙹 ≈ 𐚇 ≈ 𐙵  !? :  
+𐙉 ≈ 𐙲 ≈ 𐘆 ≈ 𐘺 ≈ 𐙱 ≈ 𐘌 = 𐀣 ≈ 𐘍 = 𐀼	≈ 𐙹 ≈ 𐚇 ≈ 𐙵  𐙭 !? :  
 𐙉 ≈ 𐙲 ≈ 𐘆 ≈ 𐘺 ≈ 𐙱 ≈ 𐘌 = 𐀣 ≈ 𐘍 = 𐀼	≈ 𐙹 ≈ 𐚇 ≈ 𐙵  !? :  
 
 𐙉 GRA 𐂎 GRA "grain" 𐙯 𐘢 󲅼 , units of measurement:  
@@ -368,7 +375,7 @@ On the other hand:
 𐚎  𐝇·𐝇 ?  
 𐙫 	𐘇 NU  
 
-𐙱 𐘌 QA₂
+𐙱 𐘌 QA₂ 𐙭 QA₃
 𐚻 𐙱 𐘫 QA₂PU  𐘍𐘫 ZA.PU ? 𐙹  
 𐚼 𐘌𐘫𐘙 QA₂PU·RE  
 𐚹 	 QA₂·RE  
@@ -525,7 +532,7 @@ Signs of interest:
  	𐘧 					𐘪 	𐘫 	𐘬  
 
 
-Countables (signs appearing distinctly before numbers, after a word) :  
+Countables (signs appearing distinctly before numbers a word) :  
 𐙗 ≈ 𐂒 CYP  
 𐙉 GRA ⇔ 𐘌 QA  
 𐝃𐝉  
@@ -632,7 +639,7 @@ I-pi-na-ma Epinomis Ἐπινομίς On the  	LAws
 wi, we-a  Hittite adverbial suffix  
 a-na-ne ananéo "renew"  
 
-𐘇𐚋 A-du / A-do "add, adds-up-to" ⇔ Anatolian A-ru = "There are" (Hittite, Luwian, Hattic)  
+𐘇𐚋 A-du / A-do "add-up-to" ⇔ Anatolian A-ru = "There are" (Hittite, Luwian, Hattic)  
 
 𐘌𐘙𐘄 qa-re-to •quart 田 "field, lease of  	LAnd"  ≈ 𐀑𐀴𐀕𐀙 ki-ti-me-na kitimena @ Linar-B  
 
@@ -854,22 +861,22 @@ a-na-ne ananéo "renew"
 𐚶  	LA504	AB002+AB002	RO+RO	𐘁𐘁
 𐚷  	LA505	AB004+AB002	TE+RO	𐘃𐘁
 𐚸  	LA506	AB007+AB078	DI+QE	𐘆𐘿
-𐘋𐙍  	LA507	AB013+AB131A	ME+VINa	𐘋𐙍	decomposed ligature
+𐘋𐙍  	LA507	AB013+AB131A	ME+VINa	𐘋𐙍	adjoint
 𐚹  	LA508	AB016+AB027	QA+RE	𐘌𐘙
 𐚺  	LA509	AB016+AB027+AB050	QA+RE+PU	𐘌𐘙𐘫
 𐚻  	LA510	AB016+AB050	QA+PU	𐘌𐘫
 𐚼  	LA511	AB016+AB050+AB027	QA+PU+RE	𐘌𐘫𐘙
 𐚽  	LA512	AB021+AB041	OVIS+SI	𐘏𐘤
 𐚾  	LA513	AB022M+AB081	CAPm+KU	𐘔𐙂
-𐘗𐘸  	LA514	AB024+AB067	NE+KI	𐘗𐘸	decomposed ligature
+𐘗𐘸  	LA514	AB024+AB067	NE+KI	𐘗𐘸	adjoint
 𐚿  	LA515	AB027+AB009	RE+SE	𐘙𐘈
 𐛀  	LA516	AB028	I	𐘚	alias
-𐘚𐙉𐘂  	LA517	AB028+AB120+AB003	I+GRA+PA	𐘚𐙉𐘂	decomposed ligature
-𐘚𐙋  	LA518	AB028+AB122	I+OLIV	𐘚𐙋	decomposed ligature
-𐘚𐙕  	LA519	AB028+A301	I+*301	𐘚𐙕	decomposed ligature
+𐘚𐙉𐘂  	LA517	AB028+AB120+AB003	I+GRA+PA	𐘚𐙉𐘂	adjoint
+𐘚𐙋  	LA518	AB028+AB122	I+OLIV	𐘚𐙋	adjoint
+𐘚𐙕  	LA519	AB028+A301	I+*301	𐘚𐙕	adjoint
 𐛁  	LA520	AB028+A301	I+*301	𐘚𐙕
 𐛂  	LA521	AB031+AB023+AB081	SA+MU+KU	𐘞𐘕𐙂
-𐘞𐙍  	LA522	AB031+AB131A	SA+VINa	𐘞𐙍	decomposed ligature
+𐘞𐙍  	LA522	AB031+AB131A	SA+VINa	𐘞𐙍	adjoint
 𐛃  	LA523	AB037+AB008	TI+A	𐘠𐘇
 𐛄  	LA524	AB037+A412-VAS	TI+*412-VAS	𐘠𐚬
 𐛅  	LA525	AB038	E	𐘡	alias
@@ -880,7 +887,7 @@ a-na-ne ananéo "renew"
 𐛊  	LA530	AB041+AB013	SI+ME	𐘤𐘋
 𐛋  	LA531	AB041+AB013+AB067	SI+ME+KI	𐘤𐘋𐘸
 𐛌  	LA532	AB041+AB066	SI+TA2	𐘤𐘷
-𐘤𐙗  	LA533	AB041+A303	SI+*303	𐘤𐙗	decomposed ligature
+𐘤𐙗  	LA533	AB041+A303	SI+*303	𐘤𐙗	adjoint
 𐛍  	LA534	AB051	DU	𐘬	alias
 𐛎  	LA535	AB054+AB081	WA+KU	𐘮𐙂
 𐛏  	LA536	AB054+A312	WA+*312	𐘮𐙢
@@ -890,10 +897,10 @@ a-na-ne ananéo "renew"
 𐛓  	LA540	AB058+AB073	SU+MI	𐘲𐘻
 𐛔  	LA541	AB060+AB077	RA+KA	𐘴𐘾
 𐛕  	LA542	AB065+A317+AB078	JU+*317+QE	𐘶𐙩𐘿
-𐘷𐙗  	LA543	AB066+A303	TA2+*303	𐘷𐙗	decomposed ligature
+𐘷𐙗  	LA543	AB066+A303	TA2+*303	𐘷𐙗	adjoint
 𐘸  	LA544	AB067	KI	𐘸	alias
 𐛖  	LA545	AB067+AB023	KI+MU	𐘸𐘕
-𐘸𐙁𐘘  	LA546	AB067+AB080+AB026	KI+MA+RU	𐘸𐙁𐘘	decomposed ligature
+𐘸𐙁𐘘  	LA546	AB067+AB080+AB026	KI+MA+RU	𐘸𐙁𐘘	adjoint
 𐛗  	LA547	AB069+AB002	TU+RO	𐘹𐘁
 𐛘  	LA548	AB073+AB057	MI+JA	𐘻𐘱
 𐛙  	LA549	A548	*548	𐛘	alias
@@ -905,11 +912,11 @@ a-na-ne ananéo "renew"
 𐛟  	LA555	AB078+AB120+AB003	QE+GRA+PA	𐘿𐙉𐘂
 𐛠  	LA556	AB080	MA	𐙁	alias
 𐛡  	LA557	AB080+AB008	MA+A	𐙁𐘇
-𐙁𐘘  	LA558	AB080+AB026	MA+RU	𐙁𐘘	decomposed ligature
+𐙁𐘘  	LA558	AB080+AB026	MA+RU	𐙁𐘘	adjoint
 𐛢  	LA559	AB080+AB026	MA+RU	𐙁𐘘
-𐙁𐘘  	LA560	AB080+AB026	MA+RU	𐙁𐘘	decomposed ligature
-𐙁𐘘𐘋  	LA561	AB080+AB026+AB013	MA+RU+ME	𐙁𐘘𐘋	decomposed ligature
-𐙁𐘘𐘋  	LA562	AB080+AB026+AB013	MA+RU+ME	𐙁𐘘𐘋	decomposed ligature
+𐙁𐘘  	LA560	AB080+AB026	MA+RU	𐙁𐘘	adjoint
+𐙁𐘘𐘋  	LA561	AB080+AB026+AB013	MA+RU+ME	𐙁𐘘𐘋	adjoint
+𐙁𐘘𐘋  	LA562	AB080+AB026+AB013	MA+RU+ME	𐙁𐘘𐘋	adjoint
 𐛣  	LA563	AB080+AB080	MA+MA	𐙁𐙁
 𐛤  	LA564	AB081	KU	𐙂	alias
 𐛥  	LA565	AB086+AB188	*B086+*B188	𐙅𐙓
@@ -937,14 +944,14 @@ a-na-ne ananéo "renew"
 𐛺  	LA587	AB122+AB069	OLIV+TU	𐙋𐘹
 𐛻  	LA588	AB131A+AB004	VINa+TE	𐙍𐘃
 𐛼  	LA589	AB131A+AB031	VINa+SA	𐙍𐘞
-𐙍𐘤  	LA590	AB131A+AB041	VINa+SI	𐙍𐘤	decomposed ligature
+𐙍𐘤  	LA590	AB131A+AB041	VINa+SI	𐙍𐘤	adjoint
 𐛽  	LA591	AB131A+AB054	VINa+WA	𐙍𐘮
 𐛾  	LA592	AB131A+AB054	VINa+WA	𐙍𐘮
-𐙍𐘲  	LA593	AB131A+AB058	VINa+SU	𐙍𐘲	decomposed ligature
+𐙍𐘲  	LA593	AB131A+AB058	VINa+SU	𐙍𐘲	adjoint
 𐛿  	LA594	AB131A+AB060	VINa+RA	𐙍𐘴
 𐜀  	LA595	AB131A+AB060	VINa+RA	𐙍𐘴
 𐜁  	LA596	AB131A+AB077	VINa+KA	𐙍𐘾
-𐙍𐙉  	LA597	AB131A+AB120	VINa+GRA	𐙍𐙉	decomposed ligature
+𐙍𐙉  	LA597	AB131A+AB120	VINa+GRA	𐙍𐙉	adjoint
 𐜂  	LA598	AB131A+AB040	VINa+WI	𐙍𐘣
 𐙒  	LA599	AB180	*B180	𐙒	alias
 𐜃  	LA600	A804+A702	*804+1/3	𐝤𐝁
@@ -952,9 +959,9 @@ a-na-ne ananéo "renew"
 𐜅  	LA602	AB180+A702	*B180+1/3	𐙒𐝁
 𐜆  	LA603	AB180+A709	*B180+L	𐙒𐝈
 𐜇  	LA604	AB188+AB081	*B188+KU	𐙓𐙂 ≈ 𐙓 𐄁 𐘸𐘁 ≈ 𐛥
-𐙕𐘽  	LA605	A301+AB076	*301+RA2	𐙕𐘽	decomposed ligature
+𐙕𐘽  	LA605	A301+AB076	*301+RA2	𐙕𐘽	adjoint
 𐜈  	LA606	A301+A311	*301+*311	𐙕𐙡
-𐙕𐚋  	LA607	A301+A351	*301+*351	𐙕𐚋	decomposed ligature
+𐙕𐚋  	LA607	A301+A351	*301+*351	𐙕𐚋	adjoint
 𐜉  	LA608	A302+AB007	OLE+DI	𐙖𐘆
 𐜊  	LA609	A302+AB008	OLE+A	𐙖𐘇
 𐜋  	LA610	A302+AB010	OLE+U	𐙖𐘉
@@ -972,32 +979,32 @@ a-na-ne ananéo "renew"
 𐜗  	LA622	A302+AB073	OLE+MI	𐙖𐘻
 𐜘  	LA623	A302+AB078+AB007	OLE+QE+DI	𐙖𐘿𐘆
 𐜙  	LA624	A303+A703	*303+1/5	𐙗𐝂
-𐙗𐝂𐙘𐘂  	LA625	A303+A703+A304+AB003	*303+1/5+*304+PA	𐙗𐝂𐙘𐘂	decomposed ligature
+𐙗𐝂𐙘𐘂  	LA625	A303+A703+A304+AB003	*303+1/5+*304+PA	𐙗𐝂𐙘𐘂	adjoint
 𐜚  	LA626	A303+A704	*303+1/4	𐙗𐝃
 𐜛  	LA627	A303+A708	*303+1/16	𐙗𐝇
 𐜜  	LA628	A304	*304	𐙘	alias
 𐜝  	LA629	A304+AB003	*304+PA	𐙘𐘂
-𐙘𐘂𐙗𐝂  	LA630	A304+AB003+A303+A703	*304+PA+*303+1/5	𐙘𐘂𐙗𐝂	decomposed ligature
-𐙘𐘂𐙨𐝂  	LA631	A304+AB003+A316+A703	*304+PA+*316+1/5	𐙘𐘂𐙨𐝂	decomposed ligature
-𐙘𐙗  	LA632	A304+A303	*304+*303	𐙘𐙗	decomposed ligature
-𐙘𐙗  	LA633	A304+A303	*304+*303	𐙘𐙗	decomposed ligature
+𐙘𐘂𐙗𐝂  	LA630	A304+AB003+A303+A703	*304+PA+*303+1/5	𐙘𐘂𐙗𐝂	adjoint
+𐙘𐘂𐙨𐝂  	LA631	A304+AB003+A316+A703	*304+PA+*316+1/5	𐙘𐘂𐙨𐝂	adjoint
+𐙘𐙗  	LA632	A304+A303	*304+*303	𐙘𐙗	adjoint
+𐙘𐙗  	LA633	A304+A303	*304+*303	𐙘𐙗	adjoint
 𐜞  	LA634	A306+AB073	*306+MI	𐙚𐘻
-𐙚𐙇𐙛  	LA635	A306+A100-102+A307	*306+VIR+*307	𐙚𐙇𐙛	decomposed ligature
-𐙚𐙗𐝃  	LA636	A306+A303+A704	*306+*303+1/4	𐙚𐙗𐝃	decomposed ligature
+𐙚𐙇𐙛  	LA635	A306+A100-102+A307	*306+VIR+*307	𐙚𐙇𐙛	adjoint
+𐙚𐙗𐝃  	LA636	A306+A303+A704	*306+*303+1/4	𐙚𐙗𐝃	adjoint
 𐜟  	LA637	A307+A301	*307+*301	𐙛𐙕
 𐜠  	LA638	A307+A307	*307+*307	𐙛𐙛
-𐙨𐘁𐙍  	LA639	A316+AB002+AB131A	*316+RO+VINa	𐙨𐘁𐙍	decomposed ligature
+𐙨𐘁𐙍  	LA639	A316+AB002+AB131A	*316+RO+VINa	𐙨𐘁𐙍	adjoint
 𐜡  	LA640	A316+AB067	*316+KI	𐙨𐘸
-𐙩𐘸𐙺  	LA641	A317+AB067+A334	*317+KI+*334	𐙩𐘸𐙺	decomposed ligature
+𐙩𐘸𐙺  	LA641	A317+AB067+A334	*317+KI+*334	𐙩𐘸𐙺	adjoint
 𐜢  	LA642	A318	*318	𐙪	alias
 𐜣  	LA643	A330+AB001	*330+DA	𐙶𐘀
 𐜤  	LA644	A330+AB031	*330+SA	𐙶𐘞
 𐜥  	LA645	A337+AB188	*337+*B188	𐙽𐙓
 𐜦  	LA646	A341+AB039	*341+PI	𐚁𐘢
-𐚈𐙗  	LA647	A348+A303	*348+*303	𐚈𐙗	decomposed ligature
+𐚈𐙗  	LA647	A348+A303	*348+*303	𐚈𐙗	adjoint
 𐜧  	LA648	A400-VAS+AB053	*400-VAS+RI	𐚠𐘭
 𐜨  	LA649	A401-VAS	*401-VAS	𐚡	alias
-𐚡𐘇  	LA650	A401-VAS+AB008	*401-VAS+A	𐚡𐘇	decomposed ligature
+𐚡𐘇  	LA650	A401-VAS+AB008	*401-VAS+A	𐚡𐘇	adjoint
 𐜩  	LA651	A401-VAS+AB026	*401-VAS+RU	𐚡𐘘
 𐜪  	LA652	A401-VAS+AB060	*401-VAS+RA	𐚡𐘴
 𐜫  	LA653	A401-VAS+A304	*401-VAS+*304	𐚡𐙘
