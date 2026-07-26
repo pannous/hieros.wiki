@@ -25,7 +25,7 @@ R- 𐘴 RA 𐘙 RE 𐙕 •RI 𐝁𐘁RO  𐘘 RU 𐚵
 S- 𐘞 SA 𐘈 SE 𐙛•SI 𐙰•SO 𐘲 SU  
 T- 𐘳 TA 𐘃 TE 𐘠 TI 𐘄 TO  𐘹 TU  
 W- 𐘮 WA 𐘽•WR 𐘣 WI 𐙚•WO 𐚊•WU vir  
-Z- 𐘍 ZA 𐘼 ZE / ZI 𐘎 ZO  / ZU  
+Z- 𐘍 ZA 𐘼 ZE / ZI 𐘎 ZO  𐙀	•ZU   
 
 𐄇 𐄈 𐄌 𐝆 1/2 𐝕 1/4 [[numbers]]  
 
@@ -42,7 +42,7 @@ r- 𐀨 ra 𐀩 re 𐀪 ri 𐀫 ro 𐀬 ru
 s- 𐀭 sa 𐀮 se 𐀯 si 𐀰 so 𐀱 su  
 t- 𐀲 ta 𐀳 te 𐀴 ti 𐀵 to 𐀶 tu  
 w- 𐀷 wa 𐀸 we 𐀹 wi 𐀺 wo  
-z- 𐀼 za 𐀽 ze 𐀿 zo  
+z- 𐀼 za 𐀽 ze 𐀿 zo 𐁙	•zu 
 
 Slightly adjusted:  
 𐀀 Haᵐ 𐀁 Heᶴ 𐀂 Hyᵍ 𐀃 Hoⁿ 𐀄 Ḫuᵐ  
@@ -546,7 +546,7 @@ Zo
 𐀿	co/ka 𐀺𐀿=worko cross  
 𐀽	ze thir3? PAIR!! 𐀨R  zähne?  
 𐁙	ZU Zoon/Tier? 𐙀 cFR∼zFR 𐁉 saffron krokus knokus  
-𐁙 ZU 𐙀 see 󲈟 󲀅 𒅆  
+𐁙 ZU 𐙀 see 󲈟 󲀅 𒅆 ši 
 
 Special:  
 𐁌	twe tBo tibi TWO 2 tits  
@@ -588,7 +588,7 @@ Unknown / doubtful:
 𐁚	SWA SW! ≠ two Swain 22? ⇔ Mina!  
 𐁚	*82*  
 𐁛	*83*  
-𐁜	*86* boat   (  Kiefer ƒ @Vinka/Sumer )
+𐁜	*86* boat   (  𐛥 𐙓𐙅  𓏘·𓊟 [[𓊛]]  Kiefer ƒ @Vinka/Sumer )
 𐁝	*89* bed? 󴫿 󴫾 ℿ ≈ 𒈿 NA₂ NU₂ NUD 𒄑𒈿 night-bed 𒈪 ≈ 𓇯·𒐍 ≈ 𓇯·𓐁 ≈ 𓇲 ≈ 𓇰 ? 
 
 

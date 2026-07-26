@@ -22,6 +22,9 @@
 𒣫 MAGUR 󴏿
 𒣬 MAGUR 󴎥 󴎤 󴏼  <> embarque 󴎒 𓏘
 
+𐁜	*86* boat   (  𐛥 𐙓𐙅  𓏘·𓊟 [[𓊛]]  Kiefer ƒ @Vinka/Sumer )
+
+
 𓈖 <> नाव nāv नौका naukā ναῦς naûs
 
 [Beden](https://en.wikipedia.org/wiki/Beden) Beden-seyed Beden-safar  

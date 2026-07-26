@@ -39,7 +39,7 @@
 𒌋𒌋 [[sir]] 𒌋𒌋𒎌 ṣarani "kings"  
 
 𓇋 𓂝 𓎛 | moon | warxu @Akkadian 𓇋 𓎛 𓅆 waxing ☽ wake	✓! 
-𓇋 𓂝 𓎛 | moon | vahrᵘᵐ 𒌚 warḫum 
+𓇋 𓂝 𓎛 | moon | vahrᵘᵐ 𒌚 warḫum < pah 𐂵 𐙠 •PE 𐁓 𐀟 pe •PH φ ≈ 𐘟 𜑾 𜑿 pa  <> 𓆶 𒉿𒂖;𒁁𒌌 pi-el; be-ul	piel beul "year"
 𓇋 𓂝 𓎛 | moon | jꜥḥ יָרֵחַ yaréakh уйӑх ujăh ⴰⵢⵓⵔ ayur !
 𓇋 𓂝 𓎛 | moon |  آی ʾāy ай ay Turkish "moon" йүә yüə 月 yuè 
 𓇋 𓂝 𓎛 | moon | jꜥḥ <> •järäch <> ጨረቃ č̣äräḳa
