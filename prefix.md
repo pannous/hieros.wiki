@@ -93,7 +93,7 @@ see [[article]]s
 𓄿 𓎡 𓂋 𓆙 | earth-gods | Aiker Äcker A'Gaiar ⇔ Hérsē  Ἔρσα, Érsa, Ἕρση  
 𓄿 𓍿 𓊪 𓀋 | load | a'товар load-up  
 𓄿 𓍿 𓇋 𓇋 𓏏 | nurse | a'ṱaid > δάδα dáda dada@HUN dadı@Turk dădacă до́йка doică δαίω daíō "torch" (!?) +++?X  
-𓄿 𓊪 𓎛 𓏯 | (collective n.) swine, pigs | a'pork, Äpher ⋍ Eber, vepř, a'bayi, prase  +++  
+𓄿 𓊪 𓎛 𓏯 | (collective n.) swine, pigs | a'pork, Äpher ∼ Eber, vepř, a'bayi, prase  +++  
 𓄿 𓉔 𓂧 𓀁 | be weak | कमज़ोर a'kamzor  
 𓄿 𓈎 𓏲 𓅪  𓏥 | ruin, misfortune | خَرَاب a'ḵarāb خراب a'xarâb @Pers ⇔ го́ре ᵍhóre  
 𓄿 𓈙 𓏲 𓏊 𓏥 | a type of drink | a'sirup?  

@@ -5,7 +5,7 @@ or four u 𒌋 in two pairs 𒎙 𒎙  ≈ 𒌐
 
 𒊺 ŠE.šig  ( 𒀠 => 𒀧 AL×ŠE ☑ )  
 
-𒀾 ⋍ 𒑓 ⋍ [[𒆦]] ⋍ [[gunû]] ⇔ 𒋗 šu 𒀼  ⇔ [[tenu]] [[nutillu]]  
+𒀾 ∼ 𒑓 ∼ [[𒆦]] ∼ [[gunû]] ⇔ 𒋗 šu 𒀼  ⇔ [[tenu]] [[nutillu]]  
 𒁺 		𒁽  	DU šešig GIR 𓂻 RIM run  
 𒇽   𒈕    LU šešig => RIN₅  
 𒈗 	𒈚  	LUGAL šešig [[shar]] 𓇑 => 𓇓 sultan  

@@ -62,8 +62,8 @@ HAND 汉汗 < KANTE > 𒂵𒋾 qá-ti Quaddeln
 HAND 汉汗 < KANTE > kàn 看 gani ku.kan gucken  
 HAND 汉汗 < KANTE > 𒋗 qātu > يَد yad ⇔ হাত hat < हस्त hásta < *ȷ́ʰásta* *ǵʰés-to-* Geste  
 
-𔐰 child Göre ⋍ 𓂧 χειρό  
-𔐱 child Kind ⋍ 𓂝 Kante  
+𔐰 child Göre ∼ 𓂧 χειρό  
+𔐱 child Kind ∼ 𓂝 Kante  
 
 𒂵𒀜 qá-at •guard  
 𒂵𒀜 hand, care  
@@ -90,12 +90,12 @@ HAND 汉汗 < KANTE > 𒋗 qātu > يَد yad ⇔ হাত hat < हस्त h
 
 χανδάνω = get (khandan.wo)  
 
-CHYÃÕD ㄡ[[又]]YOUDj ⋍ JUDGE RECHT  
+CHYÃÕD ㄡ[[又]]YOUDj ∼ JUDGE RECHT  
 SHOUND [[𒋗]]手ㄡ又 SHU=shǒu shoulder shuāng 双 zwo-hand  
 
 𓐍 𓆑 𓂝 𓂬 𓏤  
   vs  
-CHEIRO ⋍ DHEIR  derechia ⋍ 𐍄𐌰𐌹𐌷𐍃𐍅𐌰  
+CHEIRO ∼ DHEIR  derechia ∼ 𐍄𐌰𐌹𐌷𐍃𐍅𐌰  
 
 [[µ]]HAND > [[𓂜]] MANU [[main]] mais-no hand  𓋬 𓂧 𓏛 𓀀 𓁐 𓏥 crowd many  
 
@@ -107,8 +107,8 @@ PUNCH [[5]] ㄆㄡ攵攴 𐍆𐍂𐌰𐌿𐌾𐌰 vs
 
 𒋗𒈨𒇻 | the left (hand, side) |   šu-me-lu شُمال šumāl 𒆏 ϣⲙⲟⲩⲗ šmoul 𐎌𐎎𐎀𐎍 šmảl סְמָלָא‎ səmālā ܣܡܠܐ  
 
-𓊢𓂝𓏏 attend ⋍  
-𓊢 ⋍ stand 𓋴𓊢𓂝 𓋴𓊣 ⇔ hand 𓂝𓏏  
+𓊢𓂝𓏏 attend ∼  
+𓊢 ∼ stand 𓋴𓊢𓂝 𓋴𓊣 ⇔ hand 𓂝𓏏  
 
 
 # Geste ⇔ Gast ⇔ ghost ?

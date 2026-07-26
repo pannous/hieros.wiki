@@ -6,7 +6,7 @@
 θ  
 Θ  
 
-noun suffix ⋍ [[tion]]  
+noun suffix ∼ [[tion]]  
 slow ⇨ sloth  
 
 From Middle English -th, -t, from Old English -þ, -t, -þu, -tu, -þo, -to “-th”, abstract nominal suffix), from Proto-Germanic *-iþō, from Proto-Indo-European *-iteh₂. Cognate with Scots -th, West Frisian -te, Dutch -te, Danish -de, Swedish -d, Icelandic -ð, -d, Gothic -𐌹𐌸𐌰 (-iþa), Latin -itās “-ty, -ity”. See -ity, -t.  

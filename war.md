@@ -36,7 +36,7 @@ war < [[guerre]] vs [[part]] separation 𒋛𒄭
 𔓢 Thor in 𔖖𔓢𔕙𔖪𔗔 {Thor}hu.za(sa₁) Tarḫunz Tarhuntᵒˢ "hunter" (stem: Tarḫunt) ⇔ Naḫunte  
 𔓢 𒅎 TU/TER #TONITRUS thunder ⇔ tinitus ⇔ 𔓣 𔘣 lightning ⇔ 𔖺 𔑰 te 𔕏 𔗪 𔔴 ≠ 𔒱𔒹 => 𔖖𔓢  
 𔓢 War god 𓏎 𓇯 𓀭 ᵈAnhur™ wife #mehit 𓎔 𓎛 𓇋 𓇋 𓏏 𓆇 𓁐 •Marita ⇔ Mars ♂  
-𔓢 ⋍ wind 𔓣 𒉎 𔘣  
+𔓢 ∼ wind 𔓣 𒉎 𔘣  
 
 𓏎 𓇯 𓀭 | (divinity) ᵈOnuris | ᵈHunter / War God 𓏎𓏎𓏎 Honour!  
 𓏎 𓈖 𓁷 𓂋 𓏏 𓈐 𓅆 | ᵈAnhur™ | Anhorus •Bringert  
@@ -79,7 +79,7 @@ In Europe, beside the Early Neolithic Linearbandkeramik (LBK) massacre sites of 
 
 Paleogenomic and bioanthropological studies of ancient massacres have highlighted sites where the victims were male and plausibly died all in battle [14], or were executed members of the same family as might be expected from a killing intentionally directed at subsets of a community [13], or where the massacred individuals were plausibly members of a migrant community in conflict with previously established groups [9], or where there was evidence that the killing was part of a religious ritual [15].  
 
-We (David Reich) provide evidence of killing on a massive scale that was not directed to a specific family by generating genome-wide ancient DNA for 38 of the 41 documented massacre victims retrieved from the Eneolithic mass burial in Potočani, continental Croatia (Fig 1). The mass burial is represented by a small pit, approx. 2 m in diameter and about 1 m in depth, containing numerous commingled, in certain cases still articulated, human skeletal remains of 41 individuals of both sexes and a wide range of ages (Fig 2a and 2b). Direct radiocarbon dates (⋍4200 BCE) as well as several recovered pottery fragments, assign the massacred people to the Middle Eneolithic (Copper Age) Lasinja culture which was widespread in the region  
+We (David Reich) provide evidence of killing on a massive scale that was not directed to a specific family by generating genome-wide ancient DNA for 38 of the 41 documented massacre victims retrieved from the Eneolithic mass burial in Potočani, continental Croatia (Fig 1). The mass burial is represented by a small pit, approx. 2 m in diameter and about 1 m in depth, containing numerous commingled, in certain cases still articulated, human skeletal remains of 41 individuals of both sexes and a wide range of ages (Fig 2a and 2b). Direct radiocarbon dates (∼4200 BCE) as well as several recovered pottery fragments, assign the massacred people to the Middle Eneolithic (Copper Age) Lasinja culture which was widespread in the region  
 
 𒅕𒍑𒌅 	ᵇer-nit-tu war-nvictor  
 𒅕𒍑𒌅 	battle objective, triumph  

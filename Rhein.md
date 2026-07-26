@@ -1,4 +1,4 @@
-[[𒈝]][[𒈱]][[𒋞]] Rhein ⋍ Rinnsal river √rennen renner run 𓂻 [wate](water)**ren**  
+[[𒈝]][[𒈱]][[𒋞]] Rhein ∼ Rinnsal river √rennen renner run 𓂻 [wate](water)**ren**  
 
 
 𔗳 𜎢	ri ru river 𜎂𜎂 Rhein rhone ruhr rod 𓈘 𓈐  

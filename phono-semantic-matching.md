@@ -47,7 +47,7 @@ Poets can often make use of such associations and in the beginnings the **rebus*
 The canonical reading  
 
 𒌋𒌋𒌆𒇻 u-tul-lu is not necessarily 'false'  
-𒌋𒌋𒌆𒇻 w-tur-ru Wärter [[guard]] resonates with the classical reading of [[𓀸]] ⋍ ward ⋍ wait'er  
+𒌋𒌋𒌆𒇻 w-tur-ru Wärter [[guard]] resonates with the classical reading of [[𓀸]] ∼ ward ∼ wait'er  
 
 # inverse rebus principle
 _𒉺𒋢 	pas'pa-su | duck | بت bat ( 𓅭  
@@ -117,7 +117,7 @@ https://i.imgur.com/myAP5W8.png
 𓋴 𓈖 𓃀 𓏏 𓊗 𓏮 | farewell | •salam-beta  
 𓋴 𓈖 𓃀 𓏏 𓊗 𓏮 | farewell | بالسلامة b-es-slāma  
 𓋴 𓈖 𓃀 𓏏 𓊗 𓏮 | farewell | selamat tinggal !!! +++  
-𓋴 𓈖 𓃀 𓏏 𓊗 𓏮 | farewell | sampai jumpa ⋍ (see you later)  
+𓋴 𓈖 𓃀 𓏏 𓊗 𓏮 | farewell | sampai jumpa ∼ (see you later)  
 𓋴 𓈖 𓃀 𓏏 𓊗 𓏮 | farewell | sbohem  
 𓋴 𓈖 𓃀 𓏏 𓊗 𓏮 | farewell | (syn)αποχαιρετισμός apochairetismós << !!!  
 𓋴 𓈖 𓃀 𓏏 𓊗 𓏮 | farewell | {se}mirupafshim  

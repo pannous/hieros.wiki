@@ -8,11 +8,11 @@
 [[𓂞]] [[𒁕]]  دراع derāʿ ذراع durā [[dura]] ذِرَاع ḏirāʿ direction ܕܪܥܢܐ draʿnā dar-reichen זרוע zró‘a throw  
 [[𓂞]] [[𒁕]] 𐤉 yōd [idû](do) 又 YAD 𒄿𒁺 	i-du yet 𓂝+𓋴 Ɣat <?> [[𒋗]] qātu Hand:Kante  <?> 𒂆 > Γ Gamma ?  
 [[𓂞]] [[𓏙]] 	թև tʿew ⇔ [[top]]  
-[[𓂡]] [[𒀉]] ⇔ 𓋴𓂝 ⋍ 𒁕+[[𒊺]] ŠE 𐀮 se ⇔ 手 shǒu [[𒋗]] šu hand 𒅆 ši 𒄿𒁺  
+[[𓂡]] [[𒀉]] ⇔ 𓋴𓂝 ∼ 𒁕+[[𒊺]] ŠE 𐀮 se ⇔ 手 shǒu [[𒋗]] šu hand 𒅆 ši 𒄿𒁺  
 [[𓂡]] [[𒀉]] ϣⲱⲃϣ šōbš s'[[opus]]  
 [[𓂡]] [[𒀉]] 𒄿𒁺 ˢi-du [[side]] [[shoulder]], arm  
-[[𓂠]] ⋍ 𓂋𓂝 [[𓏌]]𓂝 reach, reich, carry 𓂋[𓂞](𓂞) [[𒂵]] GA  又 YAD 𓂞 ⋍ 及 jí  
-[[𓂠]] ⋍ 𓂠𓏏𓉐 (trans)port bare offer  
+[[𓂠]] ∼ 𓂋𓂝 [[𓏌]]𓂝 reach, reich, carry 𓂋[𓂞](𓂞) [[𒂵]] GA  又 YAD 𓂞 ∼ 及 jí  
+[[𓂠]] ∼ 𓂠𓏏𓉐 (trans)port bare offer  
 [[𓂦]] [[𒂅]] SAĜ sacred ⇔ 𓋹 sankh 𒊓𒆪 sa.ku "arm"  
 [[𓂡]] [[𒀉]] [[𒂇]] gacan@Somali 𓎛 𓈖 𓂝 ϭⲛⲁϩ cnah ϭⲛⲁⲩϩ cnauh ⇔ Knauf Kante ≠ Schienbein  
 [[𓂡]] [[𒂆]] ṭa [[TU]] [[DO]] > 𓋴 [[Ɣ]]amma Γ Gamma ?  
@@ -24,7 +24,7 @@
 [[𓂢]] [[𒌑]] Ú [[and]] 𓎛𓈖𓂝  
 
 [[𓂟]] [[manu]] 𓏠𓈖𓇋𓄿𓂢 a part of the arm [𓂜](𓂜) μάρη márē = arm  
-[[𓂝]] [[𒊏]] ? R < •GR 𒌷 UR ⋍ [[𒊏]] ע  
+[[𓂝]] [[𒊏]] ? R < •GR 𒌷 UR ∼ [[𒊏]] ע  
 [[𓂤]] ?  
 
 𓂋 𓏠 𓈖 𓂢 | shoulder | rameno ра́мо rámoⁿ ramię [[Slavic]] *ormę* ⇔ arm  
@@ -36,7 +36,7 @@
 
 
 
-# M forms 𓂟 ≈ 𓂠 ⋍ 𓅓 :
+# M forms 𓂟 ≈ 𓂠 ∼ 𓅓 :
 
 𓂝 arm 𐌰𐍂𐌼𐍃 aṃs अस  
 
@@ -47,7 +47,7 @@
 
 𓂠 𓏏 𓁐   [[mother]]  
 
-𓅓 𓈙 𓂝 𓏏 𓈎 𓍜 | shoulder (blade) | ⲙⲟⲩⲧ moⲩt •murdj 𒈱 murgu₂ ( ⲟ ⋍ σ )𓂝 ≈ L Elle  mil™@Kurd  
+𓅓 𓈙 𓂝 𓏏 𓈎 𓍜 | shoulder (blade) | ⲙⲟⲩⲧ moⲩt •murdj 𒈱 murgu₂ ( ⲟ ∼ σ )𓂝 ≈ L Elle  mil™@Kurd  
 
 # B forms
 
@@ -87,7 +87,7 @@
 𒀳 (erēšu) [APIN (ENGAR)] ackern:  
 
 The correspondences are clearly shifted!  
-One would expect 𓂝⋍𒂅, but 𒂅 is rarely used and clearly corresponds to 𓂦  
+One would expect 𓂝∼𒂅, but 𒂅 is rarely used and clearly corresponds to 𓂦  
 
 The S component in [[𓂡]] (𓂝+𓋴) and [[𒀉]] (𒁕+[[𒊺]]Š) could also be explained via 𐌰𐍂𐌼𐍃 AMS=arm (todo)  
 The Ɣ component in [[𓂡]] (𓂝+𓋴) and [[𒀉]] (𒁕+[[𒊺]]Š) could also be explained via [[𐌾𐌰𐌽]] [[gone]] ?  
@@ -97,7 +97,7 @@ The Ɣ component in [[𓂡]] (𓂝+𓋴) and [[𒀉]] (𒁕+[[𒊺]]Š) could al
 
 кул kul ⇔ knie=Kehle  
 
-⋍𒄷 	ḫu hand  
+∼𒄷 	ḫu hand  
 
 𒄑𒄷 	iz-ḫu  
 𒄑𒄷 	arm, belt, fin  

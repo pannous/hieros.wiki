@@ -16,7 +16,7 @@
 
 𒊊 ≈ [[𓃮]] power, virility in Egyptian and Sumerian 𒊊𒅅 𒉈𒅅 neĝal megaˡ #emūqu [[mighty]]  
 
-𒆗𒉡 	•crab ⋍ grave  
+𒆗𒉡 	•crab ∼ grave  
 𒆗𒉡 	great, mighty, poor, powerful, strong  
 
 𒁍 SÍR 𓋴𓂋𓏮𓃱  

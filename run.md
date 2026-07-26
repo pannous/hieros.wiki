@@ -39,7 +39,7 @@
 𒆷𒅗𒁺 	to run  
 ⇔  
 𒊏𒅗𒁍 	ra-ka-bu rigga = rig horse  
-𒊏𒅗𒁍 	mount, to ride ⋍ reçe  
+𒊏𒅗𒁍 	mount, to ride ∼ reçe  
 
 𓋴 𓐍 𓏏 𓏮 𓂻 | run | skriet@LAT Lauf-Schritt  scourt/escort courant scout correr  
 𓋴 𓐍 𓋴 𓐍 𓂻 | run | zack-zack ;)  

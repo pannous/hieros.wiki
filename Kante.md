@@ -10,10 +10,10 @@
 𒂵𒋾  qá-ti qáti 𔐨  𒂵𒀜 qá-at qát qāt qãt 𒈩𒌅 	ᑫrit-tu rittu right hand
 
 
-𔐰 child Göre ⋍ 𓂧 χειρό  
-𔐱 child Kind ⋍ 𓂝 Kante  
+𔐰 child Göre ∼ 𓂧 χειρό  
+𔐱 child Kind ∼ 𓂝 Kante  
 
-𓈎 𓈖 [[𓊋]] ⋍ [[𒂅]] chin ⇔ EcKen [[𓂝]] Kante  
+𓈎 𓈖 [[𓊋]] ∼ [[𒂅]] chin ⇔ EcKen [[𓂝]] Kante  
 
 𓏅𓈖𓏏 front [[Kante]] > *h₂ent* > ḫant > Sanskrit ánti, Latin [[ante]], Greek antí  
 
@@ -35,11 +35,11 @@ HAND 汉汗 < KANTE > 𒋗 qātu > يَد yad ⇔ হাত hat < हस्त h
 
 𓈖 𓎡 𓈖 𓌫 𓏤 | sword | An.Kante 𓎡 𓈖 𓌫 𓏤  
 𓈖 𓎡 𓈖 𓌫 𓏤 | sword | φάςγανα > ᵛankana > 𐀷𐀏𐀙 φᾰ́σγᾰνον phásganon  (⇔ vinci/niki/𐀷𐀏𐀙 wanax (king)  
-𓈖 𓎡 𓈖 𓌫 𓏤 | sword | [mnechana](machete)? ⋍ 𓅓 𓈙 𓂝 𓅱 𓈔 𓏤  ?  
+𓈖 𓎡 𓈖 𓌫 𓏤 | sword | [mnechana](machete)? ∼ 𓅓 𓈙 𓂝 𓅱 𓈔 𓏤  ?  
 
-𒂠 EŠ ⋍ [[𒋗]] ŠU  手 shǒu 𐀮 se 𒅆 ši ≠ 𒂠 EŠ ≠ 𒍵 ≠ 𒅖 iš  
-𒂠 ḫun ⋍ hands in  𒂠𒍪  ḫun-zu  
-𒂠 ḫun ⋍ [[𓃹]] [[sein]]  
+𒂠 EŠ ∼ [[𒋗]] ŠU  手 shǒu 𐀮 se 𒅆 ši ≠ 𒂠 EŠ ≠ 𒍵 ≠ 𒅖 iš  
+𒂠 ḫun ∼ hands in  𒂠𒍪  ḫun-zu  
+𒂠 ḫun ∼ [[𓃹]] [[sein]]  
 
 
 # Hand Kante

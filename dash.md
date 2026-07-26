@@ -7,7 +7,7 @@
 
 𒁹 ≈ 𓏏 in early text of Fara & Abu Salabikh  
 
-𓊌 таш taš dutse@Hausa 𒎎 𒁕𒄤 dagaz tas@Turk le'dash λίθος líthos stone ⋍ taš.on  
+𓊌 таш taš dutse@Hausa 𒎎 𒁕𒄤 dagaz tas@Turk le'dash λίθος líthos stone ∼ taš.on  
 𓏏 𓈙 𓃀 𓏴 smash  
 
 𒁹 dash ≈ 𓏏 tash in 𒩺 TUR3 𒉣
@@ -96,4 +96,4 @@
 
 ⅟ ½ ⅓ ⅔ ¼ ¾ ⅕ ⅖ ⅗ ⅘ ⅙ ⅚ ⅐ ⅛ ⅜ ⅝ ⅞ half bruch brüche fractions rationals 1/ 1/2 1/3 2/3 3/4  
 
-𒉌𒋝 	ni-šik | bite | δάκνω dáknō  डसना ḍasnā permuted  ( [[𒌨]]𒌆 TÚG ⋍ dog 𓃡 ) ⇔ suck ! +++  
+𒉌𒋝 	ni-šik | bite | δάκνω dáknō  डसना ḍasnā permuted  ( [[𒌨]]𒌆 TÚG ∼ dog 𓃡 ) ⇔ suck ! +++  

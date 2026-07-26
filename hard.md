@@ -2,14 +2,14 @@
 
 # kräftig цврст ᴷharður [[dura]] duro tvrdý sturdy  
 
-𓀜 | hard |  hard ⇔ ⋍ hit [[𓀝]]  
+𓀜 | hard |  hard ⇔ ∼ hit [[𓀝]]  
 𓀜 | hard |  hard ⇔ herd  𓀜 𓅱 𓂡 | herder, herdsman |  
 
 𓌗 𓏛 | hard | < [[cord]] < [[Kraft]]  
 𓇥 𓂋 𓇋 𓅯 𓅪 | be hard, stolid | kräftig ḫard!  
 𓇥 𓂋 𓇋 𓂡 | strong (of staff), strongly | [[force]] ḫar'd hard !  
 
-𓈎 TAR ⋍ QAR 𓏘 !   [[turn]]⇔[[curve]]  
+𓈎 TAR ∼ QAR 𓏘 !   [[turn]]⇔[[curve]]  
 
 Both forms are intertwined in :  
 𓈎 𓋴 𓌟 тврд tvrd [[dura]]™ = [[hard]]  

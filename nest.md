@@ -39,6 +39,6 @@ island = ida @ Turk 岛	dao3	⇔ dell tell tyr dyr:bird 洲	zhou1
 
 nestor ⇔ insel = Ei-Land / knostho ⇔  <?>  ! knossos / knosth ⇔ genesis gneiss  𓈙  
 
-𓏠 𓈖 𓏌 𓅂 | monuments | ⋍MONUmenTe (𓅂 t...) +++  
+𓏠 𓈖 𓏌 𓅂 | monuments | ∼MONUmenTe (𓅂 t...) +++  
 𓏠 𓈖 𓏌 𓅂 | fortress | מִבְצָר mivtsár 𓅂 طير ṭīr tvȑđa tvrdza hisar … <+++  
 𓏠 𓈖 𓏌 𓅱 | fortress | mansion@star 𓅪 / 𓅂 / 𓅱 / 𓅭 / 𓅯 𓏠 𓈖 mušen nester :  

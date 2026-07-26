@@ -22,10 +22,10 @@ Superroot connected to binding contracts, marriages, markets, meters and [[word]
 
 𓅓 𓂝 𓈖 𓆓 𓅱 𓏏 𓊞 | day barque (of sun god) | mare.Nautic  
 
-𓅓 𓂝 𓌨 𓂋 𓅱 𓏥 𓏛 | dealings, business, ordinance, arrangement (of building) | ⋍marché! ⇔ TaMerika:?  
+𓅓 𓂝 𓌨 𓂋 𓅱 𓏥 𓏛 | dealings, business, ordinance, arrangement (of building) | ∼marché! ⇔ TaMerika:?  
 
-𓅓 𓂝 𓌨 𓂋 𓈇 𓏤 | low lying land |  ⋍ [[marsh]] / Mark ++  
-𓅓 𓂝 𓌨 𓂋 𓈇 𓏲 | a low place |  ⋍ marsh / Mark & Flur ++  
+𓅓 𓂝 𓌨 𓂋 𓈇 𓏤 | low lying land |  ∼ [[marsh]] / Mark ++  
+𓅓 𓂝 𓌨 𓂋 𓈇 𓏲 | a low place |  ∼ marsh / Mark & Flur ++  
 
 𓅓 𓂝 𓏏 𓈖 𓌙 𓅯 𓏛 𓀀 | sheikh |  Martin™ Markan ⇔ Malik...[[Tan]] , Kahn  
 𓅓 𓂝 𓎡 𓀜 | guard, protect, look after (horse) |  mark/lock/look lambda  
@@ -52,7 +52,7 @@ market merchants messengers @ [[mercury]]
 
 买实:marché:mai.shi maì:卖  
 
-𓅓 𓂝 𓌨 𓂋 𓈇 𓏤 | low lying land |  ⋍marsh / Mark ++  
-𓅓 𓂝 𓌨 𓂋 𓈇 𓏲 | a low place | ⋍marsh / Mark & Flur ++  
+𓅓 𓂝 𓌨 𓂋 𓈇 𓏤 | low lying land |  ∼marsh / Mark ++  
+𓅓 𓂝 𓌨 𓂋 𓈇 𓏲 | a low place | ∼marsh / Mark & Flur ++  
 𓋴 𓐍 𓏏 𓇏 𓈅 | marshland, field, country |   
 [[𓇏]] ϣⲛⲁⲩ 	 	market ?  

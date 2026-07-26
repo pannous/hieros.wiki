@@ -28,8 +28,8 @@ ALL COMBINED in
 
 𓊪 𓏏 𓇯 𓀭 | Petrus  
 𓊪 𓅮 𓊃 𓏋 | water pot|POᵗZa > Wasser Fass phoze / vase ⇔ poti² flask  
-𓊪 𓅮 𓄿 𓅱 𓏏 𓏗 𓀭 𓏥 | primaeval god| PROTHEUS phoδeru.teye ⋍ Petrus weather water.theï  
-𓁷 𓂋 𓏏 𓇯 | sky, heaven | protheus ⋍ Petrus  
+𓊪 𓅮 𓄿 𓅱 𓏏 𓏗 𓀭 𓏥 | primaeval god| PROTHEUS phoδeru.teye ∼ Petrus weather water.theï  
+𓁷 𓂋 𓏏 𓇯 | sky, heaven | protheus ∼ Petrus  
 
 # sky
 
@@ -77,7 +77,7 @@ Written as [𓄿](𓄿)[Aar](Aar)/Air
 𒅕𒉿𒌅 	ᵇer-pe-tu  perpetu  cloud @ 𓊪 𓏏 𓇯 𓀭  
 
 # Himmelsauge
-𒅇 ⋍ 𓊪 𓏏 𓂋 | see, behold | photor  
+𒅇 ∼ 𓊪 𓏏 𓂋 | see, behold | photor  
 
 𓄿 𓊪 𓂧 𓅬 bird ⇔ avis++ opther 'airpod' bird  
 

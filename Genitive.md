@@ -2,15 +2,15 @@ Genitive / [[possessive]]
 
 -क  
 -[[que]]  
--[[𓆑]] ⋍ quart [[4]]  
+-[[𓆑]] ∼ quart [[4]]  
 -GE [[𒄀]] [[𒆤]] [[𒈪]] [[𒀺]] [[𒀹]] ?  
 -𐌾𐌰𐌽 ?  
 -KA [[𒅗]] [[𒆍]] ?  
 -כ c/k/q = क  
--כ ⋍ c ⋍ с = s  
--ש š ⋍ s  
+-כ ∼ c ∼ с = s  
+-ש š ∼ s  
 -'s  
--'s ⋍ δ ⇔ [[de]]  
+-'s ∼ δ ⇔ [[de]]  
 
 של šel del [[de]] la, de lui ⇔ (von) der des dem den  
 

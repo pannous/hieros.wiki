@@ -9,7 +9,7 @@ ist c'est esse [[sein]] ⇔ heissen ᚺᚨᛁᛏᛖ haite 𐌷𐌰𐌹𐍄𐌰�
 PIE  *set-* (“stable, true”)  
 PIE  *h₁sónts* *h₁es-* (“to be”)  
 
-[[Alphabetic-Change]] of [[ε]] < s combines all forms, alternatively but disprefered ἐτ ⋍ est via [[τ]]  
+[[Alphabetic-Change]] of [[ε]] < s combines all forms, alternatively but disprefered ἐτ ∼ est via [[τ]]  
 
 # life  
 ዒጸ ‘īša, “to live” 𓅹  

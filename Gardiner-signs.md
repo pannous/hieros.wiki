@@ -5,7 +5,7 @@ In Unicode, Egyptian Hieroglyph Gardiner signs come IN TWO SEPARATE BLOCKS!!!
 0xF3000 󳀀… (barely used, DUPLICATE signs to first range and other rare signs ) :  
 The second block can be displayed using the [Aegyptus](fonts/Aegyptus.otf) font and can be tested [here](http://rhbarnhart.net/Aegyptus_character_list.html) .  
 
-𓀀⋍󳀀 is not displayed correctly in firefox even if Aegyptus is installed when some privacy setting is enabled.  
+𓀀∼󳀀 is not displayed correctly in firefox even if Aegyptus is installed when some privacy setting is enabled.  
 
 The mirrored version of air 𓇯 is earth 󴃙 = 𓇯𓏏 0xF40D9  
 
@@ -568,7 +568,7 @@ N39| [𓈜](𓈜) | |
 N40| [𓈝](𓈝) | |  
 N41| [𓈞](𓈞) | |  
 N42| [𓈟](𓈟) | |  
-N46| [⋍𓈌](𓈌) | |  
+N46| [∼𓈌](𓈌) | |  
 NL1| [𓈠](𓈠) | |  
 NL2| [𓈡](𓈡) | |  
 NL3| [𓈢](𓈢) | |  
@@ -1013,7 +1013,7 @@ X6a| [𓏗](𓏗) | |
 X7| [𓏘](𓏘) | |  
 X8| [𓏙](𓏙) | |  
 X8A| [𓏚](𓏚) | |  
-X11 | [⋍𓏌](𓏌) | |  
+X11 | [∼𓏌](𓏌) | |  
 Y1| [𓏛](𓏛) | |  
 Y1A| [𓏜](𓏜) | |  
 Y1V| [𓏜](𓏜) | |  
@@ -1024,11 +1024,11 @@ Y5| [𓏠](𓏠) | |
 Y6| [𓏡](𓏡) | |  
 Y7| [𓏢](𓏢) | |  
 Y8| [𓏣](𓏣) | |  
-Y18| [⋍ 𓏣](𓏣) | |  
-Y19| [⋍ 𓏣𓐝](𓏣) | |  
-Y20| [⋍ 𓏣𓄡](𓏣) | |  
+Y18| [∼ 𓏣](𓏣) | |  
+Y19| [∼ 𓏣𓐝](𓏣) | |  
+Y20| [∼ 𓏣𓄡](𓏣) | |  
 Y24 | [𓏸](𓏸) | |  
-Y26| [⋍ 𓏣𓄡](𓏣) | |  
+Y26| [∼ 𓏣𓄡](𓏣) | |  
 Z1| [𓏤](𓏤) | |  
 Z2| [𓏥](𓏥) | |  
 Z2ss| [𓏦](𓏦) | |  
@@ -1050,7 +1050,7 @@ Z9| [𓏴](𓏴) | |
 Z10| [𓏵](𓏵) | |  
 Z11| [𓏶](𓏶) | |  
 Z12| [𓏷](𓏷) | |  
-Z13| [𓏸](𓏸) | | ⋍ Y24?  
+Z13| [𓏸](𓏸) | | ∼ Y24?  
 Z14| [𓏹](𓏹) | |  
 Z15X1| [𓏺](𓏺) | |  
 Z15X2| [𓏻](𓏻) | |  

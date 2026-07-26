@@ -40,7 +40,7 @@ Qdš Kadesh (in Syria)
 𓊑 𓏏 𓏤 | office, function | ⇔ curator / syri  
 𓋴 𓄞 𓂧 𓁻 𓉐 | window | شرجم šarjam чӳрече čüreče شرْجم šɘržɘm s… شُبَّاك šubbāk AR < tʰirez@syria?  
 𓎡 𓆑 𓍘 𓅱 𓈉 | (locality) Crete ! |  Kaptara in Syrian texts of Mari  
-𓏏 𓈖 𓏌 𓏲 𓌙 𓅯 𓈉 | Retenu (Syria) | DanUru⋍JorDAN Dark-land! ++++ ⇔ Turn und Taxis? … return?  
+𓏏 𓈖 𓏌 𓏲 𓌙 𓅯 𓈉 | Retenu (Syria) | DanUru∼JorDAN Dark-land! ++++ ⇔ Turn und Taxis? … return?  
 𓏏 𓉔 𓅱 𓂋 𓀀 | a Syrian warrior | TecHoner / ⇔ Tocharians Teschner  
 𓐪 𓂧 𓏌 𓏏 𓏏 𓆭 | a conifer (from Syria) |  
 𓌻 𓂋 𓍢 𓇋 𓏪 𓇋 𓈖 | Syrian warrior | Mauri / Tauri  

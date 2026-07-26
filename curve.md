@@ -32,6 +32,6 @@
 𒄣𒊒 quᵖru  curve  
 𒄣𒊒 qu-ruᵇ curve  чӏакъв č'aq'w  
 
-𒌋 ⋍ C in curve  
+𒌋 ∼ C in curve  
 
-𒌋 ⋍ C in 𒄑𒌋 Korb  
+𒌋 ∼ C in 𒄑𒌋 Korb  

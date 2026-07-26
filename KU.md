@@ -42,7 +42,7 @@ KUN4	|	[[𒄿𒇻]] |
 KUP4	|	[[𒆤]] |  
 KUR	|	[[𒆳]] |  
 KUR2	|	[[𒉽]] |  
-QUR | [[𒄥]] | ⋍ QA GUR 𒆗 KAL  
+QUR | [[𒄥]] | ∼ QA GUR 𒆗 KAL  
 KURKU2	|	[[𒅗𒀭𒉌𒋛]] |  
 KURUM7	|	[[𒅆𒂟]] |  
 KUŠ	|	[[𒋢]] |  

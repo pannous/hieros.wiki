@@ -45,7 +45,7 @@ sanamoq
 𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 Zahl ציילן tseyln [[Teil]] թիւ tʿiw  tell თვლა tvla тоолох toolox [[count]] ( L reading )  
 
 𒌋𒌆𒌅 	tul-tu √tilt ትል təl دُودَة dūda “worm”          ⇔ tell  
-𒌋𒌆𒌅 ⋍ •𒆪𒌅 কীট kiṭ ⋍ quod < quant ϥⲉⲛⲧ 𓆑 𓈖 𓍿 𓆙 ⇔ count  
+𒌋𒌆𒌅 ∼ •𒆪𒌅 কীট kiṭ ∼ quod < quant ϥⲉⲛⲧ 𓆑 𓈖 𓍿 𓆙 ⇔ count  
 
 𒅆𒌋𒌆𒌅 	ši-tul-tu chat  
 𒅆𒌋𒌆𒌅 	consultation, discussion  

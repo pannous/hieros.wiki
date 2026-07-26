@@ -11,17 +11,17 @@ Dictionary within this project: ../dicts/coptic.txt
 ⲁ ⲃ ⲥ ⲇ ⲉ ⲋ ⲅ ϩ ϫ ⲓ ϧ ⲗ ⲙ ⲛ ⲟ ⲡ ϥ ⳁ ϭ ϯ ⲩ ⲫ ⲱ ⲝ ⲯ ⳉ ⲑ ϣ ⲋ ⲝ  
 
 Majuscule	Minuscule	Numeric value	Name	Greek equivalent	Translit. (IPA)  
-a	Ⲁ	ⲁ	1	AlphAin	Α, α	a [a, ʔ, ʕ]  ⲁ⋍𐌳 da!  
-b	Ⲃ	ⲃ	2	Bētau	Β, β	b, v [β⋍v]  
+a	Ⲁ	ⲁ	1	AlphAin	Α, α	a [a, ʔ, ʕ]  ⲁ∼𐌳 da!  
+b	Ⲃ	ⲃ	2	Bētau	Β, β	b, v [β∼v]  
 C	Ⲅ	ⲅ	3	cGammant	Γ, γ	g [ɡ] ↔ Ⲥ	ⲥ	200	Sima	Σ, σ, ς	s [s]  
 d	Ⲇ	ⲇ	4	DelTa	Δ, δetra=4	d [d]  
-e	Ⲉ	ⲉ	5	fEinf	PΕin WEn ε	e [i, e][note 1] ə! dangling I+N ! zB 𓍢 ϢⲈ⋍cent    ↔ Ⲏ	ⲏ	8	ahĒta    𓎆 ⲘⲦⲈ⋍Tenµ  
+e	Ⲉ	ⲉ	5	fEinf	PΕin WEn ε	e [i, e][note 1] ə! dangling I+N ! zB 𓍢 ϢⲈ∼cent    ↔ Ⲏ	ⲏ	8	ahĒta    𓎆 ⲘⲦⲈ∼Tenµ  
 ƒ	Ⲋ	ⲋ	6	So(Ч)	Si(x) Ϛ, ϛ (stigma)	– ƒTH vs QV: ЧϤϥϭ	Fai/Fays 𓆑	phyton VAUW!  σ ƒTH!  Ⲫ	ⲫ	500	Fi  
-g	Ⲍ	ⲍ	7	ϬZēbta	Ζ, ζ	z [z]  'Gji'	↔ Ⲅ	ⲅ	3	Gamma	Γ, γ	g [ɡ]  ⲌⲌ⋍NΓ⋍ng!  
+g	Ⲍ	ⲍ	7	ϬZēbta	Ζ, ζ	z [z]  'Gji'	↔ Ⲅ	ⲅ	3	Gamma	Γ, γ	g [ɡ]  ⲌⲌ∼NΓ∼ng!  
 H	Ⲏ	ⲏ	8	hĒta	Η, η	ē / e [eː] *huηn*  Ϩϩ		Hōri:djhour!  ϢⲎⲦ = cent  N component ? Häuser: Ⲏⲟⲩ  
 h Ϩ ϩ _ Hōri  h [h, ħ] ϩⲟⲟⲩ : hour/heuer/dhaoy/day | PHO:ϩⲓⲟⲙⲉ=παλάμη(palm)  
 ;	Ⲑ	ⲑ	9	ᶱjeta Thēta	Θ, θ	th / t' [tʰ]   9 九 jiǔᵗ ܬܫܥܐ tešʿā ⵜⵥⴰ tẓa җю ži͡u ዘጠኝ zäṭäñ  
-i	Ⲓ	ⲓ	10	zaIn Yotan 	Ιj, ι	i [iː⋍j]  
+i	Ⲓ	ⲓ	10	zaIn Yotan 	Ιj, ι	i [iː∼j]  
 k	Ⲕ	ⲕ	20	Kabba	Κ, κ	k [k] ↔ ϦⳈ  ϧⳉ ↔ ϙ koppa	q !  
 l	Ⲗ	ⲗ	30	Lola	Λ, λ	l [l] Nil Null  ↔ Ⲣ ⲣ R  "Laula" ⲗⲉⲟⲩⲗⲁ reoula "rule"  
 m	Ⲙ	ⲙ	40	Me	Μ, μ	m [m]  ↔ Ϣ SHm mSH  M component see 𐤌 = M  
@@ -29,11 +29,11 @@ n	Ⲛ	ⲛ	50	Neil	Ν, ν	n [n] nil null
 !	Ⲝ	ⲝ	60	Gsix	Ξ, ξ	ks Xi / 'icks'  Eksi  ↔ Ϙ, ϙ koppa	q / tsh [kʲ, tʃ]  
 o	Ⲟ	ⲟ	70	O	Ο, ο	o [o] Ai/Oi!  Ⲱ ⲱ   800 wŌuen  
 p	Ⲡ	ⲡ	80	Pi	Π, π	p [p]	*Pthe* !  Ⲡ-ⲣⲣⲟ Pharao = The-King Phte ROY!  
-q𐌵	Ч	Ϥ	90 *phth* Ϥ⋍𐌵=QV ☑ ϥϭ	'Fays' fHIS	Ϙ, ϙ (koppa)	Ч QF GV SFai ⋍Ϥ𓇋φ𓆑  * FHes ↔ Ϥ↔Y-PSI-lon!  QAIRTHRA 𐀏𐃏𐀤𓊖  
+q𐌵	Ч	Ϥ	90 *phth* Ϥ∼𐌵=QV ☑ ϥϭ	'Fays' fHIS	Ϙ, ϙ (koppa)	Ч QF GV SFai ∼Ϥ𓇋φ𓆑  * FHes ↔ Ϥ↔Y-PSI-lon!  QAIRTHRA 𐀏𐃏𐀤𓊖  
 r	Ⲣ	ⲣ	100	Rhoundert	Ρ, ρ	r [r] PRO! [[𓍢]] rwhoundret dreh wind round +++  
-S	Ⲥ	ⲥ	200	Si'ma	Σ, σ, ς	s [s] ↔ Ⲋ	ⲋ	6	So	Ϛ, ϛ (sigma stigma)	–  σ  TH <<  σι⋍tai' = take  
+S	Ⲥ	ⲥ	200	Si'ma	Σ, σ, ς	s [s] ↔ Ⲋ	ⲋ	6	So	Ϛ, ϛ (sigma stigma)	–  σ  TH <<  σι∼tai' = take  
 T	Ⲧ	ⲧ	300	Taw	Τ, τ	t [t]	tau stier/tcer=>tauri*3/saur N-component? ⲀⲦ=anti ϢⲎⲦ = cent  
-u	Ⲩ	ⲩ	400	uⲩpSilon 	Υ, υ	u / ouR [uː]Γʃ! 𓏌 jauRs! ⲩ⋍r 𓍱⋍ⲩ⋍γ⋍g ⲞⲨⲰⲘ=essen ϩⲟⲟⲩ:houR/djour/day  
+u	Ⲩ	ⲩ	400	uⲩpSilon 	Υ, υ	u / ouR [uː]Γʃ! 𓏌 jauRs! ⲩ∼r 𓍱∼ⲩ∼γ∼g ⲞⲨⲰⲘ=essen ϩⲟⲟⲩ:houR/djour/day  
 v	Ⲫ	ⲫ	500	VFi	Φ, φ	ph / p' [pʰ] Ч Vauw  
 x	Ⲭ	ⲭ	600	xKhe	Χ, χ	kh [kʰ] kAin ¬ א ↔ Ⲝ	ⲝ (s)iXi 60  
 ψ	Ⲯ	ⲯ	700	yPsi	Ψ, ψ	psi ↔ Υ YpSilence Epsilon  
@@ -41,15 +41,15 @@ wo	Ⲱ	ⲱ	800	ˢwŌuen	Ω, ω	ō / o [oː] ↔ Ⲉ  ⇔ Ϣ swamp 𓆷  𐦓 Let
 P	Ⳁ	ⳁ	900 •pZet/•Pro?  
 t	Ϯ	ϯ	1000?	Ti / De	ti / de [ti, de] 2?  vs Ⲑ	ⲑ	9	`ieta Thēta	Θ, θ  
 Q   Ϙ   ϙ   _ koppa q / tsh [kʲ, tʃ] קצ Ⲝ ⲝ 60  QGsi  
-𐌵   Ϥ   ϥ   _   ᵏFai/qFays    Ч, q, f, 𓆑   phyton  Ϥ⋍𐌵=QV  QAIRTHRA 𐀏𐃏𐀤𓊖  
+𐌵   Ϥ   ϥ   _   ᵏFai/qFays    Ч, q, f, 𓆑   phyton  Ϥ∼𐌵=QV  QAIRTHRA 𐀏𐃏𐀤𓊖  
 [   Ϭ   ϭ   _   Tshēma  ט ↔ G Gamma/Summa σ  
-K   Ϧ   ϧ   _   Khay     (none)  x [x]  חה Schlaf⋍ ⲥϧⲏⲗⲟ  
+K   Ϧ   ϧ   _   Khay     (none)  x [x]  חה Schlaf∼ ⲥϧⲏⲗⲟ  
 σ   Ϭ   ϭ   _   tShēma  ט ↔ G Gamma/Summa σ  
-s   Ϣ   ϣ   _   Shay     (none)  sh / š [ʃ]  ↔ ST? Stigma  ↔ Ϣ ⋍ W?  MoϢe ⋍ march /move! MW component see 𐤌 = M  
+s   Ϣ   ϣ   _   Shay     (none)  sh / š [ʃ]  ↔ ST? Stigma  ↔ Ϣ ∼ W?  MoϢe ∼ march /move! MW component see 𐤌 = M  
 t   Ϯ   ϯ   _   Ti / De ti / de [ti, de] 2?  vs Ⲑ   ⲑ   9   `ieta Thēta Θ, θ  
 j	Ϫ	ϫ	ʒ Janjan 'jI'	(none)	j / dzh [dʒ]	!	vs Ⲑ	ⲑ	9	Thēta  Ϭ  
-|	Ⳉ	ⳉ	_	Xai	(none)	x [x]  חה xai is Ⳉ ⳉ in Akhmimic and Ⳋ ⳋ in Bohairic, both for a velar fricative /x/ ⋍ Ϣ  
-S	Ϣ	ϣ		Shay	(none)	sh / š [ʃ]  ↔ ST? Stigma  ↔ Ϣ ⋍ W?  MoϢe ⋍ move! MW component see 𐤌 = M  
+|	Ⳉ	ⳉ	_	Xai	(none)	x [x]  חה xai is Ⳉ ⳉ in Akhmimic and Ⳋ ⳋ in Bohairic, both for a velar fricative /x/ ∼ Ϣ  
+S	Ϣ	ϣ		Shay	(none)	sh / š [ʃ]  ↔ ST? Stigma  ↔ Ϣ ∼ W?  MoϢe ∼ move! MW component see 𐤌 = M  
 Z	Ⳉ	ⳉ			Khay	(none)	x [x]  חה  
 Ḫ	Ϧ	ϧ			Khay	(none)	x [x]  חה  
 ḫ	Ϩ	ϩ	Hōri	(none)	h [h, ħ] ϩⲟⲟⲩ : hour/heuer/dhaoy/day ch,zh,th ? <<  
@@ -110,12 +110,12 @@ Coptic prefixes are often related to
 ⲁⲗⲗⲁ      🇬🇷 but, alas  
 ⲁⲣⲁ   🇬🇷 since, thence: aber doch 'a'  
 ⲁⲛⲧⲓ      🇬🇷 opposite, against, in placeof, for the sake of  
-ⲁⲧϭⲛⲉ , ⲁϭⲛⲉ- , ⲁⲧϭⲛⲟⲩ⳼             without ⲁϭⲛⲉ⋍OHNE ++  ⲁⲧ-[[syn]]e  
+ⲁⲧϭⲛⲉ , ⲁϭⲛⲉ- , ⲁⲧϭⲛⲟⲩ⳼             without ⲁϭⲛⲉ∼OHNE ++  ⲁⲧ-[[syn]]e  
 ⲉ- , ⲉⲣⲟ⳼ , (2ⲛⲇ pl. ⲉⲣⲱ⳼ )           i. dative:         to, for, according to, as regards, à, zu  
 ⲉⲣⲁⲧ⳼    to foot of, to (⇔ ⲣⲁⲧ⳼ foot ⲫⲁⲧ [[𓃀]])  
 ϧⲁⲧⲁⲣ⳼  under foot, beneath  
 ⲡⲩⲣⲡⲟϣ ⲉ       for, in order to; about, becauseof; from, by means of; direction:  
-ⲉⲡⲉⲓⲇⲏ ↔ ⲉⲡⲓⲇⲏ  after ⋍ apheder ⲉⲡⲉⲓⲇⲏ +++++  ☑  
+ⲉⲡⲉⲓⲇⲏ ↔ ⲉⲡⲓⲇⲏ  after ∼ apheder ⲉⲡⲉⲓⲇⲏ +++++  ☑  
 ⲉⲡⲓⲇⲏ , ⲉⲡⲉⲓⲇⲏ , ⲉⲡⲓⲇⲉ  🇬🇷 after, that, since, when; whereas ↔ EPI.SU/SO/DA/DOWN <<<  
 ⲉϣⲱⲡ      if it befall, if, when  
 ⲉⲧⲓ   🇬🇷 after, after which, andduring, as  
@@ -208,7 +208,7 @@ Coptic prefixes are often related to
 ϣⲁⲉⲃⲟⲗ  to the outside of, outof; henceforth; to the end, forever,outwards, finally, utterly, at all  
 ⲉⲃⲟⲗ ⲉϫⲉⲛ         out upon  
 ⲉⲃⲟⲗ ϩⲓϫⲉⲛ      from upon  
-ⲉⲃⲟⲗ ϫⲉ-       because, for ⋍ ⲂⲞⲖ <<<<< for shar car gar γάρ  
+ⲉⲃⲟⲗ ϫⲉ-       because, for ∼ ⲂⲞⲖ <<<<< for shar car gar γάρ  
 ϧⲁϫⲉⲛ- , ϧⲁϫⲱ⳼  before  
 ⲓⲥϫⲉⲛ ϧⲁϫⲱ⳼   since before  
 ϩⲓϫⲉⲛ , ϩⲓϫⲱ⳼    lit. on head ofupon, over  

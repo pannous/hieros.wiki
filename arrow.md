@@ -4,7 +4,7 @@
 [[𓉻]] dart dAXA,ARC,ACH*,ASH,ØRX,ARZ,Arc(h),AHO: Pharaoh 𓉐𓉻 =  
 [[𓌖]] guerre  
 [[𓌕]] =  
-[[𒋾]] TI [[𒈧]] تیر tîr 𒉼 তীর tīr ⋍ 𓄝 ⋍ 𓄜 ⋍ Tier < Tiger ⋍ 𐭲𐭢𐭫 tigr = 𓌕  
+[[𒋾]] TI [[𒈧]] تیر tîr 𒉼 তীর tīr ∼ 𓄝 ∼ 𓄜 ∼ Tier < Tiger ∼ 𐭲𐭢𐭫 tigr = 𓌕  
 [[𓂚]] Teti Hor-[[Aha]]  
 [[𓂚]] 𓐮 𓌕 𓌔 𓌓 𓌒 bow ≈ arrow 𒌁 tir 𒄑𒌁  
 [[𓄝]] 𒋾𒊏	ti'rah₂	ti'rah 𓂧 𓂋 𓄛 𓄜 𓄝 "to shoot an arrow"  
@@ -44,7 +44,7 @@
 
 失 shī zhì 𓊃 𓈙 𓂋 𓌕 Zischer  
 
-𓌕 तीर tīr তীর tīr тир Türken ⋍= Kasachen ⋍ qarsoq = sagetar ☑  
+𓌕 तीर tīr তীর tīr тир Türken ∼= Kasachen ∼ qarsoq = sagetar ☑  
 
 [[𒆪]] TUŠ τόξε 𓌕𓄝 𓎁𓏏𓂡 ⇔ 𓌖𓌕𓂚 τόξον Tocharian  
 

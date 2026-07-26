@@ -6,7 +6,7 @@
 𓎡 𓆑 𓍘 𓅱 𓈉||(locality) Crete !|Koufonisi (island) ⇔ Phoenitia !  
 𓊤 𓇋 𓇋 𓀜 𓀏 enemy ⇔ opponent [[contra]]hent:  
 
-𓐍 𓏏 𓆑 𓁷 𓏤||in front of, in the presence of|κᾰτᾰ́  (against, towards, into … ) ⋍court  
+𓐍 𓏏 𓆑 𓁷 𓏤||in front of, in the presence of|κᾰτᾰ́  (against, towards, into … ) ∼court  
 𓐍 𓏏 𓆑||(adv.) accordingly|καθό according съответно sǎotvetno соотве́тственно sootvétstvenno  
 
 

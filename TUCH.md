@@ -1,13 +1,13 @@
 𒌆 ≈ 𒉇  
 [[𓋳]] 𓏏 𓅱  tex.tiles 𓋳 [[𓋷]]  [[𓏝]] [[𓐚]]  
-𔕬 tú •Tuch 𔕪 tex 𔕫 𔕩 𔕪 ⋍ 𒋳 TUKU !!  
+𔕬 tú •Tuch 𔕪 tex 𔕫 𔕩 𔕪 ∼ 𒋳 TUKU !!  
 𐂰 𐂭 𐂮 𐂯 𐂢 ≈ 𐂮𐘺 𐂮𓄜 ⇔ თექა teka felt pelt haut [[hide]] [[skin]] 𐂡 𐃜 𐂣 𐂻  
 𓄛 derh ≈ [[TUCH]] 𔕩𔕪𔕬𔕫 Decke thatch duvet *tog-o-s *(s)teg-* “to cover” дах roof @ tent?
 𓄜 𓄛 𓄢 ⇔ tālea (“cutting taken from a plant”)  
 𓄜 𓄛 𓄢 tailleur < tagler 𒇽𒌆 TUG.LU "fuller" 𓌦 𓏏 𓐍 𓏴 𓀜 tkać tecer ткае tkae texō 𒋳 TUKU  
-𒌆⋍𒉇 TÚG² Tuch textile  tug₂ = “cloth, garment” 
+𒌆∼𒉇 TÚG² Tuch textile  tug₂ = “cloth, garment” 
 𓌦 𓏏 𓐍 𓏴 𓀜 тъка́ч tǎkáč тъка́чка tǎkáčka teixidor  
-[[𒌆]]⋍[[𒉇]] TUG₂ => տաք tɑkʰ warm wool 𓐍𓅓𓊮 charm 𓋴𓂋𓆑𓊮  
+[[𒌆]]∼[[𒉇]] TUG₂ => տաք tɑkʰ warm wool 𓐍𓅓𓊮 charm 𓋴𓂋𓆑𓊮  
 [[𒋳]] TUKU √Tuch 𓌦 𓏏 𓐍 𓏴 𓀜 weave | тъкати tŭkati  
 [[𒋸]] tibir₄ < 𒋳 TAG + 𒉇/𒌆 TUG₂  
 𒌇𒆠𒈨 tuk-ki-me "wool"  тик- tik "sew"  

@@ -23,7 +23,7 @@ https://en.wikipedia.org/wiki/Neman_culture
 Eventually the culture was overtaken by the [Corded Ware culture](https://en.wikipedia.org/wiki/Corded_Ware_culture) and Globular Amphora culture.  
 
 The copper kings reached Egypt in the Maadi culture of Lower Egypt with strong connections to the southern Levant,  
-The Badarian culture of middle Egypt (⋍4200BC!) and [[Naqada]] of Upper Egypt with strong connections to Mesopotamia and Iran, while the Fayum A culture was considerably less agricultural and was still Neolithic in nature  
+The Badarian culture of middle Egypt (∼4200BC!) and [[Naqada]] of Upper Egypt with strong connections to Mesopotamia and Iran, while the Fayum A culture was considerably less agricultural and was still Neolithic in nature  
 
 The Badarian culture produced very high quality blacktop-ware. This pottery is vital to the dating of Predynastic Egypt. Because all dates for the Predynastic period are tenuous at best.  
 

@@ -51,7 +51,7 @@ See [𓈗](𓈗) for egyptian variants
 𒀀𒌤𒀀 a-de2-a  √[[water]]  
 
 𓇋 𓂧 𓎛 𓅱 𓇇 𓆰 𓊖 | the Delta marshes | •ᵛidhu ביצה bitza  
-𓇋 𓂧 𓎛 𓅱 𓇇 𓆰 𓊖 | the Delta marshes | •ᵛidhru √water ++? ⋍Iter : river 𒀀𒇉 ÍD  
+𓇋 𓂧 𓎛 𓅱 𓇇 𓆰 𓊖 | the Delta marshes | •ᵛidhru √water ++? ∼Iter : river 𒀀𒇉 ÍD  
 𓇋 𓂧 𓎛 𓅱 𓇇 𓆰 𓊖 | the Delta marshes | եղտիւր ełtiwr  
 
 𓇆 𓅩 𓈗 | Mediterranean Sea | wꜣḏ-wr ≈ water "big green"  [[PSM]]  
@@ -61,7 +61,7 @@ See [𓈗](𓈗) for egyptian variants
 𓇋 𓄿 𓂧 𓏏 𓏯 𓇲 | dew, pouring rain | water ⇔ wet-rain Wettern weather see 𓊪 𓏏 𓇯 Petrus [[air]]  
 𓇋 𓏏 𓂋 𓈘 | river | 𒀀𒋻 bu₄tar water channel #butuqtu #ahaš ☑  
 𓇋 𓏏 𓂋 𓈘 | river | 𒀀𒇉 ÍD.Rhein  
-𓇋 𓏏 𓂋 𓈘 | river | √water  > ⋍Eider, Oder, ⋍iΘter : Ister! iterate +++  
+𓇋 𓏏 𓂋 𓈘 | river | √water  > ∼Eider, Oder, ∼iΘter : Ister! iterate +++  
 𓇋 𓏏 𓏲 𓂋 𓈗 𓈘 𓈇 𓏤 | river | water  
 𓇋 𓂧 𓏏 𓇲 | pouring rain | √water  
 𓇋 𓂧 𓎛 𓅱 𓈇 | the Delta marshes|√water [[𒀀]] 𓂧 delta?  
@@ -75,7 +75,7 @@ See [𓈗](𓈗) for egyptian variants
 𓏌 𓏌 𓏌 𓇯 𓀭 Nun [[9]] 𓈖 Neptune 𓋞 ≙ Poseidon 𓊪 𓋴 𓆓 𓏲 "water god" ≈  
 𓊪 𓏏 𓇯 𓀭 ‘Ptah’, Petrus ⇔ [[water]] [[weather]] Dio Piter, God Father, Saint Peter  
 𓊪 𓅮 𓊃 𓏋 | water pot|POᵗZa > Wasser Fass phoze / vase ⇔ poti² flask  
-𓊪 𓅮 𓄿 𓅱 𓏏 𓏗 𓀭 𓏥 | primaeval god| PROTHEUS phoδeru.teye ⋍ Petrus weather water.theï  
+𓊪 𓅮 𓄿 𓅱 𓏏 𓏗 𓀭 𓏥 | primaeval god| PROTHEUS phoδeru.teye ∼ Petrus weather water.theï  
 𓃀 𓂧 𓂧 𓅱 𓂸 𓅱 𓆰 𓏥 | water-melon|battich@AR אֲבַטִּיחַ በጢሕ / water Bottich  
 𓃀 𓄑 𓈞 𓇋 𓇋 𓏏 𓈉 | firmament | ⇔ [wasser](water)  
 𓄿 𓊃 𓂋 𓏏 𓇯 | heaven, sky | ⇔ [weiß](white) [wasser](water) ⇔ 𓄿 𓊃 𓐎 bald  أَصْلَع ʾaṣlaʿ ⇔ ash  
@@ -133,9 +133,9 @@ Descendants
 Derived terms  
 Terms derived from the PIE root *h₂ep-*  
 
-    *h₂ṓp-s* ⋍ *h₂óp-s*  
+    *h₂ṓp-s* ∼ *h₂óp-s*  
         Indo-Iranian: *Hā́ps* (see there for further descendants)  
-    *h₂ép-h₃ō* ⋍ *h₂p-h₃nés*  
+    *h₂ép-h₃ō* ∼ *h₂p-h₃nés*  
         Anatolian: [Term?] “river”  
             Hittite: 𒄩𒉺𒀸 (ḫa-pa-aš, “river”, nom.sg.)  
             Luwian: 𒄩𒀀𒉿 (ha-a-pi /hāpi-, hāpa-/), 𒄩𒀀𒉿𒅔𒉌 (ha-a-pi-in-ni /hāpinna, hāpinni, habinni/)  
@@ -165,7 +165,7 @@ Unsorted formations
             Old Church Slavonic: вапа (vapa)  
 
 
-𓃀 𓂝 𓎛 𓅌 | inundation, flood|बाढ़ bāṛh +++ Bach alBug ⋍⋍ flood ⇔ Berg:Welle प्लावन plāvan  
+𓃀 𓂝 𓎛 𓅌 | inundation, flood|बाढ़ bāṛh +++ Bach alBug ∼∼ flood ⇔ Berg:Welle प्लावन plāvan  
 𓃀 𓂝 𓎛 𓅤 | inundation, flood|по́відь (póvidʹ) пото́п (potóp) по́вінь (póvinʹ)  დატბორვა daṭ.borva zá.plava  
 𓃀 𓂝 𓎛 𓅤 | inundation, flood|përmbytje বানপানী (banpani), বান (ban)  povodeň (cs) záplava (cs) potopa מַבּוּל ma.búl  
 𓃀 𓂝 𓎛 𓅤 𓈗 | inundation, flood|banjir топан to.pan तूफान tūphān  
@@ -173,9 +173,9 @@ Unsorted formations
 𓃀 𓂝 𓎛 𓈗 𓅤 | abundance|beaucoup bohermer ⇔ boheme?  
 𓃀 𓂝 𓎛 𓅭 𓏳 | abundance|√poly floher ➙ / flower, flour, flood  
 
-𓃀 𓂧 𓂧 𓅱 𓂓 𓂸 𓆰 𓏥 | water melon|ফুটি phuṭi-瓜 koe/瓜guā ++ WATER⋍𓃀𓂧𓂧  بِطِّيخ biṭṭīḵ paṭṭīḥā petêx ++++  
+𓃀 𓂧 𓂧 𓅱 𓂓 𓂸 𓆰 𓏥 | water melon|ফুটি phuṭi-瓜 koe/瓜guā ++ WATER∼𓃀𓂧𓂧  بِطِّيخ biṭṭīḵ paṭṭīḥā petêx ++++  
 𓃀 𓂧 𓂧 𓅱 𓂸 𓅱 𓆰 𓏥 | water-melon|battich@AR אֲבַטִּיחַ በጢሕ / water bottich botefles !=FlaschenKuerbis  
-𓃀 𓂧 𓂧 𓅱 𓂸 𓅱 𓆰 𓏥 | water-melon|Water Ding 𓂸 甜瓜 (zh) (tiánguā) ⋍ диња (dinja) !! ແຕງ (tǣng)  squash? <<< +++  
+𓃀 𓂧 𓂧 𓅱 𓂸 𓅱 𓆰 𓏥 | water-melon|Water Ding 𓂸 甜瓜 (zh) (tiánguā) ∼ диња (dinja) !! ແຕງ (tǣng)  squash? <<< +++  
 
 ABU 🐃  
 AVA 🌊  
@@ -194,7 +194,7 @@ water
 nwter naut navi  
 
 water wasser waᵗer wa'er वार् vār 𐬬𐬀𐬭 var  
-[[𓂻]]𓇲  [[𒈝]] [[Rhein]] ⋍ Rinnsal river √rennen renner run 𓂻 [wate](water)**ren** [[𓆛]] ῥεῦμα rheûma, “stream, flow”  
+[[𓂻]]𓇲  [[𒈝]] [[Rhein]] ∼ Rinnsal river √rennen renner run 𓂻 [wate](water)**ren** [[𓆛]] ῥεῦμα rheûma, “stream, flow”  
 [[𓂻]]𓇲  jūra@Lithuanian “sea”  
 [[𓂻]]𓇲  वार् vār “ water ” Avestan 𐬬𐬀𐬭 var, “rain”  
 
@@ -254,7 +254,7 @@ adag  [RAFT]  𒄀𒀀𒁖  gi ʷa-dag ᠠᡩᠠ ada "water raft" 𒀀𒁖 ba.da
 𒀭𒌋𒂵 AN ʷUTAḪ (sky water)  
 𒀭𒌋𒂵 rain shower  
 
-𓏲 𓈙 𓈙 𓂺 | urinate | wuššᵖ ⋍ wassern piss u'schütt  
+𓏲 𓈙 𓈙 𓂺 | urinate | wuššᵖ ∼ wassern piss u'schütt  
 
 
 𓍇 dz in 𓍇 𓏌 𓇋 𓇋 𓈘 d͡ʒuɾ ջուր ǰur aquaʳ 𒀀𒎌 water <> 𒀀𒇉 ÍD iter [[water]]

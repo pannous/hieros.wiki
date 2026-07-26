@@ -12,7 +12,7 @@
 𓋴 𓌗 𓂋 𓎗 𓅱 𓆓 𓏛 | © make secure, provide, set right (a wrong), fulfil (contract) |  
 𓋴 𓂋 𓌗 | © make secure, provide, set right (a wrong), fulfil (contract) |  
 𓋴 𓂋 𓌌 𓌗 𓏛 | © make secure, provide, set right (a wrong), fulfil (contract) | SURE  
-𓋴 𓂋 𓅱 𓌗 𓏛 | © make secure, provide, set right (a wrong), fulfil (contract) | ⋍secure  𓂋:cair !++  
+𓋴 𓂋 𓅱 𓌗 𓏛 | © make secure, provide, set right (a wrong), fulfil (contract) | ∼secure  𓂋:cair !++  
 𓋴 𓂋 𓆓 𓎗 𓌗 | © make secure, provide, set right (a wrong), fulfil (contract) | √certain  
 𓊃 𓂋 𓅱 𓂧 𓌗 | secure | © make secure, provide, set right (a wrong), fulfil (contract) |  
 
@@ -27,7 +27,7 @@
 𓋴 𓐍 𓏏 𓌦 𓂡 | trap | թակարդ tʿakard < *teh₂g-* “to touch, to take hold of” τεταγών tetagṓn and Latin tangō ⇔ tension  
 𓇋 𓋴 𓈎 | hinder | ⇔ secure ⇔ cordon sth  
 
-𓋴 𓎝 𓎛 𓏜 | schon? | © make to endure, to last, make stay (in house), lengthen (life), last long |  ⋍secure ⇔ dura ?  
+𓋴 𓎝 𓎛 𓏜 | schon? | © make to endure, to last, make stay (in house), lengthen (life), last long |  ∼secure ⇔ dura ?  
 
 𓆓 𓋴 𓂋 𓂦 | clear (a road), separate (from), raise, support | secure? scr… ?  
 
@@ -40,7 +40,7 @@
 𓋴 𓈎 𓂋 𓐓 𓋹 𓀏 | captive, living prisoner | securen 囚人 >  
 𓋴 𓈎 𓃀 𓃀 𓏁 𓈗 | calm (disturbed land) | ⇔secure  
 𓋴 𓈎 𓄿 𓎛 𓂡 | © plaster | secure?  
-𓋴 𓎝 𓎛 𓏜 | © make to endure, to last, make stay (in house), lengthen (life), last long | se reaha ⇔ reach 'roady' / se waither -- / ⋍secure / schonen  
+𓋴 𓎝 𓎛 𓏜 | © make to endure, to last, make stay (in house), lengthen (life), last long | se reaha ⇔ reach 'roady' / se waither -- / ∼secure / schonen  
 ⇔ secure,script,scare,scarce  
 𓋴 𓐍 𓂋 𓇋 𓇋 𓏛 𓀀 | captain (of ship) | scriter? escoria ? ⇔ secure : शरण śaraṇa سرن شرن  
 𓋴 𓐍 𓂋 𓏜 𓄡 𓏏 𓏤 | thought | secure chirdren?  

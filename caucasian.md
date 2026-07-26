@@ -35,7 +35,7 @@ PIE: [[armenian]]
 
 Pontic Northwest_Caucasian_languages  
 Verb suffix -та do [[𓂡]] -дан -dən tun  
-Verb suffix -а -ːə -ə ⋍ -er -en -ω -o  
+Verb suffix -а -ːə -ə ∼ -er -en -ω -o  
 
 Caspic Caspian Northeast_Caucasian_languages  
 “Not descendants of Neolithic farmers” Bulayeva 2003b (slightly revised?)  

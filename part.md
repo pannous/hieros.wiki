@@ -2,7 +2,7 @@ IE *part-* 'to divide' > separate ⇔ [[break]]
 
 𜑹𛴞𜉇 #po 𜊊 𓄋 𓃜 𓃝 𓃵 𓃶 𓃒 [[bull]] [[bock]]  
 𜐻 p. 𜑺 𜑼 𜑻 𜑾 𜑿 pa 𜑹 pu 𜑿 π perimeter  
-[[𒁁]] bař / BÀD ⋍ [[𓄋]] part 𓄋𓊪𓏲𓏏𓏴𓀁 open  
+[[𒁁]] bař / BÀD ∼ [[𓄋]] part 𓄋𓊪𓏲𓏏𓏴𓀁 open  
 [[𒄬]] bur₈ buru₈ buruˢ pars buru™ part  
 [[𒉺]] pir  𒉺 半  pàn / ban  八  *par* [[part]] 畔 banks  
 [[𒁖]] PAR 𒌓 𒆪 par-ku [[part]]ed 𒎕𒆪 ≈ 𒑊𒁹𒆪  
@@ -33,8 +33,8 @@ IE *part-* 'to divide' > separate ⇔ [[break]]
 [[𒈥]] mar ≈ -mere “part” μέρ- (dissect) in "winnow" ⇔ member 𓂾 mell mal 'limb' μέλος melody  
 [[𓐣]] 𓂝 𓏛  
 [[𓍏]] open  
-[[𓄋]] U < V < W < B < P part ⋍ [par](bull) פָּרָה ⋍ 𓄋 ⋍ 𓃾 ⋍ α ⋍ a ⋍ ou  
-[[𓄋]] 𓊪 𓏲 𓏏 𓏴 𓀁 apart > aber, but 𓄋 𓊪 𓏴 | open, open up, part| #wpᵉⁿ open 𓊪 𓏴 ⋍ part ?  
+[[𓄋]] U < V < W < B < P part ∼ [par](bull) פָּרָה ∼ 𓄋 ∼ 𓃾 ∼ α ∼ a ∼ ou  
+[[𓄋]] 𓊪 𓏲 𓏏 𓏴 𓀁 apart > aber, but 𓄋 𓊪 𓏴 | open, open up, part| #wpᵉⁿ open 𓊪 𓏴 ∼ part ?  
 [[𓊪]] 𓎼 𓇷 𓂡 [[part]] open ⴱ B 𓇷 bowl  
 [[𒁁]] BÀD  
 𒉿 𒌅 	pe-tu petu פָּתוּחַ patúakh apiart aberto “to open” odprt < part !  
@@ -69,8 +69,8 @@ part > parça porción portion palte (spalte) bulk? бүлек bülek bölek  pe
 
 parta- (part of a body) @ Luwian  
 
-𓄛 ⋍ 𐁇 pte ⇔ [[part]] pelt peltis spalten  
-𓄛 ⋍ 𐁇 in 𐀇𐁇𐀨 di-pte-ra /diptera/ διφθέρᾱ 𓅷 𓅱 𓍼 / 𓏛 𓏏 𓏤 𓏤  
+𓄛 ∼ 𐁇 pte ⇔ [[part]] pelt peltis spalten  
+𓄛 ∼ 𐁇 in 𐀇𐁇𐀨 di-pte-ra /diptera/ διφθέρᾱ 𓅷 𓅱 𓍼 / 𓏛 𓏏 𓏤 𓏤  
 
 [[𒁀]] ba [[part]] [divide](2), distribute, [[ge]]**be** > give  
 𒁀 ba [[portion]], apportion  
@@ -84,7 +84,7 @@ parta- (part of a body) @ Luwian
 𒁔 BÚR [[bright]], [[break]], [[part]], release  
 
 # PAIR ⇔ PART
-𓃀 ⲫⲁⲧ ⋍ ⲣⲁⲧ [p](ⲣ)rat  
+𓃀 ⲫⲁⲧ ∼ ⲣⲁⲧ [p](ⲣ)rat  
 𓃀 پیر pair | Urdu  
 𓃀 पैर [[pair]] | Hindi  
 𓃀 perna Latin  => pierna Spanish  
@@ -104,7 +104,7 @@ parta- (part of a body) @ Luwian
 𓐍 𓃀 𓏴 | destroy | ⇔ 𓁸 kaput 𓐍 𓊪 𓏏 𓏱  
 𓂧 𓂋 𓀜 | destroy | ⇔ 𓐍 𓃀 •chopr ⇔ ثبر t̠br ?  
 𓂧 𓂋 𓀜 | destroy | ⇔ ثبر t̠br ܬܒܪ (t̠bar) [to break, to fract] तपर tapara Persian tᵅpᵅrᵅ  տապար tapar ⇔ topòrъ  
-𓂧 𓂋 𓀜 | destroy | ⋍destroy Troy⇔Treiben! <<<  
+𓂧 𓂋 𓀜 | destroy | ∼destroy Troy⇔Treiben! <<<  
 𓂧 𓂋 𓀜 | drive away | drive ++  
 
 𒀉𒁔 a2-bur2 ≈ 𒀊𒁔 ab-bur2 √apart "nook"  
@@ -113,7 +113,7 @@ parta- (part of a body) @ Luwian
 𐁇 pte | πτέρνη 'heel' ⇔ [[part]] 𐁇 ? بَطَة baṭa | Arabic : 𓃀 𓎛 𓄑 𓋴 calf  
 
 
-𓐣 𓂝 𓏛 | be parted (of lips of wound) | ritsch ratsch reissen / ƒ: PrT/PlT pot ⋍ part? ⇔ sPALT  
+𓐣 𓂝 𓏛 | be parted (of lips of wound) | ritsch ratsch reissen / ƒ: PrT/PlT pot ∼ part? ⇔ sPALT  
 𓐣 𓂝 𓏛 | be parted (of lips of wound) | 1.) ParT ⇔ sPALT / 2.) Devide / 3) chasm⇔chaos=seth  
 
 

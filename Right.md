@@ -13,7 +13,7 @@
 𒈩𒌅 	rit-tu •right hand  
 𒈩𒋾 ʷrit-ti wrist  
 
-[[𐀨]] ra ⋍ 𓂋𓂝𓂞 ⇔ [[right]]  
+[[𐀨]] ra ∼ 𓂋𓂝𓂞 ⇔ [[right]]  
 
 𓐤 𓂋 𓏤 𓇋 𓏏 𓇋 | judge | √right  
 𓐣 𓂝 𓏛 𓂋 𓇋 𓇋 𓏏 𓏛 | judge | ⇔ do-right, [[writ]]  
@@ -61,7 +61,7 @@ Benjamin ⇔ Amun
 𓌷 𓂝 𓏏 𓆄 𓏛 𓏥 | (adv.) truth, right-doing, righteousness, justice, rightness, orderly management |  
 𓌷 𓂝 𓅂 𓁦 𓏥 | just men, the righteous (the blessed dead) |  
 
-𓄛 ⋍ 𐁇 in 𐀇𐁇𐀨 di-pte-ra /diptera/ διφθέρᾱ  
+𓄛 ∼ 𐁇 in 𐀇𐁇𐀨 di-pte-ra /diptera/ διφθέρᾱ  
 
 
 𒀀𒋆𒌅 	a-rik-tu <<  

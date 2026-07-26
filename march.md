@@ -26,7 +26,7 @@ MURGU 𒈱𒋞 ⇔ मार्ग mārga (road) [march] δρόμος drómos �
 
 [𓈝](𓈝) 𓅓 𓏏 𓂻 march (der Marsch)  
 𓈝 𓅓 𓂻 ⲙⲟϣⲉ    march, move  مَشَى mašā "to walk"  
-𓈝 𓅓 𓂻 ⲙⲁⲣⲟⲛ 	 let us go    marshons!!  (ⲣ⋍rh/hr ⲟ=𐤏=ס	!)  
+𓈝 𓅓 𓂻 ⲙⲁⲣⲟⲛ 	 let us go    marshons!!  (ⲣ∼rh/hr ⲟ=𐤏=ס	!)  
 𓈝 𓅓 𓂻 mesziah marschier ++ المشي  
 𓈝 𓅓 𓂻 mashi@PER  
 𓈝 𓅓 𓂻 mukt@Latvian  

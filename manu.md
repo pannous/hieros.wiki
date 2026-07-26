@@ -26,7 +26,7 @@
 
 𐀔 ma  
 
-𐀖 mi 𔗷 𔗸 arm ⋍ 𓂟 manu  
+𐀖 mi 𔗷 𔗸 arm ∼ 𓂟 manu  
 
 𒈠 maⁿ ≈ 𒐺𒁹 ≈ 𒋗 ŠU : 𓂠 ≈ 𓂟  
 
@@ -40,7 +40,7 @@
 
 𓂠 ma… ≈ 𓂟 manu manual 𐀔 ma 𐙁 ⇔ [[main]]  
 
-𓂠 ⋍ 𓅓 M :  
+𓂠 ∼ 𓅓 M :  
 𓂠 𓏏 𓁐  [[mother]] 𓅐 𓏏 𓁐, 𓄟 𓋴 𓏏 𓁒  
 
 𓂞 𐀆𐀈𐀕𐀙 δεδομένα ⇔ manner [[ment]]  
@@ -130,7 +130,7 @@ tamnu šuma 𒌓𒉡 𒋗𒈠, 𒌓𒉡 𒋗𒌋𒈠 !?
 𓅓 __ ?  𒈠𒋾 	ma-ti 	when? what time?  
 
 
-[[𓌡]] ⋍ mono… 𓅓 𓂝 𓅡 𓎆 𓎆 𓎆 𓌡  
+[[𓌡]] ∼ mono… 𓅓 𓂝 𓅡 𓎆 𓎆 𓎆 𓌡  
 
 mənt => met meat mit mutual [[mid]]  
 𒊑𒈬𒌅 	ri-mu-tu “gift” •remūta remittance … 𐌼𐌰𐌹𐌸𐌼𐍃 maiþms mathom mūtare (“to change, exchange, barter”) ⇔ remorsel  
@@ -160,7 +160,7 @@ manu ⇔ [[nam]] / nimm / nemen / nämlich
 𓇋 𓏠 𓈖 𓊿 | right(hand)| 𐎊𐎎𐎐 ymn 𒍠 imnum יַמִּינָא yammīnā ܝܡܝܢܐ yammīnā  יָמִין yāmîn  
 𓇋 𓏠 𓈖 𓊿 | West | yamiyn@HEB!  יָם yam 𐎊𐎎 ym ܝܡܐ yammāʾ  
 
-Arm ⇔ Amorites ⋍ Martu Mariners mortal [[𓀏]] [[man]]  
+Arm ⇔ Amorites ∼ Martu Mariners mortal [[𓀏]] [[man]]  
 
 𓇛 𓅓 𓂝 | question | demando  
 

@@ -1,6 +1,6 @@
 𒊩  
 
-[[NUN]] nina [[𒌝]]⋍[[𒉒]] [[NIN]]DA ⇔ [[Dame]]  
+[[NUN]] nina [[𒌝]]∼[[𒉒]] [[NIN]]DA ⇔ [[Dame]]  
 [[𒎏]] 𒎐 nin9 nin₉ niña	sister 𒎏𒀭 [[nun]] priestess  
 [[𒊩𒈠]] NIN  
 [[𒉒]] NINDA  

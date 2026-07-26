@@ -7,7 +7,7 @@
 [[𓊨]] [[stand]] stabil гӏант ɣənt still stell stasis [[sit]] [[𓃩]][[𓃫]][[𓐣]]𓀭 [[seth]] [[set]] steh stuck gestaag  
 [[𓊨]] stāre = stand ⇔ stare star 𓇼 starr 󴒃 stair [[𓊨]] 󴑥 󴑦 󴑧 stätte  
 [[𓊍]] [[stair]] (chair) [[step]] stapel stack stow store aside  
-[[𓊃]] ⋍ zu 之在住隹 [shut](stand) steingja stänga √Stange  *stegʰ* sting stiff  
+[[𓊃]] ∼ zu 之在住隹 [shut](stand) steingja stänga √Stange  *stegʰ* sting stiff  
 [[𓅹]] 𐍃𐌹𐍄𐌻𐍃 sead@Irish settle Sitz sitas stilt  (with S [[𓈙]])  
 [[𓍞]] straighten? s'raise  
 [[𓀻]] 𓀼 𓁖 seat stuhl θᾶκος sthâkos 𓎛 𓊨 𓏏 𓆱 chair < cadira > [sit](sit) ⇔ sultan  
@@ -68,19 +68,19 @@ hinstell նստել n[stel](stell) 𐎐[[𐎌]]𐎀 nšᵗả ასწევს
 𓋴 𓇋 𓆛 𓈖 𓂢 𓂻 | wait (for) | stand ⇔ stenna استنى GE/AR!! 等dang δanɠ 站zhàn ចាំ  +++  
 𓋴 𓇋 𓆛 𓈖 𓂻 | wait (for) | schinden (Zeit) DE ++ / ⇔  
 
-𓋴 𓈎 𓌇 set up …   ( 𓈎 TAR ⋍ QAR 𓏘 )  
+𓋴 𓈎 𓌇 set up …   ( 𓈎 TAR ∼ QAR 𓏘 )  
 𓋴 𓍊 𓏛 set in order, settle (endowment), confirm  
 
 
 set => flat, simple ?    سَادَج (sādaj) *sādag* ساده sāda  
 
-𓄿 𓐍 𓄿 | stars | acra ⋍ astra ⋍ ⵉⵜⵔⵉ itri [[ⵉ]] •[[st]]  
+𓄿 𓐍 𓄿 | stars | acra ∼ astra ∼ ⵉⵜⵔⵉ itri [[ⵉ]] •[[st]]  
 
 [[𓍡]] [[𓉽]] [[𓏱]] Marterpfahl [[pole]] [[post]] 𓅓 𓊃 𓏏 𓉽 Mast •marzt [[st]]  
 
 [[𓂡]] [[𒀉]] 𒄿𒁺 ˢi-du [[side]] [[shoulder]], arm  
 
-𒋃 ŠID ⋍ 𓊨 seat ≠ 𓊋  
+𒋃 ŠID ∼ 𓊨 seat ≠ 𓊋  
 
 𒋃𒁺 	šid-du  
 𒋃𒁺 	edge, side  

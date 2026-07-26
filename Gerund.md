@@ -6,7 +6,7 @@ Gerund prefix / present participle ⇔ [[particles]]
 𓅓𓁹 ⲙⲟⲛⲕ , ⲡ.ⲥ. ⲙⲁⲛⲕ- 	 to [[make]], form; qual. to be made,formed, worked  
 𓅓𓁹 ⲙⲁⲛⲕ ⲡ.ⲥ.ⲭ ⲣⲉϥⲙⲉⲛⲕ- 	 n. maker  
 
-im/am < hym < sym > [[syn]] ϫⲓⲛ- ⋍ -ing  
+im/am < hym < sym > [[syn]] ϫⲓⲛ- ∼ -ing  
 
 𜏠 -ma -𒈠 verb gerund suffix 𒇷𒅎 flame 𒇷𒅎𒈠 flaming/burn
 
@@ -72,7 +72,7 @@ im/am < hym < sym > [[syn]] ϫⲓⲛ- ⋍ -ing
 
 # 𓏠 𓈖 𓃒 𓀸 place-of herding root consumed:
 ⲙⲁⲛⲓ ⲛ- 	 herd of  
-ⲙⲁⲛⲉⲥⲱⲟⲩ	 m. shepherd  MAN'o'Schaf ⋍ ⲉ'ⲥⲱⲟⲩ ?  
+ⲙⲁⲛⲉⲥⲱⲟⲩ	 m. shepherd  MAN'o'Schaf ∼ ⲉ'ⲥⲱⲟⲩ ?  
 ⲙⲁⲛⲉⲣϩⲉⲙⲓ 	 m. guidance  
 ⲙⲁⲛ	 ↔  amoni  
 ⲙⲁⲛⲑⲱⲣⲡ ↔ ⲑⲱⲣⲡ 	 darning needle  

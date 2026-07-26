@@ -165,7 +165,7 @@ Mênês according Manetho, Min in Herodotus deliverance of Ménas by a crocodile
 Narmer	𓆢𓍋󴇚 𓆢󴡨󴇚 ⇔ 𓇅𓆜𓀷 Wazner  
 Narachô first king, Noah’s son as of Manetho (@ Cham )  
 Hor-Aha	𓅃𓉻 ≈ 𓅃𓋹  𓁛  
-𓆢𓍋 ⋍ Min wegen 𓍊 monk und 𓆢 ⋍ 𒀭𒊹 Min star / மீன் mīṉ fish in [[dravidian]]  
+𓆢𓍋 ∼ Min wegen 𓍊 monk und 𓆢 ∼ 𒀭𒊹 Min star / மீன் mīṉ fish in [[dravidian]]  
 
 2. Ἄθωθις Athotís Athôthis @ Memphis	𓍷𓏏𓏏𓇋 ⥋ 𓏏𓇋𓅱𓀷  
 "his anatomical works are extant, for he was a physician"  
@@ -189,7 +189,7 @@ Septi 𓈈𓈈󴥾 ⩮ Qenti ⩮ Den
 Khenthap 𓐍𓈖𓏏𓀾 𓎛𓐑𓊪𓀭 Musician of Hapi "mother" •queenth of harp  
 Merneith 𓌹𓂋𓋎  mother of 󳲌𓂧𓈖 Den Don Daniel (5.)  
 ⇔  
-4. Οὐενέφης Vavenephis ⋍  
+4. Οὐενέφης Vavenephis ∼  
 Uenephés @ Africanus "famine, built the pyramids near Cho/Kôchôme"  
 Merbapen	𓌸𓂋𓊸𓊪𓈖𓍷  ⥋ ( 󴓤 𓐐 )  
 Merbiapen 𓌻𓂋𓍅𓊪𓈖 ⇔ Merneith  
@@ -205,7 +205,7 @@ Hor-Adjib 󳲌𓎚󴞦
 Qa'a	󳲌𓏘𓂝 ⥋  
 Qenti	 𓐖𓏏𓏭 ⥋  
 Qenti	 𓂧𓈖𓏏 ⥋  
-Kénkenes	𓂧𓈖 ⋍ Cencenes (4.) ≈ 𓍷𓂓𓂸𓂸𓂸 (2.) ?  
+Kénkenes	𓂧𓈖 ∼ Cencenes (4.) ≈ 𓍷𓂓𓂸𓂸𓂸 (2.) ?  
 Qenqen	𓂧𓈖 ≈  
 Den	󳲌𓂧𓈖  Dewen Udimu Udymu "Oúsaphaîdos" "Khasti"  
 Den	󳲌𓂧𓈖  [[Don]] Daniel 'God is my Judge' @ Susa! Shush-e Daniyal  
@@ -268,13 +268,13 @@ Kakau	𓍷𓂓𓂸𓂸𓂸 Kakaw Kaíechós
 4. uncertain  
 Wadjenes 	𓍷𓇅𓄓𓏤𓄹  Wadjlas @ Saqqara  
 Wadjenes	󴥾𓇅𓈖𓋴 ⇔ Weneg flower :  
-Weneg-Nebty 𓆥 𓅒 𓏼󳾮𓏼 ⋍ 𓏼𓇅𓏼  
+Weneg-Nebty 𓆥 𓅒 𓏼󳾮𓏼 ∼ 𓏼𓇅𓏼  
 Tlas	𓇅𓈖𓋴 ( 𓈖 N⇨L )  
 Wadjlas 𓇅𓈖𓋴 / 𓍷𓇅𓄓𓏤𓄹  
 Ougotlas	𓇅𓈖𓋴  
 Nubnefer	𓋞𓄤 Nebra 󳲌𓇳𓎟  
 
-5. Sethenes	⋍ 𓋴𓈖𓂧𓇋 @ Manetho  
+5. Sethenes	∼ 𓋴𓈖𓂧𓇋 @ Manetho  
 Sendi	𓋴𓈖𓂧𓇋  
 Senedj	𓋴𓈖𓂧𓇋  
 Senedj 𓍷 𓅾  
@@ -285,7 +285,7 @@ Bebti	𓃫󴊇𓉐𓄣?
 Sekhemib 𓇓𓆤 𓋴𓌂𓄣 𓉐 ⇔ Sekhemkhet	𓋴𓌂𓄡  
 Sekhemib-Perenmaat  
 
-6. Chairês ⋍ 𓇳𓂓󴥾 !  
+6. Chairês ∼ 𓇳𓂓󴥾 !  
 Kakau	𓍷𓂓𓂸𓂸𓂸 Kakaw Kaíechós  
 
 7. Nephercherês  
@@ -357,7 +357,7 @@ Qahedjet	󳲌𓏘𓋑  ⇔ Hudjefa 'missing/erased'
 1. Sôris  
 Sneferu	𓋴𓄤𓅱  
 Nebmaat	󳲌𓎟𓁦  
-2. Cheops ⋍ Chabryês ⋍ Suphis I, II  
+2. Cheops ∼ Chabryês ∼ Suphis I, II  
 Khufu	𓐍𓆑𓅱  
 Khafra	𓇳𓈍𓂝𓆑  Χεφρῆν Chephrên  
 Khafre	𓇳𓈍𓂝𓆑  
@@ -523,7 +523,7 @@ Kerferes; reign 26 (A) years . Unclear 𓂓/𓆣/𓄤𓅱 <> Neferkare
 
 # 4. Dynasty Four
 Soris; reign 28 years (A). ≈≈ Sneferu •Sofairu 𓋴𓄤𓅱 𓋴𓄤𓆑𓂋 ☑
-Suphis I; reign 63 years (A). == 𓐍𓆑𓅱 Khufu Khéops Χέοψ Cheops ⋍ Chabryês ☑
+Suphis I; reign 63 years (A). == 𓐍𓆑𓅱 Khufu Khéops Χέοψ Cheops ∼ Chabryês ☑
 Suphis II; reign 66 years (A). == 𓇳𓈍𓂝𓆑 Khafre Khefren Χεφρῆν Chephren Kha'afre 𓐍 𓂝 𓈍 | rise 
 Mencheres; reign 63 years (A). == Menkaure ☑
 Ratoises; reign 25 years (A), Djedefre 𓇳𓊽𓆑 ☑!

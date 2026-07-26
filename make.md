@@ -10,7 +10,7 @@
 
 𒈬 MU- [[ma]] make prefix 𒈬𒍢𒅕 mu.ṣi-ir (make) exalt < 𒋛𒊒 si-ru exalted  
 
-𒋾 TI ⋍ 𒅆 SI see (after it)  
+𒋾 TI ∼ 𒅆 SI see (after it)  
 𒋾 TI to do [[𓁹]] 𒁕𒀀𒌋𒄿𒅖 	/dāuīs/ "eye" video :  
 𒀀𒋾	  /ati/	aja- [[make]]@Luwian 𓁹 •eye [Hittite aia-]  
 
@@ -25,7 +25,7 @@
 [عمل](https://en.m.wiktionary.org/wiki/ع_م_ل#Arabic) • (ʿ-m-l) < 𓁹 imir make  
 see [[ma]] .[[ge]] [[𓋴]] causative prefixes  
 -μαι greek verb suffix ⇔ moi [[Pronouns]]  
--mak -mek turkish verb suffix ⋍ make/[[do]]/[[kar]][[tam]] 𓅓𓆓  
+-mak -mek turkish verb suffix ∼ make/[[do]]/[[kar]][[tam]] 𓅓𓆓  
 -մուկ  -muk աղմուկ  aɣmuk   noiɣ.make Armenian import of Turk?  
 -մեղ -mɛɣ համեղ   hamɛɣ  yum.mek  Armenian import of Turk?  
 -μαι mai moi suffix ἕζομαι (neuter=>me in Persian)  
@@ -46,10 +46,10 @@ mai- Hausa adjective prefix:  mai dauɗa = dirty
 𒋻𒈠 terminate  
 𒋻𒈦  terminate  
 
-- 𓅱 𓍢 𓂡 𓏥 suffix ⋍ μός ⋍ make / [[𒎌]] MES ?  
+- 𓅱 𓍢 𓂡 𓏥 suffix ∼ μός ∼ make / [[𒎌]] MES ?  
 𓈎 𓄿 𓋴 𓅱 𓍢 𓂡 𓏥 | bonds | •taras > ties ⇔ δεσμός ἀρθμός  
 
-marr frymë  ⋍ make breath ⇔ πνεῦμα  [[RN]]  
+marr frymë  ∼ make breath ⇔ πνεῦμα  [[RN]]  
 
 
 # bound suffix -𓅓

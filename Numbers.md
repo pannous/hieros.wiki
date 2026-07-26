@@ -160,7 +160,7 @@ AEGEAN :
 
 mānīd 'number of, collection of' @ Brahui  
 
-𓀀 man ⋍ andro 2nd partner of [[𓊹]] mono  
+𓀀 man ∼ andro 2nd partner of [[𓊹]] mono  
 𓀀 𓀀 men man@Pers me,my,mein,mine 𒈠𒅕 ma-ir "two" [[dual]] @ Elamite  
 𓀀 𓀀 𓀀 man,men,human,many [[Menge]]  𒎌 MESᵗʰ 𒎌 musiT "three" @ Brahui  
 𓀀 𓀀 𓀀 𓀀 𔖭𔖭𔖭𔖭 miⁿ 𓏠 [[𔖻]] mi @manu 𔑁  
@@ -338,14 +338,14 @@ During the amost four millenia in which egyptian hieroglyphics where in use, sur
 [[0]] none [𓂜](𓂜)𓈖  Nile nulla 𓄤𓈖𓆑𓂋 normal null  
 0 [[zero]] 𓊃𓊪𓊗 [𓊗](𓊗) Ziffero 0 ≈ 𓇳 sara 🌞 𒌓 सूर sū́ra 🌕 𒌗 סהרא sahrā   星期日 xīngqīrì  
 1 wa'  [[𓅱]][𓂝](𓂝) uno [[𓏤]] ⲟⲩⲁ uoaⁿ ⇔ [[ego]]ⁿ [[ⲟ]] [[ⲩ]][[ⲁ]] first  
-2 tvi [𓍘](𓍘)[[𓇋]] = 𓏮 ⋍ [𓈇](𓈇) = tawin [[𓌢]]𓈖𓏮 twinᵗʳ 𓌢𓈖𓏮 ⲥⲛⲁⲩ secondⲩ שני shnai zwei  
+2 tvi [𓍘](𓍘)[[𓇋]] = 𓏮 ∼ [𓈇](𓈇) = tawin [[𓌢]]𓈖𓏮 twinᵗʳ 𓌢𓈖𓏮 ⲥⲛⲁⲩ secondⲩ שני shnai zwei  
 3 cird [𓐍](𓐍)[𓏏](𓏏) ⲅϯ thirdh 𐎘𐎍𐎘 shams ϣⲟⲙⲛ̄ⲧ 山𓈉 some/amount  
 4 ƒeaThDur  [[𓇋]][[𓆑]][𓂧](𓂧) ЧⲦⲞⲞⲨ 𓆑𓂧𓅱 четꙑре četyre < quartēr/qvrth [𓊖](𓊖)𓏴  
 5 phntiu? [𓏆](𓏆)[𓈖](𓈖)[𓏏](𓏏) qvind 𓇼𓂭point 5th χoit 𓂧𓇋𓏏 [sic] khamsa@Arab [[ϯ]]ⲟⲩ  𓎼𓈖𓄡𓏏𓇼  
-5 (pen)ⲧⲓⲟⲩ 𓏏𓅱𓂻 tʊŋŋa 𒌅𒆪 *tu-ku* punj ⋍ tunj  
+5 (pen)ⲧⲓⲟⲩ 𓏏𓅱𓂻 tʊŋŋa 𒌅𒆪 *tu-ku* punj ∼ tunj  
 6 sis	[[𓋴]][[𓇋]][[𓋴]] ⲥⲟ[[ⲉ]]	ⲥⲟⲟ[[ⲩ]] cooyg@[coptic](coptic)		greek:shexa	 𒐋 šeššet@Akkad  seta@Arab  
 7 sevHwn [[𓋴]][[𓆑]][[𓎛]][[𓅱]]	 ϣⲁϣϥⲉ svᵗšve 	greek:sebta? 七 qība seba@Arab ßevḪvn 𓊃𓆑𓐍𓅱𓏮𓏮𓏥 sephthen: sebt/cept 𓁶  
-8 ach.many [[𓎛]][𓏠](𓏠)[𓈖](𓈖)[[𓅱]] < восьмой ⋍ bosmony ϣⲙⲟⲩⲛ 八丷♉𓃾𐂍 ثَمَانِيَة ṯamāniya ṯ⋍f! 'samānā@Akkad  
+8 ach.many [[𓎛]][𓏠](𓏠)[𓈖](𓈖)[[𓅱]] < восьмой ∼ bosmony ϣⲙⲟⲩⲛ 八丷♉𓃾𐂍 ثَمَانِيَة ṯamāniya ṯ∼f! 'samānā@Akkad  
 9 Poseidonon? [𓊪](𓊪)[[𓋴]][𓆓](𓆓) #psD(w) ⲯⲓⲧⲉ psite pseudo-9 ⲯⲓⲥ psis 𓇸𓌳𓈖𓈗 noon/new/nau/neun phasis  
 10 µTen [[ⲓ]] 𓎆 #mDν ⲘⲦⲈ@copt umpteen=1x10 ⲙⲏⲧ 𐍄𐌰𐌹𐌷𐌿𐌽 tent 𓎆 ი dent 𓏏 ten [[𒌋]] "DON" dah@persi ma.dan მეათე 1/10  
 10 𒁹  could have a numeric value of 10 because 𒁹•≈10 ≈ daš ≈ deca ≈ 10 (decimal di*chem* 2*5* )  
@@ -433,8 +433,8 @@ https://maximumeffort.substack.com/p/a-brief-history-of-dik
 1 ቀዳማይ ḳädamay 𓏌𓎡𓀀 (I,ego,adam-I,pirmā, moi[𓀁](𓀁)) vs kedd=2 𓎡𓀀 (second cut, yougo 𓎡)  
 1 einz < ünc  
 1 𓏌𓎡𓀀 ikinsi Ik/wir 𓇋𓀀 birinci (first-one) vs !!  
-2  𓎡𓀀 ikinci  youg 𓎡𓀀 kaksi  [𓀀](𓀀)⋍[sir](sir)/Sie/sensai second-one  
-2 ★cecünci ⋍ second  
+2  𓎡𓀀 ikinci  youg 𓎡𓀀 kaksi  [𓀀](𓀀)∼[sir](sir)/Sie/sensai second-one  
+2 ★cecünci ∼ second  
 2 𓇳󴃰 see 1  
 2 tawi 𓈇 two lands  
 2 ta'owm = twin  
@@ -446,7 +446,7 @@ https://maximumeffort.substack.com/p/a-brief-history-of-dik
 2 ti 𓌟     𓈎 𓋴 𓌟 кость kostĭ (bone binary)  
 2 πta 𐤁	ב β beta "2" [[both]] in Greek and Semitic [[numbers]]  
 2 𓌡𓌡  
-2 𓈙𓈖𓅱𓇋 sνnui ⋍ zwein  ⇔ twin  
+2 𓈙𓈖𓅱𓇋 sνnui ∼ zwein  ⇔ twin  
 2 𓈙𓈖𓅱𓇋 snuni šina@Akkat  eth'nen@Arab  
 2 ꜩwin 𓌢	    T22 twin, zwein cin@COPT cn snw/ßwn@EGY son Sohn çun@Albany zwon kin(D) չin ɕin च𐋆  
 2 tzwein	𓊃 	同 tong2 vs min/men 门門  
@@ -457,14 +457,14 @@ https://maximumeffort.substack.com/p/a-brief-history-of-dik
 2 two  𓏮  T+𓏮=TWO 𐠰𓏮=𐠱=TU@Cypriot!  
 2	DVAł 𓈋 	dual duo dos 2 tal valley  
 2	Shatwom 𓍏	𓈙𓍃  שְׁתַּיִם	sTwomn 𐎘𐎐𐎎  
-2 šphēr⋍zweier 	2er 𓏮𓏌𓏛 ϣⲫⲏⲣ/ϣⲃⲏⲣ šphēr sõber sepra[n] sfer.on (friend…) ⇔ 2st=dost 2er seura care cara kaaro ընկեր ənker  
+2 šphēr∼zweier 	2er 𓏮𓏌𓏛 ϣⲫⲏⲣ/ϣⲃⲏⲣ šphēr sõber sepra[n] sfer.on (friend…) ⇔ 2st=dost 2er seura care cara kaaro ընկեր ənker  
 2 swo 𓏮𓏌𓏛 सुहृद suhṛda सखि sakhi second (friend) साथी sāthī zweiter 𓏮𓏌𓏛 ϣⲫⲏⲣ > zweier 2er  
 2	twya 亚   ? 丫yā:fork  
 2 tawi 𓈇𓈃 dawlant(AR)=state tián 田 vs län.[DER|𓇾](DER|𓇾)  
 2 men 𒋰𒈫 MIN 门 門 mén zusammen [𓊃](𓊃)  𒋰dab double  
 2 mene man 𒌋𒌋 20 𒌋𒌋𒀀𒀭 twenty two.a.an(utu) / maⁿ.a.an  
 2 nier 𐦊 2✕2@Sin > ńila  𐦊𐦊 4/0  
-2 zwei 𓊃 dzwo  𓊃 𓎡 𓂋 𓆭 ⋍= decor/zier/יטר[ע](ע)/ditcor  
+2 zwei 𓊃 dzwo  𓊃 𓎡 𓂋 𓆭 ∼= decor/zier/יטר[ע](ע)/ditcor  
 2/½ dis 𓊃 sys ≠ syn ++  
 ½ demi 𓊃 semi ʤemi ≠ sym same ++ 𓄡≠𓏇 𓊃≠𓍿  
 3 𓏪 𓏥 𓏼 𓏨 S'men	-ismn -isn  some somne ☾☾☾ 三 sān  
@@ -508,7 +508,7 @@ https://maximumeffort.substack.com/p/a-brief-history-of-dik
 5 chanith 𓂧𓇋𓏏 ḫamiš@Akkad hamsu hamsho khamsa@Arab five vs 8 djw dqujen 5 ?  'HandKante'  
 5 #dwj (sic) 𓂧𓇋𓏏  
 5 ⲧⲓⲟⲩ 'djw' ψyn?	fünf/pent  which 'd'? ƭ <<< Ⲧoɣ Ϯo  ⇔ pstuan𓇼  
-5 tʊŋŋa   𓏏𓅱𓂻 𒌅𒆪 *tu-ku* punjt ⋍ tunj  
+5 tʊŋŋa   𓏏𓅱𓂻 𒌅𒆪 *tu-ku* punjt ∼ tunj  
 6 sis	𓋴𓇋𓋴 			greek:shexa		ce/cooyg@copt   šeššet@Akkad  seta@Arab  
 7 sevhen 𓋴𓆑𓎛𓅱	 	sephthen: sebt 𓁶 cept=stool=𓋴𓃀𓏏 greek:sebta?	七 qība seba@Arab  
 7 ßevHen 𓊃𓆑𓐍𓅱𓏮𓏮𓏥 seven "sankt 7"?		 sebe@Akkad   ⇔ 𓋴𓆑𓐍sevHe:Kurzform  
@@ -529,12 +529,12 @@ https://maximumeffort.substack.com/p/a-brief-history-of-dik
 8 oshamana 𓎛𓏠𓈖𓅱 #Hmnw Akkadian 'samānā shamanu tmanya ثَمَانِيَة ṯamāniya 8-menno vs 7 , 3  
 8 oshn 𓍵?	𓋴|𓋴? 	greek:oxta  
 8 Ogdoad	𓏤𓏤𓏤𓏤𓏤𓏤𓏤𓏤𓇋𓇋𓅱𓀭𓏪 	8 Gods vs En'Nead 9 Gods  
-8 Acha.many [[𓎛]]𓏠𓈖𓅱 𓎛⋍8  
+8 Acha.many [[𓎛]]𓏠𓈖𓅱 𓎛∼8  
 8 Has'many 𓏤𓏤𓏤𓏤𓏤𓏤𓏤𓏤𓏌𓊖 = 𓃹𓏌𓊖 + 𓏠𓈖𓂝[𓊖]  Ḫmnw : Ashmunein الأشمونين Ϣⲙⲟⲩⲛⲉⲓⲛ   ÀŠ (6) 𒐋+ MIN(2)𒋰𒈫 sASH  
 8 dos'many 𓏤𓏤𓏤𓏤𓏤𓏤𓏤𓏤𓏌𓊖 = 2 * 4 𔖻 miᵒⁿ 𔗘 miᵒⁿ mune,mínei @Bantu mẹrin@Niger "four"  
 8 hast.emen  acht.iemen @PERS  
 8 kahdeksan 2-10  yhdeksän = 1-10  vs seitsemän साथ𓊃 = 7 + 1? ≠ 𓋴𓏠𓈖 8  
-8 восьмой ⋍ bosmony ϣⲙⲟⲩⲛ vs 9 𓊪𓋴𓆓 :  
+8 восьмой ∼ bosmony ϣⲙⲟⲩⲛ vs 9 𓊪𓋴𓆓 :  
 9 neun 𓌳 ≈ neon new!  
 9 neun 𓇸 = naun 𓈖 𓈗 anew 𓌳 neu 9 Ennead(9-Gods greekƒ!) ⇔ pvasser: duan 2x5 𓇽 = 10 ? 𓇷 Anubis? ⇔  
 9 Neptune 𓋞 ≙ Poseidon 𓊪 𓋴 𓆓 𓏲 "water god"  
@@ -547,7 +547,7 @@ https://maximumeffort.substack.com/p/a-brief-history-of-dik
 9 kadesh=neu/neun: 𓇷𓏏𓀭𓏥 Ennead (9 gods) 𓇷𓈖 new moon  
 9 𓁶𓏤𓏤 cept+2 see 7 + 2  
 9 yhdeksän = 1-10  
-9 དགུ dgu ⵜⵥⴰ tisʿa = 10-1 ⋍ 𑁣 = 90 (nein-ten;) negen++ 九 kiú [kur](kur) kilenc 10-1  
+9 དགུ dgu ⵜⵥⴰ tisʿa = 10-1 ∼ 𑁣 = 90 (nein-ten;) negen++ 九 kiú [kur](kur) kilenc 10-1  
 10 •  
 10 𓎆 dash das dix تسعة tisʿa = 10-1  
 10 Ashera [[𒀭]] yishi 一十  
@@ -556,7 +556,7 @@ https://maximumeffort.substack.com/p/a-brief-history-of-dik
 10 dent 𓎆 'zahn' Zehn vs Zehen dah@persi  ma.dan :  
 10 dayn in 𓂋𓎆𓎆𓎆 = 1/30 = one day  
 10 dayn in 𓂋𓏤𓏤𓏤𓏤𓏤𓂋𓎆𓎆𓎆 = 1/5 + 1/30 = 7/30 = one week / semaine  
-10 µTen 𓎆 #mDw vs #mDj  ⲘⲎⲦ / ⲘⲦⲈ @copt umpteen 5x2 µ⋍1x10 5x2 decim 2x5 µtwon:  ⲘⲎⲦ⋍Ten backwards  
+10 µTen 𓎆 #mDw vs #mDj  ⲘⲎⲦ / ⲘⲦⲈ @copt umpteen 5x2 µ∼1x10 5x2 decim 2x5 µtwon:  ⲘⲎⲦ∼Ten backwards  
 10 µTen 𓎆 umpteen pathun பத்து [the](the) ten  
 10 𓅂 tywn ≈ ten 𓅃 falCon Horus added to nonead, nine divinities of Heliopolis (Ifrah p.177)  
 14 𓅃𓎳 10+4 semaine  
@@ -753,7 +753,7 @@ Z9  𓏴
 Z10 𓏵  
 Z11 𓏶  
 Z12 𓏷  
-Z13 𓏸 ⋍ Y24?  
+Z13 𓏸 ∼ Y24?  
 Z14 𓏹  
 
 𒆪𒄯𒊒   ku-mur-ru +more  

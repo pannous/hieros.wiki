@@ -9,7 +9,7 @@ Terminal symbols
 ☽ տարի tari  
 [[tum]]  
 
-𓏮 [[𒋾]] TI ty [[𒁴]] -tim ⋍ [[𒌈]] -tum -dom  
+𓏮 [[𒋾]] TI ty [[𒁴]] -tim ∼ [[𒌈]] -tum -dom  
 𓏥 multies mehrzahl [[𒎌]] [[MES]] [[menge]]  
 
 [[𓏥]] III Terminal 𓏥[[𓏠]]𓈖 symbol for plural nouns, verbs etc see [numbers](Numbers)  

@@ -70,7 +70,7 @@ mǎ ma 吗
 𓅠 𓅓 מְצִיאָה metsi'á, “find”  
 
 # Math Maß measure mark
-𓅓 𓂝 𓆼 | balance | ⲙⲁϣⲓ MAß muwazana +++ ⋍ weight  mantol Aze muvazinet, Per mowazane, Tur muvazene  
+𓅓 𓂝 𓆼 | balance | ⲙⲁϣⲓ MAß muwazana +++ ∼ weight  mantol Aze muvazinet, Per mowazane, Tur muvazene  
 𓅓 𓂝 𓆼 | balance | Sem w-z-n Mal wizen, Heb moznaim, BAram m’znym, Amh wezzene (weigh), mizen (balance), Uga mznm  
 𓅓 𓂝 𓆼 𓄿 𓏏 𓌙 𓌙 𓍝 | balance |  
 
@@ -108,7 +108,7 @@ mǎ ma 吗
 
 
 [W](mw)ahrheit 𓅓[[𓌷]]𓂝𓏏𓆄𓏛𓏥 truly truthfully true  
-Math mathematics "law" "rules" "truth" systematics ճշմարտություն çəʃmɑɾtutʰjun  ⋍ sysmartition  
+Math mathematics "law" "rules" "truth" systematics ճշմարտություն çəʃmɑɾtutʰjun  ∼ sysmartition  
 სიმართლე  simɑrtʰlɛ  sym.arta sym.maat  (𐎠𐎼𐎫 /arta/ ⇔ аиаша ɑiɑʂɑ assure azura) => smart  
 systhematics => ճշմարտություն   t͡ʃəʃmɑɾtutʰjun sys.Mathe.tion 𓌴𓐙𓂝𓏏𓏯𓏜 𓁦 [[reanalysis]]  
 Math™e [[𓋬]][[Ω]][[𓌄]][[𓌅]] Demeter teadma@Urlaic truth.mak  
@@ -117,7 +117,7 @@ Maß ⇔ амзыз   ɑmzɨz       მიზეზი  mizɛzi (reason)
 Meter [[𓍰]]𓏏 measure مؤسسة ! 𓌓𓏏𓏤 Maß 𓏠𓈖𓏴𓏌 [[Menge]] [[𓍅]] 𓍆 (Vollmaß) 𓎔𓏛𓅓 corn-measure 𓋾𓈎𓏏𓌽 = 𓌿  
 Maß 𓅓𓂝𓆼𓄿𓏏𓌙𓌙𓍝 balance Mathat ⇔ ⲙⲁϣⲓ muwazana  
 Mother [𓅐](𓅐)  
-Mati [[𒆤]][[𒋾]] ⋍ 𐎫𒋾 Truth ⇔ Mata 𐎶𐎠𐎫𐎠  
+Mati [[𒆤]][[𒋾]] ∼ 𐎫𒋾 Truth ⇔ Mata 𐎶𐎠𐎫𐎠  
 [Master](Master)  
 Martha  
 [uma](ma)[Order](Order)  
@@ -140,13 +140,13 @@ Maat ⇔ [[machete]] ⇔ Macht
 
 #math ⇔ [[ma]].TRUTH  
 Ⱅ   Tvrido  Т   /t/     Tvrьdo  Tverdo  solid/hard/surely/truly ⇔  tau τ [[2]]  
-ճշմարտություն  çəʃmɑɾtutʰjun   c'est 𓌴𓐙𓂝𓏏𓏯𓏜 𓁦  -[[𐌾]]𐌰𐌽 ⋍ -[[tion]]  
+ճշմարտություն  çəʃmɑɾtutʰjun   c'est 𓌴𓐙𓂝𓏏𓏯𓏜 𓁦  -[[𐌾]]𐌰𐌽 ∼ -[[tion]]  
 
 
 
 𓌴 𓐙 𓂝 𓏜 | real | mwahr ⇔ Maat / ⇔ esta … so  
 
-𓐍 𓏏 𓅓 𓋩 𓏛 | contract |  חוזה khozé[m]  qad.ma ⋍ عَقْد ʿaqd ⋍ akt ackord'maat?  
+𓐍 𓏏 𓅓 𓋩 𓏛 | contract |  חוזה khozé[m]  qad.ma ∼ عَقْد ʿaqd ∼ akt ackord'maat?  
 𓐍 𓏏 𓅓 𓏏 𓋩 𓏛 | contract | চুক্তি cukti[m]  契約 gyeyak 계약  
 
 𓆑 𓄿 | weigh |  
@@ -200,7 +200,7 @@ Causative forms:
 
 𓃹 𓈖 𓌷 𓂝 𓏜 | true being, reality | syn-maot maat מְצִיאוּת metzi'út  
 
-𓐍 𓏏 𓅓 𓏏 𓋩 𓏛 | contract | চুক্তি cukti maat?  契約 gyeyak 계약 חוזה khozé qad ⋍ عَقْد ʿaqd ⋍ akt  
+𓐍 𓏏 𓅓 𓏏 𓋩 𓏛 | contract | চুক্তি cukti maat?  契約 gyeyak 계약 חוזה khozé qad ∼ عَقْد ʿaqd ∼ akt  
 
 
 The 42 Laws Of Ma’at (Negative Confessions)  

@@ -24,7 +24,7 @@ niaon
 𓈙 𓂋 𓂋 𓅪  𓀀 | small, lowly man   -vål |  
 𓈙 𓂋 𓅪  𓀀 | lad, younger son  -vål |  
 𓈙 𓂋 𓇋 𓀔 | lad, younger son |  
-𓈖 𓐍 𓈖 𓀔 | youth (abstract)|naun ⋍ nin ⇔ niñas / necken  
+𓈖 𓐍 𓈖 𓀔 | youth (abstract)|naun ∼ nin ⇔ niñas / necken  
 𓈖 𓐍 𓈖 𓀔 | young, youthful, ...the younger |  
 𓈖 𓐍 𓈖 𓀔 | young, youthful, ...the younger|Enken  
 𓈖 𓐍 𓈖 𓀔 𓀀 | child |  

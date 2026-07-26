@@ -38,7 +38,7 @@ P	 󲅐 pa 	󲄲 pe 	󲄅 pi 	󲄨 po 	󲌧 pu [󲅑 󲂰 󲄝 󲄤 󲀿 wa 󲁈
 Q	 󲏩 qa 	󲄾 qa?	󲅡 qe 	󲅻 qi?	 󲉥 qo?  ? 𐙴 󲀾 qa/qo?  
 R	 󲎮 ra 	󲂎 re 	󲀀 ri 	󲆦 ro 	󲀯 ru 󲈺 r 󲂭 ˢray [ 󲀊 󲄮 𐇠 ]  
 S	 󲎀 sa 	󲃅 sa 	󲃭 se 	󲅼 si? 	󲄚 su [ 󲄀 󲁟 󲎀 󲍢 󲍅 󲁪 ass 󲅂  󲅬 si? 󲂩 󲂪 󲌵 𓇼 𓇽 ]  
-T	 󲃊 ta 	󲄊 te 	󲆗 ti 	󲁣 to 	[ 󲄘 󲃛 ṯc 󲅕 te 󲅵 ti 󲁪⋍𔑰 te  󲃙⋍𔐬 tà	󲄛⋍𔕦 tüʳ 󲄌⋍𔓇 ta ]  
+T	 󲃊 ta 	󲄊 te 	󲆗 ti 	󲁣 to 	[ 󲄘 󲃛 ṯc 󲅕 te 󲅵 ti 󲁪∼𔑰 te  󲃙∼𔐬 tà	󲄛∼𔕦 tüʳ 󲄌∼𔓇 ta ]  
 Bʷ 	󲄤 wa	󲃓 we 	󲃤 wo 	󲅑 ᵠw		[ 󲍥 ba 󲊗 b/w… 󲋒 󲅢 󲅜 󲄅 𐘢 pi ]  
 Z	 󲀼 za 	󲎣 ze  	󲀕 zo  	󲀅 zu 	[ 󲆎 z 𜒣 󲁉 za 󲅓 zo 󲄠 zu 󲆍? ]  
 C	 󲇷 𐇩 󲊤 󲄘 		󲂺 š  
@@ -202,7 +202,7 @@ Sorted:
 󲌡 | 𓌤 𜐜 𜐝 𜐞 𜐟 𜐠 𜐛 𜐡 𜐢 𜐣 𜐤 𜐥 𜐦 𜐧 𜐨  
 󲄛 󲄜 󲀟 󲌢 󲉜 󲀠 󲌎 󲎾 󲎤 󲎥 󲌌 󲍆| 𔔌𔔍𔔎𔔏𔔐𔔑𔔒𔔓𔔔 𐚄 𓊀 𓉐 castle gate  𔔄 𔔅  
 󲅝 󲃋 󲃌 󲃍 󲆎 󲈯 󲊜 󲉳 󲆔 󲇞 󲅶 󲅷 󲏪 󲏥 󲅵 | 𓏏 Δ 𓏚 𓏙 󲍆 > 𐀁 e 𐘡 E 𐀴 ti 𐃂 𐙛 𐀠 𐘠 𐘉 𐀹 𐀯  
-󲅬 󲀡 | 𐘐 𐘏 QI 𐀥 qi 𐘑 𐂇 𐂆 𐘐 𐚽 ⋍ 𐘕  
+󲅬 󲀡 | 𐘐 𐘏 QI 𐀥 qi 𐘑 𐂇 𐂆 𐘐 𐚽 ∼ 𐘕  
 󲅬 󲀡 󲇧 󲉲 󲆓 󲈊 󲁃 󲄝| 𐘦 𐚩 𐚫 𐚪 𐚨 𐃠 TRI ѧ ę 𐘡 E 𐀁 e 𒂊 E ⇔ 𒂍 E 𐙯 𐘢 𐙛 𐜠 pi pair 𐂎 barley?
 󲄝 󲄤 󲄥 󲇘 󲆊 󲋃 󲏀 󲀿 󲁀 󲉓 󲁁 | 𐘦 𐚄 𔔓 𐜯 𐃲 𓉫 𔔔 𔔒 𐂸 𐂬 𐘮 𐀷 𐂧 𐝡 𐛏 𐛎 𐂞 𐃒 𐁇 𐂹 𐂺 𐃛 𐃙 𐃑 𐘱 𐚔 𐛐 𐛑 𐛒 𐃀  
 󲆁 󲆂 󲍚 󲋏 󲊰 | 𓊾 𐁗 𐂖 𐙍 𐙎 𐙏 •JU 𐀎 ju 𐁗 𓊾𓊾 𐝣 𐛿 𐜀 𐜁 𐜂 𐛻 𐛼 𐛽 𐛾 𐙷  
@@ -224,8 +224,8 @@ Sorted:
 󲃜 󲃝 󲃞 󲃟  
 󲎣 󲄬 󲄭 󲈧 󲀤 󲆋 󲆌 󲆒 󲈶 | ≠ 𔓇 𓅾  
 󲍪 󲆏 󲉕 󲌂 󲌃 󲌄 󲌅 󲌔 󲁷 󲁸 󲁹 󲁺 󲁻 󲁶 󲏭  󲏗 󲎒 󲎓 󲎔 󲋋 | 𓅨 𓅩 𓅪 𓅫 𓅬 𓅭 𓅱 𓅓 𓅮 𓅯 𓅷 !  
-󲊗 󲂃 󲄃 󲄂 󲇢 󲂄 󲉙 󲉇 | 𔓀 wá/wí ⋍ εὐ "good" 𔓀 wà wasp 𔓀 𔓁 𔓖 wà/wì/bè bee •bono⋍Biene  
-󲊗 󲂃 󲄃 󲄂 󲇢 󲂄 󲉙 󲉇 | 𐀕 ME mélitta mélissa miel 𓆤 󲂄 󲂃 宓 mì 必 bì bee 𔓀 •beetle ⋍ 𔓁 Wabe?  
+󲊗 󲂃 󲄃 󲄂 󲇢 󲂄 󲉙 󲉇 | 𔓀 wá/wí ∼ εὐ "good" 𔓀 wà wasp 𔓀 𔓁 𔓖 wà/wì/bè bee •bono∼Biene  
+󲊗 󲂃 󲄃 󲄂 󲇢 󲂄 󲉙 󲉇 | 𐀕 ME mélitta mélissa miel 𓆤 󲂄 󲂃 宓 mì 必 bì bee 𔓀 •beetle ∼ 𔓁 Wabe?  
 󲊢 󲄅 󲄄 󲈔 󲄆 󲉁 | 𓆦 𐇱 𐀠 pi 𐘢 PI fly 󲄄 ⇔ 󲄴  
 󲂂 󲏊 󲋜 󲋞 󲏶 | 🕷	🕸	 spider ἀράχνη arákhnē 𓎛 𓏠 𓈖  
 󲏯 󲏰 󲌿 󲍀  󲌻 󲌼 󲎦 󲉝 | 𓆫 scorpion  
@@ -237,9 +237,9 @@ Sorted:
 󲏞 󲏘 󲏙 󲏚 󲏜 󲌋 󲏳 󲏹 󲁠 󲁨 󲋣 : 󲏺 󲌉 󲌊 󲍫 󲋝 󲁭 󲋊 󲋌 󲏵 󲏷 󲍵 󲌖 󲌗 | ibex capre capricorn  
 󲁫 󲌧 󲋢 󲏱 󲏲 󲋗 | 𔙃 𔔁 pork pig ⇔ Bear Ursa Major / minor  
 󲃼 󲃽 󲊉 󲇌 󲃾 󲃿 󲊛 󲎫 󲎚 󲏔 󲁯 󲁰 󲁱 󲁬 󲈅 󲁮 | 𐙄 𐁂 𐂋 𐂊 hog / sau / wau / 𐁂 AU 𐙼 𐚲 𐜶 𐀢 ?  
-󲈉 󲃶 󲃷 󲁤 󲅻 | 𐘏 QI 𐀥 qi sheep 𐘑 𐂇 𐂆 𐘐 𐚽 ⋍ 𐘕 cattle  
+󲈉 󲃶 󲃷 󲁤 󲅻 | 𐘏 QI 𐀥 qi sheep 𐘑 𐂇 𐂆 𐘐 𐚽 ∼ 𐘕 cattle  
 󲇀 󲃺 󲉼 󲁥 󲁦 󲁧 󲇃 󲃻 󲊽 󲎷 | 𐁒 𐘒 𐂉 𐘔 𐂈 𐘓 𐚾 𐘔𐙂 𔑷 capre 𓍕 gender  
-󲋻 󲍡 󲁡 󲉤 󲈠 󲃴 󲃵 󲎯 󲉅  | 𓃾 𓄀 𔑺 ≈ 𔒅 ma ⋍ 𔒄 ma = 𔒃 MA 𐘕 MU 𐀘 mu 𐘖 𐂍 BA 𐂌𐘕𐘘 𐀕 me 𐛖 𐘸 KI 𔑺 𔑾 𔒀 𔑻 𔑿  
+󲋻 󲍡 󲁡 󲉤 󲈠 󲃴 󲃵 󲎯 󲉅  | 𓃾 𓄀 𔑺 ≈ 𔒅 ma ∼ 𔒄 ma = 𔒃 MA 𐘕 MU 𐀘 mu 𐘖 𐂍 BA 𐂌𐘕𐘘 𐀕 me 𐛖 𐘸 KI 𔑺 𔑾 𔒀 𔑻 𔑿  
 󲃸 󲁪 󲍅 󲎲 󲈵 󲎧 󲍛 󲌍 󲉄 󲃹 | 𔑱 𔑲 𔑯 𔑰 te 𒋼 tête de donkey … 𐃶 𐂄 𐂅 𐂃 𐂂 deer  
 󲈥 󲃀 | 𔑷 𐙐 𐘵 O 𐀃 o ox (Serra) 𓁷 𓁶 𒌒ob ?? ⇔ 𐙄 𐁂 AU ⚡︎  vs 󲆃 󲍼 𐙌 𐂑 aroma  
 󲍸 󲁛 󲌜 󲊐 󲊑 | 𐇰 𓆛 𓆟 𓆜 𓆝 𓆞  yún 𓇋 𓆛 𓈖 yǎn [[𒌶]] URIM 𓆛 𓂋 𓅓 𓆛 𓂻 ⲣⲁⲙⲓ rami 𓃀 𓅱 𓏏 𓆜 𓏥 Butt  

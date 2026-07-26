@@ -47,7 +47,7 @@
     Bohairic: ϭⲗⲟϫ m (cloj)  seroir سرير  
     Sahidic: ϭⲗⲟϭ m (cloc)  serois سرير  
 
-𓅡 𓏤 𓂧 𓏏 𓏯 𓆰 | bed  (of gourds etc….)| ⋍ bed  
+𓅡 𓏤 𓂧 𓏏 𓏯 𓆰 | bed  (of gourds etc….)| ∼ bed  
 
 ϭⲗⲟϫ ϭⲗⲟϭ Schlaf Schloß (sic)  
 

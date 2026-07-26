@@ -22,7 +22,7 @@
 𓊪 𓄡 𓂋 𓄲 | surround, enclose | besellan 𐌱𐌹𐍃𐌰𐍄𐌾𐌰𐌽 bisatjan 𐌱𐌹𐍅𐌰𐌹𐌱𐌾𐌰𐌽 biwaibjan  
 𓊪 𓄡 𓂋 𓄲 | surround, enclose | wārp, warp, wrap (reverse)  
 
-𓊪 𓄡 𓄲 𓏏 𓀎 𓏥 | frontier patrol | ⋍Posten / patrol патру́ль ⋍ 𓊪𓏏𓄲 < path √POD𓂾 περιπολώ peripoló  
+𓊪 𓄡 𓄲 𓏏 𓀎 𓏥 | frontier patrol | ∼Posten / patrol патру́ль ∼ 𓊪𓏏𓄲 < path √POD𓂾 περιπολώ peripoló  
 𓊪 𓄡 𓄲 𓏏 𓀎 𓏥 | (frontier) patrol | περιοδεύω periodeúō!  period!  
 𓊪 𓄡 𓂋 𓏏 𓀀 𓏥 | frontier (patrol) | pohraničí pierobeža √Pier𓂾𓂽POD partiointi!  
 
@@ -43,7 +43,7 @@ Aa24	𓐦 press/praxis
 
 𓄿 𓂝 𓃀 𓏏 𓅪 | oppression | aopreth > oppress  press  
 𓄿 𓂝 𓌃       | oppression |  
-𓄿 𓇋 𓂋 𓌗 𓀜   | oppress (the poor) | ⋍fight? (𓇋 ancient j < fj < pj )  
+𓄿 𓇋 𓂋 𓌗 𓀜   | oppress (the poor) | ∼fight? (𓇋 ancient j < fj < pj )  
 𓄿 𓂋 𓌗       | drive away, oppress | < قَهَرَ qahara √courir < ჩაგვრა čagvra  
 
 𓅓 𓂝 𓆓 𓂧 𓐦 𓂡 | press hard on, hit | [[march]] ⇔ [[mace]]  
@@ -59,5 +59,5 @@ Aa24	𓐦 press/praxis
 𓈎 𓂋 𓏏 𓂂 | depression, hollow place | Grotte  +++ kurt vs kur=berg!! ← ? ⇔ course cave  
 
 𓊪 𓄡 𓂋 𓏏 𓄲 𓏛 𓏥 | prescription, remedy | 'poscritturn ! PRESS #pXr ➙ / prescription! ++++  
-𓊪 𓄡 𓄲 𓂻 𓈖 | serve, pass to, revert to | ⋍position vs prescription ^^  
-𓊪 𓄡 𓂋 𓏏 𓄲 𓇳 | transitory state (description of life) | peri… proto… apo… poscrituon ⋍ position  
+𓊪 𓄡 𓄲 𓂻 𓈖 | serve, pass to, revert to | ∼position vs prescription ^^  
+𓊪 𓄡 𓂋 𓏏 𓄲 𓇳 | transitory state (description of life) | peri… proto… apo… poscrituon ∼ position  

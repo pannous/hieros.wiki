@@ -7,10 +7,10 @@ Some forms of Egyptian also seem closer to [Latvian](Latvian) than other languag
 while the word beard '𓐍𓃀𓊃𓅱𓏏𓁸' contains the letters _b_𓅱d for beard, the other letters so far were inexplicable.  
 The situation looks much less dire in Latgalian:  
 
-𓐍 𓃀 𓊃 𓅱 𓏏 𓁸||beard|< 𓃀𓊃𓅱𓏏⋍𓐍bzvd'⋍buorzda@ Latgalian  𓊃𓅱𓏏 ⋍ साथ sāth  
+𓐍 𓃀 𓊃 𓅱 𓏏 𓁸||beard|< 𓃀𓊃𓅱𓏏∼𓐍bzvd'∼buorzda@ Latgalian  𓊃𓅱𓏏 ∼ साथ sāth  
 
 drink 𓋴𓅨𓂋𓇋𓀁 GER.ti  
-drink 𓏏𓐍𓈗 dkr/dger ⋍ GERti < Tiger/Tigris?  
+drink 𓏏𓐍𓈗 dkr/dger ∼ GERti < Tiger/Tigris?  
 dgert ⇔ durst  
 
 to live: Gyventi > GENE ...  

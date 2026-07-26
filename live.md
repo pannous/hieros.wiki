@@ -2,7 +2,7 @@
 
 [[𓋹]] sank [[生]] hunek هناك (there is)  
 [[𓃹]] [[sein]] जीना jīnā genesis askun => تسكنين  
-[[𒋾]] Thian 𒋾 TI [[♀]] ⋍ Tin / Zink  
+[[𒋾]] Thian 𒋾 TI [[♀]] ∼ Tin / Zink  
 [[𒍢]] ZE [[zoo]]n  
 [[𒅊]] [[𒊺]] 𒍢  se₁₂ še ze₂ sei [[sein]] hausen "live, dwell"  
 

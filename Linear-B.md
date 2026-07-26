@@ -266,9 +266,9 @@ L=R
 
 
 Cypriotic correspondences (direct/abstraction)  
-𐠳 we in the old Italic alphabet 𐠳 occurs where today G occurs, which was absent then, and I was |. Thus 𐠳 ⋍ •gwe ?  
+𐠳 we in the old Italic alphabet 𐠳 occurs where today G occurs, which was absent then, and I was |. Thus 𐠳 ∼ •gwe ?  
 𐘗 NE ⇔ gne ğŋƞɲɳe ?  
-𐠕 me series in the old Italic alphabet 'M' and 𐤌⋍M were different letters, 'M' was lost.  
+𐠕 me series in the old Italic alphabet 'M' and 𐤌∼M were different letters, 'M' was lost.  
 𐠭 da 𐘀 DA 𐀅 da  
 𐠞 pa 𐘂 PA 𐀞 pa  
 𐠩 se 𐘈 SE 𐀮 se  
@@ -282,8 +282,8 @@ Cypriotic correspondences (direct/abstraction)
 𐠯 di 𐘠 TI 𐀴 ti top 𐘎 ZO 𐀿 zo sûr  
 𐠮 de	𐠮 te •teu 𐘹 TU түбән tübän tumble down(wards) 𐌰𐌻𐌰𐌸 dalaþ! تَحْت taḥt Czech: dolů nieder ni.dur Latin: deorsum  
 
-𐠀 A ⋍ 𐘇 A via cursive, proven!  
-𐠂 I ⋍ 𐀂 i ⇔ 𐠴 wi via cursive, proven! •qvi  
+𐠀 A ∼ 𐘇 A via cursive, proven!  
+𐠂 I ∼ 𐀂 i ⇔ 𐠴 wi via cursive, proven! •qvi  
 
 𐠰 do 𐠱 du 2  
 
@@ -293,14 +293,14 @@ Cypriotic correspondences (direct/abstraction)
 𐠋 ke •kamm 𐀗 mo  
 𐠅 ja 𐀊 ja eye/Ei  
 
-𐠲 wa 𐠴 wi	 𐠵 wo ⋍⋍⋍ 𐀹 wi 𐀺 wo ?  
+𐠲 wa 𐠴 wi	 𐠵 wo ∼∼∼ 𐀹 wi 𐀺 wo ?  
 𐠲 wa 𐠴 wi	 𐘧 JE walk ⇔ •go •gwo •ghwi ⇔ q ?  
 
 𐠈 ju ⇔  
 𐠄 U ewe ovis 𐁒 𐘒 𐘓 𐘔 𐚾 羊 in [[oracle]] script !  
 𐠖 mi 𐘒 MI 𐘋 ME mäh 𐀘 mu 𐘕 MU muh  
 𐠌 ki 𐀥 qi •cow/capre/cattle ⇔ 𐘒 …  
-𐠏 la lamb ⋍ 𐠄 U ewe ovis 𐁒 𐘒 𐘓 𐘔  sheep-goat bock …  
+𐠏 la lamb ∼ 𐠄 U ewe ovis 𐁒 𐘒 𐘓 𐘔  sheep-goat bock …  
 
 𐠵 wo 𐀺 wo woman feminie ⇔ 𐘠 TI 𐀴 ti 𐁄 dwo dom/dame  
 𐠓 lu la feminie ⇔ ta 𐀴 ti ??  
@@ -335,7 +335,7 @@ https://www2.hf.uio.no/damos/ with word search
 
 see Linear_B_Lexicon.csv  
 
-↔ δ λ Ϛζ α δ ⋍ σ ȳ ł := ɽ/ר/𐬭/λ/r/Ր/l/ƪ  
+↔ δ λ Ϛζ α δ ∼ σ ȳ ł := ɽ/ר/𐬭/λ/r/Ր/l/ƪ  
 √ Ḫ ḫ ι ə γ δ φ ϑ Θ θ χ ψ ţ χ ξ DI/ṭi|𓊵|𒁲 𝟋  
 α β ζγ δ ε ϝ γζ η ι  θ κ λ μ νξ οω π ξ  ϱ ςσ ψ τ υ φ ω χ υ ζ ϊ ϋ ό ύ ώ ϐ  
 Α Β ΖΓ Δ Ε Ϝ ΓΖ Η Ι  Θ Κ Λ Μ ΝΞ ΟΩ Π Ξ  ρ ΣΣ Ψ Τ Υ Φ Ω Χ Υ Ζ Ϊ Ϋ Ό Ύ Ώ Β  
@@ -408,9 +408,9 @@ H/I/J
 𐀁	he heap 𓇤	pile	her- be-  
 𐀂	I Y VY Heu 𐀂	Vieh 𐀂𐀋 Witch     𐀂𐀊𐀳 VYsee physician  
 𐀂	DVY 𐘥 𐠀 ✡ 𒀭 devine devide	 𐀂𐀊𐀳 Doctor! medic 𐀂	Y twin  
-𐀋	je 𐀂𐀋 vj Hexe/Witch 𐀂𐀋𐀩𐀊 HJ HXe Shie Chie Xie ! ⋍⋍  
+𐀋	je 𐀂𐀋 vj Hexe/Witch 𐀂𐀋𐀩𐀊 HJ HXe Shie Chie Xie ! ∼∼  
 𐀊	ia eyen eyes ocu:=auge iSee  cardamon𐀊  
-𐀋	je X : hexe! witch⋍wij ++  
+𐀋	je X : hexe! witch∼wij ++  
 𐀍	jo *tscho* as 𓍇	ax 𐀍 aj atze  
 
 K  
@@ -431,7 +431,7 @@ L⇨R
 M  
 𐀭	SAM ∑𐀋𐀭 sesamen 𓎛 Flax  Ḫχ𐀭 ξ 𓅘𓎛𓇳𓎛 ⇔ cocommune 𐀐𐀐  
 𐀔	MA! 𐠔	MA 𐀔𐀲 = mash 𓄟 𓄠 𓋤 𐀔𐀏 MArsch/Mark  
-𐀖	MI µ Nvy! νvy 𓐛 𔗷 a 𓂝 अस aṃs 𔗷 𔗸 arm ⋍ 𓂟  
+𐀖	MI µ Nvy! νvy 𓐛 𔗷 a 𓂝 अस aṃs 𔗷 𔗸 arm ∼ 𓂟  
 𐀗	MO mono:single Manu 𐀗👈  
 𐀕 ME miel 𓆤 󲂄 󲂃 宓 mì 必 bì bee  
 𐀕	MEʳ 𓍁 𐀄 𓌹 𓌸 𓌻  𐀄-𐀕 U-ME ≈ amore 𒀫 amar •calf vs Mäh   𐀕𐀙 -manner -ment! (being/habend)  
@@ -445,7 +445,7 @@ M
 
 N  
 𐀙	na  
-𐀚	ne nau ♆ Neptune  ≠ 𐘘 LA 𐀬 LU ≠ NA 𐁀 ha *NHAUL* ♆=𐀚…𐀡𐀮𐀆𐀺𐀚 Poseidon ⋍  ++ R2L: N.P.T.H.𐀡 Neptune! ♆=𐀚  
+𐀚	ne nau ♆ Neptune  ≠ 𐘘 LA 𐀬 LU ≠ NA 𐁀 ha *NHAUL* ♆=𐀚…𐀡𐀮𐀆𐀺𐀚 Poseidon ∼  ++ R2L: N.P.T.H.𐀡 Neptune! ♆=𐀚  
 𐀛	ni	ᚾ  
 𐀛	nix / fix : figs!  
 𐀛	nü  
@@ -458,7 +458,7 @@ N
 OP  
 𐀃	o epi- upon ab- apo- bu- bes 𓊪 OHNE:DEFICIT  𓉗 hut/hei(m)/port 𐀷	PO 𓉐  
 𐀞	PAn 𓎟	 𐀞	Lbull 𐀞	πy  𐀯sw  𐀞vir𐀪  
-𐀟	pe⋍BULK/BUNCH!  
+𐀟	pe∼BULK/BUNCH!  
 𐀠	pi pile Epi 𐀁𐀠 upon ⇨ *PONT* 𐀠𐀴𓏏 Brot𓏏  
 𐀡	po pho who pfote 𐀡 SP! : ‘so‘ 𐀰 cheiro  
 𐀢	pu Pute/Pudel/aPu:Bull 勿!wù 𓅡?  
@@ -479,7 +479,7 @@ Q/K/P 𐀏𐀤𐃏𓊖𓐍Θ
 𐀣	qa/pa2 *Q/P 𐩤 	qoph 𐤒	ቀ  
 𐀒	Kopf 𐀣 CePhal 𐀏𐀒 kArc=Copper χαλκόν  
 𐁁 *pu:aisen 𐀮	se  *pures* Eisen Erd Erz 𐁁𐀏𐀭 …  
-𐁆	PU2 phish ⋍ psi 𐁕 Poseidon / Neptune ♆  
+𐁆	PU2 phish ∼ psi 𐁕 Poseidon / Neptune ♆  
 
 
 R  
@@ -511,7 +511,7 @@ T
 𐀲		ta 𓍿 ⇔ Tier!  𐎣 KA 𓂓 C 𒄑  
 𐀫		*RT! < Heart < KReutz Z𐀿 𐁊	RO2 𐀶tu < σταυρός *star* coeuross ξύλον κράζ:shriek 𓅆  
 𐀵		to2 TT th Terminal T 𐀯𐀵 sWheat 𓆱𓇛𓇜!  𓃀𓈖𓇋𓏏𓇜𓏛 benith⇨VENUS  
-𐀯		𓇓 Swheat seed Θ sth PS	Crete 𓎡𓆑𓍘 𓅱𓈉   𐃏𐃌𐃍 QaPuTi* KFTi ⋍ CRETE!! ⇨ coaST  
+𐀯		𓇓 Swheat seed Θ sth PS	Crete 𓎡𓆑𓍘 𓅱𓈉   𐃏𐃌𐃍 QaPuTi* KFTi ∼ CRETE!! ⇨ coaST  
 𐀳		te3 mutTer/docTor -Tian -Cian Zoon ⲥⲏⲓⲛⲓ 𓆣𓄜𓄛𓄝𓊑  𐀳𐀃𐀂 Theon: Devine Gods  
 𐀴		ti ci? tey tell?  
 𐀶		tu 𐁊 𐀶𐀨 Tür/door 𐀶𐀏𐀳(𐀩) Tochter(le)/daughter  𐀏𐀶𐀫 charter/cargo 𐀶 hearTom? 𐁊 hR(t) RO2  
@@ -524,9 +524,9 @@ U
 V / W / F / Ph  
 𐀷	wa wool pa3 Φάνης palace  
 𐀸	we weight ⇔ 𐄸 𐀸𐀸 2 * mina minute 2ⁿᵈ 𐀸 weight order ⇔ 𐁚 second  
-𐀸	we ⋍⋍ Welle / Wend VanDo = Water   𐘽 𐁈 RW row/River  *Shui* schwan?  
-𐀸	wer -plural 𓏲𓍢𓍬وفق	 𐘽 •WR #RJA vir = man 𐁚 ⋍ 𐀸𐀸  
-𐀸	wns -plural 𓏲𓍢𓍬وفق	 ! 𐁚⋍𐀸𐀸⋍minas! (weight) -men (plural)!  
+𐀸	we ∼∼ Welle / Wend VanDo = Water   𐘽 𐁈 RW row/River  *Shui* schwan?  
+𐀸	wer -plural 𓏲𓍢𓍬وفق	 𐘽 •WR #RJA vir = man 𐁚 ∼ 𐀸𐀸  
+𐀸	wns -plural 𓏲𓍢𓍬وفق	 ! 𐁚∼𐀸𐀸∼minas! (weight) -men (plural)!  
 𐀺	LBöe Boy Phøn Van 𐀺𐀏  -BO -WO : -BOn -Fon -Von -BOs -Fos -Vos  
 𐀺	wo -WOs -BOs suffix   𐀺𐀜 Wein,vine ++  𐀺𐀏 Fόρα FuhrCar:VehiCle ⇨ Kelten?  
 𐀺	🜄Δ WATER 🜁 Air ≠ 𐀺 Winder 𐀺 VS 𐀹	wi 𐀺 VΣ  𐀺	us  Vꜣ 𐀺	Vo  
@@ -539,13 +539,13 @@ V / W / F / Ph
 𐀀-𐀐-𐀴-𐁈	   a-ke-ti-ra2	 worker / Arbeiter  
 
 X  
-𐀋	je X 𐀋 heXe! ERZ ARX! witch⋍wij ++  𐁔=gyr? GOLD ☑!!  
+𐀋	je X 𐀋 heXe! ERZ ARX! witch∼wij ++  𐁔=gyr? GOLD ☑!!  
 
 Zo  
 𐀿	zo zain=weapon 𐀿𐀷  zu ++ to  
 𐀿	co/ka 𐀺𐀿=worko cross  
 𐀽	ze thir3? PAIR!! 𐀨R  zähne?  
-𐁙	ZU Zoon/Tier? 𐙀 cFR⋍zFR 𐁉 saffron krokus knokus  
+𐁙	ZU Zoon/Tier? 𐙀 cFR∼zFR 𐁉 saffron krokus knokus  
 𐁙 ZU 𐙀 see 󲈟 󲀅 𒅆  
 
 Special:  
@@ -553,13 +553,13 @@ Special:
 𐁍 two' dough! 𓏐  
 𐁄	DWO DEVU DAD : Djudge [[dom]] dad دادور dâdvar դատավոր datavor  
 𐁅	NWA never ¬ NO 𓂜 𐁅 nix 𐀛	FIGS  
-𐁁	A3 ⋍ Ai:Egypt⋍ᵗAmerika 𓇿𓌻𓂋𓏮𓇜𓊖 ⋍ 𐁁 ⋍ 爱 Ai  
+𐁁	A3 ∼ Ai:Egypt∼ᵗAmerika 𓇿𓌻𓂋𓏮𓇜𓊖 ∼ 𐁁 ∼ 爱 Ai  
 𐁁	A3 arm hand (assistant?) vs 𐂐  
 𐁂	AU Sau/boar  
 𐁀	A2 ⇔ dad? TAU? TWO ?  
-𐁃	DWE two2 vs 𐀒 koqu⋍qooph  
+𐁃	DWE two2 vs 𐀒 koqu∼qooph  
 𐁇	PTE part 𓉺 flute port 𓉐 𓊪𓏏𓇯/󴃙 palast 𐀷  
-𐁆	PU2 phish ⋍ Ψ ψ psi 𐁕  
+𐁆	PU2 phish ∼ Ψ ψ psi 𐁕  
 𐁈	RA2 ⇔ row  
 𐁉	RA3 Safran 𐁉 CFRa 𐁙 Käfra ++  
 𐁊	RO2 𐀫… ro  < σταυρός coeuros cross? heart 𐀶 tu tao << ξύλον  
@@ -572,10 +572,10 @@ Special:
 
 Unknown / doubtful:  
 𐁒	*22* eve/Ram/Gamse/Goat  
-𐁓	*34* ⋍  Linear A   𐚓 Taur:Cattle?   10693  𐠓	LUn 𓇺 !!!! 𐘼 𐙧 𐘭 Lux Leucht Licht ?  
+𐁓	*34* ∼  Linear A   𐚓 Taur:Cattle?   10693  𐠓	LUn 𓇺 !!!! 𐘼 𐙧 𐘭 Lux Leucht Licht ?  
 𐁓'	*35* reverse 𐁓 ≈ 𐀓	ky ≠ 𐁓 *KO* !?  
 𐁔	*47*  Cyro? 𐀋+O  
-𐁕	*49* ! << 𐀐⋍𐁕⋍𐘪⋍𐘜⋍𐁆 PU phish ⋍ psi  Bote/Puck/Pool << swamp ? 𐦈  
+𐁕	*49* ! << 𐀐∼𐁕∼𐘪∼𐘜∼𐁆 PU phish ∼ psi  Bote/Puck/Pool << swamp ? 𐦈  
 𐁖	*56*  
 𐁖	PA3 ≠ Eye Voye?  L'pen?  
 𐁗	*63* MT? <<  𓇏 ?  
@@ -619,7 +619,7 @@ Unknown / doubtful:
 𐂈		CAPRICORN  
 𐂉		CAPR𐀪 (m)  
 
-𐀥	QI : SHEEP  ⋍ 𐀕 me Mäh vs 𐀘 Muh  
+𐀥	QI : SHEEP  ∼ 𐀕 me Mäh vs 𐀘 Muh  
 𐀥	*21*  
 𐀥	WE  
 𐀥	WEKATA  
@@ -653,10 +653,10 @@ Unknown / doubtful:
 𐁄 *90*  
 𐁅	nwa NEVER/NO 𓂜 niX Händwe? hämndi empty: a¬met'ig: ¬measury  
 𐁅	*48*  
-𐁇	pte ⋍ •port! 𓉐 𓊪𓏏𓇯/󴃙  
-𐁇	pte ⋍ •part spalt ⇔ pelt 𓄜 !  
+𐁇	pte ∼ •port! 𓉐 𓊪𓏏𓇯/󴃙  
+𐁇	pte ∼ •part spalt ⇔ pelt 𓄜 !  
 𐁇	*62*  
-𐁆	phu ⋍ psi !  
+𐁆	phu ∼ psi !  
 𐁆	*29*  
 𐁈	rya  row < ruder?  
 𐁈	*76*  
@@ -762,7 +762,7 @@ cyperus	*124*
 𐃫	*212* URN  
 𐃫	SIT  
 𐃫	situla  
-𐃬	*213* DISH ⋍ *110* : Weight  
+𐃬	*213* DISH ∼ *110* : Weight  
 𐃬	KILO 𒆠𒇲 KI.LÁ : Weight  
 𐃬	LANX  
 𐃬	ALL  
@@ -773,7 +773,7 @@ cyperus	*124*
 𐃅	*225*  
 𐃅	ALV  
 𐃅	alveus  
-𐃅	Weapons ⋍ 𐃟	PAN! Arma  
+𐃅	Weapons ∼ 𐃟	PAN! Arma  
 𐃆	*230*  
 𐃆	HAS  
 𐃆	hasta  
@@ -795,7 +795,7 @@ cyperus	*124*
 
 𐃏	 WHEEL *243*  
 𐃏	 cROTA  
-𐃏 ΣΡΟΧ:kreis⋍wheel  
+𐃏 ΣΡΟΧ:kreis∼wheel  
 𐃍	CUR CAR GRT: BIG  
 𐃌	CHARIOT GRT: BIG  
 𐃌	WHEELED	CHARIOT 	*240* ≠  
@@ -853,7 +853,7 @@ cyperus	*124*
 𐂭	LB165  
 𐂮 	LB166  
 𐂯	LB167  
-𐂰	LB168  𔕬 tú • Tuch 𔕪 tex 𔕫 𔕩 𔕪 ⋍ 𒋳 TUKU !!  
+𐂰	LB168  𔕬 tú • Tuch 𔕪 tex 𔕫 𔕩 𔕪 ∼ 𒋳 TUKU !!  
 𐂰 LB168  ⇔ 𔗧 ka 𔓊 la  
 
 𐂱	LB169  
@@ -1024,7 +1024,7 @@ cyperus	*124*
 𐃘		65752	𐃘 	DART  
 𐃙		65753	𐃙 	house/port/field?  
 𐃚		65754	𐃚  
-𐃛		65755	𐃛 	⋍table/altar  
+𐃛		65755	𐃛 	∼table/altar  
 𐃜		65756	𐃜  
 𐃝		65757	𐃝 	peace;)  
 JARS/Jugs/Vases/Tripods:  
@@ -1062,13 +1062,13 @@ JARS/Jugs/Vases/Tripods:
 
 
 See CYPRIOT:  
-𐠀	A 𐠁	E 𐠂	I 𐠃	O 𐠄	U 𐠳	WE  A	𐠀	A  𐠯	TI Bi 𐠠	PI Be 𐠡	PO Cet 𐠸	XE 𐠬	SU Cu	𐠨	SA D	𐠱	TU E	𐠁	E ER 𐠥	RI EF 𐠞	PA F  𐠞	PA G 𐠌	KI  𐠦	RO  𐠳 WE⋍GVN -- H 𐠳	WE HVN 1 I 𐠳	WEI VAIN 1 J 𐠅	JA 𐠣	RA L 𐠒 LO++ L'M 𐠕	ME M 	𐠖	MI 𐠔	MA  𐠘	MU Medi N  𐠜	NO 𐠙	NA ¬ 𐠛	NI NAUR 𐠥	RI rO 𐠦 	RO O 𐠗	MOy !  𐠃	O ;)  𐠓	LU P 𐠡	PO P 𐠠	PI π bi Qv 𐠨	SA ? R 𐠣	RA R 𐠤	RE S 𐠨	SA ? 𐠫	SO ∑ 𐠩	SEn T 𐠭	TA U 𐠄	U  𐠓	LU V 𐠳	WE VAIN 1 W 𐠴	WI 𐠲	WA X 𐠸	XE CT 𐠼 ZT Y 𐠄	U Z 𐠼	ZA XET 𐠅	JA 𐠈	JO 𐠊	KA 𐠋	KE 𐠌	KI 𐠍	KO 𐠎	KU 𐠏	LA 𐠐	LE 𐠑	LI 𐠒	LO 𐠓	LU 𐠔	MA 𐠕	ME 𐠖	MI 𐠗	MO 𐠘	MU 𐠙	NA 𐠚	 NE 𐠛	NI 𐠜	NO 𐠝	NU 𐠞	PA 𐠟	PE 𐠠	PI 𐠡	PO 𐠢	PU 𐠣	RA 𐠤	RE 𐠥	RI 𐠦	RO 𐠧	RU 𐠨	SA 𐠩	SE 𐠪	SI 𐠫	SO 𐠬	SU 𐠭	TA 𐠮	TE 𐠯	TI 𐠰	TO 𐠱	TU 𐠲	WA 𐠳	WE 𐠴	WI 𐠵	WO 𐠷	XA 𐠸	XE 𐠼	ZA 𐠿	ZO  
+𐠀	A 𐠁	E 𐠂	I 𐠃	O 𐠄	U 𐠳	WE  A	𐠀	A  𐠯	TI Bi 𐠠	PI Be 𐠡	PO Cet 𐠸	XE 𐠬	SU Cu	𐠨	SA D	𐠱	TU E	𐠁	E ER 𐠥	RI EF 𐠞	PA F  𐠞	PA G 𐠌	KI  𐠦	RO  𐠳 WE∼GVN -- H 𐠳	WE HVN 1 I 𐠳	WEI VAIN 1 J 𐠅	JA 𐠣	RA L 𐠒 LO++ L'M 𐠕	ME M 	𐠖	MI 𐠔	MA  𐠘	MU Medi N  𐠜	NO 𐠙	NA ¬ 𐠛	NI NAUR 𐠥	RI rO 𐠦 	RO O 𐠗	MOy !  𐠃	O ;)  𐠓	LU P 𐠡	PO P 𐠠	PI π bi Qv 𐠨	SA ? R 𐠣	RA R 𐠤	RE S 𐠨	SA ? 𐠫	SO ∑ 𐠩	SEn T 𐠭	TA U 𐠄	U  𐠓	LU V 𐠳	WE VAIN 1 W 𐠴	WI 𐠲	WA X 𐠸	XE CT 𐠼 ZT Y 𐠄	U Z 𐠼	ZA XET 𐠅	JA 𐠈	JO 𐠊	KA 𐠋	KE 𐠌	KI 𐠍	KO 𐠎	KU 𐠏	LA 𐠐	LE 𐠑	LI 𐠒	LO 𐠓	LU 𐠔	MA 𐠕	ME 𐠖	MI 𐠗	MO 𐠘	MU 𐠙	NA 𐠚	 NE 𐠛	NI 𐠜	NO 𐠝	NU 𐠞	PA 𐠟	PE 𐠠	PI 𐠡	PO 𐠢	PU 𐠣	RA 𐠤	RE 𐠥	RI 𐠦	RO 𐠧	RU 𐠨	SA 𐠩	SE 𐠪	SI 𐠫	SO 𐠬	SU 𐠭	TA 𐠮	TE 𐠯	TI 𐠰	TO 𐠱	TU 𐠲	WA 𐠳	WE 𐠴	WI 𐠵	WO 𐠷	XA 𐠸	XE 𐠼	ZA 𐠿	ZO  
 
 https://cogniarchae.com/2015/10/29/tartaria-tablets-connection-between-vinca-and-proto-linear-b-script/  
 http://www.persee.fr/renderIllustration/dha_0755-7256_1993_num_19_1_T1_0035_0000_1.png  
 http://www.ancientpages.com/wp-content/uploads/2017/05/tartariatablets.jpg  
 https://misterio.tv/wp-content/uploads/2017/06/Tablas-de-T%C4%83rt%C4%83ria-cambian-la-historia-2.jpg ++  
-VINCA ⋍⋍  
+VINCA ∼∼  
 
 Tartaria Tablets  
 𐘃 ☽☽☽ o  𓌏  𓂐𓎡?  
@@ -1085,8 +1085,8 @@ Tartaria Tablets
 Could mean anything, BUT the symbols are somewhat familiar! Especially  ☽☽☽, tripod 𐚪 𓇺  𐃊 𐠠 𐠞  
 
 
-𐚠 𐘹 𐙁 𐙢 𐙯 𐘢 ⋍ 𐙯 ⋍ 𐠸 ⋍⋍ -B +D  SAG/BOW… :(  
-𐁊 𐘢 𐠸 ?? 𐁓	⋍ 𓇺 ⋍ 𐠓 ⋍ 𓆳+𐠍(kau) 𓆵...  
+𐚠 𐘹 𐙁 𐙢 𐙯 𐘢 ∼ 𐙯 ∼ 𐠸 ∼∼ -B +D  SAG/BOW… :(  
+𐁊 𐘢 𐠸 ?? 𐁓	∼ 𓇺 ∼ 𐠓 ∼ 𓆳+𐠍(kau) 𓆵...  
 III𐙪 𐚩𐘦𐃦 Der/Ter Flipped  
 
 𐀳 ≠ 𐘃 ≠ 𐙨 ≠ IIIII 5/6  
@@ -1095,7 +1095,7 @@ III𐙪 𐚩𐘦𐃦 Der/Ter Flipped
 oracle_bone_script  
 http://www.beyondcalligraphy.com/images/oracle_bone_script-mid_shang_dynasty_14th_century_161.jpg  
 https://upload.wikimedia.org/wikipedia/commons/8/8b/Shang_dynasty_inscribed_scapula.jpg  
-VERY SPECIFIC: 𐘦 𐘍 𐙭 𐚣 𐃊 𐘃 𐂀 𐁑 𐀲  (right border) !?  𐁘ᛥ? 𐚳𐘵 𓉗!  @𓍢𓏲⋍𓍬! 𐙩! 𐘱 𐘍 𐘌 𐙹 𐙱 𓎛𓎛 𐙋 (2) ≠ 𐘇 ᛩᚦ !  
+VERY SPECIFIC: 𐘦 𐘍 𐙭 𐚣 𐃊 𐘃 𐂀 𐁑 𐀲  (right border) !?  𐁘ᛥ? 𐚳𐘵 𓉗!  @𓍢𓏲∼𓍬! 𐙩! 𐘱 𐘍 𐘌 𐙹 𐙱 𓎛𓎛 𐙋 (2) ≠ 𐘇 ᛩᚦ !  
 𓇺 𐘉 𓂋 !!  
 
 0x16A6	5798	RUNIC LETTER THURISAZ THURS THORN	ᚦ  
@@ -1182,8 +1182,8 @@ See [[Pronouns]] [[genitive]] [[articles]] and [[kin]]ship
 
 𐙫 I 𐘇 A 𐘇 a neuter 𐀙 : das 𒁹 dash as 𒀸 aš 1. ein,one,ek «on» ⇔ plural -i -a -en ?  
 𐘂 PA 𐀞 pa male පුරුෂ puruṣa පිරිමි pirimi ผู้ pûu pria > vir > hero > *uros@Ural > úr > е р er արու aru ἄρσην ársēn  
-𐘠 TI 𐀴 ti 𓏏 ta female! 𐀺 WOman 𐘠⋍VM/AVA/EVE OVIs EVEs *dAi* 𐀴 *tai* tell   𐙚 𐘡  大 dà  upont  
-𐘡 E 𐙛 •ES 𐙛 𐘠𐘂 mixed neuter ? 𐀴 ti ⋍ 𐙛 •SI 𐀯 si 𐘤•SI she? as in 𐘏 : 𐘑 : 𐚽/𐘐 she-goat sheep capre  
+𐘠 TI 𐀴 ti 𓏏 ta female! 𐀺 WOman 𐘠∼VM/AVA/EVE OVIs EVEs *dAi* 𐀴 *tai* tell   𐙚 𐘡  大 dà  upont  
+𐘡 E 𐙛 •ES 𐙛 𐘠𐘂 mixed neuter ? 𐀴 ti ∼ 𐙛 •SI 𐀯 si 𐘤•SI she? as in 𐘏 : 𐘑 : 𐚽/𐘐 she-goat sheep capre  
 
 Linear-B  
 𐁂	AU   das Schwein hog [[swine]]  
@@ -1196,7 +1196,7 @@ Linear-B
 
 Micro ornament vi 𓇌 in hieratic ligatures  
 * similar to 𐀞 «pa» in Linear B: 𐀡𐀰𐂓ka[𓊖](𓊖)po[𓊪](𓊪) male 𒉺/π/bi/pe[𓂸](𓂸)  
-* similar to 𐘠 ⋍ v «femme» in Linear B: 𐂆𐂈𐂊  soft m/v/u/o/w/f 𐁄DWO  
+* similar to 𐘠 ∼ v «femme» in Linear B: 𐂆𐂈𐂊  soft m/v/u/o/w/f 𐁄DWO  
 
 neuter |male|female|comment  
 -----|----|----|--------------  
@@ -1204,9 +1204,9 @@ neuter |male|female|comment
 𐁂 hog| 𐂋 (e)boar,pig|𐂊 sow,sod| swine  
 𐀪 rin:man|𐂀 vir:man|𐁑𐂁 mul woman|𐁐  
 𐂃horse|𐂅 asp,hippo|𐂄mare[马](马)|  
-𐀥 we⋍ovis|𐂇 ram/bock|𐂆eve| sheep  
-𐁒 qi⋍ goat |𐂉 bock  	| 𐂈 sheep-goat| capre   gamma⋍ram  
-𐘏 qi⋍goat |𐘑 bock  	| 𐚽/𐘐 she-goat|  𐛖 𐚽 𐘏+𐘤 capre 𐘏 qi ⋍ 𐘕 cattle  
+𐀥 we∼ovis|𐂇 ram/bock|𐂆eve| sheep  
+𐁒 qi∼ goat |𐂉 bock  	| 𐂈 sheep-goat| capre   gamma∼ram  
+𐘏 qi∼goat |𐘑 bock  	| 𐚽/𐘐 she-goat|  𐛖 𐚽 𐘏+𐘤 capre 𐘏 qi ∼ 𐘕 cattle  
 𐀘 mu:rind|𐂍 BA:bull|𐂌 mu'cow| 𐂌 BO:bos/vache?  
 𐘕 MU Muh |𐘖 amar bull| 𐘋 ME mäh 	| 𓏠 𓈖 𓃒 𓀸 ⲙⲁⲛⲓ vs poly  
 
@@ -1219,14 +1219,14 @@ Collective / Kid forms might correspond to neuter
 𐘖 MU 𐂍 •bull amar 𐘉 𐀕 me 𐘉 U Au-Vieh  
 𐘋 ME mäh  menge 𓏠 𓈖 𓃒 𓀸 ⲙⲁⲛⲓ  
 
-𐁒 ⋍ 𐘏 same series in Linear B/A orthography  
+𐁒 ∼ 𐘏 same series in Linear B/A orthography  
 
 # Mixed orthography
-The linear A form 𐘠 TI (⋍ 𐀴 ti) occurs in Linear B  
+The linear A form 𐘠 TI (∼ 𐀴 ti) occurs in Linear B  
 𐀥 => 𐂆 ≠ 𐂇  
 𐁒 => 𐂈 ≠ 𐂉  
 𐁂 => 𐂊 ≠ 𐂋  
-The linear B form 𐀴 ti (⋍ 𐘠 TI) occurs in Linear A  
+The linear B form 𐀴 ti (∼ 𐘠 TI) occurs in Linear A  
 𐘏 => 𐘐 ≠ 𐘑  
 
 
@@ -1245,7 +1245,7 @@ and may or may not correspond to abstract 𐙕 𐝥 •RI/IA
 
 The neuter form is a bit difficult, as it connects 𐘠 and 𐘂 / 𐙫  
 𐘢 PI 𐀠 pi [[π]] ⇔ bu 𓃀 𓍢 𓇩 pod  
-𐘡 E 𐙛 •ES 𐙛 𐘠𐘂 mixed neuter ? 𐀴 ti ⋍ 𐙛 •SI 𐀯 si 𐘤•SI she? as in 𐘏 : 𐘑 : 𐚽/𐘐 she-goat sheep capre  
+𐘡 E 𐙛 •ES 𐙛 𐘠𐘂 mixed neuter ? 𐀴 ti ∼ 𐙛 •SI 𐀯 si 𐘤•SI she? as in 𐘏 : 𐘑 : 𐚽/𐘐 she-goat sheep capre  
 
 Maybe it encapsulated both 𐘂 PA and 𐘠 TI 𐀴 ti into one abstract 𓅮 πת •pta akin to  
 𓊪 𓅮 𓄿 𓆃  	| fly 	| πτερό  

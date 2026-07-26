@@ -4,7 +4,7 @@ gunû is an ubiquitous ligature sign modification adding four vertical or horizo
 
 𒁯  gunu gunû  𓋴 𓃀 𓇼 𓏤  speckled, spotted  𒍦  𒮦 𒖂 𒕢 in  𛹨 ≈ 𒟘 ≈ 𒟙 𜐾
 
-[[𒆦]] ⋍ 𒍦 ⋍ 𒀾 ⋍ 𒑓 ⋍  𒍩 ⋍ gunû ⇔ 𒋗 šu 𒑕 𒑑 𒀼 𒈛 𒉣 ⇔ [[šešig]] [[tenu]] [[nutillu]] 𒈠  
+[[𒆦]] ∼ 𒍦 ∼ 𒀾 ∼ 𒑓 ∼  𒍩 ∼ gunû ⇔ 𒋗 šu 𒑕 𒑑 𒀼 𒈛 𒉣 ⇔ [[šešig]] [[tenu]] [[nutillu]] 𒈠  
 
 𒉣 nuĝ ≈ ĝun in gunu 𒁇𒉣 paragon = diagonal  
 
@@ -38,13 +38,13 @@ Not commonly counted as gunu forms:
 [[𒅋]] ≈ 𒌈 ≈ 𒀧  
 [[𒀧]] IL ≈ 𒀠 AL ⋅ ŠE 𒊺  
 [[𒊺]] ŠE 𒐑  
-[[𒉣]] NUN 𒀸𒁹𒁹𒁹𒁹 [[GUNU]] in 𒍪 ⋍ 𒄑·𒉣 𒀿 𒃷 𒅁 𒆱 𒈲  
+[[𒉣]] NUN 𒀸𒁹𒁹𒁹𒁹 [[GUNU]] in 𒍪 ∼ 𒄑·𒉣 𒀿 𒃷 𒅁 𒆱 𒈲  
 [[𒌧]] ≈ 𒌦·𒍦  
 [[𒂡]] [[𒆟]] [[𒁈]]  
 [[𒊓]] [[𒂍]] [[𒆍]] [[𒁖]] [[𒂊]] 𒂍 𒂎 𒂏 𒂐 𒂑 𒂒 𒂓  
 [[𒋗]] šu ⇔ 𒁕 𒀉 𒆏 𒂆 𒆷 [[𒍠]]  
 [[𒂊]] eg₂ ᵈīkum “dyke” 𒂊 ≈ 𒌓 DAG₂ day 
-[[𒂊]] E < eg₂ ⋍ A-gunu 𒆦𒀀 | in old grapheme  
+[[𒂊]] E < eg₂ ∼ A-gunu 𒆦𒀀 | in old grapheme  
 [[𒈛]]  
 [[𒉠]]  
 [[𒆬]] ≈ 𒌋𒍝 ≈ 𒌋 [[heart]] in early sumerian (without gunu) 
@@ -94,7 +94,7 @@ GUNU in Egyptian is periferal and mostly only recognizable in the extended [[Gar
 𓉐 ⇔ 󴇚  
 𓉐 𓉫 𓉪 [[𓊅]]  
 𓉔 𓉧  
-𓊡 󴎯 󴎲 󴎺 󴎹 ⋍ [[𒆤]]  
+𓊡 󴎯 󴎲 󴎺 󴎹 ∼ [[𒆤]]  
 
 󳽟 󳽠 in continuum :  
 𓊪 ≈ 𓎺 𓎻 𓐐 𓊸  
@@ -154,8 +154,8 @@ Sign | Root | Base | meaning
 𒎖	|	SAG × IGI GUNU | [[𒊕]][[𒊔]]𒅆|seh?  
 𒊨	| SAG gunû | [[𒊕]][[𒊔]] | sag: DUL3 𒊨 tell,  KUŠ2	𒊨 quoth SUMUR	𒊨 summon SUR2  
 𒋯	|	TA GUNU |[[𒋫]][[𒋖]]|  
-𒋆 | ⋍TA gunu | SHIM / šim : smell  
-𒋍	|	SHIM × IGI GUNU |Soma(⋍beer) 𒋆𒅊 ⇔ 𒋋  
+𒋆 | ∼TA gunu | SHIM / šim : smell  
+𒋍	|	SHIM × IGI GUNU |Soma(∼beer) 𒋆𒅊 ⇔ 𒋋  
 
 𒋽	|	TE GUNU |[[𒋼]]  
 𒌘	|	UD × U PLUS U PLUS U GUNU  
@@ -167,7 +167,7 @@ Hypothesis: Ablaut?
 𒌘 month  
 𒌗  moon  
 
-Hypothesis: gunu ⋍ con 𓎛 𓈖 𓂝  
+Hypothesis: gunu ∼ con 𓎛 𓈖 𓂝  
 
 Hypothesis: something 𒋗 يَد yad > إيد ʾīd ⇔ with & et [[𒌋]] add 𓂞 da-  
 𒄉 AD₂GÍR a dagger < 𒄈 GÍR [[GER]] 个 gèr  
@@ -209,7 +209,7 @@ Gunification may introduce an 's' or an 'r' in
 [[𒂇]] AGAˢ axe āšĝar  
 
 Hypothesis: Ⲡ ⲡ form  
-𓃀 𓍢 𓇩  ⋍ 𓊪 𓅮 𓄿 ⋍ Ⲡ ⲡ [[bu]] [[pi]] [[π]] form (rare!)  
+𓃀 𓍢 𓇩  ∼ 𓊪 𓅮 𓄿 ∼ Ⲡ ⲡ [[bu]] [[pi]] [[π]] form (rare!)  
 𒈠 MA ⇔ 𒈢 pōma ፖም pom pomme ⇔ palm ball  
 𒅆 IGI 𒅊 πʳIGI bright  
 𒁺 RE₆/GIN > 𒁼 origin  

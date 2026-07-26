@@ -23,7 +23,7 @@ fish ≈ [[vessel]]
 
 𒄊 ≠ 𒠒 GIR 𒠔 GIR 𒠕 GIR2 𓆜 gir carp @ [[Proto-Cuneiform]]
 
-𒄫 piš ⇔ 𒄩 fish    (𒈦𒄷𒌋𒉿𒄿𒀀𒀸 parḫūwayas ⋍ fish ) > ዓሣ ʿaśa fish @ wasser  
+𒄫 piš ⇔ 𒄩 fish    (𒈦𒄷𒌋𒉿𒄿𒀀𒀸 parḫūwayas ∼ fish ) > ዓሣ ʿaśa fish @ wasser  
 
 𒉾 peš fish in 𒋗𒉾 šuʳpeš 𒋗𒉾 manu-peš [[sir]]-peš fisherman
 
@@ -32,9 +32,9 @@ fish ≈ [[vessel]]
 
 [[𒋄]] ≈ 𒋃 ≈ 𒂷 bisaĝ "basket" ᵇfiscus ⇔ fish 𒂷𒄩 bisaĝ  
 
-𐁆	PU2 phish ⋍ Ψ ψ psi 𐁕 Poseidon  
+𐁆	PU2 phish ∼ Ψ ψ psi 𐁕 Poseidon  
 
-𓃀 𓋴 𓆝 | bury  | 𓃀 𓋴 𓆝 bestatten (√stout 𓋴 𓆝) •bʰergʰ [[𓋴]]⋍Γ 𓃀 𓋴 𓆝 obsequies  
+𓃀 𓋴 𓆝 | bury  | 𓃀 𓋴 𓆝 bestatten (√stout 𓋴 𓆝) •bʰergʰ [[𓋴]]∼Γ 𓃀 𓋴 𓆝 obsequies  
 𓃀 𓋴 𓆝 |⇔bass  | < barse perch 𓆛 Barsch pira pire "fish"  
 𓃀 𓋴 𓆝 |⇔pisces| 𓆝 ɸēskos ψάρι “fish”  
 𓃀 𓅱 𓏏 𓆜 𓏥 | [[bad]] |  
@@ -47,7 +47,7 @@ fish ≈ [[vessel]]
 
 𓆑 𓏏 𓏏 𓅱 | (pl.) fish|	fiththe > Fische* ≠ Fittiche [[𓇋]] ⇔ tadpole  
 𓆑 𓏏 𓏏 𓅱 | (pl.) fish|	𓃀 𓅱 𓏏 𓆜 𓏥  Butt fish  +++ ENDE  
-𓆑 𓏏 𓏏 𓅱 | (pl.) fish|	𓃀 𓅱 𓏏 𓆜 < PottWal  𒈦𒄷𒌋𒉿𒄿𒀀𒀸 parḫūwayas ⋍ fish  
+𓆑 𓏏 𓏏 𓅱 | (pl.) fish|	𓃀 𓅱 𓏏 𓆜 < PottWal  𒈦𒄷𒌋𒉿𒄿𒀀𒀸 parḫūwayas ∼ fish  
 𓆑 𓏏 𓏏 𓅱 | (pl.) fish|	 ⇔ [[π]]trout  
 𓆑 𓏏 𓏏 𓅱 | (pl.) fish|	 fetter, [[water]] ptari psari  ψάρι  
 
@@ -64,7 +64,7 @@ fish ≈ [[vessel]]
 𒆒 peš₅ | wide | breed broad breit প্রশস্ত prôśôśt вердь verd̦ ⇔ brasse pearth (fish)  
 
 
-# [[bad]] fish ⋍ butt
+# [[bad]] fish ∼ butt
 
 𓃀 𓅱 𓏏 𓆜 𓀁 | abomination | ɸowtus fuath fuathaich ⇔ fear PIE √pew ᵖodiar ōdī hate Pfuiteufel!  
 
@@ -73,7 +73,7 @@ fish ≈ [[vessel]]
 𓃀 𓋴 𓆝 •fish ⇔ 𓊔 [[food]] ὀψάριον opsárion diminutive of ὄψον ópson, “delicacy”  
 𓃀 𓋴 𓆝 •fish ⇔ 𓃀 foot Füß rebus paralell throughout PIE  
 
-𓃀 𓋴 𓆝 •fish [[𓋴]]⋍Γ  بَلِقْ balïq beluga balık пулă балык “fish” ⇔ 𓃀 𓅱 𓏏 𓆜 Pott-Wal  
+𓃀 𓋴 𓆝 •fish [[𓋴]]∼Γ  بَلِقْ balïq beluga balık пулă балык “fish” ⇔ 𓃀 𓅱 𓏏 𓆜 Pott-Wal  
 
 # carp [[cod]]
 𒄷 < 𒄩 < 𒄫 < 𒆒 < 𒅋 Karpfen 𒅈𒁍  ᶜar-sup-pu  carp > cod  
@@ -113,7 +113,7 @@ cod < *kuddô* PIE √gewt- (“pouch, sack”) ⇔ perch [[fish]]
 𓋴 𓃀 𓈖 𓏌 | fish | asřəm 1.remu ⲣⲁⲙⲓ rami 𓂋 𓅓 𓆛 𓂻  
 
 𓈙 𓊪 𓏏 𓆡 |  a Nile fish | •spike sprotten  
-𓈙 𓊪 𓏏 𓆡 | a Nile fish (Tetrodon fahaka) | ⋍Kolcobrzuch ?  
+𓈙 𓊪 𓏏 𓆡 | a Nile fish (Tetrodon fahaka) | ∼Kolcobrzuch ?  
 
 𓈙 𓊪 𓏏 𓆡 𓄣 𓏤 | anger | spite 𓆡 spike?  
 
@@ -130,7 +130,7 @@ cod < *kuddô* PIE √gewt- (“pouch, sack”) ⇔ perch [[fish]]
 [[𒄩]] KUD cod fish  
 [[𒄩]] KU/ḪA® [[Gunu]] Karpfen Coy [[𓅻]]  
 [[𒄫]] KIR > Karpfen [[𒄩]] KU/ḪA®  
-[[𒄫]] GIR⋍HA Gräte?  
+[[𒄫]] GIR∼HA Gräte?  
 [[𓆢]] Catfish = [[Narmer]] ⇔ [[Min]] [[Menes]]  
 
 
@@ -166,7 +166,7 @@ punite > vincer vnike phoniter fnisher fisher
 libyen= Le Byen (Fish) ⇔ Lebanon  
 
 
-𓈖 𓈙 𓅓 𓅱 𓏏 𓏥 𓈒 | scales (of fish) | Nau𓆞𓆠squāma>śëme 𓈙𓅓𓅱 ⋍ Scmwt… cennyn  שופּ Schµppe +++  
+𓈖 𓈙 𓅓 𓅱 𓏏 𓏥 𓈒 | scales (of fish) | Nau𓆞𓆠squāma>śëme 𓈙𓅓𓅱 ∼ Scmwt… cennyn  שופּ Schµppe +++  
 𓈖 𓈙 𓅓 𓇋 𓇋 𓏏 𓆛 𓏥 | scales (of fish) | unahi@Austronesian … 𓈙𓅓𓅱 suomu/śëme@Uralic +++  
 𓈖 𓈙 𓅓 𓇋 𓇋 𓏏 𓆛 𓏥 | scales (of fish) | 𒈾 ña 鱼 ngṳ̀ مِيزَان mīzān  
 

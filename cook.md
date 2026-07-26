@@ -3,7 +3,7 @@
 𒌑𒆪𒊌 u₂ku-uk	ukuk •cook "to burn"  
 
 # [[charm]] > cure garen grill ⇔ craft  
-𓈎 𓂋 𓂋 𓊮 | cook  | cure@Walloon qur@Thai គ្រូ grū charm [[char]] charred cogh⋍corr კოცონი kˀɔčʰɔni kochen camp  
+𓈎 𓂋 𓂋 𓊮 | cook  | cure@Walloon qur@Thai គ្រូ grū charm [[char]] charred cogh∼corr კოცონი kˀɔčʰɔni kochen camp  
 𓈎 𓂋 𓂋 𓊮 | cook  | kura-; ku-ra-at; ku-ra-ak | roast, fry | @ Elamite  
 𓊮 | cook | ку́хар kúxar խոհարար xohar กุ๊ก gúk coquō cook 𓊃 Kuchen@Küche kokki@FIN cóxar  
 𓆣 𓂋 | fully cooked (of meat) | 𓆣𓂋 Cⲁⲃⲣⲉⲙ Kavr > GAR < ⲥⲁⲣⲭ carne  
@@ -47,7 +47,7 @@ _𒆪𒊒 	kiln, furnace ⇔ kar.min κάμινος káminos kemence Kamin chimn
 
 
 𓎡 𓎛 𓄿 𓏐  | a meal | √cook carne comida ჭამა č̣ama 餐 cān  
-𓎡 𓎛 𓄿 𓅱 | cauldron | ⋍Kessel ++ (jmj cauldron of demon)  
+𓎡 𓎛 𓄿 𓅱 | cauldron | ∼Kessel ++ (jmj cauldron of demon)  
 
 𓂋 𓎡 𓎛 𓏏 𓊮 | heat | räuchert Herd ⇔ heat hurt אֲרוּחָה arukhá  
 
@@ -79,4 +79,4 @@ _𒆪𒊒 	kiln, furnace ⇔ kar.min κάμινος káminos kemence Kamin chimn
 ⲙⲁ ⲛⲥⲁϩϯ 	 m. cooking place,kitchen  
 ⲣⲉϥⲥⲁϩϯ 	 m. fire lighter, cook  
 
-ⲁⲃⲣⲉⲙ 	n. something cooked, baked,ripe ⋍ auf'warm!  
+ⲁⲃⲣⲉⲙ 	n. something cooked, baked,ripe ∼ auf'warm!  

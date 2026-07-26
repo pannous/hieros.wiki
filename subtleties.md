@@ -9,7 +9,7 @@ Subtleties can serve in representing two words with very similar meanings but di
 
 # Pairs  
 
-[[𓀀]] ⋍ [[𓀂]]  
+[[𓀀]] ∼ [[𓀂]]  
 [[𓅨]] 𓅩  Ɣwal/Ɣver swallow  
 [[𓅪]] 𓅫  ⲭⲏⲗ ⇔ cul  smaller sparrow spare  
 [[𓌢]] [[𓄥]] kin con ⲥⲛⲁⲩ syn sym soma scam  
@@ -29,9 +29,9 @@ Subtleties can serve in representing two words with very similar meanings but di
 [[𓌹]] [[𓌺]] [[𓌸]] amicare amore amur [[#]]mr •hammer  
 [[𓏙]] [[𓏚]] [[𓇮]] ⚠️ Don Dorn  
 [[𓎽]] [[𓎼]] [[𓎾]] Kübel Giebel  
-[[𓈉]] ⋍ [[𓈊]] Шkара karst #ḫst [[𒆳]] [[kur]] [[3]] cird  
+[[𓈉]] ∼ [[𓈊]] Шkара karst #ḫst [[𒆳]] [[kur]] [[3]] cird  
 [[𓂸]] [[𓂺]] [[𓂹]]  
-[[𓈎]] [[𓏘]] TAR ⋍ QAR  
+[[𓈎]] [[𓏘]] TAR ∼ QAR  
 [[𓍶]] [[𓍲]] [[𓍵]] [[𓍱]] [[ɣ]] [[γ]] sch…  
 [[𓃀]] [[𓂾]] pod bein pair …  
 [[𓂽]] [[𓂻]] 𓂼  
@@ -89,7 +89,7 @@ similar to 𓃹≠𓃺 ?
 [[𓄛]] [[𓄜]] [[𓄝]] 𓌕  
 [[𓎡]] 𓎢 [[𓎟]] Kuhle Kelle kall quell  
 [[𓈟]] [[𓈞]]  
-[[𓎺]] ⋍ [[𓎻]] ⋍ [[𓐐]]  
+[[𓎺]] ∼ [[𓎻]] ∼ [[𓐐]]  
 [[𓏯]] [[𓏰]] -cul -al -l (little ligatures)  
 [[𓈘]] [[𓈐]] rod road रोड roḍ river  
 [[𓈙]] [[𓊌]] 𓊬 [[𓈚]] [[𓋱]] [[𓋷]] [[𓐚]] [[𓏝]] shadᵒⁿ stone  
@@ -158,7 +158,7 @@ Note:  Often there is a resolved extra form with 𓋴
 
 # Postulated dialectic forms:  
 
-𓆙 ⋍ 𓆑 ≠ [[𓆑]] snake schnecke  
+𓆙 ∼ 𓆑 ≠ [[𓆑]] snake schnecke  
 [[𓇋𓇋]] [[𓇌]] [[𓇋]] 𓇋 𓆄𓆄  
 
 auf 𓂝 & ab 𓂣  [[arm]]  
@@ -200,14 +200,14 @@ Ligature series may look like subtleties but are straightforward:
 Others come from different time periods, languages and scribal traditions:  
 𒐈 ≠ [[𐎍]]  
 𒈫 ≠ [[𐎕]]  
-𒉺 ⋍ [[𐀞]]  
-[[𒁁]] BÀD ⋍ [[𓄋]] [[PART]] but ⋍ Bote  
+𒉺 ∼ [[𐀞]]  
+[[𒁁]] BÀD ∼ [[𓄋]] [[PART]] but ∼ Bote  
 [[𐎀]] ≠ 𒐀 DIDLI  
 [[𒄊]] < [[𒀲]][[𒆳]][[𒊏]] kur+ra 𓃗 घोड़ा ghoṛā  [[𒄊]] GÌR Gir 𓅐 Geier [[𓂻]] ⇔ [[𓂾]][[𓃀]]  
 [[𒂉]] DUR ⇔ ᴰray 日 rì 𓇳 ri •duri 𓇳 [[dura]] 𓇶 dry [[3]]  
-[[𒍗]] ⋍ [[𓏱]] mūtu muert “death”  
+[[𒍗]] ∼ [[𓏱]] mūtu muert “death”  
 [[𒄭]] ḪI •HEL ≠ [[𒆸]] [[Kuhle]] [[口]] [[KUR]]  
-𒉺 ⋍ 𒄑 ⋍ π => 𒄑𒉈𒂵𒈩 Bilgameš “Pilger”  
+𒉺 ∼ 𒄑 ∼ π => 𒄑𒉈𒂵𒈩 Bilgameš “Pilger”  
 𒋗 šu 手 shǒu 𐀮 se 𒅆 ši ≠ 𒂠 EŠ ≠ 𒍵 ≠ 𒅖 iš 𒂠 Sam Sein  
 𒍗 𒁁 BÀD [[𓃀]] pod 𒁇 bar 𐎁 BETA [[𓉔]] beith  𐎄 •BRD BLD [[𓉐]]  
 𓇑 𓇒 𓇓 𓇔 𐀭 sa 𒐼 𒀸𒐼 𒃻 𒋩 𒉻 šar [[Ashur]] Assyr 𒀸𒃻 aš.šá® 𒃻 GAR  [[𓆰]] [[grass]] 𒊸 SHAR 𒊺 SHE 𒉻 ŠUK  
@@ -218,7 +218,7 @@ Yet others are harder to explain
 [[𒃮]] ≠ 𒂃  TUḪ, DU8 [[tit]]s  (𐎔𒊺 DUDŠE )  
 [[𒁲]] [[𒌆]] [[𒉇]] [[𒑥]] DI TU TUG₂ [[Tuch]]  
 [[𒋗]] šu [[𒂠]] EŠ  [[𒋠]] SÍG SIK silk/Zeug  
-[[𒋼𒀀]] KAR ⇔ 𒆪 KU ⋍ 𒋼 Qú guerre  
+[[𒋼𒀀]] KAR ⇔ 𒆪 KU ∼ 𒋼 Qú guerre  
 [[𒀀]] ᵕA ≠ A [[𓄿]] 𒂊 E [[𒀁]] 𒀀𒅆 ÉR ligature 𒀝  
 [[𒂊]] E ⇔ [[𒂍]] E ⇔ 𐎍 ≠ 𒐈 eš₅ ?  
 [[𒄨]] ≠ KAL [[𒆗]]𒂵 kräftig ⇔ [[GAL]] 𒃲 Kurio [[𒅈]] ĝuruš 𓂓  
@@ -231,13 +231,13 @@ Yet others are harder to explain
 [[𒌨]] UR ⇔ [[𒌷]] URU  
 [[𒋫]] taur ≠ cattle CUT [[𒄞]] gaw gaul [[𒄢]] GUL/fool/foal/fowl 𒌌  
 [[𒌋]]𒌋 niš ≠ meš 𒈨[[𒌍]]  
-[[𒌀]] [[𐎙]] GHAIN kein ¬ [[𒉡]] non ⋍ 𐎙 nong 牛年农  
+[[𒌀]] [[𐎙]] GHAIN kein ¬ [[𒉡]] non ∼ 𐎙 nong 牛年农  
 [[𒊺]] ⇔ [[𒌍]]  ŠE EŠ 𒐈 ᵗʳeš₅  𒌍 ušu₃ mes  
 [[𒊑]] RI [[𒅕]] IR [[𒉅]] [[𒉣]]  
 [[𒆨]] ≠ [[𒀖]] AB AP [[Apis]] [[alpha]] [[bull]] [[𓃒]]  
 [[𒆨]] ≠ [[𒉏]] NIM [[𓆛]] namak  
 [[𒈦]] ≠ [[𒑏]] = 1/2 [[𓏶]] meso/semi/demi/middle [[part]]  
-𒁁 ⋍ 𒍗 ÚŠ ⋍ 𒌀 ⋍ 𒅂 (Alternative forms) ≠ 𒑘 EŠE3 𒑙 EŠEMIN₅ 𒁇  
+𒁁 ∼ 𒍗 ÚŠ ∼ 𒌀 ∼ 𒅂 (Alternative forms) ≠ 𒑘 EŠE3 𒑙 EŠEMIN₅ 𒁇  
 [[𒈪]] 𒌋𒐓 𒌋𒊺 𒌋𒐆  
 𒄀 GI 𒄄 ≈ 𒄀 ≠ 𒊑  
 𒁉 ⇔ 𒉌 ?  
@@ -278,7 +278,7 @@ zarʿ zard Saat seed  𓍁𓏏𓈒𓏥
 zarʿ zart subtle,tender,green  
 
 Linear A, B, C  
-𓄱 ⋍ 𐁒 ⋍ 𐂉 ⋍ 羊 (⺶,⺷)  
+𓄱 ∼ 𐁒 ∼ 𐂉 ∼ 羊 (⺶,⺷)  
 
 Extended confusion  
 󴟴 󴟵 󴟶 󴟷 󴟸 󴟹 󴟺 󴟻 󴟼 󴟽 󴟾 󴟿 󴠀 󴠁 󴠂 󴠃 󴠄 󴠅 󴠆 󴠇 󴠈 󴠉 󴠊 󴠋 󴠌 󴠍 󴠎 󴠏 󴠐 󴠑 󴠒 󴠓 󴠔 󴠕 󴠖 󴠗  

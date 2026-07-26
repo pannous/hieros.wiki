@@ -12,7 +12,7 @@
 
 From Proto-Indo-European *bʰuH-*  
 
-𓁹 ⲓⲉⲣ ⋍ ⲓⲣⲓ ⇔ [[voir]] [[faire]] < 𓃀 𓂋 𓂂 𓂂  бер ⲃⲁⲗ > [[ver]]- be-  
+𓁹 ⲓⲉⲣ ∼ ⲓⲣⲓ ⇔ [[voir]] [[faire]] < 𓃀 𓂋 𓂂 𓂂  бер ⲃⲁⲗ > [[ver]]- be-  
 
 Perso-Germanic root of existence  
 Irish: bí  
@@ -40,7 +40,7 @@ Ukrainian: бу́ти (uk) (búty)
 ib-bu-ú zi-kir-šú  
 being decreed for (for his name)  
 
-𒁉 BI = [[BE]] ⋍ [[𒁁]]𒁁 BÀD in Akkadian font  
+𒁉 BI = [[BE]] ∼ [[𒁁]]𒁁 BÀD in Akkadian font  
 
 [[abode]] [[baut]] بَيْت bayt বাড়ি baṛi banesë ⇔ 𐌱𐌰𐌿𐌰𐌹𐌽𐍃 √*bhō̆u* “to [[be]]”  
 

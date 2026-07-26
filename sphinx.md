@@ -21,7 +21,7 @@
 
 𓊏 𓊪 𓇶 | dawn, light | ⇔ seven 𓊃𓊏𓊪 7 𓋴𓆑𓎛𓅱 am-pm  
 𓊏 𓊪 𓇶 | (adj.) white, bright | shine ⇔ φαίν sphinx  
-𓊏 𓊪 𓇹 | one seventh of a cubit (measurement) | 1/7 ⋍ 1/sphinx  
+𓊏 𓊪 𓇹 | one seventh of a cubit (measurement) | 1/7 ∼ 1/sphinx  
 𓊏 𓊪 𓇹 | palm (of hand) | 手 shǒu-palm? stapa-myo@Amazon  
 𓊏 𓊪 𓂧 | palm (of hand) | span / Pfote / cheiro  
 

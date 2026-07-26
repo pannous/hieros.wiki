@@ -11,7 +11,7 @@
 𓋴 𓐟 𓄿 𓊪 𓂝||lay out ? (garden)|'garden' sharun=green! / shelter… -  
 𓋴 𓆣 𓂋||© bring into being, create, make, make grow (a garden)|shaper, schaffe⇔ carpe  
 𓋴 𓋴 𓂋 𓂧 𓇝||© plant (garden)|garden (s/g²=g) sharun=green! / ⇔  
-𓐍 𓈖 𓏏 𓈙 𓂉 𓈘 | orchard ? | [[ground]] ⋍ Gr.n↔d ⋍ garden  
+𓐍 𓈖 𓏏 𓈙 𓂉 𓈘 | orchard ? | [[ground]] ∼ Gr.n↔d ∼ garden  
 
 𐌰𐌿𐍂𐍄𐌹𐌲𐌰𐍂𐌳𐍃 	 ørtιgards	aurtιgards 	ørtιgard: orchard,garden, horticulture :	 orchard,garden  
 𐌰𐌿𐍂𐍄𐌾𐌰 	 ørtɕa	aurtɕa 	Hort < ϩⲟⲟⲩⲧ < Kurt court(isan)	 husbandman,tenant,farmer,vineyard  

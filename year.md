@@ -58,15 +58,15 @@
 
 [[𒌓]]𒎌 yearmer 𒌓𒎌 jourmer 𒅎𒈠 imma immi(mes) "days" ⇔ 𓇶 𓇳 ᵈrays dreh  
 [[𒌗]] ʸaraḥ [[year]] [[month]]  
-[[𓆳]] annus 𒀭𒌓 AN.UTU 𔕺 ★uššaʳ ⋍ 𓋴 ⋍ 𓆳 ⋍ ussis@Luwian wīz@Hittite ⇔ Isis?  cuneiform  
-[[𓆳]] anno 𒀭𒌓 AN aŋŋanɪ 年 nián ein.jahr a-[[new]](year) ( 年 nián ⋍ 牛 niu oxen-count)  
+[[𓆳]] annus 𒀭𒌓 AN.UTU 𔕺 ★uššaʳ ∼ 𓋴 ∼ 𓆳 ∼ ussis@Luwian wīz@Hittite ⇔ Isis?  cuneiform  
+[[𓆳]] anno 𒀭𒌓 AN aŋŋanɪ 年 nián ein.jahr a-[[new]](year) ( 年 nián ∼ 牛 niu oxen-count)  
 [[𓆳]] anno 𒀀𒉡 a-nu "time" 𒀭𒉌𒂊 an-ni-e an-ne-e aniversary "years"  
 
 [[𓆶]] 𒉿𒂖;𒁁𒌌	pi-el; be-ul	𓆶 piel beul bloaz/blēdnī@Celt ball = prom •prompe ⲣⲟⲙⲡⲉ во@Perm pai@Malay ປີ pī@Thai  
 [[𓆶]] 𒉿𒂖 piel ⇔ 𒎕 pir byárg 𒈾𒎕 in 𒈾𒀊𒅕 napir 𜎂𜎯𜏳𜒋𜎊 [[nabu]] 𓇹/𓇳  
 [[𓆶]] பகல் pagal=day/time 󴃢  
 [[𓆳]] ja [[[𓆵]] Jahr year < tjahri տարի tɑɾi [[𓆴]] [𓆵]] ⇔ [[turn]]  
-[[𓆵]] ⲣⲟⲙⲡⲓ ⋍ 𓇳 [[Ra]]'[[ambi]] 𓇋𓆵𓇳 #rnpt ⲣⲟⲙⲡⲉ  ⲗⲁⲙⲡⲓ (Fayyumic) ⇔ lampion  
+[[𓆵]] ⲣⲟⲙⲡⲓ ∼ 𓇳 [[Ra]]'[[ambi]] 𓇋𓆵𓇳 #rnpt ⲣⲟⲙⲡⲉ  ⲗⲁⲙⲡⲓ (Fayyumic) ⇔ lampion  
 [[𓆵]] ⲣⲟⲙⲡⲓ ⇔ round 𓈖 𓂋 𓆴 ⇔ 𓂋 𓈖 𓊪 > 𒅕𒉿	ir-pi irpi "round" ⇔ orbit  
 [𓇹](𓇹) 多 DiarMunDuo 🌗 aMount 𓏠  
 𓇺 JAHR i'ḥ Iah ⇔ YHWH iAh.moses Ammon  
@@ -98,7 +98,7 @@ round 	𒅕𒉿	irpi; ir-pi
 𓈖 𓂋 𓇋 𓆵 𓇳 𓂋 𓇋 𓆵 𓇳 | periodically | 年 nián nyearn  
 𓈖 𓂋 𓇋 𓆵 𓇳 | time, return of the year |  
 
-𓏠𓈖 内hi'nèi=herein內 入  午wǔn:noon⋍牛:niú⋍年:nián:nyearn! Ochsen Zählung  
+𓏠𓈖 内hi'nèi=herein內 入  午wǔn:noon∼牛:niú∼年:nián:nyearn! Ochsen Zählung  
 
 ᛡ ᛄ [Gēr](ger) ⇔ year ᛃ ᛅ ᛆ 𓆳  
 
@@ -114,7 +114,7 @@ round 	𒅕𒉿	irpi; ir-pi
 ⲡⲁⲱⲡⲓ , ⲡⲁⲟⲡⲓ , ⲡⲁⲟⲡⲏ       BABEH, name of the 2nd month of the coptic year  february! FEBER phaophEr ⲡⲁⲱⲡⲓ  
 ⲡⲁϣⲟⲛⲥ      bashons, name of the 9th month of the coptic year  
 ⲡⲁⲱⲛⲓ       paoni, baunah, name of the 10th month of the coptic year ↔ 2nd !?!?! ƒƒƒ  
-ⲉⲡⲏⲡ     n. the 11th month of the coptic year   `abib`  ⲉⲡⲏⲡ ⋍⋍ elephen?? <<<  
+ⲉⲡⲏⲡ     n. the 11th month of the coptic year   `abib`  ⲉⲡⲏⲡ ∼∼ elephen?? <<<  
 
 𓂋 𓈖 𓊪 𓅱 𓆴 𓀔 | rNVIR | youthful vigour | renewed renjuvenate+++<< green=NEW=ren@HUN   renphu-years  
 𓂧 𓈖 𓋴 𓍖 𓊌 | heavy, irksome, burdensome (of years), overburdened (of stomach), weighty | dense ++ / den.schwer! ++  
@@ -126,7 +126,7 @@ round 	𒅕𒉿	irpi; ir-pi
 𓆳 𓆳 𓆑 𓇳 | last year |  
 𓆳 𓏏 𓊗 | regnal year | JahrTime  
 𓆳 𓏏 𓏤 | year |  
-𓇋 𓍿 𓂋 𓅱 𓆴 | seasons | 'itera +++ ←!! / 'itera +++ ←!! / ficrwt ⇔ vyzrát @CES !! ++ again! ⋍ vozcl الفصل / Czech ⋍ Bohemian !! / ←,, !!!?? / i-thrun yearth ← 3 three-suns ➙ 4 seasons / each year? / zion⋍suns?  
+𓇋 𓍿 𓂋 𓅱 𓆴 | seasons | 'itera +++ ←!! / 'itera +++ ←!! / ficrwt ⇔ vyzrát @CES !! ++ again! ∼ vozcl الفصل / Czech ∼ Bohemian !! / ←,, !!!?? / i-thrun yearth ← 3 three-suns ➙ 4 seasons / each year? / zion∼suns?  
 𓈖 𓂋 𓇋 𓆵 𓇳 𓂋 𓇋 𓆵 𓇳 | periodically | nyearun return 年 nián nyearn  ++++  
 𓈖 𓂋 𓇋 𓆵 𓇳 | time, return of the year | neuere Jahre ++ / new year / neur itYeaRaSun (iteration) ++++++++++++++++++++++++  
 𓋴 𓇅 𓆓 | make prosperous (of years), richly provide (altars), refurbish (stela) |  

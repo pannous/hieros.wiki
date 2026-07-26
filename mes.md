@@ -1,6 +1,6 @@
 𒎌 ≈ [[𒎌]] 𐤌  
 [[𓏶]] meso < medi  
-[[𓄟]] ⋍ [[𒈩]] ?  𒎌 maries "Mäuse" 𒉾𒌉𒍣  
+[[𓄟]] ∼ [[𒈩]] ?  𒎌 maries "Mäuse" 𒉾𒌉𒍣  
 [[𓅸]] ⲙⲟϩ mneso ⇔ [[nest]] 𓅹 "Mäuse" 𒉾𒌉𒍣  
 [[𒈦]] MAŠ mushù ĝeš [[𒄑]]𒈦 gişşu "tree" ⇔ mushù 木树 mes-tree  
 [[𒈦]]≠[[𒑏]] = 1/2 meš meso middle Mitte [[µ]]Ti [[𓏶]] [[𓄟]] Mes (Tree of life) [[𒄑]] vs  

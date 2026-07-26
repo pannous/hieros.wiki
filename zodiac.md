@@ -344,7 +344,7 @@ Gemini
 9.	Mekbuda (ζ Geminorum) المكبودة al-makbūda “Contracted [paw]”  
 
 Cancer  
-1.	Acubens (α Cancri) الزبن “Al-Zubān” “claws” cub⋍crab? ⇔ 󳻊  
+1.	Acubens (α Cancri) الزبن “Al-Zubān” “claws” cub∼crab? ⇔ 󳻊  
 2.	Altarf (β Cancri) الطرف “Al-Ṭarf” “end” or “edge”  
 3.	Asellus Australis (δ Cancri) Latin “southern donkey colt” ƒ PSM  
 4.	Asellus Borealis (γ Cancri) Latin “northern donkey colt”  

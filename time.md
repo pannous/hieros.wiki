@@ -43,7 +43,7 @@ time < tempora < zämpora [[𓊃]][[𓊪]][[𓊗]] > [[sambet]] zämän ዘመ�
 𓊃 𓊪 𓊗 | (as in two TIMES a day) times | zphero > ziffer [[numbers]] [[sphere]] [[𓇽]]  
 
 𓊄 𓅱 𓇳 𓏥 | day, dates (in time) |  
-𓊄 𓅱 𓇳 𓏥 | dates | ⋍ 𓋴 𓅱 𓇳 𓏥  ?  
+𓊄 𓅱 𓇳 𓏥 | dates | ∼ 𓋴 𓅱 𓇳 𓏥  ?  
 
 𓊄 𓃀 𓏮 𓂻 | travel, pass (time)| safari  
 
@@ -69,7 +69,7 @@ time < tempora < zämpora [[𓊃]][[𓊪]][[𓊗]] > [[sambet]] zämän ዘመ�
 
 𓋴 𓋴 𓋴 𓅱 𓇳 𓏥 | day, dates (in time) | sessions,seasons ⇔ Stunde secunde?  
 𓋴 𓅱 𓇳 𓏥 | day, dates (in time) | shoura sura sutra zeitraum swoche swendra ⇔ [[sambet]] ?  
-𓊢 𓅱 𓇳 𓈘 | lifetime, period, space (of time) | √[[stand]] [[𓊢]] > Stunde  ⋍time ≠ उमर umar ?  
+𓊢 𓅱 𓇳 𓈘 | lifetime, period, space (of time) | √[[stand]] [[𓊢]] > Stunde  ∼time ≠ उमर umar ?  
 𓊢 𓅱 𓇳 𓈇 𓏤 | lifetime, period, space (of time) | 'era' ერა era  
 𓊢 𓂝 𓇳 𓏤 | lifetime, period, space (of time) | (s)[[dura]] > 𓉔 𓄿 𓇳 𓏥 > houra > era Ära +++  
 𓊢 𓂝 𓇳 𓏤 | lifetime, period, space (of time) | (s)[[dura]] > დრო dro  
@@ -146,6 +146,6 @@ ETHIOPIC SYLLABLE TZO	ፆ
 𓅜 𓏏 𓈌 𓉐  
 𓈌   Axt Achter horizon  
 
-𓄿 𓐍 𓄿 | stars | acra ⋍ astra !  
+𓄿 𓐍 𓄿 | stars | acra ∼ astra !  
 
 𒀉𒋫𒀮𒃻𒉏𒈠 it-ta-nab-šá-nim-ma √iteration ‘occure repeatedly’  

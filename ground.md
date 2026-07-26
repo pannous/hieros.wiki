@@ -69,7 +69,7 @@
 
 𓅓𓂝𓐍𓈖𓈘 | low meadows | [[marsh]] < ma.ground  
 
-𓐍 𓈖 𓏏 𓈙 𓂉 𓈘 | orchard ? | ground ⋍ Gr.n↔d ⋍ garden  
+𓐍 𓈖 𓏏 𓈙 𓂉 𓈘 | orchard ? | ground ∼ Gr.n↔d ∼ garden  
 
 𓐍 𓈖 𓂧 𓂾 | tread (ways etc), tread down (foes), offend ? | ground (down) > grind  
 𓐍 𓈖 𓅯 𓂻 | stop, halt, rest (on) | ground  

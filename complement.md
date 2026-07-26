@@ -7,7 +7,7 @@ Words are often spelled out with different readings to the determinant:
 𓇥 𓂋 𓇋 𓇋 𓏏 𓅭  kite    (krait √[[cry]])  
 𓇥 𓂋 𓏏 𓅃     kite  
 
-𓆈 | dove | ⋍ •salampati 🕊 sarampati! > columbus saeampati 𒋧𒈠𒌅 sum-ma-tu “dove” ⇔ 𒋎 ŠEMBULUGX  
+𓆈 | dove | ∼ •salampati 🕊 sarampati! > columbus saeampati 𒋧𒈠𒌅 sum-ma-tu “dove” ⇔ 𒋎 ŠEMBULUGX  
 𒋧 𒈠𒌅   šum-ma-tu 🕊 𓏠 𓈖 𓏌 𓏏 𓅭 ǧumen-pato :  
 𒋧𒈠𒌅   sum-ma-tu saeampati@Austronesian 🕊 sarampati ⇔ Malay merpati  
 𒋧𒈠𒌅   sum-ma-tu saeampati sarampati •salampati 𓆈 | dove | 🕊 salam  
@@ -19,7 +19,7 @@ Words are often spelled out with different readings to the determinant:
 
 𓃀 𓅡 𓄿 𓎛 𓂺 phallus, penis 𓂸  ⇔ [[phoenix]] 𓅡  
 
-𓅓 𓈙 𓂝 𓏏 𓈎 𓍜 | shoulder (blade) | ⲙⲟⲩⲧ moⲩt  ( ⲟ ⋍ σ ) ⋍  
+𓅓 𓈙 𓂝 𓏏 𓈎 𓍜 | shoulder (blade) | ⲙⲟⲩⲧ moⲩt  ( ⲟ ∼ σ ) ∼  
 𓄡 𓈎 𓇋 𓇋 𓄹 			| shoulder (blade)  |  
 
 [[𓍜]]  (shoulder) blade 𒁍𒁺 	pu-du •[[blade]]  
@@ -39,12 +39,12 @@ The complement reading of 𓈎 𓍜 can be inferred:
 
 𓄿 𓊪 𓂧 𓅬 | duck, bird | Erpel a'pato [[𓅭]]𓏏  
 
-𓂧 𓎼 𓇋 𓇋 𓏏 𓀃 𓅭 | a type of bird | dugyt ⋍ duck™ ዳክየ dakyä ⋍ اردک ordak 𓇳𓅭 itik “a duck”  
-𓂧 𓎼 𓇋 𓇋 𓏏 𓅭    | bat (mammal) | 🦇 dracula™ ⋍ drake  ( L via ll 𓇋 𓇋 𓏏 carian 𓏏 𐊣 Λ deLata cul≈let )  
+𓂧 𓎼 𓇋 𓇋 𓏏 𓀃 𓅭 | a type of bird | dugyt ∼ duck™ ዳክየ dakyä ∼ اردک ordak 𓇳𓅭 itik “a duck”  
+𓂧 𓎼 𓇋 𓇋 𓏏 𓅭    | bat (mammal) | 🦇 dracula™ ∼ drake  ( L via ll 𓇋 𓇋 𓏏 carian 𓏏 𐊣 Λ deLata cul≈let )  
 
 
 # very strong Aᵐ M [[complement]] dialectic  
-𒀉𒄣𒊒 •šōb-qu-ru ⋍  Schöpfkelle  “spoon” < ϣⲱⲃ šōbᵒⁿ  
+𒀉𒄣𒊒 •šōb-qu-ru ∼  Schöpfkelle  “spoon” < ϣⲱⲃ šōbᵒⁿ  
 𒀉𒄣𒊒    ᵐ-qu-ru ⇔ مغرفة mḡarfa  “spoon”  чӏакъв č'aq'w  
 
 𓆈 ⇔ 𓆊  

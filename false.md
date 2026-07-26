@@ -1,4 +1,4 @@
-#Isfet false ⋍ wrong ⋍ 𓊄 𓃀 𓏏 𓅁 [[bad]] ⇔ evil lie
+#Isfet false ∼ wrong ∼ 𓊄 𓃀 𓏏 𓅁 [[bad]] ⇔ evil lie
 
 # Fates
 𓇋 𓇩 𓋴 𓆑 𓏏 𓅪  | wrong, wrong-doing, falsehood | 

@@ -68,7 +68,7 @@ G readings
 
 𓋴 𓉔 𓄿 𓂻 | bring down, make to fall | => 𓀒  
 
-𓋴 𓊪 𓎛 𓍢 𓂡 | lasso | ⋍Spuhle?  
+𓋴 𓊪 𓎛 𓍢 𓂡 | lasso | ∼Spuhle?  
 
 trahere “drag, pull”  
 teurel truar 投じる とうじる tōjiru  طرح tarh طَرْح ṭarḥ “throw”  terv tewlel towl- towel 投 tóu ⇔ topple  
@@ -95,7 +95,7 @@ tir ⇔ [[𓌕]] arrow, projectile
 
 ⇔ [[spear]]  
 𓎛 𓆰 𓈖 𓇋 𓇋 𓈖 𓈖 𓂺 𓄻 | spear | κοντάριον kontárion > δόρυ dóruµ ⇔ drome thrown  
-𓎛 𓆰 𓈖 𓇋 𓇋 𓈖 𓈖 𓂺 𓄻 | spear | thương (Gothic orthography 𓈖𓈖⋍NG) ⇔ throwing  
+𓎛 𓆰 𓈖 𓇋 𓇋 𓈖 𓈖 𓂺 𓄻 | spear | thương (Gothic orthography 𓈖𓈖∼NG) ⇔ throwing  
 
 𓌶 𓂝 𓏛 | lead, guide, direct, send, despatch, throw out, steer, extend, paddle, set out |  
 𓌴 𓐙 𓂝 𓂻 | lead, guide, direct, send, despatch, throw out (rope from ship) |  

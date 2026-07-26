@@ -19,7 +19,7 @@ While  شرم • šarm is correctly connected to 'harm', the connection to 'sha
 
 This [[cluster]] can be reconciled with the following reconstruction:  
 
-shame < •sharm <⋍ scar.[[mak]]  
+shame < •sharm <∼ scar.[[mak]]  
 Schande ⇔ Schaden scar.[[done]] scar.[[do]] > hurt  
 
 Where scar is just one illustrative representative of the scar (ἐσχάρα) branch with similar sound in an anknown stage.  

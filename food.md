@@ -28,7 +28,7 @@
 𓂓 𓏤 𓏳 𓏥 | food | kꜣw  Lat. comida (via Span.); Akk. akālu "to eat" Ar. أَكْل ʾakl "eating";
 
 𓎡 𓎛 𓄿 𓏐 	| a meal | אֹכֶל ᶜókhel √cook carne comida ჭამა č̣ama 餐 cān  
-𓈎 𓂋 𓂋 𓊮 | cook  | cogh⋍corr კოცონი kˀɔčʰɔni kochen camp(fire)  
+𓈎 𓂋 𓂋 𓊮 | cook  | cogh∼corr კოცონი kˀɔčʰɔni kochen camp(fire)  
 
 𓂓 𓏤 | food | √care  
 𓂓 𓏤 𓏳 𓏥 | food | খানা khana ⇔ храна́ carne  

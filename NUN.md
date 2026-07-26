@@ -18,7 +18,7 @@
 𒉡𒉭 nu.nus 𒊩 	munus µwoman  
 𓌢 𓈖 𓏏 𓁐 | sister | #sinništu •snester sinānatris ⇔ 𒈾𒀀𒈾𒀸𒊑𒅖  /nānasris/ ⇔ [[nun]]  
 𓈖 𓐍 𓈖 𓀔 𓀀 children ⇔ niños niñas [[new]] youth [[generation]]s  ⇔ [[necro]]n  
-[[UM]] [[𒌝]]⋍[[𒉒]] [[NIN]]DA ⇔ [[Dame]]  
+[[UM]] [[𒌝]]∼[[𒉒]] [[NIN]]DA ⇔ [[Dame]]  
 𓈖𓈗 naine = dwarf < [naine](nun) “woman, wife” ⇔ [[gyne]] 𓈖𓈗 Ne[ger](slave)  
 𓃀 𓂓 𓁑 𓏜 | be pregnant | bir.ka.nun[[𓁑]].t[[𓏜]]  
 

@@ -6,7 +6,7 @@
 𓄡 KH child in 𓅓𓄡𓀷 Mekh  
 
 
-𓆼 #kha 1000 Kilo 千 1.000 qiān ⋍ 𓐍𓆼𓄿𓅱 !  
+𓆼 #kha 1000 Kilo 千 1.000 qiān ∼ 𓐍𓆼𓄿𓅱 !  
 
 𓋹 ANKH  
 𓆱 AKHT  

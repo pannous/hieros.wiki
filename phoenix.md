@@ -6,7 +6,7 @@ A word similar to Phoenician is needed used in a similar way as Bhuddhist, Chris
 Pinikian / Piniker := Follower of the Phoenike (Pinikism?) religion:  
 
 ⲃⲏⲛⲓ ⲃⲉⲛⲓ •phoenix  
-𓃀 𓈖 𓏌 [𓅂](𓅂) heron ⋍ bennurang “Bennu” bird  
+𓃀 𓈖 𓏌 [𓅂](𓅂) heron ∼ bennurang “Bennu” bird  
 𓃀 𓈖 𓏌 [𓅱](𓅱) 𓅣 heron ben.huron ⇔ phoenix 𓅡 pyro.niao ?  
 𓃀 𓈖 𓏌 [𓅂](𓅂) •[[ה]]brn he'bronze he'brown > hebron > Hebrew, heron  
 𓍲 𓈖 𓏏 𓏮 𓅣 | heron| bunt? ᵠheronit? ⇔ pyro [[fire]]  
@@ -17,7 +17,7 @@ Pinikian / Piniker := Follower of the Phoenike (Pinikism?) religion:
 
 𒁉𒉈𒄀𒌷 Penikir "[[Venus]]" used from Elam to Hurrian [[Anatolia]]!  
 
-𓆑 𓈖 𓍿 𓆙 ⋍ 凤 feng Phoenix ⇔ 风 fēng < 風 ≈ 𓊡 𓏲 #ṯꜣw typhoon 太风 tàifēng ⇔ 虫  
+𓆑 𓈖 𓍿 𓆙 ∼ 凤 feng Phoenix ⇔ 风 fēng < 風 ≈ 𓊡 𓏲 #ṯꜣw typhoon 太风 tàifēng ⇔ 虫  
 
 𓊪 𓃹 𓈖 𓏏  Punt ⇔ Phoenitia ill defined oceanic loconym / ethnonym  
 𓊪 𓃹 𓈖 𓏏  Punt ⇔ (Greek) Opone in Somalia or (Biblical) land of Put or Havilah. Ethiopia  
@@ -76,7 +76,7 @@ In Sanskrit, a snail-shell is called भूनाग bhūnāga which literally m
 According to Herodotus early Phoenician settlers “came via the red sea”, which makes the Punt connection credible.  
 
 𓃀 𓇋 𓄿 𓇋 𓇋 | wonder, marvel (at) | प्रातिहार्य pāṭihāriya ++++  
-𓃀 𓇋 𓄿 𓇋 𓇋 | wonder | bvẽtari ⋍ wonder ++?  
+𓃀 𓇋 𓄿 𓇋 𓇋 | wonder | bvẽtari ∼ wonder ++?  
 𓃀 𓇋 𓇋 𓍄 𓏛 fantasia:φαντασία@punt  
 𓃀 𓇋 𓅱 𓈄 | heaven, firmament |  
 
@@ -92,7 +92,7 @@ Proto-Germanic *frankô* “javelin”.
 
 [𓆄](𓆄) Shu ⇔ FeaShur 𓆅𓆄 βeta 𓇋Feather ⲃⲏⲛⲓ , ⲃⲉⲛⲓ phoenix  
 
-𓅣 ⋍ 𓅥 notice "ph" ligature  
+𓅣 ∼ 𓅥 notice "ph" ligature  
 
 𓎛 𓃀 𓅡 𓄿 𓃀 𓅡 𓄿 𓂻 waddle ←?  ⇔ Heron  
 
@@ -111,7 +111,7 @@ Proto-Germanic *frankô* “javelin”.
 ϩⲛⲁⲩ        m. flowering branch of palm  
 ϣⲑⲱⲧ        f. rope of palm fibres  
 ⲭⲁⲡϣⲟ       m. immature thorns on palm leaves  
-ⲥⲉⲣⲃⲛⲛⲉ      thorn of date palm : ⲥⲉⲣⁿ @ ⲃⲛⲛⲉ ⋍ Palme > palmula ⲃⲉⲗϩⲱⲗ belhōl بلحة balaḥa (date)  
+ⲥⲉⲣⲃⲛⲛⲉ      thorn of date palm : ⲥⲉⲣⁿ @ ⲃⲛⲛⲉ ∼ Palme > palmula ⲃⲉⲗϩⲱⲗ belhōl بلحة balaḥa (date)  
 
 תמרתה Tamerita, red tumartā תּוּמַרְתָּא (date)  
 
@@ -123,7 +123,7 @@ Proto-Germanic *frankô* “javelin”.
 𓃀 𓈖 𓏏 𓆱 | harp | φοῖνῐξ : phoînix, a guitar-like instrument invented by the Phoenicians  
 
 
-𓈆 ⋍ 𓈄 ⋍ 𓈞 [[𓈅]] ⋍ 𓈞 [[𓄑]] in  
+𓈆 ∼ 𓈄 ∼ 𓈞 [[𓈅]] ∼ 𓈞 [[𓄑]] in  
 
 𓃀 𓇋 𓅱 𓈆 | heaven, firmament  
 𓃀 𓇋 𓅱 𓈄 | heaven, firmament  

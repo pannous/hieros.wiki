@@ -30,7 +30,7 @@ One of the most corrupted yet recognizable words is
 How on earth does one derive Hermes from [Azura Mazda](https://en.wikipedia.org/wiki/Ahura_Mazda)? Through millenia of repeated prayers with lazy tongues. This is just a cautious example of what migth go wrong when projecting modern pronounciation onto old words.  
 
 # Known cases of alphabetic change  
-[[𓎡]] ⋍t > k (probably)  
+[[𓎡]] ∼t > k (probably)  
 
 
 Orthographic reinterpretation over sound change  
@@ -78,8 +78,8 @@ Candidates for such fundamental shifts in mapping characters to sounds are:
 [[ω]] ˢwo > ᶴwo > wo > o  
 [[ⲱ]] 𐤔	 ש ˢwen 𓈙 𓈖 𓍶 šιn…  [[Ω]]  
 [[ϩ]] S SḪ 𓎛 Ḫ HR WR 𓏲 𓍢 > H  
-[[ե]] ˢj/ᶜj/ᵗʰ > j  ( ե ⋍ tj)  
-[[ո]] [[𐌿]] ⋍ vu > vɔ/ɔ (ok որոշ = vɔˈɾɔʃ)  
+[[ե]] ˢj/ᶜj/ᵗʰ > j  ( ե ∼ tj)  
+[[ո]] [[𐌿]] ∼ vu > vɔ/ɔ (ok որոշ = vɔˈɾɔʃ)  
 [[ו]] v/u  
 [[𐌰]] V/A > ᵛA > A  
 [[α]] pha > a  
@@ -95,11 +95,11 @@ Candidates for such fundamental shifts in mapping characters to sounds are:
 [[ի]] ի > hn > iⁿ > i (as in ether)  
 [[Я]] R > yɻ yɺ̥ yɺ yɾ̼ yɾ̥ yɾ yɽ̊ yɽ ? > YA  
 [[𒄩]] H < HA < Ḫa < KHA KU₆ KUD COD GU > yú 鱼  
-[[𐎅]] H > E ⋍ 𐎅 ⋍ 𒂍 É ⋍ 𒂊 E  
+[[𐎅]] H > E ∼ 𐎅 ∼ 𒂍 É ∼ 𒂊 E  
 [[𐎅]] HE < ḪE < Heim / Chamber / 𒊓 Saal < 𒂍 Kallu  
-p ⋍ r [[proto]]  
-p ⋍ q [[peculiar]]  
-𓈎 TAR ⋍ QAR 𓏘  ( quatro / tetra )  
+p ∼ r [[proto]]  
+p ∼ q [[peculiar]]  
+𓈎 TAR ∼ QAR 𓏘  ( quatro / tetra )  
 
 Most modern letters that look familiar don't just do it superficially, they mostly have a common history and thus common pending sounds.  
 
@@ -120,11 +120,11 @@ E.g. [[𓐠]] vs 𓈙 for the sound "S" in Darius inscriptions, presumably becau
 𓊪 𓃭 𓐠 𓈉       | Persia  
 …  
 
-𒊓 Saal  > hall 𒂍 É ⋍ 𒂊 E  
-𒂍 Kallu > hall 𒂍 É ⋍ 𒂊 E  
+𒊓 Saal  > hall 𒂍 É ∼ 𒂊 E  
+𒂍 Kallu > hall 𒂍 É ∼ 𒂊 E  
 
 On the other hand simplified forms often have more entropic sounds:  
-𒂍 É ⋍ 𒂊 E  
+𒂍 É ∼ 𒂊 E  
 𒀸 aš > 𐎀 a  
 
 # Roman [[alphabet]]  
@@ -149,8 +149,8 @@ The confusion arises when different stages of the letter are mixed at different 
 
 Gothic  
 
-Old Armenian հուր ᵠhur ⋍ πῦρ pûr  
-New Armenian հուր  hur ⋍ huo 火  
+Old Armenian հուր ᵠhur ∼ πῦρ pûr  
+New Armenian հուր  hur ∼ huo 火  
 
 հինգ 	hing 	pyng (five)  
 հաստ 	hast  feist (fat, thick)  
@@ -165,9 +165,9 @@ Wide spread homophonic readings. If the whole continent reads one word similaril
 Problem:  
 # Redundancy  
 why would one postulate  
-ⲏ⋍N when we already have ⲛ  
-ⲉ⋍∑ when we already have Ϣ	ϣ Ϭϭ Ⲥⲥ Ⲅⲅ Ⲋⲋ  
-ⲩ⋍r when we already have 𓍱⋍ⲩ⋍γ⋍g  
+ⲏ∼N when we already have ⲛ  
+ⲉ∼∑ when we already have Ϣ	ϣ Ϭϭ Ⲥⲥ Ⲅⲅ Ⲋⲋ  
+ⲩ∼r when we already have 𓍱∼ⲩ∼γ∼g  
 
 Solution:  
 There is a wide range of familiar and unfamiliar consonants humans can produce, much more than an alphabet of less than 30 signs could map.  
@@ -187,7 +187,7 @@ Interchangability of “vowels”
 Solution:  
 N ⇔ R are similar if using indian-like semivowels  
 May be different grammatical forms completely lost.  
-Expected ⲏ ↔ _ ⋍ ung  
+Expected ⲏ ↔ _ ∼ ung  
 
 Solution:  
 # Imperfect orthography.  
@@ -209,21 +209,21 @@ Since the spelling of [[Coptic]] is often transparent with the greek 🇬🇷 co
 ἥλιος hḗlios “sun” in the reconstruction would yield something similar to ἥλι Nelir or Neri  
 While such a form would be completly unfamiliar to us, and contradict a connection ἥλιος ⇔ solarius,  
 ἥλι Nelirᵒˢ or Neriᵒⁿ (λι rr redundancy/clarification) might find a home in  
-наран naran ⲣⲏ ܢܘܗܪܐ nuhrā, nuhhārā, [[𒉢]] NU ⋍ 𒉡𒊑 نُور nūr light[[𒂟]] nûru нэфнэ năfnă? Evenki: ӈэри ŋəri Bengali: নূর nur  ⇔ illuminare and finally could have a synthesis in Javanese: [sunar](sun)  
+наран naran ⲣⲏ ܢܘܗܪܐ nuhrā, nuhhārā, [[𒉢]] NU ∼ 𒉡𒊑 نُور nūr light[[𒂟]] nûru нэфнэ năfnă? Evenki: ӈэри ŋəri Bengali: নূর nur  ⇔ illuminare and finally could have a synthesis in Javanese: [sunar](sun)  
 An inverted reading Neri ἥλι Inri would raise eyebrows (not only of scepticism but of strange intimacy):  
 If one believes the strong “sun” background of the whole Christ saga,  ἥλι Inri suddenly becomes almost obvious, especially if it is a bound [[article]] form ἥλι < [[µ]] λι < [[RI]] rì 日 ⇔ 𓂋 𓂝 𓇳 𓏤 ray, ra, re  
 
 Inri acronym reading of "Jesus Nazareth King Jews." may be [[PSM]].  
 
 Suddenly 𓂋𓇳 ⲣⲏ reflects back the R⇔S change of [[𓂋]] ar arse os “mouth”  
-𓂋𓇳 ⲣⲏ •RUNᵈ / SUN / KÜN (𓂋 ⋍ 口 kǒu)  or even  
+𓂋𓇳 ⲣⲏ •RUNᵈ / SUN / KÜN (𓂋 ∼ 口 kǒu)  or even  
 𓂋𓇳 ⲣⲏ ⇔ пие päiväⁿ 𓂋 ⲣⲟ pù 𒅤 mouth  
 
 This quickly yields to a feeling of "the whole system falls apart".  
 The trick is to observe the direct connections one at a time.  
 Then the utter state of confusion yields invaluable insights, however exactly the pathing between the connectios might have arisen.  
 
-Naturally we are adversed to matching a fractional core λι in ἥλιος with 3/5⋍60% 'packaging' to known roots.  
+Naturally we are adversed to matching a fractional core λι in ἥλιος with 3/5∼60% 'packaging' to known roots.  
 However there is much precedence:  
 ⲁⲍⲁⲑⲟⲥ agados ⲁ.ⲍⲁⲑ.ⲟⲥ ⲍⲁⲑ > GAD > good  
 
@@ -247,4 +247,4 @@ Early in the history of rhebus syllabic writing started the process of atomizati
 <!-- todo -->  
 
 # Corruption or orthography?  
-[[Pharaoh]] Οὐενέφης Vavenephis Uenephés : Ue ⋍ Va.ve  
+[[Pharaoh]] Οὐενέφης Vavenephis Uenephés : Ue ∼ Va.ve  

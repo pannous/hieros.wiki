@@ -95,7 +95,7 @@ Phoenite sitting or standing on two [[panther]]s.
 𐩲𐩻𐩩𐩧 Aṯtar => Aštar and Ištar venerated morning and evening star  
 
 # East and West
-Venus is normally called either “the phoenix bird” or “the heron bird” and linked with the god Osiris. All these beings are also attested in other contexts. Only in the Late Period is the name “the morning star” applied to her with certainty (but see “Possible Attestations of Specific Planets in Other Contexts”). She receives the epithet “the crossing star.” 𓅤 ϫⲓⲛⲥⲓⲛⲓ ⲙⲁⲛⲥⲓⲛⲓ "crossing" •ⲓⲛⲥⲓⲛⲓ ⋍ venucin ⇔ wankel schwank : Mercury ⇔ ⲥⲓⲛⲓ [[queen]]  
+Venus is normally called either “the phoenix bird” or “the heron bird” and linked with the god Osiris. All these beings are also attested in other contexts. Only in the Late Period is the name “the morning star” applied to her with certainty (but see “Possible Attestations of Specific Planets in Other Contexts”). She receives the epithet “the crossing star.” 𓅤 ϫⲓⲛⲥⲓⲛⲓ ⲙⲁⲛⲥⲓⲛⲓ "crossing" •ⲓⲛⲥⲓⲛⲓ ∼ venucin ⇔ wankel schwank : Mercury ⇔ ⲥⲓⲛⲓ [[queen]]  
 
 𒉿𒉿𒈾𒀸 /wānas/ woman ‘Venus’ @ Luwian  
 

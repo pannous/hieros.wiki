@@ -19,7 +19,7 @@ a¬ À- AT < [[𒀜]] ANTE < 𓂜  հանդի hɑntʰi < [[CONTRA]] [[𒈾]][[�
 
 𒀸𒆷 ina-la <> 𓂜 ante "against"
 
-𓈖 𓏏 | to | ante ⋍ anto ⋍ onto meta ?  
+𓈖 𓏏 | to | ante ∼ anto ∼ onto meta ?  
 𓈖 𓏏 ante, a [Pronouns](Pronouns) building particle  
 𓈖 𓏏 ante an+to apposite anti 𐌰𐌽𐌳𐍅𐌰𐌹𐍂𐌸𐌹 versus face 𐌰𐌽𐌳𐌰𐌿𐌲𐌹 antagonist countenance  
 𓈖 𓏏 ante > an : 𐌰𐌽𐌳𐌽𐌹𐌼𐌰𐌽 andniman > annehmen  
@@ -32,7 +32,7 @@ a¬ À- AT < [[𒀜]] ANTE < 𓂜  հանդի hɑntʰi < [[CONTRA]] [[𒈾]][[�
 𓈖 𓏏 ante 'hand' 🖑 Hilfsverb: hold, هل, है, have  
 𓈖 𓏏 ante 'hand' 🖑 Hilfsverb: nehmend име́ть imétʹ = having  
 𓈖 𓏏 ante 'hand' 🖑 Hilfsverb: имѣти iměti 𓈖 𓏏  
-𓈖 𓏏 ante ⋍ iměti ⋍ nmte ⋍ имт ⋍ 𓈖𓏏  
+𓈖 𓏏 ante ∼ iměti ∼ nmte ∼ имт ∼ 𓈖𓏏  
 
 𓈖 𓏏 энд end ante "here"  
 
@@ -61,7 +61,7 @@ Al Abi aind al bab 𓉐
 𐀁𐀚𐀁𐀯	ˢe-ne-e-si	ενέενσι ειμί		they/there are  
 
 
-The exact function (and marine involuntary rebus pun 𓈖⋍𒈾) is used in Akkadian:  
+The exact function (and marine involuntary rebus pun 𓈖∼𒈾) is used in Akkadian:  
 
 𓈖 ⲛ- an, in … [[preposition]]  
 ⲛⲥⲁ- ⲛⲥⲱ⳼       against: nach, ante  
@@ -129,7 +129,7 @@ Tocharian A [nātäk](ntr) “lord” (female counterpart nāśi “queen”; cf
 𓈖 𓍇 𓏌 𓅱 | (demon. prn.) these! | nämliche nazur : na'ur : nar nieser vs dieser?  
 
 𓅓𓂝𓅓𓂝 among [[ante]]  
-𓅓 𓂝 𓅓 𓂝 | (preposition) among, therein | mayan @ PERS! ⋍ among +++  
+𓅓 𓂝 𓅓 𓂝 | (preposition) among, therein | mayan @ PERS! ∼ among +++  
 𓅔 𓏮 𓄛 | giraffe | ⇔ анаш anaş ⲁⲛⲑⲉⲣⲟⲥ antheros  
 𓅔 𓏮 𓄛 | giraffe | indlulamthi 𓅔 𓏮 𓄛 du2lam.tier ??  
 𓅔 𓏮 𓄛 | giraffe | Cameleopard (?)  

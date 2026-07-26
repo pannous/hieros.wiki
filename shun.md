@@ -19,7 +19,7 @@ shun avoid
 𓄟 𓋴 𓆓 𓀁 | dislike, hate | shun (semitic 𓆓 n) https://en.wiktionary.org/wiki/%D8%B4%D9%86%D8%A3#Arabic
 𓋴 𓆑 𓄿 𓏏 𓅪 | hatred ? | ge𓆑hate?  
 𓊃 𓆑 𓄿 𓅪 | hatred ? | שָׂנֵא sané +++ hassen' shana? shun me.shun μισώ casáu שנאה siná > 恨 hèn ,  
-𓊃 𓆑 𓄿 𓅪 | hatred ? | sinnerful / ⋍ Sündenfall   𓆑 𓄿  שנאה siná <  घिन ghin घृणा ghŕṇā قین qín  
+𓊃 𓆑 𓄿 𓅪 | hatred ? | sinnerful / ∼ Sündenfall   𓆑 𓄿  שנאה siná <  घिन ghin घृणा ghŕṇā قین qín  
 
 𓃹 𓈖 𓁸 𓏛 | be stripped off (of branches) | shun?  
 

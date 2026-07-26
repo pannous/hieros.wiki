@@ -6,7 +6,7 @@
 
 𓎡 𓃀 𓈖 𓈉 | (locality) Byblos | Kaban / Tifne  
 𓎡 𓃀 𓈖 𓏏 𓊛 | (seagoing) ship | kabanit > shiphonit [[ship]][[boat]]  
-𓂓 𓏤 𓃀 𓈖 𓌙 | (locality) Byblos | Kabana / KaFTaN ⋍ KFT:Crete! / QaPuTes ⇔ kaputt? ⇔ 'phtenoi 𐁇𐀜 ⇔ Copten!?  
+𓂓 𓏤 𓃀 𓈖 𓌙 | (locality) Byblos | Kabana / KaFTaN ∼ KFT:Crete! / QaPuTes ⇔ kaputt? ⇔ 'phtenoi 𐁇𐀜 ⇔ Copten!?  
 𓊶 𓈖 𓏮 𓈉 | (locality) Byblos | Qabana™ ⇔avanti! ⇔ 𓊶 𓊪 | cover |  
 
 
@@ -128,8 +128,8 @@ Y̵	E14	17	ұ
 _	E24	2	⇔ 𐤂 𐤓 𓇋 	ƒv  
 ౻	G9	1	Ҹ ꖇ ሣ	š  
 𐤊	B5	15!	𝈲 Kappa	k  
-ユ	A18	10	⋍ I7 ⋍ G4 ⋍ A18 ⋍ G10 	z  
-ん	G4	1	  𝚕 ⩪  ⋍	z  
+ユ	A18	10	∼ I7 ∼ G4 ∼ A18 ∼ G10 	z  
+ん	G4	1	  𝚕 ⩪  ∼	z  
 2	G10	21	𓄿 hieratic	ar  
 𐋃	G5	1+1	I9	st  
 SS	I12	1	𐘽 •WR 𜎌 o 𜎎 mo	wr?  
@@ -276,9 +276,9 @@ E	𐊤 𐋐 Ε  𐋈 /y/
 Gɣ	𐋄  𐋁 𐋀 /ᵑk/  ⇔ 𐚌 𐙪 𐋁 𓍲 Ɡ @ Berber ⇔ 𐙿 𓍱 ⴴ ɣ γ gʳ G₂ ⇔ 𐋄  dj ≈ γ ☑  
 H	𐋏 𐊺 /e/ 	Η, 𐌇  Hetha 𐊺  Hel  
 ll!	𐋎 𐊣 𐊦 𐋏  /lː/ld/?  𐋎 from Λ deLata  
-𐊑	𐋅 𐊑 /j/ Phrygian /j/, 𝈿 ⋍ 𐌔  
+𐊑	𐋅 𐊑 /j/ Phrygian /j/, 𝈿 ∼ 𐌔  
 𐊽	𐊼 𐊽 /k/ /kʰ/ 	𐀑 ki  
-𐊣 	𐋃 G5 I9 /l⋍ɾ/? 	Λ deLata 𐋂  /st/ 𐋃  
+𐊣 	𐋃 G5 I9 /l∼ɾ/? 	Λ deLata 𐋂  /st/ 𐋃  
 M	𐊪 𝈋 /m/ µ  𐋌 𐋍 /ᵐb/  𐌌  
 N	𐊵 𐊜  /n/ 	𐀚 NE neptune ⇔ ψ psi Poseidon 9 𓊪 𓋴 𓆓 𐌍[16]  
 𐊳N!	𐊳 /n̩/ 	phon > ᵛn ñ  

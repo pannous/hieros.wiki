@@ -18,7 +18,7 @@ In the hierarchy of inventions, axes play an important role with many very diffe
 [[𓍇]] adze диг dig 𔔿 𔕁 𔔾 tuzzi  
 [[𓍈]] measure/nadzer [[mace]] 𓂝 𓈖 𓏏 𓍈 | pick | antz / handz  
 [[𓍉]] choiceᵖ 𓊃 𓍉 𓏏 𓊪 𓄘 𓄘 𓄘  #stp stab  
-[[𓈔]] chop Keil ⇔ 𓃀 𓈔 Beil 𓌏⋍𓊹  
+[[𓈔]] chop Keil ⇔ 𓃀 𓈔 Beil 𓌏∼𓊹  
 [[𓈔]] σκέπαρνον sképarnon 𓍇  
 [[𓌏]] Hacke “hatchet” 𓌏 𓎛 𓂡 | hew | 𓌸 hoe, hacking up  
 [[𓌏]] axe ἀξίνη axínē 𐀀-𐀒-𐀰-𐀚	a-ko-so-ne	axes  
@@ -99,13 +99,13 @@ Compare Sanskrit परशु (paraśú, “axe”) and Ossetian фӕрӕт (fæ
 𓐍 𓊪 𓈙 𓄗 𓀜 | strong arm, strength, power | CEPS [[Kraft]]  
 𓐍 𓊪 𓈙 | battle-axe | Kerbs > kirvis@Balt kapak +++ chopper чер čer > [[ger]] ⇔ топо́р topór تبر tabar  
 𓐍 𓊪 𓈙 | battle-axe | Kerbaxt > Kerbbeil ⇔ carpal(hand)? •Ker-beil = 𐎣𐎠𐎼 Kar-Beil =  guerrebeil  +++  
-𓐍 𓊪 𓈙 𓄗 𓇼 𓀭 | constellation of the Great Bear | "Haxe⋍AXE" axe⇔ursa? ⇔ Krebs ♋? ^^ Cepsus Grapis?  
+𓐍 𓊪 𓈙 𓄗 𓇼 𓀭 | constellation of the Great Bear | "Haxe∼AXE" axe⇔ursa? ⇔ Krebs ♋? ^^ Cepsus Grapis?  
 
 𓐍 𓊪 𓈙 | battle-axe | chopper kapak <?> топоръ toporŭ  تبر tabar  
 
 𓈎 𓄿 𓂋 𓏤 𓆓 𓏮 𓈖 𓄿 𓈔 | axe | גַּרְזֶן גרזן garzen +++  
 𓈎 𓄿 𓂋 𓏤 𓆓 𓏮 𓈖 𓄿 𓈔 | axe | kirvis… < 𓐍 𓊪 𓈙 Kerbs  
-𓈎 𓄿 𓂋 𓏤 𓆓 𓏮 𓈖 𓄿 𓈔 | axe | কুঠাৰ kuthar  கோடரி kōṭari [[cut]] (QA 𓏘 ⋍ 𓈎 TAR) ++?  
+𓈎 𓄿 𓂋 𓏤 𓆓 𓏮 𓈖 𓄿 𓈔 | axe | কুঠাৰ kuthar  கோடரி kōṭari [[cut]] (QA 𓏘 ∼ 𓈎 TAR) ++?  
 𓈎 𓄿 𓂋 𓏤 𓆓 𓏮 𓈖 𓄿 𓈔 | axe | thadër@Albanian  
 𓈎 𓄿 𓂋 𓏤 𓆓 𓏮 𓈖 𓄿 𓈔 | axe | •Tarar <?> топоръ toporŭ  تبر tabar the.Beil balta  ⇔ 斧头 pó͘-thâu ++? <<<  
 

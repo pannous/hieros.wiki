@@ -10,7 +10,7 @@ witsako Wurzel
 matsi   Matte OK  
 kātso   guts  OK  
 ```  
-l⇔n i<r c<th w<ᶻb ts<c<q y<v/l/d/…? s<d/c t<d ṣ<k? ś<d/g? p>bh/f/𓇋 w<ghv ye<w      R1b ⋍ British! Q1 ⋍ other ś<g  
+l⇔n i<r c<th w<ᶻb ts<c<q y<v/l/d/…? s<d/c t<d ṣ<k? ś<d/g? p>bh/f/𓇋 w<ghv ye<w      R1b ∼ British! Q1 ∼ other ś<g  
 ```  
 
 There is a continuum of regional ethnonyms in EHG territory:  

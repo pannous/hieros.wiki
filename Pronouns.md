@@ -5,14 +5,14 @@ Egyptian pronouns seem to hint at a linguistic Bridge between Semitic/Berber- la
 |	Person	| Sign	| Suffix 	| Dependent 	| Cognates  
 |----------------|-------|---------------|---------------|---------------  
 1st s. 		|[𓇋](𓇋)	|-ı͗ 	|[𓏌](𓏌)[𓎡](𓎡)[𓍢](𓍢) urkwo, 𓍢𓇋 wı͗  |I,je,ich,[[ego]],•eghwo,we,wo,[𓅱](𓅱),my,me,𒈨  
-2nd s.m. 	|[𓎡](𓎡)	|-qu |𓏏𓍢 tu 		|you / thou,tu,Du,thou⋍cou⋍𓍿⋍[[𒍪]] zu [[𒅗]] ka [[𒆪]] ku [[𒆠]] kī  
+2nd s.m. 	|[𓎡](𓎡)	|-qu |𓏏𓍢 tu 		|you / thou,tu,Du,thou∼cou∼𓍿∼[[𒍪]] zu [[𒅗]] ka [[𒆪]] ku [[𒆠]] kī  
 2nd s.f. 	|[𓏏](𓏏)	|-te 	|𓏏𓈖 tən 		|ta,tien,ton,thyn,Deine, [[𒌆]] tu  
 3rd s.m. 	|[𓆑](𓆑)	|-φ •qvr   | who,phe,phisšina,[[que]] •wer  
 3rd s.m. 	|[𓆑](𓆑)	|•sn 	|𓇓𓍢 su		|sein,son,su[𓍢](𓍢) [[𒋙]] šú [[𒋗]]su [[𒋗]][[𒉡]]šunu [[𒅆]][[𒈾]]šina  
 3rd s.f. 	|[𓋴](𓋴)	|-s 	|𓋴𓏭 si 𓋴𓏮, 𓋴 s 		|she, sie, es, 𒐼sa, 𒅆si  
 1st p. 		|[𓈖](𓈖)𓏪	|-nu 	|𓈖𓏥 nu 		|#nīnu,nu[𓍢](𓍢),nous,uns,on,[[𒉡]],[[𒉌]],𐎵Nu nos n̥s-mé @ PIE  
 2nd p. 		|𓏏𓈖𓏪	|-tn 	|𓍿𓈖𓏥 tn𓏥 		|ton,thine,τιμή 𒆪𒉡 [[𒆪]] [[𒉡]]  … 𐌅𐌍  
-3rd p. 		|𓋴𓈖𓏪	|-sn 	|𓋴𓈖𓏥 sn𓏥 		|𒋙𒌦 šúun 𒋙𒉌šúni 𒅆𒈾 šina  𐌄𐌉𐌍 semn⋍them (their)  [𐌄](ε)  
+3rd p. 		|𓋴𓈖𓏪	|-sn 	|𓋴𓈖𓏥 sn𓏥 		|𒋙𒌦 šúun 𒋙𒉌šúni 𒅆𒈾 šina  𐌄𐌉𐌍 semn∼them (their)  [𐌄](ε)  
 
 𓋴𓈖𓏥 šunūti 𒋗𒉡𒋾 𒋙𒉡𒋾 they  
 
@@ -59,14 +59,14 @@ na¬ ma-ni-in.ĝar-re.eš-am3  they did not grant
 𐀁𐀚𐀁𐀯  ˢe-ne-e-si  ενέενσι ειμί    they/there are  
 
 
-Later ante was simplified to 'taii/tau ⋍ to/de :  
+Later ante was simplified to 'taii/tau ∼ to/de :  
 
 EG| |EN|note  
 --|-|-|--  
 𓏏 𓄿 𓇋 𓇋 𓀀||(pos. adj.) my|[TO](Prepositions) me (der Meine)  
 𓏏 𓄿 𓇋 𓇋 𓆑||(pos. adj.) his|TO svun (dessen,dem,den)  
 𓏏 𓄿 𓇋 𓇋 𓎡||(pos. adj.) your|TO kyou (Dich,Dir,Dein)  
-𓏏 𓄿 der, die, das, that [𓏏](𓏏)[𓏏](𓏏) see [Reflexives](Reflexives)  [𓊪](𓊪)[𓅱](𓅱) who(n) ⋍ pwy (Celtic)  
+𓏏 𓄿 der, die, das, that [𓏏](𓏏)[𓏏](𓏏) see [Reflexives](Reflexives)  [𓊪](𓊪)[𓅱](𓅱) who(n) ∼ pwy (Celtic)  
 
 # ich ick ego 𐌿𐌲𐌺𐌰𐍂
 ⚠️ 𒆪𒈠 ku.ma 𒁹𒆪 iku “anaku”  vs 𒆪𒉡 kunu 𓎡𓈖 thine 二²  
@@ -93,12 +93,12 @@ It belongs to the Eurasian superfamilies which use m,w,n,g for first person cons
 # dyuk / kyut
 Astonishingly the second person is perfectly attested in [[Gothic]]: 𓎡𓏏𓍢 𐌾𐌿𐍄 ᵏyou-two  [[𓎡]] [[𐌾]]  
 
-The compound form 𓏏 𓅱 𓎡 Dich ⋍ դուք  dukʰ ⋍ تك tak combines t&k [𓏏](𓏏)&[𓎡](𓎡),  
+The compound form 𓏏 𓅱 𓎡 Dich ∼ դուք  dukʰ ∼ تك tak combines t&k [𓏏](𓏏)&[𓎡](𓎡),  
 as does [[Kartvelian]]  თქვენ (tkven) < 𓏏 [[𓅱]] 𓍿 𓈖 𓏥 ( Du Dein / Dir Dein / die Deinigen... )  
 
 # old forms
 The hypothesized ancient forms of the ‘letters’  𓆑 𓎡 𓇋 𓅱 (see [Alphabet](Alphabet) and [Axioms](Axioms)) with slight shifts and dangling connotations play well into the above table:  
-[𓆑](𓆑) φ pthn⋍s*n:  φίδιn python snake [usually simply transcribed as ‘f’]  
+[𓆑](𓆑) φ pthn∼s*n:  φίδιn python snake [usually simply transcribed as ‘f’]  
 [𓎡](𓎡) *tcu: Kelle/cup/tasse [alt] vs jug, jar  
 [𓇋](𓇋) *fe* feather/vieh ⇨ ve / we  
 [𓅱](𓅱) µω:= u, uu, w, ‘un, ‘en, mwn  
@@ -134,7 +134,7 @@ Mehri sounded foreign ‘barbaric’ to al-Hamdani, a well versed Arabic geograp
 
 The basic pronouns align well with PIE (especially Spanish, English and German),  
 However the Egyptian forms align even better with Berber dialects, warranting the long held association with Afroasiatic (Semitic-Hamitic) languages:  
-Berber  nat/nath⋍nas: natche (𓈖𓏏-je) natta (𓈖𓏏-ta) nasse (𓈖𓏏-she)  
+Berber  nat/nath∼nas: natche (𓈖𓏏-je) natta (𓈖𓏏-ta) nasse (𓈖𓏏-she)  
 
 Again, this may not forbid links to European languages, rather hint to basal Egyptian intermediate or root forms.  
 
@@ -150,7 +150,7 @@ In the context of Maykop, the central new puzzle-piece in the formation of urban
 3rd s.f. 	|𓋴	|es,eg 	|𓋴,Γ	 		|she, sie, es  
 1st p. 		|𓈖𓏪	|ჩვენ čvenu 	|𓈖𓏥 nus 		|nu[𓍢](𓍢),nous,uns,on  
 2nd p. 		|𓏏𓈖𓏪/𓎡𓈖𓏥 |tkven! 	|𓏏𓈖𓏥 tn𓏥 		|ton,thine  
-3rd p. 		|𓋴𓈖𓏪	|eseni 	|𓋴𓈖𓏥 sn𓏥 		|semn⋍them (their)  
+3rd p. 		|𓋴𓈖𓏪	|eseni 	|𓋴𓈖𓏥 sn𓏥 		|semn∼them (their)  
 
 note the second person plural 𓏏𓎡𓈖𓏪 tkven, being the perfect intermediate between Egyptian 𓏏𓈖𓏪 and 𓎡𓈖𓏥.  
 
@@ -166,7 +166,7 @@ Looking at [Uralic](https://en.wikipedia.org/wiki/Finnish_grammar), the idea of 
 
 Contrast this beautiful alignment with [Turk](Turk) grammar.  
 
-Oddity: compare Berber natta - هو  with 𓆑 φ pthn⋍s*n:  φίδιn python snake  
+Oddity: compare Berber natta - هو  with 𓆑 φ pthn∼s*n:  φίδιn python snake  
 
 𓏏 𓄿  der / dlar : reflexive 'that'  
 

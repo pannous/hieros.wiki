@@ -20,7 +20,7 @@ In Egyptian the causative is marked by prefix 𓋴 's' or 𓅨(faire) or suffix 
 
 𓋴- sur ⲉⲣ- ⲉ- [[ⲉ]]!  
 
-𓁹 ⲓⲉⲣ ⋍ ⲓⲣⲓ [[faire]] ⲁⲣⲓ > ver… [[re]]-… [[ⲉⲣ]]- er-… ⲟⲩ-   ⲓⲣⲓ ⲛⲃⲉⲣⲓ = renew, erneuern, make new  
+𓁹 ⲓⲉⲣ ∼ ⲓⲣⲓ [[faire]] ⲁⲣⲓ > ver… [[re]]-… [[ⲉⲣ]]- er-… ⲟⲩ-   ⲓⲣⲓ ⲛⲃⲉⲣⲓ = renew, erneuern, make new  
 ⲟⲩⲣⲟ: king ⇨ ⲉⲣⲟⲩⲣⲟ   be king, reign ⇔ ⲓⲣⲓ ⲛⲟⲩⲣⲟ    make king  
 
 See [[gunu]] ?  
@@ -49,7 +49,7 @@ TO [[DO]] semitic prefix [[causative]]
 𒁲𒋗  de-šu   to sprout  
 
 In Cuneiform it may be expressed via  
-[[𒋗]] šu® or the «generator» GUNU ⋍ 𒆦 ligature  
+[[𒋗]] šu® or the «generator» GUNU ∼ 𒆦 ligature  
 𒅆 IGI Auge eye  
 𒅊 IGI{GUNU} be bright, shine, see  
 𒄩  kud : cod-fish ⇨  
@@ -148,7 +148,7 @@ basket ⇨ بصق báṣaqa 𓊪 𓋴 𓎼 𓂐, 𓊪 𓊃 𓎼 𓄑 𓀁 ⇨ sp
 Aug ⇨ Such, seek  
 urge ⇨ search  
 close, cloud ⇨ seclude  
-frage⋍pregunta⋍pray⋍prege ⇨ s'prage = Sprache  
+frage∼pregunta∼pray∼prege ⇨ s'prage = Sprache  
 laufen ⇨ Schlaufe  
 loop ⇨ •s'loop > Schlaufe  
 leib/loaf/love ⇨ (bei)Schlafen  
@@ -222,7 +222,7 @@ AN [[𒀭]] [𓇼](𓇼) ⇨ 𓇶 Sun 三 𓋴𓌈𓇶 [[shine]] 𓋴𓌌𓇳
 𓋴 𓉔 𓂢 𓂡 | terrorize | raise up, cause to stand ??  
 𓋴 𓊢 𓂝 𓂻 | (causitive) raise up, cause to stand, set up, erect, insatl, accuse, establish (against) | stair : stehen  
 𓋴 𓊣 | raise up, cause to stand, set up, erect, insatl, accuse, establish (against) | stand  
-𓋴 𓋾 𓈎 𓏛 | cause to rule, install as ruler | ___ / ⋍Sektor? / Schichter / shake  
+𓋴 𓋾 𓈎 𓏛 | cause to rule, install as ruler | ___ / ∼Sektor? / Schichter / shake  
 𓋴 𓍋 𓅓 𓂋 𓅪 | cause pain | schmerzen (etw.) +++  
 𓋴 𓏏 𓎡 𓈖 𓂻 | cause to approach, induct (into), cut short, bring on (doom), execute (judgements) | (voll)strecken  
 𓋴 𓐪 𓂧 𓈒 𓀨 | cause to build | s'parta s'builda  
@@ -238,7 +238,7 @@ er- ⲉ-  to
 ⲉⲣ- er-   ⲕⲟⲩⲣ:deaf ⇨ ⲉⲣⲕⲟⲩⲣ become deaf [[causative]]  
 ⲉⲣ- ver-  
 ⲉⲣ- zer-  
-ϫⲓⲛ- ⋍ -ing see [[syn]]  
+ϫⲓⲛ- ∼ -ing see [[syn]]  
 
 [[main]] => remain  
 main => [[ϫⲓⲛ]]ⲁⲙⲟⲛⲓ   arrest, restrain  
@@ -255,7 +255,7 @@ q’…  q’nosva 𓂉 ყნოსვა q̇nosva (smell) 𓐍.[[nose]]𓂉
 be- [[bu]]-…  бу бо пу [[turk]]ish prefix (the/this) 𓂧 𓂋 𓄛||bat (mammal)| bat < বাদুড় baduṛ < bu.𓂧𓂋[[𓄛]]  
 
 𓄋 𓊪 𓀁 | judge(ing) |  
-𓄋 𓊪 𓏏 𓏛 | judgement | päätös ++ päättää pää⋍𓄋⋍𓁷 ttää⋍tu/[[do]] causative ⇔ [[tion]]  
+𓄋 𓊪 𓏏 𓏛 | judgement | päätös ++ päättää pää∼𓄋∼𓁷 ttää∼tu/[[do]] causative ⇔ [[tion]]  
 
 𓋴 𓂧 𓈙 𓂋 𓅱 𓅪  𓏥 | reddening | se'dasher (causative)  
 

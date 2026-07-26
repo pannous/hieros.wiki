@@ -37,7 +37,7 @@ many bound [[prefix]]es can also be seen as unbound Particles, e.g. [[Gerund]] f
 𓇋 𓂋 𓏏||(enclitic) now, but| fürs / first / fort / art! / ert / äh / vs just ⇔ ist eso-es?  
 𓇓 𓅱||(non-enclitic) (not translated)| sw zwa soon? SO @de,en,gr  
 𓇓 𓅱 𓏏||(enclitic) but|zute! ƒ!?!  
-𓇋 𓐍 𓂋 𓀒|further|(non-enclitic) and, further|echer achr ⋍ auch? / y-kair ⇔ καί fakir;) verkehrt! 𓀒 fuckarak!  
+𓇋 𓐍 𓂋 𓀒|further|(non-enclitic) and, further|echer achr ∼ auch? / y-kair ⇔ καί fakir;) verkehrt! 𓀒 fuckarak!  
 𓂋 𓀀||(enclitic) (not translated)|r-er  
 𓂋 𓆑||(enclitic) not to be translated|ar sin / reason  / resolve -- / rest? / ref / argon / ___ ??? ← enclitic OK  
 𓂋 𓋴||(enclitic) not translated|res(n) / arg / ares ⇔ reason ^^ ⇔ right :  

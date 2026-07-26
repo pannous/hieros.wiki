@@ -92,7 +92,7 @@ dull (as a knife) 	kor	⇔ kirkiran @ Kush ⇔ кунд 	kund ?
 
 𒃶 GAN [[gene]] [[gyne]]	bear young; child-bearing  gende @ Kurdish
 
-𒌀 ⋍ 𓏴 ≈ 𒁁 til τέλος "end" “to bring to an end” talî @ Zazaki <> 𓄜 𓄛 𓄢 tail
+𒌀 ∼ 𓏴 ≈ 𒁁 til τέλος "end" “to bring to an end” talî @ Zazaki <> 𓄜 𓄛 𓄢 tail
 
 𒄵 #zanzana 𒍝𒍝𒈾𒁉 za-za-na-bi zencere@Kurd dragonfly	соно sono ᠰᠣᠨᠤ sonu ჭრიჭინა č̣rič̣ina #kallat šamaš 
 
@@ -101,7 +101,7 @@ dull (as a knife) 	kor	⇔ kirkiran @ Kush ⇔ кунд 	kund ?
 
 𒉈 bar₅ne 🔥 burn 𒉋 BIR₉ burn [[𓊮]] berdan @ Kurd  𒄭 @ 𒀊 oven  
 
-𒈥 mar ⋍ [[𓌸]] [[𓌻]] "shovel, spade"  mer @ Kurdish
+𒈥 mar ∼ [[𓌸]] [[𓌻]] "shovel, spade"  mer @ Kurdish
 
 𓂓 KAⁿ ‘can’ "soul,spirit" @ [[Zazaki]] vs [[ba]] psyche vs Kraft
 

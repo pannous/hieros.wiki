@@ -49,7 +49,7 @@ See [[Pronouns]] and [[Gender]] 𓄿 𓅱 𓅮 𓅭 𓅬
 
 𓃀 𓍢 𓇩 [abstract](abstract) 𓃀 𓅱 [[𓇩]] Buch marker to turn adjectives into verbs or [nouns](Nouns)  
 
-𓃀 𓍢 𓇩  ⋍ 𓊪 𓅮 𓄿 ⋍ Ⲡ ⲡ ⋍ [[π]]  
+𓃀 𓍢 𓇩  ∼ 𓊪 𓅮 𓄿 ∼ Ⲡ ⲡ ∼ [[π]]  
 
 [☼](sun) gün => bogün today ( wo Sonne )
 
@@ -76,7 +76,7 @@ sunki-p (sie, die) Könige (who)
 
 
 ⲡ , pi  definite article m.; theas vocative = o  
-π ⋍ ת < [[π]]ti  bt͡ʃˀɛ port 𓉐 pylon pillar  
+π ∼ ת < [[π]]ti  bt͡ʃˀɛ port 𓉐 pylon pillar  
 [[π]] pi ⇔ the ( article ⇔ 𓃀𓍢𓇩 bu being ) > he > ha ה  
 [[π]] pi > pho [[who]] > ha ה  
 
@@ -99,7 +99,7 @@ sunki-p (sie, die) Könige (who)
 ⲟ    def. art. m. in greek words only  
 ⲟⲩ-      indefinite article; a  
 
-## article 𓊪 𓅮 𓄿 pha > α ⋍ 𒀀 > ⲟⲩ > AL ال> a' …  ⇔
+## article 𓊪 𓅮 𓄿 pha > α ∼ 𒀀 > ⲟⲩ > AL ال> a' …  ⇔
 
 𒀀𒃵𒈬 	a-gam-mu •al-gaamu  
 𒀀𒃵𒈬 	lagoon  

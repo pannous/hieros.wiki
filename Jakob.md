@@ -18,7 +18,7 @@ So 'Jacob' might have been HieroCoptus, or somthing very different.
 
 A connection to Kadmos of Greek mythology is not supported by anything other than one letter '𓎡', and the fact that the last king of the [Hyksos](Hyksos), Khamudi, matches some of the legends and archaeological findings about Kadmos quite nicely.  
 
-𓇋 𓄿 𓎡 𓃀 𓇋 𓇋 𓁸 𓏥||mourners|Jakobiner! < Copt? יַעֲקֹב Jaʿakow = Jisrael ⋍ 1800BC ! 'Fersenhalter' 𓃀  
+𓇋 𓄿 𓎡 𓃀 𓇋 𓇋 𓁸 𓏥||mourners|Jakobiner! < Copt? יַעֲקֹב Jaʿakow = Jisrael ∼ 1800BC ! 'Fersenhalter' 𓃀  
 𓇋 𓄿 𓎡 𓃀 𓇋 𓇋 𓁸 𓏥||mourners|Jakobiner<Isaak<Abraham  
 𓇋 𓄿 𓎡 𓃀 𓇋 𓇋 𓁸 𓏥||mourners|Jakob's Steinsäule: 𓊽𓏤גַּלְעֵד/𓉼מצפה 𓉻𓏤𓆱 letzter Kontakt mit Gott!  
 𓇋 𓄿 𓎡 𓃀 𓇋 𓇋 𓁸 𓏥||mourners|Jakob's Söhne = Zwölf Stämme Israels! Ruben, Simeon, Levi, Juda, Issachar und Sebulon. Josef und Benjamin. Dan und Naftali. Gad und Ascher.  

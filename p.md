@@ -33,7 +33,7 @@ p- 𐀞 pa 𐀟 pe 𐀠 pi 𐀡 po 𐀢 pu 𐀷 wa
 
 𓃀 𒉺 [[𓊪]] [[𔕷]] [[𓃀]] ⇔ [[𒁁]] BÀD  
 
-[[𓉐]] ≈ π ⋍ Ⲡ ⲡ ⋍ 𓊪 𓅮 𓄿 ⋍ 𓃀 𓍢 𓇩  
+[[𓉐]] ≈ π ∼ Ⲡ ⲡ ∼ 𓊪 𓅮 𓄿 ∼ 𓃀 𓍢 𓇩  
 
 [[𓄊]] 𓄈 𓄉 𓄊 ≈ P in [[puzur]] 𓍏 𓍐 𓌂 [[power]]  
 
@@ -80,7 +80,7 @@ PEŠ3	| [[𒈠]] | •pas…? •fisher
 PEŠ4	| [[𒊯]] |  
 PEŠ6	| [[𒆓]] | 1. fish 2. KAD : gather  
 PEŠ13	| [[𒊴]] | ŠA×TUR  
-PI	| [[𒉿]] | lip ⇔ 𐬀𐬞 ap < αββο  < 𒉿𒀀𒋻 ⋍ 𓎛 𓃀 𓃀 𓏏 𓈗 [[💧]]  
+PI	| [[𒉿]] | lip ⇔ 𐬀𐬞 ap < αββο  < 𒉿𒀀𒋻 ∼ 𓎛 𓃀 𓃀 𓏏 𓈗 [[💧]]  
 PI4	| [[𒅗]] | person pe.raš / parle  
 PU3	| [[𒅤]] | bù=PÙ pheme π.mouth 𒂖 𓊪  
 PIL	| [[𒉈]] | pyro : fire  

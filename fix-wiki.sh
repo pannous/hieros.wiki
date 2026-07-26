@@ -12,7 +12,7 @@ for f in `find . -maxdepth 1 -mtime -3`; do
  sed -i 's/QED/☑/g' $f
  sed -i 's/qed/☑/g' $f
  sed -i 's/\^2/²/g' $f
- sed -i 's/~/⋍/g' $f
+ sed -i 's/~/∼/g' $f
  sed -i 's/^  $//' $f
  sed -i 's/-⇨/-->/g' $f
  sed -i 's/\[\[\(.*?\)\]\]/[\1](\1)/g' $f #gehtnet => use js

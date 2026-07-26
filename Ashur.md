@@ -61,7 +61,7 @@ Subaria Assurinum
 
 [[𒀸]] [[𒐼]] AS+SAR = [[𒋩]] Ashur / Assyr 𒃻  
 [[𒉻]] Sukulente  
-[[𓊩]] 𓁹  Ashurᵘˢ ⋍ Osiris ⇔ Horse 𓃗  
+[[𓊩]] 𓁹  Ashurᵘˢ ∼ Osiris ⇔ Horse 𓃗  
 [[𓅆]]  Horus ⇔ Ashurᵘˢ  
 [[𓇳]] اَلسَّاعَة Assura Ashur Ašur Aššur Assyr Sarah  
 𓇯 𐌀𐌉𐌈𐌕𐌓𐌀 𓄿 𓊃 𓂋 𓏏 𓇯 aiθtra† ether™ 𓄿 𓊃 𓂋 𓏏 𓇯  Azurit => [[Ashur]] : heaven, sky ⇔ Istra 𓊨 𓏏 [[𓁐]] 𓅆  

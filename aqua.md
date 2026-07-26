@@ -1,6 +1,6 @@
 [[𒀀]] ⇔ 𓈖?  
 𒀀𒂵 a.ga AQUA  
-𒀀𒂕 ⋍ 𒀀𒌈 a'eĝir a'egir₄ [[guard]] ≈ cored : Wehr ≈ weir ☑  
+𒀀𒂕 ∼ 𒀀𒌈 a'eĝir a'egir₄ [[guard]] ≈ cored : Wehr ≈ weir ☑  
 𒀀𒂵𒁄  a-ga-bal agabal  [HOIST]   "a hoisting device (connected to a pole) for drawing water"  
 
 𒀂 agam  

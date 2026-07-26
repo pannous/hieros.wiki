@@ -7,7 +7,7 @@
 
 𓇥 𓂋 𒈪𒈲 miṣir "border" ma.ṣir ⇔ [[march]] [[marsh]] [[Mizraim]]  
 
-𓅓 𓂝 𓌨 𓂋 𓈇 𓏤 low lying land ⋍ marsh / Mark Morast Moor :  
+𓅓 𓂝 𓌨 𓂋 𓈇 𓏤 low lying land ∼ marsh / Mark Morast Moor :  
 
 𒈣𒃡	ma₂ur₃	ma'ur	«moor» "shallows"	the place where a water course becomes too shallow to allow boats to pass  
 
@@ -25,15 +25,15 @@
 𓌷 𓂝 𓆀 𓈇 | bank (of river or lake) | marsh Marsch  
 𓌷 𓂝 𓈙 𓈅 𓏤 | bank (of river or lake) |  
 
-ⲙⲁⲣⲟⲛ 	 let us go    marshons!!  (ⲣ⋍rh/hr ⲟ =𐤏=ס	!)  
+ⲙⲁⲣⲟⲛ 	 let us go    marshons!!  (ⲣ∼rh/hr ⲟ =𐤏=ס	!)  
 mesziah marschier ++ المشي  
 masha@HE  
 mashi@PER  
 𓊄 𓎁 𓆷𓄿𓊃𓂻  
 
 𓆷𓄿𓊃𓂻  marsh (die Marsch)  
-[[𓆊]] ⋍ [[𒈲]] •[[MARSH]] 𓌸 𓂋 𓂋 𓇋 𓇋 𓏏 𓆊 𓏥  
-𓆙 ⋍ 𒈲 MUŠ •MARSH 𓆙 Mar@PERSIA @ [[𓄟]]  
+[[𓆊]] ∼ [[𒈲]] •[[MARSH]] 𓌸 𓂋 𓂋 𓇋 𓇋 𓏏 𓆊 𓏥  
+𓆙 ∼ 𒈲 MUŠ •MARSH 𓆙 Mar@PERSIA @ [[𓄟]]  
 
 𒀀𒂵𒈬𒌝 a-ga-mu-um 𒀀𒂵𒄠 agammum “marsh/pond” 𒀂 agam : Aqua mess,Moor,morast,marsh  
 𒀀𒂵𒈬𒌝 a-ga-mu-um ⇔ مانداب mândâb مرداب mordâb (marsh,Moor/marim)  ⇔ 𓏠/𓏱/𓈗  

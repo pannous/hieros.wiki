@@ -70,8 +70,8 @@ Uraeus – Rearing Cobra
 
 [[𓋞]] χρύσεο kyrias kyrion  
 
-𓊖 Gorod court Ort 𓊖𓏏𓏤 ⋍ city quarters 𓊖 (tall tell Teil 𓇸𓇷𓊕𓈇𓏤 town twoi 2 tawi 𓊕𓈇𓏤 )  
-𓋓𓋘 crown ⲁⲛϫⲱϫ AnKuron 円𐘮⋍京 !!! *KRAŊ=京  
+𓊖 Gorod court Ort 𓊖𓏏𓏤 ∼ city quarters 𓊖 (tall tell Teil 𓇸𓇷𓊕𓈇𓏤 town twoi 2 tawi 𓊕𓈇𓏤 )  
+𓋓𓋘 crown ⲁⲛϫⲱϫ AnKuron 円𐘮∼京 !!! *KRAŊ=京  
 
 𓐍 𓈖 𓂧 𓅂 | throne | crownd  गडी gaḍī գահ سریر sarir cathaoir ríoga 玉座 ぎょくざ gyokuza  
 𓐍 𓂋 𓊪 𓂥 𓄣 𓏤 | having authority | ← [[grab]] controll crown ?  
@@ -137,7 +137,7 @@ Wanderwort : Taj тәж تاج تاج tāg թագ tʿag таж taž
 𓈎 𓃀 𓄿 𓏏 𓄏 𓏤 | crown (of head) | coupet / kophead  
 𓈖 𓏏 𓋔 | Crown of Lower Egypt | Naut𓈗 Nut/Neith? 𓈖𓏏[[𓋋]]𓆗  
 𓈖 𓏏 𓏯 𓅆 | Crown of Lower Egypt | Anti-Horus!?  
-𓈙 𓊃 𓊪 𓊏 | take, accept, receive, assume (crown), catch (fish), purchase, wear clothes | ⋍seize / re.ceive  
+𓈙 𓊃 𓊪 𓊏 | take, accept, receive, assume (crown), catch (fish), purchase, wear clothes | ∼seize / re.ceive  
 𓉗 | Mansion of the Red Crown (a Temple) G | (pl.) Mansions of the Red  
 𓉗 𓉗 𓉗 𓈖 𓏏 𓋔 | Crown | Hutten  
 𓊃 𓏏 𓈖 𓏮 | crown (king) | verb? => instantiate  
@@ -165,7 +165,7 @@ Wanderwort : Taj тәж تاج تاج tāg թագ tʿag таж taž
 𓍯 𓄿 𓎛 𓎝 𓍢 | necklace | √wear rear-crown? @Rachen  hal<karáli collar  
 𓍿 𓍯 𓏜 | lean (on), support, sustain, hold up, set (crown on head) | krohn / cyrho ⇔ cheiro=hand ⇔ hold / χειρ.ός  
 𓎔 𓎛 𓈗 𓋴 𓀭 | Crown of Lower Egypt |  
-𓎝 𓎛 𓏏 𓌽 𓏥 | corn | kheri.on 𓎝 ⋍ crown ➙ corn  
+𓎝 𓎛 𓏏 𓌽 𓏥 | corn | kheri.on 𓎝 ∼ crown ➙ corn  
 𓎼 𓂋 𓍅 𓏛 | furnish (waste lands with veg), settle (crown on king), provide (for), set in order |  
 𓏇 𓇋 𓊃 𓏏 𓏯 𓆗 | crown of Upper Egypt | Miztl? / Liztel / ⇔ Litze  
 𓏇 𓊃 𓅱 𓏏 𓋒 | crown of Upper Egypt | Mizwt ⇔ Mesut mose mistletoe  

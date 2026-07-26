@@ -27,7 +27,7 @@
 
 𓆑 𓎼 𓈖 | defecate, shit |  αφοδεύω afodévo ( d ʒ g ) √Fekalien 𓈖=L  
 
-𒂖𒆗𒈜𒄷 	el-lab-buḫ-ḫu ⋍⋍  
+𒂖𒆗𒈜𒄷 	el-lab-buḫ-ḫu ∼∼  
 𒂖𒆗𒈜𒄷 	bladder  
 
 𒉩 AGARGARA	‘Acker Kacke’ "sheep droppings; fish-spawn"  #agargarû #piqannu  

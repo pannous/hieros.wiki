@@ -29,7 +29,7 @@
 𓍲 𓈖 𓇋 𓏏 𓈒 𓈒 𓈒 | storm | χειμάζ < σεισμός > ὁρμή  θύελλα swell  
 𓍲 𓈖 𓇋 𓇋 𓏏 𓇲 | storm | χειμάζ +++ σεισμός ⇔ Schmetter? Thunder  
 𓎔 𓎛 𓇋 𓇋 𓏏 𓊡 𓈗 | storm from the north |  
-𓍲 𓈖 𓂝 𓍁 | storm-cloud | tornado ⲧⲱⲛϣ = blow twind!! 𓍲𓈖=ⲧⲱⲛ ⋍ storm? ⇔ 𓂝𓍁 qar  
+𓍲 𓈖 𓂝 𓍁 | storm-cloud | tornado ⲧⲱⲛϣ = blow twind!! 𓍲𓈖=ⲧⲱⲛ ∼ storm? ⇔ 𓂝𓍁 qar  
 
 𓈖 𓈙 𓈖 | rage, storm, foul weather, disaster | 𓈖 𓈙 Nässen < Nöten @ Naut  
 𓈖 𓈙 𓈖 𓀜 | rage, storm, foul weather, disaster |  

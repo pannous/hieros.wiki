@@ -11,7 +11,7 @@ monkey vs frog 󳕊 󳕋 󳕌 󳕍 󳕎
 
 # monkey  
 𓂝 𓂝 𓈖 𓂝 𓃷 ᵐaana monu 𓎡 𓇋 𓇋 𓃷 ky monu.ky monkey  
-𓂝 𓂝 𓈖 𓂝 𓃷 ميمون meymōn(key)   {𓂝⋍man}  
+𓂝 𓂝 𓈖 𓂝 𓃷 ميمون meymōn(key)   {𓂝∼man}  
 
 # baboon bonobo  
 𓃀 𓈖 𓏏 𓏮 𓃻 | two baboons (which greet the morning sun) |  
@@ -27,10 +27,10 @@ monkey vs frog 󳕊 󳕋 󳕌 󳕍 󳕎
 𓎼 𓇋 𓆑		gif < •gib < •guiph < Qooph  
 𓎼 𓇋 𓆑		monkey	Qooph ⇔ Gibbon Gaffe  
 𓎼 𓄿 𓆑		monkey	Gaffe(n) ⇔ Qoophe, Gaffer ⇔ ape, Affen < gaboon, gibbon ⇨ bonobo, ono, avno, Affen  
-𓎼 𓆑 𓄛		longtailed monkey	Gaphn : gaboon Gaffer ⋍ gibbon ++  
+𓎼 𓆑 𓄛		longtailed monkey	Gaphn : gaboon Gaffer ∼ gibbon ++  
 𓎼 𓅱 𓆑 𓃷		monkey	Gwf = goof! ^^ guenon cercopithecus longtailed monkey Meerkatze  
 𓎼 𓄿 𓆑		monkey	Gaf ⇔ Gaffer ⇔ Affe < gaboon, gibbon ⇨ bonobo, ono, avno, Affen  
-𓎼 𓆑 𓄛		longtailed monkey	Gaphn : gaboon Gaffer ⋍ gibbon ++  
+𓎼 𓆑 𓄛		longtailed monkey	Gaphn : gaboon Gaffer ∼ gibbon ++  
 𓎼 𓇋 𓆑		monkey  
 𓎼 𓇋 𓆑 𓃷		monkey	Gaif ⇔ geifern? ⇔ greifen???  
 𒌋𒅗𒆪𒁉 u-ku ku-bi ukubi u-gu₅-bi	ugubi 𒌋𒅗𒌋𒆪𒁉	ugu ugu₄-bi;ugu u-gu₅-bi	ugubi  
@@ -38,7 +38,7 @@ monkey vs frog 󳕊 󳕋 󳕌 󳕍 󳕎
 𓎡 𓇋 𓇋 𓃷	(mon)key!	monkey	key : Qooph  
 
 𓉔 𓍿 𓏏		female ape	pitʰēkos < port  
-𓉔 𓍿 𓏏		female ape	猴 / hou2tu Hothet ⋍ Hostess  
+𓉔 𓍿 𓏏		female ape	猴 / hou2tu Hothet ∼ Hostess  
 𓉔 𓏏 𓏲 𓄛		ape	HottenTier  
 𓉔 𓏏 𓏏 𓄛		female ape	Hotter ➙ HottenTotten  ⇔ Toth 𓃻  
 

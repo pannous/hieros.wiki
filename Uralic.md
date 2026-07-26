@@ -28,8 +28,8 @@ Numbers partly ok with leading k⇨c⇨s sound shift
 2|kekta|second  
 3|kolmi|𓐍𓂸𓏏 Ϣomte (?)  
 4|nilji| 𓈖 see [naalu](Dravidian)  …  
-5|witti|⋍phüti 𓂧𓇋𓏏 χiti  
-6|kotti|⋍secti  
+5|witti|∼phüti 𓂧𓇋𓏏 χiti  
+6|kotti|∼secti  
 7|sejptä|sept:seven  
 8|kakta|octo/acht:eight  
 9|oktem'es|8+1  
@@ -38,7 +38,7 @@ Numbers partly ok with leading k⇨c⇨s sound shift
 source:  Vladimir Skalitcka  
 
 all but two numbers align nicely with European languages.  
-'5' is more closely related to Slavic languages where penta is reduced to n-less peta⋍phiti.  
+'5' is more closely related to Slavic languages where penta is reduced to n-less peta∼phiti.  
 Interestingly '4' shows a similar abnormality as [Dravidian](Dravidian).  
 
 Negation: nem, ei, а, абу, at  

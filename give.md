@@ -23,7 +23,7 @@ DON ⇔ دادن dâdan δίδωμι dídōmi дати **dativ** dot дават�
 [[𓂝]] ||give, put, place, appoint, cause, permit, grant|  
 
 𓂝 arm ⇔ brachio, [[bear]]  
-𓂝 берүү berüü baren биэр bier [[port]] بەرمەك ber[[mek]] бээр beer [[bring]] (үү⋍ng) baillier 把 ba  
+𓂝 берүү berüü baren биэр bier [[port]] بەرمەك ber[[mek]] бээр beer [[bring]] (үү∼ng) baillier 把 ba  
 
 𓂝 arm ⇔  
 𓂝 ⲙⲟⲓ , ⲙⲁ	 , m/i= , m/it= , moit= :	give, pay, fight; q. given,being upon  

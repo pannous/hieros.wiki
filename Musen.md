@@ -72,32 +72,32 @@ GVER𓅪 gorrión gavilán 𓅫GVAL Sperling vs Sperber sparrow (hawk) Sperberbi
 G Geier GVER𓅪  
 --------------  
 G1	𓄿 Aar=>air,är,er,ara 𐌰𐍂𐌰[Eng erne] eagle   𓄿		G2𓅀 vs 𓅂 tyw 𓅱 BAyê@kurd ⇔ baz bussard bal𓅡Falk  
-G3  𓅁 -Lair Tisch-ler … -gair -gar -ger -er	 -mer -mair: merity Mayor Sir chapel chaperon ⋍cairc? sick macker???  
+G3  𓅁 -Lair Tisch-ler … -gair -gar -ger -er	 -mer -mair: merity Mayor Sir chapel chaperon ∼cairc? sick macker???  
 G4	𓅂 1. #tyw tian taner⇨𓋀𓅂 Westerner  
 G4	𓅂 2. AhnFANg VAN Fin[gk] END CoreVANgen UrAhnen 'Añ-fange  𓅂 vs 𓅐  𓄿  
 G5	𓅃 Horus Har.bicht    𓅃    𓅅    𓅊    𓅌  G12 𓅎 Har.ty?  
 G7  𓅆 Greif [god]Ray right 𓅆𓏏𓏮    غَرْب (ḡrb, “west” ⇔ West 𓋀 𓊿  
-G14	𓅐 𓂋𓅱𓅐 *MRT*   𓅓𓏱𓏏murdar@PERS aL'Mut+++ Vultier (vol/woll/fall(k)) 𓅐vulva⋍mumu Mutti 𓅐  𓅑 GAIA  
+G14	𓅐 𓂋𓅱𓅐 *MRT*   𓅓𓏱𓏏murdar@PERS aL'Mut+++ Vultier (vol/woll/fall(k)) 𓅐vulva∼mumu Mutti 𓅐  𓅑 GAIA  
 G16 𓅒 'nebty' 𓋞2   𓅒  Nepthun vs shubit  
 G17 𓅓 BR(D) בְּ־ bei 𓅓 FR MNWoo עם מ- מן וְ־ im wie mit coMN manner   Wu 𓅖="who?" !!  
 G21	𓅘 neck #nH  𓅘 != G29	BV/Pfau/wow Put(her)  
 G22	𓅙 derb/depp    𓅙  
 G23	𓅚 rekh?    𓅚 Phan/voig/Volk  凡fán 番fān pán  𓇪	𓇩? vs 𓅠𓅡  
-G25	𓅜 𐌰𐌷𐌼𐌰Acha/Macht/axa/akra/ace/8 𓅜 ⋍ KYR AGT: GUT! Acker, akut-Raum!, geist, Achaeans!, ache to be, M.acht! chut=gut sakra Tocharian Taxa.. mahara: clever, skilled  makuna : powerful ☑ vs malaka:skill/angel/malik:king  
+G25	𓅜 𐌰𐌷𐌼𐌰Acha/Macht/axa/akra/ace/8 𓅜 ∼ KYR AGT: GUT! Acker, akut-Raum!, geist, Achaeans!, ache to be, M.acht! chut=gut sakra Tocharian Taxa.. mahara: clever, skilled  makuna : powerful ☑ vs malaka:skill/angel/malik:king  
 G26 𓅞 Thoth/Toth/The.pth  7'Ibis  𓅝   𓅞  = 𓅠 xen.FAI?  "𓅝 𓅓𓂝𓎡𓅱𓀀 froguer 𓆏"!  𓅷|𓅠 Chyn/Féin vs ASEN!  
 G27	𓅟 dash'ryt = flamin'go    𓅟  
 G28	𓅠 FAI: faint, fang, find, fire VS zünd zyn xeno   vs 𓅡𓅚梵fàn ? tyr/tach??<<  
-G29	𓅡 BA Βούβαστις = Bubastis = 𓃀𓅡𓊨𓏏𓊖 !!! ☑**10* BauBastion! βαστ⋍Faust!?  βα=va =>  𓃝bal@Kurd! 𓅽brain  
-G29	𓅡 Pfau.Xa OK ⋍ 'Bahu' BV/PF.au.hEN=>bwork     Wer⋍man 𓅡 ⋍≠⋍ G21  G29A  
+G29	𓅡 BA Βούβαστις = Bubastis = 𓃀𓅡𓊨𓏏𓊖 !!! ☑**10* BauBastion! βαστ∼Faust!?  βα=va =>  𓃝bal@Kurd! 𓅽brain  
+G29	𓅡 Pfau.Xa OK ∼ 'Bahu' BV/PF.au.hEN=>bwork     Wer∼man 𓅡 ∼≠∼ G21  G29A  
 G30 𓅢 Power frawahr@PERSIA po'work 𓅡𓎡𓅂 𓅢 Ba Wow 𓅨 pāo 🏐  
 G30 𓅡 po'mwer mharpoon  𓅓𓂝𓅡𓎆𓎆𓎆𓌡 30  powder pomerans 'moringa  
-G31 𓅣 ⋍ 𓅥 BenHuron Phøn𓅣Bennu heron𓃀𓈖𓏌𓅱𓅣    G32 𓅤   G33 𓅥≠pan𓄅  
+G31 𓅣 ∼ 𓅥 BenHuron Phøn𓅣Bennu heron𓃀𓈖𓏌𓅱𓅣    G32 𓅤   G33 𓅥≠pan𓄅  
 G34 𓅦 Vogel Niǎo 𓈖𓇋𓅱𓅦  ya`en yaw-ane' 𓈖𓇋`𓅱𓅦  Niǎo'hen 鸟 𓆂  ostrich Optherix = 𓆃𓌗𓇆  elleng𓂢𓏲𓅭  
 G35 𓅧 COM.ran/shAG    𓅧 cormoran  
 G36 𓅨 ver(y) faire    𓅨    𓅩  s.wal.low s.val :  
 G37 𓅪 -vål -ful   𓅪    𓅫      voler=fly  
 G38 𓅬 goose gunther Gänse gente ganter goo.ßen duck      𓅬  VS: ⇔ G54   𐦖 LETTER 'KA'  
-G39 𓅭 genthen⋍gamensen=sen=son=gonthe𓅬,genten𓅭,jeun,Jun[g] in.seen:see.enten 𓋴𓏠𓈖𓅭game gamn gämse gänsen ++ vs 𓅾  
+G39 𓅭 genthen∼gamensen=sen=son=gonthe𓅬,genten𓅭,jeun,Jun[g] in.seen:see.enten 𓋴𓏠𓈖𓅭game gamn gämse gänsen ++ vs 𓅾  
 G39 𓅭 son: 𓅬=sin@PERS! sand Gämnsen  
 G39 𓅭 duck : dough daughter talk 𓎛𓅭𓏏 Hathor  
 G40 𓅮𓅯 O.F.δe` ophter offer ab- out? opter𓆃 fδer, the, 'de', this, centipoDE, de-part, past: make => made  
@@ -108,7 +108,7 @@ G42	𓅰 Mast?  𓅰
 G43	𓅱 vu,un,en: Huhn,Kück.hen  𓅱     鸡 Hahn 汉 HÀN  又 'Hand'  G45 𓅳  
 G47	𓅷 BAN/Phain.dick.chick?? [male] ⇔ 𐇑@Phaistos  
 G47	𓅷 GAN?? <<  
-G51	𓅻 +catch-fish  𓅻 vs to cat fish ;) catfish ⋍ 𒄩 Hafiδ الحفيد ⇨ grandson, descendant H 𒄷 𒄩 𒄫 𒆒 𒅋  
+G51	𓅻 +catch-fish  𓅻 vs to cat fish ;) catfish ∼ 𒄩 Hafiδ الحفيد ⇨ grandson, descendant H 𒄷 𒄩 𒄫 𒆒 𒅋  
 G54	𓅾 goose-fur=fear = 𓈖𓆓𓏏𓅾 graus خوف gross 𓋴𓂋𓅾 أو huge  
 ```  
 𒀳 𒇲  apin-la2  "planter, tiller" #errēšu  

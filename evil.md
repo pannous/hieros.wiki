@@ -1,4 +1,4 @@
-evil ⇔ #Isfet [[false]] ⋍ wrong ⋍ [[bad]] ⇔ lies  
+evil ⇔ #Isfet [[false]] ∼ wrong ∼ [[bad]] ⇔ lies  
 
 𒅎𒅆𒌨 im-hul evil gale  
 
@@ -47,7 +47,7 @@ Uralic: paha, pähee
 𓊄 𓃀 𓏏 𓅁 | wrong, evil | Isfet 𓇋 𓊃 𓆑 𓏏 𓅪  
 𓊄 𓃀 𓏏 𓅁 | wrong, evil | bad  
 𓊄 𓏏 𓅪 | wrong, evil |  
-𓃛 𓅱 𓇋 𓇋 𓏏 𓅪  𓏥 | wrongdoing | ⋍Isfet 𓇋 𓊃 𓆑 𓏏 𓅪  
+𓃛 𓅱 𓇋 𓇋 𓏏 𓅪  𓏥 | wrongdoing | ∼Isfet 𓇋 𓊃 𓆑 𓏏 𓅪  
 
 𓋴 𓂋 𓐍 𓇋 𓇋 𓀁 𓏱 | evil spirit | Schreck! Schurke 𓋴 𓂋 𓐍 𓅁 shark Gry.. 𓂓 Kar? [[𒊹]] [[schwarz]]  
 𓊨 𓏏 𓉐 𓊩 | evil case | stater Troy ⇔ ← LEGEND!  

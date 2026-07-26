@@ -78,9 +78,9 @@ N-GIr [Nagar](Nagar) the Black Headed
 𒆠 country, lower 𓌨, down below 𓌨| determinative &ki; after place names | KI (gi5) [32379xxx!] = cosmic (under)world (cf ABZU) earth, land, place, ground, toward 𓇾 𓇾 𓂋 𓐍 𓏏 𓊖 𓏏 𓈉 𓏏 𓏤  
 
 [𓏇](𓏇)𓇒𓇓𓇔 simil=white flour = samidu@Sumer!  
-𒄀 Reisig riese? sixty⋍geštu ge-eš-tu = 60 (or 600?) [𒄀 gi 𒌍 eš 30 + 𒌅 tu small]  
+𒄀 Reisig riese? sixty∼geštu ge-eš-tu = 60 (or 600?) [𒄀 gi 𒌍 eš 30 + 𒌅 tu small]  
 
-In sumerian the similar-sounding words "life" [til] and "arrow" [ti] were written with the same symbol [[𒋾]] ⋍ [[𓋹]] @ Horus [𓂚](𓂚)  
+In sumerian the similar-sounding words "life" [til] and "arrow" [ti] were written with the same symbol [[𒋾]] ∼ [[𓋹]] @ Horus [𓂚](𓂚)  
 ![](https://camo.githubusercontent.com/c0e44a089676e5f57bbbf58fdfd453162e2aea80/68747470733a2f2f75706c6f61642e77696b696d656469612e6f72672f77696b6970656469612f636f6d6d6f6e732f7468756d622f632f63372f476c617a6564466961656e636556657373656c467261676d656e744e616d654f664168612d427269746973684d757365756d2d41756775737432312d30382e6a70672f32323070782d476c617a6564466961656e636556657373656c467261676d656e744e616d654f664168612d427269746973684d757365756d2d41756775737432312d30382e6a7067)  
 
 [Phrases](https://tatoeba.org/eng/sentences/search?query=&from=sux&to=und&page=3)  

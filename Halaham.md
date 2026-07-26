@@ -317,7 +317,7 @@ h l ḥ m q   w š r b t   s k n   ḫ ș ś fʾ  ʿ ḍ g     d ġ ṭ  z/ḏ y
 
 0. "halaḥam"-que / Hurrah Mecca 𐩣 𐩤 𐩧 𐩨  "big temple"  
 hʳ  𝈜 ≈ ⊥ ⟂ ⟘ ┴ ≈ 𝈩 ╃ sic?  ≈ 𐪀 ሀ 𐩠 𔘾 ≈ 𓀠 !? visually [[half]] 𒈦 #mišlu meso ⇔ [[middle]] 𒈨 𝈩 me
-lˢ  𐪁 ≈ 󲅇 ≈ 𓋴 ≈ 𔖫 𓋿 ≈ 𐩡  ≈ ለ ≈ 𐩧 𓎫 ⋍ 𜏿 <> r / ɬ≈š os  => 𔗽 laₓ 𐘙 le 𐀩 re 𔗹 hor shift:
+lˢ  𐪁 ≈ 󲅇 ≈ 𓋴 ≈ 𔖫 𓋿 ≈ 𐩡  ≈ ለ ≈ 𐩧 𓎫 ∼ 𜏿 <> r / ɬ≈š os  => 𔗽 laₓ 𐘙 le 𐀩 re 𔗹 hor shift:
 ᶴḥᵐ ⋔ ≈ 𝈘 ≈ 𐪂 ≈ 𝈐 ≈ ጠ ≈ ሐ! ≈ 𐩢 𔘼 𔒴 ≈ ሐ 𐩮 𐪎 ṣ  󲅇⋔𝈤  𓇓𓄟/𓄠  𓀠𓏲𓇓𓈖
 ʰm  𝈤 ≈ 𓉔 home 𐩣? AᵐB Ambi? mesa mansion 𐪃 ≠ Բ ᗩ 𓇯 
 q   𝈟 ≈ 𐩤 𐪄 Ω ≈ 𓏘 <>  𓎡 🝦 𝅒 [[que]] :

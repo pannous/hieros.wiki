@@ -1,7 +1,7 @@
 # opposites  
 
 Egyptians love subtleties  
-[[𓀀]] ⋍ [[𓀂]]  
+[[𓀀]] ∼ [[𓀂]]  
 
 For regualr opposites see [[antonyms]]:  
 This page treats auto-antonyms or concepts of similar phonetics with opposite meanigs.  
@@ -62,7 +62,7 @@ bien/bono/bonito : bane(ruin,curse)
 
 dys ↔ : sys →←  [[𓊃]]𓈙 disk / Schüssel  
 
-śym 𓊃 ⋍ 𓍿𓊃[[𓋭]] sys  
+śym 𓊃 ∼ 𓍿𓊃[[𓋭]] sys  
 
 𓈖𓏏 or 𓂜, Ante or [[Anti]], that is the question  
 The similarity of [[opposites]] being/not being may have arisen through constructs such as  

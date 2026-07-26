@@ -31,7 +31,7 @@ Bukar? 𓅡 𓎡 𓀀 | servant | ⲃⲱⲕ, ⲉⲃⲓⲁⲓⲕ, ⲃⲱⲕⲓ
 Bürger? 𓅡 𓎡 𓀀 | servant | ⲃⲱⲕ, ⲉⲃⲓⲁⲓⲕ, ⲃⲱⲕⲓ  
 Burschen 𒁓𒊭𒉡 	bur-ša-nu •[Bursche](work)  𓅡 ≠ 𒁓 servant  
 Bulgar? 𓅡 𓎡 𓂡 | WORK, work (for someone), pay taxes, work (horses), carry out (a task), enslave |  
-Courtesan 𓐍 𓏏 𓏏 [[𓉐]] 𓏤		house-servant	 ⋍ guard  
+Courtesan 𓐍 𓏏 𓏏 [[𓉐]] 𓏤		house-servant	 ∼ guard  
 Courtesan 𓐩 𓏌 𓏏 𓏮 𓁐 𓏪		maidservants  
 Courtesan 𓂓 𓄿 𓇋 𓁸 | whore | Kuria@GR 𓐍 𓈖 𓌰 𓅓 𓏏 𓂉 𓁐 | prostitute |  
 Cretains 𓐍𓏏𓆑𓀀 Captured 𓐍 𓊪 𓊪 𓇋 𓇋 𓀁 𓏪 𓌡 𓂝 𓏏 𓀏 captives  
@@ -133,7 +133,7 @@ Secured @ Kerker = [[Kur]]
 Unfortunately there were strong (linguistic) connections between [[child]] and serf / [[slave]]  
 
 # slave "hand"
-𔐰 child Göre ⋍ 𓂧 χειρό ≈ 𓄡 𒋓𒊒 šer-ru 𓅭𓇳 ছলি soli ასული asuli  細路哥 sai3 lou6 go1 [[slave]]?  
+𔐰 child Göre ∼ 𓂧 χειρό ≈ 𓄡 𒋓𒊒 šer-ru 𓅭𓇳 ছলি soli ასული asuli  細路哥 sai3 lou6 go1 [[slave]]?  
 
 𒅈𒁺 	ʸar-du  
 𒅈𒁺 	servant, slave  “yard guard”  

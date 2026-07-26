@@ -176,7 +176,7 @@ Human race 𐀪 人 ris 𓂋𓍿𓏏𓀀𓏥 = 𐩹𐩫𐩧 [ḏkr](https://en.w
   shield  𓇋 𓎡 𓅓 𓄛  
 ⲑⲁⲣⲙⲓ     f. leathern shield  
 𓄛Ther+𓅓M+𓎡+I = ⲑⲁⲣⲙⲓ   [wrong-way](wrong-way) [mirrored](mirrored)  
-cuirass (der Kürass = Brustharnisch ⲑⲁⲣⲙⲓ ⋍ tharnisch :)))  
+cuirass (der Kürass = Brustharnisch ⲑⲁⲣⲙⲓ ∼ tharnisch :)))  
 
 имѧ  NAME!  jméno  
 
@@ -235,7 +235,7 @@ enna  𒎎𒂗  NA.EN   𒉌𒌓𒂗  ennakku
 𒍀 gur₅ 𒄖𒌷 GU×URU usually URU x GU  
 
 𒅘𒋾;𒅴𒋼 immen₂ti;imminte  ᵗimminte "thirst" צימאון tsimaon 𒌓 ጥም ṭəm  𒌓 ʕaṭaš צָמָא tsamá ظَمَأ ẓamaʔ #şamû şūmu  
-𒅴𒄀 ᶻemengi 𓃙 𓈗 𓀜 ⋍ 𓏠  मेमना memnā lamb  
+𒅴𒄀 ᶻemengi 𓃙 𓈗 𓀜 ∼ 𓏠  मेमना memnā lamb  
 
 𒄷𒄭;𒁁  mud;mud₂  blood 𒄷𒄭 dāmu  reverse daMudama doubling  
 
@@ -246,7 +246,7 @@ enna  𒎎𒂗  NA.EN   𒉌𒌓𒂗  ennakku
 𓂋 𓈙 𓂉 ⲣⲁϣⲓ raši rejoice vs  
 𓂋 𓈙 𓂋 𓈙 𓂉 (re)surūr سُرُور 𒃻𒄾𒄾 šá•rur 𓋴 𓏴 𓍑 𓁷 𓏤 𒃻𒄾 "joy" cheer [[reverse]] (if read upwards)  
 
-𓈙 𓂋 𓏏 𓂉 𓄹 srout ⋍ snout  
+𓈙 𓂋 𓏏 𓂉 𓄹 srout ∼ snout  
 𓈙 𓂋 𓏏 𓂉 𓄹 sudur @ Basque @ 𓃟 𒂄 ?  
 
 𓇗 Music 𒊩𒍠 mi₂za₃ frequent [[reverse]] form of 𒍠𒊩 za₃mi₂  

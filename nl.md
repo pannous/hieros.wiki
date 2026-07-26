@@ -10,9 +10,9 @@ In the PIE-Semitic sprachbund, the natural medium-probability [sound-shift](soun
 
 al  
 Orthographically:  
-l ⋍ ן (n)  
-ל ⋍ [[𓌳]] l:m new  
-ל ⋍ 𐩬 	 	/n/ 	𐤍 	ነ  
+l ∼ ן (n)  
+ל ∼ [[𓌳]] l:m new  
+ל ∼ 𐩬 	 	/n/ 	𐤍 	ነ  
 
 Through the nulla [[𓂜]][[𓈖]] [[dual]] (no = la)  
 
@@ -27,7 +27,7 @@ Examples are very numerous:
 ϣⲁⲗ Shal [⇔](nl) [[Shan]] سنة sanna Zahn  
 [[𓂹]] penis ⇔ φαλλός phallós  
 
-[[𓏳]] ⋍ [[山]]  
+[[𓏳]] ∼ [[山]]  
 
 In general, whenever one encounters a near eastern word with 'l' it should be checked whether there exist a corresponding PIE word with 'n'.  
 
@@ -43,7 +43,7 @@ In general, whenever one encounters a near eastern word with 'l' it should be ch
 𒄭 GAL > hole whole [cosmos](https://user-images.githubusercontent.com/516118/114303098-9e9c9580-9acc-11eb-82a0-6d6cea3c1c82.png) 𒆸 口 kou [[𓎟]] Kuhle vs 🌍 Kugel?  
 𒄭 •K-N 1. كَوْن kawn (cosmos) 2. knee  NL  
 
-# nuwaʿum ⋍ Luwian
+# nuwaʿum ∼ Luwian
 Neša gave rise to nešili aka Hittite.  
 The Assyrian colonists and traders who were present in Anatolia at this time refer to the local people as nuwaʿum without any differentiation.  
 

@@ -38,7 +38,7 @@ MUR |   [[𒄯]]   |  Mauer
 𒀀𒇲𒇻 bu₄-la-ra Bollwerk  
 
 𓇋 𓆛 𓈖 𓃀 𓊅 | wall (a place) | (Ein)Baut/Bauen 𓃀 𓊅 ⇔ 𓇋 𓆛 𓈖 Bunt(barsch)  
-𓇋 𓆛 𓈖 𓃀 𓊅 𓂡 | wall of  | 𓇋 𓆛 𓈖 𓊅 ⋍  Wand ⇔ 𓃀 bhand  
+𓇋 𓆛 𓈖 𓃀 𓊅 𓂡 | wall of  | 𓇋 𓆛 𓈖 𓊅 ∼  Wand ⇔ 𓃀 bhand  
 
 𒇷𒂍𒌅 	li-bit-tu 𒋞 libittu 𓅙 𓃀 𓏏 𓊌 < 𐎍𐎁𐎐𐎚 lbnt!  
 𒇷𒂍𒌅 	mudbrick ⇔ 𐎍𐎁𐎐𐎚 bnt ⇔ Wand 𒂍𒌅  

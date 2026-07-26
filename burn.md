@@ -34,7 +34,7 @@ all two shall be burned
 
 
 
-Cremation became dominant in Europe during the Late Bronze Age, particularly with the Urnfield culture (⋍1300–800 BCE), which covered Central Europe, extending from Hungary to France and northern Italy. This transition replaced earlier single inhumation customs, such as those of the Corded Ware and Nordic Bronze Age cultures.  
+Cremation became dominant in Europe during the Late Bronze Age, particularly with the Urnfield culture (∼1300–800 BCE), which covered Central Europe, extending from Hungary to France and northern Italy. This transition replaced earlier single inhumation customs, such as those of the Corded Ware and Nordic Bronze Age cultures.  
 
 Urnfield expansions are associated with bronze age collapse ≈1200BC! Religious cultural shifts!  
 
@@ -42,6 +42,6 @@ Cremation in Iran was never dominant due to early religious opposition, but some
 
 Avesta (Yasna 49.11, Vendidad 8:73–96):  
 •	Strongly forbids cremation, considering fire sacred.  
-•	This prohibition reflects a religious reform by Zarathustra (⋍1200–1000 BCE), likely opposing an older cremation tradition.  
+•	This prohibition reflects a religious reform by Zarathustra (∼1200–1000 BCE), likely opposing an older cremation tradition.  
 
 𒌓 𒂇𒂇𒁕 𒉈𒈪𒂔𒈾 ʰud mir-mir-da ʰizi-ĝi6-edin-na The midday heat burns  

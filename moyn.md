@@ -7,7 +7,7 @@ D6  𓁿 creye !   'lacrima cry.ma  δάκρυον cry.on™ 🌢 💧 swear �
 D7 	𓁼  payn(t)   black eye paint (maska-ra)  
 D8	𓁾  scheyn (schön! n+eyes=nice) ☑  
 D9	𓁿  reyn weyn creyn  => raufern ⇔ rain 𓂍  
-D10 𓂀  #wDAt WIT wissee weise Horphaine haarfein vane⋍seing  unversehrt(𓅱𓍑𓄿𓏏) eye of horus tρύφαινα 𓂀    𓂁   𓂂sol 𓂃brows  𓂄 𓂅title  𓂆 sta'/s't  𓂇 s'atul  
+D10 𓂀  #wDAt WIT wissee weise Horphaine haarfein vane∼seing  unversehrt(𓅱𓍑𓄿𓏏) eye of horus tρύφαινα 𓂀    𓂁   𓂂sol 𓂃brows  𓂄 𓂅title  𓂆 sta'/s't  𓂇 s'atul  
 
 
 𒄯𒊓𒉡 	ḫur-sa-nu KurShanᶻ  “mountain”  

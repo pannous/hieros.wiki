@@ -21,7 +21,7 @@
 𑁣 BRAHMI LETTER 90 керла kerla / kardas  חָדָשׁ = new/nine 9 nagar [𓊖](𓊖)  
 ꖴ /ku/ Vai syllable 
 [[𒄯]] Ḫar Ḫur UR [[𓊖]] 𒄯𒊒  ḫur-ru hole < Kuhle < KUR  
-[[𒆠]] KI® [[Kish]] [[cosmos]] ⋍ [[𒄭]] gú 𒃼 GAR  
+[[𒆠]] KI® [[Kish]] [[cosmos]] ∼ [[𒄭]] gú 𒃼 GAR  
 [[𔗜]] ku® 𓏓  
 [[𒆸]] KUR₄ KÙR kir₃ Karo 口 kǒu Quader square κύβος cube  
 [[𒇀]] gigir 𒇥 gigir2 𒄑𒇥 [[chariot]] 𒇀 ≈ 𒆸𒁁 KUR₄baṭ ≈ 𓎡 𓄿 𓃀 𓏲 𓍘 𓇋  
@@ -38,17 +38,17 @@ core ⇨ grain,heart,meat,center,cover⇨...
 growth,height ⇨ mountain,hill,city,land⇨culture,court,work𓂓⇨...  
 [[circle]] ⇨ 𓊖𓐍𓇳⇨ ... 𓂻 gir ⇔ [𓇾](𓇾)TER > CER  
 
-[𓊖](𓊖) Gorod го́род قريت 𓊖𓏏𓏤 ⋍ city quarters [4](4)  
+[𓊖](𓊖) Gorod го́род قريت 𓊖𓏏𓏤 ∼ city quarters [4](4)  
 [𓊖](𓊖) court כְּפַר 거리 hoard hOrt 京 Kyo® 서울  *KarBait* > юрт yurt urbis, orbit, Kürbis ...  
 [[𓊖]] coordinates => [[cardinal]] 𓊖  
 [𓀠](𓀠) great 𓈎𓄿𓏏𓀠 height চওরা  𒁲 𒊑 zaqāru “to build high” 𒅆𒂍𒉪 ziggurat  
 [[𓀙]] [Karian](Ger) 𓍿 𓂋 𓀀 𓁐 𓏥 < [Kurtan](Goth) [[𒂟]] > Geros >  𓎛 𓂝 𓄻 𓃒 Hieros > [[Hero]]'s [[ethnonym]]s  
 [𓅨](𓅨) very great [𓅨](𓅨)𓂋𓏏 √gVrt < كبير [[𓅆]]  
-[𓈊](𓈊) kur(t) ⋍ (high)land 𒆳 KUR [[𓈉]] ≠ 𓈊 山  
+[𓈊](𓈊) kur(t) ∼ (high)land 𒆳 KUR [[𓈉]] ≠ 𓈊 山  
 [𓈊](𓈊) cird [[𒆳]] 𓐍 𓆼 crk 𐘿 ⛼ 山 三 [3](3) vs [4](4) 𓊖 𐘾 quart 四 sìr  *hrids*  
 [[𓈉]] coast #ḫst 𓐍 𓆼 𓋴 𓏏 𓈉 Kirgistan [[𒆳]] KUR-šat Karst  
-[𓈉](𓈉) kur ⋍ mountain (kur, gora, гора, gaara, ghor, girí 𐎙𐎗 ġr сан սար sɑɾ cerro ܛܘܪܐ kĩrĩma… 𐩫𐩥𐩧 KWR )  
-[𓈉](𓈉) kur ⋍ mountain (кӯҳ, koh, har הר, 'ariya, 'urqu, ἄκρα,  … पहाड़ pahāṛ, grabis)  
+[𓈉](𓈉) kur ∼ mountain (kur, gora, гора, gaara, ghor, girí 𐎙𐎗 ġr сан սար sɑɾ cerro ܛܘܪܐ kĩrĩma… 𐩫𐩥𐩧 KWR )  
+[𓈉](𓈉) kur ∼ mountain (кӯҳ, koh, har הר, 'ariya, 'urqu, ἄκρα,  … पहाड़ pahāṛ, grabis)  
 𓈉 [[curve]]s 𓈎 𓃀 𓄲 𓏛 ق و س q-w-s [[𓆙]] kurbent 𓐍  curve Kurven ⇔ [[kur]][[bend]]/[[wind]]  
 [𓊎](𓊎) cairn of grain 𓇤 𓊎 ksar قَصْر qaṣr granary / village  
 [[𓊎]] 𒅗𒊑𒋾𒇷  ka-re ti-li grain tell  
@@ -65,8 +65,8 @@ growth,height ⇨ mountain,hill,city,land⇨culture,court,work𓂓⇨...
 [𓐍](𓐍)[𓇳](𓇳) KurRad 𐀏𐃏𐀤𓊕〇 Kreis 𒄥 kurru كُرَة kura@AR! кура کره kore Gyros şar chariot > 𐃏 ROTA/[Ratha](Ratha)  
 [𓐍](𓐍)[𓇳](𓇳) Circle Kugel 𒄥 GUR गोला golyó គោល kool ку́ля f kúlja 구 gu globus globula ⇔ ball  
 [[𓂂]] khorᵗ 𓈎 𓂋 𓏏 𓂂 խորշ xorš חור khor соҡор carved cavity  
-[[𓆇]] ⋍ [[𓌨]] 𓂋 𓅱 | testicles |  ყვერი q̇veri კვერცხი ḳvercxi კუერცხი ḳuercxi  *ḳwerc₁x-* 𓎛 𓌳 𓄿 𓆇 ?  
-[[𓆇]] ⋍ [[𓌨]] 𓂋 𓅱 чуурга çuurga@Tuvan  carreg@Welsh  
+[[𓆇]] ∼ [[𓌨]] 𓂋 𓅱 | testicles |  ყვერი q̇veri კვერცხი ḳvercxi კუერცხი ḳuercxi  *ḳwerc₁x-* 𓎛 𓌳 𓄿 𓆇 ?  
+[[𓆇]] ∼ [[𓌨]] 𓂋 𓅱 чуурга çuurga@Tuvan  carreg@Welsh  
 [[𓊖]] ⇔ 𓌨 𓂋 𓅱 𓀀 𓏥 men | Kurio, Kurd @ Kur …  
 [[𓊘]] granary 𓍲 𓏌 𓏏 𓊘 šurt < court [[guard]]  
 [[𓎤]] Korb @ Koptos 𓎤 𓃀 𓅂 𓇋 𓇋 𓊖  
@@ -80,8 +80,8 @@ growth,height ⇨ mountain,hill,city,land⇨culture,court,work𓂓⇨...
 [𓈒](𓈒)[𓊌](𓊌) coral גּוֹרָל goral “small pebble” Arabic جَرَل (ǧaral) Geröll  
 [𓎡](𓎡) carafe غُرْفَة ḡurfa غَرَفَ ḡarafa شَرَاب šarāb => sirup(soup), jar, your, cap>ap=आप 𓎸𓃝 𓎸𓅓𓏲  
 [𓇾](𓇾) 𒆳 KUR Kuhle κλίμα 𓎟 Ⲧⲏⲣ ter³ terrain territory [3](3) 𐀳 𓇾 𓈉 ≠ 𓈊 山 三 shanze sān  
-[𓌨](𓌨)𓌨 Kerker = Karzer Kur™ ⋍ gaol   vs  
-[𓌨](𓌨) Kurgan | church ⋍ care, cure  եկեղեցի jɛkɛʁɛżʰi  
+[𓌨](𓌨)𓌨 Kerker = Karzer Kur™ ∼ gaol   vs  
+[𓌨](𓌨) Kurgan | church ∼ care, cure  եկեղեցի jɛkɛʁɛżʰi  
 [[𓌨]] 𒂍 𒆬𒁲  e2 kug-ke4 Hagia Eglisia "Holy House" Church
 [𓄤](𓄤)[𓄣](𓄣)♡ cardio > heart core 𒊮 cœur še ŠÀ court 𓐍𓂋𓏏𓏛𓏥𓄣𓏤 care couer 𒆠𒅕 ker heart  
 [𓌨](𓌨) Kvr קיר 𓇤 郭 > Wehr, wall 𓉖 𓊋  
@@ -95,7 +95,7 @@ growth,height ⇨ mountain,hill,city,land⇨culture,court,work𓂓⇨...
 [𓆣](𓆣) occur < 𓂻 gir, קָרָה kará @Hindu < 𓐍𓊪𓂋𓂋𓆣 scarab 𓆫 scorpion, 𓆣 𓐍𓊪𓂋𓂋 scarab'en > happen  
 [𓆣](𓆣) krabbeln, graben, carve, grave գերեզման  ɡɛɾɛzman > *h₂éryeti* > arable  
 [[𓍅]] Gruft 𓐍𓏏𓂷 ⇔  
-[𓊔](𓊔) carne 𓉓 খানা ⋍ food caro “flesh” 𓈎𓋴𓌟 (bones) red 𓂋 ⇔ 𓂋 corn kern grain 𓇤 𓈒 𓇠 [[3]] 𓌽 gerste  
+[𓊔](𓊔) carne 𓉓 খানা ∼ food caro “flesh” 𓈎𓋴𓌟 (bones) red 𓂋 ⇔ 𓂋 corn kern grain 𓇤 𓈒 𓇠 [[3]] 𓌽 gerste  
 [𓇤](𓇤) cairn [𓊎](𓊎) to [[secure]] grain in [[𓊘]] grainery  
 [𓇏](𓇏)  χώρα χωρίον ἀγρός Acker acre agro akura ⲕⲟⲓ scot? 𓐍𓏏[𓇏](𓇏)𓈅 𐀏𐁀  
 [𓆷](𓆷)𓈇𓏤 𐀀𐀒𐀫𐀸 a-ko-ro-we γεώργιον georgion ⲓⲟϩⲓⲭ  
@@ -109,11 +109,11 @@ growth,height ⇨ mountain,hill,city,land⇨culture,court,work𓂓⇨...
 [𓊿](𓊿) ערב = غراب ghurab ᚺᚨᚱᚨᛒᚨᚾᚨᛉ Rabe raven (gray-bird / great-bird) [𓅆](𓅆) griffon, gryphon  
 [𓊿](𓊿) ערב = غراب ghurab ᚺᚨᚱᚨᛒᚨᚾᚨᛉ Haraba... > Horvs > [Horus](Horus) , avis  
 [[𓅐]] Geier [[Gaia]] = [[Nature]] / [[Mutter]] Erde für Germanen  
-[𓋓](𓋓)[𓋘](𓋘) crown ⋍ 𓐍𓏏𓏮𓋘 @ kur/throne ⲁⲛϫⲱϫ AnKuron 円𐘮⋍京 *KRAŊ=京  𓋚𓋙𓋒𓋑𓋔  
+[𓋓](𓋓)[𓋘](𓋘) crown ∼ 𓐍𓏏𓏮𓋘 @ kur/throne ⲁⲛϫⲱϫ AnKuron 円𐘮∼京 *KRAŊ=京  𓋚𓋙𓋒𓋑𓋔  
 [𓐍](𓐍) gray kara kala[de]: dark color  𓋴𓈎𓂋𓌪 scar ⇔ 𓊿𓊻  
 𓈎𓂋𓂋𓊡  storm (-cloud)|coort कोहरा kohrā.di grottig > cloudy  4 Kur-Winde™ current  
 [𓎼](𓎼)𓎼𓂋𓎛 кар (kar) deaf ⇔ 𓋴𓎼𓂋𓎛𓂢𓏛 secure  
-[𓌗](𓌗) cord, Kord 𒆠𒂊 ⇔ 𓋴𓌗𓂋𓎗𓅱𓆓𓏛 secure = 𓋴𓂋𓌗 ⋍ 𓊃𓐍 ⇔ 𓊃𓈎𓄿𓀏𓋹  
+[𓌗](𓌗) cord, Kord 𒆠𒂊 ⇔ 𓋴𓌗𓂋𓎗𓅱𓆓𓏛 secure = 𓋴𓂋𓌗 ∼ 𓊃𓐍 ⇔ 𓊃𓈎𓄿𓀏𓋹  
 [𓎡](𓎡)𓄿𓀁 care / calm ϥⲁⲓⲣ ⇔ ϫⲓⲛϥⲓⲣ anxiety/thinker ⲱⲟⲩϣ worries  𓇥𓂋[𓄔](𓄔) sentir  
 [𓂝](𓂝) cheiro => care 𓂝𓍯𓂡 careful! 𓁹𓉔𓂋𓏜  𓎔? ⇔ 𓍿𓎛𓅱𓄑𓏥 ?  
 [𓇥](𓇥) Korb / cure / kerker ⇔ carpet?  
@@ -145,7 +145,7 @@ growth,height ⇨ mountain,hill,city,land⇨culture,court,work𓂓⇨...
 
 𓐍𓂋/𓎼𓂋 car gar cause core > और and/or for gar>ja  
 𓌨 KUR 𒆠 country, lower 𓌨, down below kar-dan  
-𒊹 ŠAR 3600 ⋍ [𓅨](𓅨) Schar ⇔ ⚫ [𓐍](𓐍) Gyro  
+𒊹 ŠAR 3600 ∼ [𓅨](𓅨) Schar ⇔ ⚫ [𓐍](𓐍) Gyro  
 
 🗻 KUR kor гӏоро  ɣoro > [cool](https://en.wiktionary.org/wiki/snow#Translations) gelato  freeze vereise იყინება iqˀin-ɛbɑ iceing  
 🗻 KAR аҵаара ɑ čʼɑɑrɑ ⇔ սառչել  sɑrçʰɛl sꜣrꜣq 𓐠 𓏤 𓂋 𓏤 𓏘 𓅱 𓇲 𓏤𓏤𓏤 [snow](https://en.wiktionary.org/wiki/snow#Translations)  
@@ -154,7 +154,7 @@ growth,height ⇨ mountain,hill,city,land⇨culture,court,work𓂓⇨...
 1000 connotations but all lead to above 4 roots connected with 𓊖  
 
 [𓊖](𓊖) KurRad 𓋪𐀏𐃏𐀤〇𓊕  Kreis Quarter 𓊖 vs Quadrad 𒆠  
-[𓊖](𓊖) court / grat / … ⋍ city-quarters (Belgrad...)  
+[𓊖](𓊖) court / grat / … ∼ city-quarters (Belgrad...)  
 [𓊖](𓊖) kyros ⇔ cross  
 [𓐍](𓐍) Gyro circle graund गोल gōl gerd cord  
 [𓇳](𓇳) SoRa jaune jAN? 𒀭  
@@ -200,7 +200,7 @@ C-R > C-L > H-L
 舆 yú® world  
 구 GU® ⛒ Kugel (ball, balloon [𓇷](𓇷)[𓇸](𓇸)) ¬soccer 축구공 golf 열  
 起 qǐ®	rise/raise  
-窟 kū®  cave < cavern ⋍ coole  	酷 kù Kuhle / HöhLe LaGer  库 kù®  secure-room  
+窟 kū®  cave < cavern ∼ coole  	酷 kù Kuhle / HöhLe LaGer  库 kù®  secure-room  
 ​开 kāi ^ 四​开 sìkāi quart  
 由 yóu® Ur-Sache!  
 曲 qǔ®va curved kurwa🎜 … choir…  
@@ -229,7 +229,7 @@ C-R > C-L > H-L
 
 [𓀠](𓀠) great 𓈎𓄿𓏏𓀠 <  كبير kibīr.de > বড় bôṛ big  
 
-Karat ⋍ 1/5 Gram  
+Karat ∼ 1/5 Gram  
 Koh-i-Noor "Berg des Lichts" @ crown / Krone  
 
 גבוה gavóah  ג־ב־הּ 𒃮𒀪𒀀𒉌 (/gabāni/) گه‌وره‌ (ku) (gewre), زل (ku) (zil)  
@@ -259,7 +259,7 @@ gross גרויס gûasu? μακρός makrós 𐌼𐌹𐌺𐌹𐌻𐍃 μεγά�
 [[𒃸]] KAR 𒋼𒀀 KA₁₁ quay  
 [[𒆸]] *Berg* / *Gebail* : 𒆸 GaB 𒆸 uPQu block *PAQ* 𒇇 bock (ewe) book?  
 [[♁]] Georbith Geos Geese [𓅬](𓅬) [Ge](https://en.wikipedia.org/wiki/Geb)b  
-[[𒄭]] ⋍ [cosmos](https://user-images.githubusercontent.com/516118/114303098-9e9c9580-9acc-11eb-82a0-6d6cea3c1c82.png)  
+[[𒄭]] ∼ [cosmos](https://user-images.githubusercontent.com/516118/114303098-9e9c9580-9acc-11eb-82a0-6d6cea3c1c82.png)  
 [[𒄭]] gú ka good 口 kou 𓂋 knie! Ḫi (birku/DÙG,ṭābu 𒄭⇔𒁾)  
 [[𒄭]] gúnu [[gon]] knee  
 [[𒄭]] karo quadrad quad good 𒇻 goat  
@@ -284,7 +284,7 @@ gross גרויס gûasu? μακρός makrós 𐌼𐌹𐌺𐌹𐌻𐍃 μεγά�
 [[𒃻]] gar in 𒄘𒃻  gu₂gar  pile up gar-gar  
 [[𒌴]] UR harvest, gather, grab < [[KUR]]  
 [[𒊹]] šar ŠÁRA schwarz [𒈪](𒈪)  𒅎 šāru:wind/clay/im.  
-[𓈉](𓈉)𓈊 ⋍ land [𓌨](𓌨) Kuras 𐎘𐎍𐎘 Circ 4/3 𒆳 Third Terra [𓇾](𓇾)  
+[𓈉](𓈉)𓈊 ∼ land [𓌨](𓌨) Kuras 𐎘𐎍𐎘 Circ 4/3 𒆳 Third Terra [𓇾](𓇾)  
 [𓉗](𓉗) quarters quartier qhats hut  
 [𓈎](𓈎) cairns 𓈎𓄿𓅱𓀠 quer grow groß … 𓋴𓂋[𓃱](𓃱) giraffe   [𓈎](𓈎) ⇔ 口 kou  
 [[𓊎]] cairns 𓈎 𓄿 𓅱 𓏘  high ground  
@@ -296,7 +296,7 @@ gross גרויס gûasu? μακρός makrós 𐌼𐌹𐌺𐌹𐌻𐍃 μεγά�
 [[𒅍]] guru₃ carry 𜕀 guru "carrier" 𓈎𓄿𓅱𓀠 grave great  
 𒌋[[𒀜]] gir kīru > kiln  [[wanderwort]]  
 [[𒃲]] *Gur* [𓅨](𓅨) Gul ⇔ 𒐼 Šar ⇔ 𒆳 KÚR ⇔ 𒃼 Gar  
-[[𒌷]] Uru ⋍ 𓊖 ⋍ 𓉗 Urban 𓊋 Quarters Γ𒂅𒂆 Gammas  
+[[𒌷]] Uru ∼ 𓊖 ∼ 𓉗 Urban 𓊋 Quarters Γ𒂅𒂆 Gammas  
 [[𒂡]] KESH/KEŠ casa 𒆟 Kreuz! 𓋹 ancearth 𒀭𒆠𒁴 𓃶  
 [[𒍏]] urud Erz (pures) քար kʿar chert kʰɑɾ(z) Quartz stone gur@Albanian !!  
 [[𒊬]] SAR garden / scribe  
@@ -364,9 +364,9 @@ Kurie Girly
 
 ![](https://user-images.githubusercontent.com/516118/36750077-e6a3097e-1bfc-11e8-98ee-4e9021c8bccd.png)  
 KAR 'uru' Uruki … grain ≠ ?  
-𒅗 ⋍ raŝ 𓂋 ear eye ratio: ration mouth face  
+𒅗 ∼ raŝ 𓂋 ear eye ratio: ration mouth face  
 𒅘 𒅙 𒅚 𒅛 𒅜 𒅝 𒅞 𒅟 𒅠 𒅡 𒅢 𒅣 𒅤 𒅥 𒅦 𒅧 𒅨 𒅩 𒅪 𒅫 𒅬 𒅭 𒅮 𒅯 𒅰 𒅱 𒅲 𒅳 𒅴 𒅵 𒅶 𒅷 𒅸 𒅹 𒅺 𒅻 𒅼 𒅽 𒅾 𒅿 𒆀 𒆁 𒆂 𒆃 𒆄 𒆅 𒆆 𒆇 𒆈 𒆉 𒆊 𒆋 𒆌  
-𒅗 ⋍ KoPa: Ku/Cu𒄑 𐎲Ba/Pa/𒉺 in late form  
+𒅗 ∼ KoPa: Ku/Cu𒄑 𐎲Ba/Pa/𒉺 in late form  
 
 𒄑𒍣𒁕 Girszida ⇔ Gairthel Gretel Gearthum 𒀭𒆠𒁴 Gaia ? --  
 

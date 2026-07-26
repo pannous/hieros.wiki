@@ -128,10 +128,10 @@ Origin as always more complicated: spermium!
 𓅓 𓅓 𓈒 𓈒 𓈒||seed corn of emmer ?|emmer!  
 𓅓 𓏮 𓈓||seed corn of emmer ?|emmer/fruit  
 𓅓 𓏏 𓂺 𓅱 𓏏||seed, progeny|brutus / fruit / proseed  
-𓅖 𓇋 𓇋 𓅱 𓈗||semen, seed of man|mayn seas : men seed = semen ++++ N / ⋍milch? vs / susar@Persia! ⇔ essence Soße!  
+𓅖 𓇋 𓇋 𓅱 𓈗||semen, seed of man|mayn seas : men seed = semen ++++ N / ∼milch? vs / susar@Persia! ⇔ essence Soße!  
 𓆑 𓂧 𓈎 𓍢||sever, divide, part|fescut ← shekel = sichel = cut-seed  
 𓆑 𓂧 𓈎 𓏴||sever, divide, part, waste (seed), wear out (of sandals)|  
-𓆑 𓂧 𓈎 𓏴 𓂡||waste (seed)|_____ / vsd'qen ⋍⋍⋍ wasten / ⇔ squander /  
+𓆑 𓂧 𓈎 𓏴 𓂡||waste (seed)|_____ / vsd'qen ∼∼∼ wasten / ⇔ squander /  
 𓉐 𓂋 𓏏 𓂺 𓈓||fruit, seed, (in sense of offspring, posterity)| FRUIT!  
 𓉐 𓂋 𓏏 𓍁 𓈓||fruit, seed, (in sense of offspring, prosperity)| SART => SAAT  
 𓉐 𓂋 𓏏 𓏯 𓌾 𓏥||fruit, seed, (in sense of offspring, posterity)| FRUIT! BRUT / phyto  
@@ -163,7 +163,7 @@ saama (“to receive”) → saak (“yield”) Uralic
 𓋴 𓂧 𓈖 | carry (child) | seeden  
 
 𓈎 𓄿 𓇋 𓇋 𓈒 𓏥 | grains | quaerior(n) Kern corn / grairiun grairisun grains  
-𓈎 𓄿 𓇋 𓇋 𓈒 𓏥 | grains | drithë@Albanian  𓈎 TAR ⋍ QAR 𓏘 ⇔ thresh ерне́ zjernjé σιτηρά sitirá seed  
+𓈎 𓄿 𓇋 𓇋 𓈒 𓏥 | grains | drithë@Albanian  𓈎 TAR ∼ QAR 𓏘 ⇔ thresh ерне́ zjernjé σιτηρά sitirá seed  
 𓈎 𓄿 𓇋 𓇋 𓈒 𓏥 | grains | ⇔ tāno धाना dhānā  
 
 olive seeds:  

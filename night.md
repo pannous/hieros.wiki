@@ -70,7 +70,7 @@ dare = dark night @ Hausa
 𓈖 𓇑 𓇑 𓏏 𓇯  𓇯  󴃙 | lower heaven | ⇔ night [[𓇑]]  
 
 𓈖 𓍇 𓏌 𓏲 𓀔 | inert | √not  
-𓈖 𓈖 𓇋 𓇋 𓏲 𓀉 𓀀 𓏥 | inert ones (the Dead) | ⋍inert 𓁀 @ night  
+𓈖 𓈖 𓇋 𓇋 𓏲 𓀉 𓀀 𓏥 | inert ones (the Dead) | ∼inert 𓁀 @ night  
 
 
 𒈠𒈛𒌅 	ma-naḫ-tu µnacht umnächtigung  
@@ -88,7 +88,7 @@ dare = dark night @ Hausa
 
 𓏥 𓏥 𓈖 𓏏 𓎱 | festival of the 6th day of lunar month | 6th night?  
 
-𓈖 𓉔 𓊃 𓂡 | wake | נֵעוֹר ne'ór נעור@אנה⋍Nacht[wache]?  
+𓈖 𓉔 𓊃 𓂡 | wake | נֵעוֹר ne'ór נעור@אנה∼Nacht[wache]?  
 
 𓅱 𓐍 𓇰 | night | wake  
 𓅱 𓐍 𓏏 𓇰 | darkness | µnight  

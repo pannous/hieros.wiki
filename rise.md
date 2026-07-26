@@ -49,7 +49,7 @@ causative form:
 𓏏 𓃹 𓈖 | rise, raise | √tenō ziehen ⇔ otoño ⇔ 𓊢 𓂝 𓂻 stand  
 
 𓈍 𓂝 𓏜 | rise (of sun), appear in glory (of god or king), be shining (of kings) |  
-𓈍 𓂝 𓂋 𓂡 | rage | takeru@taç düh@Hun tuh@Chin 火头 whuǒtóu ⋍rise ^^  𐎼𐎥𐎶 (ragam)  
+𓈍 𓂝 𓂋 𓂡 | rage | takeru@taç düh@Hun tuh@Chin 火头 whuǒtóu ∼rise ^^  𐎼𐎥𐎶 (ragam)  
 
 𓇼 𓄿 𓇳 | rise early | ⇔ [[𓇼]] [[east]]er  
 

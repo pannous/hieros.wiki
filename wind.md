@@ -1,12 +1,12 @@
 𓍬 wound 𓏲 𓍢 wirbel vɛɾkʰ vir wirk werk wrack уад wad “wind”  
 
-𓊡 ⋍ [[𒆤]]  
+𓊡 ∼ [[𒆤]]  
 
 𒅎 𒅒 𒀱 wind ≈ [[𒆙]] vita ≠ 𒃯  
 
 # wind 𓊡 𓊝
 𓅱 𓏏 𓊡 #wⁿt •wind!  
-𓋁 𓃀 𓏏 𓊡 the East Wind  Thai-Feng ⋍ 东风 大风 太风 tàifēng 𓊡 𓏲 #ṯꜣw typhoon  
+𓋁 𓃀 𓏏 𓊡 the East Wind  Thai-Feng ∼ 东风 大风 太风 tàifēng 𓊡 𓏲 #ṯꜣw typhoon  
 𓃀 𓏏 𓊡 Phoenit ⇔ [[Phoenix]]  
 凤 feng Phoenix ⇔ 风 fēng 凡 *buŋ* “wind” Proto-Sino-Tibetan  
 𓊡 𓅱 vent (silent t)  
@@ -121,7 +121,7 @@ Other words for wind:
 
 宛	 wan3	wind!  
 𠘨 (风風)	fēng  
-几 bow 几 fang!	𓊪𓃀𓆑  phi⋍fāng 匚冂凵匹 pan  
+几 bow 几 fang!	𓊪𓃀𓆑  phi∼fāng 匚冂凵匹 pan  
 凡 fán PAN 盘  
 帆	 fán sail 凡凤风网 Fahnen fan fahren @ wind!  
 巾 jīn 市 shī sail  
@@ -149,7 +149,7 @@ KUR
 𓎔𓎛𓇋𓇋𓏏𓊡||Nord/naut  
 𓈖 𓆑 𓏲 𓏏 𓊡 𓏪||breath, wind|Nord/naut  
 𓈖 𓈙 𓈖 𓏮 𓃫||rage, storm  
-𓈎 𓃀 𓏲 𓏁 𓈗 𓊡 𓏪||cool breeze|cuban ⋍ coolevant cool-wind ++  
+𓈎 𓃀 𓏲 𓏁 𓈗 𓊡 𓏪||cool breeze|cuban ∼ coolevant cool-wind ++  
 𓈎 𓄿 𓃀 𓍢 𓍢 𓍢|Kurven|windings  
 𓈎 𓂋 𓂋 𓊡||storm, storm - cloud|coort@LAT!! ++ KUR@Akkad  
 𓈎 𓂋 𓇋 𓇲||storm, storm - cloud|coort@LAT!! ++  
@@ -167,9 +167,9 @@ KUR
 贩	fan4	√wend	deal in/trade in/to peddle/to sell  
 翻	fan1	WEND	flit about/translate/turn over  
 变	bian4	BEND WEND	to change/to become different/to transform/to vary/rebellion  
-屁	pi4	⋍ phind	fart/to break wind/to fart  
+屁	pi4	∼ phind	fart/to break wind/to fart  
 弯	wan1	wend:bend!	bend/bent  
-宛	wan3	winding ⋍1  
+宛	wan3	winding ∼1  
 绕	rao4	'round!	go around/to wind (around)  
 飕	sou1		blow (as of wind)/sound of wind  
 飒	sa4		declining/sound of wind  
@@ -181,7 +181,7 @@ KUR
 𓅱 𓂧 𓃀 𓄲 𓂻|wend++|fold over, turn (away from), turn back, revert (to)|fold  
 𓅱 𓂧 𓃀 𓄲 𓂻|(ab)wend++|divert (illness)|  
 
-𓊡 ⋍ 𒆤 as in Enlil 𒀭𒂗𒆤  
+𓊡 ∼ 𒆤 as in Enlil 𒀭𒂗𒆤  
 
 𒊏𒁺 	ra-du 	rainstorm, cloudburst  
 

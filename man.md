@@ -32,7 +32,7 @@ man / mun = vir / wir ( 1PL plural form of "I") in Chadic German etc
 𓏠 𓈖 𓃒 𓀸 ⲙⲁⲛⲉⲥⲱⲟⲩ man@ⲉⲥⲱⲟⲩ "sheep" => shepherd  
 𓏠 𓈖 𓏛 𓀀 | someone, so-and-so | man "one"; man; PIE *man-* "man, person"  
 
-𓀀 man ⋍ andro 2nd partner of [[𓊹]] mono  
+𓀀 man ∼ andro 2nd partner of [[𓊹]] mono  
 𓀀 𓀀 men man@Pers me,my,mein,mine 𒈠𒅕 ma-ir "two" [[dual]] @ Elamite  
 𓀀 𓀀 𓀀 man,men,human,many [[Menge]]  𒎌 MESᵗʰ 𒎌 musiT "three" @ Brahui  
 𓀀 𓀀 𓀀 𓀀 𔖭𔖭𔖭𔖭 miⁿ 𓏠 macciT	manche™ "few" ≈ much many  
@@ -137,7 +137,7 @@ https://maximumeffort.substack.com/p/a-brief-history-of-dik
 ![](https://user-images.githubusercontent.com/516118/153754824-00b877f6-205a-4605-b0de-5e29ae23fc02.png)  
 
 
--man in Elamite : 𒆧𒆠𒅁𒌋𒌋𒈾  kiš-ki-ip-man-na ⋍ kirvis-man carpenter  
+-man in Elamite : 𒆧𒆠𒅁𒌋𒌋𒈾  kiš-ki-ip-man-na ∼ kirvis-man carpenter  
 
 𓀀 man https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/-mn%CC%A5 ⇔ -μᾰ [[ma]]  
 *-mḗn* (< -mens) (e.g. Ancient Greek ποιμήν (poimḗn, “shepherd”)).  
@@ -189,7 +189,7 @@ Geber ࠂࠁࠓࠀ gabra גֶּבֶר géver gŵr(Welsh) > wir/vir
 2) Game (herds)  𓏠 𓈖 [𓃒](𓃒) 𓏥  moȣ'niú  
 3) камꙑ kámen 𓏠 stone! 𓈙[[𓊌]]! ⇔ Kamin, Zinnen, ...?  
 3) Gemenge many ☾☾☾☽☽☽ [numbers](Numbers)/multitude 民 mín 蛮 mán 满 mǎn  
-4) 门 門 mén -men -en plural 民 rénmín⋍[humen](Human)  
+4) 门 門 mén -men -en plural 民 rénmín∼[humen](Human)  
 4) 𓏠𓈖 manner -ment mind [𓄣](𓄣)  
 4) [𓏠](𓏠) Menge manche number many mega much macha 𓉻𓂝[𓄿](𓄿)𓏜 ⇔ [𓆈](𓆈)  ⇔ 𓏠 gainem = Sand  
 4) maen moen mamor mauern [[𓊌]]! menfair Memphis = white/fair walls [𓌶](𓌶)[𓌻](𓌻)  
@@ -281,7 +281,7 @@ Verben
 θεός (theós, “god” ⇦> thiot "people" Deutsch Teuton Titan  
 GOD	⇦> Goth (Deus) Gae'tan Galli Celtic ↔ Gaw:Taur=Stier? Kuh khwâ خوا God! 𓇳𓈋𓊖𐀏𐃏𐀤 4-cure!  semi Ethnonym  
 KHWÂ ḥâfîz GOOD-bye; 		↔ SHALAM ☮ ( make good ) quwm cgullah rkuwsh kishrown koscher chaciyd checed <?> chazaq tuwb  
-1408 Gad gad  ⋍ 1409; Fortune (GOOD!), a Babylonian deity Gudea  
+1408 Gad gad  ∼ 1409; Fortune (GOOD!), a Babylonian deity Gudea  
  krähen  
  	 	Werbung  
 Unterstützen Sie LEO:  

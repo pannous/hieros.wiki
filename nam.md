@@ -50,7 +50,7 @@ manu ⇔ [[nam]] / nimm / nemen / nämlich
 𒈾[[𒁷]] na.[[don]] give (orders)  
 𓂝 𐌲𐌰 [[Ge]]ben ⇔ Nehmen  
 [𓂜](𓂜)  manu ⇔ [[NAM]] (nomen prefix:)  
-𓂝 𓃀 𓅱 𓄐 | purification, purity | (𓂝)pwrⁿ⋍pure 𓄐?  
+𓂝 𓃀 𓅱 𓄐 | purification, purity | (𓂝)pwrⁿ∼pure 𓄐?  
 
 
 This may also be a “scribal loan“:  
@@ -62,7 +62,7 @@ It may have been an abstract [[ablaut]] marker.
 𓌳 𓅱 𓃬 •nw-merw •nimrw 𒉏𒊒 	nim-ru leopard נִמְרָא nimrā Nimrod?  
 
 ⇔ 𓃀𓍢 [[bu]] [[being]]- [[pro]]- -ung  
-⇔ [[𒁴]] -tim ⋍ [[𒌈]] -tum abstract noun suffix ⇔ -tion -ty (Reichtum, freedom…)  
+⇔ [[𒁴]] -tim ∼ [[𒌈]] -tum abstract noun suffix ⇔ -tion -ty (Reichtum, freedom…)  
 
 
 𒌑𒌑𒈬 	sam-sam-mu

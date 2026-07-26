@@ -15,12 +15,12 @@
 𓃹 𓈖 𓉿 𓂡 | open, open up, rip open| 'oppen  
 𓃹 𓈖 𓉿 𓂡 | open | •ouvrien ≈ öffnen ≈ open(ed) @ punt 𓄋 𓊪 𓏴 #wpjⁿ •wopjen
 𓋴 𓃹 𓈖 𓉿 𓂡 | © open| sesame? shoppen?  separante?  
-𓈌 𓅡 | open ⋍| !  
+𓈌 𓅡 | open ∼| !  
 
 
 
 𓍏 𓃀 𓏏 𓏛 | opening|   𒉿𒌅 	pe-tu petu פָּתוּחַ patúakh apiart aberto √[[part]] “to open” odprt  
-𓄋 𓊪 𓏴 | open, open up, part| #wpᵉⁿ open 𓊪 𓏴 ⋍ part ?  
+𓄋 𓊪 𓏴 | open, open up, part| #wpᵉⁿ open 𓊪 𓏴 ∼ part ?  
 𓎛 𓊪 𓂧 𓂐 | open (mouth) | •heʳpetu 𒁍𒉿𒌅 puʳ-pe-tu open the mouth  
 𓇉 𓄿 𓊪 𓂧 | open (mouth) | •haʳpetu 𒁍𒉿𒌅 puʳ-pe-tu open the mouth  
 𓈖 𓐍 𓃀 𓏴 | open (a mine)| … 𓃀 𓏴  break ⇔ 𓃀 𓇋 𓈞 𓈉 mine “Bruch” ⇔ Bergbau  

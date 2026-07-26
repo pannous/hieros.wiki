@@ -55,8 +55,8 @@ wěi 委 "bent" Wakoku 倭国 japan 本 和 balance 逶 "winding" ǎi 矮 wò �
 
 penis ?  
 
-𓊪 𓈖 𓈎||bail out (a boat)|panic @ banque  +++ / bank : `ufern` ⋍ abspringen  
-𓊪 𓈖 𓈎||bale out (sic water)|bale 𓊪𓈖 wende ⋍⋍  
+𓊪 𓈖 𓈎||bail out (a boat)|panic @ banque  +++ / bank : `ufern` ∼ abspringen  
+𓊪 𓈖 𓈎||bale out (sic water)|bale 𓊪𓈖 wende ∼∼  
 𓊪 𓈖 𓈎||bail out (a boat)|kentern @ punt/punk  
 
 បណ្ដាញ bɑndaañ net  
@@ -68,10 +68,10 @@ penis ?
 𒋆𒌅 rik-tu √rect <<<<  
 𒋆𒌅 	appropriate symbol, characteristic, destiny, fate, mark, testament, token, what is fixed, will  
 
-𒋆𒌅 rik-tu ⋍ right ⇔ writ?  
+𒋆𒌅 rik-tu ∼ right ⇔ writ?  
 𒋆𒌅 	will  
 ⇔  
-𓅱 𓂧 𓈖 | record (royal titulary) | ⋍writing ⇔ Band ™  
+𓅱 𓂧 𓈖 | record (royal titulary) | ∼writing ⇔ Band ™  
 
 𓅓 𓐍 𓏏 𓃀 𓏏 𓊌 | an ornament (of gold) | Makrit-Band ?  << specific!  
 

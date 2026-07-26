@@ -46,7 +46,7 @@ Permutations may represent different states, variants or branches of a root, e.g
 𓄿 𓎡 𓂋 𓆙 | earth-gods | Archaer ⇔ Acker,ACRE 𓄿𓎡𓂋 ++++  
 𓄿 𓎡 𓂋 𓀭 𓏪 | earth-gods | AGROs / Acre city 𓄿 Gaiar 𓎡𓂋𓀭 [[Geo]]  
 𓄿 𓎡 𓂋 𓆙 | earth-gods | Aiker- /  
-𓄿 𓎛 𓏏 𓈇 | field, arable land, earth, mound | aHrth⋍acres  / fld: field  
+𓄿 𓎛 𓏏 𓈇 | field, arable land, earth, mound | aHrth∼acres  / fld: field  
 
 
 𒅕𒁉𒂊 er-bé-e uribis urbis orbis > earth < [[yard]] jørðin [[garden]]  

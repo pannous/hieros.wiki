@@ -1,4 +1,4 @@
-𓋴 𓂋 𓂻||show (something, someone)| share! showr⋍gir@Lith!  +++  
+𓋴 𓂋 𓂻||show (something, someone)| share! showr∼gir@Lith!  +++  
 𓋴 𓂋 𓃱 𓂻||show (something, someone)| share! gir@Lith!  
 
 teach	zeig : *deyḱ-* “to show” dīcō Diktat δείκνυμι  
@@ -12,4 +12,4 @@ teach	zeig : *deyḱ-* “to show” dīcō Diktat δείκνυμι
 ϫⲓⲛⲟⲩⲱⲛϩ   m. appearance  
 ⲁⲑⲟⲩⲱⲛϩ     adj. unshown  
 
-ⲧⲥⲁⲃⲟ , ⲧⲥⲁⲃⲉ        , tcabo             teach [apo],make wise, show ⋍ tcabo  
+ⲧⲥⲁⲃⲟ , ⲧⲥⲁⲃⲉ        , tcabo             teach [apo],make wise, show ∼ tcabo  

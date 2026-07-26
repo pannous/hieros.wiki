@@ -1,7 +1,7 @@
 # ben  
 
 verb suffix (reanalysed ⇨ -en)  
-verb suffix 1. person singular ⋍ Ich bin  
+verb suffix 1. person singular ∼ Ich bin  
 
 ben : Bengel (son)  
 bin : son of ⇔ [[born]] Torben < Thorbjørn  

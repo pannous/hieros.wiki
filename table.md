@@ -19,7 +19,7 @@ Q2  [[𓊩]]   stool   Stuhl   portable seat       stl stul
 𒄑 𒍎 𒉌 ˢuru.ni > sełanᶥ սեղան < сӗтел [[stell]]en table  
 𒄑 𒍎 TABIRA 𒍐 table 𒁾 < ⲧⲣⲁⲡⲉⲍⲁ trapeza ⲡⲟⲣϣⲥ poršs porch bordh 𒍏 URUDA  
 
-UM 𒌝 M. < MES 𒈩 Mesa ⋍ [[Table]] [[𒁾]] TUB  
+UM 𒌝 M. < MES 𒈩 Mesa ∼ [[Table]] [[𒁾]] TUB  
 
 𐀕-𐀜-𐀁-𐀊	me-no-e-ja •adjective describing a table, meaning obscure  
 

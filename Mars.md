@@ -10,7 +10,7 @@
 
 𒀭♂ Mars < Marik > Nirig ≈ Nergal :  
 
-𒀭𒄊𒀕𒃲 GÌR'UNUG-GAL [[Planet]]ᵘNurgal נֵרְגַל ܢܸܪܓܲܠ Nērgal Nirgal "Mars" God of War ⇔ 𒉢 NUʳ ⋍ 𒉡𒊑 نُور nūr  
+𒀭𒄊𒀕𒃲 GÌR'UNUG-GAL [[Planet]]ᵘNurgal נֵרְגַל ܢܸܪܓܲܠ Nērgal Nirgal "Mars" God of War ⇔ 𒉢 NUʳ ∼ 𒉡𒊑 نُور nūr  
 
 𒈮 MUG < munk 𓏠 𓈖 𓐍 𓍊 मङ्गल maṅgala 𓅓 𓆓 𓏏 𓆑 𓏏 𓍊  
 

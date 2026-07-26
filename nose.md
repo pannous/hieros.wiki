@@ -4,7 +4,7 @@
 
 [[𓂉]] raš Rüssel Riech- aroma @ 𓃟 ⇔ smell sense  
 
-𓈙 𓂋 𓏏 𓂉 𓄹 srout ⋍ snout ϣⲁⲛⲧ- šant  
+𓈙 𓂋 𓏏 𓂉 𓄹 srout ∼ snout ϣⲁⲛⲧ- šant  
 𓈙 𓂋 𓏏 𓂉 𓄹 sudur @ Basque  ϣⲁⲓ šai  
 
 𓋴 𓌢 𓈖 𓂉 | snout | ϣⲁⲛⲧ šant sȉntʼ sˈintʼu cin súŋ "nose"	 @ Omotic, Niger ...
@@ -43,7 +43,7 @@ kiss my feet
 
 𓊏 ⲥⲟⲃⲧ 𒆏	GAB KAB Gebiss Kabel חבל khével #kappu حبل الأنف ᵏḥabl al-'anf	 "wing of a horse bit; nose-rope" #şerretu  
 
-𐀩-𐀀	re-aῥίς rhís / ῥῑ́ν rhī́n / Riecher “nose”   ⇔ rhinoceros PSM  𓈙 𓂋 𓏏 𓂉 𓄹 srout ⋍ snout  
+𐀩-𐀀	re-aῥίς rhís / ῥῑ́ν rhī́n / Riecher “nose”   ⇔ rhinoceros PSM  𓈙 𓂋 𓏏 𓂉 𓄹 srout ∼ snout  
 
 
 𒋆 RIK RIQ riech : 𒋆 šimᵃˡ : smell, scent, aroma ⇔  

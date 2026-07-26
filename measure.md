@@ -48,7 +48,7 @@ https://en.wiktionary.org/wiki/%D9%88_%D8%B3_%D8%B9#Arabic
 𓆱 𓏏 𓏤 | rod (measurement) | aRd a'rod artisan? ⇔ right!? recht Rechen?  
 𓆱 𓏏 𓏤 𓈖 𓈖 𓍇 𓏌 𓅱 𓎛 𓍢 | cubits (a rod of cord) | aRd a'rod nMeasure  
 𓆱 𓏏 𓏤 | wood, timber, tree, woodland, mast, stick, pole, rod (measurement) | ard ⇔ axt, Esche, rod  
-𓆱 𓏏 𓏤 𓊡 𓅂 | mast | ⇔ 𓆱𓏏 ⋍ nMeasure 𓈖 𓍇 𓏌  
+𓆱 𓏏 𓏤 𓊡 𓅂 | mast | ⇔ 𓆱𓏏 ∼ nMeasure 𓈖 𓍇 𓏌  
 𓆱 𓏏 𓏤 𓈖 𓈖 𓍇 𓏌 𓎛 𓍢 | rod of cord (linear measure of cubits) |  
 𓆼 | land measure (of arouras) |  
 𓆼 𓄿 𓂡 | measure, examine (patient), patrol | kreisen? ≠ kreischen  
@@ -65,8 +65,8 @@ https://en.wiktionary.org/wiki/%D9%88_%D8%B3_%D8%B9#Arabic
 𓈖 | mandzar : look, sight, view Hin manzar, Per mandzar, Swa mandhari as MN ☑ | NAUR ⇔ MOYR 𐤍𐤌 see See,sea Ṣade: 𐤑 hunt vs meer mare !!! ← / netzern ® ? !!!! ← / ⇔ measure:messen ← moyzer : Mäuse-Busshard !! / ← moyzer : Mäuse-Busshard !! / ⇔ Netzhaut / nächster  / "natzurn" ® ⇔ azur blau / ⇔ measure MACE, Metzger, Stein-Metz (m)adze / ⇔ mesud? / >> nachala@AR: sift / nadzar : sight, look Aze nezer, Hin nazar, Per nadzar, Tur nazar, Uzb nazar / nadzara : look, watch / nattara : look, watch / nadzara : look, glance Hin nazara, Per nadzare / nashada : look for / nadzara : supervision, control Aze nezaret, Per nadzarat, Tur nezaret / nadzari : theoretical Aze nezeri, Per nadzari / nadzaria : point of view /  theory Hin nazriya, Per nadzariye, Tur nazariyat / ⇔ NOSE? ⇔ NTR? ⇔ NAZARETH : OIL + FLOOD + … !?  
 𓈖 | nmeza: measure  as M OK | Anzün / Unzen / ounce / !!  
 𓈖 𓃀 𓇋 𓆱 | reed, measure of 2 cubits | n.bitow  
-𓈖 𓍇 𓄟 𓄠 𓋤 |  naxt natz nazur measure next nächst Netz norther Netzer⋍Nesseln SEE/SEA: look,water,hunt(send)  
-𓈖 𓍇 𓏌 𓅱 𓍢 𓂡 | care for, take care of, collect, assemble | Nachsicht ⋍measure  
+𓈖 𓍇 𓄟 𓄠 𓋤 |  naxt natz nazur measure next nächst Netz norther Netzer∼Nesseln SEE/SEA: look,water,hunt(send)  
+𓈖 𓍇 𓏌 𓅱 𓍢 𓂡 | care for, take care of, collect, assemble | Nachsicht ∼measure  
 𓈖 𓍇 𓏌 𓊃 𓏳 | sheet ? (of metal) | ⇔Netz / ⇔measure  
 𓈖 𓍑 𓄿 𓊌 | measure (for loaves and dates) | nMeasure?  
 𓈖 𓍑 𓆰 | measure (for loaves and dates) |  
@@ -77,20 +77,20 @@ https://en.wiktionary.org/wiki/%D9%88_%D8%B3_%D8%B9#Arabic
 𓉔 𓈖 𓏌 𓅱 𓏌 | jar, measure of about half litre | Honur ⇔ kanne? -  
 𓊃 𓈖 𓏏 𓍰 | measure out (land), found (a house etc) | count centimeter  
 𓊃 𓈖 𓏏 𓏯 𓏛 | measure out (land), found (a house} etc) | syn…⇔centimeter  
-𓊏 𓊪 𓇹 | one seventh of a cubit (measurement) | 1/7 ⋍ 1/sphinx  
+𓊏 𓊪 𓇹 | one seventh of a cubit (measurement) | 1/7 ∼ 1/sphinx  
 𓊢 𓏌 𓏤 | measure for beer |  
 𓊪 𓂧 𓌒 𓈒 𓏥 | measure (for pigment) | poich.ment pot plot  
 𓋴 𓅷 | measure of capacity | shekel / span / zu-ban / huber / chick?  / ]  
 𓋴 𓈖 𓍿 𓍰 | measure out (land), found (a house etc), form (limbs), refix (eyes of the dead) | Schanze ganz Gänze Grenze DE  
 𓋾 𓈎 𓏏 𓌽 | corn-measure (of 4.litres) |  
 𓌓 𓏏 𓏤 | measure (for textiles, for incense) |  
-𓌙 𓌽 | corn-measure (of 4.litres) | ⋍karaffe?  
+𓌙 𓌽 | corn-measure (of 4.litres) | ∼karaffe?  
 𓌴 𓏏 | shaft (of spear), measuring rod | moud: العمود al æmoud / Maß / measure  
 𓌽 | corn-measure (of 4.litres) |  
 𓌽 𓌽 | double corn-measure (of 4.litres each) |  
 𓌽 𓏏 𓏤 | corn-measure (of 4.litres) |  
 𓌿 | corn-measure (of 4.litres) | Gersten, Gern, Korn corn / Κρήςτό = Crete!  
-𓍅  𓍆 | // maß,mesh   ⋍ ^^ matz⋍measure |  
+𓍅  𓍆 | // maß,mesh   ∼ ^^ matz∼measure |  
 𓍰 𓏏 | measure out (land), found (a house etc), form (limbs), refix (eyes) | measure! ال مؤسسة ał muassea EN/AR  
 𓍰 𓏏 𓏏 𓈇 | foundation, plan | Mata:measure << Makar Karma  
 𓎔 𓏛 𓅓 | full measure | full m. / //////////////////////////////////  
@@ -101,9 +101,9 @@ https://en.wiktionary.org/wiki/%D9%88_%D8%B3_%D8%B9#Arabic
 𓐍 𓆼 𓄿 𓌽 | measure, examine (patient) | kata…?  
 𓐍 𓆼 𓄿 𓌽 | measure, examine (patient) | !!?! ←  examilla examin/ myohmy  
 𓐝 𓐍 𓏏 | balance | mecuret ➙ measure ?  
-U17	𓍅 maß,mass,mesh[ur]𓊵  Mast𓍅𓆱 -μός -mos 𐀔 𓍆 ⋍ U6? => matz⋍measure: #GRG:𓍅 LIE=grim.ace  
+U17	𓍅 maß,mass,mesh[ur]𓊵  Mast𓍅𓆱 -μός -mos 𐀔 𓍆 ∼ U6? => matz∼measure: #GRG:𓍅 LIE=grim.ace  
 U19 𓍇	*tz* (m)adzen  U20𓍈  measure/nadz@r=see/sea ☑ 	𐤌	𐤍𓈗NAUR ⇔ MOYR𓁹 !?!  Ṣade: 𐤑 hunt/'send'  
-V5	𓍰 measure ⋍ مؤسسة muassa 𓍰𓏏𓏏𓈇!  <<?>>  [me]Schanze ganze Grenze 𓋴𓈖𓍿𓍰  
+V5	𓍰 measure ∼ مؤسسة muassa 𓍰𓏏𓏏𓈇!  <<?>>  [me]Schanze ganze Grenze 𓋴𓈖𓍿𓍰  
 V8	𓍵 mashn Maschen measuren 𓍵 ma.ocean 𓋳 𑀫	MA  𓈗𓍲𓈖𓅨   𓈙𓈇𓏤   𓇆𓅨𓈘  
 U9	𓌽	Gerste		grain-measure with grain  
 U18	𓍆	measure		pick in basin  

@@ -94,7 +94,7 @@ Secondary:
 
 
 𓈘 𓈇 𓃒 𓏥 | bulls | 𓈘 Tauri  
-𓏏 𓉐 𓃒 𓏥 | stalled cattle | Taur ⋍ Tor [[𓉐]]  
+𓏏 𓉐 𓃒 𓏥 | stalled cattle | Taur ∼ Tor [[𓉐]]  
 𓇬 𓈋 𓃒 𓏥 | short-horned cattle | centaur?  
 
 
@@ -146,7 +146,7 @@ bull ⇔ [[cow]] គោបា koo baa
 
 𓏏 𓊪 𓇋 𓅱 𓃒 | ox | Tapir > ταῦρος  => 𒋫 Taur vs Bauer 𒁍 púʳ par פר [[bull]]  
 
-[[𒋫]] [[ⲁ]] ⋍ [[𐌳]] dha ALTA al𐌸a ≠ alpha pha [[α]] [[𒁍]]  
+[[𒋫]] [[ⲁ]] ∼ [[𐌳]] dha ALTA al𐌸a ≠ alpha pha [[α]] [[𒁍]]  
 
 1000 𓆼 Kilo Cow Ϧ 1000 Taursend 1000 אלפא ’alpā’  1000  𒇷𒈬 li-mu 𒇻 Lamm  
 

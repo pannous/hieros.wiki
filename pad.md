@@ -9,5 +9,5 @@
 
 [[𒅆𒊒]] pad3 photor videor •see  
 𓊪 𓏏 𓂋 𓇋 𓁻 photor ‘see’  
-𓊪 𓊃 𓂧 𓇶 | shine | ⋍paistaa/photo/phosphor/비추다/비치다 bichida +++  
+𓊪 𓊃 𓂧 𓇶 | shine | ∼paistaa/photo/phosphor/비추다/비치다 bichida +++  
 𓊪 𓋴 𓆓 𓇶 | shine | ⇔ photo @ poster  

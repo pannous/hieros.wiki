@@ -1,4 +1,4 @@
-Strong PIE [[root]] for … cone𓎀 ⋍ can[[𓎶]][[𓎸]]/ton[[𓈄]]/tent𓎆/dent𓎭/dorn𓇮Δ 榫sǔn ≠ stone 𓊌⽯  
+Strong PIE [[root]] for … cone𓎀 ∼ can[[𓎶]][[𓎸]]/ton[[𓈄]]/tent𓎆/dent𓎭/dorn𓇮Δ 榫sǔn ≠ stone 𓊌⽯  
 [[𓎀]] [[con]]vergence  
 [𓎷](𓎷)  
 𓎀𓎆𓎭 cuneiform  

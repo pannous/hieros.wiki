@@ -8,7 +8,7 @@
 
 NL9 [[𓈩]] ninth northern nome ‘Andjeti 󳙢󳌟󳌠 capital 𓉐𓏤𓊨𓁹𓎟𓊽𓂧𓅱𓊖 Djed/ Djedu [Iti] (Busiris), God Osiris  
 
-𓈩 ⋍ 󳉸 󳉹 󳉺 󳉻 󳉼 󳉽 󳉾 ≠ 󳇾 󳇿 󳈀 󳔛 󳔜 󳔝 ⇔ 󳒯 ⇔ 󳑞 󳑟 󳑠 󳑡 󳑢 󳑣 󳑤 󳑥 󳑦 󳑧 󳑨 󳑩 󳑪 󳑫 󳑬 󳑭 󳑮 󳑯 󳑰 󳑱 󳑲 󳑳 󳑴 󳑵 󳑶 󳑷 󳑸 󳑹 󳑺 󳑻 󳑼 󳑽  
+𓈩 ∼ 󳉸 󳉹 󳉺 󳉻 󳉼 󳉽 󳉾 ≠ 󳇾 󳇿 󳈀 󳔛 󳔜 󳔝 ⇔ 󳒯 ⇔ 󳑞 󳑟 󳑠 󳑡 󳑢 󳑣 󳑤 󳑥 󳑦 󳑧 󳑨 󳑩 󳑪 󳑫 󳑬 󳑭 󳑮 󳑯 󳑰 󳑱 󳑲 󳑳 󳑴 󳑵 󳑶 󳑷 󳑸 󳑹 󳑺 󳑻 󳑼 󳑽  
 
 
 … 𓀂 𓁐 𓏥 person suffix -ant ≈ [[andro]]  

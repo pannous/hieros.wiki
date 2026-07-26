@@ -48,7 +48,7 @@
 𒈝 𒋛𒊒 	ḫum'siru < чеерь čejerʹ < गिरि giri "mouse" गिरिका > 𒄃 GILIM  
 
 
-𒈝 LUM ⇔ 𒄃 GILIM ⋍ gilin ⋍ kilim ‘mongoose,’ OS ‘rat’ (Ebla) PIE √gl̥h-i-m *gl̥h₁éys* (“weasel, mouse”)  
+𒈝 LUM ⇔ 𒄃 GILIM ∼ gilin ∼ kilim ‘mongoose,’ OS ‘rat’ (Ebla) PIE √gl̥h-i-m *gl̥h₁éys* (“weasel, mouse”)  
 
 𒈝 EĜIR5	 EGIR5 egér giri@Sanskrit "mouse" עַכְבָּר akhbár आखु ākhu काचिघः kacighah  
 

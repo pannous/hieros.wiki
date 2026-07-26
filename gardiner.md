@@ -485,7 +485,7 @@ M37|𓇦|flax|fl|bundle of flax||||flo fla fle flu|
 M37A|𓇧|elfen|lf|wide bundle of flax||||elf|  
 M38|𓇨 |Frucht|fruitfru|  
 M40|𓇩|bundles|ENCY|bundle of reeds||||bu’les ba’las|  
-M40X|𓇪|fascies|FACION|⋍ P11 X__ post|Aa28 𓐪  P11𓊧|||pha fa.cion|  
+M40X|𓇪|fascies|FACION|∼ P11 X__ post|Aa28 𓐪  P11𓊧|||pha fa.cion|  
 M41|𓇫|||piece of wood||||wash wo|  
 M42|𓇬|Sonn’blume|SAN|flower||||san sen|  
 M43|𓇭|Tenne|ten|vine on trellis||||then ten|  
@@ -538,7 +538,7 @@ N39|𓈜|lake|lush|pool with water
 N40|𓈝|steuer|steer|combination of  N37 and  D54  
 N41|𓈞|Brunnen|Brünn|well with ripple of water||Brünett Braut|||  
 N42|𓈟|BRN|inn|well with line of water||Berenike+|||  
-N46|⋍𓈌|||  
+N46|∼𓈌|||  
 NL1|𓈠|||sign of first nome of Lower Egypt  
 NL2|𓈡|||sign of second nome of Lower Egypt  
 NL3|𓈢|||sign of third nome of Lower Egypt  
@@ -643,7 +643,7 @@ O43|𓊐|tier||low fence 10?
 O44|𓊑|tire?|office|emblem of Min  
 O45|𓊒|Teil||domed building  
 O46|𓊓|Turm?||domed building  
-O47|𓊔|Tart?|Perl?|enclosed mound||⋍nekhen|_mut:stein Wismut? carne? lost  egal||  
+O47|𓊔|Tart?|Perl?|enclosed mound||∼nekhen|_mut:stein Wismut? carne? lost  egal||  
 O48|𓊕|Urta|Nekhen|Tyre-1? Troy-1? important!  
 O49|𓊖|Ort|UR|urban village, city|N50|ur, ar, Ort, er, ure|Natur!||  
 O50|𓊗|tempur|times|threshing floor  
@@ -783,7 +783,7 @@ T33A|𓌯|||combination of  T33 and  S29
 T34|𓌰|knife|Messer|'butcher''s knife'  
 T35|𓌱|knif|mess|'butcher''s knife'  
 T36|𓌲|Griff|shield|shield  
-U1|𓌳|Sechen|sickle|sickle L!|||sehen:look⋍kl||  
+U1|𓌳|Sechen|sickle|sickle L!|||sehen:look∼kl||  
 U1|𓌳|Mastern||sickle L!||l|||  
 U2|𓌴|neu|kl|sickle (low)||kl|kill kleiner||  
 U3|𓌵|Mey||combination of  U1 and  D4  

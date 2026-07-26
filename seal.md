@@ -35,7 +35,7 @@ symbol 𓃒 emblem
 𓋨 𓅱||seal-bearer|  
 
 𓂭 𓂝 𓅱 𓏏 𓋩||signet, seal|poünt = point seal  
-𓂭 𓂝 𓏏 𓋩||signet, seal| signet ⋍ spinget  
+𓂭 𓂝 𓏏 𓋩||signet, seal| signet ∼ spinget  
 𓂭 𓅱 𓏏 𓍶||signet, seal| spanges 𓍶  
 
 [[reverse]] : 𓏏𓂝𓂭𓋩 ⲧⲟⲡ⳼ ↔  ⲧⲱⲃ  ⲧⲏⲃ    to seal ⇔ Stube  

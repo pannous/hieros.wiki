@@ -61,7 +61,7 @@ AxKA aqua agwer  𓋴 𓅨 𓂋 drink / KA x WA
 𒅘 šatû ⇔ saturated  
 𒅘 𓋴𓅨𓂋 širib شرب [slurp](sirup) drink  
 
-saugᵛer: 𓋴𓅨𓂋 သောက် sauk suck ([[gh]]⋍ƒ) drink  
+saugᵛer: 𓋴𓅨𓂋 သောက် sauk suck ([[gh]]∼ƒ) drink  
 
 
 vs 𓏏 𓐍 𓏌||be drunk, drink deep|  

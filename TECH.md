@@ -52,7 +52,7 @@ TECH ⇔ [[TUCH]] [[𒌆]] TÚG² textile ⇔ 𓏏𓍔𓄿𓇋𓇋𓏏𓆗 godde
 
 𓃀[[𓎂]]𓄿 protect ⇔ [[guard]] [[tech]] [[Tuch]]  ⇔ [[track]] ?  
 
-𓈘 ⋍ 𓌻 𓂋 𓏏 ⋍ road  
+𓈘 ∼ 𓌻 𓂋 𓏏 ∼ road  
 
 𓌻 𓂋 𓏏 𓀀 𓏥 𓁐     gérdios γέρδιος “chorder” weavers @ [[guard]]  
 𓌻 𓂋 𓂋 𓏏 𓉕 𓉐  [[ge]]road : street  (⇔ EGIR [[𒈱]] 길 gil ڕێگە rêge орук oruk طْريق ṭrīq track )  

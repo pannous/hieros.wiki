@@ -7,7 +7,7 @@
 
 󳖢 󳖣 󳖤 󳙖 󳙗 󳙘 󳖥 󳖦 󳖧 󳖨 󳖩 󳖪 󳖫 󳖬 󳖭 󳖮 󳖯 󳖰 󳖱 󳖲 󳖳 󳖴 󳖵 󳖶 󳖷 󳖸 󳖹 󳖺 󳖻 󳖼 󳖽 󳖾 󳙔 󳙕  see sphinx  
 
-𒊊 lābu 𓃬 ⋍ 𒊋 𓃮 leopard  
+𒊊 lābu 𓃬 ∼ 𒊋 𓃮 leopard  
 
 𓌳 𓄿 𓇋 𓃬 •marubarᶝ > maru  
 𓌴 𓁹 𓄿 𓅱 𓄛 𓏥 | (pl.) lions |  ⲙⲟⲩⲓ ⲙⲟⲩⲉⲓ ⲙⲱⲟⲩⲓ mōouiʳ mayren-tiere : Mohren/Mauren-Tiere  ⴰⵢⵔⴰⴷ אַרְיָא mʾaryā™

@@ -34,7 +34,7 @@ heavy see [[dense]]
 
 # groß great grand
 agyr@Turk	gyr® ǧvr schwer 𒋗𒉿𒀀𒊒𒍑		 /suwārus/  
-agyr ⋍ urgə@Tungusic  urge?  
+agyr ∼ urgə@Tungusic  urge?  
 gran@zazaki  
 
 𒅗𒁀𒌅 	ka-ba-tu •barito  

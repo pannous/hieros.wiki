@@ -1,6 +1,6 @@
 𓂧 𓈙 𓂋 𓂐 | blood | δeshr > *ésHr̥* 𒂊𒌍𒄯 ēšḫar PIE ☑ das Rot  
 
-𓊃 𓈖 𓆑 𓅱 [𓂐](𓂐) sangue ⲥⲛⲱϥ ⲥⲛⲟϥ  𒊕 SAĜ ⋍ [[𒅘]] [con](CON) 血 xuèn sangre ⇔ Soma [[𒁁]]𒈠 šum-ma  
+𓊃 𓈖 𓆑 𓅱 [𓂐](𓂐) sangue ⲥⲛⲱϥ ⲥⲛⲟϥ  𒊕 SAĜ ∼ [[𒅘]] [con](CON) 血 xuèn sangre ⇔ Soma [[𒁁]]𒈠 šum-ma  
 
 𓊃 𓈖 𓆑 𓅱 𓂐 •sanñŋƞɲɳ san sa-an @ Elamite senggi ʃə:kʃə 	@ Tungusic ⇔ gan @ Turk  •𜒚𜒉 •𜒚𜒇 ?  
 
@@ -41,8 +41,8 @@ h₁ésh₂r̥ > īsarną > eisern > iron
 𓃀 𓇋 𓄿 𓈅 𓈞 | metal (bronze ?, iron ?) |  
 𒌓𒉣𒇻 	par-zil-lu | iron | 𐤁𐤓𐤆𐤋 brzl /barzel/ “iron” פַּרְזְלָא ܦܪܙܠܐ parzəlā 𐎁𐎗 𐎏 𐎍 brḏl ⇔ bronzeˡ  
 𒌓𒉣𒇻 	par-zil-lu | iron | {fer} ferro < *ferzoᵐ* > firon ƒ 𐤁𐤓𐤆𐤋 barzel ⇔ brutzel burn 𒌓𒌓 bretzel ;)  
-𒌓𒉣𒇻 	par-zil-lu | iron | {fer}želězo желе́зен ⋍ χαλκός > khalkós Proto-Sino-Tibetan *qhleks* “(cast) iron”  +++  
-𒌓𒉣𒇻  	par-zil-lu | iron |   {𓇳}dzèlzs geležìs σιδήρεος sιdḗreos (ι⋍l!) ⇔ solder 𓇳 shields ⇔ ḫapalki, “iron”  
+𒌓𒉣𒇻 	par-zil-lu | iron | {fer}želězo желе́зен ∼ χαλκός > khalkós Proto-Sino-Tibetan *qhleks* “(cast) iron”  +++  
+𒌓𒉣𒇻  	par-zil-lu | iron |   {𓇳}dzèlzs geležìs σιδήρεος sιdḗreos (ι∼l!) ⇔ solder 𓇳 shields ⇔ ḫapalki, “iron”  
 𒌓𒉣𒇻 	par-zil-lu | iron | ⇔ •prīsarną > īsarną eisern iron *h₁ésh₂r̥* 𒄭𒄭 𓇳 sarną ⇔ shields Schalk χαλκό  
 𒌓𒉣𒇻 	par-zil-lu | iron | ⇔  parzelle “a small piece or part” unlikely  
 

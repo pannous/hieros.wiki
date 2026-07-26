@@ -41,7 +41,7 @@ care of coreba 𒆠𒆗 ki-rib herab, in 𒉠 ᶜURUB₄  𒆠𒆗 qé-reb girm�
 miscēre = mix, e.g. [miscegenation](https://en.wiktionary.org/wiki/miscegenation)  
 
 𓎡 𓄿 𓀁||think about, plan|care ⇔ [chart](kur)  
-𓂝 𓍯 𓄿 𓂬 𓂡||look after, care for| [[cheiro]]a ⋍ care  
+𓂝 𓍯 𓄿 𓂬 𓂡||look after, care for| [[cheiro]]a ∼ care  
 𓎔 𓂝 𓀁||care|  
 [[𓂋]] 𓈖 𓇑 𓇑||caress|cariño carness caress  
 

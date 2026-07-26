@@ -1,4 +1,4 @@
-Proto–Afroasiatic, believed by scholars to have been spoken as a single language ⋍ 10 - 14,000 BC!  
+Proto–Afroasiatic, believed by scholars to have been spoken as a single language ∼ 10 - 14,000 BC!  
 
 A62	𓁇	Asiatic		Asiatic  
 
@@ -19,7 +19,7 @@ A62	𓁇	Asiatic		Asiatic
 𓋫 𓏏 𓏏 𓅂 𓌙 𓏪 | Asiatics |  
 𓋫 𓏏 𓏏 𓏳 | (localities) Asia, island of Sehel |  
 
-𓄝 𓏏 𓅂 𓌙 𓀀 𓅱 𓉐 | Asiatics | Scott-Angler ⋍ Brits/Saxons  
+𓄝 𓏏 𓅂 𓌙 𓀀 𓅱 𓉐 | Asiatics | Scott-Angler ∼ Brits/Saxons  
 𓋴 𓄜 𓏏 𓃒 | dappled cow | Stiert≠Stute <<++?  
 𓋴 𓄝 𓅂 𓌙 𓀀 | Asiatics | A'Siatan  
 𓋴 𓄝 𓏏 𓊮 | set (fire to) | set 𓊮(fire) +++  

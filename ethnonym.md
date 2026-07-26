@@ -41,7 +41,7 @@ Ordos culture 鄂尔多斯文化
 𓐮 სისხლი  sisxli Sax (blood ⇔ Soße)  
 Han Hun  獯鬻 hun-juk Xunyu 猃狁 獫狁 玁狁 Xianyun 匈奴 Xiōngnú  
 𓃭 kHatti [Getae](Getae) Panter vs Parther Perser  
-[𓃗](𓃗) Perser Pferder BeRitten Prut Preußen bRossian  ⋍ Russian Brosche preschen  
+[𓃗](𓃗) Perser Pferder BeRitten Prut Preußen bRossian  ∼ Russian Brosche preschen  
 𓐍 𓏏 𓍔 𓄿 𓈉|(locality) Hatti|  
 𓂓𓂜 Karman > German [Human](Human) Khemen 𓐍𓊖  
 𓂓𓌙 Kartan > Kurden 𓋫 𓍿 𓏏 𓈉 Kartae Kulter Kelten Celt [Getae](Getae) Gutian Kassite  
@@ -58,7 +58,7 @@ Shirkan Schurken Syrian
 [[Roman]] human 戎 Rong ≈ 西戎 Xirong 鬼方 guǐfang  獯鬻 hun-juk Xunyu  
 𓌙𓌙 Teutones Titanes 𓏏 𓏏 𓈉 | the West| Teutania  𓋫 𓏏 𓏏 𓅂 𓌙 𓏪 'Asiatic' Titans?  
 𓐮 Tocharian 𓌖  Thracian Dacien  
-𓊩 Troyan @ Taur ⋍ AnaTol  
+𓊩 Troyan @ Taur ∼ AnaTol  
 𓂓 Kartan vs Tarkan Göc-Turk  
 [𓃗](𓃗) Assassin 𓋴 𓋴 𓅓 𓏏 𓃗 סוס马 𓃘 Asian  
 
@@ -92,7 +92,7 @@ The country [𓈉](𓈉) and nation [𓌙](𓌙) / people 𓌙 𓀀 𓁐 determi
 glyph|meaning|note  
 -----|-------|----  
 𓈙 𓏤 𓈉|garden| ?  
-𓈙 𓈉|foreigners|xeno ⋍ san [𓈉](𓈉)  
+𓈙 𓈉|foreigners|xeno ∼ san [𓈉](𓈉)  
 𓈉 𓅂 𓏏 𓀏 𓏪|foreigners, desert-dwellers|(des)Sataner  
 𓈉 𓏏 𓅂 𓌙 𓀀 𓏥|foreigners, desert-dwellers|  
 𓈉 𓏏 𓏤|hill country, foreign land, desert|  
@@ -124,16 +124,16 @@ glyph|meaning|note
 𓐎 𓏏 𓅂 𓌙 𓀀 𓁐 𓏥 𓈉|oasis-dwellers|  
 𓃀 𓄑 𓈞 𓅱 𓏥 𓈉|mining region, a mine|Byzantin > bronzen Prince@Persia?  
 𓏅 𓈖 𓏏 𓅂 𓈇|foreland, south, southern part|Front < Punt/Kante  
-𓏅 𓈖 𓏏 𓏮 𓆊 𓅆|Khenti (a crocodile god)|Phenti/Khenthy ⋍ champsai Qphe  
+𓏅 𓈖 𓏏 𓏮 𓆊 𓅆|Khenti (a crocodile god)|Phenti/Khenthy ∼ champsai Qphe  
 𓏅 𓈖 𓏏 𓎨 𓄤 𓈉|(locality) Nubia|frontier Punt/Kante  
-𓏅 𓏏 𓅂 𓇾 𓈅 𓏤|Southerners| Phonitier/fonitan⋍foreigners ^^@Lebanon ;)  
+𓏅 𓏏 𓅂 𓇾 𓈅 𓏤|Southerners| Phonitier/fonitan∼foreigners ^^@Lebanon ;)  
 𓏅 𓏏 𓈙 𓏤 𓈅 𓈉|(locality) Lebanon| Canaatas? vs Phonitia vs Frontier ^^  
 𓍑 𓉔 𓏮 𓈉|(locality) part of Palestine and Phoenicia|  
 𓊶 𓈖 𓏮 𓈉|(locality) Byblos|Qabana™  
 𓎡 𓃀 𓈖 𓈉|(locality) Byblos|Kaban Copper Cabana Kaffe ⇔  
 𓎡 𓆑 𓂝 𓈉|make captures|caphtar = capture  
 𓎡 𓈖 𓌰 𓅓 𓏏 𓅂 𓏥 𓈉|they who dwell in darkness|  
-𓎡 𓈙 𓈉|(locality) Kush| Kush⋍Sudan vs Ethiop  
+𓎡 𓈙 𓈉|(locality) Kush| Kush∼Sudan vs Ethiop  
 𓋁 𓃀 𓏏 𓈉|the East|Levante ⇔ Elefant,Panther  
 𓋁 𓃀 𓈉|side of| 边	bian  
 𓋀 𓏏 𓏮 𓈉|right (hand), western, the West|  
@@ -171,7 +171,7 @@ glyph|meaning|note
 𓐝 𓂠 𓎯|skirmisher?|  
 𓅓 𓍑 𓄿 𓅱 𓈉|(locality) Medja|Paris  
 𓅓 𓂝 𓍑 𓄿 𓇋 𓇋 𓏲 𓌙 𓏥 𓀀|Medjay, Police|𓅓 [ambi](ambi)valence  
-𓅓 𓂝 𓍑 𓅱 𓌙 𓈉 𓏥|(locality) Medja|Mazuan ⋍ Medja  
+𓅓 𓂝 𓍑 𓅱 𓌙 𓈉 𓏥|(locality) Medja|Mazuan ∼ Medja  
 𓊃 𓅓 𓏏 𓈉 𓏥|owners of a desert tomb|Semites Zombies spirit saints?  
 𓊃 𓅓 𓏏 𓈉|desert, necropolis|sand  
 𓁷 𓂋 𓏏 𓇯 𓈙 𓈅 𓏤||garden|Garten Erde: ENDE ++ / gHarden Airther  

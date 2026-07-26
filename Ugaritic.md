@@ -24,7 +24,7 @@ H|𐤇|𓉔[[𓉗]]|[[𐎅]]|HEt|H E|dHøme|𐎈krHOTA 🕂  𐎃 KHAr
 I|𐤉|[[𓇋]]|[[𐎛]]|ƒIr|FEI|ƒir |𐎛 4 Fieder Vieh fur  
 J|𐤉|𓇌 [[𓆳]]𓆳|[[𐎊]]|YOD|JIY|*dVyie* [[2]]|𐎃 KHAir  
 K|𐤊|𓐍𓎡𓍿|[[𐎋]]|KAF|C q|𐎑|𒆳 KUR 𐎃 KHAir 𐎒 SAMKA 𐎋  
-LM|𐤋|[[𓈗]][[𓌳]] |[[𐎍]][[𐎎]]|LAMDA|R/L/M |RAM| 𐎠 𒇻⋍=𐎍⋍[[𒊮]] in new font  𐎚?  YyλL  
+LM|𐤋|[[𓈗]][[𓌳]] |[[𐎍]][[𐎎]]|LAMDA|R/L/M |RAM| 𐎠 𒇻∼=𐎍∼[[𒊮]] in new font  𐎚?  YyλL  
 MN|𐤌|[[𓌳]][[𓈗]] |[[𐎎]][[𐎍]]|MEMB|¬ µ |RMO¬NO|ra 𒇲la=¬  µU𐎓? 𐎍LMN RMN lamda  
 N|𐤍|[[𓈖]]|[[𐎐]]|NUN|NИN|Naun|𐎚 𐎎¬ NYX  µNOch 𐎀 Anot 𐎚   NИL Nile  
 O|𐤏|[[𓁹]]|[[𐎓]]|AIN|꜂u |Eyen Oign|AINzen [[10]] +0 [[𒌋]] und [[or]] ohne ø  

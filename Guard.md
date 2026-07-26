@@ -30,7 +30,7 @@
 
 𐎐𐎙𐎗 en.guar™ nġr Neger
 
-[[𒂕]] ⋍ 𒌈 egir₄ [[guard]] ≈ cored : Wehr ≈ weir ☑  
+[[𒂕]] ∼ 𒌈 egir₄ [[guard]] ≈ cored : Wehr ≈ weir ☑  
 
 𒊥 gud₂ 𒄞𒌓 gu₄ʳud guard "hero, warrior" "jump, escape"  
 
@@ -82,7 +82,7 @@ Kudurru "guard-stone" https://en.wikipedia.org/wiki/Kudurru ⇔ Gatter
 𓅓 𓂝 𓎡 𓏏 𓏛 | protection | magicat ma.guard?  
 𓈖 𓉔 𓅱 | the protection (of king's arm) |  
 
-𓋾 𓈎 𓏏 | sceptre | ⋍? ḫapṭu > ḫaṭṭu  [[𒄑]][[𒉺]] hattu < guard  
+𓋾 𓈎 𓏏 | sceptre | ∼? ḫapṭu > ḫaṭṭu  [[𒄑]][[𒉺]] hattu < guard  
 𓋾 𓈎 𓏏 | sceptre | კვერთხი ḳvertxi √[[guard]] 𓈎 qvr  
 
 𓊃 𓆑 𓐍 𓇋 𓇋 𓍼 𓂻 | guard | ṡvguaryd secure  
@@ -97,7 +97,7 @@ Kudurru "guard-stone" https://en.wikipedia.org/wiki/Kudurru ⇔ Gatter
 𓌻 𓂋 𓏏 𓀀 𓏥 𓁐     weavers, servants, underlings  
 𓌻 𓂋 𓂋 𓏏 𓉕 𓉐  [[ma]]road street  
 
-𓈘 ⋍ 𓌻 𓂋 𓏏 ⋍ road  
+𓈘 ∼ 𓌻 𓂋 𓏏 ∼ road  
 
 𓌻 𓂋 𓏏 𓀀 𓏥 𓁐     weavers, servants, underlings  
 𓌻 𓂋 𓏏 𓀀 𓏥 𓁐     gérdios γέρδιος “chorder” weavers @ [[guard]]  
@@ -170,3 +170,8 @@ Kudurru "guard-stone" https://en.wikipedia.org/wiki/Kudurru ⇔ Gatter
 
 𒀭 𒆗 ᵈlamma Protectress  ≈ 𒄥 GUR Guard
 𒀭𒆗  AN.KAL •angel an.kalᵃᵐᵃ #lammař Lama, Lamma, Lamassu: protective parent-stars, [[Zodiac]]  
+
+
+𒇬 LAGAR ∼ LAGAB [[𒆸]] •Lager in 𒉆𒇬 lagar officer :
+𒇬 LAGAR = LAGAR3 𒊩𒄸 priest, shaman (𒇽) ∼ 𒆷𒁇 LA.bar  
+𒇬 la GAR ⇔ gá 𒂷 ⇔ [[𒄑]] ca ⇔ [[𒃼]] GAR3  [[𒄭]] core / heart  guard

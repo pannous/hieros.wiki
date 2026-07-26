@@ -70,7 +70,7 @@
 => Kutir-Nahhunte Shutruk-Nakhunte …  
 
 𔓚 #SOL sun ⇔ 𔓚 𓊅 Saal 𒊓 𐌅𐌔𐌉𐌋, 𐌅𐌑𐌉𐌋 	usil, uśil*SOL* 𐍃𐌰𐌿𐌹𐌻 sauil 𐌖𐌑𐌉𐌋 uśil < ašur 𔗆 sa.al ✓ ⇔	istanus "sun" 𒀭 𓇼  
-𔓚 #SOL > HELio 𒄭 ḪI •HEL 해 hae, “the Sun” ⇔ 𔓷 ha ⋍ 𔖖 ≠ 𔓏 half 𐠗 mo  
+𔓚 #SOL > HELio 𒄭 ḪI •HEL 해 hae, “the Sun” ⇔ 𔓷 ha ∼ 𔖖 ≠ 𔓏 half 𐠗 mo  
 
 𒀭𒌓𒇷𒄿𒀀 D.UTU-li-ya ⇔ Helio @ Hittite < solia < Tulia?  
 
@@ -133,7 +133,7 @@ zoranj شَجَرَةْ  šajarat  цӏеран бос cʼeran
 
 # jaune 🟡
 դեղին   dɛɣin   dejaune 🌞  yellow 
-ʃɪŋarɪn shiñarᵒⁿ! suwayan	sary sarı™ "yellow" ⇔ sárga Sára™ 🌞 Sem,Turk   keldaine⋍geld,gold sar=green 🗸  
+ʃɪŋarɪn shiñarᵒⁿ! suwayan	sary sarı™ "yellow" ⇔ sárga Sára™ 🌞 Sem,Turk   keldaine∼geld,gold sar=green 🗸  
 zafrā   ዘፍራ     𓊏 𓊪 𓇳, 𓊏 𓊪 𓇶 3. 𓋴 𓈙 𓊪 𓇳, 𓋴 𓈙 𓊪 𓇶 yellow, white, bright  
 
 # young
@@ -165,7 +165,7 @@ R ⵕ ⵔ Ra 𓇳 日
 [[𓇳]] Sun [[gyne]] gün [[gene]]  
 [[𓇳]] Sun gün yini@Hausa Juni?  
 [[𓇳]] Sun gün > gān 干 dry  
-[[𓇳]] Sun gün ⇔ 星 xīng : 𓎼 𓈖 𓄡 𓏏 𓇼 | star | [gün](gyne) [cstarn](child) “sun child” ⇔ 星 ⋍ 日生 !!  
+[[𓇳]] Sun gün ⇔ 星 xīng : 𓎼 𓈖 𓄡 𓏏 𓇼 | star | [gün](gyne) [cstarn](child) “sun child” ⇔ 星 ∼ 日生 !!  
 [[𓇳]] Sun ⲁⳣⲓⲛ 𓈎 𓈖 𓇋 𓇋 𓐏 jaune (yellow)  
 [[𓇳]] Šimige, the Hurrian Sun God  
 [[𓇳]] Sandra  
@@ -424,7 +424,7 @@ solopgang zonsopgang crăparea zilei
 
 
 # summer time
-𒂍𒎌 ˢemeš 	𒉊 ˢemeš₂ 	SUMMER 𒂍𒎌 ˢe₂-me-eš semester  Akk. 𒉊 ˢummuʳ (𒂍 ˢe •SE ⋍ [[𒊓]] SA )  
+𒂍𒎌 ˢemeš 	𒉊 ˢemeš₂ 	SUMMER 𒂍𒎌 ˢe₂-me-eš semester  Akk. 𒉊 ˢummuʳ (𒂍 ˢe •SE ∼ [[𒊓]] SA )  
 𒂍𒈨𒌍 summers 𒌍 ušuʳty thirty  𒌍 •erš < •ert R 𒐈
 
 𓋴 𓂋 𓅱 𓇳 | day | #srw | Lat. sōl < *séh₂wl̥* "sun"; Skt. सूर्य sūrya > jour
@@ -443,7 +443,7 @@ solopgang zonsopgang crăparea zilei
 
 # nirvana
 𓇑 𓇳 na.ra "the sun" 	нар nar "sun"	niʳpon 日本 rì.běn
-𓈖 "light" na.aura [[𓇑]]𓇳  [[𒉢]] NU ⋍ 𒉡𒊑 نُور nūr : light 1/noir 𒉡𒊒 nu-ru nuru 	light , shine
+𓈖 "light" na.aura [[𓇑]]𓇳  [[𒉢]] NU ∼ 𒉡𒊑 نُور nūr : light 1/noir 𒉡𒊒 nu-ru nuru 	light , shine
 
 # moon <> sun
  moon <> sun confusion in many words for dates

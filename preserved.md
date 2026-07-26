@@ -8,10 +8,10 @@ English | Egyptian | Greek
 Binóthris ≈ Banetjerᶥˢ	𓃝𓊹𓈖𓍷  
 Boethos ≈ Bedjauˢ 𓃀𓍑𓅱󴪿𓍷  
 Kaíechós ≈ Kakauˢ	𓍷𓂓𓂸𓂸𓂸𓍷  
-Sethenes ⋍ Senedjˢ 𓋴𓈖𓂧𓇋𓍷  
+Sethenes ∼ Senedjˢ 𓋴𓈖𓂧𓇋𓍷  
 Neferkheres ≈ Neferkareˢ Νεφερχέρης 𓇳𓄤𓂓𓍷 : 𓄤 nfr 𓂓 ka 𓇳 re ☑  
 Soris ≈ Sneferuˢ 𓋴𓄤𓅱𓍷 𓋴𓄤𓆑𓂋 •Sofairuᶥˢ ☑  
-Suphis I ≈ 𓐍𓆑𓅱𓍷 Khufuˢ Khéops Χέοψ Cheops ⋍ Chabryês ☑  
+Suphis I ≈ 𓐍𓆑𓅱𓍷 Khufuˢ Khéops Χέοψ Cheops ∼ Chabryês ☑  
 Mencheres  ≈ Menkaureˢ 𓇳𓏠𓂓𓏥𓍷 Μεγχέρης ☑  
 Ratoises ≈ Djedefreˢ 𓇳𓊽𓆑𓍷 Ῥατοίσης≈RaDjedef ☑!  
 Bicheris Bikheris ≈ Baka Bakareˢ 𓅡𓂓𓇳𓍷  

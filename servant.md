@@ -21,14 +21,14 @@ satrap 𓈙 𓂋 𓇋 𓊅 𓂡 stop, trap
 𓄔 𓏏 𓂝 𓈙 𓀁		servant  
 𓅡 𓎡 𓀀		servant	butler@I18N! 𓃀𓅡𓄿  
 𓅡 𓎡 𓏏 𓁐		maidservant	workess  
-𓅧 𓇋 𓇋 𓏏		female servant	चाकर cākar(es) KURA 𓅧𓈎 ⋍ 𓂓 خَدَم ḵaDame < kar… > servant  
+𓅧 𓇋 𓇋 𓏏		female servant	चाकर cākar(es) KURA 𓅧𓈎 ∼ 𓂓 خَدَم ḵaDame < kar… > servant  
 𓅧 𓏏		female servant	comte  
 𓆱 𓏏 𓏏 𓉐		houseservant	Knecht  
 𓆱 𓐍 𓏏 𓏏 𓉐 𓏤		houseservant	Grätel  
 𓆱 𓐍 𓏏 𓏏 𓉐 𓏤		houseservant	...kurde  
 𓈘 𓈅 𓀀 𓁐 𓏪		servants, underlings, partisans, supporters  
 𓈘 𓈇 𓀀 𓏥 𓁐		servants, underlings, partisans, supporters  
-𓈘 𓈇 𓏲 𓀀 𓏥 𓁐		servants, underlings, partisans, supporters	tauer ⋍ doer  
+𓈘 𓈇 𓏲 𓀀 𓏥 𓁐		servants, underlings, partisans, supporters	tauer ∼ doer  
 𓈘 𓏏 𓏥		weavers, servants, underlings  
 𓍏 𓃀 𓅡 𓄿 𓇋 𓇋 𓏏 𓁐		maidservant	^^OberRita  
 𓍏 𓃀 𓅡 𓄿 𓏏 𓏛 𓁐		maidservant	^^ Obwärterin  
@@ -37,8 +37,8 @@ satrap 𓈙 𓂋 𓇋 𓊅 𓂡 stop, trap
 𓍛 𓏏 𓏤 𓁐		female servant  
 𓍛 𓏤 𓀀		servant	homme?  
 𓍛 𓏲 𓀀		servants	hommen  
-𓎛 𓌼 𓈖 𓏌 𓏲 𓏏 𓏮 𓀀		servant	Canooer + ⋍I18N  
+𓎛 𓌼 𓈖 𓏌 𓏲 𓏏 𓏮 𓀀		servant	Canooer + ∼I18N  
 𓐍 𓏏 𓏏 𓂻 𓉐 𓏤		houseservant  
-𓐍 𓏏 𓏏 𓉐 𓏤		houseservant	Gattor ⋍ guard  
+𓐍 𓏏 𓏏 𓉐 𓏤		houseservant	Gattor ∼ guard  
 𓐩 𓏌 𓏏 𓏮 𓁐 𓏪		maidservants ?	⇔ court 𓐍 𓏏 𓏏 𓂻 𓉐 𓏤 houseservant 𓍛 𓏏 𓏤 𓁐  
 ```  

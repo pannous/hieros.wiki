@@ -54,6 +54,6 @@ Hebrew: מִשְׁפָּחָה (he) f (mishpakhá)
 Hindi: परिवार (hi) m (parivār), ख़ानदान m (xāndān), बाल-बच्चे m pl (bāl-bacce)  
 Hittite: 𒉺𒀭𒆪𒍑 (pa-an-ku-uš)  
 
-𒇷𒈬 ⋍ family ?  
+𒇷𒈬 ∼ family ?  
 
 Akkadian: 𒆜𒆳 (/illatu/), 𒅎𒊑𒀀 (/imrû/), 𒁶𒌈 (/kimtu/), 𒇷𒈬 (/līmu/), 𒊓𒆷𒌈 (/salātu/)  

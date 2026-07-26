@@ -23,7 +23,7 @@
 𓂋 𓈖 нэр ner @ Mongolian  
 𓂋 𓈖 անուն 	àˈnun @ Armenian aˈnoun  "name"  
 𓂋 𓈖 riˢmn 𒊑 𒋧 ri-sum resumé ∑ sumero ≈ numero  
-𓂋 𓈖 suna @ Hausa (𓂋⋍os) ⇔ ⲉⲛ in [[ⲗ]][[ⲉ]]ⲛ :  人 /ʐə̌n/  
+𓂋 𓈖 suna @ Hausa (𓂋∼os) ⇔ ⲉⲛ in [[ⲗ]][[ⲉ]]ⲛ :  人 /ʐə̌n/  
 𓂋 𓈖 sunð sūn-ā	 sum-ˈa sȕm	@ Omotic  
 𓂋 𓈖 ⲗⲉⲛ (len) (Fayyumic Coptic) •le'sun 𓂋 𓈖 suna ⇔ Lesung  
 𓂋 𓈖  名 	meŋ míng (wegen 𓂋 Mund)  
@@ -47,7 +47,7 @@ Un Got hot gerufn dem aysshprajtˢ himl.
 # sumero
 𓋴 𓅓 𓇋 | report, announce | #smj | Ar. سَمَّى sammā "to name, announce"; שָׁמַע šāmaʿ "to hear (report)"  𓋴𓅓𓂸𓏏𓄔  
 
-𒉆 SIM 𒋳 šumma ᶴomen, sign ⋍ sigma σῆμα sêma σημάδι simádi šīmtum οιωνός 𒄑𒁍 ĝiškim ≈ 𒄑𒁶𒈬  
+𒉆 SIM 𒋳 šumma ᶴomen, sign ∼ sigma σῆμα sêma σημάδι simádi šīmtum οιωνός 𒄑𒁍 ĝiškim ≈ 𒄑𒁶𒈬  
 
 𒈬𒅗𒊐𒀀  sumi ka-rab-a  
 𒈬𒅗𒊐𒀀  Thy great name  
@@ -99,7 +99,7 @@ an inscribed object bearing my name 𓇑
 𒆷𒀀𒈠𒀭  'lāman' name  
 𒆷𒀀𒈠𒀭  'llāma' be called se llamo!  
 𒆷𒀀𒈠𒀭  'nāma'  [𒆷=NA¬](𓂜)  
-𓂋 𓈖 kwan55 @ Kra-Dai (𓂋⋍Korn)  
+𓂋 𓈖 kwan55 @ Kra-Dai (𓂋∼Korn)  
 
 [[𓈖]] [[𓏮]] [[nam]]  = nämlich 𓈖[[𓇋𓇋]]  
 
@@ -126,8 +126,8 @@ Sumero means número
 [English last names explained](http://www.localhistories.org/surnames.html)  
 
 [[ⲣ]]ⲁⲛ  
-[[ⲗ]][[ⲉ]]ⲛ Lesung via [[epsilon]]⋍s  
-[[ⲗ]][[ⲉ]]ⲛ Legung via [[epsilon]]⋍g  
+[[ⲗ]][[ⲉ]]ⲛ Lesung via [[epsilon]]∼s  
+[[ⲗ]][[ⲉ]]ⲛ Legung via [[epsilon]]∼g  
 ⇔ linguists lesson glissan language (tongue)  
 
 [[professions]]  
@@ -161,7 +161,7 @@ Sebastiānus, name of an early Christian saint, from ancient city of Sebaste in 
 𓀻 𓋴 𓋴 𓏛 𓏥 | riches, wealth, precious things, dainties (to eat) |  
 𓈙 𓊪 𓋴 𓋴 𓀻 𓏥 | riches, wealth, precious things, dainties (to eat) |  
 𓋴 𓍿 𓊪 𓏏 𓍉 𓄗 𓄯 𓏥 | (collective n.) choice things (of food) | ⇔ √ super ⇔ special specialities  
-𓋴 𓃀 𓈎 𓂾 | (adj.) splendid, precious | special ⋍ splendid ++  
+𓋴 𓃀 𓈎 𓂾 | (adj.) splendid, precious | special ∼ splendid ++  
 
 𒍥𒅗 zi-kir secret name  
 𒍥𒅗 zi-kir zikir zikr "name, mention" @ Kurdish  

@@ -4,7 +4,7 @@
 𒄷𒄭𒊩𒌆𒉡𒌑 mut-nen-nu-u₂ ⲙⲉⲧϣⲁⲙϣⲉⲛⲟⲩϯ ⲣⲉϥϣⲉⲙϣⲉⲛⲟⲩϯ pious ?  
 
 
-ⲙ ⋍ N anise⋍ⲁⲙⲓⲥⲓ ⲙⲉⲧ-=-ness  
+ⲙ ∼ N anise∼ⲁⲙⲓⲥⲓ ⲙⲉⲧ-=-ness  
 
 
 ⲙⲉⲧⲁⲗⲟⲩ 	 time of youth,youthfulness  
@@ -222,7 +222,7 @@
 𓐍 𓆼 𓄿 𓐍 𓂻 𓁷 𓏤 | impatience | kärsimättömyys (kärsiä.[mätön](ment)) < 𓐍𓆼.ⲙⲉⲧⲁⲧϣϥⲁⲓ  
 𓐍 𓆼 𓄿 𓐍 𓂻 𓁷 𓏤 | impatience | ⲙⲉⲧⲁⲧϣϥⲁⲓ 𓆼𓄿𓐍𓂻   vs netrpělivost nphad ałsbr نفاد الصبر  nesnošljivost  
 
-ⲁⲙⲉⲧⲣⲏⲧⲏ ↔ ⲁⲙⲉⲧⲣⲏⲧⲟⲥ 	 immense ⋍ aiⲯmetros +++  
+ⲁⲙⲉⲧⲣⲏⲧⲏ ↔ ⲁⲙⲉⲧⲣⲏⲧⲟⲥ 	 immense ∼ aiⲯmetros +++  
 ⲁⲙⲉⲧⲣⲏⲧⲏⲥ ↔ ⲁⲙⲉⲧⲣⲏⲧⲟⲥ 	 immense  
 ⲁⲙⲉⲧⲣⲏⲧⲟⲥ 	 🇬🇷 adj. unmeasured,unmeasurable, immense, unnumbered,countless, exhaustless  
 ⲁⲙⲉⲧⲣⲏⲧⲏ , -ⲏⲥ 	 same meaning  

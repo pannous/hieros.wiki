@@ -2,7 +2,7 @@
 [[𐘩]] NWA 𐁅 󲃨 󲀌 𓂜 no 󲎭 󲍌 󲍍 󲃩 󲀋 𓂜 𓏏 not ( with Δ )  
 [[𒀀]] a¬ אִי í 𒀀𒀀 a¬a ⲁⲧ- [[anti]] but
 [[𒉌]] > [[𒉡]]  
-[[𒆷]] La ⋍ [[𒊩𒌆]][[𒉡]] nen-nu 𓂜 in later form  
+[[𒆷]] La ∼ [[𒊩𒌆]][[𒉡]] nen-nu 𓂜 in later form  
 …[[𒈾]] (e)na ¬not "ohne"  
 
 𒍝𒂊𒈾 za-e-na ohne Sie "except you"  

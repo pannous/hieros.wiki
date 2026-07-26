@@ -24,7 +24,7 @@ TODO outdated, see Proto-Cuneiform.list
 𜎰+𜏳 ≈ BAPPIR ☑  
 𓊅≈𒁈 ≈ BARA2b  
 𜑇 ≈ bir ≈ basket?  
-𒁍 bu @ Proto-Cuneiform! ⋍ phyton (wavy 𒀸⋍ 𒁍⋍) ≈  
+𒁍 bu @ Proto-Cuneiform! ∼ phyton (wavy 𒀸∼ 𒁍∼) ≈  
 𒁍 bu tenu ≈ 𜎹 𓎘 𓌉 bu ?  
 𜑼 𜑺 ≈ bur 🌗  ⇔ pir,piel:year?  
 𜑼 ≈ 🌓 du6 ≈ 𜐌 di ≈ 𜒧  
@@ -40,8 +40,8 @@ TODO outdated, see Proto-Cuneiform.list
 𜒶 din tenu  
 𓂾 ≈ du  
 𜑦 ≈ dub  
-𓎹  ≈ dug ⋍ jug 𒂁  
-𜐃 ≈ dug ⋍ jug 𒂁  
+𓎹  ≈ dug ∼ jug 𒂁  
+𜐃 ≈ dug ∼ jug 𒂁  
 𒂂 DUGUD  
 𒂉 dur2 ≈ 𓇳 ≠ 𒆪  [[𒌆]] TÚG Tuch textile  
 𜑈 ≈ E2 ≈ 𒂍 E  

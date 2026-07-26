@@ -27,7 +27,7 @@ SYM/SYN/CON/…/JOIN megaroot [[cluster]] represented in Egyptian as 𓎛𓈖�
 [[𓆎]] cιm < tim in 𓆎 𓅓 𓊃 𓎛 𓆊 timsah !  
 [[𓏶]] comar [[𓇬]] schön/SAN ⇔ 𓋹 𓇬  
 [[𓊌]] سنگ sang, “stone” ծանր żanɾ  > caminar  
-[[𓊃]] 𓌳 𓄥 | join, unite |  ⇔ 𓇋 𓈖 𓈎 𓂘 | unite / unique (𓈎 TAR ⋍ QAR 𓏘) !  
+[[𓊃]] 𓌳 𓄥 | join, unite |  ⇔ 𓇋 𓈖 𓈎 𓂘 | unite / unique (𓈎 TAR ∼ QAR 𓏘) !  
 [[𓊃]] 𓌳 𓄥 | join, unite |  ⇔ 𓇋 𓆛 𓈖 𓈎 𓂷 𓂡 | unite  
 [[𓆛]] ⲥⲱⲙ 𓋴 𓇋 𓆛 𓈖 𓏲 𓂡 rub together ⇔ [[sym]] zusammen ⇔ swim?  
 [[𓌳]][𓁹](𓁹) ⲛⲁⲩ ⇔ ⲥⲛⲁⲩ  
@@ -131,7 +131,7 @@ jie1    接   JOIN
 jia1    枷   chain   cangue (Kragenfessel)  
 ji2 辑   ji∑ J+ Y+   gather up/collect/edit/compile  
 ji4 暨   ji4 y J+    and/reach to/the end  
-ji  儿   2   er ji   ér ir⋍ji3 JI=J+I 丿丨=> [gir](gir) [and](and)==[[or]]  
+ji  儿   2   er ji   ér ir∼ji3 JI=J+I 丿丨=> [gir](gir) [and](and)==[[or]]  
 
 cong2   丛 ∑ cluster/collection/collection of books/thicket cong 从   [2](2)  
 chuan4 串        CHAIN 串 !! > CON    string together/mix up/conspire/connect/[count]/string  
@@ -143,7 +143,7 @@ hun1    婚 HEN < CON, HUN 💑 'honey'
 hun2/hun4 混     hun:con…    confuse/dirty/mix/get along/thoughtless  
 hui4    汇   RE-  hun:con … ??   remit/to converge (of rivers)/to exchange, class/collection  
 quan4   券   CON…tract   deed/bond/contract/ticket  
-zhong4 仲        Zhøñior zhòng⋍second    2nd in seniority ⇔ [center](Center) [2](2)  
+zhong4 仲        Zhøñior zhòng∼second    2nd in seniority ⇔ [center](Center) [2](2)  
 shang 世 shi4    ZOO 生 shēng live 𓋹 (together)  
 <?> geng1/geng4 更   CHANGE  to change, more/even more/further/still/still more  
 
@@ -208,7 +208,7 @@ syn vs sine, sans absentia 不 ab “from, away from” + sum “I am” *sundra
 𓋴 𓌳 𓄿 𓌪 𓅓 𓌪 𓂝 | kill, destroy | 𐎕𐎎𐎚 ṣmt smite , smack  
 
 𓋴 𓎛 𓏮 𓅱 𓏜 | collection  
-𓋴 𓎛 𓏮 𓅱 𓅯 𓏛 | join up (boundaries) | ∑HM⋍  
+𓋴 𓎛 𓏮 𓅱 𓅯 𓏛 | join up (boundaries) | ∑HM∼  
 𓋴 𓎛 𓏲 𓅯 𓀁 | collect, asssemble | CHN  
 
 𓎡 𓊃 𓎡 𓊃 𓀤 | dance | czczm [[duplication]] zusammen dancing [[con]]  

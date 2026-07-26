@@ -119,7 +119,7 @@ total, maturity   [𓋬](𓋬)   𓂧  𓏛
 total   𓏛  
 total 𓎡𓎢  
 total [𓇿](𓇿)[𓇿](𓇿)  
-⇔ ⋍totamadan TerDom tauta-matter? 𓋬MaTaThoMa Summa  ??  
+⇔ ∼totamadan TerDom tauta-matter? 𓋬MaTaThoMa Summa  ??  
 
 
 The core hieroglyphs and concepts formed huge clusters, which makes any etymology decrepit.  
@@ -147,7 +147,7 @@ https://en.m.wikipedia.org/wiki/King_of_the_Four_Corners
 šar kiššatim ("King of Everything" or "King of the Universe")  
 
 
-𓉔 𓇋𓇋 𓏏 𓇯  portal  (All⋍Air!)  
+𓉔 𓇋𓇋 𓏏 𓇯  portal  (All∼Air!)  
 𓉔 𓄿 𓏏 𓇯 hOrtair? ceiling⇔ciel⇔kAll ≠ parterre ≠ 𓊪𓏏[𓇯](𓇯)𓀭  
 𓉔 𓏏 𓉸 portal  
 𓋴 𓃀 𓇼 𓄿 𓉐 door ?  

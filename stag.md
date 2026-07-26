@@ -20,7 +20,7 @@ First early 'king' whose name appears first on numerous Sumerian King Lists.
 Ruled for many millelia.  
 
 𒅀𒇷 ia-li ⲉⲓⲟⲩⲗ eioul אַיָּל ayál [[𐎓]]𐎊𐎍 ʿyl եղջերու jelen < ełǰeru < el [[deer]]  
-ǰer.[[Vieh]] eláfi ελάφι ⋍ cervo ⇔ ǰeru 雄鹿 lù  
+ǰer.[[Vieh]] eláfi ελάφι ∼ cervo ⇔ ǰeru 雄鹿 lù  
 
 hǰer.os : Hirsch ⇔ hurt, Gyros?  
 

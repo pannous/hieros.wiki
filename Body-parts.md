@@ -134,17 +134,17 @@ Gardiner D-Series
 Head [[𓄂]] 𓏏 𓏤  
 
 𓂋 𓏤 𓂝 𓂝  arms, hands, actions  
-𓂋 𓈖 𓂢		arm, shoulder, side 面 arm ⋍ Rhone 𓂋 𓈖  ра́мо rámo:  
+𓂋 𓈖 𓂢		arm, shoulder, side 面 arm ∼ Rhone 𓂋 𓈖  ра́мо rámo:  
 𓈖		shoulder	ⲙⲟⲩⲧ m (moⲩt) ⲙⲟϯ мӣр mīr mür numir@Aromanian •𓈖𓂋𓂢  
 𓈖		shoulder	белш (belš) ⇔ Fluss ಭುಜ (kn) (bhuja) -  
-𓈖		shoulder स्कन्ध skandha कंधा kandhā kang 江 ⋍ 𓈖 > 肩 かた, kata  
+𓈖		shoulder स्कन्ध skandha कंधा kandhā kang 江 ∼ 𓈖 > 肩 かた, kata  
 
 𓂋 𓈖 𓂢		shoulder, arm, uprights (of ladder), side	in front of, before, superior to  
 𓂋 𓏤 𓂝 𓏏 𓏮 𓄹 𓄹  joints  
 
 𓂧 𓃀 𓄏 shabbur@AR = horn  > ivory  
 
-𓄗 𓃾 haxe ⋍ ox  
+𓄗 𓃾 haxe ∼ ox  
 
 𓊃 𓈖 𓎡 𓄓		tongue Zunge < Zinke ++ زوان zawán zimân(k)  
 𓊃 𓈖 𓎡 𓄓	  gloss 𓎡𓈖𓊃 γλῶσσα  لسان lisān γλῶττα glutton ⲗⲁⲥ:langue liežuvis@Lith!  
@@ -156,7 +156,7 @@ Head [[𓄂]] 𓏏 𓏤
 chin da'Kinn ذَقْن ḏaqn 𓂝 𓈖 𓂝 𓈖 𓄹 du²an دقن daʾn  
 chin da'Kinn chin.ta  סַנְטֵר santér  ठुड्डी ṭhuḍḍī²  
 chin چەناگە çenage @ Kurd  zenî ⇔ zenith  
-chin ⋍ jin… 𓇋 𓈖 𓂝 ≠ fina  
+chin ∼ jin… 𓇋 𓈖 𓂝 ≠ fina  
 
 ⲙⲟⲣⲧ mort  𓂝 𓂋 𓂝 𓂋 𓄹 mentum mento(n)  𓂝 𓈖 𓂝 𓈖 𓄹 man.tu ++ ⇔ 𓇹𓇺 mound  
 
@@ -208,7 +208,7 @@ Hand:Cover  𓂧 vs 𓃆 𓊏 𓊪 𓇹
 𐎋𐎔 k.p kappa كَف kaf ϣⲟⲡ šop ափ ˢap Schope 手 扌⺘ 龵  
 𐎋𐎔 ϣⲟⲡ > seventh 7  口 kou+pa   copa 𓇹𓊪  
 
-𓊪 𓇹	 palm παλάμη palámē ϩⲓⲟⲙⲉ ᵖhiome palm 𓇹⋍🌴  
+𓊪 𓇹	 palm παλάμη palámē ϩⲓⲟⲙⲉ ᵖhiome palm 𓇹∼🌴  
 
 
 𒊩 gyneᵗ genital  

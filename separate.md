@@ -38,7 +38,7 @@
 
 𓋴 𓐍 𓈖 𓅯 | alight, rest, dwell | cernere “to separate”  
 𓋴 𓍏 𓃀 𓄿 𓏜 | open, reveal (oneself) |  separate  
-𓋴 𓆓 𓃀 𓉽 𓏝 | opposition, guilt, ill-will | Sparte<separate⋍serpent𓆓 Schied… / Scheid…  
+𓋴 𓆓 𓃀 𓉽 𓏝 | opposition, guilt, ill-will | Sparte<separate∼serpent𓆓 Schied… / Scheid…  
 
 
 𓊃 𓊪 𓏲 𓈒 𓏥 | fragments | √separate  
@@ -48,16 +48,16 @@
 While the familiar [[part]] root is ubiquitous in Egyptian, separate is much less clear:  
 The 'P' of 'separate' is missing or hidden:  
 𓆓 𓊃 𓂋 𓂡 | separate (from) |zerr? Tschüßer / 'Abschiez'  
-𓆓 𓋴 𓂋 𓂦 | separate (from), raise, clear (a road), support | interstingly separate ⋍ support  
-𓃛 𓅱 𓂧 | separate (x from y) | ???  chien ⋍ schnitt ? ⇔ [[Teil]] ⇔ [[Kalb]] ?  
+𓆓 𓋴 𓂋 𓂦 | separate (from), raise, clear (a road), support | interstingly separate ∼ support  
+𓃛 𓅱 𓂧 | separate (x from y) | ???  chien ∼ schnitt ? ⇔ [[Teil]] ⇔ [[Kalb]] ?  
 
 One might need to look into [[carve]] / [[scar]] to understand the forms.  
 
 𓈙 𓎡 𓂋 𓇋 𓇋 𓐬 𓀀 | coiffeur | √sker = cut  
 𓈙 𓂝 𓀜 | cut off, cut up, cut down, hew (ship) | shop = chop +++  
-𓈙 𓂝 𓂧 𓄬 𓌪 𓂡 | cut, cut off, cut down | ⋍ scheid / schneid / separate +++  
-𓈙 𓂝 𓂧 𓌪 𓀜 | cut, cut off, cut down | ⋍ scheid / schneid / separate +++  
-𓈙 𓂝 𓂧 𓌪 𓂡 | cut, cut off, cut down | ⋍ scheid / schneid +++  
+𓈙 𓂝 𓂧 𓄬 𓌪 𓂡 | cut, cut off, cut down | ∼ scheid / schneid / separate +++  
+𓈙 𓂝 𓂧 𓌪 𓀜 | cut, cut off, cut down | ∼ scheid / schneid / separate +++  
+𓈙 𓂝 𓂧 𓌪 𓂡 | cut, cut off, cut down | ∼ scheid / schneid +++  
 𓈙 𓂝 𓏴 𓌏 | cut off, cut up, cut down, hew (ship) |  
 𓈙 𓈖 𓈙 𓏴 𓂡 | tear up (papers) | schnschen / schnipp,schnapp,schnupp,schnitt schneiden / ⇔  
 
@@ -65,26 +65,26 @@ One might need to look into [[carve]] / [[scar]] to understand the forms.
 
 
 𓊪 𓈙 𓈖 𓏴 | (bones), separate (combatants), slice (bread) | potködlɩnɩ@Uralic ɨpetyaka pecete@Peru  
-𓊪 𓈙 𓈖 𓏴 𓂡 | split (wood) | bzaʁ bos< bhid@Sanskrit ⋍ 𓈙𓊪𓈖𓏴 ⋍ splinter splice despica spalten  
+𓊪 𓈙 𓈖 𓏴 𓂡 | split (wood) | bzaʁ bos< bhid@Sanskrit ∼ 𓈙𓊪𓈖𓏴 ∼ splinter splice despica spalten  
 
 𓊃 𓆷 𓄿 𓂻 | make progress | sport? ⇔ separate?  
 
-𓋴 𓐍 𓈖 𓅯 | alight, rest, dwell | cernere “to separate” ⋍ còmhnaich ⇔ shun seclude++?  
+𓋴 𓐍 𓈖 𓅯 | alight, rest, dwell | cernere “to separate” ∼ còmhnaich ⇔ shun seclude++?  
 
 
-𓋴 𓐟 𓄿 𓎛 𓃃 𓄹 𓏤 | toe | إصبع القدم isbaiłqdem AR! ⋍Speiche Spalt Spreitzeh / Shabahhn (bein) / Schienbein?  
-𓊪 𓈙 𓈙 𓏴 | straddle, spread (spreizen) | 𓈙𓊪𓏴𓈙 ⋍ spreizen  
+𓋴 𓐟 𓄿 𓎛 𓃃 𓄹 𓏤 | toe | إصبع القدم isbaiłqdem AR! ∼Speiche Spalt Spreitzeh / Shabahhn (bein) / Schienbein?  
+𓊪 𓈙 𓈙 𓏴 | straddle, spread (spreizen) | 𓈙𓊪𓏴𓈙 ∼ spreizen  
 
 𓋴 𓊪 𓏏 𓂏 | lip | ⲥⲫⲟⲧⲟⲩ sphotou® √[[separate]]  
 𓋴 𓊪 𓏏 𓂏 | lip | ספתא septhā septho שָׂפָה 𐎌𐎔𐎚 špt ⇔ septic?  
 𓋴 𓊪 𓏏 𓂏 | lip | Spreitzung շրթունք ʃəɾtʰuŋkʰ •šᵖrtʿunkʿ 𐡔𐡐𐡕𐡉𐡍 šptyn Sparte  
 𓋴 𓊪 𓏏 𓂏 | lip | sparte Spalt ⇔ speech, Scheide! ⇔ spitz=horny 𓂏lip⇔rip𓄭 𓄞𓂧𓊌 spit𓂐𓄝  
-𓋴 𓊪 𓏏 𓂏 | lip (of mouth, vagina, wound, jar) | shphatᶻ الشفة AR ++ / s'fotze spot ⋍ spit , spitz , spitze schwatzen  
+𓋴 𓊪 𓏏 𓂏 | lip (of mouth, vagina, wound, jar) | shphatᶻ الشفة AR ++ / s'fotze spot ∼ spit , spitz , spitze schwatzen  
 𓋴 𓊪 𓏏 𓂏 | lip (of mouth, vagina, wound, jar) | spit™ ⇔ split slit speien spot  ⇔ l'PA 𓊪  
 
 𓊪 𓋴 𓈙 | divide | pass բաժանել baža(nel)  < part  פיצל pitzél قَسَّمَ qassa раз (p)raz abreiß  
-𓊪 𓋴 𓈙 | divide | pass ⇔ p-s-s pasaq … @ sem  ⇔ path part separate break … poss ⋍ pussy/votze !!  
-𓊪 𓈙 𓈖 𓏴 𓂡 | split (wood) | bzaʁ bos< bhid@Sanskrit ⋍ 𓈙𓊪𓈖𓏴 ⋍ splinter splice despica spalten  
+𓊪 𓋴 𓈙 | divide | pass ⇔ p-s-s pasaq … @ sem  ⇔ path part separate break … poss ∼ pussy/votze !!  
+𓊪 𓈙 𓈖 𓏴 𓂡 | split (wood) | bzaʁ bos< bhid@Sanskrit ∼ 𓈙𓊪𓈖𓏴 ∼ splinter splice despica spalten  
 𓊪 𓈙 𓈖 𓏴 | (bones), separate (combatants), slice (bread) | potködlɩnɩ@Uralic ɨpetyaka pecete@Peru  
 
 𒀊 𒊒𒋢 ab-ru-su part, separate  

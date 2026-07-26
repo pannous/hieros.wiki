@@ -49,8 +49,8 @@ surprisingly diversive words : old roots, not [[wanderword]] like [[tuch]]
 
 𓄚𓈖𓋳⇔𓆭𓅓𓅱𓉐 similar word with different orthography, or very different word?  
 IF these words are indeed similar we can relate  
-𓈖[[𓋳]] ngMn ⋍ 𓅓𓅱 mWn of sorts  
-𓄚𓈖⇔𓆭 Tanne ⋍ tent  
+𓈖[[𓋳]] ngMn ∼ 𓅓𓅱 mWn of sorts  
+𓄚𓈖⇔𓆭 Tanne ∼ tent  
 
 Our suspicion is that these words are related, albeit representing different stages:  
 [[𓆭]][[𓅓]]𓉐 তামীঘৰা tamighora তম্বু tombu tanbu [[𓆭]][[𓅱]]𓉐 tent  

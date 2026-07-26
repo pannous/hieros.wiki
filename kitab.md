@@ -19,7 +19,7 @@ Semitic *katab-* "to prick, cut, scratch, scrape", secondary: kitab CUT-AB / C'T
 כְּתַב יְתֵדוֹת k'tav y'tedót cuneiform  < وَتِد watid יָתֵד yatéd   stake, peg, rod  
 מִכְתָּב mikhtáv     A letter: a written message, a piece of written correspondence.  
 
-𓌨 𓂋 𓏏 𓂝 𓅪  𓏥 | deceit | kurtab > kitab כָּזָב kazáv ! 𓅪 ⋍ 𓅙 taube/dove  
+𓌨 𓂋 𓏏 𓂝 𓅪  𓏥 | deceit | kurtab > kitab כָּזָב kazáv ! 𓅪 ∼ 𓅙 taube/dove  
 
 
 [[book]]  

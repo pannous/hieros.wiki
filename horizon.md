@@ -34,6 +34,6 @@
 𓅜 𓐍 𓏏 𓏳 | horizon, (tomb (of king) |  
 𓅜 𓏏 𓈌 𓉐 | horizon, tomb (of king) |  
 𓄿 𓐍 | horizon-dwellers | Achaer  
-𓄿 𓐍 𓄿 | stars | acra⋍astra  
+𓄿 𓐍 𓄿 | stars | acra∼astra  
 
 𓅱 𓍑 𓄿 𓂻 𓂋 𓈌 𓏏 𓉐 | go to the horizon (die) |  

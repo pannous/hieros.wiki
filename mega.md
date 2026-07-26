@@ -4,7 +4,7 @@
 
 # Menge
 
-𓏠 [[Menge]] ⋍ magnum  (e⋍en?) Orthographic variant or contraction  
+𓏠 [[Menge]] ∼ magnum  (e∼en?) Orthographic variant or contraction  
 
 𒈲 MUŠ [[mega]] [[maha]] 𒈲 ṣir "great"  
 

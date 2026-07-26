@@ -25,7 +25,7 @@
 
 𓂧𓏇𓇌𓊖𓏌𓅃𓏤 Damanhur! #Dmỉ-n-Ḥr.w ⲡϯⲙⲓⲛ̀ϩⲱⲣ [π]]Tīminhōr  
 
-𓊖 𒉄 ⋍ 𒈾𒄖 na-guʳ [[NAGAR]] Novgorod [[𓊖]]  
+𓊖 𒉄 ∼ 𒈾𒄖 na-guʳ [[NAGAR]] Novgorod [[𓊖]]  
 
 [Nagar](https://en.wikipedia.org/wiki/N%C3%BCwa) [[Nature]] [[Mother]] [[Vulture]]/Eagle  
 

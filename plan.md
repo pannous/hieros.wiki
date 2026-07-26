@@ -17,7 +17,7 @@
 𓊃 𓐍 𓂋 𓅱 𓏛 | plan | σχῆμα secret scheme (𓂋/𓅱 m) scrit σχέδιο schédio ⇔ overthrow (Sinuhe)  
 
 𓋴 𓐍 𓀒 | [[throw]]  
-𓋴 𓐍 𓀒 | overthrow, throw down | sqvr ⋍ сверга́ть svergátʹ  све́ргнуть  svérgnut ски́нути skýnuty ++?  
+𓋴 𓐍 𓀒 | overthrow, throw down | sqvr ∼ сверга́ть svergátʹ  све́ргнуть  svérgnut ски́нути skýnuty ++?  
 𓋴 𓐍 𓂋 𓀒 | 	overthrow, throw down  
 𓋴 𓐍 𓂋 𓀒 | fell (trees, enemies) |  
 𓋴 𓐍 𓂋 𓏜 𓄡 𓏏 𓏤 | though |  

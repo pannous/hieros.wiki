@@ -25,7 +25,7 @@
 
 [[𓎟]] 𒉺𒀭𒆪𒍑 pa-an-ku-uš pankal pan/all 𓎟𓎡𓎢  
 
-[[𓋁]] Lebanon Levante Left Hand 𓇋𓄿𓃀𓊡 ⋍ 𓋁𓃀𓏏𓊡  
+[[𓋁]] Lebanon Levante Left Hand 𓇋𓄿𓃀𓊡 ∼ 𓋁𓃀𓏏𓊡  
 
 [[𓏅]] 𓏏 𓈙 𓏤 𓈅 𓈉||(locality) Lebanon| Phonitia vs Frontier  
 
@@ -41,7 +41,7 @@
 
 𓃀 𓂝 𓀁||abundance (as deity)|[PAN](https://en.wikipedia.org/wiki/Pan_(god)) πᾶν Poly Viel Vieh (Ram-God) ⇔  
 
-𓃝 [[BA]] : PAN ⇔ 𓄅 𓄆 𓎷 ⇔ 𓃝 ⋍ Amon, Amun, Min, akMAN = PAN [[𓂸]][[𓂺]]  
+𓃝 [[BA]] : PAN ⇔ 𓄅 𓄆 𓎷 ⇔ 𓃝 ∼ Amon, Amun, Min, akMAN = PAN [[𓂸]][[𓂺]]  
 
 𓎸𓃝 𓎸𓅓𓏲        𓇍𓆎𓅓𓁸||'Khnum' Can.m.un @ Akhmim (Panopolis)  
 

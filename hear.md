@@ -34,7 +34,7 @@ to listen, to ponder
 
 𓄔 аҳара ɑħɑrɑ a'hear < 𓇥𓂋𓆓𓄔 Ohr < yuri <  ყური qˀuri ყერი q̇eri Gehör, Ohr  
 
-#AUDIRE hear 𔑒 ⋍ 𓇥𓂋 ?  
+#AUDIRE hear 𔑒 ∼ 𓇥𓂋 ?  
 
 𓋴 𓅓 𓄔 სმენა smena semaⁿᵗ [[sense]]  [𓄣](https://github.com/pannous/hieros/wiki/%F0%93%84%A3) 𓏤 [[mind]]  
 
@@ -77,10 +77,10 @@ hear: 𓋴𓂸𓏏𓄔 sentir @ Catalan +++ > শোনা (śona) sonar ++
 hear: 𓋴𓂸𓏏𓄔 sent:oir @ Catalan < hear𓄔  
 hear: 𓋴𓂸𓏏𓄔 sent> eşit.[[mek]]  
 hear: 𓋴𓂸𓏏𓄔 sent/sonate < sound  
-hear: 𓋴𓂸𓏏𓄔 सुनना sunnā ⇔ sinnen ⋍  
+hear: 𓋴𓂸𓏏𓄔 सुनना sunnā ⇔ sinnen ∼  
 hear: 𓋴𓅓𓂸𓏏𓄔 שָׁמַע shamá' ⇔ shame [𓂸](𓂸)  
 hear: 𓋴𓅓𓂸𓏏𓄔 > чу́вам čúvam > ሰማ säma  
-hear: 𓋴𓅓𓂸𓏏𓄔 > 𓊃𓆓𓅓𓄔 | ⲥⲱⲧⲉⲙ ⋍ sentem?  
+hear: 𓋴𓅓𓂸𓏏𓄔 > 𓊃𓆓𓅓𓄔 | ⲥⲱⲧⲉⲙ ∼ sentem?  
 hear: 𓋴𓅓𓂸𓏏𓄔 شنیدن šenidan  
 
 
@@ -97,7 +97,7 @@ hear: 𓋴𓅓𓂸𓏏𓄔 شنیدن šenidan
 
 deprecated:  
 𓋴 𓆷 𓄿 𓀃||pray (to)|spähen ⇔ spy  
-𓋴 𓃀 𓇋 𓀏||rebel|spy s'bassa ⇔  𓋴𓂸𓏏𓄔 ⋍ spitzel ?  
+𓋴 𓃀 𓇋 𓀏||rebel|spy s'bassa ⇔  𓋴𓂸𓏏𓄔 ∼ spitzel ?  
 𓋴𓅓𓂸𓏏𓄔 Szameit? Schmidt esprit  
 𓋴 𓅓 𓂸 𓏏 𓄔 > чу́вам (čúvam) ⇔ Schwanen? 𓂸  
 sent ⇔ sondieren  
@@ -105,7 +105,7 @@ sent ⇔ sondieren
 <?> Stimme < 𐍃𐍄𐌹𐌱𐌽𐌰 stibna, “voice” στόμα stóma, “mouth” Stephane phone > stumm!  
 
 
-102	to hear	*klew-o-* Klang clever<claw? Kluft⋍votze		klevet	klywes	clywed	cluin, clois,cluinn	cluin, clasht  
+102	to hear	*klew-o-* Klang clever<claw? Kluft∼votze		klevet	klywes	clywed	cluin, clois,cluinn	cluin, clasht  
 
 <?> Stimme < 𐍃𐍄𐌹𐌱𐌽𐌰 stibna Stephane phone > stumm!  
 

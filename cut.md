@@ -34,7 +34,7 @@
 
 𒋻 qud, qut, kud, kut [[cut]] 𒋻𒄑 nakiṣ ≈ 𒈾𒆜 nakaṣ "cut off neck"  𒀫𒋻 castrate !  
 
-𓌪 ⋍ [[𓌫]] 𓌨 katá ⇔ 󴜧 󴜨 󴜩 󴜪 󴜫 󴜬 󴜭 cut, knife, grind  
+𓌪 ∼ [[𓌫]] 𓌨 katá ⇔ 󴜧 󴜨 󴜩 󴜪 󴜫 󴜬 󴜭 cut, knife, grind  
 
 𓌪 𓋴 @ 󴙮 󴙯 󴙰 󴙱 󴙲 󴙳 󴙴 󴙵 󴙩 󴙪 󴙫 󴙭 󴙬 Schnitt *snidiz* PIE √sneyt- (“to cut”)  
 
@@ -115,9 +115,9 @@ over a thousand words with √CUT root, with sub-clusters in all [[Eurasian]] la
 
 𓈙 𓎡 𓂋 𓇋 𓇋 𓐬 𓀀 | coiffeur | √sker = cut  
 𓈙 𓂝 𓀜 | cut off, cut up, cut down, hew (ship) | shop = chop +++  
-𓈙 𓂝 𓂧 𓄬 𓌪 𓂡 | cut, cut off, cut down | ⋍ scheid / schneid / [[separate]] +++  
-𓈙 𓂝 𓂧 𓌪 𓀜 | cut, cut off, cut down | ⋍ scheid / schneid / separate +++  
-𓈙 𓂝 𓂧 𓌪 𓂡 | cut, cut off, cut down | ⋍ scheid / schneid +++  
+𓈙 𓂝 𓂧 𓄬 𓌪 𓂡 | cut, cut off, cut down | ∼ scheid / schneid / [[separate]] +++  
+𓈙 𓂝 𓂧 𓌪 𓀜 | cut, cut off, cut down | ∼ scheid / schneid / separate +++  
+𓈙 𓂝 𓂧 𓌪 𓂡 | cut, cut off, cut down | ∼ scheid / schneid +++  
 𓈙 𓂝 𓏴 𓌏 | cut off, cut up, cut down, hew (ship) |  
 𓈙 𓈖 𓈙 𓏴 𓂡 | tear up (papers) | schnschen / schnipp,schnapp,schnupp,schnitt schneiden / ⇔  
 
@@ -165,7 +165,7 @@ SICKLE 𓌛 𓌜
 scalp 𓋴𓌳𓁸 side  
 …  
 cheat [[𓂿]]  
-Schnitt 𓍲𓈖𓏌𓏲𓁸 #snt 𓌫 ⋍ 𓌪 semit/2? /三?  
+Schnitt 𓍲𓈖𓏌𓏲𓁸 #snt 𓌫 ∼ 𓌪 semit/2? /三?  
 SHEAR 𓊃𓐍𓌪  => [[hair]]  
 Schere 𓌫 shear [marschier](𓌬) [[𓌬]][[𓈝]][[𓊄]] ⇔ moztu metz [[mace]]  
 
@@ -179,7 +179,7 @@ Schneide [[Scheide]] sheat sheathe 𓄞
 𓈙 𓂝 𓏴 𓌏 | cut off, cut up, cut down, hew (ship) | [[chop]] (chips/ships) ⇔ কুঠাৰ kuthar 𓌏  
 
 𓋴 𓆑 𓏏 𓅱 𓌪 𓂝 𓀀 | butcher | slátrari𓆑 Schlachter ++++ Schnitzer Schnitta Günther? slager𓆑  
-𓋴 𓆑 𓏏 𓌪 | sacrifice | schneid schitt Schlacht-Opfer sacrifice ⋍ s-f-th 𓋴 𓆑 𓏏 <<<  
+𓋴 𓆑 𓏏 𓌪 | sacrifice | schneid schitt Schlacht-Opfer sacrifice ∼ s-f-th 𓋴 𓆑 𓏏 <<<  
 
 𓐍 𓃀 𓊃 𓅱 𓏏 𓁸 | beard | ⇔ [[carve]] vs זָקָן zakán γένι géni γενειάδα schneider  
 
@@ -203,7 +203,7 @@ qáṭaʿa  قطع
 काटना kāṭnā  
 ਕੱਟਣਾ   کاٹنا kāṭnā  
 cut  കോത് /koːt̪ɨ̆/  కోయు kōyu    வெட்டு ᶝveṭṭu koithu  
-Çatalhöyük ⋍ [[ge]][[teil]]ter Hügel Cut-Tal-Hügel (cut/fork [through] hill)  
+Çatalhöyük ∼ [[ge]][[teil]]ter Hügel Cut-Tal-Hügel (cut/fork [through] hill)  
 KtLL ⇨ kill qátala qatel קטל  
 küt  
 kud  
@@ -229,7 +229,7 @@ chutu
 𓎡 𓏏 𓏏 𓅪  
 cute	🗸	छोटा choṭā 	کوچک kuchak 	ছোট choṭo 	picino	🗸?	cino 	хурд 	biçûk پچوک pechuk 	ਛੋਟਾ 	چھوٹا choṭā 	सानो 	qıtek  
 short 	cut, skort, kurtx	🗸	संक्षिप्त sankshipt 	کوتاه kutåh 	বেঠে beṭhe 	Short, kurtx	🗸🗸	skurto 	кӯтоҳ 	kurt 	کال kal 	ਮਧਰਾ 	مختصر mukhtsar 	छोटो 	kılm  
-bite 	cut	⋍🗸	काटना kāṭnā 	گزیدن gazidan 	কামড়ানো kamṛano 			dindalel 	газидан 	gestin 	دَئیشتِن da'ishten 	ਵੱਢਣਾ 	کترنا kaṭarnā 	टोक्नु 	baziten  
+bite 	cut	∼🗸	काटना kāṭnā 	گزیدن gazidan 	কামড়ানো kamṛano 			dindalel 	газидан 	gestin 	دَئیشتِن da'ishten 	ਵੱਢਣਾ 	کترنا kaṭarnā 	टोक्नु 	baziten  
 small 	cute, shorta, niao!	alpa 		choṭā 			choṭā 	nānũ 	lahān 	xoru 	choṭ 	cino  
 short 	cute, short	hrasvá 		choṭā 			madharā 	ṭū̃kũ 	choṭā 	suti, sapor, somu as 	beṭhe 				skurto  
 to cut 	kaṭṭaṇā kappen	kṛntáti 		kāṭnā 			kaṭṭaṇā 	kāpvũ 	kāpṇe 	kota 	kaṭa 				shinel  
@@ -256,11 +256,11 @@ ut < hit < weṭ < wwəŧ < gʷt 𓎡 𓏏 𓎡 𓏏 𓏴 𓂡 hit < [[cut]] ⇔
 𓈘 𓈅 𓏤       canal, artificial lake  
 𓄞 𓂧 𓈘 𓈅 𓏤       artificial lake   Shad al Arab  ⇔  
 𓄞 𓂧 𓀜       cut out, take away, remove, dig, rescue, salvage    √cut schütten / scheiden  
-𓈙 sea شط Shatt⋍river  
-𓎛 𓆰 𓈖 𓏏 𓈙       swampy lake, watercourse    chemp ⋍ swamp / ⇔ / Kanal! :  
+𓈙 sea شط Shatt∼river  
+𓎛 𓆰 𓈖 𓏏 𓈙       swampy lake, watercourse    chemp ∼ swamp / ⇔ / Kanal! :  
 𓎛 𓆰 𓈖 𓏏 𓏯 𓈘 𓈇       swampy lake, watercourse  
 
-# ⋍ slaughter
+# ∼ slaughter
 𓋴 𓆑 𓏏 𓌪 𓀜 | slaughter | 𓆑 > lui lach  
 𓊃 𓆑 𓏏 𓌪 𓀜 | slaughter | Schnitt ⇔ [[cut]]  
 𓈙 𓂝 𓏏 𓌪 𓏥 | slaughter | 𓂝 > L (Elle)  

@@ -9,7 +9,7 @@ see, sea, look, lake
 𒂗𒉡𒂷;𒂗·𒉣;𒂗𒉡𒌦;𒂗𒉡𒂦;𒂗𒌦𒂷 Eunuch [[guard]]  
 
 𐌽𐌹𐌿𐌷𐍃𐌴𐌹𐌽 nachsehen ansehen anäugen vinayen निगाह करना nigāh karnā  نگاه کردن negâh kardan  
-𐌱𐌹𐌽𐌹𐌿𐌷𐍃𐌾𐌰𐌽 benιuḫsɕen beneugsen ⋍ 𓈖 𓍇 𓏌 𓁹 benäugen beneigen abneigen abwägen  
+𐌱𐌹𐌽𐌹𐌿𐌷𐍃𐌾𐌰𐌽 benιuḫsɕen beneugsen ∼ 𓈖 𓍇 𓏌 𓁹 benäugen beneigen abneigen abwägen  
 
 𓈖 𓍇 𓏌 𓁹 | see, look | nigaristan нигаристан نگریستن negaristan نیشتن niyašten нигоҳ кардан nigoh kardan angalia  
 𓈖 𓍇 𓏌 𓁹 | see, look | NADZAR : 𐌽𐌹𐌿𐌷𐍃𐌴𐌹𐌽𐍃 𐌱𐌹𐌽𐌹𐌿𐌷𐍃𐌾𐌰𐌽 ნახვა naxva nlooks 𐌹𐌿𐌷𐍃𐌾 > נִרְאָה nir'á  

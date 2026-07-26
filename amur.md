@@ -7,7 +7,7 @@
 
 𓌻 𓂋 𓄈 𓏏 𓆱 | throat  
 𓌻 𓂋 𓇋 𓆱 tower (sounding-pole)  
-𓌻 𓂋 𓅱 | ⋍ tree  
+𓌻 𓂋 𓅱 | ∼ tree  
 𓇋 𓌻 𓂋 𓄔 | “deaf” | أَطْرَش ʾaṭraš  
 𓌻 𓂋 𓅱 𓇋 𓇋 𓏏 𓏮 | dear-ones  
 𓌻 𓂋 𓅱 𓈉 | desert  
@@ -25,7 +25,7 @@
 𓌸 Hebel  أَحَبَّ ʾaḥabba حب ḥabb  אָהַב [l](le)'aháv love  
 𓌸 Hacke 𓌸𓂋 [[ha]][q̇war](https://en.wiktionary.org/wiki/%E1%83%A1%E1%83%98%E1%83%A7%E1%83%A3%E1%83%90%E1%83%A0%E1%83%A3%E1%83%9A%E1%83%98) < ፍቅር fəḳr affection  
 𓌸 Hacke ma.hacken [mögen](moye) 𓌸 מעדר má'ger মগৰ mogor 𓆊 möge® ⲙ.ⲉ. ♡  
-𓌸 ⋍ 𓌻 ⋍ 𒈥 ⋍ 𒉿𒊒  pi-ru > pilu “plough” ⇔ philie 𓌸𓂋 polygamous (gram [[𓂋]])  
+𓌸 ∼ 𓌻 ∼ 𒈥 ∼ 𒉿𒊒  pi-ru > pilu “plough” ⇔ philie 𓌸𓂋 polygamous (gram [[𓂋]])  
 
 𓌸𓂋 𒈪𒄫 mi-gir favour(ite)  
 
@@ -57,14 +57,14 @@ dj
 𓌸[[𓂋]]𓏏 ሚስት mist mistress, γαμετή gametḗ Gemahlin, δάμαρ dámar Dame ⇔ Marianik™  𓅓 𓂝 𓎛 𓆰 𓈖 𓎡 𓀀 companion मित्र mitra 𐎷𐎰𐎼  
 𓌻 mAUR [𓏠](𓏠) mun [𓃓](𓃓) vs  
 𓌻 tAUR 𓃓=𓌻𓂋𓂺 throat 𓌻𓂋𓄈𓏏𓆱 tow:täuen  
-𓌸 𓌻⋍𓁹[moyer](𓁹)  
+𓌸 𓌻∼𓁹[moyer](𓁹)  
 𓌸 𐀄 Linear-B Letter 'U' 𐀄𐀈𐀫 = u.do.ro : hydro / [[water]]  ⇔ hOE/ter mwA.ter [[𒀀]]  
-𓌸 mariam ⋍ [[𒈾]][[𒊏]][[𒄠]] naram:  
+𓌸 mariam ∼ [[𒈾]][[𒊏]][[𒄠]] naram:  
 𒀭𒈾𒊏𒄠𒀭𒂗𒍪: Na-ra-am DSîn, meaning "Beloved of the Moon God Sîn"  
 
 ⲙⲉⲧⲉⲣϧⲁⲉ “want” late [[PSM]]  
 
-𓏠 𓈖 𓇋 𓐪 𓊛 | moor (ship), marry (to), attach (to), endow (with) | mend marnel = mooring ⋍ marrying  
+𓏠 𓈖 𓇋 𓐪 𓊛 | moor (ship), marry (to), attach (to), endow (with) | mend marnel = mooring ∼ marrying  
 𓌻 𓂋 𓍢 𓂡 | bind | amarrar amarrer from Dutch aanmeren moor ⇔ मव्यति mavyati  
 𓌻 𓂋 𓍢 𓋳 | bind | atar aptar aptāre täuen  
 

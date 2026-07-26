@@ -5,7 +5,7 @@
 
 𓋴 𓐍 𓂋 𓏏 𓍼 𓏤 | roll (of papyrus) | scrit scrolt  
 
-𓆭 ⋍ 𓐬 script ⇔ (s)kreybʰ *(s)ker “to cut” scratch ⇔ Schere ⇔ Schnitt  
+𓆭 ∼ 𓐬 script ⇔ (s)kreybʰ *(s)ker “to cut” scratch ⇔ Schere ⇔ Schnitt  
 
 𓍿 𓂋 𓏏 𓆭 | willow | [[𒁍]] willow 𒁍 SÍR [[𒁾]]𒁍  
 
@@ -18,7 +18,7 @@
 𓏞 𓏟  ≈ 𓋴 + 𓈙 + 𓐍 𓇳 + 𓏌 + 𓇅 𓌉 𓎘 𓆸 / 𓇊 𓇉 𓇇  
 
 
-The ft/pt ending is matched in διφθ ⋍ script [[ι]] ?  
+The ft/pt ending is matched in διφθ ∼ script [[ι]] ?  
 𓏛 𓏏 𓏤𓏤 | book | [[𒋰]][[𒁾]] διφθέρᾱ diphthérā “prepared hide, leather, tablet” 𐀇𐁇𐀨 di-pte-ra  διψάρα dipsára  
 𓅷 𓅱 𓍼 | book | पुस्तक pustaka <  𐎱𐎺𐎿𐎫𐎠 pavastā पवस्त pavasta  
 
@@ -28,14 +28,14 @@ The ft/pt ending is matched in διφθ ⋍ script [[ι]] ?
 𓋴 𓃀 𓇼 | scolars | script? speculators sophists specialist √spectate [[sophie]] speaking speech ⇔ savoir savant  
 
 𓂧 𓂋 𓆑 𓏯 𓏜 | script | draft √[[draw]]< [[drag]]  
-𓂧 𓂋 𓆑 𓏯 𓏜 | script | chiropt ⋍ script ⇔ скица skica Skizze sketch σχέδιος skhédios suddenly, off-hand  
+𓂧 𓂋 𓆑 𓏯 𓏜 | script | chiropt ∼ script ⇔ скица skica Skizze sketch σχέδιος skhédios suddenly, off-hand  
 𓂧 𓂋 𓆑 𓏯 𓏜 | writing | writ 𓆑𓂋𓂧  [[reverse]]  
 𓆓 𓂋 𓏛 𓏯 𓆑 | writing, script, title deeds | srit : script  
 𓏏 𓂋 𓇋 𓆴 𓆰 | reed | ðreed ➙ thread, draft, script, read  
 
 
 𓊃 𓎡 𓂋 𓆭 𓂸||decorate, adorn| δecoratre* > decorate decoratus decorare ⇔ dignity ⇔ derechia (right) *déḱos* deḱ take  
-𓊃 𓎡 𓂋 𓆭 𓂸||decorate, adorn| ⋍ զարդարել zardarel 𓊃𓎡⋍zc⋍ch⋍𓊃⋍z  
+𓊃 𓎡 𓂋 𓆭 𓂸||decorate, adorn| ∼ զարդարել zardarel 𓊃𓎡∼zc∼ch∼𓊃∼z  
 𓊃 𓎡 𓂋 𓆭 𓂸||decorate, adorn| 'zcier' : zieren  
 𓈙 𓎡 𓂋 𓆭 𓏪  ||panoply| decorate, Schicker ++ DE > sieren@Dutch  
 𓄡 𓎡 𓂋 𓐬 𓐬 𓐬||panoply, insignia, ornaments| δkr sacred scripts  
@@ -84,7 +84,7 @@ The ft/pt ending is matched in διφθ ⋍ script [[ι]] ?
 
 
 𓊪 𓄡 𓂋 𓏏 𓄲 𓏛 𓏥 | prescription, remedy | 'poscritturn ! PRESS #pXr ➙ / prescription! ++++  
-𓊪 𓄡 𓂋 𓏏 𓄲 𓇳 | transitory state (description of life) | peri… proto… apo… poscrituon ⋍ position  
+𓊪 𓄡 𓂋 𓏏 𓄲 𓇳 | transitory state (description of life) | peri… proto… apo… poscrituon ∼ position  
 
 𓈙 𓊃 𓐟 𓄿 𓏲 𓄃 𓏛 𓏥 | (medical) prescription | syspa säätäminen  prescription?  
 
@@ -120,7 +120,7 @@ The ft/pt ending is matched in διφθ ⋍ script [[ι]] ?
 ⲉϧⲟⲩⲛ 	 give in,inscribe name  
 
 𓇓 𓏏 𓈖 𓂝 𓈖 𓏞 𓀀 | king's record scribe |  
-𓊃 𓈙 𓏜 | scribe | ⋍scribe / Zeichner  
+𓊃 𓈙 𓏜 | scribe | ∼scribe / Zeichner  
 𓊃 𓈙 𓏞 𓏝 | write, inscribe, paint, draw, enrol (troops) |  
 𓊵 𓏏 𓊪 𓅱 𓏛 𓏥 | | pashahu pshakha to be at rest, *PEACE! / nihtu = peace/rest / nixtu / "Hotep" is a commonly used greeting in Afrocentric circles. / A term with negative connotation used to describe individuals who infuse Afrocentric teachings with pseudoscience, sexism, and homophobia. lolwut?  
 
@@ -134,7 +134,7 @@ an inscribed object bearing my name 𓇑
 𓋴 𓆼 𓀁 זְכַרְיָה zəḵaryā זכר "remebered" 𓋴 𓇋 𓎛 𓃶 saḫa sacret "good" ⇔ scribe script  
 
 𓂧 𓂋 𓆑 𓏯 𓏜 | script | draft √[[draw]]< [[drag]]  
-𓂧 𓂋 𓆑 𓏯 𓏜 | script | chript ⋍ script ⇔ скица skica Skizze sketch σχέδιος skhédios  
+𓂧 𓂋 𓆑 𓏯 𓏜 | script | chript ∼ script ⇔ скица skica Skizze sketch σχέδιος skhédios  
 𓆓 𓂋 𓏛 𓏯 𓆑 | writing, script, title deeds | qriƒt srit : script  
 
 

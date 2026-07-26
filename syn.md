@@ -18,7 +18,7 @@
 总 zǒng sum
 前 qián [[fore]] [[front]]
 
-ϫⲓⲛ- ⋍ -ing  
+ϫⲓⲛ- ∼ -ing  
 
 ϫⲓⲛ- Common SYN- CON- !!! ϥⲟϫ TAN.ZEN [tha[in]+ä(n)+syn]  
 ϫⲓⲛⲉⲣⲁⲙⲁⲗⲏϫ 	 embracing  

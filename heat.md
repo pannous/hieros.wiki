@@ -25,7 +25,7 @@
 𓏏 𓍔 𓄿 𓏲 𓊮 𓏪 | heat | temperen  
 
 𓌦 𓏏 𓐍 𓏴 𓀜 | weave | сотка́ть sotkátʹ  
-𓋴 𓏏 𓍔 𓄿    | weave | сотка́ть sotkátʹ  (𓍔 ⋍ 𓏘 𓏏 q.t)  
+𓋴 𓏏 𓍔 𓄿    | weave | сотка́ть sotkátʹ  (𓍔 ∼ 𓏘 𓏏 q.t)  
 
 
 𒉡𒄩𒁴𒈬 nu ḫa-tim-mu | cook | nuḫa…  ⲛⲥⲁϩϯ en[[heat]]mer 𓐍 𓏏 𓊮  

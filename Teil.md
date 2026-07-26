@@ -30,7 +30,7 @@ Teil [[2]] [[dual]] entzwei
 [[𓍸]] demi δemi σemi semi (halb) schnitt[𓍷](𓍷)  
 𓏏 [[Teil]][[ma]]  [[time]] to till  
 𓏏 Teiler => tall  
-𓏏 Teiler 𓌕 = 𒋾 TI 𒈧 تیر তীর tīr ⋍ 𓄝 tuer  
+𓏏 Teiler 𓌕 = 𒋾 TI 𒈧 تیر তীর tīr ∼ 𓄝 tuer  
 𓏏 teilen = tell tales 𐌲𐌰𐍄𐌴𐌹𐌷𐌰𐌽  
 𓏏 Teller dish  
 𓏏 𐌲𐌰𐌳𐌰𐌹𐌻𐌾𐌰𐌽 geteilt [[Çatalhöyük]] çatal "fork" [[cut]]lery  
@@ -55,7 +55,7 @@ Gothic
 𐌲𐌰𐌲𐌰𐍄𐌹𐌻𐍉𐌽	gegatιlen	gatιle	geteilt? co...?	join,together,connect  
 𐌲𐌰𐌳𐌰𐌹𐌻𐌾𐌰𐌽	gedaιlɕen	daιle	geteilt, teilen	distribute,divide,partition  
 𐌲𐌰𐍄𐌰𐌹𐍂𐌰𐌽	getaιren	taιre	√Troy=Tyre zerteilen	destroy,violate,ruin  
-𐌲𐌰𐍄𐌴𐌹𐌷𐌰𐌽	geteιḫen	teιḫe	gezeigen, teilen, tell <⋍⋍	show,shew,tell,report,preach  
+𐌲𐌰𐍄𐌴𐌹𐌷𐌰𐌽	geteιḫen	teιḫe	gezeigen, teilen, tell <∼∼	show,shew,tell,report,preach  
 𐌲𐌰𐍄𐌹𐌻𐍉𐌽	getιlen	tιle	geteilen? erzielen ^	achieve,obtain  
 𐌳𐌰𐌹𐌻𐌾𐌰𐌽	daιlɕen	daιle	teilen++	divide,share,distribute  
 𐌳𐌹𐍃𐌳𐌰𐌹𐌻𐌾𐌰𐌽	desdaιlɕen	disdaιle	distill, teilen	divide,split up  

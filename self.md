@@ -4,8 +4,8 @@
 𒐼𒀀 𒌅 saˡaᵇtu selbst, self  ☑
 
 𓆓𓆑𓊃  
-𓆓𓆑 εαυτός (el) [ε](ε)aˡftós ⋍ selvt selbst sebstvo < si-próprio  
-𓆓𓆑 δφ ⋍ self / δψ selbst'n / sel[ber](𓆑)  себя́ sebjá себе́ sebé собо́й sobój  
+𓆓𓆑 εαυτός (el) [ε](ε)aˡftós ∼ selvt selbst sebstvo < si-próprio  
+𓆓𓆑 δφ ∼ self / δψ selbst'n / sel[ber](𓆑)  себя́ sebjá себе́ sebé собо́й sobój  
 𓆓𓆑 स्वयं svayam self сам 𓆓[[𓊃]] sam ⇔ same  
 𓆓𓆑 自身 じしん jíshin 자신 ja[sin](𓆑)  
 𓆓𓆑 自我 zìwǒ  <> uz Turkic: "own, self"

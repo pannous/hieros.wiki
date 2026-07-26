@@ -16,7 +16,7 @@
 𓎛 𓆑 𓄿 𓅂 | snake|hsnatter حَنَش ḥanaš  
 𓎛 𓆑 𓄿 𓅂 | snake|curve [[KUR]] ⇔ python!  
 
-𓈎 𓄿 𓃀 𓅱 𓄲 𓏥 | coils (of snake)| Kurven ⋍ coils калм kalm @ Ossetian < Skythian  
+𓈎 𓄿 𓃀 𓅱 𓄲 𓏥 | coils (of snake)| Kurven ∼ coils калм kalm @ Ossetian < Skythian  
 𓈎 𓄿 𓃀 𓅱 𓆙 𓆙 𓆙 | coils (of snake)|quair.bent3 > serpent  
 𓍿 𓊪 𓎛 𓏏 𓉐 | cavern, hole (of snake)|covert : cavern ++  
 
@@ -53,7 +53,7 @@ duːša @ Brahui	𓆓 𓂧 𓆑 𓆙!! dužan 'sting' or Sanskrit dūṣa- 'pois
 𓊃 𓈖 𓆑 𓅱 𓂐 sangue (blood)  
 
 𒋛𒊒 	si-ru serpent #šerah  
-𒋛𒊒 	snake ⇔ #nerah ⋍ #nirah < *neh1-tr-ah2* natter  
+𒋛𒊒 	snake ⇔ #nerah ∼ #nirah < *neh1-tr-ah2* natter  
 
 𓈖 𓊃 𓂋 𓏏 𓆘 | royal serpent|Nacar𓏏 > natter, nagar=snake@I18N +++  
 𓈖 𓋴 𓂋 | royal serpent|snákur Nager=snake@PIE नाग nāgá נָחָשׁ nakhásh nyoka@Bantu anguis  
@@ -95,6 +95,6 @@ duːša @ Brahui	𓆓 𓂧 𓆑 𓆙!! dužan 'sting' or Sanskrit dūṣa- 'pois
 
 𓃹 𓈖 𓈙 [[𓍄]] | sledge|sanish < snake (in Altai) szán  
 
-𓂋 𓂋 𓎡 𓎡 𓆙 | snake|(sic) [[ortho]] 𓂋=os 𓂋𓂋=osn (plural) ⋍ syn  
+𓂋 𓂋 𓎡 𓎡 𓆙 | snake|(sic) [[ortho]] 𓂋=os 𓂋𓂋=osn (plural) ∼ syn  
 
 𓎡 𓄿 𓅱 𓇆   կանաչ 	kanačʿ kɑˈnɑt͡ʃʰ greens™ 	𓇅 𓆓 𓏛 <> [[snake]] 

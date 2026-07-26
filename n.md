@@ -31,7 +31,7 @@
 𜪜  𜪕 •boat / kahn   𓊪/口  
 𜪜  𜪕 •path / course 𓊪/口  
 𜝁  𜜤 •nau 𐊵 N @ Carian 𓈖  
-𜝁  𜜤 [[Rhein]] *ruŋ ⋍ ruuŋ ⋍ ruəŋ “river” > Vietic *k-roːŋ “river”  ကြုၚ် krɜŋ “creek” sông  
+𜝁  𜜤 [[Rhein]] *ruŋ ∼ ruuŋ ∼ ruəŋ “river” > Vietic *k-roːŋ “river”  ကြုၚ် krɜŋ “creek” sông  
 𜝁  𜜤 river fork, mouth, delta?  
 𜤼  𜤻 ≈ 𜎂𜎂𓌹𜎂𜎂 𓈗 mar •Marine given the water connection, mr+n  
 𜤼 ≈ 𜎂𜎂𓌹𜎂𜎂 Apin ≈ 𓎛 𓃀 𓃀 𓈅 𓈗 h₂ep-  ( 𒀳 )  

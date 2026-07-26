@@ -20,9 +20,9 @@ http://www.heritageinstitute.com/zoroastrianism/reference/herodotus_histories5.h
 
 We postulate that [[KUR]][[TAN]] KUR[[KAN]] KUR[[MAN]] was a prominent [[PIE]] ethnonym and all the following ethnics are an echo of this [[ethnonym]] and are related in the sense that they all belonged to the Indo-Germanic / Indo-Arian branch of our [PIE](PIE):  
 
-𓐍𓂧𓊛 [North](north) ⋍ **Kurd** => specific ethnonyms of many more or less related PIE 'northeners':  
+𓐍𓂧𓊛 [North](north) ∼ **Kurd** => specific ethnonyms of many more or less related PIE 'northeners':  
 
-[Kurd](https://en.wikipedia.org/wiki/Kurds) | 𓐍𓏏𓍔𓄿𓌙 [[𒄩]][[𒋾]] ḫatti⋍[Hittite](https://en.wikipedia.org/wiki/Hittites) | [CARIAN](https://en.wikipedia.org/wiki/Carians) | KRK greek| Cretans |𓅻[[Goth]] | Ghat |  [Gudea](https://en.wikipedia.org/wiki/Gudea) | [Gutes](https://en.wikipedia.org/wiki/Gutian_people)| [Kassite](https://en.wikipedia.org/wiki/Kassites) | Kel[ten](tan) | [Celts](https://en.wikipedia.org/wiki/Celts) |  [Gauls](https://en.wikipedia.org/wiki/Gauls) and the tiny diaspora of [Geats](https://en.wikipedia.org/wiki/Geats)  
+[Kurd](https://en.wikipedia.org/wiki/Kurds) | 𓐍𓏏𓍔𓄿𓌙 [[𒄩]][[𒋾]] ḫatti∼[Hittite](https://en.wikipedia.org/wiki/Hittites) | [CARIAN](https://en.wikipedia.org/wiki/Carians) | KRK greek| Cretans |𓅻[[Goth]] | Ghat |  [Gudea](https://en.wikipedia.org/wiki/Gudea) | [Gutes](https://en.wikipedia.org/wiki/Gutian_people)| [Kassite](https://en.wikipedia.org/wiki/Kassites) | Kel[ten](tan) | [Celts](https://en.wikipedia.org/wiki/Celts) |  [Gauls](https://en.wikipedia.org/wiki/Gauls) and the tiny diaspora of [Geats](https://en.wikipedia.org/wiki/Geats)  
 
 Herodotus recorded that Carians themselves believed to be aborigines of Caria but they were also, by general consensus of ancient sources, a maritime people before being gradually pushed inland.[5] Plutarch mentions the Carians as being referred to as "cocks" by the Persians on account of their wearing crests on their helmets;  
 
@@ -63,7 +63,7 @@ There might be other markers, if we can trust Herodotes and Egyptian depictions 
 
 Herodotus calls the Geti of Muntenia, Moldavia and the North of Bulgaria as well as the Dacians of the Carpathian Mountains "the bravest and the justest of all the Thracian tribes."  
 
-Several scholars, especially in the Romanian historiography, posit the identity between the Getae and their westward neighbours, the [Dacians](Dacians). Dutch ⋍ Deutsche ⋍ Gothen ⋍ Getae.  
+Several scholars, especially in the Romanian historiography, posit the identity between the Getae and their westward neighbours, the [Dacians](Dacians). Dutch ∼ Deutsche ∼ Gothen ∼ Getae.  
 
 Customs of the Getae 500BC:  
 They consider themselves ἀθανατίζοντες 'unsterblich'.  

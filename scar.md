@@ -7,7 +7,7 @@ Excessive PIE root *(s)ker- “turn” ⇔  circus “[[circle]]” and curvus �
 
 𒊬 ŠAR šakar šahar •[[SCAR]] scribe!  सब्ज़ sabz IE *sker-* ‘cut’  
 
-𓆭 ⋍ 𓐬 script ⇔ (s)kreybʰ scratch ⇔ Schere ⇔ schnitt  
+𓆭 ∼ 𓐬 script ⇔ (s)kreybʰ scratch ⇔ Schere ⇔ schnitt  
 
 𓋴 𓂋 𓈎 𓏏 𓆫 •sorqvioth skorpiós  
 

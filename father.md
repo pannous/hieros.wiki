@@ -102,7 +102,7 @@ I am your father.
 𓇋 𓏏 𓂞 𓀭 | Atum | [[father]] Adam  
 
 
-𓊪 𓅮 𓄿 𓏏 𓏮 𓏗 | (adj.) primaeval | proto ⋍poarty 𓊪 𓅮 𓄿 𓅱 𓏏 𓏗 𓀭 𓏥 PROTHEUS  
+𓊪 𓅮 𓄿 𓏏 𓏮 𓏗 | (adj.) primaeval | proto ∼poarty 𓊪 𓅮 𓄿 𓅱 𓏏 𓏗 𓀭 𓏥 PROTHEUS  
 𓊪 𓅮 𓄿 𓏏 𓏮 𓏗 | primaeval god, man of ancient family | Patriarch Vater Petrus  
 
 [[𓃅]] 𓇼 󳹖 #sꜣḥ Sahᵖ [Father of Gods](https://www.occult.live/index.php/Sah) Orion … ?

@@ -9,7 +9,7 @@ see [[KUR]]
 [[𒆢]] ḪABRUD [Karbeit](kar) KI x U 𒌋  
 [[𒆡]] KI x BAD  𒁁  
 [[𒆠]] KI®  
-[[𒋼𒀀]] ⋍ 𒋼𒀀 = 𒋼 𒀀  
+[[𒋼𒀀]] ∼ 𒋼𒀀 = 𒋼 𒀀  
 [[𓏌]] Urne < hurn < corban vs burn  
 
 

@@ -64,12 +64,12 @@ Definative reanalysis between
 # bud > wood
 𒇥 bu4 “wood”  
 
-# berry ⋍ [[fruit]] ⋍ flower™
-𒁍 púʳ פְּרִי pri in 𒅔𒁍 in-buʳ berry, fruit, flower 𓇬 𓈖 𓃀 | flower ( 𒅔 ⋍  
+# berry ∼ [[fruit]] ∼ flower™
+𒁍 púʳ פְּרִי pri in 𒅔𒁍 in-buʳ berry, fruit, flower 𓇬 𓈖 𓃀 | flower ( 𒅔 ∼  
 
 𓊃 𓈙 𓈖 𓆸   | flower | Susan™ 𓆸 > schön  
 𓇬 𓈖 𓃀 ᶴ'n-bʳ | flower | 𓇬 śysyn zusammen [[doubling]]  
-𒅔𒁍  ᶴin-buʳ | flower | 𓆸 ⋍ 𒅔  
+𒅔𒁍  ᶴin-buʳ | flower | 𓆸 ∼ 𒅔  
 
 [[𓆸]] flower phylo [[phyto]] bio … component not silent!  
 

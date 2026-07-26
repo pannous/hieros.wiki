@@ -26,8 +26,8 @@
 
 𓏏 𓏥 | (those who are in the ) egg |  
 
-𓋴 𓅱 𓎛 𓏏 𓆇 𓐎 | egg | Schwarte > Schale™ ⇔ Schutz 𐍃𐍅𐌰𐍂𐌳𐌿𐍃 sweard zwoord "skin" ++--⋍  
-𓋴 𓅱 𓎛 𓏏 𓆇 𓐎 | egg | svhta… ⋍ صدفة ṣadafa 𓆇 +++  ⇔ školjka scalp schelp 껍질 κέλυφος kéluphos !! খোল khol  
+𓋴 𓅱 𓎛 𓏏 𓆇 𓐎 | egg | Schwarte > Schale™ ⇔ Schutz 𐍃𐍅𐌰𐍂𐌳𐌿𐍃 sweard zwoord "skin" ++--∼  
+𓋴 𓅱 𓎛 𓏏 𓆇 𓐎 | egg | svhta… ∼ صدفة ṣadafa 𓆇 +++  ⇔ školjka scalp schelp 껍질 κέλυφος kéluphos !! খোল khol  
 𓋴 𓅱 𓎛 𓏏 𓆇 𓐎 | egg |  
 𓋴 𓅱 𓎛 𓏏 𓆇 𓐎 | egg | svkht > havgit 	Armenian ?  
 𓋴 𓅱 𓎛 𓏏 𓆇 𓐎 | egg | swrht > saiwar̃™ @ FIN  	šar̃ɣenčʸe sʸer̃el sar̃ʔʔnʸu  gvh > huevo +++  

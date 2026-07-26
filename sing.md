@@ -37,7 +37,7 @@ sun < gün ⇔ गाणे gāṇe غنى ḡanā ⇔ giana
 𓎛 𓎿 𓋴 𓀁 praise 𐌷𐌰𐌶𐌾𐌰𐌽 ha.singen  
 𓎛 𓎿 𓊃 𓏏 𓏜 praise 𐌷𐌰𐌶𐌾𐌰𐌽 / 𐌷𐌰𐌹𐍄𐌰𐌽  
 𓎛 𓋴 sing helsing™  
-𓎛 𓋴 gsanga ⇔ غَنَّى ḡannā (𓎛 wegen x⋍gs/garn/qarn/corn/sérn)  
+𓎛 𓋴 gsanga ⇔ غَنَّى ḡannā (𓎛 wegen x∼gs/garn/qarn/corn/sérn)  
 𓎛 𓋴 •trance ⇔ dance  
 
 𓎛 𓎿 𓋴 𓀁 | sing | ⇔ trubadur?  
@@ -65,7 +65,7 @@ Solasido ἀ[[ε]]ίδω YHWE Jodeln
 노래하다 noraehada 부르다 bureuda ⇔ nagar [[ra]]  
 
 chāng 猖 ⇔ [[hound]] vs krank  
-𓍿𓊃𓅓[[𓃡]] [czm](com) chien [[chain]] श्वान śvān canis 犬 quǎn ⋍ 大 dàg κύon kuon 狗 gǒun 矿车 kuàngchē 'die Hunte'  
+𓍿𓊃𓅓[[𓃡]] [czm](com) chien [[chain]] श्वान śvān canis 犬 quǎn ∼ 大 dàg κύon kuon 狗 gǒun 矿车 kuàngchē 'die Hunte'  
 
 𓐍 𓈖 𓂢 | clap (hands) | •krnats κρότος krótos klatsch,clap,…  𓈖:L xeno reading  
 𓐍 𓈖 𓂥 | play music | chant ++ ⇔ zimmer  

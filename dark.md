@@ -10,7 +10,7 @@ dare = dark night [[𓇰]] @ Hausa ⇔ dusk dawn
 
 𓋴 𓎡 𓎡 𓅱 𓇰 | darkness | kikilia!!  
 𓋴 𓎡 𓎡 𓅱 𓇰 | darkness | 𒂊𒌅𒌅 	ᵍe-ṭu-tu !  
-𓋴 𓎡 𓎡 𓅱 𓇰 | darkness | ⋍ σκοτία darkness ⋍ scοtia ! GR+++  
+𓋴 𓎡 𓎡 𓅱 𓇰 | darkness | ∼ σκοτία darkness ∼ scοtia ! GR+++  
 𓋴 𓎡 𓎡 𓅱 𓇰 | darkness | ⇔ obscure  
 𓋴 𓎡 𓎡 𓅱 𓇰 | darkness | 2•sk : dusk  
 𓋴 𓈖 𓎡 𓎡 𓅱 𓇰 |  darkness | 🌞 sinking  

@@ -7,11 +7,11 @@
 𒇯 DU₆ dais TI throne 𔖕 𔖔 𔑢 𓊌 #di'u 𒀭  
 
 𓊨 𓏏 𓉐 | seat, throne, place, grounds (of house), department, office, storehouse, position, rank of official |  
-𓈎 𓄿 𓇋 𓇋 𓏏 𓊩 | high throne | throyt throne@Troy ( 𓈎 TAR ⋍ QAR 𓏘 )  
+𓈎 𓄿 𓇋 𓇋 𓏏 𓊩 | high throne | throyt throne@Troy ( 𓈎 TAR ∼ QAR 𓏘 )  
 
 𒍝 thetraᵒⁿ ṣa wie si 四  𓀺 seat Stuhl стул 𓀻 in 𒄑𒄖𒍝 GUʳZA chaisse/seat/[[throne]]  
 
-[[𓏘]] QAR ⋍ [[𓈎]] TAR  
+[[𓏘]] QAR ∼ [[𓈎]] TAR  
 [[𒆪]] KUR ≠ [[𒂉]] DUR ⚠️  
 [[𓈍]] #xaʳ 𓏏·𜐟 ⇔ throne  
 [[𓈍]] crown [[𓎝]] ≠ throne 𓈍 ≈ 𓏏·𜐟 [[𓊩]] 𒄑𒆪  tânj tâj taç تاج tag tiara כ־ת־ר k-t-r kéter, “crown”  
@@ -43,7 +43,7 @@
 𓐍 𓈖 𓂧 𓅱 | throne | Krnten / Kan daen / Kanten / Kernten / Krönten / ⇔ ƒƒƒ Kandelaber, Kandare, candor  
 𓐍 𓈖 𓃭 𓄛 | reins | König! ← Kring!  
 
-𓈎 𓄿 𓇋 𓇋 𓏏 𓊩 | high throne | throyt throne@Troy ( 𓈎 TAR ⋍ QAR 𓏘 )  
+𓈎 𓄿 𓇋 𓇋 𓏏 𓊩 | high throne | throyt throne@Troy ( 𓈎 TAR ∼ QAR 𓏘 )  
 𓎼 𓏏 𓉐 | seat, throne | गडी gaḍī ⇔ court 𒄑𒆪 KURˢ كُرْسِيّ kursiyy  
 𓎼 𓏏 𓊩 | seat, throne | git ⇔ seat / cet ⇔ seat  
 𓎼 𓏏 𓏤 | seat, throne |  

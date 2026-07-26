@@ -37,7 +37,7 @@ Cicero on auspices: we run the risk of committing a crime against the gods if we
 Who could suppose that **frogs** had this foresight? And yet they do have by nature some faculty of premonition, clear enough of itself, but too dark for human comprehension.  
 
 pavatarchies / avl tarchunus  
-pava ⋍ 'Bube' puer : son  
+pava ∼ 'Bube' puer : son  
 
 
 ### Tarchis
@@ -70,20 +70,20 @@ Allumni alumnathe illuminate srsly?
 
 mixed inhumation and cremation rites (the proportion depending on the period), cremated ashes and bones might be put into an urn in the shapes of a house or a representation of the deceased. world beyond the grave, patterned after the Greek Hades[citation needed]. It was ruled by Aita, and the deceased was guided there by Charun, the equivalent of Death, who was blue and wielded a hammer. The Etruscan Hades was populated by Greek mythological figures and a few such as Tuchulcha, of composite appearance.  
 
-Heiden ⋍ **Hades** h**Aita**r* Osir 𓊨𓁹𓀭 Seer Vaides!!!  
+Heiden ∼ **Hades** h**Aita**r* Osir 𓊨𓁹𓀭 Seer Vaides!!!  
 Aitas wife is **Persipnei**, the Etruscan equivalent to the Greek **Persephone**, Hades wife  
 
 On one ash urn appears humanized Aita, bearded and fur-capped, about to lead away into the Underworld the man whose ashes were inside the box, and whose spirit is seen on the outside passing through the portal to the world beyond. He wears the pointed metal cap of a haruspex (Horusphex), a **seer**.[4]  
 
 ### Charun Xarun Xaru [Cherub](https://en.wikipedia.org/wiki/Cherub) 𓐍𓂋𓉐
-Xaru ⋍ Thor guarding HimmelsTor with Hammer, ferrying the dead (with oar)  
+Xaru ∼ Thor guarding HimmelsTor with Hammer, ferrying the dead (with oar)  
  pointed ears, snakes around his arms, and a blueish coloration symbolizing the decay of death.  
-𓌨𓊹𓅂𓀀 [Charun](https://en.wikipedia.org/wiki/Charun) 𓊻𓂋𓈉 ⋍ Seth Dog? 𓋴 𓏏 𓅓 𓐕 𓏏 𓈉  
+𓌨𓊹𓅂𓀀 [Charun](https://en.wikipedia.org/wiki/Charun) 𓊻𓂋𓈉 ∼ Seth Dog? 𓋴 𓏏 𓅓 𓐕 𓏏 𓈉  
 Has no Hell Hound [Cerberus](https://en.wikipedia.org/wiki/Cerberus) makaber Cer-Bär  
 but some [Gorgon](https://en.wikipedia.org/wiki/Gorgon)  
 [Charon](https://en.wikipedia.org/wiki/Charon) and Vanth (Venus) ψυχοπομπός, psycho'pompeis, literally meaning the "guide of souls": ferry(men) of Hades  
  horses, deer, dogs, whip-poor-wills, ravens, crows, owls, sparrows and cuckoos.  
-In some images he has enormous wings. He is also depicted as a large creature with snake-like hair,[2] a vulture's hooked nose, large tusks like a boar,[3] heavy brow ridges,[4] large lips, fiery eyes,[5] pointed ears[6] a black beard, enormous wings,[7] discolored (pale cream, bluish or greyish)[8] skin, and snakes around his arm.[9]  apotropaic ⋍ ab-törnend, sometimes on horseback (mare)  
+In some images he has enormous wings. He is also depicted as a large creature with snake-like hair,[2] a vulture's hooked nose, large tusks like a boar,[3] heavy brow ridges,[4] large lips, fiery eyes,[5] pointed ears[6] a black beard, enormous wings,[7] discolored (pale cream, bluish or greyish)[8] skin, and snakes around his arm.[9]  apotropaic ∼ ab-törnend, sometimes on horseback (mare)  
 ⇔ carryon xaru azur?  
 An Etruscan krater depicts Charun with Ajax or Achilles (left, cropped out) slaughtering Trojan prisoners.  
 Hammer swung at serpents attacking the deceased / hit the loser with a hammer to make sure he was dead  

@@ -18,7 +18,7 @@ emeĝarĝarₓ  (|KA×(ME.GAR.GAR.RA)|) Magierer
 𒆠𒅖𒌝 ki-iš-um kišum קֶסֶם kesem "magic" ≈ 𓆎𓅓𓊖 ?  
 
 𓆎 𓅓 𓏏 𓊖 Chemic Cometeor ⲙⲧⲁⲩ  
-ⲙⲧⲁⲩ (coptic ⋍ medjay) magic medicine  
+ⲙⲧⲁⲩ (coptic ∼ medjay) magic medicine  
 ⲙⲁⲍⲟⲥ ↔ ⲙⲁⲍⲓⲁ    magician  
 ⲉⲣⲙⲁⲍⲓⲛ ↔ ⲙⲁⲍⲓⲁ      to [[charm]] (•charmazin)  
 
@@ -46,7 +46,7 @@ emeĝarĝarₓ  (|KA×(ME.GAR.GAR.RA)|) Magierer
 [𓎂](𓎂)  
 
 
-𒊒𒅆 •spreche 𓂋𓂠 :  𒊒𒅆 … 𒀸 spreche … in ⋍ let…be…in, create!  
+𒊒𒅆 •spreche 𓂋𓂠 :  𒊒𒅆 … 𒀸 spreche … in ∼ let…be…in, create!  
 𒊒𒅆 •reiche 𓂋𓂠𓂟𓂞 let-be, create!   'šub-ši'(sic)  
 𒊒[[𒄷]] •Rache  
 𒊒[[𒋢]]𒌑 •ruse  

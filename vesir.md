@@ -18,4 +18,4 @@ wizīr, “decision, judgment”
 
 𒂗[[𒆠]] [[Merkur]]/[[Malik]]  
 
-𒂗 earl < Ba'al < Basileo > [[boss]]ir [[vesir]] > En[si®](sir) [𓇩]] ⋍ 𒅔𒋛 [[𓆥]] ⇔ [[𓊹]]  
+𒂗 earl < Ba'al < Basileo > [[boss]]ir [[vesir]] > En[si®](sir) [𓇩]] ∼ 𒅔𒋛 [[𓆥]] ⇔ [[𓊹]]  

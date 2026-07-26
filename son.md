@@ -1,5 +1,5 @@
-𓅭𓇳 son ⋍ sun [[𓇳]] 𓅭 шенже šenže  ≈ 𓅬 gen/sen/sin@Persian χήν *źansís* *ǵʰh₂éns* [[𓌢]] son ⋍ [[Zahn]] [in sumerian](https://upload.wikimedia.org/wikipedia/commons/2/2b/Cuneiform_pictographic_signs_%28vertical%29.jpg)  
-son ⋍ zwein ⋍ teen [[2]] ≠ [[twin]]  dumu > son  
+𓅭𓇳 son ∼ sun [[𓇳]] 𓅭 шенже šenže  ≈ 𓅬 gen/sen/sin@Persian χήν *źansís* *ǵʰh₂éns* [[𓌢]] son ∼ [[Zahn]] [in sumerian](https://upload.wikimedia.org/wikipedia/commons/2/2b/Cuneiform_pictographic_signs_%28vertical%29.jpg)  
+son ∼ zwein ∼ teen [[2]] ≠ [[twin]]  dumu > son  
 
 
 𓌢 𓏏 sister Geschwist  
@@ -19,16 +19,16 @@ son ⋍ zwein ⋍ teen [[2]] ≠ [[twin]]  dumu > son
 𓅭𓇳 puer ≈ 𐩨' brˢ Bursche ሰ'| brⁿ [[born]] @ [[Halaham]]  "son" parrulo papero Erpel drake
 𓅬 הpūr hipūr 𒄭𒁍𒌨 𒅁𒁍𒌨	 hi-pu-ur; ip-pu-ur	"goose"  
 𓅭𓇳 sœur 𒈬𒊒 seḫ-ru swésōr Geschwist  
-𓅭𓇳 son ⋍ sun  
+𓅭𓇳 son ∼ sun  
 𓅭𓇳 sA 𒐼𒀝 šak [[Elamite]] successor ˢEnkel  
 𓅬 𓅭 γιος gios ≈ goose υἱός huiós 𐀂-𐀍	i-jo hiljiu  
 𓅬 𓅭 Ganter *GentiRa* 𓅭𓇳  
 𓅬 𓅭 ≈ 𓌢𓌢𓌢𓅂 χήν khḗn.tar “goose” Ganter ≈ Kinder
 𓅬 𓅭 gentil “high-born, noble” genese genesis  
 Latin gentilis “of the same family or clan”, from gens “[Roman] clan”  
-𓅭𓇳 gens ⋍ güne [[𓇳]]  
+𓅭𓇳 gens ∼ güne [[𓇳]]  
 𓅭𓇳𓏏 sorzu "duck" ≈ soeur "sister, daughter"
-[[𓅭]]𓏏 daughter ⋍ duck  дачка́ dačká դուստր dustr  
+[[𓅭]]𓏏 daughter ∼ duck  дачка́ dačká դուստր dustr  
 "𐀶-𐀏-𐀳","tu-ka-te®","daughter"  
 
 𒄑𒋢𒊒 	is'su-ru “bird” ge-Tier at'Tier as'Syr ⇔ 𓅭𓇳 sœur  

@@ -11,7 +11,7 @@ mar = crush 𓋴 𓎛 𓅓 𓍖 grind 𓋴 𓏲 𓅠 𓅓 𓂝 >
 
 𒂡𒄯 miller  
 
-# 𓐩 ⋍ 𒆜 כַּרְסֹ cross of windmill in  
+# 𓐩 ∼ 𒆜 כַּרְסֹ cross of windmill in  
 𒆜𒋛𒁖𒆪 | miller |	𓐩 𓏌 𓅱 𒊩𒆳𒄯 kur…  
 𒆜𒋛𒁖𒆪 | miller |	karsi… @ כַּרְסֹמֶת karsomet “mill”  
 𒆜𒋛𒁖𒆪 | miller |	kar-si dak-kuⁿ {[[grain]]} dakkuⁿ طَحَّان ṭaḥḥān ⇔ مَطْحَنَة maṭḥana >  млын mlyn  

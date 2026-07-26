@@ -36,7 +36,7 @@ ride ⇔ Reck reçeᵇ ⇔ ridge rigga rig (“to rig a horse”) rüsten@Ross h
 𒊏𒅗𒁍 	mount, to ride  
 
 
-𒊑𒄣 	ri-qu rig ⋍ ride  
+𒊑𒄣 	ri-qu rig ∼ ride  
 𒊑𒄣 	go far off, to be distant  
 ⇔  
 𒊑𒁺 	re-du ride > lead  

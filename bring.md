@@ -1,4 +1,4 @@
-𓈞 ⋍ 𓈟 Brunn ⇔  
+𓈞 ∼ 𓈟 Brunn ⇔  
 𓏎 𓈖 მოიტანს mɔitˀɑns 𐌼𐌰𐌹𐌸𐌼𐍃 mizdan @ Goth (Mitgift) mit.don  ta med ⇔ [[mission]] ⇔ getirmek นำ nam ⇔ [[nehm]]  
 
 𒁺 ≈ 𒁁𒐀𒁹 ≈ 𒁁𒀭 bař.anᵍ "bring" 𓃁 𓃀 𓂾 𓂻 𒅕 ᵇIR bear [[port]]
@@ -20,7 +20,7 @@
 
 𒋢𒊒 	su-ru | send | cuir@Irish courier *(s)ker- “to turn, throw” ⇔ zerren  
 𒋢𒊒 	su-ru | send | > שלח shalákh "send" słać se'lỉk 𐎍𐎛𐎋 causative se'lu-  слати slati στέλλω stéllō  
-𒋢𒊒 	su-ru | send | ⋍ܫܕܪ šaddar send сун sun gửi со so zie 送 sòng שיקן shikn siųsti  
+𒋢𒊒 	su-ru | send | ∼ܫܕܪ šaddar send сун sun gửi со so zie 送 sòng שיקן shikn siųsti  
 𒋢𒊒 	su-ru | send | < spedir  
 𒋢𒊒 	su-ru | bring | > sjell ጣለ ṭalä (mit)teilen 带来 dàilái جَلَبَ jalaba  
 𒋢𒊒 	su-ru | bring | ⇔ φέρω (s)phérō port  

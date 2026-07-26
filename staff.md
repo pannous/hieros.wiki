@@ -7,7 +7,7 @@
 𓄿 𓂋 𓇋 𓇋 | staff | arᵈy ≈ rúd ≈ rod  
 
 𓂝 𓃀 𓅱 𓏏 𓉽 | staff of Office | ⲁⲣⲃⲟⲧ ↔ ⲁⲣⲃⲱⲧ 	 staff  
-𓂝 𓃀 𓅱 𓏏 𓉽 | staff of Office | ⲁⲣⲃⲱⲧ , -ⲟⲧ 	 	m. wand, staff ↔ ⋍armbust!  
+𓂝 𓃀 𓅱 𓏏 𓉽 | staff of Office | ⲁⲣⲃⲱⲧ , -ⲟⲧ 	 	m. wand, staff ↔ ∼armbust!  
 𓂝 𓃀 𓅱 𓏏 𓉽 | staff of Office | ϣⲃⲱⲧ , pl. ϣⲃⲟϯ 	 	m. rod, staff  
 𓂝 𓃀 𓅱 𓏏 𓉽 | staff of Office | ⲃⲁⲕⲧⲏⲣⲓⲁ , -ⲣⲁ 	 🇬🇷 f. staff, cane  
 𓂝 𓃀 𓅱 𓏏 𓉽 | staff of Office | ⇔ 𒉺𒋼𒋛 paʳte-si patesi "governor" 𓄂 𓏏 𓏤  

@@ -21,7 +21,7 @@ Bronzen alloys developed slowly and gradually by first selecting harder [[copper
 𓏏 𓍔 𓄿 𓉐 | kiln | तन्दूर tandūr تندور tandūr  تندور tandūr tender tandoor  
 𓏏 𓍔 𓄿 𓉐 | kiln | #tinūru ܐܲܬܘܼܢܵܐ āttuna	imtuna 𒅎𒌅𒈾 im-tu-na 𒇌;𒇅;	immindu;immindu₂ (sic?)  
 
-Thankfully these metals are also linked to the symbols [[𓏣]]⋍[[𓋹]] and [[𒋾]] since ancient times.  
+Thankfully these metals are also linked to the symbols [[𓏣]]∼[[𓋹]] and [[𒋾]] since ancient times.  
 
 𒁷 TIN < ⲑⲣⲁⲛ stern:σίτερος:stanna [Ištar](Isis) [𓊨](𓊨)[𓏣](𓏣)  < ♀[𓋹](𓋹) Θankh > Zink > אָנְכָא ānḵā नाग 𒀭𒈾 anaku > nāgá [𓊖](𓊖) [[nagar]]  
 
@@ -78,7 +78,7 @@ BLACK copper/smiths Semites from the Blue/Black sea (Shining-black ≠ 🔴!)
 镜	jing4	♀ √SHINE	mirror	jìng:镜:⿰钅竟 jīn jìng  
 versus  
 钛	tai4	Ti	titanium	taì:钛:⿰钅太 jīn taì  
-铁	tie3	🔥 tiet 🜂 tyran	iron 然⋍热 ♂	tiě:铁:⿰钅失 jīn shī  
+铁	tie3	🔥 tiet 🜂 tyran	iron 然∼热 ♂	tiě:铁:⿰钅失 jīn shī  
 ```  
 Θankh > zwinkern twinkle 🌟[𓇼](𓇼)  
 Θankh > Dianka Diana Devas Venus  

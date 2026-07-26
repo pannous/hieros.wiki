@@ -12,7 +12,7 @@ A B C D E F G H I J K L M N O P Q R S T U V Y X Z
 
 A	𐌰		AHSA	Einer 1 AIN/AR 𐌰 vs AL 𐌻 aza:Ashur 𐌰:HERR 𐌰𐍄𐍄𐌰 VateR / asks:ash / Esche? 𐌰𐌼𐍃=arms Ar:𐌰 vs Ra:𐍂  
 B	𐌱		BAIRKAN	bercna:Birke  
-C	𐌾		JER		Gero:Year 𐌲 ɕ⋍tj⋍cj Caesar⇔Jesus  𐍆𐍂𐌰𐌿𐌾𐌰 = Franka Frauja  𐌾𐌹𐌿𐌺𐌰𐌽=conquern 𐌰𐌻𐌾𐌰𐌻𐌴𐌹𐌺𐍉𐌽=allegorical  
+C	𐌾		JER		Gero:Year 𐌲 ɕ∼tj∼cj Caesar⇔Jesus  𐍆𐍂𐌰𐌿𐌾𐌰 = Franka Frauja  𐌾𐌹𐌿𐌺𐌰𐌽=conquern 𐌰𐌻𐌾𐌰𐌻𐌴𐌹𐌺𐍉𐌽=allegorical  
 D	𐌳		TAGS/DAGS	daaz:"days" DelTa: 𐍅𐌰𐌳𐌳=Wedel>Wall DT! 𐌱𐍂𐌰𐌹𐌳𐌴𐌹=breadth/Breite 𐌳𐌿𐌱𐍉 Taube  
 E	𐌴		AIHVUS	eyz:yew(Eibe,Efeu,...) / aiƕs:equus(horse)  𐌳𐌴=ß  
 F	𐍆		FAIHU		fe:Viech, Vieh, viel  
@@ -28,15 +28,15 @@ O	𐍈		HWAIR Houra Ohr ƕar 𐍈𐌰𐍂=where>wheel white=𐍈𐌴𐌹𐍄 swi
 P	𐍀		PAIRTHRA	Peter Perser?  
 Q	𐌵		QAIRTHRA	quetra 4 qairna:Quern(mill)? 𐀏𐃏𐀤𓊖?  
 R	𐍂		RAIDA	Räder, Reiter,...  
-S	𐍃		SAUIL	Sonne:Il! 𐍈 Rays/saRa -𐌹𐍃𐍃 -ence -𐌹𐌽𐍃 -UNG ⋍ς -𐍄𐍃 -tian -cian -tus -tes 𐌲𐌰𐍃𐌺𐌰𐍆𐍄𐍃 	Geschafftes!  
-T	𐍄		TEIWS	Tius⋍Zeus,Dorn ꜩ!  
+S	𐍃		SAUIL	Sonne:Il! 𐍈 Rays/saRa -𐌹𐍃𐍃 -ence -𐌹𐌽𐍃 -UNG ∼ς -𐍄𐍃 -tian -cian -tus -tes 𐌲𐌰𐍃𐌺𐌰𐍆𐍄𐍃 	Geschafftes!  
+T	𐍄		TEIWS	Tius∼Zeus,Dorn ꜩ!  
 T 𐍊		TAU 1000 Ͳ (Ϡ) ... LOL  '900' TAU+CENT=1000 lololol  
 U	𐌿		URUS	aurochs/Bär? ũn vs ur  𐌽𐌿:nun 𐌾𐌿:schon  
 V	𐍁		SV/CH? NINETY ч ivkluчe inkluse  
 W	𐍅		WINJA Weinen/Wiese 𐌰𐌹𐍅=ever/ewig 𐍅:VR/WG 𐌰𐌹𐍅𐍃:ages 𐍈:WH 𐍈𐌰𐍂=where white=𐍈𐌴𐌹𐍄  
 X	𐍇		IGGWS enguz:Igni/Yngvi Jinx Ingo ≠ Inge ᛜᛝŋ ≠ Nyx ♀ Hexer ---  
-ⲩ 𐍉		OTHAL	Ur-Tal "ancestral land" vs ESCH-Tal Ocean⋍Abyys:Naun  
-Z	𐌶		IUJA? ezec:Ziege/Zacke? 𐌶⋍DG  
+ⲩ 𐍉		OTHAL	Ur-Tal "ancestral land" vs ESCH-Tal Ocean∼Abyys:Naun  
+Z	𐌶		IUJA? ezec:Ziege/Zacke? 𐌶∼DG  
 þ 𐌸		THIUTH	þaurnus:Thorn / þiuþ "good piety" GOD PITER, Zeus süß?↔ Swizz! Thor Storm? Xeno! vs Tiw  
 
 

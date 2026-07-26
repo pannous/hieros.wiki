@@ -1,6 +1,6 @@
 [𓆓](𓆓)𓂧 [[chat]] / [[dice]] say > ce @ Hausa  
 
-𓊥 ⋍= 𓐍𓂋𓊤𓆑𓏮 says  
+𓊥 ∼= 𓐍𓂋𓊤𓆑𓏮 says  
 𓇋𓋓  
 
 𓋴𓊪𓂋[[𓄭]] sprechen s'pre.kaną speak super.kaną se.kaną sagjaną  

@@ -19,7 +19,7 @@
 
 𓈖 𓐍 / 𓇑 𓐍  en-kara / [[na]][[kara]] > night ⇔ [[𓌰]] Ink  
 
-𓈖 𓂋 𓐍 𓅓 | black-fear | narco √necro √negro ⋍noir  
+𓈖 𓂋 𓐍 𓅓 | black-fear | narco √necro √negro ∼noir  
 
 𓈖 𓅘 𓎛 𓀏 | •Negro | Nubian  
 𓈖 𓅘 𓎛 𓋴 𓏮 𓌙 𓀀 | Nubians | Negros  
@@ -86,8 +86,8 @@ Aa1  𓐍 Na.Ӄyr NeGro gray kara kala colour (black ink)
 𓎡𓎡𓇰 ⇔ čʰəɑz knarz  
 
 
-𓈖 𓎟 𓃀 𓈗 nager ⋍ Negerbaden  
-𓈖 𓋞 𓃀 𓈗 nager ⋍ negro-poden black-feet  
+𓈖 𓎟 𓃀 𓈗 nager ∼ Negerbaden  
+𓈖 𓋞 𓃀 𓈗 nager ∼ negro-poden black-feet  
 
 
 𓌰  Ink / CN / NlK NKl NEGRO / NrC / NtrC? 𓈖𓌰 ⇔ [[night]] 𓈖𓌰𓅓 neµbre > numb  

@@ -42,7 +42,7 @@ see [[alpha]] [[cow]] [[taur]]
 𒀀𒇻 bu₄lu bull #alu mû'ru ru.ma "ram"  
 𒄠 ʳam #rīmu "wild bull"  
 
-𓄋 U < V < W < B < P part ⋍ [par](bull) פָּרָה ⋍ 𓄋 ⋍ 𓃾 ⋍ α ⋍ a ⋍ ou  
+𓄋 U < V < W < B < P part ∼ [par](bull) פָּרָה ∼ 𓄋 ∼ 𓃾 ∼ α ∼ a ∼ ou  
 
 𒁍 púʳ pull ⇔ [[pour]]  
 𒁍 púʳ par פר  bull in 𒀠𒁍  
@@ -65,7 +65,7 @@ see [[alpha]] [[cow]] [[taur]]
 
 Complete reduction in alphabets  
 
-[[𓄋]] U < V < W < B < P part ⋍ [par](bull) פָּרָה ⋍ 𓄋 ⋍ 𓃾 ⋍ α ⋍ a ⋍ ou  
+[[𓄋]] U < V < W < B < P part ∼ [par](bull) פָּרָה ∼ 𓄋 ∼ 𓃾 ∼ α ∼ a ∼ ou  
 
 [𓃾](𓃾) α  alpha 𒀠𒁍 	al-pu  
 [𓃾](𓃾) α  al'pha [ال](article)  

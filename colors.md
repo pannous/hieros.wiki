@@ -40,8 +40,8 @@ Many hieroglyphs are coloured, though the paint has worn off most stone inscript
 well attested color words:  
 
 
-𓈎 𓈖 𓇋 𓇋 𓐏 | be yellow (of eyes) | ⋍ ξανθός (xanthós) Ξανθός ⇔ citron κίτρινος ˈcitrinos +++  
-𓈎 𓈖 𓇋 𓇋 𓏏 𓏊 | a yellow pigment, orpiment | ξαν ⋍ jaune [Sonne🌞] gün 𓇳  qrnit ⇔ GRÜN! Granit?  
+𓈎 𓈖 𓇋 𓇋 𓐏 | be yellow (of eyes) | ∼ ξανθός (xanthós) Ξανθός ⇔ citron κίτρινος ˈcitrinos +++  
+𓈎 𓈖 𓇋 𓇋 𓏏 𓏊 | a yellow pigment, orpiment | ξαν ∼ jaune [Sonne🌞] gün 𓇳  qrnit ⇔ GRÜN! Granit?  
 𓈎 𓈖 𓇋 𓏏 𓁹 | yellowness (of eyes) | grain? ⇔ migraine? ⇔ κρανίον (kraníon, “skull”  
 𓈎 𓈖 𓇋 𓏏 𓈒 𓏥 | a yellow pigment, orpiment | quince yellow !!!! das Quittegelb +++ / quinsy Mandelentzündung?  
 𓈎 𓈖 𓇋 𓏏 𓈒 𓏥 | yellow, gold| kholid > gold color, kholbid > gelb  (𓈖 as L)  
@@ -51,11 +51,11 @@ well attested color words:
 𓐍 𓋴 𓃀 𓆓 𓈒 𓏥 | lapis lazuli | 1. caspian 2. quartz petra 𓃀 𓆓 𓈒 𓏥 ⇔ blue  
 
 🟥 𓍿 𓅓 𓋴 𓏞 | kırmızı|red, ruddy, violet| kırmızı ⇔ Kirsch karmir karim chroma carnelian (skin/meat)  
-🟩 𓎡 𓄿 𓅱 | carun|GREEN/grün ⋍ gwyrdd@cym ⋍ verd   կանաչ  kanaçʰ  grün.ig ⇔ qrnit Granit :  
+🟩 𓎡 𓄿 𓅱 | carun|GREEN/grün ∼ gwyrdd@cym ∼ verd   կանաչ  kanaçʰ  grün.ig ⇔ qrnit Granit :  
 🟨 𓈎 𓈖 𓇋 𓇋 𓐏 | ≈ grün 🟩  
-🟨 𓈎 𓈖 𓇋 𓇋 𓐏 | ⋍jaune  🟨  yellow [Sonne🌞] Günne [[𓇳]] gün  
+🟨 𓈎 𓈖 𓇋 𓇋 𓐏 | ∼jaune  🟨  yellow [Sonne🌞] Günne [[𓇳]] gün  
 🟨 𓈎 𓈖 𓇋 𓏏 𓈒 𓏥 | ≈ granit 🟨!  
-🟨 𓈎 𓈖 𓇋 𓏏 𓈒 𓏥 | ⋍ ξανθός xanthós Ξανθός ⇔ citron κίτρινος ˈcitrinos ≈ •quintron Quittengelb +++  
+🟨 𓈎 𓈖 𓇋 𓏏 𓈒 𓏥 | ∼ ξανθός xanthós Ξανθός ⇔ citron κίτρινος ˈcitrinos ≈ •quintron Quittengelb +++  
 🟨 𓈎 𓈖 𓇋 𓏏 𓈒 𓏥 | kholid > gold / kholbid > gelb  
 🟦 𓈖 नील nīl “blue” 🐃 𓈖 [[negro]] ⇔ black  
 🔵 𓐍 Goy | •blue | in 
@@ -108,12 +108,12 @@ well attested color words:
 𓌈 𓏏 mwhite mweißel  
 𓌉 white rute #HD  
 [[𓌈]] S-P-T / S-P-R  𓋴𓈙𓊪𓇳 سپید sapêd/saphir 𓌉 ⇔ 𓋴 ṣafrāʾ ʾáṣfar red/yellow safran!  (صَفْرَاء/أصفر)  
-[[𓌌]] ⋍ 𓋴𓌈𓆓𓇳  
+[[𓌌]] ∼ 𓋴𓌈𓆓𓇳  
 
 𓅱 Huhn 🐤 huáng 黄黃焕  𓏲 🌔  
 𓄣 men 💛 moon 🌔 🍋 𓏠  
 𓇺 Iahn Janus jaune (yellow-silver) > ⲁⲟⲩⲓⲛ (aouin)! ⇔ argent  
-𓇹 𓇺 🌙 ye lun ⋍ yellow ⇔ yol.de ⇔ gold  
+𓇹 𓇺 🌙 ye lun ∼ yellow ⇔ yol.de ⇔ gold  
 𓇹 𓇺 🌔 zeleno Selen = moon (silent) żółty  
 🍋 lemon le moon (yellow color) vs  
 🌞 sarı шара šara ژېړ žeṛ زرد zard (>zeit?)  
@@ -128,17 +128,17 @@ well attested color words:
 𓅟𓏏𓈉  desert 🏜 𓐕𓏏𓈉 dashred 𓂧𓈙𓂋𓏯 < desperate  𓋾𓅱𓏏𓃙𓏥 𓈉𓏏𓏤  
 𓂓 kar Körper-Rot [𓆣](𓆣) 𓂓 καρκίνος 🦀  
 𓇳 [red](red) sun-rad 🔴  vs 🌞 Sára/sary@Turk,Ural,Sem > žǎlt > geld  
-𓍃 Schlitten tan den = oxi ⋍ 赤 aka rot⇔not  
+𓍃 Schlitten tan den = oxi ∼ 赤 aka rot⇔not  
 𓂝 dan 丹 tan tain dar der(red)  
 𓂧 dar der(red) ^^  
 𓂧 'chir kir 🔴 🍎 vs 𓐍 kara/gry  
 𓇨 fRuit 🍎 𓍁𓂋𓏏  (faire-red)  
 𓃓 taurind (red) vs 𓄛𓄜?  
-𓆱 ast ⋍ 赤 aka®  
-𓆱 ast ⋍ ocker ocre  
+𓆱 ast ∼ 赤 aka®  
+𓆱 ast ∼ ocker ocre  
 𓎼 grimson red  
 𓎼 axe 🔺 𓎼 赤 aka® vs 𓆈 Echse (green?)  
-𓊃 kymson ⋍ crimson / zafran 𓋴 Red   𓎭𓎆𓎅?  
+𓊃 kymson ∼ crimson / zafran 𓋴 Red   𓎭𓎆𓎅?  
 𓋴 červen ⇔ KIR Red ⇔ 𓋴 Sofa Kissen  
 𓋴 ṣafrāʾ ʾáṣfar red/yellow/[[white]] safran 𓋴𓈙𓊪𓇳!  
 𓊮 pyrot 𓏴𓏏𓊮 bright fire 𓍑 𓍒 🔥  
@@ -149,7 +149,7 @@ lolo le'lun লাল lal red vs lemon
 𓂋 orange? ≠ mandel 🔸 ⇨ red  
 𓂋 rot core-mouth CRMTH ^^  vs  
 𓐍 charamde chromet KMT 'ballque' green/gray/blue/black  
-𓃀 b'n ⋍ brown punic@FIN pink body red⇔regel 𓃀  
+𓃀 b'n ∼ brown punic@FIN pink body red⇔regel 𓃀  
 𓄟 meso brown animals  
 
 🔸 'ourange 果 ⿈ 虫 chóng 紅 红 hóng vs gong 노랑 norange ƒ: sharad 🌞 💥  
@@ -163,14 +163,14 @@ lolo le'lun লাল lal red vs lemon
 𓎿 base/vase black+red :(  
 𓏌 urn/noir black (+red :())  
 
-𓈍 crown chroma ⋍ x*range* rain-bow  
+𓈍 crown chroma ∼ x*range* rain-bow  
 𓊽 djed JEDE Farbe (BPBGYR) rain reign  
 𓋛 bunte plume blume? 𓋛 Shuti ⇔ 2*𓆄* Schutz  
 𓅭 bunte bint (Tochter)  
 𓈐 rod RGB! :(  
 
 𓈎 blue/yellow ?  
-𓊪 pao ⋍ 青 (ao) blau / lü 绿  
+𓊪 pao ∼ 青 (ao) blau / lü 绿  
 𓃀𓆓𓂂 > blue  نيرو  
 𓃀𓂧 > black  
 𓐍𓋴 > kara > gray > cir 𓐍 > sahrā > siyah > schwarz أسود, سوداء ʾaswad sawdāʾ Schwatt  
@@ -179,7 +179,7 @@ lolo le'lun লাল lal red vs lemon
 𓐍 𓋴 𓃀 𓂧 𓈒 𓏥||blue, blue-black (of hair)|kaspit կապույտ kɑpujt "Caspian" casplu > blue  
 𓐍 𓋴 𓃀 𓆓 𓂂||blue, blue-black (of hair)|  al'bastru 𓃀 𓆓 𓂂 @Romanian  
 𓇋 𓁹 𓏏 𓅂 𓈒 𓏥||blue| iridescent ⇔ iris cyan? žìlas  
-𓇋 𓁹 𓏏 𓅂 𓈒 𓏥||blue, colour, blue mineral ?|iridescent 파리 푸른 pearl ⋍white ← mavi[t]  ???  
+𓇋 𓁹 𓏏 𓅂 𓈒 𓏥||blue, colour, blue mineral ?|iridescent 파리 푸른 pearl ∼white ← mavi[t]  ???  
 𓇋 𓁹 𓏏 𓏏 𓏊||milk| ferment?  
 𓇋 𓂋 𓏏 𓏏 𓏈||milk|←? yourthe / Fetter ⇔ butter / Euter Eiter / blue  
 
@@ -202,7 +202,7 @@ kúkku  black, dark
 kaka 𓎡𓎡 khim khem kem com chemie dark  
 orangatan tain [Ton](https://de.wikipedia.org/wiki/Farbton) [Ton](https://de.wikipedia.org/wiki/Ton_(Bodenart)) 铜 tóng tin taint ton tan dan 丹 dān (red)𓆇 vs yolk 𓆇 yellow  
 𓃀𓈞𓄑||bronze brazzen brunnze|⇔ braun, rot, coppered  
-ⲃⲁⲣⲟⲧ ↔ ⲃⲁⲣⲱⲧ 	 ⋍brass / bronze ++  
+ⲃⲁⲣⲟⲧ ↔ ⲃⲁⲣⲱⲧ 	 ∼brass / bronze ++  
 ⲃⲁⲣⲱⲧ , -ⲟⲧ 	 	m. brass, bronze +++++  
 ⲃⲁⲣⲟⲥ 	 🇬🇷 m. a weight, burden, loadadj. heavines ^^ baryth +++++  
 ϩⲟⲙⲧ 	 	m. copper, bronze  
@@ -230,7 +230,7 @@ Schwan swan gwen = white
 
 
 𓇳 Hel hell hue 划 huà 画 huà (art) stroke s'dreck  
-𓇳 Hell hell ⋍ 𓎛  𓌈  𓆓  𓇶 white, bright ⇔ eyen 𓌈𓂂 oyn onion moyl 𓌈𓆓 milk mace 𓌈𓏤 mweiß Meissel 𓌈  𓏤  𓉐  Messe Muse  𓌈  𓏤  𓉐  𓅁 (bird - chapel)  
+𓇳 Hell hell ∼ 𓎛  𓌈  𓆓  𓇶 white, bright ⇔ eyen 𓌈𓂂 oyn onion moyl 𓌈𓆓 milk mace 𓌈𓏤 mweiß Meissel 𓌈  𓏤  𓉐  Messe Muse  𓌈  𓏤  𓉐  𓅁 (bird - chapel)  
 
 
 [𓏠](𓏠)𓈖 Mauern (enclosures)  Mem-phis = "mauern-weiß" = white-walls 𓏠𓈖  
@@ -248,13 +248,13 @@ Watercolors shuiro>水色 se/iro = color/range/jronj/
 ピンク (pinku) pink  
 マゼンタ (mazenta) magenta  
 黄色 (kiiro) chyro gold/gelb クリーム色 (kurīmuiro)  
-水色 (mizuiro) mwasser ⋍ blue shuiro>色 se/iro = color  
+水色 (mizuiro) mwasser ∼ blue shuiro>色 se/iro = color  
 緑 (midori) mwood/tree : green  [iro=color]  
 クリーム色 (kurīmuiro) chyro-green cremate 𓅓 Yellow-green  
-インジゴ (injigo) indigo ⋍  
+インジゴ (injigo) indigo ∼  
 菫色 (sumireiro) violet  
 
-クリムゾン (kurimuzon) crimson ⋍ 紅色 (kurenaiiro)  
+クリムゾン (kurimuzon) crimson ∼ 紅色 (kurenaiiro)  
 赤 (aka/chì) RED ^^ ;  
 深紅 (shinku) zink  shēn.ku deep red/yellow :  
 紅色 (beniiro) brown/[b]hóng بُنِّيّ (bunniyy, “brown”  بُنّ (bunn, “coffee bean”  
@@ -291,7 +291,7 @@ These connections are often found in words:
 🌞 sun ≈ shine šïŋarïn ʃɪŋarɪn shiñarᵒⁿ  
 🌞 sun ≈ jaune (yellow) ≈ 金 jīn (gold) ≈ ǧün ☼  
 🌞 sun ⇔ 黄 huáng 红 hóng 赤 chìⁿ  
-☼ sol ≈ [[gold]] keldaine⋍geld 🗸 𓐍 𓋴 𓋞 karaka "orange"  
+☼ sol ≈ [[gold]] keldaine∼geld 🗸 𓐍 𓋴 𓋞 karaka "orange"  
 ☼ sol ≈ swell  
 ☼ hel ≈ hell (bright)  
 𒌓 UTU ≈ white ≈ bái 白 ≈ 日  

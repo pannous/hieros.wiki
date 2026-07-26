@@ -7,13 +7,13 @@ K-Bd-R K-dB-R
 
 Arabic DH has a dangling b sound!  
 
-bDHatan ⋍ Satan / Buddhan / Wotan  
+bDHatan ∼ Satan / Buddhan / Wotan  
 
 bdough ⇔ Brot ?  
 
 Arabic dh has a dangling v sound!  
 
-ذَكِيّ dhakia ⋍ dᵛakia ⋍ ᵈvakia  (wach,intelligent) =  
+ذَكِيّ dhakia ∼ dᵛakia ∼ ᵈvakia  (wach,intelligent) =  
 زكي zakī (auf Zack sein)  
 
 compare Duo / Two ⇔ Zwei [[2]]  
@@ -29,7 +29,7 @@ D 	𐩵 	daleth 	d 	/d/ 	𐤃 	ደ 	ד 	ﺩ 	ܕ	Δl D
 EY	𐩠 	he 	h 	/h/ 	𐤄 	ሀ 	ה 	ه 	ܗ	HEY  
 F 𓊪	𐩰 	fe 	f 	/f/ 	𐤐 	𐤐 	ፈ 	פ 	ف 	ܦ	𓊪  
 G 	𐩴 	gimel 	g 	/ɡ/ 	𐤂 	ገ 	ג 	ﺝ 	ܓ	Γ  
-GH	𐩶 	ghayn 	ġ 	/ɣ/ 				غ 		ΓΓ ⋍ ng  
+GH	𐩶 	ghayn 	ġ 	/ɣ/ 				غ 		ΓΓ ∼ ng  
 HI	𐩠 	he 	h 	/h/ 	𐤄 	ሀ 	ה 	ه 	ܗ	HYI  
 J 	𐩺 	yodh 	y 	/j/ 	𐤉 	የ 	י 	ﻱ 	ܝ	fji phey  
 K 	𐩫 	kaph 	k 	/k/ 	𐤊 	ከ 	כ 	ﻙ 	ܟ	k  
@@ -50,7 +50,7 @@ TH	𐩷 	teth 	ṭ 	/tˤ/ 	𐤈 	ጠ 	ט 	ﻁ 	ܛ	𓌢𓌢 𓂎 𒌉
 DH	𐩳 	dhadhe 	ṡ 	/ɬˤ/ 		ፀ 		ض 		theta θ   
 HD	𐩹 	dhaleth 	ḏ 	/ð/ 				ذ  
 Sᵗ	𐩪 	sat 	s¹ s 	/s/ 		ሰ 		ﺱ 		𓋴𓊨  
-ṱh	𐩼 	theth 	ṱ 	/θˤ/ 				ظ 		ה⋍th  
+ṱh	𐩼 	theth 	ṱ 	/θˤ/ 				ظ 		ה∼th  
 ṣh	𐩮 	sadhe 	ṣ 	/sˤ/ 	𐤑 	ጸ 	צ 	ص 	ܨ	  𐩮 also without middle stroke, like ጸ, and edgy like 𐩪  
 tw	𐩻 	thaw 	ṯ 	/θ/ 				ﺙ 		2  
 kh	𐩭 	kheth 	ḫ 	/x/ 		ኀ 		ﺥ  

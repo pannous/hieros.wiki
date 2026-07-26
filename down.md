@@ -5,7 +5,7 @@
 
 [[𓌢]] down  𓂧𓎛𓅪 𓂧𓂋𓀜  дно dno дъно́ dǎnó  
 [[𓌢]] бын (byn) Boden bottom < बुध्न budhna πυθμήν puthmḗn πυθμένας pythménas  > πάτος (el) m (pátos) пыдӧс (pydös)  
-[[𓌢]] бын (byn) πύνδαξ púndax > bund bond 𐦇 𓃀 𒁁 > fundus! ⇔ ben⋍twin 底部 (dǐbù), 底端 (dǐduān)  
+[[𓌢]] бын (byn) πύνδαξ púndax > bund bond 𐦇 𓃀 𒁁 > fundus! ⇔ ben∼twin 底部 (dǐbù), 底端 (dǐduān)  
 🖓 Daumen?  
 🖓 תחתית takhtyt (bottom)  
 
@@ -17,9 +17,9 @@
 𓌨 KERN,keh=less@P! grunter! 𓌨𓊹𓅂𓀀! ynder hinder-most! [maybe] 𓌨𓂋χόνδρ grain! Kern der Dinge = Grund! ¬cairn  
 𓉔𓂻 𓂋𓆷 下  
 
-𓂧 𓎛 𓅪||hang down|⋍dangle down 𐌳𐍂𐌰𐌿𐍃𐌾𐌰𐌽  
+𓂧 𓎛 𓅪||hang down|∼dangle down 𐌳𐍂𐌰𐌿𐍃𐌾𐌰𐌽  
 𐌰𐍄𐌳𐍂𐌹𐌿𐍃𐌰𐌽	atdrιusen	abdösen;)	fall,towards,down,into  
-𐌲𐌰𐌳𐍂𐌰𐌿𐍃𐌾𐌰𐌽	gedrøsɕen	drause	⇔ ⋍drüsen™ dösen?	cast down  
+𐌲𐌰𐌳𐍂𐌰𐌿𐍃𐌾𐌰𐌽	gedrøsɕen	drause	⇔ ∼drüsen™ dösen?	cast down  
 <?> trachten 𐌳𐍂𐌰𐌿𐌷𐍄𐌹𐌽𐍉𐌽 wage war  
 
 𒁲𒀀𒋗   di-a-šu  
@@ -33,7 +33,7 @@ sqr 𓋴𓐍𓂋𓀒 𓋴𓈎𓂋𓂡 ⲉϧⲣⲏⲓ
 ```  
 ⲉϧⲣⲏⲓ ↔ qⲣⲏⲓ 	 downward (à ground, ki raro, whakararo)  
 ⲉⲥⲏⲧ   	m. bottom, lowest part ⇔ descend?  
-ⲉⲡⲉⲥⲏⲧ ↔ ⲉⲥⲏⲧ 	 downward ⋍ abwärts <<  
+ⲉⲡⲉⲥⲏⲧ ↔ ⲉⲥⲏⲧ 	 downward ∼ abwärts <<  
 ⲉⲡⲉⲥⲏⲧ	 adv. to the ground, down-ward  
 ⲥⲁⲡⲉⲥⲏⲧ 	 (on) lower side, below;  
 
@@ -119,7 +119,7 @@ sqr 𓋴𓐍𓂋𓀒 𓋴𓈎𓂋𓂡 ⲉϧⲣⲏⲓ
 𓅱 𓉔 𓈖||throw down (fence), fall off (of scab)|umhaun ++ DE /  
 𓅱 𓉔 𓈖 𓀨||throw down (fence)|  
 𓅱 𓉔 𓈖 𓊊 𓂡||throw down (fence)|  
-𓆞 𓄿 𓅓 𓂘||bend down (arms in respect)|⋍nahn? / cling?  
+𓆞 𓄿 𓅓 𓂘||bend down (arms in respect)|∼nahn? / cling?  
 𓆼 𓂝 𓂻||strike down (with disease)|tüer?  
 𓆼 𓄿 𓂝 𓂡||throw, strike down (with disease), cast off (bonds), abandon (property)|  
 𓈖 𓇋 𓂢||drive away, rebuff, avoid, throw down (an enemy), turn back (evil)|  
@@ -143,7 +143,7 @@ sqr 𓋴𓐍𓂋𓀒 𓋴𓈎𓂋𓂡 ⲉϧⲣⲏⲓ
 𓊜||turn upside down|  
 𓊪 𓈖 𓂝 𓊛||turn upside down, turn (the eyes against someone)|  
 𓊪 𓏏 𓐍 𓂻||cast (to the ground), put down (someone carried), be stretched out (in obeisance)|  
-𓊪 𓐍 𓂧 𓀡||be turned upside down|pho.khr.t = verkehrt!! +?+ DE !?! ++?++ / ⋍fetch ⇔ falsch-rum !!+_+?? / Parkett Pacat=Paukett=Paw-cat !!  
+𓊪 𓐍 𓂧 𓀡||be turned upside down|pho.khr.t = verkehrt!! +?+ DE !?! ++?++ / ∼fetch ⇔ falsch-rum !!+_+?? / Parkett Pacat=Paukett=Paw-cat !!  
 𓋴 𓀒||© overthrow, throw down, force into place (dislocated bone)|  
 𓋴 𓅱 𓉔 𓈖||© throw down (building)|thwhn ➙ thrown -+  
 𓋴 𓅱 𓉔 𓈖 𓊊 𓏴 𓂡||© throw down (building)|  
@@ -152,7 +152,7 @@ sqr 𓋴𓐍𓂋𓀒 𓋴𓈎𓂋𓂡 ⲉϧⲣⲏⲓ
 𓋴 𓈎 𓂋 𓂡||strike, strike down, clap (hands), grasp (hand)|  
 𓋴 𓈎 𓂋 𓇋 𓐓||strike, strike down, clap (hands), grasp (hand)|  
 𓋴 𓈎 𓂋 𓌇||strike, strike down, clap (hands), grasp (hand)|  
-𓋴 𓈎 𓂋 𓌪 𓂝||strike, strike down, clap (hands), grasp (hand)|scorch / ⇔ scar? / ⇔ scare? / ⇔ sicker ⋍ Sichel / ⇔ scrape = scratch ⇔ script!  
+𓋴 𓈎 𓂋 𓌪 𓂝||strike, strike down, clap (hands), grasp (hand)|scorch / ⇔ scar? / ⇔ scare? / ⇔ sicker ∼ Sichel / ⇔ scrape = scratch ⇔ script!  
 𓋴 𓈎 𓐓 𓌇||strike, strike down, clap (hands), grasp (hand)|  
 𓋴 𓉔 𓄿 𓂻||© bring down, make to fall|throw / shachah / shiychah  
 𓋴 𓉔 𓄿 𓇋 𓇋 𓏏 𓂻||(v. infinitive) bring down, make to fall|shachah@HEB ++  
@@ -161,7 +161,7 @@ sqr 𓋴𓐍𓂋𓀒 𓋴𓈎𓂋𓂡 ⲉϧⲣⲏⲓ
 𓋴 𓋴 𓊪 𓂧 𓏜||© make ready, supply (with), prepare (food), enliven (the downcast), penetrate (into)|  
 𓋴 𓍬 𓍿 𓄿 𓂻||flow|⇔ sahha : run down, flow / ⇔ ῥøī sroii flow / roll / ⇔ jarayan : current, flow Aze cereyan, Per jarayan, Tur cereyan / ⇔ jarin : running, flowing Aze cari, Per jari / ⇔ serum, drome ? / ⇔ sajjara : make overflow ➙ jar / ⇔  
 𓋴 𓐍 𓀒||© overthrow, throw down, force into place (dislocated bone)|  
-𓋴 𓐍 𓂋 𓀒||© overthrow, throw down, force into place (dislocated bone)|scro⋍throw  
+𓋴 𓐍 𓂋 𓀒||© overthrow, throw down, force into place (dislocated bone)|scro∼throw  
 𓋴 𓐍 𓂧 𓀡||be upside down, be disordered (of dress)|  
 𓋴 𓐍 𓂧 𓐍 𓂧 𓀡||be upside down, hang down (of breasts)|  
 𓋴 𓐍 𓂧 𓐍 𓂧 𓂡||be upside down|skant-kant  
@@ -170,10 +170,10 @@ sqr 𓋴𓐍𓂋𓀒 𓋴𓈎𓂋𓂡 ⲉϧⲣⲏⲓ
 𓎛 𓈞 𓋴 𓀉||sit, sit down, dwell (in),|  
 𓎛 𓈞 𓋴 𓀉||sit, sit down, dwell (in), seat (someone)|  
 𓎛 𓈞 𓋴 𓀉||sit down|hinsetz / ⇔  
-𓎝 𓎛 𓏜||set down, lay down, apply, stack, stow, store up, lay aside, discard|⋍ wait watch  
+𓎝 𓎛 𓏜||set down, lay down, apply, stack, stow, store up, lay aside, discard|∼ wait watch  
 𓎡 𓊃 𓀓||bend down, bow down, be prostrate|  
 𓎡 𓊃 𓀓 𓂢||bend down, bow down, be prostrate|  
-𓎡 𓊃 𓀘||bend down, bow down, be prostrate|kusch!! / ⇔ greis ⋍  
+𓎡 𓊃 𓀘||bend down, bow down, be prostrate|kusch!! / ⇔ greis ∼  
 𓏴 𓂡||break, cut (throat), cut off, cut down|  
 𓏴 𓌪 𓂡||break, cut (throat), cut off, cut down|  
 𓐍 𓂧 𓊛||travel downstream, northwards, flow (of water), North|ekder / extra: / kuder? / ??  
@@ -183,7 +183,7 @@ sqr 𓋴𓐍𓂋𓀒 𓋴𓈎𓂋𓂡 ⲉϧⲣⲏⲓ
 𓐍 𓈖 𓂧 𓂻|Schinden|tread (ways etc), tread down (foes), offend ?| ++ ⇔ send  
 𓐍 𓈖 𓂧 𓂾||tread (ways etc), tread down (foes), offend ?|  
 𓐍 𓈖 𓂧 𓂾 𓂻||tread (ways etc), tread down (foes), offend ?|  
-D42	𓂣 ⋍D41𓂢⋍𓂝 DOwn:ACT! [her]ab=>A vs Oben=>dO D36    𓂣  
+D42	𓂣 ∼D41𓂢∼𓂝 DOwn:ACT! [her]ab=>A vs Oben=>dO D36    𓂣  
 2 duo 𓏮 		 	duan! 𓌢 down = two [𓊃𓈙𓏮𓅹 gynishdu/zhnízdo=nest]  
 A16	𓀓	bowing		man bowing down  
 A29	𓀡	queer		man upside down  

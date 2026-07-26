@@ -33,6 +33,6 @@ beater= [[father]] :
 
 [[𓌂]]||baton (of office)|pHauer / Machete @Aton  
 
-butter ⇔ ϭⲉⲗⲓ schlag-sahne stir ʃɛur⋍stir 𓋴𓏌 šir sour:milk  
+butter ⇔ ϭⲉⲗⲓ schlag-sahne stir ʃɛur∼stir 𓋴𓏌 šir sour:milk  
 
 Bat ⇔ [[Baal]]™  

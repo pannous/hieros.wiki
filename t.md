@@ -28,7 +28,7 @@ tan     𓌙 <?> 𓌘
 eidan?  𓆇  
 tag/end 𓏴 𐤕 tāw 𒑏 Teil [[𓏶]]  
 turn/dreh [[𓎛]] > hair  
-st      [[𓂑]] ⋍ Büste bust 𓃀𓏏𓄹 brust breast  
+st      [[𓂑]] ∼ Büste bust 𓃀𓏏𓄹 brust breast  
 [[2]] 	[[𓏮]] [[𓈋]] 𓏏𓏏[[𓂑]]  
 [[3]]   treen>teen>san 𓆷𓈉𓈗 thalasea  
 10 	𓎆 𓆱  

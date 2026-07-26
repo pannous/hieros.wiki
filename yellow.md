@@ -1,5 +1,5 @@
-𓈎 𓈖 𓇋 𓇋 𓏏 𓏊 qnjt ... 𓈎𓈖[𓍔](𓍔) gün [𓇳](𓇳) ⋍ jaune [Sonne🌞] ⇔  
-𓈎 𓈖 𓇋 𓇋 𓏏 𓏊 |yellow| ⋍ ξανθός (xanthós) Ξανθός ⇔ citron κίτρινος ˈcitrinos  
+𓈎 𓈖 𓇋 𓇋 𓏏 𓏊 qnjt ... 𓈎𓈖[𓍔](𓍔) gün [𓇳](𓇳) ∼ jaune [Sonne🌞] ⇔  
+𓈎 𓈖 𓇋 𓇋 𓏏 𓏊 |yellow| ∼ ξανθός (xanthós) Ξανθός ⇔ citron κίτρινος ˈcitrinos  
 𓈎 𓈖 𓇋 𓇋 𓏏 𓏊 |yellow| TARin™ դեղին dɛˈʁin <> 𓃒 taur / urinate?
 𓈎 𓈖 𓇋 𓇋 𓏏 𓏊 | a yellow pigment, orpiment | ξανᶥᵗ ~ jaune [Sonne🌞] gün 𓇳  qrnit <> GRÜN! Granit?
 𓈎 𓈖 | qurin|green-yellow 🌄 sarah [𓇳](𓇳):  
@@ -26,7 +26,7 @@ churi q'illu
 safran ⇔ red (zafrā 	isfar ...)  
 Helio⇔yellow glow  
 galben@Romanian  
-keldaine⋍gold güld geld giel yellae 	geel gael 	jäl, gäl 	giel 	gelb 	געל (gel) 	gul 	gulur  
+keldaine∼gold güld geld giel yellae 	geel gael 	jäl, gäl 	giel 	gelb 	געל (gel) 	gul 	gulur  
 gulur vs color χλωρ chlor  
 
 Ξανθός ⇔ citron!	🗸!	κίτρινος (kítrinos) 	ˈcitrinos	<<	ξανθός (xanthós)  

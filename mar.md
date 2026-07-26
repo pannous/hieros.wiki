@@ -15,7 +15,7 @@
 [[𓌝]]  
 [[𓅓]] 𓂝 [[𓃭]] 𓏤  
 [[𒀫]]	AMAR  
-[[𒈬]]𒊒 	mu-ru ⋍ @mare 𓃗 / 𓅐  young animal, foal (of donkey or horse),  
+[[𒈬]]𒊒 	mu-ru ∼ @mare 𓃗 / 𓅐  young animal, foal (of donkey or horse),  
 [[𓃗]] mare  
 [[𓅐]] [mère](mother) ♀  
 [[𒉠]] 𒌓𒁴 MURUB₄ tam-tim "middle of the sea"  

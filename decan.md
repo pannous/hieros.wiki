@@ -300,7 +300,7 @@ The four circles at the top left and below them refer to the
 The four circles on the right refer to the  
 • season of Shomu (harvesting season) between March and June  
 
-Only with telescpes: ⋍24.47 days sidereal sun rotation at Sun's Equator  
+Only with telescpes: ∼24.47 days sidereal sun rotation at Sun's Equator  
 
 Jupiter, Saturn, Mercury and Venus are relatively easily recognizable  
 

@@ -24,8 +24,8 @@
 𓍋 𓅓 𓂋 𓏏 𓅪  𓏥||pains←|√mourn Schmerz smertefull 𓏱 √MAL maulen maō:猫矛  
 𓍋 𓅓 𓂋 𓅁||painful| ache.mourn ++?  
 
-𓃀||bane| ⋍ Bein ⋍ 'Fluch,Last' @ DE  
-𓅱 𓃀 𓈖 𓏌 𓌙 𓉐||⋍wound|←++ bane, pain  
+𓃀||bane| ∼ Bein ∼ 'Fluch,Last' @ DE  
+𓅱 𓃀 𓈖 𓏌 𓌙 𓉐||∼wound|←++ bane, pain  
 𓇋 [𓉔](𓉔) 𓐎 𓅪||pain|ache-pain  
 𓄿 𓉔 𓐎 𓅪||pain|ache  
 𓅱 𓐍 𓂧 𓏜||be painful, suffer, endure, be patient with|ached  

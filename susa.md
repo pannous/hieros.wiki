@@ -34,7 +34,7 @@ Iran ⇔ EREN  𒄑𒂞 [[Elam]]
 
 
 𒂞	EREN Iran < Elam  
-𒂞	𒋁	ŠEŠ4 ⋍ ŠEŠ2 Susa < ZATU-499 (proto-cuneiform)  
+𒂞	𒋁	ŠEŠ4 ∼ ŠEŠ2 Susa < ZATU-499 (proto-cuneiform)  
 
 
 𒅤𒊭 𒀭𒈹𒂞   𒑐𒋼𒋛 𒈹𒂞𒆠 𒄊𒀴 𒈣𒋾 𒉏𒆠  
@@ -131,8 +131,8 @@ Awan Dynasty 2340 BC +- 100y.
 
 defeated by Gutians  
 
-Šimaški (sun) dynasty ⋍-2000BC  
-Sukkalmah "Grand Regent" vassal dynasty (of Akkadians) ⋍-1500BC ⇔ Hiksos  
+Šimaški (sun) dynasty ∼-2000BC  
+Sukkalmah "Grand Regent" vassal dynasty (of Akkadians) ∼-1500BC ⇔ Hiksos  
 Military clashes with Babylonia (of cause)  
 
 Kidinuid dynasty 1500-1210 BC regainded independence after collapse of Old Babylonian Empire.  
@@ -140,7 +140,7 @@ Kidinuid dynasty 1500-1210 BC regainded independence after collapse of Old Babyl
 Šutrukid dynasty: Unified kingdom of Elam blossomed  Šutruk-Nahhunte II one of most powerful figures in his time  
 Married daugter of Kassite and Babylonian king  
 Military campaigns into Babylonia, capturing 700 cities, plundered capital Babylon  
-capturing Marduk statue and Hammurabi Code stele and Victory stele (made ⋍2222BC)  
+capturing Marduk statue and Hammurabi Code stele and Victory stele (made ∼2222BC)  
 Babylonia came under Elamite rule  
 Much building: baked brick temple  
 

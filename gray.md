@@ -2,7 +2,7 @@
 
 Aa1 𓐍 Gray [[Circle]] [PIE](PIE):kwrkwr [𓊖](𓊖)  
 
-[[𓐍]] gray ⋍ char-coal-black @ Turk (хура,кiр,kirli), Slavic(černý), Mongolian (хар), Japanese (黒 くろ kuro), Hindi काला kālā, Bantu (**[umu](µ)**kara)  
+[[𓐍]] gray ∼ char-coal-black @ Turk (хура,кiр,kirli), Slavic(černý), Mongolian (хар), Japanese (黒 くろ kuro), Hindi काला kālā, Bantu (**[umu](µ)**kara)  
 
 𓐍 green-grey 🜨 "verdigris" copper-acids 𓄿 𓐍 | grow green  
 
@@ -35,7 +35,7 @@ Aa1 𓐍 Gray [[Circle]] [PIE](PIE):kwrkwr [𓊖](𓊖)
 
 𓐍 gir gri [[gray]] 𓐍  kalai कालाि cara կեղտոտ kɛʁtɔt (dirty) 𒊹 šar syr sir  sya sywa = BLACK char coal  
 𓐍 Sumerian: ge6, giggi (ge6), gi6, ĝi6 gig2 “black” 𒈪 Milan MES, meš3 [𓅓](𓅓)  
-𓐍 Ghuar ⋍ šar 𒊹 swahistan schwarz սեւ  sɛv sɛv.az чёрный chernuigh ⇔ negro  
+𓐍 Ghuar ∼ šar 𒊹 swahistan schwarz սեւ  sɛv sɛv.az чёрный chernuigh ⇔ negro  
 𒊹 𐍃𐍅𐌰𐍂𐍄𐍃 swarts  swart   zwart   swart   swatt   zjwart  schwatz, schwarz    schwaarz         שוואַרץ (shvarts)   sort    svartsvartur     svart   𐍃𐍅𐌰𐍂𐍄𐍃 (swarts)  
 
 𓐍𓐍 çuçq dirt ⇔ kako կեղտոտ kɛʁtɔt  

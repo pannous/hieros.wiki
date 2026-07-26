@@ -24,10 +24,10 @@
 neuter 		| male 				| female 			| collective / comment  
 ----------|-------------|--------------|--------------------  
 𐙫 𐘇 𐘇 		| 𐘂 𐀞       		| 𐘠 𐀴 					| 𐘡 E 𐙛 •ES 𐙛 𐘠𐘂 𐀯 sie  
-𐁒 goat 		| 𐂉 CAPER  		| 𐂈 she-goat 		| capre  gamma⋍ram  
+𐁒 goat 		| 𐂉 CAPER  		| 𐂈 she-goat 		| capre  gamma∼ram  
 𐘒 goat 		| 𐘔 bock 			| 𐘓 she-goat 		| capre 𐚾 𐘔𐙂 KUᵖʳ פר 𐛯  ( 𐘤 ≈ 𐙂 KU ⚠ )  
-𐀥 qi/we⋍ovis|𐂇 ram/bock | 𐂆 ewe  				| 𐀥 qiᵖ ≈ sheep  •qawe ≈ Schafe  
-𐘏 QIᵖ sheep |𐘑 ram/bock | 𐚽/𐘐 ewe			| 𐘏 QI ⋍ 𐘕 cattle 𐘏 QIᵖ ⇔ capre  
+𐀥 qi/we∼ovis|𐂇 ram/bock | 𐂆 ewe  				| 𐀥 qiᵖ ≈ sheep  •qawe ≈ Schafe  
+𐘏 QIᵖ sheep |𐘑 ram/bock | 𐚽/𐘐 ewe			| 𐘏 QI ∼ 𐘕 cattle 𐘏 QIᵖ ⇔ capre  
 
 
 

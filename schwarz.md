@@ -8,9 +8,9 @@ A Wanderwort for 'black' (spot):
 
 [[𒊹]] ŠAR₂ ⇔ schwarz  
 
-𓆓 𓂝 [[𓌠]] 𓃀  Šj.ar.ti ⋍ charred-swarthy(bileg) coal-black  
+𓆓 𓂝 [[𓌠]] 𓃀  Šj.ar.ti ∼ charred-swarthy(bileg) coal-black  
 
-𓆓 𓂝  Šj.ar ⋍ [𓐍](𓐍) kara  काला श्याम kala shieam = color khem PIE +++ /  
+𓆓 𓂝  Šj.ar ∼ [𓐍](𓐍) kara  काला श्याम kala shieam = color khem PIE +++ /  
 
 שחורה \ שְׁחֹרָה sh'khorá bridges the other Wanderwort for 'black':  
 [𓐍](𓐍) 🌑 kara 柴chai char-coal-color-gray > 柴chai > 色 shai3/se4/ 黑hei > 阂 he  

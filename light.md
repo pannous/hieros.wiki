@@ -29,7 +29,7 @@ Bengali: আলো (bn) (alo)
 
 
 # na.aura [[𓇑]]𓇳
-[[𒉢]] NU ⋍ 𒉡𒊑 نُور nūr : light 1/noir  
+[[𒉢]] NU ∼ 𒉡𒊑 نُور nūr : light 1/noir  
 
 𒉡𒊒 	nu-ru  
 𒉡𒊒 	light , shine  
@@ -37,7 +37,7 @@ Bengali: আলো (bn) (alo)
 𒉡𒉿𒊑𒅎 nu-wu-ri-im  
 𒉡𒉿𒊑𒅎 illuminating  
 
-𒈬𒈾𒉿𒅕 mu-na-wi-ir √light [[𒉢]] NU ⋍ 𒉡𒊑 نُور nūr  
+𒈬𒈾𒉿𒅕 mu-na-wi-ir √light [[𒉢]] NU ∼ 𒉡𒊑 نُور nūr  
 𒈬𒈾𒉿𒅕 brighten  
 
 ## bright ⇔ fire
@@ -49,7 +49,7 @@ Korean: 빛 (ko) (bit),
 
  ## laila / night ≠ nuh[hārā](sun)
 Classical Syriac: ܢܘܗܪܐ m (nuhrā, nuhhārā)  
-[[𒉢]] NU ⋍ 𒉡𒊑 نُور nūr : light 1/noir  
+[[𒉢]] NU ∼ 𒉡𒊑 نُور nūr : light 1/noir  
 [[𒂟]] nûru  
 нэфнэ (năfnă)  
 Evenki: ӈэри (ŋəri) ⇔ illuminare  
@@ -85,7 +85,7 @@ Kumyk: ярыкъ (yarıq)
 Tuvan: чырык (çırık)  
 
 # nūr ≠ noir 𓇱
-𒂟 nûru 𒉢 NU ⋍  
+𒂟 nûru 𒉢 NU ∼  
 𒉡𒊑 nu-re نُور nūr : light 1/noir ⇔ [[nabu]] 𒀭𒀝  
 𒉡𒊒  nu-ru | light , shine | en-aura אוֹרָה  𓇶𓇳  
 

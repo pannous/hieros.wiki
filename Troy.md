@@ -2,7 +2,7 @@
 
 𒋫𒊒𒄿𒊭 Truwisa Troy ! ( [[𒌷]][[𒃾]]𒇻𒊭 Wilusa)  
 
-𓂧 𓂋 𓀜 | destroy | ⋍ ⇔ [[Troy]]  
+𓂧 𓂋 𓀜 | destroy | ∼ ⇔ [[Troy]]  
 𓂧 𓂋 𓀜 | drive away | [[drive]] [[Taur]] ++ ⇔ 𐎄𐎍𐎍 dll (oppress)  
 
 𓏏 𓂋 𓆵 𓏜 | respect | •Treue  

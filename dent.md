@@ -6,7 +6,7 @@ dent ≈ ten 𓎆 𒌋 10 …
 
 𓄑 𐦜 TO	 Tooth dent dhëmb [[𒌉]] ատամ atam ǵómbʰos ⇔ gum  
 𓆓 𓆓 𓏏 𓄑  tooth | দাঁত dãt dent دنتان dantán [[duplication]] ⇔  
-𓍿 𓊃 𓏏 𓄑  tooth | cztha ⋍ Tsade [[𐎕]] Ṣādi ܨ,צ,ጸ, Zahn سنة sanna ≠ cyst (chest,sac) ца ca diş  
+𓍿 𓊃 𓏏 𓄑  tooth | cztha ∼ Tsade [[𐎕]] Ṣādi ܨ,צ,ጸ, Zahn سنة sanna ≠ cyst (chest,sac) ца ca diş  
 
 𐁌-𐀲 twe-ta	 teeth  
 𐁃-𐀲	dwe-ta dental…  
@@ -59,7 +59,7 @@ Primitive signs which were possibly connected to named scribal notches etc:
 [[𓏯]] line? lineation lineament  
 [[𓈖]] line? limit?  
 [[𓆓](𓆓) Djungle queue => 𓆔  
-[[𓋴]] Schlange ⋍ tilde ≈ גַּל gál > hullám? זַרְקָא zarqá  チルダ chiruda کەشە keşe  
+[[𓋴]] Schlange ∼ tilde ≈ גַּל gál > hullám? זַרְקָא zarqá  チルダ chiruda کەشە keşe  
 [[𔔂]] 𔔃 𔔆 𔔇 𔔈 𔔅  
 [[𔖢]] su 𔔂 δu δelta top 𔖢 super BONUS ⇔ 𔓀  𔗔𔗕𔖢𔗖  sa series  
 [[𒋰]] TAB double tap ⇔ tip top  
@@ -72,9 +72,9 @@ Primitive signs which were possibly connected to named scribal notches etc:
 [[𐘠]] TI Linear A (speculative)  
 [𓏶](𓏶)  
 [[𒃰]] GAD [[cut]] cotter 	godet 𓌨 katá 󴜧 󴜨  
-[[𓌪]] ⋍ [[𓌫]] cut  𓋴 𓂝 𓃀 𓌪 | castrate | Γapar < capar cāpō > chop  
+[[𓌪]] ∼ [[𓌫]] cut  𓋴 𓂝 𓃀 𓌪 | castrate | Γapar < capar cāpō > chop  
 [[𓌪]] 𓂝 kill ḳvla ⇔ [[𓎡]] Kelle Keil  
-[[𓄭]] spline 	𓋴 𓊪 𓂋 [[𓄭]] ⋍ spline 𓄩  
+[[𓄭]] spline 	𓋴 𓊪 𓂋 [[𓄭]] ∼ spline 𓄩  
 [[𓌳]] 𓄿 𓋴 𓐍 𓌴 a sickle ⇔ scribal 𓌳 script ?  
 [[𒀸]] 𓏤 𒁹 𒀹 𒀸 [[𓏤]] [[𓏯]] [[𓏰]] [[𓏺]] [[𒀸]] [[aš]]  … ?  
 [[𓊪]] punch ? 𓎺 𓎻 𓐐 𓊸 "b" bowl bucket 𓃜 bock   ( Champollion )  

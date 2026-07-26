@@ -39,8 +39,8 @@ DE = VON
 -ate derive => derivate  -ātus, -āta,  -ātum [[tum]]  
 -tse @ Tocharian -cce -[[ce]] -[[que]] -ique -ig -ich <?> lich [[like]] -ka @Tocharian  
 -त्व -tva: गुरु (guru, “grave, heavy” → गुरुत्व (gurutva, “gravity, heft”  
--[[𒋾]] [[ter]] [[ture]] [[tion]] [[𒁴]] -tim ⋍ [[𒌈]] -[[tum]] -[[dom]]  
--[[𒋾]] tieh ⋍ heit [[reverse]] :  
+-[[𒋾]] [[ter]] [[ture]] [[tion]] [[𒁴]] -tim ∼ [[𒌈]] -[[tum]] -[[dom]]  
+-[[𒋾]] tieh ∼ heit [[reverse]] :  
 [[𒅅]][[𒇷]][[𒋾]] (dun)ek-le-ti dunkelheit 𓎡 𓎡 [[𓇰]] darkness  
 
 Middle English -th, -t, from Old English -þ, -t, -þu, -tu, -þo, -to “-th”, abstract nominal suffix), from Proto-Germanic *-iþō, from Proto-Indo-European *-iteh₂. Cognate with Scots -th, West Frisian -te, Dutch -te, Danish -de, Swedish -d, Icelandic -ð, -d, Gothic -𐌹𐌸𐌰 (-iþa), Latin -itās “-ty, -ity”. See -ity, -t.  
@@ -61,7 +61,7 @@ Soft S/G -us -ish -isch -ig affix:
 
 
 
-Noun [[gerund]] suffix -ing: dancing as prefix [[𒉆]] [[nam]]... ⋍ [[im]] Tanze  
+Noun [[gerund]] suffix -ing: dancing as prefix [[𒉆]] [[nam]]... ∼ [[im]] Tanze  
 
 [[𒀀]][[𒋾]] suggest old reading [[ment]] > [[matter]], [[manner]]  
 

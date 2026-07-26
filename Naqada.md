@@ -1,6 +1,6 @@
 Relatively shortly after the full [[neolithic]] reached Egypt (as late as 6000BC), Copper kings reached Egypt around 4000 BC.  
 
-The copper kings reached Egypt in the Maadi culture of Lower Egypt with strong connections to the southern Levant, The Badarian culture of middle Egypt (⋍4200BC!) and Naqada of Upper Egypt with strong connections to Mesopotamia and Iran, while the Fayum A culture was considerably less agricultural and was still Neolithic in nature  
+The copper kings reached Egypt in the Maadi culture of Lower Egypt with strong connections to the southern Levant, The Badarian culture of middle Egypt (∼4200BC!) and Naqada of Upper Egypt with strong connections to Mesopotamia and Iran, while the Fayum A culture was considerably less agricultural and was still Neolithic in nature  
 
 
 

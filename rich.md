@@ -18,7 +18,7 @@
 𓐍 𓏲 𓂧 𓐖 𓏛 𓀀 | richman | Krösos  
 𓐍 𓂤 𓏲 𓂧 𓈔 𓏛 𓏥 𓀀 | richman |  
 
-𓐍 𓂧 𓊋 | rich | crich < krösus < *kradh/kridge (edge) karich⋍städtisch carry-dinar?  
+𓐍 𓂧 𓊋 | rich | crich < krösus < *kradh/kridge (edge) karich∼städtisch carry-dinar?  
 𓐍 𓂝 𓅱 𓂧 𓊋 𓏛 | rich, wealthy | •Karich ⇔ carus (dear) ⇔ ríkur rikas רײַך raykh @ 𓊋 right(angle)  
 𓐍 𓂝 𓅱 𓂧 𓊋 𓏛 | rich, wealthy | Krösos! Κροῖσος Կրեսոս Kresos Croesus Karich k'rich!  
 𓐍 𓂝 𓅱 𓂧 𓊋 𓏛 | rich, wealthy | gained غَنِيّ ḡaniyy[de] giàu धनी dhanī diñeiros ⇔ generous  

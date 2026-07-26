@@ -31,7 +31,7 @@ SÍR 𒁍 serpent 𒋤 [[𒈲]] 𒉽𒀸𒑓 AŠ.PAB.BAN2 𒉽𒍗𒑓 PAB.BAD�
 UŠUM 𒍘 serpent / natter  𒀸𒌇𒍗  (𒀸 aš/una 𒌇 du 𒍗 uš/bad )  
 
 𒋛𒊒 	si-ru serpent #šerah  
-𒋛𒊒 	snake ⇔ nerah ⋍ nirah < *neh1-tr-ah2* natter  
+𒋛𒊒 	snake ⇔ nerah ∼ nirah < *neh1-tr-ah2* natter  
 
 # bent
 Serpent ⇔ [[bend]] etymology obvious  

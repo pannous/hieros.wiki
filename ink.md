@@ -1,4 +1,4 @@
-[[𓌰]] ink 𓎺 in + [[𓌱]] ⋍ [[𓌪]] cut ⋍ [[𓇋]]  
+[[𓌰]] ink 𓎺 in + [[𓌱]] ∼ [[𓌪]] cut ∼ [[𓇋]]  
 
 𓏊 | ink-stand! |  
 𓐣 𓅱 𓂝 𓏏 𓏯 | shell (to hold ink ?) |  

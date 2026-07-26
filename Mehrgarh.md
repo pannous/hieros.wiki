@@ -20,7 +20,7 @@ It became a central hub for merchandise and [cowry](cowry) shells just after she
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/MET_2003_592_2_O.jpg/440px-MET_2003_592_2_O.jpg)  
  compare early [swastika](swastika) plates.  
 
-urn burials (4000⋍3300 BCE)  
+urn burials (4000∼3300 BCE)  
 
 
 Merv biggest merchant city in the Middle Ages  

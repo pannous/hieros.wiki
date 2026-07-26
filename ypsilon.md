@@ -23,12 +23,12 @@ Y had strong affinities with G and R, so what were its original phonetic values?
 Υ gḫrypsilon laryngeal h₁ h₂ h₃ ꜥ Ꜥ ʿ ?  
 Υ secondary articulation?  
 
-The y question is strongly related to the ע ⋍ غ question.  
+The y question is strongly related to the ע ∼ غ question.  
 The y question is strongly related to the epsilon question.  
 
 Gaza was written as עזה and is today mispronounced as עַזָּה 'áza.  
 
-Υ may have been adapted as gḫy ghy ǧy dj dg gs ע ⋍ γ[y](y)  
+Υ may have been adapted as gḫy ghy ǧy dj dg gs ע ∼ γ[y](y)  
 
 𐀂 Y ψ G[[Ypsilon]] in gero > ᵍiero 𐀂-𐀁-𐀩-𐀄 i-e-re-u hiero "priest" 𓎳  
 
@@ -39,8 +39,8 @@ As the greek grammarian observed both turned from silent(soft) to silent(inaudib
 
 Ⲩ γ/r GRᶴ > GURᶴ > YUR > UR > U (coptic)  
 
-KḪ ⋍ R component  
-𐌙  KHE ⋍ 𐘙 RE ⋍ 𐀩 re  
+KḪ ∼ R component  
+𐌙  KHE ∼ 𐘙 RE ∼ 𐀩 re  
 
 ЧⲦⲞⲞⲨ •qvtour coptic   [[Ч]]  
 четꙑре četyre Slavonic  

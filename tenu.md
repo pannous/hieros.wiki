@@ -6,7 +6,7 @@ Unfortunately sometimes the epiphet tenu is used to denote 90° and 180° rotati
 
 𒃸 GAN tenu = 𒃷 GAN [[gunu]] < 𒃰 GAN  
 
-In late forms 𒊺 1+3 ⋍ 𒄭 𒀪 3+1 [[tenu]]  
+In late forms 𒊺 1+3 ∼ 𒄭 𒀪 3+1 [[tenu]]  
 
 𓇯 air  
 𓇯𓏏 air¬[de](tenu)  

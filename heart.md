@@ -12,7 +12,7 @@
 𒊮 ≈ 𜌽𜌾 𜐘 𜐙 𜐖 𜐔 𜐕 𜐗 #li leaf  lib  ♡ 
 
 𒆠𒅕 KI.ER = core coeur heart *kara*@Finnic [[𓊖]] [[KUR]] Akkadian #qereb > قلب qalb ! > 
-𒊮𒅕 ŠÀ.ER ⋍ शहर śahr саар saar сахар saxar шагьар šahar şəhər шаар şaar শহর śôhôr શહેર śaher शहर śahar شهر шаҳр šahr սիրտ 	sirt  
+𒊮𒅕 ŠÀ.ER ∼ शहर śahr саар saar сахар saxar шагьар šahar şəhər шаар şaar শহর śôhôr શહેર śaher शहर śahar شهر шаҳр šahr սիրտ 	sirt  
 
 𒀚 lipiš 	[[Leib]] love:rage, #libbu  
 𒀚 şurru ≈ heart  

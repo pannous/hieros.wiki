@@ -10,7 +10,7 @@
 𐀓𐀙𐀑𐀯  ku-na-ki-si γυναιξί [[gyne]]… woman  
 𐀓𐀙𐀐𐀲  ku-na-ke-ta κυναγέτας ᵏhunter κυνηγός kynigós queen-nik König  
 
-𒂷𒆠 GÁ⋍KI ≈ king  
+𒂷𒆠 GÁ∼KI ≈ king  
 𒂷𒆠 mal-ki [[malik]] "ruler"  
 
 Kings as humans and gods:  
@@ -111,8 +111,8 @@ sunki-me  "Königtum"  < sunki-  "König" •cun'ki
 
 # cross grass Hirse
 
-𒆜 כַּרְסֹ karso cross of windmill 𓐩  ⋍ 𒆜𒋛𒁖𒆪 | miller  
-𒆜 κεχρί kechrí ⋍ 米 mǐ millet  
+𒆜 כַּרְסֹ karso cross of windmill 𓐩  ∼ 𒆜𒋛𒁖𒆪 | miller  
+𒆜 κεχρί kechrí ∼ 米 mǐ millet  
 
 # 米 mǐ millet ⇔ malik
 
@@ -141,7 +141,7 @@ emergent =>
 𓇡 [[𓇗]] | barley | •šamīr > Emmer 𓇣  
 
 [𓆤](𓆤) 𓆥  Queen Bees  
-basileús βασιλεύς ⋍ 𐤡𐤠𐤯𐤯𐤬𐤳 battos बादशाह bādśāh पादशाह pādśāh boss Potenza Perser 𒁍 púʳ :  
+basileús βασιλεύς ∼ 𐤡𐤠𐤯𐤯𐤬𐤳 battos बादशाह bādśāh पादशाह pādśāh boss Potenza Perser 𒁍 púʳ :  
 𒁍𒌍𒉡 	businnu būṣīnā "Königskerze" VerBascum  
 [[𓈞]]𓏏 princess  
 𓇓𓅭𓏏 baṭi beti putra …  prince princess ⇔ Ruben Rüben  
@@ -162,13 +162,13 @@ parsley ⇔ [[Peter]] Poter Potenza
 𒆗𒌅  lap-tu tulip [[reverse]]  
 
 
-# ⲟⲩⲣⲟ ⋍ [[shar]]ⲟ
-ⲟⲩⲣⲟ king ⋍ souros [[ⲟ]]=𐤏=ס=σ  /houro/ in sic dialects  
+# ⲟⲩⲣⲟ ∼ [[shar]]ⲟ
+ⲟⲩⲣⲟ king ∼ souros [[ⲟ]]=𐤏=ס=σ  /houro/ in sic dialects  
 ⲟⲩⲣⲟ , ϥ. ⲟⲩⲣⲱ , pl. ⲟⲩⲣⲱⲟⲩ 	 	m king, f. queen  
 ⲉⲣⲟⲩⲣⲟ 	 be king, reign  
 ⲓⲣⲓ ⲛⲟⲩⲣⲟ 	 make king, maybe related to honorary permutation  
 
-𓇓 𓈞 𓏏  ⲟⲩⲣⲱ  [[shar]]iš  ( ⲱ = ש ⋍ ∑ shwm )  
+𓇓 𓈞 𓏏  ⲟⲩⲣⲱ  [[shar]]iš  ( ⲱ = ש ∼ ∑ shwm )  
 
 [[𒌋𒌋]] MAN Menes/Amun/Admin: King [[𒈗]]  
 
@@ -184,12 +184,12 @@ parsley ⇔ [[Peter]] Poter Potenza
 See [[Kish]]  
 
 Basil ⇔ Battle  
-basileús βασιλεύς ⋍ 𐤡𐤠𐤯𐤯𐤬𐤳 battos बादशाह bādśāh पादशाह pādśāh Potenza  
+basileús βασιλεύς ∼ 𐤡𐤠𐤯𐤯𐤬𐤳 battos बादशाह bādśāh पादशाह pādśāh Potenza  
 ንጉሥ nəguś wanax ⇔ ἄναξ ánax रण raṇa --  
 Rex,રાજા rājā ⇔ مَعْرَكَة maʿraka Ränke रण raṇa (battle)  
 Malik < Mark (Graf) ⇔ Muert 𓏱  مَعْرَكَة maʿraka μά[[χ]]η mákhē •makre մարտ mart (war/battle)  
 Graf ⇔ կռիվ kṙiv [[guerre]] קְרָב krav Krieg @ Kring > king (Krist) 𐌺𐌹𐌽𐌳𐌹𐌽𐍃 govenor 𓀔  
-𐀣𐀯𐀩𐀄 qa-si-re-u ⇔ Quasir ⋍ guerre?  
+𐀣𐀯𐀩𐀄 qa-si-re-u ⇔ Quasir ∼ guerre?  
 𐀣𐀯𐀩𐀄 qa-si-re-u ⇔ Quasir ⇔ Caesar Xerxes  
 𐀣𐀯𐀩𐀄 qa-si-re-u ⇔ Quasiris ⇔ ᶜOsiris  
 
@@ -213,7 +213,7 @@ Puzur-Šušina(k) Ensi of Susaⁿ, šagin of Elam"
 𒋢𒌦𒆠𒅁	su-un-ki-ip  
 𒋢𒌦𒆠𒄒	su-un-ki-kip  
 
-𓇓 𓏏 𓈖 ⋍ 𓇓 𓈖 𓂋 / 𓇓 𓈖 𓎡 sun-king  
+𓇓 𓏏 𓈖 ∼ 𓇓 𓈖 𓂋 / 𓇓 𓈖 𓎡 sun-king  
 𒋢𒄊 𓇓 𓂋 su-gìr > [[shar]]  
 
 

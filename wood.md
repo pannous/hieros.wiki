@@ -15,7 +15,7 @@
 𒆧𒌅 qir™   | forest | garā́ˀ гора́ goráˢ ⇔ skógur שארה shara  
 𒆧𒌅 qirš™  | forest | Gehölz  
 𒆧𒌅 qirš™  | forest | حرش ḥirš > Forst forest حِرْش ḥirš ⇔ Hirsch  
-𒆧𒌅 qir™   | wood  | qir⋍ξύλ ξύλον xúlon ξύλοs Holz  
+𒆧𒌅 qir™   | wood  | qir∼ξύλ ξύλον xúlon ξύλοs Holz  
 𒆧𒌅 qirš™  | wood  | קֶרֶשׁ keresh  
 𒆧𒌅 qirš™  | wood  | ⇔  Kirsch™  
 𒆧𒌅 qir-tu | wood  | qurta > ḥultą Holz  
@@ -57,9 +57,9 @@ https://en.wikipedia.org/wiki/Prehistoric_pile_dwellings_around_the_Alps
 𓆱 𓏏 𓏤||wood, timber, tree, woodland, mast, stick, pole, rod (measurement)| ard ⇔ axt, Esche, rod  
 𓂝 𓈙 𓐎||cedar|aspen espe ash plane Esche/Platane ➙ Zeder Wacholder Juniperus !! ++++  
 𓇋 𓄿 [𓆭](𓆭) 𓅓||a tree|firm ⇔ juniPer fir *apro/afro>ⲁⲣⲟ=cyperus  
-𓅓 𓆭||in excess of|im Esches ⋍ in excess  
+𓅓 𓆭||in excess of|im Esches ∼ in excess  
 𓅓 𓂝 𓆭||make fast, bind|  
-𓃀 𓈎 𓆭||bright|⋍brighter 𓃀 𓐍 𓏴 𓏛  
+𓃀 𓈎 𓆭||bright|∼brighter 𓃀 𓐍 𓏴 𓏛  
 𓏲 𓂝 𓂋 𓐎 𓆭||juniper|>ⲁⲣⲟ=cyperus platane ⇔ ash plane Esche/Platane ➙ Zeder Wacholder Juniperus per: fir = fichte  
 𓅱 𓎼 𓄿 𓇋 𓆭||jaw|  
 𓅡 𓈎 𓆭||tree (moringa arabica)|  
@@ -69,7 +69,7 @@ https://en.wikipedia.org/wiki/Prehistoric_pile_dwellings_around_the_Alps
 𓏠 𓏌 𓏌 𓏌 𓆭 𓆭 𓆭||trees, plantation|  
 𓏠 𓆭 𓆭 𓆭||trees, plantation|  
 𓏠 𓈖 𓏌 𓅱 𓆭||trees, plantation|  
-𓅱 𓂝 𓈖 𓐎 𓆭| 木Mun|juniper|plantanne / platane   ⇔ Pflanze Flower Blossom Blume blower⋍samen? / ←  
+𓅱 𓂝 𓈖 𓐎 𓆭| 木Mun|juniper|plantanne / platane   ⇔ Pflanze Flower Blossom Blume blower∼samen? / ←  
 𓅱 𓂝 𓈖 𓐎 𓆭|uon|juniper|plantane / 'unoNiPain  juniper ++  
 𓅱 𓂝 𓈖 𓆭|Baum|juniper|moon tree? / juniper ⇔ luniper ⇔ conifere ! iphere = tree ? ⇔ iphra abra per: fir = fichte  
 𓈖 𓉔 𓏏 𓆭||sycamore tree, tree (in general)|  
@@ -91,7 +91,7 @@ https://en.wikipedia.org/wiki/Prehistoric_pile_dwellings_around_the_Alps
 𓇋 𓄿 𓅓 𓏏 𓆭 𓏜||favour (toward someone)|  
 𓇋 𓄿 𓆭 𓅓||be delighted (with), charmed (with)|fier?  
 𓇋 𓄿 𓅓 𓆭||pleasing (to)|hierm < charm?  
-𓂝 𓄿 𓃀 𓇎 𓆭||pleasant (of persons)|arab⋍agréable  
+𓂝 𓄿 𓃀 𓇎 𓆭||pleasant (of persons)|arab∼agréable  
 𓇋 𓄿 𓆭 𓅓||a tree|  
 𓇋 𓄿 𓆭 𓅓 𓏏||charm, kindliness, graciousness|  
 𓇋 𓌳 𓆭 𓅓||be delighted (with), charmed (with)|  
@@ -118,7 +118,7 @@ https://en.wikipedia.org/wiki/Prehistoric_pile_dwellings_around_the_Alps
 𓍲 𓈖 𓆭||tree|aspen/Eschen™  Rinde? ⇨  
 𓍲 𓈖 𓂧 𓏏 𓆭||Nile acacia tree|𓍲-Nile-tree𓂧𓏏𓆭 Zanders  
 𓂓 𓏌 𓆭 𓆭 𓆭||vineyard|>Garten (3=teen) > garden  
-𓎡 𓄿 𓅓 𓅱 𓉐||vineyard, orchard|  charmun ⋍⋍ o'chardim ⇔ charine garden ++?  
+𓎡 𓄿 𓅓 𓅱 𓉐||vineyard, orchard|  charmun ∼∼ o'chardim ⇔ charine garden ++?  
 𓎡 𓄿 𓅱||GREEN|carun GRÜN ++  other root: gwyrdd@cym!!  
 [𓏠](𓏠) 𓈖 𓈖 𓏌 𓏥||Wood pitch|mount moot  
 𓐍 𓈖 𓂧 𓌻||bend (wood)|krümmed?  
@@ -130,7 +130,7 @@ https://en.wikipedia.org/wiki/Prehistoric_pile_dwellings_around_the_Alps
 𓋴 𓋴 𓇛 𓅓 𓆭||a costly wood|chestnut^^  
 𓋴 𓋴 𓇛 𓆭||a costly wood|chestnut^^ Esche cypress?  
 𓋴 𓈎 𓃀 𓆭||type of wood|scarba?  
-𓈙 𓏏 𓍔 𓄿 𓆭||copse, scrub, brushwood ?|⋍ Stoppel ⋍ scrub סבך>Bush ничто́жество ničtóžestvo  
+𓈙 𓏏 𓍔 𓄿 𓆭||copse, scrub, brushwood ?|∼ Stoppel ∼ scrub סבך>Bush ничто́жество ničtóžestvo  
 𓌳 𓄿 𓌳 𓄿 𓏲 𓆭 𓏨||(pl.) dom - palms|←  
 𓋴 𓐟 𓄿 𓆭||recognize|schalten ++  
 𓋴 𓐟 𓄿 𓆭||needy man|Schalk?  
@@ -142,13 +142,13 @@ https://en.wikipedia.org/wiki/Prehistoric_pile_dwellings_around_the_Alps
 𓈙 𓎡 𓂋 𓆭 𓏪||panoply|decorate,Schicker ++ DE  
 𓄡 𓎡 𓂋 𓐬 𓐬 𓐬||panoply, insignia, ornaments|  
 𓄡 𓎡 𓂋 𓐬 𓏜||panoply, insignia|δkr Dekor decor → skr sacred scrit ⇔ ++++++++++  
-𓋴 𓃀 𓈎 𓂾||(adj.) splendid, precious|special ⋍ splendid ++  
-𓋴 𓃀 𓈎 𓆭 𓏜||(adj.) splendid, precious| sp… splendid  𓆭⋍𓂾:botanic  
+𓋴 𓃀 𓈎 𓂾||(adj.) splendid, precious|special ∼ splendid ++  
+𓋴 𓃀 𓈎 𓆭 𓏜||(adj.) splendid, precious| sp… splendid  𓆭∼𓂾:botanic  
 𓈞 𓊃 𓇋 𓆭||guest|  
 𓏏 𓈙 𓏴 𓂡||split (wood)|dash! (smash (heads), grind (corn))  
 𓏏 𓆷 𓏴 𓂝||smash (heads), grind (corn), split (wood)|  
 𓍿 𓏏 𓏤 𓆱||board, woodwork|⇔ cut  
-𓊪 𓈙 𓈖 𓏴 𓂡||split (wood)|bzaʁ bos< bhid@Sanskrit ⋍ 𓈙𓊪𓈖𓏴 ⋍ splinter splice despica spalten  
+𓊪 𓈙 𓈖 𓏴 𓂡||split (wood)|bzaʁ bos< bhid@Sanskrit ∼ 𓈙𓊪𓈖𓏴 ∼ splinter splice despica spalten  
 𓊪 𓈙 𓈖 𓌫 𓆱||split (heads, metal, wood), fracture|brechen +++? breaken Bruch < part? ⇔ patah?  
 𓊪 𓈙 𓈖 𓏴||(bones), separate (combatants), slice (bread)| potködlɩnɩ@Uralic ɨpetyaka pecete@Peru  
 𓈙 𓎡 𓂋 𓇋 𓇋 𓆭 𓀀||coiffeur|Scuri? ⇔ run:escort?  

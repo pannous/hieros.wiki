@@ -7,7 +7,7 @@
 
 eat eţ ečč šš essen @ Berber  
 
-𒅥 KU2 ⋍ খা kha eat 𒅥 akālu كل kal אכל oćel ⇔ ուտել utel eat [[𒅗]]𒃻 kau.grass  
+𒅥 KU2 ∼ খা kha eat 𒅥 akālu كل kal אכל oćel ⇔ ուտել utel eat [[𒅗]]𒃻 kau.grass  
 
 𓏶 [[ma]].eat meat meet messe 𓏶𓏛 𐌼𐌰𐍄𐌾𐌰𐌽 matjan ⇔ measure mitte manger 𓏶𓅓𓀁  
 𓏶 com ჭამა č̣ama comer kumeza かむん kamun ⇔ mange [[𓏠]] 口𓂋 Mund vs famine  

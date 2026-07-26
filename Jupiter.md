@@ -5,7 +5,7 @@
 𒀭 John, the prophet  
 
 𒀭♃ 𒀭𒂗𒆤 Jupiter 𐌉𐌖𐌐𐌀𐌕𐌄𐌓  
-𒀭♃ 𒀭𒂗𒆤 ⋍ ᵈ𒉺𒋼𒋛 ᵈPatesi ≈ deopater Δὶς πατήρ  
+𒀭♃ 𒀭𒂗𒆤 ∼ ᵈ𒉺𒋼𒋛 ᵈPatesi ≈ deopater Δὶς πατήρ  
 𒀭♃ 𒀭𒂗𒆤 ᵈen-lil₂  
 𒀭♃ 𒀭𒀫𒌓 AMAR-UTU AMAR-DAG Marduk  
 

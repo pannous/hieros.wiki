@@ -17,7 +17,7 @@
 𓃀 𓎼 𓇓 𓅱 𓌑 | dagger | Beil battle-axe балта  balta ⇔ beak 𓃀 𓇋 𓎡 𓅅 𓆀 𓆁 back  
 𓃀 𓎼 𓇓 𓅱 𓌑 | dagger | •bvgsu 匕首 bǐshǒu ⇔ back běi:北 bèi:背 ⇔ back-stab?  匕 “spoon” + 首 “neck” reanalysis  
 𓃀 𓅡 𓎼 𓇓 𓏲 𓈔 | dagger | poignard ⇔ pugnus “fist” 𓆑𓐍𓂝[[𓂬]]  
-𓃀 𓅡 𓎼 𓇓 𓏲 𓈔  | dagger | •podaga > [bu]dagger ⋍ [[π]]daggers / •dagsur  
+𓃀 𓅡 𓎼 𓇓 𓏲 𓈔  | dagger | •podaga > [bu]dagger ∼ [[π]]daggers / •dagsur  
 𓃀 𓅡 𓎼 𓇓 𓏲 𓇮   | dagger | big? бодеж [[sword]] 𓇓 𓏲 𓏚 !  
 𓃀 𓅡 𓎼 𓇓 𓏲 𓇮   | dagger | kopáč “digger” reverse  
 
@@ -130,7 +130,7 @@ sarit ⇔ šastrī
             Latin: (īn-)stīgō  
     *(s)tig-e-ti[6]  
         Proto-Germanic: *stikaną*  
-    *(s)téyg-os ⋍ *(s)téyg-es-os  
+    *(s)téyg-os ∼ *(s)téyg-es-os  
         Proto-Indo-Iranian: *táyǰas*  
             Proto-Indo-Aryan: *táyȷ́as*  
                 Sanskrit: तेजस् (téjas)  
@@ -147,7 +147,7 @@ sarit ⇔ šastrī
             Proto-Iranian: *tigráh*  
                 Avestan: 𐬙𐬌𐬖𐬭𐬀 (tiγra)  
                 Old Persian: 𐎫𐎡𐎥𐎼 (t-i-g-r /tigra/)  
-    *(s)téyg-yōs ⋍ *(s)tig-is-és  
+    *(s)téyg-yōs ∼ *(s)tig-is-és  
         Proto-Indo-Iranian: *táyǰyas*  
             Proto-Indo-Aryan: *táyȷ́yas*  
                 Sanskrit: तेजीयस् (téjīyas)  
@@ -159,7 +159,7 @@ sarit ⇔ šastrī
                     Northern Kurdish: tîj, tûj (tûj)  
                     Central Kurdish: تیژ (tîj), تێژ  
 
-    (s)téyg-mn̥ ⋍ *(s)tig-mén-s  
+    (s)téyg-mn̥ ∼ *(s)tig-mén-s  
         Proto-Hellenic: [Term?]  
             Ancient Greek: στῐ́γμᾰ (stígma)  
 

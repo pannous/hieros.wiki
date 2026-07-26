@@ -22,18 +22,18 @@ hold, lead ⇔ ziehen 𐍄𐌹𐌿𐌷𐌰𐌽 [[tie]] ⇔ set ⇔ [[take]] trag
 
 𓋴 𓍬 𓍿 𓄿 𓂻 | ↭ ziehen? |  
 
-𐌰𐍆𐌰𐌹𐍂𐌶𐌾𐌰𐌽	abaιrzɕen	aftershe	off.urgen! ⋍aberziehen>verziehen	misguide,deceive  
-𐌰𐍆𐍄𐌹𐌿𐌷𐌰𐌽	abtιuḫen	off-tιuḫe	⋍abziehen ⋍abtragen	pull,away,draw,away  
-𐌱𐌹𐍄𐌹𐌿𐌷𐌰𐌽	betιuḫen	tιuḫe	beziehen (Länder…) ⋍through?	traverse,move,through,go,about,lead,around,take,along,through  
+𐌰𐍆𐌰𐌹𐍂𐌶𐌾𐌰𐌽	abaιrzɕen	aftershe	off.urgen! ∼aberziehen>verziehen	misguide,deceive  
+𐌰𐍆𐍄𐌹𐌿𐌷𐌰𐌽	abtιuḫen	off-tιuḫe	∼abziehen ∼abtragen	pull,away,draw,away  
+𐌱𐌹𐍄𐌹𐌿𐌷𐌰𐌽	betιuḫen	tιuḫe	beziehen (Länder…) ∼through?	traverse,move,through,go,about,lead,around,take,along,through  
 𐌳𐍂𐌰𐌲𐌰𐌽	dragen	drage	tragen, drag ≠ ziehen!	draw,pull,carry  
-𐌿𐍃𐍄𐌹𐌿𐌷𐌰𐌽	austιuḫen	tιuḫe	aus⋍ziehen aus…tücken?	lead,drive,out,finish,fulfil  
+𐌿𐍃𐍄𐌹𐌿𐌷𐌰𐌽	austιuḫen	tιuḫe	aus∼ziehen aus…tücken?	lead,drive,out,finish,fulfil  
 𐍄𐌰𐌷𐌾𐌰𐌽	taḫɕen	taḫe	ziehen	tear,rend  
 𐍄𐌹𐌿𐌷𐌰𐌽	tιuḫen	tιuḫe	ziehen till tear traction…	pull,draw,drag,lead  
-𐌿𐍃𐍄𐌰𐌿𐌷𐍄𐍃	austøḫts	tauḫts	⋍Ausziehen?	end,completion,fulfilment,perfection  
+𐌿𐍃𐍄𐌰𐌿𐌷𐍄𐍃	austøḫts	tauḫts	∼Ausziehen?	end,completion,fulfilment,perfection  
 
 𐌰𐌽𐌳𐍄𐌹𐌻𐍉𐌽	enttιlen	anti-tιle	handlen, anteilen!	hold,devoted,accept  
 
-𐌰𐌹𐍂𐌶𐌾𐌰𐌽	aιrzɕen	aιrshe	⋍urge	delude,mislead  
+𐌰𐌹𐍂𐌶𐌾𐌰𐌽	aιrzɕen	aιrshe	∼urge	delude,mislead  
 
 
 𒋫𒈠𒄷 	ta-ma-ḫu  

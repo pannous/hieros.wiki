@@ -2,7 +2,7 @@
 
 𒄈 GÍR 个 gèr [[𒄉]] [[dagger]]  
 
-𔕟 •dagger da[[ger]] ⋍ 𔕠 zíʳ sir (man)  
+𔕟 •dagger da[[ger]] ∼ 𔕠 zíʳ sir (man)  
 
 𓄿 𓈎 𓎛 𓅱 | battle-axe | arqrhr aqHu axe  ⇔ 𓈎 𓎛 𓅱 GER !  
 
@@ -32,9 +32,9 @@ Tentative associations of the ethnonyms Kurd,German:
 	4)  哥 門 gērmen = Brothers  
 	4)  浩 hàomen haushoch hao=white  
 	4)  𓁨 hao  1.000.000  Hohei(t) (hoch,high)  C11 𓁨 ⇨ 巨大 jùdà  
-	4)  Ш sha-men  SIGMA Σ ↔ COPTIC SHEI Ϣ kyrillic sha Ш ⋍ chinese  山 shen  
-	4)  Schema-Schaman   Σ ↔ COPTIC SHEI Ϣ kyrillic sha Ш ⋍ chinese  山 shen  
-	4)  Shem-man	     Σ ↔ COPTIC SHEI Ϣ kyrillic sha Ш ⋍ chinese  山 shen   Semite lie!  
+	4)  Ш sha-men  SIGMA Σ ↔ COPTIC SHEI Ϣ kyrillic sha Ш ∼ chinese  山 shen  
+	4)  Schema-Schaman   Σ ↔ COPTIC SHEI Ϣ kyrillic sha Ш ∼ chinese  山 shen  
+	4)  Shem-man	     Σ ↔ COPTIC SHEI Ϣ kyrillic sha Ш ∼ chinese  山 shen   Semite lie!  
 	5)  𓀙 Karian Kurdman  
 	5)  𓀙 qu-her (Kuh-herder)  qu-arier quer-man  
 	6)  𓀙 quarry (mine, prey)  qu-arier quer-man Aquarier!! ↔ Quarter, Kur 444 !!! ⇨ Qus  
@@ -42,7 +42,7 @@ Tentative associations of the ethnonyms Kurd,German:
 	6) gray-men ↔ grauen  
 	7) Guerre ⇨ gwer ⇨ war-man!  
 	7) ἐρίζ  dispute sἐr.ic ser γer ger guerre	↔ siris stern: serious ↔ reif-eisen  
-	8) Hu-men: Der Hühne verhöhnt ⋍ verhühnert?  
+	8) Hu-men: Der Hühne verhöhnt ∼ verhühnert?  
 	8) Hune-men: La Hune = Mars♂  
 	8) human, men  𓏠  many, manen, gamen (Spieler)  
 	8) houmen	𓉔	 Haus/Hof  
@@ -57,12 +57,12 @@ Tentative associations of the ethnonyms Kurd,German:
 	9)  𓅓 Huh-men (das geht zu Weit!) ↔ human ... ?  
 	10) 𓅃 Hor-men    𓅃    𓅅    𓅊  
 	10) 狗 gǒu-men germen  
-	10) gou-men Kuh-men  畜 chù   刍 chú  芻  ⋍ 草 cǎo  牛 (牜, ⺧) niú ngu gnu  艸 ( 艹) cǎo ↔ Ach-men    𓃾    𓃿   𓄀  
+	10) gou-men Kuh-men  畜 chù   刍 chú  芻  ∼ 草 cǎo  牛 (牜, ⺧) niú ngu gnu  艸 ( 艹) cǎo ↔ Ach-men    𓃾    𓃿   𓄀  
 	10) Ax-men     𓃾    𓃿   𓄀 ↔ Armenia  
 	10) cha-men ↔ cow, cattle, hartebeest 𓄃   𓄰    𓄱  
 	10) xra-men	RAM aries    𓄅    𓄆  
 	10) 𓋾 (Schaf)Scher-man  
-	11) 𓇑 Gaia.Ma.nun ⋍> germen nat.ur-men  
+	11) 𓇑 Gaia.Ma.nun ∼> germen nat.ur-men  
 	11) 𓄿 'air-men Aar = Adler  
 	11) 𓅐 Geier-men ↔ Gaia    𓅑  
 	15) Gähr-manen (die Bräuer ⇔ Kelten) 𒋧 garlic geirlaukur Gähr-Lauch not [[Ger]] 个 lol  

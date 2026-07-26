@@ -85,7 +85,7 @@ akar  ¿   gear "util"
 𓈍 𓂝 𓂋 𓂡 | rage | … ᶜfuria, furor, fury  
 
 𓈍 𓂝 𓂋 𓂡 | rage | tërbim  
-𓈍 𓂝 𓂋 𓂡 | rage | takeru@taç düh@Hun tuh@Chin 火头 whuǒtóu Wut ⋍rise ^^  
+𓈍 𓂝 𓂋 𓂡 | rage | takeru@taç düh@Hun tuh@Chin 火头 whuǒtóu Wut ∼rise ^^  
 𓈍 𓂝 𓂋 𓂡 | rage | 𓈎 𓈖 𓂧 𓃷 𓂡 grantig? Zanger>Zank ? ⇔up-roar croar crage ⇔ kreisch  
 
 𓈍 𓂝 𓂋 𓂡 | rage | … 𓂋 𓂡 raiba raivo 𐎼𐎥𐎶 ragam rage რისხვა risxva raseri λύσσα  

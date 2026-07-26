@@ -10,7 +10,7 @@
 
 𓌥 tax tex Tuch fishing-net 
 
-𓈖 𓆓 𓐩 | thread | ⋍Netz⋍mesh  
+𓈖 𓆓 𓐩 | thread | ∼Netz∼mesh  
 
 𓈖 𓏏 𓅐 | net | net-mesh Netz-Masche  mrȅža márška μέρμις < mêre (female activity) 
 

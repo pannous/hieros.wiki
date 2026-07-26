@@ -13,4 +13,4 @@ house servants ([[slave]]s)  [[Opfer]] 𓂝 𓃀 𓅡 𓄿 [[𓊬]] Pack 𓅡�
 𓂝 𓃀 𓌂 𓊌		offeringstone	Opfer-Stein  
 𓂝 𓃀 𓌂 𓏜		provide (with)	offer  
 𓂝 𓅡		offeringstone	obva-stone  
-𓂝 𓅡 𓌂		sceptre	obvau ⋍ ABT ⇔ office  
+𓂝 𓅡 𓌂		sceptre	obvau ∼ ABT ⇔ office  

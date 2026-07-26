@@ -4,7 +4,7 @@
 [[𓈔]]	 ingot of metal	𒄖𒁀𒊒 	gu-ba-ru (copper) bar ⇔ [[chop]]®  
 [[𓌈]]  
 [[𓎘]] 𓎘 𓎛 𓊮 cast (metal)  
-𓉻 𓏏 𓊌 | metal | Ards ⋍ Erz  
+𓉻 𓏏 𓊌 | metal | Ards ∼ Erz  
 𓉻 𓏏 𓊌 | metal | धातु dhātu  
 𓋴 𓐓 𓌇 | work (metal) | smith  
 𓋴 𓈎 𓂋 𓇋 𓐓 | (se)cure (metal) | 𒆬  
@@ -33,7 +33,7 @@
 𓅙 𓃀 𓏏 𓊌 | brick, ingot, slab (of metal) | briçsh 𓃀𓏏𓊌 ⇔ brick  
 𓅙 𓃀 𓏏 𓊌 | brick, ingot | πλίνθος plínthos πλίνθωμα plínthoma  
 𓅙 𓏏 | brick, ingot, slab (of metal) | 𒄖𒁀𒊒 	gu-ba-ru (copper) bar  
-𓃀 𓎸 𓄑 𓈒 𓏥 | a mineral (not metal) | binza ⋍ Bern-Stein  
+𓃀 𓎸 𓄑 𓈒 𓏥 | a mineral (not metal) | binza ∼ Bern-Stein  
 𓃀 𓈞 𓏏 | a mineral (not metal) | ⇔ PETRA bedrock  
 𓃀 𓇋 𓈞 𓊌 | metal (bronze ?, iron ?) | parzil ferrosteel  
 𓃀 𓇋 𓄿 𓈅 𓈞 | metal (bronze ?, iron ?) | bronze ⇔ प्रातिहार्य prāṭihāri  
@@ -90,8 +90,8 @@ Metals are part of a syllable carousel, revolving around roots for 'shine'
 
 𒌓𒉣𒇻 	par-zil-lu | iron | 𐤁𐤓𐤆𐤋 brzl /barzel/ “iron” פַּרְזְלָא ܦܪܙܠܐ parzəlā 𐎁𐎗 𐎏 𐎍 brḏl ⇔ bronzeˡ  
 𒌓𒉣𒇻 	par-zil-lu | iron | {fer} ferro < *ferzoᵐ* > firon ƒ 𐤁𐤓𐤆𐤋 barzel ⇔ brutzel burn 𒌓𒌓 bretzel ;)  
-𒌓𒉣𒇻 	par-zil-lu | iron | {fer}želězo желе́зен ⋍ χαλκός > khalkós Proto-Sino-Tibetan *qhleks* “(cast) iron”  +++  
-𒌓𒉣𒇻  	par-zil-lu | iron |   {𓇳}dzèlzs geležìs σιδήρεος sιdḗreos (ι⋍l!) ⇔ solder 𓇳 shields ⇔ ḫapalki, “iron”  
+𒌓𒉣𒇻 	par-zil-lu | iron | {fer}želězo желе́зен ∼ χαλκός > khalkós Proto-Sino-Tibetan *qhleks* “(cast) iron”  +++  
+𒌓𒉣𒇻  	par-zil-lu | iron |   {𓇳}dzèlzs geležìs σιδήρεος sιdḗreos (ι∼l!) ⇔ solder 𓇳 shields ⇔ ḫapalki, “iron”  
 𒌓𒉣𒇻 	par-zil-lu | iron | ⇔ •prīsarną > īsarną eisern iron *h₁ésh₂r̥* 𒄭𒄭 𓇳 sarną ⇔ shields Schalk χαλκό  
 𒌓𒉣𒇻 	par-zil-lu | iron | ⇔  parzelle “a small piece or part” unlikely  
 
@@ -123,7 +123,7 @@ Metals are part of a syllable carousel, revolving around roots for 'shine'
 𒀭𒈦  ⇔ 𓋴 𓃀 𓇼 𓏤 σπάθη spáthē "steel" ⇔ 𓃀 𓇋 𓄿 𓈅 𓈞 | ⇔ Spaten spalten стома́на stomána •steel.ment  
 
 # co[[metal]]
-𒄬 ⋍ 𓈅 ⋍ 𓈄 ⋍ 𓈆 ⋍ 𓈞 ≈ 𓆎 ≈ ☄ in  
+𒄬 ∼ 𓈅 ∼ 𓈄 ∼ 𓈆 ∼ 𓈞 ≈ 𓆎 ≈ ☄ in  
 𓃀 𓇋 𓄿 𓈅 𓈞 | metal (bronze ?, iron ?) | bronze ⇔ प्रातिहार्य prāṭihāri  
 𒀀𒈬𒌅     a-mu-tuʳ metal, meteoric iron (𒀀 ambi a.mu.bu)  
 𒀀𒀜𒄬 mu.ad.hal metal, copper ores #erû  
@@ -251,7 +251,7 @@ arkammana- (tribute) [Hittite arkamma-, argama(n) Ugaritic 'argmn] <<< argent
 𓌈 𓋞 𓈓 | silver, money | bạc bai.jin 白銀 백은 (baegeun) ብሩር bərur  
 𓌈 𓋞 𓈓 | silver, money | plata < bright/rupa 𒆬𒌓 kaspum <<  argent արծաթ άργυρ ⴰⵥⵕⴼ cándí نگرہ  monet мөңгн  
 
-𒆷𒀀𒉌	lani; la-a-ni	"silver" 𒆬 ⋍ 𒆷 ⋍ 🌙 luna  
+𒆷𒀀𒉌	lani; la-a-ni	"silver" 𒆬 ∼ 𒆷 ∼ 🌙 luna  
 
 # coin
 𒄘𒌦 GUN coin 🪙 "talent" ☼ gün  
@@ -338,7 +338,7 @@ tin < ⲑⲣⲁⲛ ≈ tu₃.urudᵒⁿ ≈
 [[𓈕]] [cone](cone) [tin](tin) [𓆩](𓆩)  
 [[𓈕]] #tsa *tza* *ts* tsc sc  
 
-Thankfully these metals are also linked to the symbols [[𓏣]]⋍[[𓋹]] and [[𒋾]] since ancient times.  
+Thankfully these metals are also linked to the symbols [[𓏣]]∼[[𓋹]] and [[𒋾]] since ancient times.  
 
 𒁷 TIN < ⲑⲣⲁⲛ stern:σίτερος:stanna [Ištar](Isis) [𓊨](𓊨)[𓏣](𓏣)  < ♀[𓋹](𓋹) Θankh > Zink > אָנְכָא ānḵā नाग 𒀭𒈾 anaku > nāgá [𓊖](𓊖) [[nagar]]  
 
@@ -415,7 +415,7 @@ Metals are part of a syllable carousel, revolving around roots for 'shine':
 
 𓆓 𓂝 𓏏 𓐎 𓏥||vein (of ore)|žílat , žilka / slot  
 𓍬 𓏏 𓏏 𓈇 𓏤||aroura (of land), sheet (of metal)|  
-𓍬 𓏏 𓏏 𓊌||aroura (of land), sheet (of metal)|⋍winzer?  
+𓍬 𓏏 𓏏 𓊌||aroura (of land), sheet (of metal)|∼winzer?  
 𓋴[[𓌇]]||work (metal)|smith? s'erz_? / ⇔ Schatz  
 
 𒀀𒈖𒉿 a-gug2-PI "a metal item"  

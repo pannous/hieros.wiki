@@ -4,7 +4,7 @@
 𓋴 𓊪 𓏏 𓂏 | lip | ספתא septhā septho שָׂפָה 𐎌𐎔𐎚 špt ⇔ septic?  
 𓋴 𓊪 𓏏 𓂏 | lip | Spreitzung շրթունք ʃəɾtʰuŋkʰ •šᵖrtʿunkʿ 𐡔𐡐𐡕𐡉𐡍 šptyn Sparte  
 𓋴 𓊪 𓏏 𓂏 | lip | sparte Spalt ⇔ speech, Scheide! ⇔ spitz=horny 𓂏lip⇔rip𓄭 𓄞𓂧𓊌 spit𓂐𓄝  
-𓋴 𓊪 𓏏 𓂏 | lip (of mouth, vagina, wound, jar) | shphatᶻ الشفة AR ++ / s'fotze spot ⋍ spit , spitz , spitze schwatzen  
+𓋴 𓊪 𓏏 𓂏 | lip (of mouth, vagina, wound, jar) | shphatᶻ الشفة AR ++ / s'fotze spot ∼ spit , spitz , spitze schwatzen  
 𓋴 𓊪 𓏏 𓂏 | lip (of mouth, vagina, wound, jar) | spit™ ⇔ split slit speien spot  ⇔ l'PA 𓊪  
 
  𒅕  

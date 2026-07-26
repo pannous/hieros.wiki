@@ -5,7 +5,7 @@
 𓎆 ≠ 󲆪 1 in [[Cretan]]  
 𓎆 ≈ 𐘠 in hieratic  
 [[𐘠]] TIⁿ 𐀴 tiⁿ ⇔ tongue ⇔ [[𓌕]]  
-[[𐏓]] ⋍ [[𓌙]] tian  
+[[𐏓]] ∼ [[𓌙]] tian  
 [[𒋧]] ŠÚM [[10]] shén 什 十 shí  
 [[𒋧]] [[100]] 𓆑 ≈ ϢⲎⲦ CENT 𓆑 𓈖 𓏏 ϥⲉⲛⲧ  
 [[𒀭]] 𒀭𒈾 [[tin]] ⇔ dēnārius dinar dēnī (“ten each”) ?  

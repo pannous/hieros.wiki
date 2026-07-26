@@ -39,8 +39,8 @@ pactum (“settlement”)
 1298    伴   ban4    BANDE BIND  a partner/companion or associate/to accompany/comrade   bàn:伴:⿰亻半 rén bàn  
 3749    鬓   bin4    Bind-hair   hair on the temples bìn:鬓:⿱髟宾 biāo bīn  Schläfe  
 1267    闭   bi4 bind    to close/stop up/shut/obstruct  bì:闭:⿵门才 mén caí  
-3647    弼   bi4 bind ⋍ 帮 bang    assist  bì:弼:⿲弓百弓 gōng baǐ gōng  
-2577    缚   fu2 < pʰɨo fu⋍bund to bind/to tie  fú:缚:⿰纟尃 mì bo/fu ⇔ pa̍k  
+3647    弼   bi4 bind ∼ 帮 bang    assist  bì:弼:⿲弓百弓 gōng baǐ gōng  
+2577    缚   fu2 < pʰɨo fu∼bund to bind/to tie  fú:缚:⿰纟尃 mì bo/fu ⇔ pa̍k  
 
 𓎛 𓏏 𓂋 [[𓃒]] | yoke (of oxen) | boyinturuq boyunduruk bind 𓃀𓏴 [[reanalysis]]  
 
@@ -71,7 +71,7 @@ bind ⇔ [[cord]]
 𒋆𒌅 rik-tu √rect <<<<  
 𒋆𒌅 	appropriate symbol, characteristic, destiny, fate, mark, testament, token, what is fixed, will  
 
-𒋆𒌅 rik-tu ⋍ right ⇔ writ?  
+𒋆𒌅 rik-tu ∼ right ⇔ writ?  
 𒋆𒌅 	will  
 
 # other notable roots
@@ -87,7 +87,7 @@ bind ⇔ [[cord]]
 𒊏𒅗𒁍 	ra-ka-bu rück-up riggaᵇ (“to rig a horse”)  
 𒊏𒅗𒁍 	ra-ka-bu √ר־כ־ב r-c-b  
 𒊏𒅗𒁍 	𐎗𐎋𐎁 rkb, “to ride, to mount” rück[[up]]  
-𒊏𒅗𒁍 	mount, to ride ⋍ reçe  
+𒊏𒅗𒁍 	mount, to ride ∼ reçe  
 ⇔  
 𒊏𒆠𒁍 	ra-ki-bu Recke (warrior)  
 𒊏𒆠𒁍 	rider   ☑  

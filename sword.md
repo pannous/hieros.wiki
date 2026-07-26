@@ -67,7 +67,7 @@
 𓇋 𓋴 𓆑 𓏏 𓅪  | disorder | as¬order < •bisorder бес-order ☑  
 𓐍 𓋴 𓆑 𓏏 𓍚 | punishment | chastise  
 
-[[𓌜]] scimitar ⋍ [[sickle]] 𓌴 + 𓇅 ⇔ sword s'verde  
+[[𓌜]] scimitar ∼ [[sickle]] 𓌴 + 𓇅 ⇔ sword s'verde  
 
 ⚔ শমশের śômśer "sword"  
 

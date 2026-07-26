@@ -2,7 +2,7 @@
 
 𒆳𒁕𒆪	šad-da-ku šadaku schattig shade, shadow  @ Elamite
 
-𓆄 𓅱 𓇋 𓇋 𓏏 𓇳 | shadow, shade | ⋍ shwid ☑  
+𓆄 𓅱 𓇋 𓇋 𓏏 𓇳 | shadow, shade | ∼ shwid ☑  
 𓆄 𓅱 𓏏 𓇳 | shadow, shade | 𓋺 𓏏 𓏤  
 
 𒊨 shur2  šur₂ 𒩏 𒩐 𒩎 Schur [[hair]]

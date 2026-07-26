@@ -27,14 +27,14 @@ bend ⇔ [[bind]] [[band]] [[wend]]
 𓐍 𓆼 𓄿 𓅓 𓂢 | bend (arm in respect), bow down | kotauer fair: Kotau=kowtow ☑! +++  
 𓐍 𓆼 𓄿 𓃀 𓏴 | be bent (of arm) | •krümmbend ([[ambi]] jambe [[𓃀]])  
 𓐍 𓆼 𓄿 𓃀 𓏴 | be bent (of arm) | kotauer bend=kowtow ☑! +++ VS / κάπτ/κύπτ ⇔ kippt ⇔ Sem g-b-b (be bent) :( --++--  
-𓐍 𓆼 𓄿 𓃀 𓏴 | be bent (of arm) | kotauer bend=kowtow ☑! +++ / cotauer ⋍ cotyr, kortier, eskortier, … / ⇔ KNIE!?!  
+𓐍 𓆼 𓄿 𓃀 𓏴 | be bent (of arm) | kotauer bend=kowtow ☑! +++ / cotauer ∼ cotyr, kortier, eskortier, … / ⇔ KNIE!?!  
 𓐍 𓈖 𓂧 𓌻 | bend (wood), twist together (flower- stems) | kanten⇔binden  
 𓈎 𓈖 𓃀 𓏲 𓂡 | bend, bow, incline (oneself), subjugate | gon-bun genus / knie-bow  
 𓈎 𓈖 𓃀 𓏲 𓊋 | Knie-Beuge | corn-bend / curnven / Kurve / kerben ⇔ corn < krumm  
 𓈎 𓈖 𓃀 𓏲 𓊋 𓏛 𓀜 | bend, bow, incline (oneself), subjugate |  
 𓈎 𓎛 𓂢 | bend (arm, hand, people to one's will), turn ones back | quer/curve/coil / ku‘ : elbow ⇔ curve !!  
 𓎡 𓋴 𓎡 𓋴 𓀁 | bend | cursed:curved ϥⲉⲛⲧ worm ⲁⲕⲓⲛⲟⲥ ⲁⲯⲓⲛ  
-𓎡 𓊃 𓀘 | bend down, bow down, be prostrate | kusch!! / ⇔ greis ⋍  
+𓎡 𓊃 𓀘 | bend down, bow down, be prostrate | kusch!! / ⇔ greis ∼  
 𓎡 𓊃 𓀘 | bend down, bow down, be prostrate | √cringe  
 𓎡 𓊃 𓀓 | bend down, bow down, be prostrate | ⇔ kreis?  
 𓎡 𓊃 𓀓 𓂢 | bend down, bow down, be prostrate |  
@@ -47,7 +47,7 @@ bend ⇔ [[bind]] [[band]] [[wend]]
 𓃀 𓈖 𓏏 𓏮 𓂒 Brunst ⇔ [[bend]] curved <?>  
 𓃀 𓈖 𓏏 𓏢 pandura πανδοῦρα φοῖνῐξ ⇔ Band?  
 𓃀 𓈖 𓈖 𓏏 𓈒 𓏥 | pellet | pellet (𓈖:L)  
-𓃀 𓈖 𓈖 𓈒 𓏥 | bead, pellet | bean ⋍ beãd ⇔ band  
+𓃀 𓈖 𓈖 𓈒 𓏥 | bead, pellet | bean ∼ beãd ⇔ band  
 
 𓐍 𓆼 𓄿 𓃀 𓏴 | be bent | cramp ≈ krumm
 𓐍 𓆼 𓄿 𓃀 𓏴 | be bent | ḫꜣb | Chin./Jpn. 叩頭 kowtow "to bow"; PIE *kamp-* "to bend"

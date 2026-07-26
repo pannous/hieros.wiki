@@ -1,4 +1,4 @@
-𓅣 ⋍ 𓅥 heron, egret, stork 𓍏 𓃀 𓅡 বক bok 白鹭 báilù  
+𓅣 ∼ 𓅥 heron, egret, stork 𓍏 𓃀 𓅡 বক bok 白鹭 báilù  
 
 𓋴 𓂧 𓄿 𓅥 𓏤 | egret | stârc alb : white stork zitter-albu أَبُو  
 

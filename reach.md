@@ -5,7 +5,7 @@
 
 𐀨  
 
-𓂞 don / djin ⋍ 及 jí  
+𓂞 don / djin ∼ 及 jí  
 
 𓂠  
 

@@ -12,7 +12,7 @@ The Fe rune ᚠ (Old Norse fé; Old English feoh) represents the f-sound in the 
 
 𒀠𒁍 	al-pu 	bull ox   𒁍 ≈ α  
 
-𒀠𒁍 	al eph ef eƒ e ⋍ a/o  
+𒀠𒁍 	al eph ef eƒ e ∼ a/o  
 
 𒀖 AP •alp alpha ≈ 𒀖 ≈ 𒌋𒋰 ≈ 𒌋𒑙 ≈ 𒀫 aˡbūru [[Apis]] [[bull]] [[𓃒]] water-buffalo  
 

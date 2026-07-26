@@ -3,7 +3,7 @@
 
 𒈱 	murgu₂ •murdj ⲙⲟⲩⲧ mout ⲙⲟϯ moti ਮੋਢਾ موڈھا moḍhā "shoulder"  
 
-𓅓 𓈙 𓂝 𓏏 𓈎 𓍜 | shoulder (blade) | ⲙⲟⲩⲧ moⲩt •murdj 𒈱 murgu₂ ( ⲟ ⋍ σ )𓂝 ≈ L Elle  mil™@Kurd
+𓅓 𓈙 𓂝 𓏏 𓈎 𓍜 | shoulder (blade) | ⲙⲟⲩⲧ moⲩt •murdj 𒈱 murgu₂ ( ⲟ ∼ σ )𓂝 ≈ L Elle  mil™@Kurd
 
 𓂋 𓏠 𓈖 𓂢 | shoulder | rameno ра́мо rámoⁿ ramię [[Slavic]] *ormę* <> arm
 𓂋 𓏠 𓈖 𓂢 | shoulder | rgmn [[rück]] [[main]] ≈ firm-back <> 𓋴 𓏠 𓈖 𓏌 𓍖 𓏥 / 𓈖 | support ☑    
@@ -18,7 +18,7 @@
 𓋫 𓍿 𓏏 𓈉 | Asiatics |  
 
 [[𓂞]] [[𒁕]]⇔ [idû](do) 又 YAD 𒄿𒁺 i-du yet 𓂝+𓋴 Ɣat <?> [[𒋗]] qātu Hand:Kante  <?> 𒂆 > Γ Gamma ?  
-[[𓂡]] [[𒀉]] ⇔ 𓋴 𓂝 ⋍ 𒁕+[[𒊺]] ŠE 𐀮 se ⇔ 手 shǒu [[𒋗]] šu hand 𒅆 ši 𒄿𒁺  
+[[𓂡]] [[𒀉]] ⇔ 𓋴 𓂝 ∼ 𒁕+[[𒊺]] ŠE 𐀮 se ⇔ 手 shǒu [[𒋗]] šu hand 𒅆 ši 𒄿𒁺  
 [[𓂡]] [[𒀉]] 𒄿𒁺 ˢi-du [[side]] [[shoulder]], arm  
 
 𓈖 | shoulder | ⲙⲟⲩⲧ m (moⲩt) ⲙⲟϯ мӣр (mīr) mür (mür) 

@@ -27,7 +27,7 @@ We have the suspicion that the value of determinants is usually assumed to be kn
 * 𓍋𓃀𓏲𓃮 el Panther  
 * 𓍋𓃀𓅱𓃰 El'phanter  
 
-Preterminants are also spoken in Chinese, where 𓄜 ⋍ 只:  
+Preterminants are also spoken in Chinese, where 𓄜 ∼ 只:  
 一只老虎 🐅   𓍋𓃀𓏲𓃮  
 ZEW Zähleinheitswort  
 

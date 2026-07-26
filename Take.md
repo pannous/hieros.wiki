@@ -5,7 +5,7 @@
 
 𔐞 tá 𔐫tà "take" root in Hittite [[anatolian]] 1/𓂞
 
-𒂁 duk ⋍ take 𒁺;𒁺𒄴;𒁺𒅖;	"conceive(d)"  
+𒂁 duk ∼ take 𒁺;𒁺𒄴;𒁺𒅖;	"conceive(d)"  
 
 𒁖 TÁK take over  
 

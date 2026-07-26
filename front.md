@@ -36,7 +36,7 @@
 𔐎 #PRAE /pari/ pre, before ⇔ preach 𔐖 sprech  
 𔑑𔐚 #VERSUS toward (toe-frõt)  
 𔑏 #SUPER above 𔑐  
-𔐣 #POST /appa/ʳ after appaᶜ back 𔐣 ⋍ 𔐤 na 𔐥 na𔖫 𔐣 /nach/  𒂕-an a-ap-pa-an behind  
+𔐣 #POST /appa/ʳ after appaᶜ back 𔐣 ∼ 𔐤 na 𔐥 na𔖫 𔐣 /nach/  𒂕-an a-ap-pa-an behind  
 
 # in Front < im Vor…
 𓃮 pard ≈ [[pro]]to 𓄂 𓃬 𓃭 𒈤 "before"  
@@ -62,13 +62,13 @@
 
 [[head]]  
 
-𓏏 𓍔 𓄿 𓈙 𓏴 𓈇 | boundary | ⋍territory? határ frontière  saad totgor  
+𓏏 𓍔 𓄿 𓈙 𓏴 𓈇 | boundary | ∼territory? határ frontière  saad totgor  
 
 𒍠 ZAG ceght cept 𓁷 “forehead, front”  
 
 
 # pair < [[part]]
-𓃀 ⲫⲁⲧ ⋍ ⲣⲁⲧ [p](ⲣ)rat  
+𓃀 ⲫⲁⲧ ∼ ⲣⲁⲧ [p](ⲣ)rat  
 𓃀 پیر pair | Urdu  
 𓃀 पैर [[pair]] | Hindi  
 𓃀 perna Latin  => pierna Spanish  

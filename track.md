@@ -47,7 +47,7 @@ drag trag crag carriage
 [[dura]] drag träge  
 
 Xeno branches:  
-targa : ⋍channel  
+targa : ∼channel  
 Tuareg  
 
 𒁲𒀀𒋗   di-a-šu  

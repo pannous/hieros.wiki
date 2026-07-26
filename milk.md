@@ -5,7 +5,7 @@
 
 [𓏇](𓏇) მილაკი  milɑkˀi tube  
 [𓏇](𓏇) milk mi.like galac  𓏇≠𓄡  
-[[𓏇]] 𒋆𒈬 	sim-mu “milk” (𒆠 kiʳ ⋍ sour)  
+[[𓏇]] 𒋆𒈬 	sim-mu “milk” (𒆠 kiʳ ∼ sour)  
 [[𓏇]] 𒋀 𒁍 	šiz-buʳ  “milk” @ [[tit]]/breast  
 
 𒋀𒁍 šiᶻbur > 𓊃 𓄡 𓂋 𓂒 schir ϩⲱⲣ 𒁍 SÍR  

@@ -313,7 +313,7 @@ https://www.annualreviews.org/doi/pdf/10.1146/annurev-linguistics-011619-030613 
 [3] Cardan grille https://www.reddit.com/r/voynich/comments/oyeayi/a_cipher_wheel_inspired_by_rene_zandbergens_paper/  
 [4] 360 degrees https://www.reddit.com/r/voynich/comments/dd4zj2/zodiac_and_moirogenesis_paranatellonta/  
 [5] General Observations https://www.reddit.com/r/voynich/comments/mt18bu/some_general_observations/  
-[6] Stolfi’s Chinese Voynich hypothesis https://www.ic.unicamp.br/⋍stolfi/voynich/02-01-18-chinese-redux/  
+[6] Stolfi’s Chinese Voynich hypothesis https://www.ic.unicamp.br/∼stolfi/voynich/02-01-18-chinese-redux/  
 [7] Chinese investigated: https://web.archive.org/web/20180928122339/http://graphometrie.free.fr/publications/Voynich_en.pdf  
 
 
@@ -691,7 +691,7 @@ Christian-Hermetic dimension: the 72 disciples sent out by Christ (Luke 10:1)
 
 To overcome the problems posed by the doctrine of God's transcendence, the early Jewish mystics developed an emanation theory in which the alphabet played an important part. They taught that the universe was divided into ten angelic spheres, each one governed by an intermediary or emanation of the divine.  
 
-The 72-fold name is highly important to Sefer Raziel HaMalakh. It is derived from Exodus 14:19–21, read boustrophedonically to produce 72 names of three letters. This method was explained by Rashi, as well as in Sefer HaBahir (c. 1150⋍1200). Kabbalist legends state that the 72-fold name was used by Moses to cross the Red Sea, and that it could grant later holy men the power to cast out demons, heal the sick, prevent natural disasters, and even kill enemies.  
+The 72-fold name is highly important to Sefer Raziel HaMalakh. It is derived from Exodus 14:19–21, read boustrophedonically to produce 72 names of three letters. This method was explained by Rashi, as well as in Sefer HaBahir (c. 1150∼1200). Kabbalist legends state that the 72-fold name was used by Moses to cross the Red Sea, and that it could grant later holy men the power to cast out demons, heal the sick, prevent natural disasters, and even kill enemies.  
 
 
 72 hou (候), seasonal subdivisions of the year, but these are temporal (days) rather than angular.  

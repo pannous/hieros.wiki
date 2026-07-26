@@ -14,9 +14,9 @@
 𓊪 𓈙 𓈖 𓌫 𓆱 | split | разделя́ть •prosdeiln ⇔ perskirtas  
 𓊪 𓈙 𓈖 𓌫 𓆱 | split | բաժանել bažanel+++ ⇔  分割する ぶんかつする bunkatsu  
 𓊪 𓈙 𓈖 𓌫 𓆱 | split | ⇔ possen passen … … … ≠ --?   despărți  separar permuted  
-𓊪 𓈙 𓈖 𓌫 𓆱 | split (heads, metal, wood), fracture | ⋍bersten +++? ⇔ brennholz?  
-𓊪 𓈙 𓈖 𓌫 𓆱 | split (heads, metal, wood), fracture | ⋍brechen +++? breaken Bruch < part? ⇔ patah?  
-𓊪 𓈙 𓈖 𓏴 𓂡 | split (wood) | bzaʁ bos< bhid@Sanskrit ⋍ 𓈙𓊪𓈖𓏴 ⋍ splinter splice despica spalten  
+𓊪 𓈙 𓈖 𓌫 𓆱 | split (heads, metal, wood), fracture | ∼bersten +++? ⇔ brennholz?  
+𓊪 𓈙 𓈖 𓌫 𓆱 | split (heads, metal, wood), fracture | ∼brechen +++? breaken Bruch < part? ⇔ patah?  
+𓊪 𓈙 𓈖 𓏴 𓂡 | split (wood) | bzaʁ bos< bhid@Sanskrit ∼ 𓈙𓊪𓈖𓏴 ∼ splinter splice despica spalten  
 𓊪 𓈙 𓈖 𓏴 | (bones), separate (combatants), slice (bread) | potködlɩnɩ@Uralic ɨpetyaka pecete@Peru  
 
 

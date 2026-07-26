@@ -14,19 +14,19 @@ http://poinikastas.csad.ox.ac.uk/browseGlyphs.shtml
 β ≈ Β ≈  
 F ϝ digamma: enough => enaϝ ϑβ  𐀣 γκϝέ.si.le.u = basileus !  
 ζ zoo deer tier  
-ψ=phthi => psi , fzai : Ph*oenix* = Kranich  δiψ⋍thiphth = thirst ++  
+ψ=phthi => psi , fzai : Ph*oenix* = Kranich  δiψ∼thiphth = thirst ++  
 ϑΘθ=pth: what/that!  
-θ ⋍ th sh κάθαρ ⇔ σ so⋍go⋍jo:sonne⋍jaune=gelb=yellow=galbinus vs albin,alpin,alba,elba=white jeun⋍schön grün young!  
+θ ∼ th sh κάθαρ ⇔ σ so∼go∼jo:sonne∼jaune=gelb=yellow=galbinus vs albin,alpin,alba,elba=white jeun∼schön grün young!  
 𓆑=φ=phthn => vn, sn  
 φ qv! φή Queen vs φός Qvons⇔Kon/Gon!  
 γ gh vs ɣ sh:"J" marge ! γράμμ=schreibm  
 μ γράμμ=schreibm [ambi!]  
 χ ᵗch>gh>kh! ⇔ νήχ>nagar/nadar<naut:swim χ<tur/kur! TC! צ tc tz ts ⇔ sz ज़  
 ξ cr ह<ḫξ<hr<𓎛 curly Hair  
-и letter Tsan и ⋍ ZN  
+и letter Tsan и ∼ ZN  
 λ ɽ/ר/l/ƪ lip<𓂋 lamda ल !  
 ύ lύ    apο.layv=leave lay lee legen  
-η ⋍ ə ⋍ on ⋍ ον !!! < ONT/END !  
+η ∼ ə ∼ on ∼ ον !!! < ONT/END !  
 η ħ hηᵎᵗ αἰ'σχύνη = Schand' החת H<ʾ<D/G! change **  
 α ᵖaᵈ al.pha < der.pater  μηνία=Mond...  
 υ vuy << feuil x 'why' zet wind 𓈖𓆑𓏏𓊡𓏲  nauvis nauwind  

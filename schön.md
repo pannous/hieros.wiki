@@ -10,7 +10,7 @@
 
 𓊃 𓈙 𓈖 𓆸   | flower | Susan™ 𓆸 > schön  
 𓇬 𓈖 𓃀 ᶴ'n-bʳ | flower | 𓇬 śysyn zusammen [[doubling]]  
-𒅔𒁍  ᶴin-buʳ | flower | 𓆸 ⋍ 𒅔  
+𒅔𒁍  ᶴin-buʳ | flower | 𓆸 ∼ 𒅔  
 
 [[𓆸]] flower phylo [[phyto]] bio … component not silent!  
 

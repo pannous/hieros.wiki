@@ -1,5 +1,5 @@
 [𓌈](𓌈) see [[metal]]  
-[[𔔣]] #argentum ⋍ 𒍏  
+[[𔔣]] #argentum ∼ 𒍏  
 [[𒍏]] URUDˢ   𒔁  Erz  
 [[𒀜]][[𒄬]] #erûˢ Erz ad-hal "copper" Akk. erû  
 [[𓈔]]𓏤𓈓𓏸  
@@ -25,5 +25,5 @@ ORE3 𓃋
 երկաթ   jɛɾkit [[erz]] iron  ɑiχɑ ɑiχɑn Eisen რკინა ᴱrkˀinɑ Erz эчиг  
 
 Erze ⇔ [Erden](earth) ⇔ argent  
-𓉻 𓏏 𓊌 || metal | Ard⋍Erz धातु dhātu just  
+𓉻 𓏏 𓊌 || metal | Ard∼Erz धातु dhātu just  
 

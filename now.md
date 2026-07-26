@@ -1,7 +1,7 @@
 𓈖 𓇋 𓇋 | therefore, for it, because of it | now…  
 𓈖 𓏮 | (adv. used after an imperative) therefore, for it, because of it | now, nun  
 𓈖 𓏮 | now … |  
-𓈖 𓏮 | now … | 𒁲 maritime ⋍ ma-ti-ma  
+𓈖 𓏮 | now … | 𒁲 maritime ∼ ma-ti-ma  
 
 𒉡 nu “now” @Hittite  
 𒈾𒀀𒉡𒌦 na-a-nu-un /nānun/ now, nun @ Luwian  

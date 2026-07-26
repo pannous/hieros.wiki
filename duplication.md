@@ -16,7 +16,7 @@ One orthographic rule of Egyptian/[[Sumerian]] seems to be stretched vowels via 
 2. vata-my vatta-my mama-mia oma-my sistor-my   niña-my  
 2. my father, my grandfather, my mother, my grandmother, my brother, my sister,  
 
-Maybe we also witness consonant clusters/clarification:  GG⋍[[NG]]/[[GN]]  
+Maybe we also witness consonant clusters/clarification:  GG∼[[NG]]/[[GN]]  
 𓋴 𓋴 𓂋 𓂧 𓇝||© plant (garden)|garden ss:gg [[duplication]] 𒊬šar  
 𓋴 𓋴 𓐟 𓄿 𓀁 | © satisfy | genügen  
 vs:  

@@ -4,7 +4,7 @@
 𓆎 𓅓 𓏏 𓊖 •Kurmutzur 𒆳𒈬𒀫 Kur.muṣur  
 𓆎 𓅓 𓏏 𓊖 comet ☄ meteorᶥᵐ  
 
-Misir ⋍ Egypt  
+Misir ∼ Egypt  
 
 Мисар Misar Мысыр Mısır মিছৰ misor মিশর miśôr  
 
@@ -15,8 +15,8 @@ Mizraim מצרין miṣrēn ܡܨܪܝܢ miṣrēn "reign" lost end form
 Mit Rahina ميت رهينة mjt-rhnt 𓏠𓈖𓄤𓆑𓂋𓉴𓊖 "Memphis" meaning "Road of the Ram-Headed Sphinxes"  
 
 [[𓄟]] [[𓇓]] [[𓇳]] [[𓏥]] Mes-su-ra-(im)  
-𓄟 𓇓 𓇳 𓏥 Mizraim ⋍ Ramses  
-𓄟 𓋴𓋴 𓇳 𓏥 Mizraim ⋍ Ramses  
+𓄟 𓇓 𓇳 𓏥 Mizraim ∼ Ramses  
+𓄟 𓋴𓋴 𓇳 𓏥 Mizraim ∼ Ramses  
 
 Ramesses … "the land was named Aegyptus after him." (Manetho) ☑ 
 

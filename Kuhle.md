@@ -1,4 +1,4 @@
-𓎟 Kuhle ⋍ Quelle 𓈟 𓈞 Brunn/inn  
+𓎟 Kuhle ∼ Quelle 𓈟 𓈞 Brunn/inn  
 
 𒆪	 KUˡ Kuhle "hole"  
 

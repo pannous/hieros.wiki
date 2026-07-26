@@ -79,7 +79,7 @@ tɕiau चिड़िया ciṛiyā 鳥類 ちょうるい, chōrui թռչո�
 
 𓀫 ɗaura = tie @ Hausa ⇔ [[dura]]  
 
-𓌕 = [[𒋾]] TI 𒈧 تیر তীর tīr ⋍ [[𓄝]] ⋍ [[𓄜]] ⋍ Tier < Tiger ⋍ 𐭲𐭢𐭫 tigr = 𓌕  
+𓌕 = [[𒋾]] TI 𒈧 تیر তীর tīr ∼ [[𓄝]] ∼ [[𓄜]] ∼ Tier < Tiger ∼ 𐭲𐭢𐭫 tigr = 𓌕  
 
 [[𓀪]] [[𓀫]] 𓀬 [[Tyrant]] "Tamer of two beaster"  
 
@@ -99,7 +99,7 @@ tɕiau चिड़िया ciṛiyā 鳥類 ちょうるい, chōrui թռչո�
 𒀀𒁯𒄸𒄩  a-dar-hub2 ku6  "a fish"  
 
 𓂝 𓆑 𓄿 𓂡 | devour | 𓂞 𓆑 𓄿 de.vo.air devour  
-𓂝 𓆑 𓄿 𓂡 | devour, tear off | devour ⋍ tear  
+𓂝 𓆑 𓄿 𓂡 | devour, tear off | devour ∼ tear  
 
 Große (Rabi) Raubtiere distinguishable through ablaut:  
 # Raub => leap Laub lauf
@@ -113,7 +113,7 @@ Tier = цæрæгой cærægoj сирд sird @ Ossetian < Skythian
 
 
 # BAD
-𓈋 𓏴 𓅪 txar ⋍ star(ling) 𓅂 @ Bas  
+𓈋 𓏴 𓅪 txar ∼ star(ling) 𓅂 @ Bas  
 
 𒋢𒇻𒇻 	su-lu-lu Saal, shelter +++  
 𒋢𒇻𒇻 	aegis, canopy, protection, roof, shelter  
@@ -126,7 +126,7 @@ animals of the steppe (Sahara)
 𒍢 𒀜⋅𒉺 AT⋅PA 𒋾 TIwan  
 𒍢 𒀜⋅𒉺 PA⋅AT 𒋾 Vita [[bu]]TI  
 
-𒍢 ZEⁿ [[zoo]]ⁿ live ⇔ TI ♀ ⋍ 𒋾 Thianᵏ 𓋹 Tin Zinn  
+𒍢 ZEⁿ [[zoo]]ⁿ live ⇔ TI ♀ ∼ 𒋾 Thianᵏ 𓋹 Tin Zinn  
 
 𒀷 ASAL2 •Assel 🐛  
 

@@ -36,7 +36,7 @@ There is an astonishing consistency in the dialectic of signs, almost as if the 
 [[𒀀]] Marin ⇔ 马 [[MA]] [[𓅓]][[𓂝]] مَن … (modality pronoun prefix / suffix ) ⇔ [[Maat]]  
 [[𒀀]] Sea 𓋴 see? 𓊄𓇋𓇋 shuǐ 水 ⇔ shuí 谁  (sic)  
 
-𓅯𓅯 query inquiry pronoun prefixes [[𐍈]] ⋍ [[𒆪]]  
+𓅯𓅯 query inquiry pronoun prefixes [[𐍈]] ∼ [[𒆪]]  
 
 Assuming as axiom a similarity between [𓅮](𓅮) opthe and opter(fly) and between [𓆑](𓆑)ƒn/sn and phython.  
 

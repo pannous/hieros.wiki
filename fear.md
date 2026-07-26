@@ -12,8 +12,8 @@ Very fluent R⇔L peur⇔pale forms:
 𒉺𒇷𒄴 pa-li-iḫ pa-r-iḫ fürcht Furcht fear  
 𒉺𒆷𒄷 	pa-LA-ḫu •pale Flucht  “revere, to fear”  
 𒉺𒊏𒁺 	pa-ra-du «peur'de»	terrified, to be scared  
-𒉺𒆷𒄷 	pa-ra-ḫu ⋍ fear ভয় bhôẏ  
-𒉺𒆷𒄷 	paᵈra-ḫu ⋍ ডর ḍôr ზარი zari  
+𒉺𒆷𒄷 	pa-ra-ḫu ∼ fear ভয় bhôẏ  
+𒉺𒆷𒄷 	paᵈra-ḫu ∼ ডর ḍôr ზარი zari  
 𒉺𒆷𒄷 	pa-ra-ḫu 𐍆𐌰𐌿𐍂𐌷𐍄𐌴𐌹 Furchtei Fürchten Furcht ⇔  
 𒉺… פָּחַד pákhad  
 𒉺… 怕 pà(hai)  
@@ -76,7 +76,7 @@ Very fluent R⇔L peur⇔pale forms:
 ⲉⲛϩⲟⲩⲣ ⲛϩⲟⲩⲣ ⇔ …ϩⲟⲩⲣ horror хӑра hăra 𓂋 𓆂 𓂡 < terror 𓆂 𓏥  
 
 ** full form with [[syn]] prefix:  
-𓊃 𓈖 𓆓 𓏏 𓅾 | fear | sandat ⋍ scanradh@Irish Schreck strax skrag sṅaṅs scare susto ⋍ sũnDto  
+𓊃 𓈖 𓆓 𓏏 𓅾 | fear | sandat ∼ scanradh@Irish Schreck strax skrag sṅaṅs scare susto ∼ sũnDto  
 
 𓆂 𓏥, 𓅾 𓏏 𓏤 , 𓆓, 𓊃 𓈖 𓆓 𓏏 𓅾 2. 𓈖 𓂋 𓂡 𓈖 𓂋 𓅱 𓅐 𓀜 𓏪,  𓈖 𓂋 𓅱 𓆂 𓂡 𓏥 3. 𓈖 𓅐 𓂝 4. 𓋴 𓂋 𓅾  
 

@@ -1,4 +1,4 @@
-hier hiero < gero ⋍ grey  
+hier hiero < gero ∼ grey  
 
 todo : merge hier hiero  
 

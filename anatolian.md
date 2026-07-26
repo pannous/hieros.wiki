@@ -65,11 +65,11 @@ CḪH   𔓷 ha 𔓟 ḫá 𔗒𔗓 hiʳ 𔕙 huʳ/h u 𔖈 húʳ (♡)
 DT    𔑰 ta:do  𔐞 tá/ti/di:do 𔗎𔗏 •di  
 KG    𔗧 ka 𔐾 ka₂ 𔗳 kiₓ 𔔓 ki₄ 𔗜 ku 𔖂 COR 𔖫 š/ǧ  
 L     𔓊 la₁ 𔗲 lu lái₂ 𔗽 laₓ 𔔹 li₁ 𔕦 lea/ta₄ 𔗲 liá₂  𔒗 li₃/lì 𔒖 LIₓ   ⇔ 𐘙 le 𐀩 re 𔗹 𓄙 RE 𓏯 l 𔖱 𔖲 ra  𓎫 𓂋 𔖭 𔖮 𔖰  
-M     𔒅 ma ⋍ 𐇭 𔒄 ma = 𔒃 MA 𔘅 ma2? 𔗘 𔖻 mi 𔑿 mu 𔑾𔒀𔒁 𔖶 male man 𔖭 mono 𔖮 MINUS 𔗄 mille 𔗷 𔗸 𐀖 mi  
+M     𔒅 ma ∼ 𐇭 𔒄 ma = 𔒃 MA 𔘅 ma2? 𔗘 𔖻 mi 𔑿 mu 𔑾𔒀𔒁 𔖶 male man 𔖭 mono 𔖮 MINUS 𔗄 mille 𔗷 𔗸 𐀖 mi  
 N     𔐤 na 𔑝 na₂ 𔗐 niᶜ 𔓵 ni₂ 𔐽 ni₃ 𔒴 nu 𔖿 nu₂ 9 𔕶 ná NEG₂  𔕵 NEG₃  
 P     𔕷/𔕹 pa 𔖎/𔕯 pu 𔑈 pi 𔑉 pi 𔓐 paⁿ  
 Q     𔕰 kwai 𔖪c:z𔖩 ⇔ 𔕱 𔘰 hwai walk  
-R     𔖱 𔖲 rai 𔖭 -er 𔗳⋍ri 𔗑 ru 𔑵 ru₂/rú 𔑳𔑴  
+R     𔖱 𔖲 rai 𔖭 -er 𔗳∼ri 𔗑 ru 𔑵 ru₂/rú 𔑳𔑴  
 SA    𔗔 sa₁ 𔗦 sa₂/sá 𔑷 sa₃/sàⁿ 𔗆 sa₄ 𔕮 sa₅ 𔔀 sa₆ 𔕣 sa₇ 𔖮 -s ˢ ᵒˢ 𔖫 š/ǧ/augment  
 SIU   𔓉 si 𔗾 si₂/sí 𔖎? śi 𔖢 su/δʳ 𔒂 sú •çu 𔗵 śu/zúⁿ  
 TA    𔑰 ta₁/te 𔐞 ta₂/tá 𔐫 ta₃/tà 𔐬 ta₃/tà 𔕦 ta₄/tu 𔓇 ta₅/ta 𔑛 ta₆  
@@ -98,7 +98,7 @@ Distribution centered around Neša/Kanesh-Purushanda/Tarsos with whole Anatolia 
 
 Neša gave rise to nešili aka Hittite.  
 
-# nuwaʿum ⋍ Luwian
+# nuwaʿum ∼ Luwian
 
 𒉡𒉿 𒉢𒉿 ?  
 
@@ -118,21 +118,21 @@ Luwian was probably spoken over a larger geographic region than Hittite.[1] Also
 𔗷 ᵛA/ʰE/•V vνn 𓆑 "he"  => 𔗷𔕦/𔗷𔑣 "feed" 𔗷 < pin?  
 𔗸 •ᵛÄ ≠ 𔖨 #si 𔗦 𐙆 TWE 𔔴 𔔵 𔘗 𔘘  
 𔑣 ar- arrive 𓇍 ar < jir < gir 𓂻 𓂽 𔑣 𔑦 𔗸 𔗷𔖱 va arriba 𓉔 𓄿 𓉔 𓃀 𓍁 𓀜 < 𓆣  
-𔐓 Á E •face 𔐔 ᵞε ⋍ 𔐖 •faze:DO 𔐓𔑣𔐫 á(di)-tà = act, do 𔐓𔖱𔗷 á-ra+a = faire  
-𔓯 i ⋍ 𐀴 ti in Payne  
+𔐓 Á E •face 𔐔 ᵞε ∼ 𔐖 •faze:DO 𔐓𔑣𔐫 á(di)-tà = act, do 𔐓𔖱𔗷 á-ra+a = faire  
+𔓯 i ∼ 𐀴 ti in Payne  
 𔓯 i ≠ -ia feminin suffix ?  
-𔓯 i ⋍ 𓏌 -urn in 𓈖 𓍇 𓏌 𓁹 ⋍ 𔖫 𔐤 𔑣 𔓯 "see" na-ti-i naẓar  
+𔓯 i ∼ 𓏌 -urn in 𓈖 𓍇 𓏌 𓁹 ∼ 𔖫 𔐤 𔑣 𔓯 "see" na-ti-i naẓar  
 𔓯 i 𐀁 e 𐘡 E 𒄿 ᵍi cinq   vs 10!
-𔓯 i •V! i-i-ti wāte wade "walk" ⇔ evade  𔓯⋍U 𔗪⋍w 𔓯𐀴 •with v'et "y"@spanish  
+𔓯 i •V! i-i-ti wāte wade "walk" ⇔ evade  𔓯∼U 𔗪∼w 𔓯𐀴 •with v'et "y"@spanish  
 𔓯 i ⇔ 𓎆 ten -tin 𐀴 ti 𓏏 ta 𐘠 TI  
 𔓯 i ⇔ 𐀴𐀴 𔘤  
 𔓰 •ü 𔘤 ⇔ 𔕼 𔕽 ?  
-𔓱 ia ⋍ 𔓱 ĩ ü  𔖬 ia (sic) 𐀁 e 𐘡 E  
-𔕑 ia ⋍ •false a¬ 𔕶 𔕵 = 𓂜 ⇔ 𔓱 𔓯 𔓰 a¬…  
-𔕑 ia ⋍ •fluss Aue water ob river 𓈘 𓈐 ⇔ 𔒪 𔓵 ní nau 𓈖 𔓴 𔓳 𔕐 ⇔  𔑜 Bach / fluss …  
-𔕑 ia ⋍ #VIA 𔓾 𔔀 sa₆ street 𔓿 road 𔗅 [[path]]  
-𔕑 ia ⋍ •id ⲁⲧ anti  
-𔕑 ia ⋍ •ÍD 𒀀𒇉 ÍD iter 𓇋𓏏𓂋𓈘 water  river hapat  
+𔓱 ia ∼ 𔓱 ĩ ü  𔖬 ia (sic) 𐀁 e 𐘡 E  
+𔕑 ia ∼ •false a¬ 𔕶 𔕵 = 𓂜 ⇔ 𔓱 𔓯 𔓰 a¬…  
+𔕑 ia ∼ •fluss Aue water ob river 𓈘 𓈐 ⇔ 𔒪 𔓵 ní nau 𓈖 𔓴 𔓳 𔕐 ⇔  𔑜 Bach / fluss …  
+𔕑 ia ∼ #VIA 𔓾 𔔀 sa₆ street 𔓿 road 𔗅 [[path]]  
+𔕑 ia ∼ •id ⲁⲧ anti  
+𔕑 ia ∼ •ÍD 𒀀𒇉 ÍD iter 𓇋𓏏𓂋𓈘 water  river hapat  
 𔕑 ia ⇔ 𔓵 ní 𔓴 𔒪 𓈖 nau 𔕶 𔕵 negation ☑  
 𔑻 u 𔑺𔑼 •Vieh aur => mu 𔑿 𓏠 𓈖 𓃒 ⇔ 𔐤 na 𔐥  𔑌𔑍𔑎 𔘢 𔐪 𔐬 𔑎  
 𔖚 u ω Ω 𔖚 omega 𔖛 mu 𔖙 MEGA 𔖙 ha-mega omega ω u vs µ ⇔ ο Ο omicron?  
@@ -145,7 +145,7 @@ B/F series see P / •V ^^
 # C /t͡ʃ/ => H Ḫ /x/ !  
 𔗳 ci vs 𔗳 ri => 𔗳 •ḫi  
 𔕡 ḫa 𔕢 kar house?  
-𔖪 •ca⋍za 𔖪𔖱𔖪 za-r-za "heart"@Luwian 𒍝𒀀𒅈𒍝  {UZU}zārza 𒍝  
+𔖪 •ca∼za 𔖪𔖱𔖪 za-r-za "heart"@Luwian 𒍝𒀀𒅈𒍝  {UZU}zārza 𒍝  
 
 # D see T
 𔑰 de donkey < 𔑯𔑱𔑲 te tête  
@@ -161,23 +161,23 @@ B/F series see P / •V ^^
 # G see K
 
 # H Ḫ C Q
-𔘰 hwi/hwa qu ⋍ 𔕱 ⋍ 𐀹 ᶜwi CURRERE 𔑥 ʰwalk / run  
+𔘰 hwi/hwa qu ∼ 𔕱 ∼ 𐀹 ᶜwi CURRERE 𔑥 ʰwalk / run  
 𔕰 kwi/kwa qui/qua REL (old hwi hwa) ⇔ 𔗴 𔘓 𔕱 𔕞 𔘕 𔖋 𔖄  
 𔕱 ke/ge 𔕞 ??  
 𔕶 •kein 𔕶 ná NEG! 𔕵𔓯𔓯 niii nie,never,not! imperative 𔕶 vs 𔕰 vs 𔕱  
-𔓷 ha ḫe hw ƕ 𐍈 -que -𔓷 (and) 𔓷𔖱 ⋍ 𔓶 ?  
+𔓷 ha ḫe hw ƕ 𐍈 -que -𔓷 (and) 𔓷𔖱 ∼ 𔓶 ?  
 𔓷 haˡ half halb > -habe -have ⵀ hb ھب ⵁ h @ Tifinagh  
 𔓷 haⁿ con ʰand 𓎛𓈖𓂝 -𔓷 suffix 很  
-𔓷 ha ⋍ 𔖖 ≠ 𔓏 ≠ 𔘪 half 𐠗 mo moyen 1. 𓁹 𔐙 2. mid! ≠ 𔓶 𔓷 𔖖 𔘚 ⇔ [[𓇷]] [[𓇸]]  
+𔓷 ha ∼ 𔖖 ≠ 𔓏 ≠ 𔘪 half 𐠗 mo moyen 1. 𓁹 𔐙 2. mid! ≠ 𔓶 𔓷 𔖖 𔘚 ⇔ [[𓇷]] [[𓇸]]  
 𔓟 ha₂/há Hatti 𔓠 Hattili 𔓟𔔹 ⇔ 𔖺 Hatti/Lord ≠ 𔓎 #HORDEUM  
-𔓟 ḫe •Heu ⋍ 𔓟 há •hay 𔓠 𔓡 ≠ 𔕏 𔓢 ⇔ 𔐵𔐶𔐷𔐸𔐹𔐺 hau/keil …  
+𔓟 ḫe •Heu ∼ 𔓟 há •hay 𔓠 𔓡 ≠ 𔕏 𔓢 ⇔ 𔐵𔐶𔐷𔐸𔐹𔐺 hau/keil …  
 𔗒 hi < 𔗓 hi < 𔗔 sa : 𔗒 hair < 𔗔 shair ⇔ 𔓜 sahrā 𐌕𐌉𐌖𐌓 tiur ⇔ 𐍄𐌰𐌲𐌻 τρίχα 𔗒 ⇔ 𔕷 pa  
-𔗹 hur ⋍ 𔗒𓎫 hi.r 𒄯 ḪUR? ⇔ 𐘙 RE 𐀩 re le 𔗽 la  
+𔗹 hur ∼ 𔗒𓎫 hi.r 𒄯 ḪUR? ⇔ 𐘙 RE 𐀩 re le 𔗽 la  
 𔗹 𔗽  
 
 𔕙 huʱ cow kuh herd ox  
 𔕙 •ḫor ⇔ heart 𔖃 •co 𔖂 za 𓄣 ♡ COR heart L341 𔖪𔖱𔖪 za-r-za  𒍝𒀀𒅈𒍝  
-𔖈 hú ⋍ heart 𔖂 COR  
+𔖈 hú ∼ heart 𔖂 COR  
 𔖈 hú •Henkel-pot 𔕷 pa  
 𔗳 kiₓ •ḫiₓ hexa < cix < six 6  
 
@@ -185,27 +185,27 @@ B/F series see P / •V ^^
 𔗜 ku 𒆠 ki "que" and 𒌋 𒅇  
 𔔓 ki₄ 𓉪 𓉫 court house 𓊖 𓉔 √kar/cobra  
 𔗧 ka/ga  ≠ 𔓊 𔔕 𔘵 𔕠 zí  
-𔐾 ka₂/ká 𓌨 katá  𔐾𔐞 ká.tá 𔐽𔐞 nì.dá •nieder 𔐽 𒉡 𒉌 NI / NU 𓂜 𓌨 ⋍ 𒉌 ⇔ knee?  
+𔐾 ka₂/ká 𓌨 katá  𔐾𔐞 ká.tá 𔐽𔐞 nì.dá •nieder 𔐽 𒉡 𒉌 NI / NU 𓂜 𓌨 ∼ 𒉌 ⇔ knee?  
 𔗳 ki •ḫiₓ hexa < cix < six ☑ 𔗴 𔗵 𔗩 ⇔ 𔖿 nú neun!  
-_ ki2 ⋍ 𔕕𔕉𔘰𔘃  ⋍ 𐀬 ru 𐀶 tu ⇔ 𔖩  
-𔖂 COR coeur heart ⋍ 𔖈 hú ⋍ 𔕙 hu •cor 𔖂 /za/  
+_ ki2 ∼ 𔕕𔕉𔘰𔘃  ∼ 𐀬 ru 𐀶 tu ⇔ 𔖩  
+𔖂 COR coeur heart ∼ 𔖈 hú ∼ 𔕙 hu •cor 𔖂 /za/  
 𔗴 / 𔕱 := 𔕰 for simplicity! (𔗴:𔖤≠𔗔?)  
-𔕱 ⋍ 𔒴 in styles  
+𔕱 ∼ 𔒴 in styles  
 𐘌 QA 𐀣 qa 𐀒 ko 𓄜 çor  
 
 ƒ 𔒄𔒅 ma 𔒄 ka/ga cow/gaw 𔑺𔑻𔑼𔑽  
 
 
 # L
-𔓊 la₁ ⋍ ◁ 𔕟 𔖓 with 𔖱 form 𔑎 ⇔ 𔖔 ta 𔖕 𔘢  li ⇔  𔔹 𔔺 𓌫  
+𔓊 la₁ ∼ ◁ 𔕟 𔖓 with 𔖱 form 𔑎 ⇔ 𔖔 ta 𔖕 𔘢  li ⇔  𔔹 𔔺 𓌫  
 𔓊 la₁ langue 𔓊𔓋𔓌𔓍𔙅𔔸 tongue ⇔ 𔐖 #LOQUI speak talk  
 
-𔔹 li₁ ⋍ ri 𔔹𔖱  
-𔔹 li₁ ⋍ 𓅱𓅪𓅨 woeful in adjectives ? ⇔ 𓅂𔗷𔓯 -ty ?  
-𔔹 li₁ ⋍ 𔐚 𒇽 LU₂ -ler collective [[plural]] 𔓟 há #Hatti => 𔓠 Hattili 𔓟𔔹  
-𔔹 li₁ ⋍ 𔔺 •leafs 𔔹 𔘘 𔘗𔘗 𓆄𓆄 [[𓇋𓇋]] LL ʎu > yu  
-𔔹 li₁ ⋍ Ilias 𓊩 𔔂 𔔃 𔔄 𔔅 𔔹𔖱 𒌷 URU  
-𔔹 li₁ ⋍ 𓌪 𓌫 𓌮 lyse? ⇔ 𔒘 nail?  
+𔔹 li₁ ∼ ri 𔔹𔖱  
+𔔹 li₁ ∼ 𓅱𓅪𓅨 woeful in adjectives ? ⇔ 𓅂𔗷𔓯 -ty ?  
+𔔹 li₁ ∼ 𔐚 𒇽 LU₂ -ler collective [[plural]] 𔓟 há #Hatti => 𔓠 Hattili 𔓟𔔹  
+𔔹 li₁ ∼ 𔔺 •leafs 𔔹 𔘘 𔘗𔘗 𓆄𓆄 [[𓇋𓇋]] LL ʎu > yu  
+𔔹 li₁ ∼ Ilias 𓊩 𔔂 𔔃 𔔄 𔔅 𔔹𔖱 𒌷 URU  
+𔔹 li₁ ∼ 𓌪 𓌫 𓌮 lyse? ⇔ 𔒘 nail?  
 
 
 𔗲 lái₂:lá/lí/lu 𓐎 lid? 𔗲:𓂋×𓎫 ligature ⇔ 𔐙  
@@ -216,12 +216,12 @@ _ ki2 ⋍ 𔕕𔕉𔘰𔘃  ⋍ 𐀬 ru 𐀶 tu ⇔ 𔖩
 𔕦 lea/ta₄ leDer leather 𓂧 𓎛 𓂋 𓄛 ☑  
 
 𔒖 𔒗 li₃/lì LI leg 𔒗 ⇔ 𓄙 RE rind 𔕉 reverse 𔒘 nail?  
-𔒖 lì ⋍ leather 𔒯 𔒭 𔒬 𔒮 ƒƒƒ  
+𔒖 lì ∼ leather 𔒯 𔒭 𔒬 𔒮 ƒƒƒ  
 
 # M
-𔗷 a 𓂝 a अस aṃs 𔗷 𐀖 mi 𔗸 arm ⋍ 𓂟 manu  
+𔗷 a 𓂝 a अस aṃs 𔗷 𐀖 mi 𔗸 arm ∼ 𓂟 manu  
 𔘅 /ma2?/ @Payne ≠ 𔖎/𔘸/𔘺 pa ?  
-𔒅 ma ⋍ mäh 𐘋 ME mäh 𐀘 mu 𐘕 MU muh even in orthography!! ⇔ 𐠖 mi 𐘒 MI 𐘏 Kuh  
+𔒅 ma ∼ mäh 𐘋 ME mäh 𐀘 mu 𐘕 MU muh even in orthography!! ⇔ 𐠖 mi 𐘒 MI 𐘏 Kuh  
 𔒅 ma ⇔ 𓅓 Gerund in… -ing  𔗔𔒅 shooting -mek 𓁹 ⲙⲟⲛⲕ  
 𔒄 ma = 𔒅 says Payne A110  
 𔒃 MA in MA-LI-zi Malatya ⇔ 𔑿𔒀𔑾 mu  
@@ -238,7 +238,7 @@ _ ki2 ⋍ 𔕕𔕉𔘰𔘃  ⋍ 𐀬 ru 𐀶 tu ⇔ 𔖩
 𔖻 mi 𓏠 menge 𔓄 𔔥 目 mù mvier => mu 𔑿 = 𔖻 𔑻 mi+u 𐀊 ja 𓏠 𓈖 𓃒  
 𔖻 => 𔔥 目 "ma." "scale" ligature ?  
 𔗘 mi 𔗙𔗚𓁹𔐙 moye 𐠗 mo mid 𔓷 mira 𔐙 ma.iris ma.ra 𓂋 𔗘 𔖻 mi 2*2*  
-𔗘 mi mat 𒆳 medina = kur 𓊖 𔕆 kara ⋍ 𔓷𔖱 hara  
+𔗘 mi mat 𒆳 medina = kur 𓊖 𔕆 kara ∼ 𔓷𔖱 hara  
 𔗘 ᵛ/URHI/ four 𓊖 𓇸 ¼ quarter-moon  
 𔖷 •vier 4 𔖶 #vir man  
 𔖷 mi mille 1000 4th order! 10*100* 𓆼  
@@ -262,7 +262,7 @@ _ ki2 ⋍ 𔕕𔕉𔘰𔘃  ⋍ 𐀬 ru 𐀶 tu ⇔ 𔖩
 𔕹 => 𔕷 𔖈 pa / 𔕹 zá pot ≠ 𔕮 sa5 (unicode lacks laddered narrow 𔕹 for pa CONFUSION!)  
 𔕷 𔖈 pa ≠ hú 𔖈 heart 𔖃 cœur 𔖂 zi za zarza COR •čarča  
 𔕷 pa ≠ hú 𔖈 •Henkel-pot  
-𔕷 pa pot "but" 𔖄 ⋍ 𔕾 PITHOS  𔔣 𔔤≠𔗟 𓊪 p 𔔢 𔔥 𔔦 𐎔 𔖳 𔑉  (some scripts with edgy ones ⇔ 𔔣 )  
+𔕷 pa pot "but" 𔖄 ∼ 𔕾 PITHOS  𔔣 𔔤≠𔗟 𓊪 p 𔔢 𔔥 𔔦 𐎔 𔖳 𔑉  (some scripts with edgy ones ⇔ 𔔣 )  
 𔕷 pa L334 ≠ 𔕻 𔖂 𔖃 zi za COR heart L341  𔖪𔖱𔖪 za-r-za  𒍝𒀀𒅈𒍝  ≠ 𔕹 zá 𔕮 sa₅ seal 𔖌  
 𔖎/𔘸/𔘺 pa ≠ 𔘅 /ma/ @Payne ƒƒƒ 𔘅 ok 𔘺 almost in other source 𔘺 ≠ 𔘄 𔘸 𔔣 ≠ 𔖧 𔔼 𔓸 𔑛 𔑓  
 𔕯 pu pot ⇔ 𔖎 pa (also 𔕯 stripes on other side) ⇔ 𔖈 pa 𔕹 pa ≠ 𔖆 𔖇  
@@ -270,12 +270,12 @@ _ ki2 ⋍ 𔕕𔕉𔘰𔘃  ⋍ 𐀬 ru 𐀶 tu ⇔ 𔖩
 𔑉 pi 𐘂 PA 𔖳 paw 𔑈 𔑇 𔐪𔖳 𔑅 𔖳 bi ≠ 𔐫 ta take!  
 
 # W => V => PH
-𔗬 wa/wiᵒ 𓊪𓍢 who •po 𐠡 po 𐘊 PO 𐀡 po 𐤐 pe հ ⋍ ף 𒉿 PI bì wey > yey ⴻ ə ه 𔘢 𔗬𔖱 ligature •[[pro]] ⵓ u w و ۉ yu  
+𔗬 wa/wiᵒ 𓊪𓍢 who •po 𐠡 po 𐘊 PO 𐀡 po 𐤐 pe հ ∼ ף 𒉿 PI bì wey > yey ⴻ ə ه 𔘢 𔗬𔖱 ligature •[[pro]] ⵓ u w و ۉ yu  
 
 𔓁 wà/wìʳ 𔓖 •part 𔖳 ⇔ 𔓂 wohn/bau 𐇧 beehive 𓆤 Wabe/web 𔓁 ?  
 𔓀 wá/wíⁿ 𔓁 bè 𓆤 •bien win ⇔ 𔕧 𔓁 𔓖 ⇔ 𔖢 su super BONUS  
 𔐃 wa/wi₄ ᵏvir hero kar 𔓬 ⇔ 𔕟 •ger 𔕠 zíʳ sir  
-𔓱 •w/ph/v#ia  𔓰 𔓯 i-i-ti wāte wade "walk" 𔗪⋍w  
+𔓱 •w/ph/v#ia  𔓰 𔓯 i-i-ti wāte wade "walk" 𔗪∼w  
 𔕑 #VIA   #ia  
 𔗷 A/ʰE/•V vνn 𓆑 "he" !  
 𔓩 wa/wi •way ☑ 𔓨 𓈘 𓈐  
@@ -283,7 +283,7 @@ _ ki2 ⋍ 𔕕𔕉𔘰𔘃  ⋍ 𐀬 ru 𐀶 tu ⇔ 𔖩
 𔖶 #VIR •vier 4 “man” 𔖷 mi male man 𒌋𒌋 vs 𔖻 2*2=4  
 
 # Q
-𔘰 hwi/hwaʳ 𔘄𔖭 qu ⋍ 𔕱 ⋍ 𐀹 ᶜwi CURRERE ʰwalk / run 𔑥 𔕃 𔑤  
+𔘰 hwi/hwaʳ 𔘄𔖭 qu ∼ 𔕱 ∼ 𐀹 ᶜwi CURRERE ʰwalk / run 𔑥 𔕃 𔑤  
 𔕰 kwi/kwa qui/qua REL (old hwi hwa) ⇔ 𔗴 𔘓 𔕱 𔕞 𔘕 𔖋 𔖄  
 𔕱 ke/ge 𔕞 ?? 𔕶 •kein 𔕵 NEG! 𔕱  
 
@@ -291,7 +291,7 @@ _ ki2 ⋍ 𔕕𔕉𔘰𔘃  ⋍ 𐀬 ru 𐀶 tu ⇔ 𔖩
 𔖱 𔖲 ra 𔖭 𔖮 𔖰 ri •rise 𐀪	ri 人 rén ⇔ 𔗑 ru 1ˢᵗ erˢᵗ erst prosto pros proto first fraction 𔖱 ⅟ ½ ⅓ ⅔ ¼ 1/r  
 𔖭 -er ≠ 𔖮 -us -os -sa₈ UNUS suffix -man(s) ⇔ 𔖰 MINUS  
 𔖭 ra •erase 𔖰 MINUS  𔖮 -sans  (⇔ 𔖕 vacant 𔔚 destroy …)  
-𔗳⋍ri vs ci  
+𔗳∼ri vs ci  
 𔗑 ru 𓇳 ra round  
 𔑵 ru₂/rú :  
 𔑳 ru₂/rú rog roh рог *rágas* "antler" ramuro ⇔  鹿角 lùjiǎo  
@@ -300,19 +300,19 @@ _ ki2 ⋍ 𔕕𔕉𔘰𔘃  ⋍ 𐀬 ru 𐀶 tu ⇔ 𔖩
 # S
 
 𔗔 sa₁ shoot,seal,stopf,schopf 𔗩𔘥 ₛhair 𔗒 hi 𔗓 hi 𔗔⇔𓐮𓌓𓌔𓉻𓄝  𔗔 c  
-𔗦 sa₂/sá ⋍ 𔑒 ⋍ 𔓉 𔗮 si 𔗯   #zwie 𔗦 𐙆 TWE 2 zwirn/twist/…?  
+𔗦 sa₂/sá ∼ 𔑒 ∼ 𔓉 𔗮 si 𔗯   #zwie 𔗦 𐙆 TWE 2 zwirn/twist/…?  
 𔑷 sa₃/sà •šaph 𔑷𔑶𔑸𔑹 Schaf #CAPRA ƒ?  
 𔑷 sa₃/sàⁿ 𔑂 𔐨 𐀮 seⁿ ˢhand ( recognizable in some forms) !! 𔑷 𔖌 𔘤 … many scribal variants!  
 𔗆 sa₄ sun disk/tray ⵙ yaSun s س @Tifinagh  𓊃𓅱𓇳 Śara ⇔ 𔗑 ru 𓇳 ra ⇔ 𔗵 sù shine  
 𔕮 sa₅ seal! 𔗾 sí 𔕻 zì/zi₃ [sarap](sirup) OK ==  
 𔔀 sa₆ •street 𔓾 #VIA 𔕑 ia 𔓿 road 𔗅  
-𔕣 sa₇ şar 𔕆 kur шагьар 𔕤 šahar 𓊖 kur •city/court ⇔ 𔗆 sa₄ 𔗑 ru uruk (𔕣⋍𓊖 L316 @Payne missing in unicode!)  
+𔕣 sa₇ şar 𔕆 kur шагьар 𔕤 šahar 𓊖 kur •city/court ⇔ 𔗆 sa₄ 𔗑 ru uruk (𔕣∼𓊖 L316 @Payne missing in unicode!)  
 𔖮 -sa₈ -us -os suffix -man(s) ⇔ 𔖮 -sans 𔖰 MINUS ⇔ 𔖭 -er  
 𔖫 𓋴 staff •se- ge- s/ǧ  𔖫 𔐤 𔑣 𔓯 "see" na-ti-i naẓar 𓈖 𓍇 𓏌 𓁹  vision < besehen ≠ boustrophedon  
 
-𔓉 si ⋍ 𔓉 śa/sá ≠ 𔗦 sá/sa₂  
+𔓉 si ∼ 𔓉 śa/sá ≠ 𔗦 sá/sa₂  
 𔗾 si₂/sí Siel 𔕮 sa₅ sír:[[4]] •sym? 𔗾 meander 𔖻𔓴 Mündung <<<  
-𔖎? śi 𔕻 zì/zi₃ 𔘸 𔖨 #IUDEX judge  ⇔ 𔕻𔖂𔖈𔖆 ⋍ 𔕹 zá  
+𔖎? śi 𔕻 zì/zi₃ 𔘸 𔖨 #IUDEX judge  ⇔ 𔕻𔖂𔖈𔖆 ∼ 𔕹 zá  
 𔖎? ⇔ 𔖣 𔖤 /tarai/ DOM IUDEX IUSTITIA ⇔ Tyrant sultan  
 
 𔕷 __ why would it be sa? 𔕷 pa ??? 𔖂𔖈 ≠ 𔕮 sa₅ seal 𔕹 zá frequent syllable!  
@@ -320,35 +320,35 @@ _ ki2 ⋍ 𔕕𔕉𔘰𔘃  ⋍ 𐀬 ru 𐀶 tu ⇔ 𔖩
 𔗵 śu/zú/sù  sun-shine 𔗆 sa₄ ⇔ south 𔒷𔓃𔒳𔓉  
 𔒂 sú •çurᵒⁿ ˢhorn  
 
-# T=D series vs T=Z(ts/δ) vs Z⋍TH series
+# T=D series vs T=Z(ts/δ) vs Z∼TH series
 
-𔑰 ta₁/te [[Tier]]/tête ⋍ 𔑰 de donkey < 𔑯𔑱𔑲 te tête  
-𔐞 ta₂/tá ti / di 𓂞 "bone" with 𔖢 ⋍ 𔘩𔙂 ⇔  
-𔐫 ta₃/tà take 𔐫⋍𔐬 A41, A41b  
+𔑰 ta₁/te [[Tier]]/tête ∼ 𔑰 de donkey < 𔑯𔑱𔑲 te tête  
+𔐞 ta₂/tá ti / di 𓂞 "bone" with 𔖢 ∼ 𔘩𔙂 ⇔  
+𔐫 ta₃/tà take 𔐫∼𔐬 A41, A41b  
 𔐬 ta₃/tà take 𔐫 ⇔ 𔐬 turn tornado?  
-𔕦 ta₄/tu ⋍ zu (=tsu) 𔕦 (zu vs open ends OK)  
+𔕦 ta₄/tu ∼ zu (=tsu) 𔕦 (zu vs open ends OK)  
 𔓇 ta₅/ta/ti₅ 𒋰𒉺𒀀𒉌𒅖  /tappānis/ toupee @ top 𓁶 Tolle 𓁸 θρίξ  ☑ lá/lí/za lock <?> 𔐬 za Zopf zwirbel  
 𔑛 ta₆ π.ta poda ⇔ 𔑣 ti ⇔ 𔑢 tu 𒉺𒋫𒀀𒀸 patās  
 
-𔑣 ti/tá/ta/da/di tur тур@NE-[[Caucasian]] 𔑛 ta₆ 𔑢 tu 𔑣 ti 𔘮 stiefel ⋍ (open or not)  
-𔘟 ti₂/tí/ti₄ ⋍ 𔕦𐀩 tu.re •Tier 𓄛 leather vs 𔕭  
+𔑣 ti/tá/ta/da/di tur тур@NE-[[Caucasian]] 𔑛 ta₆ 𔑢 tu 𔑣 ti 𔘮 stiefel ∼ (open or not)  
+𔘟 ti₂/tí/ti₄ ∼ 𔕦𐀩 tu.re •Tier 𓄛 leather vs 𔕭  
 𔙄 ti₃/tì #kneel nieder 𔑝 𔙄 na.tief  
 
 𔑢 tu ⇔ 𓊌 таш dash ⇔ 𔖓 DIES days 𔖔 𔖕  
-𔑢 tu ⋍ 𔑛 ta₆ •thighs vs yad 𔑢 𔖔 𔖕 𔖓 𔙆 𔑅 𔘢 𔐪 ≠ 𔓊 𔕟 la  
+𔑢 tu ∼ 𔑛 ta₆ •thighs vs yad 𔑢 𔖔 𔖕 𔖓 𔙆 𔑅 𔘢 𔐪 ≠ 𔓊 𔕟 la  
 𔕬 tu₂/tú •Tuch 𔕪 tex 𔕫 𔕩 !!  
-𔕭 tu₃/tù ⋍ 𐘇 𐛃 𐀯 << 𔕭 tù #SCRIBA  scribe/clerk  
-𔕦 tu/ta₄ ⋍ zu (=tsu) 𔕦 (zu vs open ends OK) 𔕦 tu ⋍ 𔘟 ti₄  
+𔕭 tu₃/tù ∼ 𐘇 𐛃 𐀯 << 𔕭 tù #SCRIBA  scribe/clerk  
+𔕦 tu/ta₄ ∼ zu (=tsu) 𔕦 (zu vs open ends OK) 𔕦 tu ∼ 𔘟 ti₄  
 𔔈 tu² 𓈋 𓈇 tawi ظوحي tawahi ≠ town 𓊕 𔔆 #REGIO kingdom 𔐑-tum 𔔇 tooth  
 
 𔐬 tà ≈ 𔐞	 tá 𔐫 tà 𓂧 da 𐀅 hänDe  
 𔐬 tà/ƫa/za •Zopf •Tolle (pig)tail (turn/zwirbel)  
 
-# Z=ts/δ vs Z=ś vs Z⋍TH vs Z⋍C !!! 𔖩 𔖪 bad series !!!
+# Z=ts/δ vs Z=ś vs Z∼TH vs Z∼C !!! 𔖩 𔖪 bad series !!!
 𔖩 zi •δi 𐠯 di 𔓫 +++ 𔔰 𔗋𔖩𔘸  
 𔖪 za 𐘎 ZO ⇔ 𔕑 zeus?  
 𔖪 za •co 𒍜.𒍝𒀀𒅈𒍝  {UZU}zārza 𔖪𔖱𔖪 za-r-za [[𔖂]] heart @Luwian #COR  
-𔕹 za₂/zá ⇔ 𔖂 𔖃 za ≠ 𔕷𔖈⋍𔕹 pa pots [[bu]]zá Schale… … ⋍ 𔖉 ⇔ _ śi ⋍ 𔖎𔕻𔖂𔘸 ⇔ 𔖆𔖈  
+𔕹 za₂/zá ⇔ 𔖂 𔖃 za ≠ 𔕷𔖈∼𔕹 pa pots [[bu]]zá Schale… … ∼ 𔖉 ⇔ _ śi ∼ 𔖎𔕻𔖂𔘸 ⇔ 𔖆𔖈  
 𔕼 zá ƒ? 𔕻+𔖫 𓋴 •śa ⇔ 𔖀/𔕺 zà/zì zeit 𓆳 ⇔ 𔕿𔕻 sic?  
 𔖀 za₃/zà 𔕺 zi₃/zì Zeit ANNUS  
 𔒈 za₄/zà •Zunge #LINGERE lick 𔓊 li complement  
@@ -371,7 +371,7 @@ _ ki2 ⋍ 𔕕𔕉𔘰𔘃  ⋍ 𐀬 ru 𐀶 tu ⇔ 𔖩
 
 
 # syllables of unknown value:
-_ ⋍ 𔘄 𔖍 𔖨 𔔬  zipfelmuetze  
+_ ∼ 𔘄 𔖍 𔖨 𔔬  zipfelmuetze  
 𔕈 𔕇 ⇔ 𔕣 sa₇ şar 𔕆 cir kur  
 
 
@@ -389,11 +389,11 @@ _ ⋍ 𔘄 𔖍 𔖨 𔔬  zipfelmuetze
 𔖙 𔐏:𔐐 𔐑:𔐒 𔗣:𔙁 :𔕞:𔖋:𔘕 𔗥:𔘯  
 𔕞 𔕱:𔕞 𔕞:𔖋: 𔘔:𔘕 𔕭  
 𔖭 𔐨:𔐩 𔘄:𔘰 𔘄:𔘃 𔗠:𔗡 𔒨:𔗩 ?  
-𔖱 𔖲 𓎫 𓂋  𔓯:𔓰 𔗷:𔗸 𔗣:𔘫 𔕡:𔕢 𔖔:𔖕 𔕨⋍𓄛𓄜?  
+𔖱 𔖲 𓎫 𓂋  𔓯:𔓰 𔗷:𔗸 𔗣:𔘫 𔕡:𔕢 𔖔:𔖕 𔕨∼𓄛𓄜?  
 
 𔗁 𔗂 𔑦:𔑦 𔕷:𔕷 𔗴:𔖤? 𔖓:𔑎 𔓮:𔓲 𔓥:𔓦:𔓧 "open" forms not well represented in unicode  
 𔖴 𐎔 𔔣 𔔤 𓊪 𔖃 𔖈 ≠ 𔖎 𔘸 𔔣 ≠ forms not well represented in unicode  
-𔖴 𔓯:𔓱 𔖩:𔖪 𔖎⋍𔘸 𔗌:𔗍 𔕻:𔕽 𔓊:𔓍 𔕐:𔕑 𔓷:𔓶 𔔽:𔔼 𔕱:𔕶:𔕵 𔘜 𔔤:𔔣𔔦𔔥  
+𔖴 𔓯:𔓱 𔖩:𔖪 𔖎∼𔘸 𔗌:𔗍 𔕻:𔕽 𔓊:𔓍 𔕐:𔕑 𔓷:𔓶 𔔽:𔔼 𔕱:𔕶:𔕵 𔘜 𔔤:𔔣𔔦𔔥  
 𔖳 𔘈:𔘇 𔔻:𔗊:𔗝 𔕷𔕸𔖂𔖃𔕻𔕾  
 𔖻 𔑺:𔑾 𔑻:𔑿 𔓴:𔗾 𔔱:𔕄 𔖚:𔖛(oMEGA 𔖙)  
 𔖲𔖻  𔕺:𔕿 𔖢:𔗖 𔑦:𔑧 𔓷:𔗑 𔕷:𔕹 𔔠:𔔟:𔔞  
@@ -512,7 +512,7 @@ Other signs of INTEREST:
 𓉥𓏓@E  
 
 # special orthography
-ahha (how, when) ahha⋍how ᵛahhaⁿ⋍when  
+ahha (how, when) ahha∼how ᵛahhaⁿ∼when  
 
 
 
@@ -526,7 +526,7 @@ ahha (how, when) ahha⋍how ᵛahhaⁿ⋍when
 𔖖 #DEUS 𒀭 maššana Messian Messiah "a God" 𓇳𓄟 (Ra)Mose 1400BC ☑  
 𔖖𔕷𔓷𔓊𔑣𔓱 pahalatia 𒀭𒂗 Ba'alat Belet "Lady"  
 𔓟 há #Hatti 𔓠 Hattili 𔓟𔔹  
-𔓜 𔗓 #luna 𔓜𔖻 moon⋍min  𔗒 𔗓 𔗔 𓇺 𓇹 ≠ 𔗹 𔓓 𔓔 lun < 𓎫 linse  
+𔓜 𔗓 #luna 𔓜𔖻 moon∼min  𔗒 𔗓 𔗔 𓇺 𓇹 ≠ 𔗹 𔓓 𔓔 lun < 𓎫 linse  
 𔓚 #SOL sun ⇔ 𔓚 𓊅 Saal 𒊓  
 𔕺 zi₃/zì 𔖀 za₃/zà Zeit ANNUS  
 𔕺 ★uššaʳ 𓆳 year #annus ⇔ wīz@Hittite ussis@Luwian cuneiform  
@@ -535,13 +535,13 @@ ahha (how, when) ahha⋍how ᵛahhaⁿ⋍when
 𔓊 la langue #LINGUA tongue ⇔  
 𔐖 #LOQUI speak ⇔  
 𔐎 #PRAE before ⇔ preach sprech  
-𔐘 #LIS lawsuit litigation ⋍ rixa? 𔐗 ?  
+𔐘 #LIS lawsuit litigation ∼ rixa? 𔐗 ?  
 𔐙 #OCULUS eye 𓁹  
 
 𔓑 caelum "heaven" 𓎟𔖻 cael+um 𔓓 𔓔  
 𔖞 TALA/TAL •total  𔖞 kall 𐘾𐘘 ka-ru @ LINEAR-A ⇔ Keil  
 𔗣 ᵖ#OMNIS₂ •pass 𐀞𐀯 pa-si πᾶς pâs “all, every” παῖς paîs  
-𔖝 #OMNIS all (𔔼 •pan/pâs 𔑛 𓃀 ⋍ 𔖝 Beil) √band/bind? PAN παν- πᾰμ- pam-  
+𔖝 #OMNIS all (𔔼 •pan/pâs 𔑛 𓃀 ∼ 𔖝 Beil) √band/bind? PAN παν- πᾰμ- pam-  
 𔖝 #OMNIS /pūnatinzi/ pantas! 𔖞? tanimminzi  
 𔔼 	| axe 	| Beil बन्चरो балта 𓃀 𓏏 𓌏 ፋስ fas 𐌰𐌵𐌹𐌶𐌹 < πᾶς 𔖝 𔗣 < 𓐍 𓊪 𓈙 𓌏 #ASCIA 𐌰𐌵𐌹𐌶𐌹 ⇔ 𔔣 Erz  
 𔔽 /HAH/ Haue < Hacke 𒍏𒄩𒍣𒅔 ḫaṣṣinnu  •Ferse  
@@ -563,7 +563,7 @@ ahha (how, when) ahha⋍how ᵛahhaⁿ⋍when
 𔑁 #MANUS 𔑂 hand 𔑎 𔐯? ⇔ 𔐨 ⇔ 𔑄 𔑍 𔑌  
 𔑄 #long 𓄫 𔑌 𔑍  
 𔐞 ta₂/tá/ti/di to do  
-𔐫 ta₃/tà take #CAPERE 𔐫⋍𔐬 A41, A41b  
+𔐫 ta₃/tà take #CAPERE 𔐫∼𔐬 A41, A41b  
 𔐬 ta₃/tà take 𔐫 ⇔ 𔐬 turn tornado?  
 𔐬 ta₃/tà turn tornado?  
 𔐭 #CAPERE nehmen ⇔ manu 2  
@@ -573,16 +573,16 @@ ahha (how, when) ahha⋍how ᵛahhaⁿ⋍when
 𔐱 FILIA 𔐱.𔕬𔗬𔑰𔖱 tú-wa-ta-r "daughter" 𒁺𒌓𒋻𒊑𒄿𒀀𒋾𒅖 duttariyatis 𔑘 #feminin  
 𔐲 𔐳 𔐴 noble child ⇔ prince princess  
 𔐷 a-tá <<  
-𔐽 ni₃/nì 𔐽𔐞 nì.dá •nieder 𔐽 𒉡 𒉌 NI / NU 𓂜 𓌨 ⋍ 𒉌  
+𔐽 ni₃/nì 𔐽𔐞 nì.dá •nieder 𔐽 𒉡 𒉌 NI / NU 𓂜 𓌨 ∼ 𒉌  
 𔐾 ka₂/ká 𓌨 katá  𔐾𔐞 ká.tá #INFRA2 #SUB2  
 𔑇 #PONERE put 𔘅?  
 𔑈 pi 𔑉 pai- pijama pipišša "give" #DARE ⇔  
 𔑉 pi 𐘂 PA 𔖳 paw 𔑈 𔑇 𔐪𔖳 𔑅 𔖳 bi ≠ 𔐫 ta take!  
 𔕾 #PITHOS πίθος (a pot) 𔕾 ⇔ 𔖂 ≠ 𔖃 𔖈 pa pa.zi 𔖈𔕻 pot 𔔣 𔔤 𓊪 𔔢 𔔥 𔔦 𐎔 𔖳  𓅙 𓃀 𓇋 𓏏 𓊌  
-𔖄 ⋍ 𔕾 𔖂  
+𔖄 ∼ 𔕾 𔖂  
 𔖅 #CONTRACT  
 
-𔖍𔖏𔖎 ⋍ 𔖆 #URCEUS ewer ?  
+𔖍𔖏𔖎 ∼ 𔖆 #URCEUS ewer ?  
 𔖆 #URCEUS ewer (for holding water for washing)  
 𔖇 #POCULUM drinking-cup ⇔ pokal √pot *péh₃tlom* पात्र pātra < *peh₃-* (“to drink” < bibō  
 
@@ -603,12 +603,12 @@ ahha (how, when) ahha⋍how ᵛahhaⁿ⋍when
 𔑞 /HAL/ •heel ⇔ 𔔽 /HAH/ Hacke in /HALPA/ 𔑛𔑝𔑛 tanàta₆ #TONITRUS thunder  
 𔑠 paʳ •pair 𓃀𓃀  
 
-𔑒 #AUDIRE hear 𔑒 ⋍ 𔓉 ⇔ 𓋴𓆓𓄔𓅓 #sḏm < 𓄔 /tummān/ 𒌈𒈠𒀀𒀭 ear  
+𔑒 #AUDIRE hear 𔑒 ∼ 𔓉 ⇔ 𓋴𓆓𓄔𓅓 #sḏm < 𓄔 /tummān/ 𒌈𒈠𒀀𒀭 ear  
 
 𔕭 #SCRIBA 𔕭 tù 𐀇 di 𒁾 dub / ṭup 𒁾𒊬 ṭupšarrum טפסר tafsar  
 𔕒 => 𔕒𔘟 NEPOS nephew grandson descendant (ok, ligature not part of unicode)  
 𔐕 #HEROS hero 𔐃 hero 𔐌 heroine? nope:  
-𔐃 wa/wi₄ 𔖶 ᵏvir hero⋍[[kar]] 𔓬 #MONS₂ 𒆳 𔖷  
+𔐃 wa/wi₄ 𔖶 ᵏvir hero∼[[kar]] 𔓬 #MONS₂ 𒆳 𔖷  
 𔐌 #STATUA column  
 𔙀 #prophet  
 𔐉 #caput head 𓁶  
@@ -616,7 +616,7 @@ ahha (how, when) ahha⋍how ᵛahhaⁿ⋍when
 𔖶 #man male 𔖷 mi mune,mínei "four" ⇔ vir !!  
 𔖭 ra "human" 𐀪	ri 𔖭 𔖮 𔖰 𔖱 𔖲 ri 𐂀 𓂋 𓍿 𓀀 人 rén  
 𔐊 •scalp •nous < 𔒴 nu ☑  
-𔕞 𔕱 SCALPRUM scraper ⋍ 𔒴 <<< !?  
+𔕞 𔕱 SCALPRUM scraper ∼ 𔒴 <<< !?  
 𔖙 #ur 𔖛 #ura/ •ver 𓅩 very great (𔖚+𔖳 𔖙+𓏮 𔖙+𔖵 𔖙+𓂻 𔖙+𓂽 styles)  
 𔖙 #magnus 𔖚:𔖛 Ω:MEGA 𔖻 great => 𔐏𔐐𔐑𔐒 lord  
 𔐒 #lord = 𔐒 = 𔐑 + 𔖙 [[𒈗]] = 𒃲 + 𒇽  
@@ -625,7 +625,7 @@ ahha (how, when) ahha⋍how ᵛahhaⁿ⋍when
 𔙁 #PRINCEPS first chief ⇔ 𓉐𓉻 pharaoh ⇔ 𔗣 boss pan 𔗣 wanax prince )  
 𔓬 #MONS mountain ⇔ munus 𒊩 𐘠  Gender  
 𔔂 #URBS city ☑ 𔔃𔔄𔔅 𓏚 𓏙 𒆠 𓊖 𒆳 𔘙 ger dagger 󴋒 󴋓 󴋔 󴋑  
-𔔆 #REGIO kingdom 𔔇𔔈 𓈋 𔔆𔗐𔓱 /wattaniy/ ⋍ Vaterland  
+𔔆 #REGIO kingdom 𔔇𔔈 𓈋 𔔆𔗐𔓱 /wattaniy/ ∼ Vaterland  
 𔔉 #castrum camp ☑  
 𔓤 #terra land 󴌅 𓇾 /takam/dakam/ 𒋾𒄿𒀀𒄠𒈪𒅖  /tiᶜyammis/ earth *dʰéǵʰōm. [[𒄿]]  
 𔓤 #terra ⇔ 𔓩 𔓢 𔓣 𔓤 𔓨 Tarhunt? 𔖖  
@@ -633,7 +633,7 @@ ahha (how, when) ahha⋍how ᵛahhaⁿ⋍when
 𔑈𔓷𔖻𔗔 pihammis •phamos famous, glofiried  
 𔑦𔗬𔓯𔓷 awi •arrive "come" < iri .ba  
 
-𔖯 𓏱 #MORI Mord+Tot MINUS.VIR 𔖮𔖶 ⋍ 𔖮𔖲 ⋍ 𓏱  
+𔖯 𓏱 #MORI Mord+Tot MINUS.VIR 𔖮𔖶 ∼ 𔖮𔖲 ∼ 𓏱  
 𔖷 Vier 4 ⇔ vir 𔖶 "four"  
 𔖷 manu 4 ⇔ man 𔖶  
 𔖷 mi…  4 𔖻 𔑺:𔑾 𔑻:𔑿  
@@ -642,7 +642,7 @@ ahha (how, when) ahha⋍how ᵛahhaⁿ⋍when
 𔖺 DOMINUS 𔖮𔖮  
 
 𔓩 wa/wi •way ⇔ VIA+TERRA 𔓥 𔓦 𔓧:𔖖 (+ SCALPRUM )  
-𔓾 #VIA way 𔔀 sa₆ street 𔓿 road 𔗅 ⇔ 𔕑 ia ⋍ #VIA  
+𔓾 #VIA way 𔔀 sa₆ street 𔓿 road 𔗅 ⇔ 𔕑 ia ∼ #VIA  
 𔔁 "pa/pha/ha" ? •patch/path ?  
 
 𔓳 FLUMEN "river" as predicted!!!  
@@ -659,20 +659,20 @@ ahha (how, when) ahha⋍how ᵛahhaⁿ⋍when
 
 𔕮 sa₅ seal #SIGILLUM ≠ 𔗾 sí 𔕻 zì sirup  
 
-𔓸 #FINES limit, boundary? 𔓸 ⋍ 𔑓  
+𔓸 #FINES limit, boundary? 𔓸 ∼ 𔑓  
 𔔐 #portal 𔔑 𔔏 𓉐 port @ court ⇔ 𔔒 𐘮 WA 𐀷 wa  
 𔔰 #EXERCITUS army 𔔰=𔗋𔖩𔘸 !! ⇔ kuršašša- (military) [Hittite kurša- (a shield)]  
 𔖺 #dominus lord «san» ⇔  
 𔓢 𒅎 TU/TER #TONITRUS thunder ⇔ tinitus ⇔ 𔓣 𔘣 lightning ⇔ 𔖺 𔑰 te 𔕏 𔗪 𔔴 ≠ 𔒱𔒹 => 𔖖𔓢  
 𔓢 Thor in 𔖖𔓢𔕙𔖪𔗔 {Thor}hu.za(sa₁) Tarḫunz Tarhuntᵒˢ (stem: Tarḫunt) ⇔ Naḫunte  
-𔓢 ⋍ wind  
+𔓢 ∼ wind  
 𔓣 𒉎 𔘣 (semantic, maybe phonetic but not iconographic)  
 𔓣 #FULGUR flash of lightning  
 𔓣 𔑈𔓷𔖻𔗔 pi-ha-mi-sa φήμη phḗmēᵒˢ famous "glofiried"  
 𔓣 #VIS strength W.Z 𔓢 𔓣  
 𔔴 #strength 𔔳 𔔴 𔔵  
 𔐘 wrath #IRA  
-𔐚 #FRONS forehead L26 in Çambel ⋍ 𓂉 𓂊 𔐛 𔐓 𔐔 𔐕 𔐖 𔐗 𔐘 face  
+𔐚 #FRONS forehead L26 in Çambel ∼ 𓂉 𓂊 𔐛 𔐓 𔐔 𔐕 𔐖 𔐗 𔐘 face  
 𔐚 #FRONS front fore-head 𔐛  
 𔐚 ? parran, pari (forward, across) [Greek para, peri, Latin pro, Hittite para]  
 𔕠 zí sir #vir (gēr)"man" 戈 δi 𔕟 dagger 个  𔔲 𔕟 𔕠 𔘙 𐀅 da gēr dagger  
@@ -694,7 +694,7 @@ ahha (how, when) ahha⋍how ᵛahhaⁿ⋍when
 
 𔖫 staff #LITUUS 𓋴 𔖬 𔖉 #ia Jahr 𓆳 year  
 𔖫 • mace 𔖫𔐤	manāti "to see" augment  
-𔖬 ⋍ 𔗋 𓋴 #west OCCIDENS •ia yemen 𓇋 𓏠 𓈖 𓏏 𓈉 west  
+𔖬 ∼ 𔗋 𓋴 #west OCCIDENS •ia yemen 𓇋 𓏠 𓈖 𓏏 𓈉 west  
 𔓛 𓇓 𓋁 #ORIENS (•south-)east  
 𔒻 wi wine,vine #VINUM/VITIS √wind/wend!  
 𔗄 #MILLE 1000 =>  
@@ -716,15 +716,15 @@ ahha (how, when) ahha⋍how ᵛahhaⁿ⋍when
 
 𔕷 𔕸 #VAS vase 𔖳 base /pa/ pot L334 𔕷𔕸 ≠ 𔖂 COR L341:  
 𔖂 𔖃 /za/ 𔖪𔖱𔖪 za-r-za  𒍝𒀀𒅈𒍝 heart ♡ 𔖂 𓄣 #COR   ≠ 𔕹 zá 𔕮 sa₅ seal 𔖌  
-𔖃 ⋍ 𔕙 ḫu •ḫor ⇔ heart 𔖂 ⋍ 𔖃  
+𔖃 ∼ 𔕙 ḫu •ḫor ⇔ heart 𔖂 ∼ 𔖃  
 
 
-𔙄⋍ #kneel  
+𔙄∼ #kneel  
 
 𔒴 nu 𐀛 ni ≠ 𔕞 𔕱 #SCALPRUM scraper ≠ chisel Meißel •ERROR 𓅓 𓆓 𓏏 𓆑 𓏏 𓍊 / 𓅓 𓍑 𓏏 𓍐 / 𓏛 𓏏 𓏤 𓈔 / 𓏠 𓈖 𓐍 𓍊  
 𔐊 •scalp •nous < 𔒴 nu ☑  
 
-𔕉⋍𔒗 #ungula hoof ⇔ _ li ⋍ 𔒖 leg 𔒗 𓄙 re rind reverse 𔕕 ?  
+𔕉∼𔒗 #ungula hoof ⇔ _ li ∼ 𔒖 leg 𔒗 𓄙 re rind reverse 𔕕 ?  
 
 
 
@@ -734,14 +734,14 @@ ahha (how, when) ahha⋍how ᵛahhaⁿ⋍when
 𔑏 #SUPER above 𔑐  
 𔑀 #CUM with  
 𔐿 #SUB/INFRA below 𔐾𔐞 ká.tá #SUB2/INFRA2  
-𔐽 ni₃/nì 𔐽𔐞 nì.dá •nieder 𔐽 𒉡 𒉌 NI / NU 𓂜 𓌨 ⋍ 𒉌  
+𔐽 ni₃/nì 𔐽𔐞 nì.dá •nieder 𔐽 𒉡 𒉌 NI / NU 𓂜 𓌨 ∼ 𒉌  
 𔐾 ka₂/ká 𓌨 katá [[care]]  𔐾𔐞 ká.tá #INFRA #SUB  
 𔑑𔐚 #VERSUS toward (toe-frõt)  
 𔐎 #PRAE /pari/ pre, before ⇔ preach 𔐖 sprech  
-𔐣 #POST /appa/ʳ after appaᶜ back 𔐣 ⋍ 𔐤 na 𔐥 na𔖫 𔐣 /nach/  𒂕-an a-ap-pa-an behind  
+𔐣 #POST /appa/ʳ after appaᶜ back 𔐣 ∼ 𔐤 na 𔐥 na𔖫 𔐣 /nach/  𒂕-an a-ap-pa-an behind  
 𔖝 #omnis all pan / poly ⇔ falx / Beil 𔔼  
 𔕶 𔕵 #NEG negation 𔕴  
-𔓸 #FINES limit, boundary? 𔓸 ⋍ 𔑓 area •AR < KAR 𓌨 𓂋  
+𔓸 #FINES limit, boundary? 𔓸 ∼ 𔑓 area •AR < KAR 𓌨 𓂋  
 𔓹 #ARHA 𔓸𔓷 •ar.ha  𓂋 𓅱 𓇋 𓂻 arway 𔓷 𔓸 ≠ 𔓷 𔗷 𔗸 𔓹 "away"  
 𔐷 a-tá <<  
 𔘝 #FALX “sickle” false/sic   ⇔ 𓌳 𓌴 𓌷 ☽ 𓌛 𓌜  
@@ -764,7 +764,7 @@ ahha (how, when) ahha⋍how ᵛahhaⁿ⋍when
 𔗗 𐙁 MA ⇔ 𔗖 medina ⇔ 𔕿 Messer  
 𔗨 𐀸 we ϩ 𔗨 𓄶 wend < bend  
 𔔒 𐘮 WA 𐀷 wa wohn walls port 𓉐 𔔒 palace 𓉥 1/men 𓏠 walls  
-𔗫 𐙿 𓍱 •ǧ⋍šⁿ  
+𔗫 𐙿 𓍱 •ǧ∼šⁿ  
 𔗫 𐙿 𓍱 ⴴ g ڲ ɣ yag fricative @Tifinagh  
 𓍲 𐚌 𓍵 𐀆 𐚃 𓍵 𓎛 ⴳ •g گ ɡ yag  
 𔕊 𐙪 𔕋𔕌𔕍𔕎 throne  
@@ -782,7 +782,7 @@ ahha (how, when) ahha⋍how ᵛahhaⁿ⋍when
 𔔻 wa 𐀸 we  
 𔓬 𐘡 𐀁 E 𐘠 𔓬 𔓮 𔓲  
 𔔲 𐀅 Da D𒀸 as 𔕟 𔕠 𔘙 gēr dagger :  
-𔗬 wø wa wi be •po 𐠡 po 𐘊 PO 𐀡 po 𐤐 pe հ ⋍ ף 𒉿 PI bì wey > yey ⴻ ə ه 𔘢 𔗬𔖱 ligature •[[pro]] ⵓ u w و ۉ yu  
+𔗬 wø wa wi be •po 𐠡 po 𐘊 PO 𐀡 po 𐤐 pe հ ∼ ף 𒉿 PI bì wey > yey ⴻ ə ه 𔘢 𔗬𔖱 ligature •[[pro]] ⵓ u w و ۉ yu  
 𔓐 𐘿 𐀤 QE cake ⵆ kh yak ⴾ k@Tifinagh  
 𔕈 𐘾 KA  
 𔕇 𐀏 KA 𐘿 𐀤 QE 𐙝 𐙟 KUR 𐊨 Q 𓐍 Kʳ 𔗘𔗙𔗚𔗛𔗜𔗝  
@@ -821,7 +821,7 @@ ahha (how, when) ahha⋍how ᵛahhaⁿ⋍when
 _ 𔕱 𔘸 𔘹 𐙚 𐘸 KI  
 
 𔗒 hi < 𔗔 sa :   𔗒 hair < 𔗓 𔓜 < 𔗔 shair  
-𔗒 hiʳ hair < 𔗓 ⋍ 𔓜 Hera/sahrā < 𔗔 shair شَعْرَة šaʿra < θρίξ thríx ☽ տարի tari 𐌕𐌉𐌖𐌓 tiur  
+𔗒 hiʳ hair < 𔗓 ∼ 𔓜 Hera/sahrā < 𔗔 shair شَعْرَة šaʿra < θρίξ thríx ☽ տարի tari 𐌕𐌉𐌖𐌓 tiur  
 
 𔑈 pi 𓉺  
 𔗆 𓇳 sa:ra SoRa solar 𐙟 𐙝 sun  
@@ -1019,7 +1019,7 @@ _ 7 verflixt?
 𔒛 𓅐 γύψ gúps αἰγυπιός aigupiós ?  
 
 𔑬 #canis dog  
-𔑺 #BOS cow 𔑻𔑼𔑽 •v/u 𔑾𔑿𔒀𔒁  •Vieh'aur 4 Taur⋍tetra?  
+𔑺 #BOS cow 𔑻𔑼𔑽 •v/u 𔑾𔑿𔒀𔒁  •Vieh'aur 4 Taur∼tetra?  
 𔑾 #BOS 𔑾𔑿𔒀𔒁 mu Muh 𓏠 𓈖 𓃒 𓀸 ⲙⲁⲛⲓ  
 𔒅 ma mäh ⇔ 𐠖 mi 𐘒 MI 𐘋 ME mäh 𐀘 mu 𐘕 MU muh 𓏠 𓈖 𓃒  
 𔒃𔒄 mu/ma 𔒅 ƒ  
@@ -1056,8 +1056,8 @@ _ 7 verflixt?
 
 𔒦𔒧𔒪𔒩𔒫 𓆑 •ver •serpent  
 
-𔓀 wà/wì ⋍ εὐ "good"  
-𔓀 wà/wì wasp •bono⋍Biene ⋍ 𔓁 𔓁 Wabe?  
+𔓀 wà/wì ∼ εὐ "good"  
+𔓀 wà/wì wasp •bono∼Biene ∼ 𔓁 𔓁 Wabe?  
 𔓀 •beetle/insect  
 
 
@@ -1070,7 +1070,7 @@ _ 7 verflixt?
 𔒬 •Perseus ⇔ Pferd ⇔ part pelts?  
 𔒔 𓄇 𓄂 •part pard ⇔ pharaoh 𔒔  
 𔕴 negation 𓂜  
-𔕴 negation ⇔ 𔓙 𓅐 𓇳 𓆃 ⲛⲟϣⲉⲣ نَسْر nasr ⋍ 𓂜 not  
+𔕴 negation ⇔ 𔓙 𓅐 𓇳 𓆃 ⲛⲟϣⲉⲣ نَسْر nasr ∼ 𓂜 not  
 𔕴 𔕶 𔕵 NEG ⇔ 𓋹 𓈖 𓐍  
 
 𔓙𔓙𔓙𔓙𔓙𔓙𔓙𔓙𔓙𔓙𔓙𔓙𔓙𔓙𔓙𔓙𔓙𔓙𔓙𔓙𔓙𔓙𔓙𔓙𔓙𔓙𔓙𔓙𔓙𔓙𔓙𔓙𔓙𔓙𔓙𔓙𔓙𔓙𔓙𔓙𔓙𔓙𔓙  
@@ -1116,13 +1116,13 @@ _ 7 verflixt?
 𔒶 ≠ 𔒾  
 𔒾 flower? 𐇶	𔒴	LILY 𐀩 le 𔘼 le 𐀂 #ʳi 𐘙 RE 𐩢 ḥe 𐇶 •ha 	ሐ ħ  𐘘 𔒾 𔒳𔒵𔒶
 𔒸  
-𔒳 ⋍ 𔒴 ?  
+𔒳 ∼ 𔒴 ?  
 𔒴 nu 𐀛 ni #SCALPRUM chisel ---  
 𔒺  
 𔒻 wi wine,vine #VINUM/VITIS √wind/wend!  
 𔒼 𓏣 ?  
 𔒿 ≠ 𔓁  
-𔓀 ⋍𔓁 𔓁 wà/ì •bono⋍Biene (𔓀 •beetle/insect)  
+𔓀 ∼𔓁 𔓁 wà/ì •bono∼Biene (𔓀 •beetle/insect)  
 
 𔓃  
 𔓂  
@@ -1132,7 +1132,7 @@ _ 7 verflixt?
 𔓇  
 𔓉 [[𓇑]] [[𓇓]] [[𓇔]] [[𓇗]] [[𓇖]] 𓇗  
 𔓉 si σιτάρι sitári 𓋴 𓅱 𓏏 𓇠 •wheat  ⇔ 𔓉 se seed 𓂺 𓂸  
-𔓎 #HORDEUM rye, barley ≠ 𔕏 ≠ 𔓟 ḫe •Heu ⋍ 𔓟 há •hay 𔓟 𔓠 Hatti  
+𔓎 #HORDEUM rye, barley ≠ 𔕏 ≠ 𔓟 ḫe •Heu ∼ 𔓟 há •hay 𔓟 𔓠 Hatti  
 𔔡 HORREUM granary => hord  
 
 𔓏  
@@ -1145,7 +1145,7 @@ _ 7 verflixt?
 ## Kur 4 / cir 3  
 𔕜  
 𔕝 cross  
-𔕣 sa₇ şar ⋍ 𔕆 kur ⇔ 𔔃 /IŠUWAʳ/ :  
+𔕣 sa₇ şar ∼ 𔕆 kur ⇔ 𔔃 /IŠUWAʳ/ :  
 𔕣 sa₇ şar шагьар šahar 𓊖 kur •city/court ⇔ 𔗆 sa₄ 𔗑 ru uruk  
 𔕤  
 𔗜 ku 𓏓  
@@ -1219,7 +1219,7 @@ _ 7 verflixt?
 𔕺𔕻𔕼𔕽𔕾𔕿𔖀𔖁  
 𔕷𔖈𔖂𔖃𔖄𔖅𔖆𔖇𔖉𔖊𔖋𔖌𔖑𔖒𔘸𔘹𔔫  
 𓏇 𓏈 𓏉 𓏊 𓏋 𓎵 𓎶 𓎷 𓎸 𓎹 𓎺 𓎻  
-𔖍𔖏𔖎 ⋍ 𔖆 #URCEUS ewer ?  
+𔖍𔖏𔖎 ∼ 𔖆 #URCEUS ewer ?  
 𔖆 #URCEUS ewer (for holding water for washing)  
 𔖇 #POCULUM drinking-cup ⇔ pokal √pot *péh₃tlom* पात्र pātra < *peh₃-* (“to drink” < bibō  
 
@@ -1260,7 +1260,7 @@ _ 7 verflixt?
 𔕛 CRUX #cross ⇔ 𔕥𔕖𔕗𔕜𔕝𔔐𔔁  
 
 𔕥 /TASU/TEŠUB/ Teshub 𐎚 𐎘 𐎁, TṮB •TEṮHUB 𔖖𔓢 TEUS.UB Tešup 𔕥 /TASU/TEŠUB/ Teshub 𐎚 𐎘 𐎁 TṮB •TEṮHUB 𒀭 𒅎 !  
-𔕥 ⇔ 𒅎 TU/TER Thor Tarhun Tarhunt Tarhunta Tarhuwant  𔖖𔓢 (𔓢⋍[[wind]]) 𔕥 Theus Zeus 𔖖 𔓢  
+𔕥 ⇔ 𒅎 TU/TER Thor Tarhun Tarhunt Tarhunta Tarhuwant  𔖖𔓢 (𔓢∼[[wind]]) 𔕥 Theus Zeus 𔖖 𔓢  
 
 𔗢 /TANA/ Venus Diana ♀ ?  
 
@@ -1269,10 +1269,10 @@ _ 7 verflixt?
 𔕜  
 
 𔕘 hi 𓍮 @Payne why?  
-𔕙 hu 𔕚 ⇔ 𔖃 𔖄 !? YES correct prediction!!! hu⋍heart  
+𔕙 hu 𔕚 ⇔ 𔖃 𔖄 !? YES correct prediction!!! hu∼heart  
 𔕱 𔕞 ke/ge  ø@Payne why?  
 
-𔕟 •dagger da[[ger]] ⋍ 𔕠 zíʳ  
+𔕟 •dagger da[[ger]] ∼ 𔕠 zíʳ  
 
 𔕡 ha/ḫa 𔕢 kar …?  
 
@@ -1302,26 +1302,26 @@ Lycian alphabet, almost roman but some insights!
 𐊔 KK  
 𐊅 D  
 𐊆 I ee vs 𐊁 'E'  
-𐊇 W ⋍ V ⋍ F  
+𐊇 W ∼ V ∼ F  
 𐊄 G  
-𐊉 TH  𐊛 H TH ⋍ ה !  
-𐊊 J ⋍ 𐊁 'E' ⋍ 𐊆 'I'  
+𐊉 TH  𐊛 H TH ∼ ה !  
+𐊊 J ∼ 𐊁 'E' ∼ 𐊆 'I'  
 𐊁 E vs  𐊆 'I'  
 𐊋 K  
 𐊍 L  
 𐊎 M  
 𐊏 N  
-𐊒 U ⋍ O  
+𐊒 U ∼ O  
 𐊓 P ! vs 𐊕=R 𐊀=A  
-𐊔 KK *Q* ⋍ 𐊒 'U'  vs 𐊌 'Q'  
+𐊔 KK *Q* ∼ 𐊒 'U'  vs 𐊌 'Q'  
 𐊕 R ! vs P=𐊓  
 𐊖 S  
 𐊗 T 𐊛 H TH  
-𐊒 U ⋍ O  
+𐊒 U ∼ O  
 𐊇 W  
 𐊃 BH  *BW* *W* ↔ V  
 𐊌 Qs  vs 𐊜 'X' vs SCH!  vs 𐊐 *NixMix! ↔ 𐤎 sāMEK  
-𐊊𐊊  J ⋍ II ⋍ Y  
+𐊊𐊊  J ∼ II ∼ Y  
 𐊈 Z  
 
 𐊜 X *CH* *SH!  X falSCH!  
@@ -1384,8 +1384,8 @@ Suffixes
 
 # articles  
 …"who" bound suffix by convention:  
-𔕷𔗬 ⋍ 𔔣𓊪𓍢𓊪 > 𓊪𓍢 "who" (subject indicator "(it is) he, the one (who,which)"…)  
-𔕷𔗬 #pawa ⋍ 𓊪 𓅮 𓄿 	| this, that 	| •pava  
+𔕷𔗬 ∼ 𔔣𓊪𓍢𓊪 > 𓊪𓍢 "who" (subject indicator "(it is) he, the one (who,which)"…)  
+𔕷𔗬 #pawa ∼ 𓊪 𓅮 𓄿 	| this, that 	| •pava  
 𔕷𔗬 #pawa ⇔ 𓃀 𓍢 𓇩 bawa bw bu (prefix)  
 𔗷𔕷 #apa [IE *ebho-* (that), Hittite, Palaic apa-] ⇔ epi?  
 𔖪𔕷𔗬 ce… cette… this… that… (one/who)  

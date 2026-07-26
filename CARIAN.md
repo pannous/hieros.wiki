@@ -9,10 +9,10 @@ E	𐊤 	𐊤 	𐋐 	𐊤 	𐋈 	𐋈 	𐊤 	𐊤 𐋐? 	𐊤 Ε 	y 	/y/ 	ee 𐊤
 ʷF	Ш𐋍						𐋌 𐋍 	𐋌 	𐊿 Ш 	w 	/w/ 	W Ϝ /w/  β phyton 𐋌 𐋍 Ч Ϥ 90 *phth* 'Fays' < Bays see B  
 Gɣ	𐋁 				𐋄 	𐋄 	𐋄  / 𐋁	𐋁 	𐋀 	γ  ŋ 	/ᵑk/ 	𐚌 𐙪 𐋁 𓍲 Ɡ @ Berber ⇔ 𐙿 𓍱 ⴴ ɣ γ gʳ G₂ ⇔ 𐋄  dj ≈ γ ☑  
 H	𐋏 	𐋏 	𐋏 	𐊺 	𐊺 	𐊺 	𐊺 	𐊺 	𐊺 	e 	/e/ 	Η, 𐌇  Hetha 𐊺  Hel  
-ll!	𐋎 𐊣 	𐊣 	𐊣 	𐊦 	𐊦 	𐊦 	𐋏 	𐊦 	𐊦 	λ 	/lː⋍ld/? 	LD > YD > ID > I    𐋎 from Λ deLata  
-𐊑									𐋅 𐊑 	j 	/j/ 	Perhaps related to Phrygian /j/, 𝈿 ⋍ 𐌔  
+ll!	𐋎 𐊣 	𐊣 	𐊣 	𐊦 	𐊦 	𐊦 	𐋏 	𐊦 	𐊦 	λ 	/lː∼ld/? 	LD > YD > ID > I    𐋎 from Λ deLata  
+𐊑									𐋅 𐊑 	j 	/j/ 	Perhaps related to Phrygian /j/, 𝈿 ∼ 𐌔  
 𐊽	𐊽 	𐊼 𐊽 	𐊼 	𐊽 	𐊼 	𐊼 	𐊼 	𐊼 	𐊼𐊽 	k 	/k/ 	𐀑 ki (locally /kʰ/) rather than Κ.  
-𐊣 	𐋃 	𐋃 	⇔ 	𐊣 	𐋃 	𐊣 	𐊣 	𐊣 	𐊣 	l 	/l⋍ɾ/? 	Λ deLata  
+𐊣 	𐋃 	𐋃 	⇔ 	𐊣 	𐋃 	𐊣 	𐊣 	𐊣 	𐊣 	l 	/l∼ɾ/? 	Λ deLata  
 M	𐊪 	𐊪 	𐊪 	𐊪 	𐊪 𝈋 	𐊪 𝈋 	𝈋 	𐊪 	𐊪 𝈋 	m 	/m/ 	µ  𐋌 𐋍 /ᵐb/  𐌌[15]  Mnemnon meander  
 N𐀚	𐊵 	𐊵 𐊜 	𐊵 	𐊵 	𐊵 𐊜 	𐊵 𐊜 	𐊵 	𐊵 	𐊜 𐊵 	n 	/n/ 	𐀚 NE neptune ⇔ ψ psi Poseidon 9 𓊪 𓋴 𓆓 𐌍[16]  
 𐊳N!	𐊳 			𐊳 	𐊳 	𐊳 	𐊳 			ñ 	/n̩/ 	phon > ᵛn <<<  

@@ -32,8 +32,8 @@ Semitic root s-r-p encloses all kinds of drinking and liquids in all grammatical
 surpa : sourpa@LAT! शोरबा śorbā чорпа  t͡ʃorpə սուպ sup სუფი supʰi асуҧ ɑsupʰ "soup"  (Lithuanian)  
 syrup : thick liquid sorbet > sap Saft Soma?  
 slurp : شرب širib 𓋴𓅨𓂋 drink, absorb, sorbere > harbi(drunk) > arbi@Armenian (sur.bare)  
-saugᵛer: 𓋴𓅨𓂋 သောက် sauk suck ([[gh]]⋍ƒ⋍[[ph]])  
-şarap: wine  𓋴𓏌𓎸  ⋍ sirup [[juice]] ⇔ [[beer]]  
+saugᵛer: 𓋴𓅨𓂋 သောက် sauk suck ([[gh]]∼ƒ∼[[ph]])  
+şarap: wine  𓋴𓏌𓎸  ∼ sirup [[juice]] ⇔ [[beer]]  
 carafe: bottle [[𓂝]]𓃀𓈙 | wine jar | •crp > srp  ≠ 𓎡  
 
 𔕮 sa₅ sarap@carafe  
@@ -80,7 +80,7 @@ carafe: bottle [[𓂝]]𓃀𓈙 | wine jar | •crp > srp  ≠ 𓎡
 
 𓈎 𓏇 𓇋 𓇋 𓏏 𓈓 | gum, resin | gummi™  
 
-𒅆𒅗𒊑 ši-ka-ri 𒁉 šikaru™ ⋍ 𓎛 𓏘 𓏏 “beer”  scirup > sirup  
+𒅆𒅗𒊑 ši-ka-ri 𒁉 šikaru™ ∼ 𓎛 𓏘 𓏏 “beer”  scirup > sirup  
 
 
 𒋩𒊒𒁍     sur-ru-pu  

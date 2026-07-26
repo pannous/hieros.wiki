@@ -32,7 +32,7 @@
 𒊓𒄠𒈬𒊏𒆳 Sammuramat Semiramis Σεμίραμις "beloved dove" according to greek ⇔ šmm rmm "high heavens"  
 
 𒌨𒌅 	ᵏur-ṭu® کۆتر kotir طير ṭīr 𓅂 tyw®   @ ᵏur 𓊖 Tier  
-𒌨𒌅 	TÚG-ṭu® dúgva dove (TÚG ⋍ dog ≠ Himmelsratte )  
+𒌨𒌅 	TÚG-ṭu® dúgva dove (TÚG ∼ dog ≠ Himmelsratte )  
 𒌨𒌅 	ur-ṭu •daš-ṭu ტორონჯი ṭoronǯi ?  
 𒌨𒌅 	ur-ṭu urpi ( Quechua too far )  
 𒌨𒌅 	a dove  
@@ -48,7 +48,7 @@
 𒀀𒄯𒊓𒉡    wild pigeon ≈ dove  
 
 [[complement]] :  
-𓆈 | dove | ⋍ •salampati 🕊 sarampati! > columbus saeampati 𒋧𒈠𒌅 sum-ma-tu “dove” ⇔  
+𓆈 | dove | ∼ •salampati 🕊 sarampati! > columbus saeampati 𒋧𒈠𒌅 sum-ma-tu “dove” ⇔  
 𒋎 ŠEMBULUGX 𒆪𒋗 	ku-šu => 𒋎 ŠEMBULUGX 𓋴 𓃀 𓎡 𓆌 !  
 
 𒆜𒄷;𒆜𒊕𒄷  KASKAL mušen;ir₇-saĝ mušen  irsaĝ   pigeon  እርግብ ʾərgəb <<      #uršānu  

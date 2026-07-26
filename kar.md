@@ -34,7 +34,7 @@ Especially words for [[city]] (or related signs) corroded from kar > car > šar 
 see [[KUR]]  
 [[𓊖]]  
 [[𓐍]]  
-[[𓈉]] •karst ⋍  
+[[𓈉]] •karst ∼  
 [[𓂓]]  
 [[𒆳]] KUR  
 [[𒆠]] KI®  
@@ -42,7 +42,7 @@ see [[KUR]]
 [[𒄯]] ḪAR "ring" kör karika gyűrű 고리 gori кру̑г кільце́ kilʹcé κύκλος kúklos ҳалқа halqa რგოლი rgoli  
 [[𒄯]] ḫur.shan 𒄯𒊓𒉡 [[kur]]山 mountain  
 
-[[𒋼𒀀]] KAR ⋍ 𒋼𒀀 = 𒋼⋅𒀀  
+[[𒋼𒀀]] KAR ∼ 𒋼𒀀 = 𒋼⋅𒀀  
 [[𒃸]] KAR2
 [[𒄫]] KAR3 carp KER KIR GIR GAR2 GAR₂ [[cry]] [[𓅃]] HOR [[𒄷]]
 

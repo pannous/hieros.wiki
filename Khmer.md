@@ -21,7 +21,7 @@ Asche [𓆈](𓆈) Echse 𓆎[𓅓](𓅓) Egypt
 
 Of all foreign languages even the [Khmer language](https://en.wikipedia.org/wiki/Khmer_language) appears to be distantly related to the Eurasian superfamilies:  
 
-first-person [Pronouns](Pronouns) ego/moin ⇔  kʰɲom ⋍ 𓎡𓈖𓅱  
+first-person [Pronouns](Pronouns) ego/moin ⇔  kʰɲom ∼ 𓎡𓈖𓅱  
 
 It belongs to the Eurasian superfamilies which use m,w,n,g for first person consonants, but not say b,l,r,t (at least not in a leading position). Like "mama" it might be anatomically prewired though.  
 
@@ -42,5 +42,5 @@ I 	walk 	towards	market?
 /ʔaɲcəɲ 	ʔɑŋkuj/  
 to invite 	to sit  
 'Please sit.'  
-ʔaɲcəɲ ⋍  incentive  
-ʔɑŋkuj ⋍ 𓈞𓊃𓀉 hinsit  
+ʔaɲcəɲ ∼  incentive  
+ʔɑŋkuj ∼ 𓈞𓊃𓀉 hinsit  

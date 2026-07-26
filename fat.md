@@ -1,6 +1,6 @@
 𒉌 ṣal => שֶׁמֶן shémen "oil" @ sesame [[semen]]  
 
-𓂋 𓏤 𓅭 𓄞 𓂧 𓐏 | fattened goose | fat⋍fed 𓄞 𓂧 𓐏  
+𓂋 𓏤 𓅭 𓄞 𓂧 𓐏 | fattened goose | fat∼fed 𓄞 𓂧 𓐏  
 
 𓎙 𓂧 𓏌 𓏥 | fat | ዘይት zäyt ≈ [[𓎙]] [[𓈇]] [[side]]  
 𓎙 𓂧 𓏌 𓏥 | fat | زَيْت zayt  
@@ -13,7 +13,7 @@
 ϧⲟⲧ ↔ ϧⲑⲁⲓ 	 to be fat  
 ϧⲟⲑ ↔ ϧⲑⲁⲓ 	 to be fat  
 
-𓅭 | fatten | √dick⋍duck [[mast]]⋍mesut𓄟  son/gyn ⋍ 𓈎 𓈖 𓄃 gantz⋍gans 𓅬  
+𓅭 | fatten | √dick∼duck [[mast]]∼mesut𓄟  son/gyn ∼ 𓈎 𓈖 𓄃 gantz∼gans 𓅬  
 
 𓈎 𓈖 𓄃 | fat | ⲕⲉⲛⲓ ↔ ⲕⲉⲛⲓⲱⲧ ⲕⲉⲛⲓⲱⲟⲩⲧ !  
 𓈎 𓈖 𓄃 | fat | ქონი koni χονδρός khondrós ⇔ ϧⲟⲧ ↔ ϧⲑⲁⲓ •jõt  
@@ -22,8 +22,8 @@
 𓈎 𓈖 𓄃 | fat | Tran тарһн tarhn  ᡐᠠᠷᡎᡇᠨ tarɣun < тарган targan@Mongol trekns@LIT ++++  vs boran  
 𓈎 𓈖 𓄃 | fat | գեր ger Geronnen? grease gurdus crassus gordo kyra kövér! gemuk  قەڵەو qellew  gruby  
 𓈎 𓈖 𓄃 | (adj. and n.) fat | qun cunt kent / vs grease, graisa gorda …  
-𓈎 𓈖 𓐎 | (adj. and n.) fat | gyne⋍fat=girl ⋍ dgun دهن ⇨ duhn Dahnā dsahne  
-𓈎 𓈖 𓐎 | (adj. and n.) fat | ⋍ grăsime gross=𓈎+𓈖=mne +++ @Romanian < crassus/-ma/-on krass.ment  
+𓈎 𓈖 𓐎 | (adj. and n.) fat | gyne∼fat=girl ∼ dgun دهن ⇨ duhn Dahnā dsahne  
+𓈎 𓈖 𓐎 | (adj. and n.) fat | ∼ grăsime gross=𓈎+𓈖=mne +++ @Romanian < crassus/-ma/-on krass.ment  
 
 ⇔  
 𓈎 𓈖 𓇋 𓇋 𓐏  | yellow | jaune  
@@ -67,7 +67,7 @@ causative
 𓊃 𓐍 𓈖 𓄹 | kidney fat ? |  
 
 
-𓎙 𓆓 𓇋 𓇋 𓏲 𓀜 | winnowers | ве́я véja ве́яць vjéjacʹ  (vej⋍vētīt⋍fat/edge) ++!!!?  
+𓎙 𓆓 𓇋 𓇋 𓏲 𓀜 | winnowers | ве́я véja ве́яць vjéjacʹ  (vej∼vētīt∼fat/edge) ++!!!?  
 𓎙 𓆓 𓇋 𓇋 𓏲 𓀜 | winnowers | rozvívat √rad ahechar?  
 
 𓏲 𓆷 𓄿 𓂷 𓂡 | fatten | nähren schwer ←  

@@ -18,7 +18,7 @@ In retrospect it is often unclear whether there was a complicated sound or just 
 it is also possible that to a completely unrelated words were fused by neighboring countries resulting in orthographic peculiarities and [[ambi]]guous signs.  
 
 Some sounds are not  truly  complicated but just sit in the middle between two familiar sounds:  
-greek semi < [[δ]][[ε]]μη⋍dsemi > demi  
+greek semi < [[δ]][[ε]]μη∼dsemi > demi  
 
 of these foreign sounds result in [[sound change]]s and ultimately the disappearance and appreciation into vowels  
 

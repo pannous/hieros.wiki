@@ -1,4 +1,4 @@
-bad ≈ [[evil]] ≈ [[false]] ⋍ #Isfet ⇔ lies  
+bad ≈ [[evil]] ≈ [[false]] ∼ #Isfet ⇔ lies  
 
 # Bad  
 
@@ -6,7 +6,7 @@ bad ≈ [[evil]] ≈ [[false]] ⋍ #Isfet ⇔ lies
 
 𒁁 𒛅 BAD 𒛆  
 
-[[𒁁]] bad, badr /bař/ ⋍ 𒍗 ÚŠ ⋍ 𐎖 ‘Q’ 𒌀 ⋍ 𒅂 (Alternative forms) ≠ 𒑘 EŠE3 𒑙 EŠEMIN₅ 𒁇  
+[[𒁁]] bad, badr /bař/ ∼ 𒍗 ÚŠ ∼ 𐎖 ‘Q’ 𒌀 ∼ 𒅂 (Alternative forms) ≠ 𒑘 EŠE3 𒑙 EŠEMIN₅ 𒁇  
 
 [[𒁁]] /bař/ brachio brought branch butoq בַּד bad  
 
@@ -22,7 +22,7 @@ see [[Bad-Linguistics]]
 ب ل د	b-ł-d	blöd!  
 ح ب ط	h-b-th bad! worthless  
 
-[[𒁁]] BÀD ⋍ [[bad]] in  
+[[𒁁]] BÀD ∼ [[bad]] in  
 [[𒁁]] bad ≈ 𒅂 “wild”  
 𒁁𒋗 	BÀD-šu be-ʾəd be-šu böse “bad”  
 𒁉𒋗 	bi-šu böse “bad”  
@@ -73,7 +73,7 @@ pugnant 𓂬
 maybe derived from some kind of misstep [[𓃀]] ⇔ pity  
 
 # bad ≈ bath [[baut]] [[𓊅]]  
-[[𒂦]]  baut ⋍ 𓉐[[𒁁]]  in modern form  
+[[𒂦]]  baut ∼ 𓉐[[𒁁]]  in modern form  
 𒀉𒂦 a-bàd ≈ 𒀭𒁁 an-baut a shelter  
 
 𓈖 𓃀 𓂧 𓅱 𓁸 𓈓 𓐪 𓂧 𓂂 𓏜 𓌙 𓏥 𓀀 | those of bad character | van BAD/Beduine posture  
@@ -103,7 +103,7 @@ original full reading of 𓃀 𓇋 𓈖 𓅪 "bane" might connect to bad, böse 
 𓃀 𓇋 𓈖 [[𓅪]] [[bane]] “bent” bad ⇔ [[bend]]  
 𓃀 𓇜 𓈖 sweet, pleasant | bien / bom / bon / bene ≠ bane [[opposites]]  
 
-𓃀 𓅱 𓆛 𓏥 | detest | ⋍pity ⇔ peek causative: spite dēspiciō “to look down, despise”  
+𓃀 𓅱 𓆛 𓏥 | detest | ∼pity ⇔ peek causative: spite dēspiciō “to look down, despise”  
 𓃀 𓅱 𓏏 𓆜 𓀁 | abomination | *ɸowtus* fuath fuathaich ⇔ fear PIE √pew ᵖodiar ōdī hate  
 [[𓆜]] [[𓆝]] [[𓆞]] Butt ƥüeđh fish perfide?  
 
@@ -128,7 +128,7 @@ original full reading of 𓃀 𓇋 𓈖 𓅪 "bane" might connect to bad, böse 
 𓇋 𓊃 𓆑 𓏏 𓅪 |Isfet | Injustice, Violence, Chaos ⇔ Seth 𓊃 𓆑 𓏏 Dual of Maat  
 𓇋 𓊃 𓆑 𓏏 𓅪 |Isfet | Evil Disharmony Trouble Difficulty ⇔ foreign?  
 𓊄 𓏏 𓅪 | wrong, evil |  
-𓃛 𓅱 𓇋 𓇋 𓏏 𓅪  𓏥 | wrongdoing | ⋍Isfet 𓇋 𓊃 𓆑 𓏏 𓅪  
+𓃛 𓅱 𓇋 𓇋 𓏏 𓅪  𓏥 | wrongdoing | ∼Isfet 𓇋 𓊃 𓆑 𓏏 𓅪  
 
 
 𒈠𒂵𒀠 ma-ga-al very bad(ly) 𓅪  

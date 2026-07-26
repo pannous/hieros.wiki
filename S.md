@@ -86,7 +86,7 @@ SIRARA2	|	[[𒌓𒈣𒀏𒋓]]
 SIRARA6	|	[[𒌓𒈣𒀏𒆠𒋳]]  
 SIRSIR	|	[[𒁎]] | cir×cir / BU×BU×AB  
 SIS	|	[[𒋀]] | Sister  
-SISKUR	|	[[𒀬]] | ⋍sacrifice 𒀫 AMAR × ŠE [[𒊺]] <<  
+SISKUR	|	[[𒀬]] | ∼sacrifice 𒀫 AMAR × ŠE [[𒊺]] <<  
 
 
 SU | sign | meaning  

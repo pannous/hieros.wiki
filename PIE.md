@@ -1,4 +1,4 @@
-[Proto-Indo-European](https://en.wikipedia.org/wiki/Proto-Indo-European_language) is the consensus Theory in which many of the commonly spoken languages in the world from English to Hindi derive from pioneering groups of 'settlers' who conquered the world with horses some ⋍5000 years ago.  
+[Proto-Indo-European](https://en.wikipedia.org/wiki/Proto-Indo-European_language) is the consensus Theory in which many of the commonly spoken languages in the world from English to Hindi derive from pioneering groups of 'settlers' who conquered the world with horses some ∼5000 years ago.  
 
 ![before spread of PIE](https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/ANE_dispertion.jpg/1920px-ANE_dispertion.jpg)
 
@@ -38,7 +38,7 @@ Proponents of PIE south of the Caucasus:
 A Adam @ Africa (west)  
 B Bimbo/Pygmy  
 C Kazakh Turk, Inuit, Oceania, Americas  (C4: Aborigines) Aurignacian (with N, R + M, U) ⇨ Q  
-[D](https://en.wikipedia.org/wiki/Haplogroup_D-M174) Tibet, Burma [µD](https://en.wikipedia.org/wiki/Haplogroup_D_(mtDNA)) old Andaman&Japan! Ainu C1a1,C2,D & Jomon N9b 90% replaced by O ⋍300BC  
+[D](https://en.wikipedia.org/wiki/Haplogroup_D-M174) Tibet, Burma [µD](https://en.wikipedia.org/wiki/Haplogroup_D_(mtDNA)) old Andaman&Japan! Ainu C1a1,C2,D & Jomon N9b 90% replaced by O ∼300BC  
 [E](https://www.eupedia.com/europe/Haplogroup_E1b1b_Y-DNA.shtml) Ethiopian Africa E1b1b Natufians! E3b Elba+Greek+Lybia E1b1b1b Eneolithic 2ⁿᵈ wave EU  
 [F](https://en.wikipedia.org/wiki/Haplogroup_F-M89) Father Fakirs Pakistan Oman & Isles Proto-Aurignacian (Gravettian BT, CT, F, C1a2) F>GHIJK>MNOPQRSLT  vs µF  
 [G](https://eupedia.com/europe/Haplogroup_G2a_Y-DNA.shtml) Gobekli & Georgian Gründer, Mesolithic & Megalithic Europe [[EEF]]! Goats?  
@@ -70,7 +70,7 @@ V [HV](https://eupedia.com/europe/Haplogroup_HV_mtDNA.shtml) Sicily+Mesopotamia 
 
 Genetic homeland:  
 ![image](https://user-images.githubusercontent.com/516118/34798436-5a1743aa-f65c-11e7-94a8-0f7ecaf3addf.png)  
-In other countries the brotherhood of kings formed a superimposed international elite ruling the natives. A queen of [Jiroft](https://en.wikipedia.org/wiki/Jiroft_culture) in Iran ⋍3000BC was 1.80 tall with red hair and a golden eye implant. 99% of modern [R1a](https://www.eupedia.com/europe/Haplogroup_R1a_Y-DNA.shtml) descends from R1a1a (M417), a subclade that clearly expanded from the Bronze Age onwards. R1b Maykop, Mesopotamia, Levant, GB! J2 Tyre, Ray, Elam vs J1 Arab. Admixture of R1a,R1b,J2 moving SE.  
+In other countries the brotherhood of kings formed a superimposed international elite ruling the natives. A queen of [Jiroft](https://en.wikipedia.org/wiki/Jiroft_culture) in Iran ∼3000BC was 1.80 tall with red hair and a golden eye implant. 99% of modern [R1a](https://www.eupedia.com/europe/Haplogroup_R1a_Y-DNA.shtml) descends from R1a1a (M417), a subclade that clearly expanded from the Bronze Age onwards. R1b Maykop, Mesopotamia, Levant, GB! J2 Tyre, Ray, Elam vs J1 Arab. Admixture of R1a,R1b,J2 moving SE.  
 
 <!-- First wave replaced Mesolithic Europe  G2a was the dominant lineages of Neolithic farmers and herders who migrated from Anatolia to Europe between 9,000 and 6,000 years ago.-->  
 
@@ -140,7 +140,7 @@ Every human is related if you go back some centuries or millenia!
 [Moral](moral):  
 Famous DNA researcher David [Reich](https://www.theatlantic.com/science/archive/2018/03/ancient-dna-history/554798/?single_page=true) once had German collaborators drop out of a study when the findings seemed to mirror too closely Nazi propaganda about the Aryan race.  
 
-A queen of [Jiroft](https://en.wikipedia.org/wiki/Jiroft_culture) in Iran ⋍3000BC was 1.80 tall with red hair and a [golden eye implant](http://www.iranreview.org/content/Documents/Iran_s_Burnt_City.htm). The first predynastic mummy in Egyptian Gebelein had [red hair](https://en.wikipedia.org/wiki/Gebelein_predynastic_mummies) too.  
+A queen of [Jiroft](https://en.wikipedia.org/wiki/Jiroft_culture) in Iran ∼3000BC was 1.80 tall with red hair and a [golden eye implant](http://www.iranreview.org/content/Documents/Iran_s_Burnt_City.htm). The first predynastic mummy in Egyptian Gebelein had [red hair](https://en.wikipedia.org/wiki/Gebelein_predynastic_mummies) too.  
 
 "DNA is doing its forcing the hand of this discussion in archaeology, showing that in fact, major movements of people do occur. They are sometimes sharp and dramatic, and they involve large-scale population replacements over a relatively short period of time."  
 
@@ -171,7 +171,7 @@ MtDNA haplogroups
 * [Haplogroup X](https://www.eupedia.com/europe/Haplogroup_X_mtDNA.shtml) North Italy, Damaskus!, Maykop, Anatolia, Spain, Scotland!  
 * [Haplogroup G](https://www.eupedia.com/europe/Haplogroup_G2a_Y-DNA.shtml) Georgian, Luwian  
 * [Haplogroup V](https://www.eupedia.com/europe/Haplogroup_V_mtDNA.shtml) Sami! HV0 Europe Berber Israel: absent/HV  
-* Non-European haplogroups ⋍30% :  
+* Non-European haplogroups ∼30% :  
 * R0 Arab! see HV ≠ R1  
 * [L](https://i.pinimg.com/originals/e8/3e/a5/e83ea568a53b810c0bb606d5b08776d0.png) Berber!, Elam, Ethiopian, Arab  
 * M Indian, Arab  
@@ -186,7 +186,7 @@ Y-DNA
 * [Haplogroup N1c](https://www.eupedia.com/europe/Haplogroup_N1c_Y-DNA.shtml) Russian, Fin, Lithuania  
 * [Haplogroup Q](https://www.eupedia.com/europe/Haplogroup_Q_Y-DNA.shtml) Sweden, Sicilly! Lyon/Genf!?  
 * [Haplogroup R1a](https://www.eupedia.com/europe/Haplogroup_R1a_Y-DNA.shtml) Poland+Russia (Slaves)  
-* R0⋍H R1a-Z93 Hindukush!  Z283:Germanic(Corded Ware) Z94:Iran+Mittani  
+* R0∼H R1a-Z93 Hindukush!  Z283:Germanic(Corded Ware) Z94:Iran+Mittani  
 * [Haplogroup T](https://www.eupedia.com/europe/Haplogroup_T_Y-DNA.shtml) Titans in [Thebes](https://user-images.githubusercontent.com/516118/44716239-480ff380-aaa9-11e8-893a-2a926c6719af.png) and Tigris, Syria, Southern Europe (≠T1)  
 * [Haplogroup R1b](https://www.eupedia.com/europe/Haplogroup_R1b_Y-DNA.shtml) West Europe, Ireland, east of Ural, Sahel!, Red Hair (Ramses, Usermontu, Gebelein mummy, …?)  
 

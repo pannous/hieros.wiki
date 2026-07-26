@@ -5,7 +5,7 @@
 𓏛 𓏏 𓏤  | book | тхылъ txəł ⇔ Tuch [[tex]] text maybe? << •tergh tarkh tarp ?  
 𓏛 𓏏 𓏤  | book | •tčōm ϫⲱⲙ čōm [[tum]] tu[[ma]]  
 𓏛 𓏏 𓏤  | book | •tčōm ϫⲱⲙ čōm ⇔ גומא \ גֹּמֶא góme “papyrus”  
-𓏛 𓏏 𓏤𓏤  | book | tablet text @ textile 𔕬 tú Tuch 𔕪 𔕫 𔕩 𒌆⋍𒉇 TÚG²  
+𓏛 𓏏 𓏤𓏤  | book | tablet text @ textile 𔕬 tú Tuch 𔕪 𔕫 𔕩 𒌆∼𒉇 TÚG²  
 𓏛 𓏏 𓏤  | book | 𓄛 tira diri derua “book” @ Africa ⇔ takarda ⇔ [[card]]  
 𓏛 𓏏 𓏤 | book | 𒋰𓄛 𒁾𒊬 διψάρα dipsára “writing-tablet; piece of leather” 𒋢  
 𓏛 𓏏 𓏤𓏤 | book | [[𒋰]][[𒁾]] διφθέρᾱ diphthérā “tablet”  
@@ -19,7 +19,7 @@
 # le der letter
 𓏛 𓏏 𓏤𓏤𓏤  | letters| le'ter t.𓏤𓏤𓏤  
 𓏛 𓏏 𓏤  | book | tira diri derua  
-𓏏 𓂋 𓇋 𓆴 𓆰 |  reed | ⋍ tree  
+𓏏 𓂋 𓇋 𓆴 𓆰 |  reed | ∼ tree  
 𓂧 𓁷 𓂋 𓄛 | leather |  chirter card qirtas@arab  
 𓂧 𓇋 𓇋 𓏏 𓇇 | papyrus plant| dryt  
 𓂧 𓇋 𓇋 𓏏 𓇇 | papyrus plant| caudex “book” @ latin !  
@@ -82,7 +82,7 @@ kitab < kitarp ?
 
 # script ⇔ strip
 𓏏 𓂋 𓇋 𓆴 𓆰 |  reed | Trieb struppe Gestrüpp  strophe see [[book]]  
-𓏏 𓂋 𓇋 𓆴 𓆰 |  reed | Trieb > trewą ⋍ tree (PIE √dóru)  
+𓏏 𓂋 𓇋 𓆴 𓆰 |  reed | Trieb > trewą ∼ tree (PIE √dóru)  
 
 (papyrus, bark, bamboo, …) strip / strap  
 στροφή (strophḗ, “a turn, bend, twist”) PIE √strebʰ- ⇔ sterb  
@@ -94,7 +94,7 @@ s'rippe ?
 
 Originally the extra t was explicit :  
 𓏛 𓏏 𓏤 takarda book @berber > [[card]] , taharda > terta 𓏛 𓏏 𓏤 ?  
-𓏛 𓏏 𓏤 texte [[tuch]] [[𒌆]]⋍[[𒉇]] TUG₂ => տաք tɑkʰ [[𒋳]] TUKU [[𒋸]] tibir₄  
+𓏛 𓏏 𓏤 texte [[tuch]] [[𒌆]]∼[[𒉇]] TUG₂ => տաք tɑkʰ [[𒋳]] TUKU [[𒋸]] tibir₄  
 
 
 𓏛  
@@ -139,7 +139,7 @@ V18	𓎄	Schelter	shal	shelter of papyrus			Schale
 𐰋𐰃𐱅𐰏 bitig  
 筆 pˠiɪt̚  
 
-𓆎 𓅓 𓇋 𓇋 𓏏 𓍼 𓏤 | conclusion (of book) | commit co-message [[com]] 𓍼 ⋍ clusio ?  
+𓆎 𓅓 𓇋 𓇋 𓏏 𓍼 𓏤 | conclusion (of book) | commit co-message [[com]] 𓍼 ∼ clusio ?  
 
 # God-spells
 𓁹 𓃀 𓇋 𓈞 𓄑 𓏛 𓏥 | set a good example | augood Beispiel! 𓃀 𓇋 𓈞 𓄑!  

@@ -12,4 +12,4 @@
 𓈖 𓇥 𓏏||imprisonment|in court  
 𓈖 𓇥 𓂋 𓏏 𓀜||imprisonment, suppression (of wrong)  
 
-ⲁⲩϫⲁⲗ 	 	hook, anchor⋍ⲁⲩϫⲁⲗ +--+   *aurncharl* ↔ anvil?  
+ⲁⲩϫⲁⲗ 	 	hook, anchor∼ⲁⲩϫⲁⲗ +--+   *aurncharl* ↔ anvil?  

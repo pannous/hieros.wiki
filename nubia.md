@@ -13,7 +13,7 @@
 𓈖 𓍇 𓏌 𓅱 𓎛 𓂡 𓍢 | bind (enemies) | ineggaz @ Berber  
 𓊃 𓏏 𓐮 𓇿 𓈉 | Setia | Sudan Ta-seti “Nubia”  
 𓇿 𓏏 𓐮 𓇿 𓈉 | Setiu | Ta-seti  
-𓊃 𓏏 𓐮 𓇿 𓈉 𓀀 𓏼 | Setian | Sudanese Ta-setis “Nubians” Satan s ⋍ Opponents  
+𓊃 𓏏 𓐮 𓇿 𓈉 𓀀 𓏼 | Setian | Sudanese Ta-setis “Nubians” Satan s ∼ Opponents  
 𓇿 𓈅 𓊪 𓅘 𓎛 𓋴 | Nubia | strange mix of above  
 
 𓏃 𓈖 𓏏 #ḫnt •ḫnubt cənub جنوب gunūb™ "south" ⇔ ה[[nubia]]™  

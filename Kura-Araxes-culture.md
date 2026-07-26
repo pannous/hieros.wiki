@@ -8,7 +8,7 @@ The Kura–Araxes culture would later display "a precocious metallurgical develo
 
 Their metal goods were widely distributed, from the Volga, Dnieper and Don-Donets river systems in the north to Syria and Palestine in the south and Anatolia in the west.  
 
-![](http://amigo.ge/saunjegallery/albums/userpics/10001/7⋍21.jpg)  
+![](http://amigo.ge/saunjegallery/albums/userpics/10001/7∼21.jpg)  
 
 Earlier: 6000BC The relationship of Hassuna pottery to that of Jericho(!) suggests that village culture was becoming widespread. Rapid development from earliest pottery 7000BC (in Khabur, and northern Iraq) to metallurgy!  
 

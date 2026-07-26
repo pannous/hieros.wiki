@@ -4,9 +4,9 @@
 
 FOX ⇔ voŭk [[wolf]] [[jackal]] Luchs lynx [[lion]] Löwe Räuber rw ...  
 
-[[𒈜]] LUPo lib ⋍ lub PIE √wlp-i "fox" ⇔ [[wolf]]  
-𒈜 lub ⋍ ἀλώπηξ alṓpēx աղվես ałves 𓃀 𓃥 bualp ⇔ white ⇔  
-𒈜 lub ⋍ vulpi  #šēlebu the'lub
+[[𒈜]] LUPo lib ∼ lub PIE √wlp-i "fox" ⇔ [[wolf]]  
+𒈜 lub ∼ ἀλώπηξ alṓpēx աղվես ałves 𓃀 𓃥 bualp ⇔ white ⇔  
+𒈜 lub ∼ vulpi  #šēlebu the'lub
 𒈜𒀀 ka₅-a  𐙚 “qə” @ Linear-A
 𒈜𒀀 ka₅	ka'a  kaᵇa 	ቀበሮ ḳäbäro "fox" (𒀀 Bach)
 𒈜 ka₅	ka'a  fox	[[cat]] Köter cotal cocal coḳal 𑂎𑂱𑂎𑂱𑂩 khikhir కొయ్లల్ koy'lal  "fox"
@@ -77,17 +77,17 @@ Belarusian: ліса́ f (lisá), ліс m (lis)
 Greek: λύκος (el) m (lýkos) light  
 vulgh = wolf  
 Gilaki: ورگ (varg) … :  
-Hungarian: farkas (hu) fox⋍wolf⋍  
-Latgalian: vylks fox⋍wolf⋍  
+Hungarian: farkas (hu) fox∼wolf∼  
+Latgalian: vylks fox∼wolf∼  
 Greek: λύκος (el) m (lýkos) light ⇔ lupos  
 
-[[𒌨]][[𒌆]] TÚG ⋍ dog 𓃡 ⇔ 犬 ⋍ 大 da.ge ⋍ 太 tülgü tilkü тӱлгӱ [[𓃥]] ⇔ Tücke tricky Turk?  
-[[𒌨]] ḪUL ⇔ Töle ತೋಳ tōḷa تعلب taʿlab תעלא taʿlā ⇔ (fox)[[tail]] / Tier? 太 ⋍ 大 ⋍ 犬  
+[[𒌨]][[𒌆]] TÚG ∼ dog 𓃡 ⇔ 犬 ∼ 大 da.ge ∼ 太 tülgü tilkü тӱлгӱ [[𓃥]] ⇔ Tücke tricky Turk?  
+[[𒌨]] ḪUL ⇔ Töle ತೋಳ tōḷa تعلب taʿlab תעלא taʿlā ⇔ (fox)[[tail]] / Tier? 太 ∼ 大 ∼ 犬  
 
 tilkü [[𓃥]] tollkühn Tollwut ⇔ chāng 猖 kuáng 狂 krank(mad)  
 
 Abenaki: ôkwses, wôkwses  
-Arapaho: wox = Bär ⋍ Fox  
+Arapaho: wox = Bär ∼ Fox  
 
 
 𓃥 fox was used for many cloths:  
@@ -122,7 +122,7 @@ Arapaho: wox = Bär ⋍ Fox
 𒈜 fox = कोल्हा kolhā => collar?  
 𒈜 fox = бага baga  => bags  
 𒈜 fox = louarn => learn?  
-𒈜 fox = guineu = genius (שׁוּעָל shuál ⋍ schlauer Fux)  
+𒈜 fox = guineu = genius (שׁוּעָל shuál ∼ schlauer Fux)  
 𒈜 fox = guilla => guile  
 𒈜 fox = tülkü => [[Tuch]] [[tex]]tiles  
 𒈜 fox = tülkü => Tücke (guile)  
@@ -140,13 +140,13 @@ Arapaho: wox = Bär ⋍ Fox
 𒈜 fox = bualp => ?  
 𒈜 fox = guilla => guile  
 𒈜 fox = guilla < •gvlp => gulp  
-𒈜 fox ⋍ wolf ⋍ volpi =>  狐狸 wu4lei4  狐狸 fù-lì (fooling) 狐狸 hù-lì (hull) ⋍ 胡狼 húláng :  
-𒈜 fox ⇔ 狸li leo ⋍ 狼 láng (wolf) 狐 hù ⋍ 虍 hū (tiger)  
-𒈜 fox ⋍ tiger > Tier > тилӗ tilĕ  
-𒈜 fox ⋍ tiger ϫⲓⲕⲣⲟⲥ ↔ ϫⲓⲕⲣⲏⲥ tçikro ⋍  
+𒈜 fox ∼ wolf ∼ volpi =>  狐狸 wu4lei4  狐狸 fù-lì (fooling) 狐狸 hù-lì (hull) ∼ 胡狼 húláng :  
+𒈜 fox ⇔ 狸li leo ∼ 狼 láng (wolf) 狐 hù ∼ 虍 hū (tiger)  
+𒈜 fox ∼ tiger > Tier > тилӗ tilĕ  
+𒈜 fox ∼ tiger ϫⲓⲕⲣⲟⲥ ↔ ϫⲓⲕⲣⲏⲥ tçikro ∼  
 𒈜 fox = ცოკალ coḳal = 𓃥 = [[jackal]] => jacket  
 𒈜 fox = цхьогал cḥogal >> শিয়াল śiẏal >  שׁוּעָל shuál  
-𒈜 fox = 𓃥 ⋍ 𓋴𓍋𓃀[[𓃤]]  
+𒈜 fox = 𓃥 ∼ 𓋴𓍋𓃀[[𓃤]]  
 
 𒈜 fox ⇔ red / orange [[todo]]  
 

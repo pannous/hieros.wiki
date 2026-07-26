@@ -42,6 +42,6 @@ er ⇨ 1 erst
 san ⇨ 2 teen  
 si ⇨ 3 sri  
 wu ⇨ 4 four  
-liu ⇨ 5 𓇼 ⋍ 六  
+liu ⇨ 5 𓇼 ∼ 六  
 qi ⇨ 6 qix  
 ba ⇨ 7 qiba (reunion)  

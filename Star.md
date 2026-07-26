@@ -51,7 +51,7 @@ In the religious text Nanna-Suen Hymn 1 (Sumerian period, 3rd-millennium BCE), c
 
 𓋴 𓃀 𓄿 𓇼 𓇳 sbtara star  
 
-𓄿 𓐍 𓄿 | stars | acra ⋍ astra  
+𓄿 𓐍 𓄿 | stars | acra ∼ astra  
 
 𓇼 australis : south  
 𓇼 •vestra : west  

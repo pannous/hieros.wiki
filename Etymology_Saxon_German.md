@@ -4,7 +4,7 @@ see [[subtleties]] for Egyptian hieroglyph clusters
 See [???](???) for proposed (Alternative) roots  
 boss @ Boğazköy < Bolgaz.Kur  
 boss > basileus > Ba'al > 霸 bà  
-boss ⋍ bees 𓆤 Biene ⋍ Wanax  
+boss ∼ bees 𓆤 Biene ∼ Wanax  
 
 
  Hittites, Hattians, Hurrians Ur'artians  => Hatrians ! Kathrin Katharina Hadrians wall! ↔ Haryans! Artisans?  
@@ -13,7 +13,7 @@ Orion:Hunter (+constallation) Boeotia ↔ dog day death
 Orion:South (Finnural)  
 Arian:slave (Finnural)  
 Arion of Corinth:poet  kidnapping by pirates and miraculous rescue by dolphins  
-Arion poet invented drama [i.e. action] of tragedy, as Solon indicated in his poem entitled Elegies élegos ⋍ *words* ++ erlesen  
+Arion poet invented drama [i.e. action] of tragedy, as Solon indicated in his poem entitled Elegies élegos ∼ *words* ++ erlesen  
 Arion invented The dithyRamboc (Ancient Greek: διθύραμβος) was an ancient Greek hymn sung and danced in honor of Dionysus, the god of wine and fertility; the term was also used as an epithet of the god!  
 poetry in which the poet is the only speaker  
 they are like diviners or soothsayers* who also say many fine things, but do not understand the meaning of them.  
@@ -53,7 +53,7 @@ Verben
 θεός (theós, “god” ⇦> thiot "people" Deutsch Teuton Titan  
 GOD	⇦> Goth (Deus) Gae'tan Galli Celtic ↔ Gaw:Taur=Stier? Kuh khwâ خوا God! 𓇳𓈋𓊖𐀏𐃏𐀤 4-cure!  semi Ethnonym  
 KHWÂ ḥâfîz GOOD-bye; 		↔ SHALAM ☮ ( make good ) quwm cgullah rkuwsh kishrown koscher chaciyd checed <?> chazaq tuwb  
-1408 Gad gad  ⋍ 1409; Fortune (GOOD!), a Babylonian deity Gudea  
+1408 Gad gad  ∼ 1409; Fortune (GOOD!), a Babylonian deity Gudea  
  krähen  
  	 	Werbung  
 Unterstützen Sie LEO:  
@@ -169,7 +169,7 @@ https://en.wikipedia.org/wiki/Indo-European_vocabulary
 100 hantel 巴 ba⇨ 百 bǎi original 𦣻=首 shou:head  
 𓍢	100 Hun3rd  V1  Hand 𓍢 Huhnd chien 𓊃 cien hantel 巴 百 bǎi ƒ original 𦣻=首 shou:head  3rd order  
 𓆼	1.000 (FRüh)Tow-Zehn 𓆼   fr=>4rth order ♀  早 zǎo ꜩau-cent giant 千 qiān vs cien  
-𓂭	10.000 pent D50  𓂭   'zig' pHan=> 万 wàn =10.000 王 wuáng  戊 wù  5th order Myriade µ  10,000 𓆓𓃀𓂝𓂭  span⋍ 万 wàn  
+𓂭	10.000 pent D50  𓂭   'zig' pHan=> 万 wàn =10.000 王 wuáng  戊 wù  5th order Myriade µ  10,000 𓆓𓃀𓂝𓂭  span∼ 万 wàn  
 𓆐	100.000 (s)hequa  I8   𓆐  I7    𓆏   Heqat frog goddess  6th order  巳 sì  己 jǐ  
 𓁨	1.000.000  Hohei(t) (hoch,high)  C11 𓁨  Mil-IAN ♀  7th order 百​万​=Million 100.Myriaden 1000.Gods  
 Myriade µ Mile-Horden => Sha Ш  山 shān Scheich   nomen Nummero # Un.ge.Ziffert 𓆣 1/re-ziphrok  
@@ -203,7 +203,7 @@ o o οι o ό ό ὁ ὀ ὄ
 Α Β Γ Δ Ε Ζ Η Θ Ι Κ Λ Μ Ν Ξ Ο Π Ρ Σ Τ Υ Φ Χ Ψ Ω Ϊ Ϋ ά έ ή ί ΰ  
 α β γ δ ε ζ η θ ι κ λ μ ν ξ ο π ρ ς σ τ υ φ χ ψ ω ϊ ϋ ό ύ ώ ϐ  
 γ δ ϑ Θ θ φ χ ψ  
-ϑ⋍φδ⋍ψ  
+ϑ∼φδ∼ψ  
 
 
 
@@ -352,7 +352,7 @@ together++ gather begatten gæd “society, fellowship, union”! GOOD GOD!   ga
 GOTT, GOD, GUD Yiddish: גאָט (got)… all the same, but Gothic: 𐌲𐌿𐌸 (guþ) :  
 GEIST ghost garstig gären gärst yeast vs Gast guest 𐌲𐌰𐍃𐍄 stranger hospit vs hostis hostile ≠  हेड heḍa = hate!  
 GIST jūst (gerecht) guþ gut gésir or gîte “lodging” gesir “to lie down” ↔ Gast Geste gestus:bear;wear↔ Güte Hütte?  
-OstroGoth ⋍ Greuthungi ⋍ Thervingi @ Phrygia ! Grätchen ƒ   Geats Gauts @  Götaland, Sweden ↔ Jütland?  
+OstroGoth ∼ Greuthungi ∼ Thervingi @ Phrygia ! Grätchen ƒ   Geats Gauts @  Götaland, Sweden ↔ Jütland?  
 Qatna Suteans Tadmar=Palmyra  
 Beowulf (8th–11th century) partially takes place among the Géatas. Goutai (Γούται in Greek) Götland Göthalandom  
 gaudi? Causa? Gutar *geutaną* "to pour" Geto-Daco-Thracian Gutians@Godin Tepe 5200-2200 BC!! Gath Gaza Kas Kish? Kirs--  
@@ -365,7 +365,7 @@ Gersten, Gern, Korn corn
 Κρήςτό = Crete!!! Christo! ↔ Copper Cypra Crystals...	Quadi Cotini @ Getae  
 𓆓  chatten, sayn, schnacken, schNattern  
 
-1408 Gad gad  ⋍ 1409; Fortune (GOOD!), a Babylonian deity Gudea  
+1408 Gad gad  ∼ 1409; Fortune (GOOD!), a Babylonian deity Gudea  
 1409 gad gawd ⇦ 1464 (distributing); fortune: troop.  
 1419 gadowl gaw-dole'  or gadol {gaw-dole'}; ⇦ 1431; great			G'WL  
 1427 Gaddiy'el gad-dee-ale' ⇦ 1409 & 410; fortune of God; Gaddiel, an Israelite: Gaddiel.  
@@ -392,7 +392,7 @@ based on the writings of the Ostrogoth Jordanes, a 6th-century Roman bureaucrat 
 
 🐈 Chatti ↔ Fire 𓌙 Anger  
 Chatten Ehemaliger germanischer Volksstamm  
-Hatti:Hanna/Katharina Hittite Cat large/long-nosed Gott: Taru=Taur⋍Thor⋍Storm⋍Stier! Himmels-Tor!  
+Hatti:Hanna/Katharina Hittite Cat large/long-nosed Gott: Taru=Taur∼Thor∼Storm∼Stier! Himmels-Tor!  
 ↔ Hiti הודו Hῖdi Hindi هند Heidi ☼ Shindu Shia? !! <<<  
 𐎠𐎴𐏃𐎡𐎫 Ana'hita! 'pure' fertility Goddess! Anita  ناهید (nâhid!)  Ana/un? 𐬀𐬥𐬁𐬵𐬌𐬙𐬀 'In Hintern;)'  
 Անահիտ Анаити́да Anaītis Ἀναῗτις ܐܢܗܝܕ أَنَاهِيذ  𒇷  
@@ -414,10 +414,10 @@ Tyrangítae=Tyragetae@Tyras sub-tribe of the Getae Thracians!! Thyssagetae, Mass
 Tyrangítae ↔ 'Ndrangheta = andragathía 'good men':) ἀνδρóς, andrós = man ἀγαθός agathós = good Agade stone  
 AgaThyrsi Thor Thyr Artur Tyran ...  
 theodisce = Deutsch *þeudōn* “people” ↔ God.spells  
-þurisaz Thor ⋍ Titan 𐌸 	þiu	THIUTHAN?" ᚦᛟᚾᚨᚱ Thunder Týr ≠ Tiw CANT BE Thingsus=Thing.Zeus↔Sphinx!?  
+þurisaz Thor ∼ Titan 𐌸 	þiu	THIUTHAN?" ᚦᛟᚾᚨᚱ Thunder Týr ≠ Tiw CANT BE Thingsus=Thing.Zeus↔Sphinx!?  
 Tīwaz  *deywós* “god”. 𐍄𐌴𐌹𐍅𐍃 Tii, Old High German Zīon Gothic 𐍄𐌴𐌹𐍅𐍃 Theiss Thyssen vs Thor  
 Thor= thunder&lightning Blitz und Donnerstag↔Tyr Mars↔Dienstag  !?  
-Wiederspruch  ᚦᛟᚾᚨᚱ↔Donner.tag↔Thor↔Þórr↔Zorn ≠? Wut:Wütend=Wotan=Odin ⋍?⋍ Tyr↔Mars↔Dienstag Thingsus  
+Wiederspruch  ᚦᛟᚾᚨᚱ↔Donner.tag↔Thor↔Þórr↔Zorn ≠? Wut:Wütend=Wotan=Odin ∼?∼ Tyr↔Mars↔Dienstag Thingsus  
 
 Dyauṣ Pitā (द्यौष्पितृ / Dyauṣpitṛ, literally "Sky Father")  
 Burkina Faso "Faso" comes from the Dyula language and means "fatherland" ( highly successful merchant caste)  
@@ -427,7 +427,7 @@ Gaia ↔ Gen ↔ Jan!! ↔ Jana vs Janus ↔ Vian ↔ AnaHita AnaIah
 
 Alle Doppelt?  
 La lune  vs Der Mond  
-Mars:Martha La Hune ≠ Hunnen Huns ⋍ Хүннү Xiongnu 匈奴   Hühnen ⋍ 'Kurgans' !?! 𓅱  
+Mars:Martha La Hune ≠ Hunnen Huns ∼ Хүннү Xiongnu 匈奴   Hühnen ∼ 'Kurgans' !?! 𓅱  
 Helma vs Hermann:Hermes:Merkur  
 Die Tyr,	das Thor (d'Aš!)  
 Fred	vs Freda=Freya-Tag  
@@ -483,16 +483,16 @@ Der Fisch
 WTF EGAL!!!!  
 
 WTF  
-ᚦᛟᚾᚨᚱ ⋍ D .O  .N. A.R    Donner		dialectic again!!!  
-ᚦᛟᚾᚨᚱ ⋍ þ.shn .t.fa.r 		thunder  
-ᚦᛟᚾᚨᚱ ⋍ Po.sea.t. o.n		Poseidoᚱ		trialectic  
+ᚦᛟᚾᚨᚱ ∼ D .O  .N. A.R    Donner		dialectic again!!!  
+ᚦᛟᚾᚨᚱ ∼ þ.shn .t.fa.r 		thunder  
+ᚦᛟᚾᚨᚱ ∼ Po.sea.t. o.n		Poseidoᚱ		trialectic  
 Donar (runic þonar ᚦᛟᚾᚨᚱ), stemming from a Common Germanic *Þunraz* (meaning "thunder"  
 
 Lösung :  
 0) forget Tiw=Justice=Zeus=Jupiter ≠ Mars=Ares=Tyr  => Tiw≠Tyr  => Tiw=Thor	wiki wrong?  
 1) Tyr&Thor :  Mardi=Mars=Tyr Tuesday   Thor=Donner=Zeus=Jupiter Thursday  Donnerstag=Blitz.tag?  
 Tyr : one Handed ↔ PAN one foot ↔ Άρης=Aryan=Aries  
-Dienstag=Things.Tag=Mardi=Mars=Άρης=Aryan=Aries⋍PAN⋍'Tyr' Agni,Ingo =?= Tiw =?= ≠ Zeus⋍Juve=Jupiter=Petrus  
+Dienstag=Things.Tag=Mardi=Mars=Άρης=Aryan=Aries∼PAN∼'Tyr' Agni,Ingo =?= Tiw =?= ≠ Zeus∼Juve=Jupiter=Petrus  
 Dienstag=zîes tag ?? ERROR  
 
 ultimately cognate to that of *Dyeus* (cf. Dyaus), the reconstructed chief deity in Indo-European religion. It is assumed that Tîwaz was overtaken in popularity and in authority by both Odin and Thor at some point during the Migration Age, as Odin shares his role as God of war.[citation needed]  
@@ -503,15 +503,15 @@ Proto-Indo-European cognate with Ancient Greek Ζεύς (Zeús), Latin Iovis, Hi
 Teutonen! ↔ Titanen ↔ Kimbern! € Langobards  
 𐌸𐌹𐌿𐌳𐌰𐌽𐍃 (þiudans, “king” *þeudanaz* ruler чужо́й (čužój, “stranger” OK  deutsch.  
 Teutōnes, Teutōnī “the Teutons” PIE  *tewtéh₂* “people”,  
-ThyrRheni⋍Etruska Erythreian  
+ThyrRheni∼Etruska Erythreian  
 Thracia Drachen Dragon Dacha Dahae@Bactria Cappadocia/Καππαδοκία 𐎣𐎫𐎱𐎬𐎢𐎣 Katpatuka ܩܦܕܘܩܝܐ  Կապադովկիա  
 ↔ Thacha : Saxa ?  
 
 Kimbern Cimmer Krim Camber Campagne Camp Kämper [C]Umbria Ombrici Amber 𓅓 Ammer Ambronen! Hamburg! Amerika?  
-cimbrica, dän. kimbriske halvø ⋍ Jütland  
+cimbrica, dän. kimbriske halvø ∼ Jütland  
 
 
-𓃪 Sasha 𓃫𓁣 Saxen⋍Welfen 𓋴𓏏𓈙 ↔ δath:death(ert) GHades! Höllenhund 𓋴𓏏𓈙stein? vs Asha Asia ↔ Dog Daga Dochia Dach  
+𓃪 Sasha 𓃫𓁣 Saxen∼Welfen 𓋴𓏏𓈙 ↔ δath:death(ert) GHades! Höllenhund 𓋴𓏏𓈙stein? vs Asha Asia ↔ Dog Daga Dochia Dach  
 Sok river @ Volga!  
 SAKA Scythian Scythæ Scott Schotten 𐎿𐎣 (Saka) Scythia !! sacra Schott Scott Saxen  
 Sagartii@Persia KasSaxa MaSaxa↔Μασσαγέται Massageten KasPian? Kushite Kassite 'foreign'@egypt 𓐍𓆼𓋴𓏏𓈉  
@@ -548,7 +548,7 @@ Assyr Assur Aser Osir Cyrene
 Pannonia near Venetia Venedi Wenden @ Sklawina Wien Slowana WAN VAN  
 
 Budini : Beduin  
-Gilligamae⋍Lydia : Gilgamesh!  
+Gilligamae∼Lydia : Gilgamesh!  
 
 ƥoeđ pod food foot feut futh=fuß  
 Ѥatti ѥo  Saѥ Ȣ ȣ  OU (ox!) ɠ Ɠ Ɣɤ RAM!  
@@ -597,7 +597,7 @@ STATT DESSEN: NOTIERE EINFLUESSE:
 Schaum:	 scut, schu(luft), yum?  
 
 DE:		É-DE (Haus Gottes) Ede Wolf, Edda, Mount Ida, Idee, Ether, Etherreum, Atta-Türk(!), De-uther, deuter=rechts, schnaken deuten  D-TSH  
-XEN:	Kirchen 		Kur.kon ⋍ dome? Ancient Greek κυριακόν (kuria.kón) ++  from κύριος (kúrios, “ruler, lord”  KUR.IO ja  
+XEN:	Kirchen 		Kur.kon ∼ dome? Ancient Greek κυριακόν (kuria.kón) ++  from κύριος (kúrios, “ruler, lord”  KUR.IO ja  
 		Oxen,  
 		GEN: Lieb   xen ??   ⇨ -gen (born) -kin (kind)  Lieb-born Lieb-art Lieb-kind Lieb-gene Eugene  
 		Lieb-lein : elin, ili  'gody' ?  
@@ -619,9 +619,9 @@ GERman  *) 𓋾  Shaman⇨Sherman (Hexsher)
 	4)  哥 門 gērmen = Brothers  
 	4)  浩 hàomen haushoch hao=white  
 	4)  𓁨 hao  1.000.000  Hohei(t) (hoch,high)  C11 𓁨 ⇨ 巨大 jùdà  
-	4)  Ш sha-men  SIGMA Σ ↔ COPTIC SHEI Ϣ kyrillic sha Ш ⋍ chinese  山 shen  
-	4)  Schema-Schaman   Σ ↔ COPTIC SHEI Ϣ kyrillic sha Ш ⋍ chinese  山 shen  
-	4)  Shem-man	     Σ ↔ COPTIC SHEI Ϣ kyrillic sha Ш ⋍ chinese  山 shen   Semite lie!  
+	4)  Ш sha-men  SIGMA Σ ↔ COPTIC SHEI Ϣ kyrillic sha Ш ∼ chinese  山 shen  
+	4)  Schema-Schaman   Σ ↔ COPTIC SHEI Ϣ kyrillic sha Ш ∼ chinese  山 shen  
+	4)  Shem-man	     Σ ↔ COPTIC SHEI Ϣ kyrillic sha Ш ∼ chinese  山 shen   Semite lie!  
 	4)  𓀠 quer-man (quer=lang in egypt)  
 	5)  𓀙 qu-her (Kuh-herder)  qu-arier quer-man  
 	6)  𓀙 quarry (mine, prey)  qu-arier quer-man Aquarier!! ↔ Quarter, Kur 444 !!! ⇨ Qus  
@@ -629,7 +629,7 @@ GERman  *) 𓋾  Shaman⇨Sherman (Hexsher)
 	6) gray-men ↔ grauen  
 	7) Guerre ⇨ gwer ⇨ war-man!  
 	7) ἐρίζ  dispute sἐr.ic ser γer ger guerre	↔ siris stern: serious ↔ reif-eisen  
-	8) Hu-men: Der Hühne verhöhnt ⋍ verhühnert?  
+	8) Hu-men: Der Hühne verhöhnt ∼ verhühnert?  
 	8) Hune-men: La Hune = Mars♂  
 	8) human, men  𓏠  many, manen, gamen (Spieler)  
 	8) houmen	𓉔	 Haus/Hof  
@@ -644,12 +644,12 @@ GERman  *) 𓋾  Shaman⇨Sherman (Hexsher)
 	9)  𓅓 Huh-men (das geht zu Weit!) ↔ human ... ?  
 	10) 𓅃 Hor-men    𓅃    𓅅    𓅊  
 	10) 狗 gǒu-men germen  
-	10) gou-men Kuh-men  畜 chù   刍 chú  芻  ⋍ 草 cǎo  牛 (牜, ⺧) niú ngu gnu  艸 ( 艹) cǎo ↔ Ach-men    𓃾    𓃿   𓄀  
+	10) gou-men Kuh-men  畜 chù   刍 chú  芻  ∼ 草 cǎo  牛 (牜, ⺧) niú ngu gnu  艸 ( 艹) cǎo ↔ Ach-men    𓃾    𓃿   𓄀  
 	10) Ax-men     𓃾    𓃿   𓄀 ↔ Armenia  
 	10) cha-men ↔ cow, cattle, hartebeest 𓄃   𓄰    𓄱  
 	10) xra-men	RAM aries    𓄅    𓄆  
 	10) 𓋾 (Schaf)Scher-man  
-	11) 𓇑 Gaia.Ma.nun ⋍> germen nat.ur-men  
+	11) 𓇑 Gaia.Ma.nun ∼> germen nat.ur-men  
 	11) 𓄿 'air-men Aar = Adler  
 	11) 𓅐 Geier-men ↔ Gaia    𓅑  
 	12)	Gerb-Leder: 革 gé  
@@ -755,19 +755,19 @@ AXA ACHA AGA AKKA Orga Aѥa
 		Akkad  
 		Acker  
 		Akkord  
-		Akazie ⋍ acacia  
+		Akazie ∼ acacia  
 		Akademie  
 		academe  
 		Ache  
 		Aachen  
 		Aggamemnon  
 		Archimedes  
-		<< A.KAR OR.KA  >>   Orient ⋍ Argent ⋍ Axa ??? Aegaes ἅγιος  
+		<< A.KAR OR.KA  >>   Orient ∼ Argent ∼ Axa ??? Aegaes ἅγιος  
 		Hágios “sacred, holy” Hagia Sofia  Hágipthas=egypt  
 		Hierarchie  
 		Haching		=> ACH: WASSER  Haching Valley can be traced back as far as 1100 B.C.  near MON.Ach = Munich Minga  
 
-Europan = HieroPan? paean⋍bur? ↔ HieraVan MatroPolis?  
+Europan = HieroPan? paean∼bur? ↔ HieraVan MatroPolis?  
 
 
 вершина  
@@ -797,7 +797,7 @@ Arx aѥ
 los, less, let, leth go!  
 
 BO-men Bow-men Bauern Bavern  
-⋍ BO-men ... Bavern  bowmen 𓌒 𓌓 𓌔  𓌕 𓌖  
+∼ BO-men ... Bavern  bowmen 𓌒 𓌓 𓌔  𓌕 𓌖  
 böhmen bayern bajuvaren boiawaren ... Bäuerlich  
    poverty 𓃀 𓅱 𓎛 𓅪   @ eloquent peasant  
 pover[ty] !!! +++ EN ↔ Bauer!!  
@@ -818,7 +818,7 @@ D53 penis    𓂹
 Anatolia = Ahnental♀  
 
 Hühnen, He, Ger  
-HE, HUN		chinese H⇦>CH,KH⇦>G  HE⋍GER!!!  
+HE, HUN		chinese H⇦>CH,KH⇦>G  HE∼GER!!!  
 	𓁨 Haukhe Heihen Hoch!  
 	荷 hé Dutch!!! ho-ländisch  
 	Gersten Kern Hirse Getreide 	颗 kē  禾 hé  核 hé  
@@ -837,7 +837,7 @@ HAM
 	La Hune = Mars (⇨Roter Hühne)  
 	Huhn  
 	鸡 Hahn  
-	汉 HÀN ⋍ Hühnen  
+	汉 HÀN ∼ Hühnen  
 	又 'Hand'  vs  手 shǒu  
 	红 Hong Rot, erfolgreich  
 	烘 hōng	hängen, backen  
@@ -855,7 +855,7 @@ GEN
    ♀ IAN ⇨ Jan ⇨ Jen, Gen  
     产 chǎn  
 	出​chū zeuGen ⇨     初 chū beGinn  
-  	艮 Gèn⋍root  
+  	艮 Gèn∼root  
 	generate  
 	Genesis  
 	Gene  
@@ -876,7 +876,7 @@ Leute	↔geLeitete lauter laute Glocken-geläuterte Leder Leuchter ( 革 gé-man
 ↔ Aleuadae Laudatio redhaired(phyrros) Kings @ Thessaly ↔ (cl)applaud:laut  
 From Old High German liutī, also liudī, from Proto-Germanic *liudīz* “people”, from Proto-Indo-European *h₁lewdʰ-* “man, people”. Compare Dutch lieden/luden/luiden "people", Old Norse lýðir “people” (whence Icelandic lýður), Old Saxon liudi, Old English lēode “people”, Gothic 𐌻𐌹𐌿𐌸𐍃 (liuþs), Russian люди (ljudi), Bulgarian люде (ljude). More at leod.  
 From Middle English leed, from Old English lēad “lead”, from Proto-Germanic *laudą* “lead”, from Proto-Indo-European *lewdʰ-* “lead”. Cognate with Scots leid, lede “lead”, North Frisian lud, luad “lead”, West Frisian lead “lead”, Dutch lood “lead”, German Lot “solder, plummet, sounding line”, Swedish lod “lead”, Icelandic lóð “a plumb, weight”, Irish luaidhe “lead”. Alternative etymology suggests the possibility that Proto-Germanic *laudą* may derive from Proto-Celtic *loudom, from Proto-Indo-European *plow(d)- “to flow”. If so, then cognate with Latin plumbum “lead”. More at flow.  
-		↔ lui.to.iern   luthern⋍laterne lu=licht tern=dreh? torn⋍zug↔taun,draw↔dux,duco↔duck :(    ⋍therm  
+		↔ lui.to.iern   luthern∼laterne lu=licht tern=dreh? torn∼zug↔taun,draw↔dux,duco↔duck :(    ∼therm  
 
 People	peepin' Brits   ⇨ pleō  BEAKER Kulture  
 Populus		Popes followers?  origin unknown; Etruscan or from the root of pleō? See also plēbs.  
@@ -924,7 +924,7 @@ KAS-SAX
 	Chassen ↔ Chatten ↔ Katten, Gatten Gaeten Celten Gael Galli  
 	Schach  
 	sacht	gentil  
-	seicht 	shoal ⋍ shallow  
+	seicht 	shoal ∼ shallow  
 	Zargon  
 	Sack  
 	ransack  
@@ -944,7 +944,7 @@ Sanskrit: manus / maans  ⇨ 'rechte Hand'
 
 GER: garish greed agreed gries-gram gebrüder Grimm Tanger@Gibr-altar !! Gerber-altar? Leder-gerber=Tanger?  
 George W Bush vs Al Gore (ƒƒ?) Jörg=Huge Hierg  
-@Geor.gia ⋍ GerGerIA @ Elbruz ⋍ EL-Burza ⋍ EL-birga Ge.birge Bürger,Barker,Bark,Burg,Bär @ Berge  
+@Geor.gia ∼ GerGerIA @ Elbruz ∼ EL-Burza ∼ EL-birga Ge.birge Bürger,Barker,Bark,Burg,Bär @ Berge  
 Monaco (Grimaldi) <<<<<<<  
 
 Alb,Elb,Alp:	albino weiss  
@@ -983,7 +983,7 @@ Hamsen:
 		Hassegaugraf  
 
 VAN  
-	MWAN HU-MAN⋍VAN 卍 国王 guówáng  
+	MWAN HU-MAN∼VAN 卍 国王 guówáng  
 	MAN 卐 WÀN 卍  
 	wàn 卐 4 wáng 王 + 1 = 五 wǔ  
  	sun, wind, water, soil. Some have said the 4 arms of cross are four seasons, spiral galaxy  
@@ -1011,19 +1011,19 @@ In Norse mythology, Fensalir (Old Norse "Fen Halls") is a location where the god
 
 
 GAD↔CUT  
-1408 Gad gad  ⋍ 1409; Fortune (GOOD!), a Babylonian deity Gudea  
+1408 Gad gad  ∼ 1409; Fortune (GOOD!), a Babylonian deity Gudea  
 1409 gad gawd ⇦ 1464 (distributing); fortune: troop.  
 1419 gadowl gaw-dole'  or gadol {gaw-dole'}; ⇦ 1431; great			G'WL  
 1427 Gaddiy'el gad-dee-ale' ⇦ 1409 & 410; fortune of God; Gaddiel, an Israelite: Gaddiel.  
 1438 GADA` gaw-dah'  cut +++++++++ <<< !! √CUT! hew down, fell a tree; generally, to destroy anything:  
 1443 gadar gaw-dar'	↔ cut : guard +++ ⇨ garden, *gʰerdʰ* I18N *gardas* @SLAW  
 √wall in or around: close up, fence up, hedge, inclose, make up (a wall), mason, repairer.  
-chadal chad cēdō@LAT! (leave) cease:chacer ⋍ chata' ↔ še.chasear = se.chase = chacer = lack ++  
+chadal chad cēdō@LAT! (leave) cease:chacer ∼ chata' ↔ še.chasear = se.chase = chacer = lack ++  
 Cat...Fish Catsup guts  
 
 
 
-Hagenkamp	Hagen='Zaun':Hecke⋍Hagebutte⋍Gehege⋍Hang?⋍ Hain  Hagestolz, hagestalt ↔ Gestalt! vom lateinischen campus für „Fläche“, „Feld“, „Flur“ oder „Ebene“.  Der Begriff Kamp ist erst seit dem Jahr 1100 nachweisbar und war im Mittelalter ein „Modewort“ für jeden neugewonnenen Acker. Ein Kamp war oft durch Hecken(Hagen) oder Erdwälle eingefriedet .  
+Hagenkamp	Hagen='Zaun':Hecke∼Hagebutte∼Gehege∼Hang?∼ Hain  Hagestolz, hagestalt ↔ Gestalt! vom lateinischen campus für „Fläche“, „Feld“, „Flur“ oder „Ebene“.  Der Begriff Kamp ist erst seit dem Jahr 1100 nachweisbar und war im Mittelalter ein „Modewort“ für jeden neugewonnenen Acker. Ein Kamp war oft durch Hecken(Hagen) oder Erdwälle eingefriedet .  
 
 
 Idefix		Fixe Idee ⇨ Fixstern 888  
@@ -1084,7 +1084,7 @@ groß-stare=größster!
 building : BAU'Ding! ↔ build+ing ↔ born (create in furthest sense!)  
 
 1129 banah baw-naw'  1124 bna' ben-aw'  BAUN BAUEN!  vs BEN BORN ...  
-ܐܪܡ or bnah ܐܪܡ {ben-aw'}; ⋍=1129; to build: build, make.  
+ܐܪܡ or bnah ܐܪܡ {ben-aw'}; ∼=1129; to build: build, make.  
 68 'eben eh'-ben ⇦ √1129 ⇦ to build; a STONE: + carbuncle, + mason, + plummet,  
 68 'eben eh'-ben ⇦ √1129 (chalk-, hail-, head-, sling-)stone(-ny), (divers) weight(-s).  
 1140 binyah bin-yaw' feminine ⇦ 1129; a structure: building.  
@@ -1106,12 +1106,12 @@ in the widest sense (of literal & figurative relationship, including grandson, s
 *) bandit   + rebel, + robber, X servant born, X soldier, + stranger, + steward,  
 *) born ⇨ breed, + (young) bullock, + (young) calf, + kid, + lamb, colt, foal,  
 *) born ⇨ young (one), youth.  
-*) ban branch ⋍ bough ↔ bat ↔ part  
+*) ban branch ∼ bough ↔ bat ↔ part  
 VS b'na = BAUn Baut!  
 
 OTHER: (anoint-)ed one, appointed to, (+) arrow, + afflicted, age, X common, X corn,    + postage,  meet,  + spark,  + tumultuous one,  whelp, 1138 Bunniy boon-nee' an Israelite: Bunni, Bani. Binnui  
 1148 Bniynuw ben-ee-noo' ⇦ 1121 with pron. suff.; our son; Beninu, an Israelite: Beninu.  
-1247 bar bar ܐܪܡ ⋍=1121; a son, grandson, etc.: X old, son.  
+1247 bar bar ܐܪܡ ∼=1121; a son, grandson, etc.: X old, son.  
 
 // phlegma  
 
@@ -1134,7 +1134,7 @@ flacker phlame flame
 ////////////////////////////////////  
 // GE.IRE 𓂻	ieren(gehen!) agere “to drive, move, gehen 'ackern'”.  
  gerere:carry,hurry,geh,irer,eil,all:er  
-agere ⇨ age, go gone ago ⇨ gon:family generations Vorgänger gang ⋍ gen  
+agere ⇨ age, go gone ago ⇨ gon:family generations Vorgänger gang ∼ gen  
 
 
 ////////////////////////////////////////  
@@ -1216,8 +1216,8 @@ BR BURD BIRD
 FL FLY FOIL PELZ  
 flug flieg flügg flag flatter  
 feather Feder Futter Futteral fütter fatter⇨fat fit fieder fiedel  
-voile vogel vokal  ↔ fackel? : phy.cul lil'fire flattern flatter flatten⋍foil flügel  
-<?> volken=häufen flocken poly viel ↔ voll fill ↔ fall⋍bird OK  
+voile vogel vokal  ↔ fackel? : phy.cul lil'fire flattern flatter flatten∼foil flügel  
+<?> volken=häufen flocken poly viel ↔ voll fill ↔ fall∼bird OK  
 <NOT?> vot votiv: pfot ?  
  ↔ photo-licht-flug? ↔ fluss voll viele vögel  
     Ancient Greek: -πλός (-plós) (e.g. ἁπλός (haplós), διπλός (diplós))  
@@ -1248,7 +1248,7 @@ gónu (Hom gen. gounós < *gonwós) "knee", pró-khnu "with outstretched knee" <
 
 A21 q-hiery GER-MAN!!! A21A (auf) qua-hier qu-ARIER !!       𓀙 ↔ act pract brace 𓂢  
 A19	hier=old  𓀗  
-A21 AQUER⋍(PR)ACTER 𓀙  
+A21 AQUER∼(PR)ACTER 𓀙  
 A28	quer=lang -ker    𓀠  
 
 homonym chai-cattle/tea-kettle: TeeKessel ;) Teapot The Book of a Hundred Games von Mary White, (1896) NEW!  
@@ -1256,8 +1256,8 @@ homonym chai-cattle/tea-kettle: TeeKessel ;) Teapot The Book of a Hundred Games 
 
 ///////////////////////////////////////////////////////////////  
 // PRACT BRAC ⇦> ARXER! ⇨ RECHT,REX!	↔ brod !?! ↔ Patscher D32	Ph*TcH*    𓂘   D34    𓂚    𓂛 => N27	Akher     𓈌  
-// 43 ἀγκάλη arm ἀgal REGAL ἀγκal archale <!> ARCHA ⋍ brach pract bragt ⋍ arm!  
-// PRACTELLE 𓂢   ⋍ branch 𓆱  ⋍ braquer ⋍ 𓀙 ☑ => fork  
+// 43 ἀγκάλη arm ἀgal REGAL ἀγκal archale <!> ARCHA ∼ brach pract bragt ∼ arm!  
+// PRACTELLE 𓂢   ∼ branch 𓆱  ∼ braquer ∼ 𓀙 ☑ => fork  
 // ⇨ PR port parry parade parieren  
 // D42	ACT! ab=>A vs Oben=>O D36    𓂣 gebracht bringen !!  
 brake embrace brag(strong-arm) brachio=hard⇨brick praxis (Arzt)Praxis prickeln⇨pins&needles practical pragma  
@@ -1334,7 +1334,7 @@ PIE √ǴENH₁	=> née,naevus,nabel
     to produce, to beget, to give birth  good!  
 https://en.wiktionary.org/wiki/Category:Terms_derived_from_the_PIE_root_*%C7%B5enh%E2%82%81-  
 
-KIN⋍GON = FAMILY  
+KIN∼GON = FAMILY  
 KIN, KIND, GWEN, QWEEN, GENEsis CON, SOHN, SON,  
 *ǵenH₁-, *gi-ǵnéH₁(-sḱ)-, *ǵn̥-néH₁-* "to give birth" 	kind (< OE (ġe)cynd); OE cennan "produce" 	-kunds "born"; OHG kind "child" 	gignō (gignere) "to produce" (OLat. genō); nā-scor (nāscī) "to be born" < *ǵn̥H₁-skṓ-r* 	gígnomai "I become" 	jánati "(he) gives birth", jajanti "they give birth" 	Av zīzǝnti, zīzanǝnti "they give birth" 		OPrus gamintun "to give birth", gimdyti "to give birth" 	OIr -gainethar "who is born" < *ǵn̥-ye-tro; W genni "to be born" 	cnanim "is born, bears" < *ǵnH̥₁-n-, cnay (aor.) "was born, bore" 	dhëndër, dhândër "son-in-law, bridegroom" < *ǵenH̥₁-tr-* 	AB kän- "to come to pass (of a wish), be realized"  
 קינד  קיניג kinig König  
@@ -1389,7 +1389,7 @@ A prak-, B prek- "to ask"
 
 *H₁neH₃mn̥* or *H₁nomn̥-* "name"  
 T/H: A ñem, B ñom "name" 	lāman- "name"  
-Hittite:llama: SPANISH ⋍⋍ Hittite IBERIA YA!!!! <<<<<<<<<<<<<<  
+Hittite:llama: SPANISH ∼∼ Hittite IBERIA YA!!!! <<<<<<<<<<<<<<  
 
 *H₂ster-* "star" 	star (< OE steorra) 	staírnō "star" 	stēlla "star" 	astḗr "star"  
 ḫasterza "star"  
@@ -1577,7 +1577,7 @@ Sanskrit tṛṣyati, Avestan taršu, Old Armenian թառամիմ (tʿaṙamim),
 tear 	Ancient Greek dakru, Latin lacrĭma, German zahar/Zähre, English tēar/tear, Sanskrit aśru, Lithuanian ašara, Latvian asara, Welsh deigryn, Irish dér/déar, Tocharian ākär/akrūna, Gothic tagr, Old Norse tár, Old Armenian արտաւսր (artawsr), Avestan asrūazan  
 
 * KR	𒉽	𒉽	𒉽	𒉽	KÚR		KREIz? KRieg cross corner 	critic CRI.TIC ↔  𓏴 X 𓏵  𐄂 χ ✓☑ 𓍲  
-* 𒉽 ⋍ 𒉡 STRIKE STREIT STRUT(Schwert) Streit strut Strategem Streichen streiken  
+* 𒉽 ∼ 𒉡 STRIKE STREIT STRUT(Schwert) Streit strut Strategem Streichen streiken  
 Schwert ↔ Schwarz-Schmied Schwerz  
 
 ZuFall:fault  
@@ -1633,7 +1633,7 @@ unbesonnen 	wankelnd	妄 wàng		网 wǎng
 not!	wrong!	罔 wǎng!  
 walken	wanken	往 wǎng  
 in vain		枉 wǎng		网 wǎng  
-phœnix Phoenix	fhenix fang-bird	凤 fēng 	鹏péng		匹 pǐ π 𒉺 phi + han(dt)	phantasmen φϑΘθthanx sphinx  fangs⋍finger⋍fänger Faun fauna Vogel-Pfau⋍phœnix⋍Pfaun? lost 'N' because of plural?  
+phœnix Phoenix	fhenix fang-bird	凤 fēng 	鹏péng		匹 pǐ π 𒉺 phi + han(dt)	phantasmen φϑΘθthanx sphinx  fangs∼finger∼fänger Faun fauna Vogel-Pfau∼phœnix∼Pfaun? lost 'N' because of plural?  
 
 ///////////////////////////////  
 river   M17 𓇋  X1 𓏏  D21 𓂋  E23 𓃭  N36 𓈘  N21 𓈅  Z1 𓏤  
@@ -1701,14 +1701,14 @@ Hellenic: *məňňómai? Ancient Greek: μαίνομαι (maínomai), μνάομ
 Indo-Iranian: Indo-Aryan:  
 Sanskrit: मन्यते (mányate) Iranian:  
 Avestan: 𐬨𐬀𐬌𐬥𐬌𐬌𐬈𐬙𐬈 (mainiiete) Old Persian: 𐎶𐎡𐎴𐎹𐎠𐏃𐎹 (mainyāhay)  
-*me-món-e* ⋍ *me-mn-ḗr* (stative) *mon-éye-ti* (causative)  
+*me-món-e* ∼ *me-mn-ḗr* (stative) *mon-éye-ti* (causative)  
 Italic: *moneō* Latin: moneō  
 *mn-eh₂-sḱé-ti* Ancient Greek: μιμνήσκω (mimnḗskō)  
-*mén-mn̥* ⋍ *mn̥-mén-s* “understanding” Celtic: *menman* (see there for further descendants)  
+*mén-mn̥* ∼ *mn̥-mén-s* “understanding” Celtic: *menman* (see there for further descendants)  
 Indo-Iranian: Indo-Aryan:  
-Sanskrit: मन्मन् (mánman) *mén-os* ⋍ *mén-es-* “mind”  
-*me-mn-os* ⋍ *me-mn-es-* Italic: *memnos*  
-Latin: memor *mén-ti-s* ⋍ *mn̥-téy-s* “thought”  
+Sanskrit: मन्मन् (mánman) *mén-os* ∼ *mén-es-* “mind”  
+*me-mn-os* ∼ *me-mn-es-* Italic: *memnos*  
+Latin: memor *mén-ti-s* ∼ *mn̥-téy-s* “thought”  
 *mén-tro-m* Indo-Iranian:  
 Indo-Aryan: Sanskrit: मन्त्र (mántra)  
 *mon-(e)stro- Italic:  
@@ -1728,7 +1728,7 @@ Y5 𓏠  N35 𓈖  main𓂧2 : press/gamen/remain/maim𓂪/war/mamor/maim/-- ?
 Category Terms derived from the PIE root *men-* (stay)  
 not found *men-* (root present)  
 Hellenic: Ancient Greek: μένω (ménō, “to stay, remain”  
-*mi-mén-* ⋍ *mi-mn-* (reduplicated present) Hellenic:  
+*mi-mén-* ∼ *mi-mn-* (reduplicated present) Hellenic:  
 Ancient greek: μίμνω (mímnō, “to stay, remain” *mn-éh₁-(ye)- (stative)  
 Italic: Latin: maneō  
 *mon-eh₂* Ancient Greek: μονή (monḗ, “staying, detention”  
@@ -1743,7 +1743,7 @@ Derived terms[edit] Category Terms derived from the PIE root *men-* (stand out) 
 *mn̥-éh₁-ye-ti* Italic: *menēō*  
 Latin: (ē)mineō, (im)mineō, (prō)mineō *men-eh₂*  
 Italic: *menā* Latin: minae *men-to-* Italic: *mentom*  
-Latin: mentum *món-tis* ⋍ *mn̥-téy-*  
+Latin: mentum *món-tis* ∼ *mn̥-téy-*  
 Indo-Iranian: Iranian: Avestan: 𐬨𐬀𐬌𐬙𐬌 (maiti-)  
 Italic: *monts*  
 Latin: mōns *mon-i-yo-*  
@@ -1770,7 +1770,7 @@ M	μ	Μ	Mem	𐤌	Мм	מם	ܡ	ﻡ	መ	Μμ	Mm	Мм	mēm	water!	m 	U1	𓈗 𓌳	M
 Muschi Mus mush mucor mud murky mucky muilk  
 muse musik museum amuse↔ joy  
 Molke Milch 饃] mó    方言	 	 	die Dampfnudel  
-mushroom Matsch Marsch <MARS⋍MOVE> 陌 mòder Feldweg  
+mushroom Matsch Marsch <MARS∼MOVE> 陌 mòder Feldweg  
 ​魔术 móshù  Magic wet oracle  
 
 2) Məər ⇨ MORE  
@@ -1806,7 +1806,7 @@ shoulders Zopf Kupfer Kopp Köpfer kapitain captain capital
 
 ///////////////////////////////  
 // LAM/GOAD  
-L λ 𓍢 lu  goad ⋍ guide lambs 𓋾 𓌀 ⋍ Lampe limb] ⇨ limb ⇨ limp  
+L λ 𓍢 lu  goad ∼ guide lambs 𓋾 𓌀 ∼ Lampe limb] ⇨ limb ⇨ limp  
 lamb goat god gut Gatter Gitter Garten ⇨ Grenze  
 limit lime : Grenz-Frucht;)  
 lane land lang  
@@ -1817,16 +1817,16 @@ limb ↔ FL: Flanke Falte Flügel
 ///////  
 D18	Ohr(d)    𓂈  vs F21    𓄔   ohr⇨ear,oreille,oreja,orecchio, 耳ěr,orelha,ouvido,ucho,ухо, ordern=govern  
 ///////  
-agō = do! a'geh! a'go! agor,aiger acho macher agitate agi.tat (die TAT) agi.do ⋍ tue  Eigner,eigen I.gen  ago=gone/done go.ne/do.ne (m)acher eyri=do good (ehre)   eyrer=do bad (err)  
+agō = do! a'geh! a'go! agor,aiger acho macher agitate agi.tat (die TAT) agi.do ∼ tue  Eigner,eigen I.gen  ago=gone/done go.ne/do.ne (m)acher eyri=do good (ehre)   eyrer=do bad (err)  
 
 
 //////////////////////////////////////////////////////////////////////////////////////////////////////////////////  
 // 𓊃 ZUSAM' SUM SYN SYM CON COM DÀI TIE ZIEH ZEI ZU TO ⇨ 𓆓𓆑 𓍿 𓋸 𓋭 𓇪 卐 vs zer 艹 cai  
 Z:	O34	𓊃	Z,Σ,ß,ss,ts,c,δ chain synδεσμ=bond	ζώνη zone(belt) ζωή:life 帶 dài zusam'  
-sym ∑sum ZSM ZSN tie𓊃 syn comme ham con⋍together zu-zame  
+sym ∑sum ZSM ZSN tie𓊃 syn comme ham con∼together zu-zame  
 带帶 dài(n) 	δαντέλ = lace ↔ sandal 𓋸 O35	zend/sent/zieh     𓊄	easy++ prey(hawk) 𓇋𓊄  𓇉𓈎𓂡  
 SYN.δεσμ=bond союз:sayus 𓊃𓏤=someone inszamma : join +++  𓎛𓆰𓈖con'nect  
-together, with	zu-sammen / eins ⋍ yīqí 一齐	 及 jí 既 jì 且 qiě  与 yǔ ↔ ji self einige mehrere  
+together, with	zu-sammen / eins ∼ yīqí 一齐	 及 jí 既 jì 且 qiě  与 yǔ ↔ ji self einige mehrere  
 
   δji 计 气 qì 带 dài 的 dì ziel… 𓅷|𓅠 Chyn/Féin HHAZAMA:TIE  
  ζώνη zone(belt) 带 dài 代 气 qì ji ZSM ZSN 𓊄 𓊃 牵​qiān… ⇨ 𓆓𓆑 𓍿 𓋸 𓋭 𓇪 卐 vs zer 艹 cai qí 一齐	及 jí 既 jì 且 qiě  与 yǔ  
@@ -1873,14 +1873,14 @@ zerk...
 zuck  
 zack! +  
 
-S24		𓋭𓊃𓏛𓂡 unite (Two Lands) ↔ tie⋍taui? !!  
+S24		𓋭𓊃𓏛𓂡 unite (Two Lands) ↔ tie∼taui? !!  
 V13	O34 𓍿𓊃	 cys? zieh? czym: raise up! (vs together --)  
 𓍿𓊃𓌙:angry 气愤 [氣憤] qìfèn 生气 [生氣] shēngqì  
 集] jí / 季] jì (TV)season  
 δi δo 既 sowohl   副 sobald 	sofort  schon maXi !! 极 [極] jí		 	äußerst 即 [即] jí  
-δi si ⋍ ja 即 [即] jí		 	nämlich  
+δi si ∼ ja 即 [即] jí		 	nämlich  
 ///////////////////////////  
-S24		prefix for ABSTRACTS 𓋭𓊃𓏛 ↔ fes⋍faire?!? <<++ Wesen? <!?!> 𓋭𓊃𓏲𓀁 φάσις phrase  
+S24		prefix for ABSTRACTS 𓋭𓊃𓏛 ↔ fes∼faire?!? <<++ Wesen? <!?!> 𓋭𓊃𓏲𓀁 φάσις phrase  
 // δo! DO vs SO	作 zuō  做 zuò tu vs FAIRE,VER,FEZ,VEZ,VES,... ↔ VEZ-ver=Wissen?  
 
 嘴  zuǐ	 	 	der Mund  Pl.: die Münder  
@@ -1917,7 +1917,7 @@ Adonis originally was a Phoenician god of fertility representing the spirit of v
 сложный slog ® / slogh ↔ 'Schlag' = slang <x> Silbe  vs stаvkа stаvo  
 сложный slogh	↔ s'lex!? zusammengesetzt, komplex, kompliziert ↔ schlau  
 
-stab ⋍ silbe 𓌃 ⋍ sprech ⋍ strich ⋍ streich ⋍ streit stich?  
+stab ∼ silbe 𓌃 ∼ sprech ∼ strich ∼ streich ∼ streit stich?  
 syme ↔ symbol!!  
 goldsmiths S43 𓌃 G43 𓅱 Z3 𓏪 S12 𓋞 G43 𓅱  
 smith ↔ s'mouth !! :  
@@ -1978,7 +1978,7 @@ VS *POKO* PICO LITTLE russian по- (po-):
 по- (po-) + спие (spie, “to sleep” → поспие (pospie, “to have some sleep, sleep a little”  
 pecu Pygmäe Pigment  
 
-bogus Hausa boko, to fake / 'inflated?' bogy or bogey (see bogeyman⋍bandit) << bugge << *bugja-* “swollen up, thick” ↔ bigge “powerful, strong” ↔ hobgoblin(ghost, devil)  
+bogus Hausa boko, to fake / 'inflated?' bogy or bogey (see bogeyman∼bandit) << bugge << *bugja-* “swollen up, thick” ↔ bigge “powerful, strong” ↔ hobgoblin(ghost, devil)  
 VS buggard, boggart (bug!! + ard) or boggard [bug:horrible/annoying]  
 
 ↔ PRO: protrude, russian PO- ... pogrom по+громи́ть (gromítʹ, “to smash, to sack”.  
@@ -2029,7 +2029,7 @@ cross ...
 
 KAM Cover, black/green? red?-Kamm  
 Hemd		Hemp dress, Yiddish העמד (hemd),  chemise, PIE √ḱam- “cover, clothes” ↔ Hahnenkamm! Hagenkamp kampf camp campagne  
-KEM	Komet comet cometh⋍come Kamm(!) campagne kem=black ⇨ chemie kamagie ↔ camouflage KAM campus? Latin campus ↔ kamp kämpfer ...  
+KEM	Komet comet cometh∼come Kamm(!) campagne kem=black ⇨ chemie kamagie ↔ camouflage KAM campus? Latin campus ↔ kamp kämpfer ...  
 
 
 NASS / 𓈖𓂝𓂋𓆛 Nar = Fish = 𓈖𓏤 = 𒈾 NAr.mer  
@@ -2053,13 +2053,13 @@ schaffen ⇨ Schofe
 written characters, script   R8 𓊹𓌃𓂧𓏛𓏥  
  χαράσσω (kharássō, “I engrave”.  
  char ↔ chart Kralle Scharte scharren scharf hharf:sharp++ ⇨ Scheren  
- hharatha : plough hharasha hharth : ploughing : scratch⋍⋍scharr  
+ hharatha : plough hharasha hharth : ploughing : scratch∼∼scharr  
  cultivate, plough 𓋴𓂓𓄿𓍁𓂝 sckar ↔ scar  
  hhr:heat hhrr (burn) ↔ hharas : guard++  
  hharassa : long for, want eagerly ↔harass  
  hharub : carob:Karuben(Johannisbrot holy!) carbon:gut↔cut hhassa : share++  
  chart ↔ cut : hharra: free   harvest [hhassada] Herd HHARIq : FIRE™, guard  
- karr: hharraka : move ↔ car <<? drive⋍desire?  
+ karr: hharraka : move ↔ car <<? drive∼desire?  
  carving charcoal:hhattab(cut/gather<<)  cave al'cove alcove (recess)++  
  care >> chard:child << hhrr:cut  
  chart <!!>script (cha)ritzen kratzen  
@@ -2091,7 +2091,7 @@ hhumma : fever ↔ Kummer
 
 
 𓂧®  D: DR/TR/δer  
-𓂧®  cheir/sha'hands/chaf:kaff@AR leDer leaTHer leδer llodr 𐤉 yod ** ⋍tz vs 𓏏  
+𓂧®  cheir/sha'hands/chaf:kaff@AR leDer leaTHer leδer llodr 𐤉 yod ** ∼tz vs 𓏏  
 yod ↔ judge just justify [right recht rache raka?]  
 khaff chaff KAFF  
    palm (of hand), one seventh of a cubit (measurement)   D46  𓂧   vs leed  
@@ -2106,7 +2106,7 @@ gal	𒃲	GAL *GVER* *SE'R		*SEHR: šàr jar:𓎸 šer:Scherben ↔ share! 𒈗 '
 
 Aa1   da.𓐍	KYR,GYR,Ӄo,Gu,Kh,qua,chr,ӄo,kr,g,δy,dg,ght,ck	dark=ker 𓐍 kerker...  歹 δǎi.mon δyγ/circle/gyro/kür/Kreis/dei=GOTT  
 𓐍 歹 δǎi.mon Kymon 𓎡𓈖𓎛𓇰 KMER = DARK = χμηρ = χmer = Schummer Schimmer ↔ Kummer ↔ Kyr : under care chere chair ! undai 歹  
-DARK ↔ duck ? duken luke dark-hair=khaircle:locken? loch⋍kreis? [jagt]  
+DARK ↔ duck ? duken luke dark-hair=khaircle:locken? loch∼kreis? [jagt]  
 Körper! 𓐍𓊪𓂋𓂋𓆣  Käfer keeper Käscher 𓐍𓈙𓂋𓆰  
 𓐍𓈖𓏛𓄤 grand:good Chant Kantate 𓐍𓈖𓏏  hinter  Gnitze=Mücke!!!++ Guiness beer!!!+++ Kirmes Nutte=prostitute!!!  
 Kinner=Kinder!!... kneip:pour-water? grinsen? conflict? con?  canary=restrain  
@@ -2191,7 +2191,7 @@ brüste Brothel
 
 https://en.wiktionary.org/wiki/-de#Latin  
 
-LYK: leucht lyko=white ⇨ Wolf⋍Lux ⇨ lecken Lecker luck? Loch durchlaucht Lüg?  
+LYK: leucht lyko=white ⇨ Wolf∼Lux ⇨ lecken Lecker luck? Loch durchlaucht Lüg?  
 Apollo Lyceus ("Apollo of aurora" or "Apollo the enlighter") Lucifer local?  
 Aristotle @ Λύκειον Lyceum (Classical)  
 lakonisch = spartanic !  
@@ -2339,14 +2339,14 @@ vs
 
 nWazur™!!!!  
 water, flood, pool   N35 𓈖  U19 𓍇  W24 𓏌  N35A 𓈗  N36 𓈘  
-nWazur™⋍wasser/water/Nässer!!  +++++ ENDE  
+nWazur™∼wasser/water/Nässer!!  +++++ ENDE  
 NA'UR! +++   nWa' 𓈖 ↔ nord Nile  
 Nazur ↔ Gen.Nazareth    ↔ Azur (blau)  
 na‘ura : water wheel [na‘ara]  
 nazafa : drain [Sem n-z-p]  
 Netzer : Netz + Hunt  
 ↔ measure [Wasserstand]  
-↔ Natur ⋍ Ur-Flut (+Tur=Berg^^ pun)  
+↔ Natur ∼ Ur-Flut (+Tur=Berg^^ pun)  
 ↔ נזל nâzal naw-zal'   drip, distil, flood, flow, gush out,  
 ↔ נהל nâhal naw-hal'  
 ↔ נגר nâgar naw-gar' ® to flow; ↔ nager : swim!!! FR ++  
@@ -2365,7 +2365,7 @@ meðal = means medicine ↔ médaille Medallion  medalia “half a denarius” M
 3184 μεθύ    be drunk mεthύ    Messy methyl ++ ↔ meta ;) MED (honey medicine)  
 μεθύσκ  Metusen, Metaxa  +  
 
-mis⋍Mist⋍misery  
+mis∼Mist∼misery  
 ↔ mit+ ↔ summit↔sym<<  
 submit ↔ mitto “to send” Mission 𓂧 *mītō*  
 mittō = mitteilen, dismiss, send: export ... EMIT  
@@ -2392,7 +2392,7 @@ schmier D54 ir [je:geh/zieh/go/come] 𓂻 𓂼 V15𓎁 zieh O35𓊄 send vs N40 
 
 nagen  
 naschen  nesh “to soften; act timidly” <ƒ> necken nacken naseln Latin nasus !?! nes:  
-nazer:nwazer=water ↔ nager:swim ⇨ nestor(isle) poly-nes nes=bucht ⋍ nös “nose” nass  
+nazer:nwazer=water ↔ nager:swim ⇨ nestor(isle) poly-nes nes=bucht ∼ nös “nose” nass  
 snaken all coincidents?  
 knochen ↔ cien? ↔  
 WTF: From Proto-Indo-European *knes-* “to scrape, scratch, rub”, from Proto-Indo-European *ken-* “to scrape, scratch, rub”. Cognate with Sanskrit किक्नस (kiknasa, “crushed grain, meal, grits”, Lithuanian knìsti “to dig up, tear apart”.  
@@ -2426,7 +2426,7 @@ kHatti crater Crete
 
 𓂋 URMUND???  
 ω := who/wu/w/u/oo/ou  
-𓂋??? just Raδ:reden,ration LIP! ἁλιεύ fish nMouth : 𓈖𓂝𓂋𓆛 mou⋍samak VS mNaur/narmer  
+𓂋??? just Raδ:reden,ration LIP! ἁλιεύ fish nMouth : 𓈖𓂝𓂋𓆛 mou∼samak VS mNaur/narmer  
 
 
 Widder et al (NO CLUSTER (?))  
@@ -2453,7 +2453,7 @@ H6629 צאון צאןo tsô'n tse'ôn tsone, tseh-one'
 ®to migrate; a collective name for a flock (of sheep or goats)  
 H3532  ב  ebe  keh-bes'  
 ®to dominate; a ram (just old enough to butt): - lamb, sheep.  
-⋍ eve ewe  
+∼ eve ewe  
 
 Early sea-faring pioneers who travelled from the Middle East to Cyprus brought wheat, barley and pigs, according to archaeological investigations of village sites dating back 10,000 years.  
 
@@ -2482,7 +2482,7 @@ DUC: pull/lead  (<fist: 10?)
 *dewk-* δrwn ↔ tow,take,draw,drag,trag,Tau,teuen,teen,ziehn,zerren,Zug,train,tram, track!...  
 DUK/DUCH/beTUCHT  
 tēag, tie, take  
-aquae.duct duke(fist) Deich(graf) Doktor ⋍ Albanian nduk “to draw (out))  
+aquae.duct duke(fist) Deich(graf) Doktor ∼ Albanian nduk “to draw (out))  
 tech textile! Tuch tragen adorn conduct... betragen dock Dock  
 ↔ PIE √dwōg-, *dwōk-* “cloth” द्वज (dhvajá, “flag, banner”  
 teach, educate ↔ duck? doctor tenure track! Matrikel? ↔ *deik-* “to show, guide, tell” Dekan  
@@ -2529,7 +2529,7 @@ LET LOOSE LASS LOSS LAISSE LESS ⇦-- ↓↓↓
 ἐlαττo    eLethon : lessen	↔ let[down]:laisser tomber ^^ ☑  
 <:> 2276 ἧττων   lesser, inferior, weaker  
 τ  th,dh-->s λαττ = λάσσ = less !! latte let lead down ☑2  ἀκατάλυτος un-lös-lich  
-💧🌢lyt⋍lüth⋍lös⋍lyse⋍Löss Los loß lose loose 💧🌢 Flos Fluß float fliess floss  
+💧🌢lyt∼lüth∼lös∼lyse∼Löss Los loß lose loose 💧🌢 Flos Fluß float fliess floss  
 <?> Leute Luther Erlöser loating lotter Lodrig?  
 🌊 θάλασσα WATER 🜄 lass vs Nass! ☔ out-let 🚰  
 ↑↑↑ lit(fire) light leuko(white) licht leicht ↓↓↓ lack lag black/blue little (Luft) luke(warm) ↔ 🟀 look Luke light leuko(white) luster licht  🚦 blitz,gliss,gloss.. luster lust ↑↑  
@@ -2631,7 +2631,7 @@ Gatter ⇨ gate
 Ghatti:  
 
 Ahmose I (Egyptian: Jˁḥ ms(j.w), sometimes written Amosis I, "Amenes" and "Aahmes" and meaning Born of Iah [5]) was a pharaoh of ancient Egypt and the founder of the Eighteenth dynasty. He was a member of the Theban royal house,  
-Yah.moses ⋍ Yahwe	⋍ eAH : Joher Jah or Yah (Hebrew: יהּ Yahu)  
+Yah.moses ∼ Yahwe	∼ eAH : Joher Jah or Yah (Hebrew: יהּ Yahu)  
 last pyramid built by native Egyptian rulers. Ahmose's reign laid the foundations for the New Kingdom, under which Egyptian power reached its peak. His reign is usually dated to the mid-16th century BC. ↔ Santorini Thessa Eruption  
 
 di-ˁnḫ, Given Life implies: Ruler  
@@ -2652,13 +2652,13 @@ WOW, ANCIENT!!!
 zaman : TIME, period [Mal zmien, Akk simanu (right time), Heb zeman, Syr zabna, Amh zemen, Tig zeben] Aze zaman, Hau zamani, Ind zaman, Per zaman, Swa zamani, Tur zaman, Uzb zamon  
 ⇨ zam'ai[n] समय   𓊃𓊪𓊗 ZOiMAi[N]  << Shaman  
 ⇨ ţam'ain ⇨ tempe, timen ⇨ time ☑ +++  
-𓊃𓊪𓊗 phoz : fois  [backwards!!] ⋍ 'ouqptz ;) الوقت  
+𓊃𓊪𓊗 phoz : fois  [backwards!!] ∼ 'ouqptz ;) الوقت  
 ⇨  
 [t]marra: time, occasion [Per] exercise [Heb timeron (maneuver)] Heb toana  
-O50	𓊃𓊪𓊗 zoima' zoit!!! Zeit/deed!! already reduced! : remnant   𓊃𓊪𓏏𓂂 𓊃𓊪𓊗𓇋𓇋𓏏𓏥 zouth⋍sous@FR ↔  
+O50	𓊃𓊪𓊗 zoima' zoit!!! Zeit/deed!! already reduced! : remnant   𓊃𓊪𓏏𓂂 𓊃𓊪𓊗𓇋𓇋𓏏𓏥 zouth∼sous@FR ↔  
 O50 πάντοτε pan.tzoite = all times  οὐδέπω not-yet μήποτε=never  ¬δøīƥo[t] sofort  
 O50 tzoima' ţoimã / tempo / zym𓊪i / zo'moi 𓊗 zu-mal समय=zamaī Shamash 𓊗 ZAMAN +++++++  
-O50	𓊃𓊪𓊗 zou'ma/zoit:deed! como𓉲CN⋍chrono << समय samai/ZAMAN Zeugs𓊃𓊪𓊗𓇋𓇋𓏏𓏥⋍𓊃𓊪𓏏𓂂  symptom=co-occur!!  
+O50	𓊃𓊪𓊗 zou'ma/zoit:deed! como𓉲CN∼chrono << समय samai/ZAMAN Zeugs𓊃𓊪𓊗𓇋𓇋𓏏𓏥∼𓊃𓊪𓏏𓂂  symptom=co-occur!!  
 O50	𓊗 δN:zoin/coin/cine[medi]/säum/summ∑!!/Zeugn/kine.𓊗/timo? δT/zoit/sight/coith/case/δoit:deed/  
 O50	𓊗 7/20! moy/maλ 3mal ↔  
 semper zoim+per  
@@ -2666,7 +2666,7 @@ semper zoim+per
 𓊶𓊶𓊶𓊶𓊶𓊶𓊶𓊶𓊶𓊶𓊶𓊶𓊶𓊶𓊶𓊶𓊶𓊶𓊶𓊶𓊶𓊶𓊶𓊶𓊶𓊶𓊶𓊶𓊶𓊶𓊶𓊶𓊶𓊶𓊶𓊶𓊶𓊶𓊶𓊶𓊶  
 𓊶 Kaba Kaffe ↔ Kaffer @ Cypr-Kabana/Crete = 𓎡𓆑𓍘𓅱𓈉 : Kaftu Captain Copten Capth Käufer  
 cover 𓊶  Q3 𓊪  O38 𓊋  A1 𓀀  khaw-fa חפף    kâphâ  
-Kaff ⋍ kâphâr kaw-fawr'  (village ⇦ fear:protected)  
+Kaff ∼ kâphâr kaw-fawr'  (village ⇦ fear:protected)  
 Käufer  
 Capri-corn  
 couvert  
@@ -2676,10 +2676,10 @@ couvert
    enclosure   S29 𓋴  D58 𓃀  X1 𓏏  Z4 𓏮  N37 𓈙  N21 𓈅  Z1 𓏤  
    rampart {S29 D58 X1 Z4 O36}  
    rampart   S29 𓋴  D58 𓃀  X1 𓏏  Z4 𓏮  O36 𓊅  
-spathe ⋍ space  
-⋍sparte!  
+spathe ∼ space  
+∼sparte!  
 ↔ spazieren  
-⋍spatial  
+∼spatial  
 spatula=Spatel,Spachtel  --  
 spital hospital hospitz  
 <<<<<<<<<<<<  
@@ -2687,7 +2687,7 @@ spital hospital hospitz
 DON [herrsch...]  
 U15 𓍃 𓎟𓀭𓏏𓍃𓅓 ↔ DON'T aTTN aDAM(Herr)  turn tomb Atom-Teil! tout total #TM vs #SMS 𓌞 Schlitten  
 DOMinus Doomsday domaine  
-dome⋍home  
+dome∼home  
 ↔ athen Aten Ra Adon.is  
 
 γράμματα ἱερατικά (grammata hieratika; literally "priestly writing")  
@@ -2740,7 +2740,7 @@ Pallas Athena!!
 MONKEY WTF  
 Dutch monnekijn, or Middle Low German Moneke, name of the son of Martin the Ape in Reynard the Fox, a diminutive based off Old Spanish mona “mona monkey”, shortening of mamona, variant of maimón, perhaps through Turkish maymun!! “monkey”, from Arabic مَيْمُون (maymūn, “fortunate, auspicious, blessed”, used to ward off the monkey's bad luck. Compare Old French Monequin. WTF  
 
-ghalaqa : ⋍CLOSE +- ⋍  ↔ κλείς (cleís, “bar, bolt, key⋍κλεί ”  ↔ claw! Klaue vs klauen [key!]  
+ghalaqa : ∼CLOSE +- ∼  ↔ κλείς (cleís, “bar, bolt, key∼κλεί ”  ↔ claw! Klaue vs klauen [key!]  
 klee clée claustro... clāvis claviculum Klavier : clavier “keyboard”  
 Buildings: claus* claudere Kloster clay clāvis “key, deadbolt, bar”, clāvus “nail, peg”, claustrum “bar, bolt, barrier”, claustra “dam, wall, barricade, stronghold”. Cognate with Ancient Greek κλείς (kleís, “bar, bolt, key” enclose conclude! schließen  
 vs  lūcan (lock, close)  
@@ -2765,7 +2765,7 @@ Water
    trample (enemies)   Q3 𓊪  X1 𓏏  Q3 𓊪  X1 𓏏  Z9 𓏴  D40  𓂡  
 ƥotƥot pōd™ di.feet 2-foot defeat kaput;)  
 chapel (in tomb, temple)   Q3 𓊪  X1 𓏏  V28 𓎛  O7 𓉘  D28 𓂓  
-Peters DOM [ dam = 𓂓 king Jupiter ] dome ⋍ law  
+Peters DOM [ dam = 𓂓 king Jupiter ] dome ∼ law  
 Peter  Ban [ shrine for Jupiter ]  
 
 
@@ -2778,7 +2778,7 @@ F16 𓄏 J!hOrn=قرن=carn!,κέραn 𓎛𓆰𓈖𓄏 Horn++ 角jiǎo早zǎo j
 
 robe ↔ al-rub in Spanish as arroba  
 Zahl ↔ al-zahr ("the dice") Spanish:azar, "randomness", and in English as "hazard" <<< 𓊃𓊪𓊗 ! zoi'!  
-⋍Ganter : al-ġaṭṭās Portuguese:alcatraz, albatross  
+∼Ganter : al-ġaṭṭās Portuguese:alcatraz, albatross  
 henna al-ḥinnā’ in Medieval Latin as alchanna, henna  
 al-jabr in Medieval Latin as algebra  
 al-Khwarizmi in Medieval Latin as algorismus, algorism ----  
@@ -2826,7 +2826,7 @@ wing fang feing 飞 fēi Feind? fly faux falx falsch 非 fēi	 Fehler   肺 fèi
 
 jagen		chassen 𓃹 ↔ cherche 𓎛𓎛𓏮𓂻  𓆓𓂝𓂋𓐣𓏜  search 𓆱 charge arch  𓋴𓂚𓂡 vie=wett'eifern  
 
-𐎱𐎢𐏂			P*ses* 'puça'𐏂!?! bursa Bursche ⋍ 'skin/sack'? son!   sisterƒ     𐎱PA.𐏁SHA.𐏂SSA vs pasha : head! vs  
+𐎱𐎢𐏂			P*ses* 'puça'𐏂!?! bursa Bursche ∼ 'skin/sack'? son!   sisterƒ     𐎱PA.𐏁SHA.𐏂SSA vs pasha : head! vs  
 βύρσα purse:skin 'Bär*'? ↔ purchase burse purse Börse portemonai !! ++ ↔ bolsa polster @ Sami!  
 βύρσα	pension ↔ hide Häute : hut Häuser !!  
 Burschenschaft = Burse = Butze (Heim!) gemeinsame Börse? putzen! verputzen Besen↔ base burse  
@@ -2852,12 +2852,12 @@ jab ↔ jag  GER 𒈦𒄘𒃼Tiger כפיר cougar Jaguar Jäger jackal
 𐎪𐎺 jivan=living ↔ Eva ♀ Yvonne 𓋹𓈖𓐍 giving:living  जीव (jīva)  jive live ! ↔ Jehova ?  
 vivan vive βέο  vs iūgis ὑγιής կեամ juvis juvenil  
 E30 𓃵 Ibex EWE Eve Sheephe 𐀥	OVIS	Ram + Lamm  != ¬goat:  
-E31 𓃶 𐁁𐀼='aigan hagia gαίγαn 𓃶 𓃙𓃚 ghœth/goat/Geißan ↔ 𓄏角jiǎon𓄋 gæ.Sanket ⋍ S20 𓋩 𓋹𓈖𓐍 𐎪𐎺 jivan=living ↔ Eva ♀ Yvonne  
+E31 𓃶 𐁁𐀼='aigan hagia gαίγαn 𓃶 𓃙𓃚 ghœth/goat/Geißan ↔ 𓄏角jiǎon𓄋 gæ.Sanket ∼ S20 𓋩 𓋹𓈖𓐍 𐎪𐎺 jivan=living ↔ Eva ♀ Yvonne  
 ♀𐀼𓋩♀𐀼𓋩♀𐀼𓋩♀𐀼𓋩♀𐀼𓋩♀𐀼𓋩♀𐀼𓋩♀𐀼𓋩♀𐀼𓋩♀𐀼𓋩♀𐀼𓋩♀𐀼𓋩♀𐀼𓋩♀𐀼𓋩♀𐀼𓋩♀𐀼𓋩♀𐀼𓋩♀𐀼𓋩♀𐀼𓋩♀𐀼𓋩♀𐀼𓋩♀𐀼𓋩♀𐀼𓋩♀𐀼𓋩♀𐀼𓋩♀𐀼𓋩♀𐀼𓋩♀𐀼𓋩♀𐀼𓋩♀𐀼𓋩♀𐀼𓋩  
 
 
 
-𐎶𐎦𐎢𐏁 (Maguš) Μάγος and μάγος ⋍ magi  
+𐎶𐎦𐎢𐏁 (Maguš) Μάγος and μάγος ∼ magi  
     Persian: مغ (moğ)  
     > Old Armenian: մոգ (mog)  
         Armenian: մոգ (mog)  
@@ -2892,14 +2892,14 @@ ALL LANGUAGES NEED CORRECTING!   𐏃 H⇨SH!   אֲ HEL⇨PHAL PHAIN Shine !
 *U* DeUs Zeus Urta+Arthur Taru=Taur=Thor=Storm!  
 *M* MARSa ♂  
 Gaian Gian Gen Jana Diana TheaNacht  
-Diana Dianight TheaNyx vs DioNys 𓐍 mnoon! Tanis@Tunis⋍Phønix vs Dennis Don Dama dämmer 𓐍  
-Anahid Dianna't TheaNatta 𒈲𒈶 Otter autre? Ninanna Hannah@Hatti Theanaid Tanis@Tunis⋍Phønix  
+Diana Dianight TheaNyx vs DioNys 𓐍 mnoon! Tanis@Tunis∼Phønix vs Dennis Don Dama dämmer 𓐍  
+Anahid Dianna't TheaNatta 𒈲𒈶 Otter autre? Ninanna Hannah@Hatti Theanaid Tanis@Tunis∼Phønix  
 MaThea Mother妈 Martha Marsa马 Maß Maat Mathe码 Mähre Mähne 白​马​王子 bái mǎ wángzǐ Märchenprinz (white Horses) Alba:Alp  
 TheaMus  𓅓	Musen 𒈪 = 𓐍mnoon! vs thermos Anna.Tiamat 𒀭𒋾𒊩𒆳!! Anahid AnaHeat Anita IDA vita live?DiJammertal LLamer lament  
 DiaNass 💦 Nadia=Hope:(  
 Athenis Arthemis Martha Venus 𒈹 MUŠ MARSa Natta  
-ars tear (drop).  ↔ ⋍Venus !! 𒈹 Marsa Arthemis  
-MUŠ 𒈹 =Ninanna Maß Muster Forma Nature? ↔  ME 𒈪	gime⋍khem : BLACK 𓐍  
+ars tear (drop).  ↔ ∼Venus !! 𒈹 Marsa Arthemis  
+MUŠ 𒈹 =Ninanna Maß Muster Forma Nature? ↔  ME 𒈪	gime∼khem : BLACK 𓐍  
 MUŠ MARSa@Pers DiaNatta	𒈲𒈶 mares  𓈗 Meer ↔ Nar  
 Inanna and the Mes  
 
@@ -2910,7 +2910,7 @@ Ponder penser ponds: über-brücken 𓉐  𓉔  Halλ ↔ Po't/Bøt Tigeris:Haly
 
 𓐍𓅓gnumoon ↔ 𓅓𓐍Mücke Motte  
 
-G14	𓅑 GAIA 𓅐 Vultier (vol/woll/fall(k)) 𓅐vulva⋍mumu Mutti 𓅐 𓅓𓏱𓏏murdar@PERS +++  
+G14	𓅑 GAIA 𓅐 Vultier (vol/woll/fall(k)) 𓅐vulva∼mumu Mutti 𓅐 𓅓𓏱𓏏murdar@PERS +++  
 morbid muerto mort murt mord murderererer Mausuleum? moribundi morsch mars mar* 𓆑𓆓 𓆙 𓆗  
 
 ciel sciel sky  
@@ -2919,7 +2919,7 @@ shyma himmel Schimmer Schaman ...
 
 Andrew Andro NTR Andro.mega An.Druihten !! ↔ andro__ medan __manen?  + Ohm.mega  
 
-Lachs 1) Lux Luster Lack  ⋍ glanz ↔ Lachs:Rot@Lache,Lake,... ↔ 2) Laich⇦>Leiche!  ↔ liegen (Wasser? Al'Aqua? ;) לאַקס laks  
+Lachs 1) Lux Luster Lack  ∼ glanz ↔ Lachs:Rot@Lache,Lake,... ↔ 2) Laich⇦>Leiche!  ↔ liegen (Wasser? Al'Aqua? ;) לאַקס laks  
 Lager <?> lack(mangel) lak lüg lie logo((aus)gelegtes Wort) lay lye liegen legen lagern Lager ↔ clay klau ↔ Trug Trog tragen  
 lau💦 Lauge=lye💦 luke Luke:Loch(💦Kuhle? 'ƒ';)⇨lock(2nd order) lick💦 lecken⇨lecker+lecherous, Lech,  
 locken 1)wellen💦 2)va() ⇨ Locke  
@@ -2939,8 +2939,8 @@ honey = hon.y
 𓆰 šam Samen U ú 𓎛𓆰𓈖 ḫam ḫum hemp Hanf Hemd Humus ḫum ⇨ Krumen crumbs = BroSamen 𓆰 šam  
 hampeln humpeln ↔ Krampf crumbs ↔ Krümmen Krümel ↔ 𒌋𒌋𒌋 !!! C.R.U  ↔ crude, rude </> rogue  
 𓆰 <?> 𒌋 CRUHma Krumm Ruhe Krume krücke  
-U'U𒌋 CRUH u.= und!  𒌋= 𒅇↔𒌑=šam/u.⋍xwamn=sleep=𒅇= EYE+SHEEP!!! 𒇻  
-UT UnD con  𒌋 hole ↔ 𐎫TA,TUM:ten 10 𒌋𒇻↔ 𒊹𒊮⋍𒄮⋍𒐼   CruMa:𓐍𓅓𓎡 Uhu Lahm!  lu2-u3 = other  
+U'U𒌋 CRUH u.= und!  𒌋= 𒅇↔𒌑=šam/u.∼xwamn=sleep=𒅇= EYE+SHEEP!!! 𒇻  
+UT UnD con  𒌋 hole ↔ 𐎫TA,TUM:ten 10 𒌋𒇻↔ 𒊹𒊮∼𒄮∼𒐼   CruMa:𓐍𓅓𓎡 Uhu Lahm!  lu2-u3 = other  
 ↔  
 ham [hm I = M, N ] also; same; v. l).  
 *hamn* *schamon? 𒄯!! SHAM/HRAM: Schaf/Ram Sahne/Rahm vs Siramis  
@@ -2955,9 +2955,9 @@ hamih: harmony....
 fein Feind fiend friend foe  𐍆𐌹𐌾𐌰𐌽𐌳𐍃 ↔ Dutch: viant Vian! Freyan.de? Freier! Freund FreudenHaus freuen Norn: fjandi ("devil")!!  
 ??fimmel  
 
-rock sang𓈙 stein vs sand𓊌 vs savoir 𓋴𓄿𓋷𓀁  gnost𓋷⋍𓈙𓊌gneiss !!   ↔ Ching Chang Chong 𓌫𓈙𓇅 !! ++ 𓈉山  
+rock sang𓈙 stein vs sand𓊌 vs savoir 𓋴𓄿𓋷𓀁  gnost𓋷∼𓈙𓊌gneiss !!   ↔ Ching Chang Chong 𓌫𓈙𓇅 !! ++ 𓈉山  
 
-I1	Echse, exa    𓆈  ⋍ 𓇋𓆎 ἐχῖν superfluous parrextan@P  
+I1	Echse, exa    𓆈  ∼ 𓇋𓆎 ἐχῖν superfluous parrextan@P  
 
 
 valour arwandih, marcabukih; v. ↔ marca:Mars!  
@@ -3007,7 +3007,7 @@ Demonstration vs de'mōnstrō : show!
 
 
 𒋾𒁲𒈠  𒄿𒁺𒌑  
-ti-de-ma i-du-ú  ⋍ know  
+ti-de-ma i-du-ú  ∼ know  
 idee, edû, edu ↔ education! ↔ ēdūcō 	I lead (pull)  
 
 
@@ -3029,18 +3029,18 @@ oak ... ARM ARAM AMAT@SEM
 1163 ba`at baw-at' (ped!) √to trample down, i.e. (figuratively) despise: kick.  
 
 
-1157 b`ad beh-ad'		↔ 𓅓Bt!! PAD@Persia  ⋍ pro'de ++  
+1157 b`ad beh-ad'		↔ 𓅓Bt!! PAD@Persia  ∼ pro'de ++  
 ⇦ 5704 with prepositional prefix; in up to or over against; generally at, beside, among, behind, for, etc.: about, at by (means of), for, over, through, up (-on), within.  
 
 GAD : GOOD GOD !!!!! +++  
-1408 Gad gad  ⋍ 1409; Fortune (GOOD!), a Babylonian deity Gudea  
+1408 Gad gad  ∼ 1409; Fortune (GOOD!), a Babylonian deity Gudea  
 1409 gad gawd ⇦ 1464 (distributing); fortune: troop.  
 1419 gadowl gaw-dole'  or gadol {gaw-dole'}; ⇦ 1431; great			G'WL  
 1427 Gaddiy'el gad-dee-ale' ⇦ 1409 & 410; fortune of God; Gaddiel, an Israelite: Gaddiel.  
 1438 GADA` gaw-dah'  cut +++++++++ <<< !! √CUT! hew down, fell a tree; generally, to destroy anything:  
 1443 gadar gaw-dar'	↔ cut : guard +++ ⇨ garden, *gʰerdʰ* I18N *gardas* @SLAW  
 √wall in or around: close up, fence up, hedge, inclose, make up (a wall), mason, repairer.  
-chadal chad cēdō@LAT! (leave) cease:chacer ⋍ chata' ↔ še.chasear = se.chase = chacer = lack ++  
+chadal chad cēdō@LAT! (leave) cease:chacer ∼ chata' ↔ še.chasear = se.chase = chacer = lack ++  
 
 
 *gʰerdʰ-*  
@@ -3113,7 +3113,7 @@ scharm harm arm	𓂣	↔ schere scar ↔ harm?
 
 			1) *shyond* hand h& 🖖 ⇨ 汉 HÀN han ham con syn sym sein … 𐤉 yod 又 yòu 手 shǒu schutz schande schame schinden schund  
 𓂧  δer ⇨  𓂨  δen incense scent send sharen scharren scharm harm arm	𓂣 ≠ 𓂢  
-V16 𓎂⋍𓎃 sy/zuShaman/sammeln/∑™ 𓎂⋍𓎃⋍𓊃 Asyut 𓎂𓅱𓏏𓊖  shu Charmn 𓎃𓎂𓎅𓐡  
+V16 𓎂∼𓎃 sy/zuShaman/sammeln/∑™ 𓎂∼𓎃∼𓊃 Asyut 𓎂𓅱𓏏𓊖  shu Charmn 𓎃𓎂𓎅𓐡  
 yacht yard arms  𓋴𓎼𓂋𓍅𓆱𓏥  
   armband, armlet   D36  𓂝  I10 𓆓  N35 𓈖  X1 𓏏  W10 𓎸  
   be bent (of arm)   Aa1 𓐍  M12 𓆼  G1 𓄿  D58 𓃀  Z9 𓏴  
@@ -3136,21 +3136,21 @@ guardar
 ↔ DAD, DAN, DEN  
 1835 Dan dawn  
 ⇦ 1777; judge; Dan, one of the sons of Jacob; also the tribe descended ⇦ him, & its territory; likewise a place in Palestine colonized by them: Dan.  
-2938 ta`am taw-am'	deem ++++ ⋍taste  ↔ doom  
+2938 ta`am taw-am'	deem ++++ ∼taste  ↔ doom  
 √taste; to perceive: X but, perceive, taste.  
 2941 ta`am tah'-am	doom™ +++ <<<<<<  
 ܐܪܡ ⇦ deem: a judicial sentence: account, X commanded, commandment, matter.  
 2940 ta`am tah'-am  
 ⇦ 2938; a taste, i.e.  perception; intelligence; , a mandate:  advice, behaviour, decree, discretion, judgment, reason, taste, understanding.  
-2939 t`am teh-am'		⋍tame!  
-ܐܪܡ ⋍=2938; to taste; causatively to feed: make to eat, feed.  
+2939 t`am teh-am'		∼tame!  
+ܐܪܡ ∼=2938; to taste; causatively to feed: make to eat, feed.  
 
 
 
 
 
 2370 chaza' khaz-aw'	gaze++++ ↔ chase! << glotz? ↔ chosen choice !?  
-ܐܪܡ or chazah ܐܪܡ {khaz-aw'}; ⋍=2372; to gaze upon; mentally to dream, be usual (i.e. seem): behold, have (a dream), see, be wont.  
+ܐܪܡ or chazah ܐܪܡ {khaz-aw'}; ∼=2372; to gaze upon; mentally to dream, be usual (i.e. seem): behold, have (a dream), see, be wont.  
 
 2691 chatser khaw-tsare'	cut™ : Gatter garten court +++ ↔  
 2386 chaziyr khaz-eer'	KAS™ case ... ! kassette ... castle  <↔ kreis  
@@ -3160,7 +3160,7 @@ guardar
 3804 kether keh'-ther		Kette+++ ^^    Gatter KAS™  
 ⇦ 3803; a circlet, i.e. a diadem: -crown.  
 
-2737 charuwz khaw-rooz'		<?> 2397 chach khawkh	⋍ cache? chain Kette? Schachern  
+2737 charuwz khaw-rooz'		<?> 2397 chach khawkh	∼ cache? chain Kette? Schachern  
 ⇦ √perforate; pierced, i.e. a bead of pearl, gems or jewels (as strung): chain.  
 2747 cheret kheh'-ret		↔ scratch ... [scrib]  
 ⇦ √ engrave; a chisel or graver; style for writing: graving tool, pen.  
@@ -3199,21 +3199,21 @@ semi			1/2 demi समा samā, “a half-year” << summer
 ↔ shuarm gwarm ?  
 Q7  𓊮 charm 𓋴𓂋𓆑𓊮𓏜  hhmm@ARAB 𓋴𓐍𓅓𓅓 chem* thermo! char' ↔ Aa27 𓐩 guard  𓎃 𓎂  chern𓋣𓋤𓋥 <<<  
 
-√ (⋍2787); to glow or grow warm; figuratively (usually) to blaze up, of anger, zeal, jealousy: be angry, burn, be displeased, X earnestly, fret self, grieve, be (wax) hot, be incensed, kindle, X very, be wroth. See 8474.  
+√ (∼2787); to glow or grow warm; figuratively (usually) to blaze up, of anger, zeal, jealousy: be angry, burn, be displeased, X earnestly, fret self, grieve, be (wax) hot, be incensed, kindle, X very, be wroth. See 8474.  
 2746 charchur khar-khoor'		↔ charm™=heat  
 ⇦ 2787; fever (as hot); -extreme burning.  
-2760 charak khaw-rak'		⋍catch / char:roast +-  
+2760 charak khaw-rak'		∼catch / char:roast +-  
 2761 charak khar-ak'		scorch  
 ...…  
 
 scharr:carve™ <?>  
 
 2645 CHAPHAH khaw-faw'	COVER™ ++++++++++ <<<<<<↔>>>>>>>>  chophen kaf kaph kappa™ = hands/fist!  
-√ (⋍2644, 2653); to cover; to veil, to encase, protect: ceil, cover, overlay.  
+√ (∼2644, 2653); to cover; to veil, to encase, protect: ceil, cover, overlay.  
 2651 chophen kho'-fen		kaf kaph kappa™ ↔ cover !!!  
 ⇦ √?; a fist (only in the dual): fists, (both) hands, hand(-ful).  
 2644 chapha' khaw-faw'	cover/covert/covered  
-⋍2645; to cover, i.e. (in a sinister sense) to act covertly: do secretly.  
+∼2645; to cover, i.e. (in a sinister sense) to act covertly: do secretly.  
 ...…  
 
 
@@ -3281,7 +3281,7 @@ together++ gather begatten gæd “society, fellowship, union”! GOOD GOD!   ga
 GOTT, GOD, GUD Yiddish: גאָט (got)… all the same, but Gothic: 𐌲𐌿𐌸 (guþ) :  
 GEIST ghost garstig gären gärst yeast vs Gast guest 𐌲𐌰𐍃𐍄 stranger hospit vs hostis hostile ≠  हेड heḍa = hate!  
 GIST jūst (gerecht) guþ gut gésir or gîte “lodging” gesir “to lie down” ↔ Gast Geste gestus:bear;wear↔ Güte Hütte?  
-OstroGoth ⋍ Greuthungi ⋍ Thervingi @ Phrygia ! Grätchen ƒ   Geats Gauts @  Götaland, Sweden ↔ Jütland?  
+OstroGoth ∼ Greuthungi ∼ Thervingi @ Phrygia ! Grätchen ƒ   Geats Gauts @  Götaland, Sweden ↔ Jütland?  
 Qatna Suteans Tadmar=Palmyra  
 Beowulf (8th–11th century) partially takes place among the Géatas. Goutai (Γούται in Greek) Götland Göthalandom  
 gaudi? Causa? Gutar *geutaną* "to pour" Geto-Daco-Thracian Gutians@Godin Tepe 5200-2200 BC!! Gath Gaza Kas Kish? Kirs--  
@@ -3294,7 +3294,7 @@ Gersten, Gern, Korn corn
 Κρήςτό = Crete!!! Christo! ↔ Copper Cypra Crystals...	Quadi Cotini @ Getae  
 𓆓  chatten, sayn, schnacken, schNattern  
 
-1408 Gad gad  ⋍ 1409; Fortune (GOOD!), a Babylonian deity Gudea  
+1408 Gad gad  ∼ 1409; Fortune (GOOD!), a Babylonian deity Gudea  
 1409 gad gawd ⇦ 1464 (distributing); fortune: troop.  
 1419 gadowl gaw-dole'  or gadol {gaw-dole'}; ⇦ 1431; great			G'WL  
 1427 Gaddiy'el gad-dee-ale' ⇦ 1409 & 410; fortune of God; Gaddiel, an Israelite: Gaddiel.  
@@ -3444,7 +3444,7 @@ DAM™ : blood [Sem d-m, Mal demm, Akk damu, Heb dam, Syr dama, JNA dimma, Amh d
 idamn, xon, sangue, kan … blood  
 丹 dan (red)  
 Ton (red clay, taint, tone, stain)  
-𐎠𐎰𐎥 (aθaⁿga) stone ⋍ 𐎠𐎿𐎴 (asan)  
+𐎠𐎰𐎥 (aθaⁿga) stone ∼ 𐎠𐎿𐎴 (asan)  
 atone toxtan  
 Aten=red sun disk  
 

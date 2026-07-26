@@ -48,7 +48,7 @@ We cannot know much about the languages of these people but it is certain that t
 
  <!-- increasing tide.   -->  
 
-Varna King, Romania ⋍4000BC [R1b-V88](PIE)  
+Varna King, Romania ∼4000BC [R1b-V88](PIE)  
 ![](https://user-images.githubusercontent.com/516118/34747926-924bb1ba-f59a-11e7-90ab-0b95a206ff58.png)  
 
 
@@ -63,7 +63,7 @@ Central to the [Kurgan Copper Revolution](https://www.academia.edu/14001057/Kurg
 ![](http://www.irregularminiatures.co.uk/images6/OXcart.jpg)  
 Cheese transport  
 
-In Jiroft, south Iran, a 5000 year old woman with a golden eye implant was [discovered](http://www.iranreview.org/content/Documents/Iran_s_Burnt_City.htm). With an outstanding 1.82 m (6 feet) she was much taller than ordinary women of her time (⋍3000BC). We anticipate that genetic tests will show that she was indeed part of the proto-indo-european founding stock. In the mean time we have new finds of [blue eyed immigrants](https://www.livescience.com/63396-ancient-israel-immigration-turkey-iran.html) bringing bronze to Galilee, red haired mummies in Egypt (Ramses and Gebelein), and a landmark study of [mummy DNA](https://www.nature.com/articles/ncomms15694), revealing that Egyptians where closest related to Copper Age European, Anatolian and Levant cultures:  
+In Jiroft, south Iran, a 5000 year old woman with a golden eye implant was [discovered](http://www.iranreview.org/content/Documents/Iran_s_Burnt_City.htm). With an outstanding 1.82 m (6 feet) she was much taller than ordinary women of her time (∼3000BC). We anticipate that genetic tests will show that she was indeed part of the proto-indo-european founding stock. In the mean time we have new finds of [blue eyed immigrants](https://www.livescience.com/63396-ancient-israel-immigration-turkey-iran.html) bringing bronze to Galilee, red haired mummies in Egypt (Ramses and Gebelein), and a landmark study of [mummy DNA](https://www.nature.com/articles/ncomms15694), revealing that Egyptians where closest related to Copper Age European, Anatolian and Levant cultures:  
 ![](https://user-images.githubusercontent.com/516118/44733984-5295b180-aad8-11e8-84a4-e49911efcbdd.png)  
 Genetic affinities of el-Meleq mummies from New Kingdom {[Nature Communications May 2017](https://www.nature.com/articles/ncomms15694)}  
 
@@ -182,12 +182,12 @@ Glyphs|letters|cognate|meaning
 [𓈎](𓈎)𓄿𓅱𓏏[𓀠](𓀠)|q+air+wu+t|great(f.)|great,big …  
 𓈎 𓌳 𓄿 [𓌙](𓌙) 𓅯 𓏜|q+m+air+iang|qvmerang|boomerang 𓌚  
 𓋴𓂋𓃱 | Γ+R+𓃱|𓋴 soft Γ≈ǧ≈š  |giraffe  
-𓈖𓄓𓋴𓂋𓀁|‘n+Γ+r|⋍anǧer|anger  
+𓈖𓄓𓋴𓂋𓀁|‘n+Γ+r|∼anǧer|anger  
 [𓃀](𓃀)[𓃀](𓃀)|BT|ⲃϯ beide podes|both feet  
 𓈞 | 𒁓 𒅁 | bur, Brunn | well, inn  
 [𓃀](𓃀)[𓈞](𓈞)[𓄑](𓄑) |b+in+zah|ⲃⲁⲣⲟⲧ|bronze, brass  
 𓃀 𓇋 𓄿 𓅱 [𓊌](𓊌) 𓏥|b+i+air+wn+s|ⲃⲁⲣⲟⲧ,bronze|brass  
-𓃀 𓇋 𓈅 𓄑 𓊌 𓈓|b+i+𓈅+za+s|⋍bronze|bronze  
+𓃀 𓇋 𓈅 𓄑 𓊌 𓈓|b+i+𓈅+za+s|∼bronze|bronze  
 [𓂝](𓂝) [𓈎](𓈎) 𓂭 𓂭 𓏜|a+qr+𓂭𓂭𓏜||accurate  
 𓂋 𓋴 𓌘 𓁹|r+s+𓌘𓁹|rise|wake  
 𓃀 𓇋 𓎡 𓅅 𓊛|bik|beak,bug|Harbicht, falkon-ship  

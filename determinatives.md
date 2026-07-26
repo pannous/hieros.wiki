@@ -31,7 +31,7 @@ Like in the revised view about the Egyptian equivalents, most if not all signs h
 24. [[𒂍]] hÉ [[𓉔]] Heim(home) 󴉅 Hain היכל هيكل haykal hall  
 25. [[𒇽]] LU legitime leute 𓂋𓐍𓏏𓅚𓀀𓏥𓁐 लोग log 人 rechte  
 26. [[𒊬]] ŚAR [[𓆷]] SA zart green agrar garden herbs shrubs [[𓆰]]  
-27. [[𒆳]] [[kur]] [[𓈉]] 𓈊 ⋍ Шkара 𓇾 [[3]]  
+27. [[𒆳]] [[kur]] [[𓈉]] 𓈊 ∼ Шkара 𓇾 [[3]]  
 28. [[𒊺]] ŠE shekel [[𓇣]] cereal [[𓇡]] corn [[𓂋]] seeds [[𓇗]][[𓌽]]  
 29. [[𒀯]]/[[𒋼]] MUL/TE multi 𓇼𓇽 zodiac,constellations…  
 30. [[𒎁]][[𒁇]]/𒆉[[𒁇]] zabar≠silber 𒁇[[bar]]…za bronze bar (alwayse [[reverse]]) [[𒌓]]/[[𒄞]][[𒅗]][[𒁇]] ⇔ [[𒍏]][[𒍐]] [[𓅙]][[𓃀]][[𓏏]][[𓊌]]  
@@ -45,7 +45,7 @@ Like in the revised view about the Egyptian equivalents, most if not all signs h
 38. [[𒁹]] DIŠ dash, dies:1  
 39. [[𒎌]] MES mehrzahl 𓄟 ⇔ [[menge]] 𓏪 𓏤𓏤𓏤 𓏼 𓏨  
 40. [[𒌆]] TÚG Tuch textile ⇔ τόξε [[𒆪]] 𓌕  
-42. [[𒆪]] tukul tochar 𓍱𓋴𓂋𓌕 𓌖𓂚𓉻 τόξε weapon [[𒆪]] ⋍ Tuch [[𒌆]]  
+42. [[𒆪]] tukul tochar 𓍱𓋴𓂋𓌕 𓌖𓂚𓉻 τόξε weapon [[𒆪]] ∼ Tuch [[𒌆]]  
 43. [[𒇻]] UDU goat/gut, LU lamm  
 41. [[𒍥]] ZID 𓈙𓇋𓆓𓏏𓈓 cjésta це́ста [[dough]] ≠ [[seed]] [[𒍣]]  
 44. [[𒋠]] SÍG Zeug,silk…  
@@ -57,7 +57,7 @@ Like in the revised view about the Egyptian equivalents, most if not all signs h
 50. [[𒄩]] KU6 coy [[𒄩]] KUD cod [[𓊠]]𓂝𓏏[[𓆛]] fish suffix!  
 51. [[𒍑]] -UŠ -ton **male** suffix vs [[𒊩]]- prefix  
 
-[[𒋻]] SILA calla street ⋍ 𒐀  
+[[𒋻]] SILA calla street ∼ 𒐀  
 [[𒉆]] NAM- (abstract prefix) [[𓅓]] im- -ing -ment -ness  
 
 the akkadian loan gušūru is almost certainly derived from ǧeš-úr meaning something like “wooden base, basis” and demonstrates that in this case ǧeš- wood has the function of a pronounced(!) classifier, i.e. ‘wood’.  

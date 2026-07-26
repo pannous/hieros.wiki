@@ -11,7 +11,7 @@
 [[𒀀]] mû / [[bu]] as article  
 [[𓄣]] -men ment  
 [[𓏠]] men  
-[[𔒅]] ma ⋍ 𔒄 ma = 𔒃 MA 𔘅 ma2?  
+[[𔒅]] ma ∼ 𔒄 ma = 𔒃 MA 𔘅 ma2?  
 [[𔖶]] male man 𔖭 mono 𔖮 MINUS 𔗄 mille 𔗘 𔖻 mi 𔑿 mu 𔑾𔒀𔒁  
 [[𐙁]] MA mun 𔓬 #MONS ⇔ 𒊩 MUNUS feminine [[gender]]  
 [[𐀔]] ma  
@@ -22,19 +22,19 @@
   	म 	ṃ 	 𒌝 -um -on -ma suffix 𐙁 => n ñ … 𒈠  
 
 𓉧 ⲙⲁⲛ- ⇔ 𒉆 NAM  
-𓅓 gerund locative, mason maison 𓉔 ⋍ mansion manzil@AR 𓉧 ⲙⲟⲛⲏ < ⲙⲁ ⲛⲟⲩⲱϩ > מָעוֹן ma'ón  
+𓅓 gerund locative, mason maison 𓉔 ∼ mansion manzil@AR 𓉧 ⲙⲟⲛⲏ < ⲙⲁ ⲛⲟⲩⲱϩ > מָעוֹן ma'ón  
 
 
 𔖻 𔑺:𔑾 𔑻:𔑿 𔓴:𔗾 𔔱:𔕄 𔖚:𔖛(oMEGA 𔖙)  
 
-[[gunu]] 𒍦 ⋍ 𒀾 ⋍ 𒑓 ⋍ [[𒆦]] ⋍ 𒍩  ⇔ 𒋗 šu 𒀼  ⇔ [[šešig]] [[tenu]] [[nutillu]]  
+[[gunu]] 𒍦 ∼ 𒀾 ∼ 𒑓 ∼ [[𒆦]] ∼ 𒍩  ⇔ 𒋗 šu 𒀼  ⇔ [[šešig]] [[tenu]] [[nutillu]]  
 
 𒋾 TI	 •Tink 𜏂𜐶𜎦 tãk[[ma]] takme “life”  
 𓋹 •Zink > կյանք   kjankʰ > [[sank]] > ⲱⲛϧ ˢōnx ⲱⲛϩ  
 
 
 
-[[ⲙ]] μαι ⋍ moi verb suffix ( < [[mir]] )  
+[[ⲙ]] μαι ∼ moi verb suffix ( < [[mir]] )  
 
 -ma greek noun suffix: aroma asthma coma comma enigma drama glaucoma lemma schema plasma trauma…  
 -ma ᵐ universal noun suffix  
@@ -104,7 +104,7 @@ Some known (and tentative) examples:
 σχῆμα schein/schön => appearance  
 στράτευμα Streit => strategem (army)  
 στερέωμα [steh](𓊢)reo 𓊢 => steadfastness  
-χρίσμα crys⋍gloss crysma=an anointing / make glossy,shiny,...  
+χρίσμα crys∼gloss crysma=an anointing / make glossy,shiny,...  
 πτύσμα spit => spittle  
 πόμα boire => a drink  
 ποίημα   a thing made  
@@ -141,14 +141,14 @@ As prefix
 μεθύσκ toxic => metaxa (make drunk)  
 μεγαλύν [gal](gal)<[gvr](kur) => megalo, magnify  
 μάχαιρα Schere/sword => Machete √cut  
-μάκελλον ⋍carne/⋍sell? => market  
+μάκελλον ∼carne/∼sell? => market  
 Μακεδονία [getae](Getae) => Macedonia (ma semitic: Land(of))  
 μακαρίζ care/glad => blessed  
 μαθητεύ tutor? => make disciples  
 
 𓐍 𓋴 𓆑 𓏏 𓍚 | punishment | муҷозот [mu](ma)jozot сазо (sazo) ҷазо (jazo) (chastise)  
 
-ma- Austronesian verb prefix (vs -ín sipsipín ⋍ sippen ) mit- (with)  
+ma- Austronesian verb prefix (vs -ín sipsipín ∼ sippen ) mit- (with)  
 magrasa greasy (from Spanish < crassus)  
 makita  mak.ⲓⲁⲧ⳼ ido 𓌻 𓂋 𓏏 𓏮 𓁹 𓁹 matá (gucken)  
 marinig, (makiníg) ma.hearing ma.sense  
@@ -206,7 +206,7 @@ mother < ma.eidher 𐌰𐌹𐌸𐌴𐌹 aiþei ma.Eide alte eit äiti 𐌀𐌕�
 𓊿 غَرْب ḡarb qərb غرب ğarb ғарб ġarb  garp  
 𓅆 [[ma]][[ga]]rabe مغرب maǧréb ምዕራብ məʿrab מערבֿ m (mayrev)  
 
-Affirmative ma⋍mit  
+Affirmative ma∼mit  
 [me](ma)[[gal]]o vs [pi](不)colo ?  
 měi 每 vs 没 meí 末 mò  
 
@@ -240,7 +240,7 @@ which led to latin reading:
 	ⲙⲉⲧⲁⲗⲟⲩ 	 f. time of youth,youthfulness  
 	ⲙⲉⲧⲣⲉϥϧⲁⲧⲉⲃⲁⲗⲟⲩ 	 m. child-slaying !!  
 ⲙⲉⲧⲁⲧⲁⲙⲁϩⲓ 	 f. uncontrolled-ness, incontinence  
-ⲁⲙⲉⲧⲣⲏⲧⲏ ↔ ⲁⲙⲉⲧⲣⲏⲧⲟⲥ 	 immense ⋍ aiⲯmetros +++  
+ⲁⲙⲉⲧⲣⲏⲧⲏ ↔ ⲁⲙⲉⲧⲣⲏⲧⲟⲥ 	 immense ∼ aiⲯmetros +++  
 ⲁⲙⲉⲧⲣⲏⲧⲏⲥ ↔ ⲁⲙⲉⲧⲣⲏⲧⲟⲥ 	 immense  
 ⲁⲙⲉⲧⲣⲏⲧⲟⲥ 	 🇬🇷 adj. unmeasured,unmeasurable, immense, unnumbered,countless, exhaustless  
 ⲁⲙⲉⲧⲣⲏⲧⲏ , -ⲏⲥ 	 same meaning  

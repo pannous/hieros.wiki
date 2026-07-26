@@ -331,7 +331,7 @@ Animals:
 
 𜞣 grains 𓂋 𓇠 𓌽 𓌾 𓌿 𓍀  
 
-𜞦 𜞧 𜞨 𜞩 𜞪 𜞫 𜞬 𜞭 flowers 𓆸 ⋍ 𓆹  
+𜞦 𜞧 𜞨 𜞩 𜞪 𜞫 𜞬 𜞭 flowers 𓆸 ∼ 𓆹  
 
 𜟢 •li leaves vs linden 𜐘 𜐙 •li !  
 

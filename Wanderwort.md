@@ -1,4 +1,4 @@
-Wandering loanword = Wanderwort ⋍  
+Wandering loanword = Wanderwort ∼  
 Cultural trade word = Kulturwort  
 
 # Wanderwort
@@ -94,7 +94,7 @@ some prominent examples are:
 𒉡𒊏𒋾 (/nurati-/) “pomegranate”  Hittite  Persian نار nâr انار anâr анар ھەنار henar अनार anār 榴 *m·ru OC  
 𒉡𒌫𒈠  nurma ⇔ Akkadian 𒄑𒈢𒆳𒊏 /armannu/  ሩማን (ruman), ሮማን (roman) رُمَّان m (rummān) רימון \ רִמּוֹן (rimmṓn), Punic *𐤓𐤌𐤍* (*rmn* /rimmūn/) and Aramaic רִימֹּונָא / רִמֹּונָא (rimmōnā) / רוּמָּנָא / ܪܘܡܢܐ (rummānā)  
 𒉡 𒌫𒈠  nurma ⇔ Akkadian 𒇻𒆸𒌅 (/lurmû, lurimtu, lurinnu/ “pomegranate”  Ugaritic 𐎍𐎗𐎎𐎐 (lrmn, “pomegranate”  
-𓈖 𓉔 𓏮 𓌴 𓁹 𓄿 𓄿 𓈒 𓏥 | pomegranate  | ⋍ nHmair > 𐎍𐎗𐎎𐎐 (lrmn, “pomegranate” ⲗⲉϩⲙⲉⲛ (lehmen) ⇔ lemon, ᴺorange  
+𓈖 𓉔 𓏮 𓌴 𓁹 𓄿 𓄿 𓈒 𓏥 | pomegranate  | ∼ nHmair > 𐎍𐎗𐎎𐎐 (lrmn, “pomegranate” ⲗⲉϩⲙⲉⲛ (lehmen) ⇔ lemon, ᴺorange  
 𓇋 𓈖 𓉔 𓏠 𓆭 | pomegranate (tree and fruit) | #jnhmn > ϩⲉⲣⲙⲁⲛ (herman, Sahidic) ⲉⲣⲙⲁⲛ (erman, Bohairic) Demotic hrnt  
 𓇋 𓆛 𓈖 𓉔 𓅓 𓂝 𓈖 𓏮 𓆭 | pomegranate (tree and fruit) | (jnhmn /alhammān/)  
 
@@ -115,7 +115,7 @@ some prominent examples are:
 𓐍 𓃀 𓈖 𓏏 𓏮 𓀀 | criminal | εγκληματικός εcrimãticos < εcribnãticos  
 𓃀 𓈖 𓏏 𓏮 𓀀 | criminal | bandit  
 
-𓇋 𓈖 𓂝 | chin | ចង្កា jonggaa ⋍ chin çənə чана čana סַנְטֵר santér 𒅾 sum چەناگە çenage ჩენგე čenge zenî Kinn ຄາງ khāng ⇔ 𒂅  
+𓇋 𓈖 𓂝 | chin | ចង្កា jonggaa ∼ chin çənə чана čana סַנְטֵר santér 𒅾 sum چەناگە çenage ჩენგე čenge zenî Kinn ຄາງ khāng ⇔ 𒂅  
 
 # [[fruit]]
 𓉐 𓂋 𓏏 𓏯 𓌾 𓏥 fruit פירות peyrót פְּרִי pri 𐎔𐎗 pr pear pr.ma plum फल phal [[𓍁]]𓂋𓏏 ផ្លែឈើ phlae 𓈖𓊪𓂋𓇋𓀭 grain [god](EN)  
@@ -160,7 +160,7 @@ Turkish kodak “home”
 
 
 𓇋 [𓆛](𓆛) 𓈖 𓋴 𓏏 ᵛanisette [anise](https://en.wiktionary.org/wiki/anise#Translations) vs :  
-𓊹 𓌢 𓈖 𓏏 𓂋 𓊸 incense ⋍ inSenther 薫香 くんこう kunkō խունկ xunk 香 xiāng ⇔ Ginger 姜 jiāng  
+𓊹 𓌢 𓈖 𓏏 𓂋 𓊸 incense ∼ inSenther 薫香 くんこう kunkō խունկ xunk 香 xiāng ⇔ Ginger 姜 jiāng  
 𓇔 𓌽 [sugar](https://en.wiktionary.org/wiki/sugar#Translations) (su'ger: Süd-Gerste = southern barley/grains)  
 𓇓 𓇗 sesame 𐀭-𐀭-𐀔 sa-sa-ma σησάμη שושמא šūššmā שומשומא šumššumā  
 𒃻𒈦𒌑𒈬 /šamaššammū/ 𒊭𒈦𒌑𒈨 /šamaššammi/ 👍  “oil plant” compound of 𒉌 (/šaman/ “oil” and 𒌑 (/šammu/ “plant”. ⇔ 𓅘 𓎛 𓇳 𓎛 𓏊 𓏥 (sesame) oil  🌣 ☼ Samas=Sun  
@@ -170,7 +170,7 @@ Turkish kodak “home”
 [𓅬](𓅬) Ganter 𓋴𓏠𓈖𓅭 Gans Ganza Gwaz goose …  
 [𓄛](𓄛)[𓄜](𓄜) deer [der](der) θηρίον/Tier/deer/δέρμα/derma/עוֹר/тиреtire/leather  
 
-𓇋 𓃀 𓎛 𓄑 𓏤 ivory   𓇋:i 𓃀:bv 𓎛:hair 𓏤:y ibhairy⋍ivory  
+𓇋 𓃀 𓎛 𓄑 𓏤 ivory   𓇋:i 𓃀:bv 𓎛:hair 𓏤:y ibhairy∼ivory  
 𓍋 𓃀 𓅱 𓌟 ivory  𓍋:e… 𓃀:bv 𓅱:wr [𓌟](𓌟):?  
 𓋴 𓃀 𓂧 𓈒 𓏥 [schwarz](schwarz) سَوْدَاء sawdāʾ svartur შავი šavi[de] שחורה \ שְׁחֹרָה sh'khorá سیاه siyâh сьӧд sʹöd  
 𓋴[[𓐠]]𓄿𓉔𓅱𓏏 serpentine!  
@@ -221,7 +221,7 @@ Wanderwords not directly familiar to the English ear:
 𓊃𓈖𓆑𓅱𓂐 δanu ⇔ dyn.astie damn dam=blood@SEM ⇔ Adam [[man]]  
 𓊃𓈖𓆑𓅱𓂐 хун xun xuèn 血 цӏий čʼɪɪ̆ jini  хун xwên خون khun 𐭧𐭥𐭭 goni ⇔ [[gene]]sis цус 心 KIN ♡  
 𓇋 𓌻 𓂋 𓄔 | be deaf | 𓌻 care ⇔ ⲕⲁⲩⲣⲓ ⲕⲟⲩⲣ ! کر kar kurt xordu ყრუ q̇ru kuuro глух gluh глухі́ hluxí kuulovammainen  
-𓇋 𓌻 𓂋 𓄔 | be deaf | 𓌻 care ⇔ ⲕⲁⲩⲣⲓ ⲕⲟⲩⲣ кар  חֵירֵשׁ kheresh کھڕ khirr @Kurd gehörlos (PSM) κωφός  ⲣ⋍ωφ phr ?  
+𓇋 𓌻 𓂋 𓄔 | be deaf | 𓌻 care ⇔ ⲕⲁⲩⲣⲓ ⲕⲟⲩⲣ кар  חֵירֵשׁ kheresh کھڕ khirr @Kurd gehörlos (PSM) κωφός  ⲣ∼ωφ phr ?  
 𓇋 𓌻 𓂋 𓄔 | be deaf | 𓌻 care ⇔ kerr, guhgiran Latvian: kurls kurčias kurt xordu > sord (ab)surd  
 𓐍 𓊪 𓂧 𓅱 𓄹 𓏥 | buttocks | •qphadvr >  चूतड़ cūtaṛ कटि kaṭi مَقْعَدَة কটি koti күт küt *köt* [[ma]]kat [[ma]]qʿada  
 

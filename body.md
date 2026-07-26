@@ -14,7 +14,7 @@
 
 𒁁 ≈ 𓏱 µbody muerty (jambi)  
 
-𓏱 mwt ≠ 𒌀 mit 𓌕 ⋍ 𒁁 ⋍ 𒍗 ⇔ dead [[body]]  
+𓏱 mwt ≠ 𒌀 mit 𓌕 ∼ 𒁁 ∼ 𒍗 ⇔ dead [[body]]  
 
 # 𓃀 Gebein
 𒋢𒁇 skin & bone "body"  
@@ -40,7 +40,7 @@ wassina- (a body) Wesen
 
 𓆓 𓏏 𓏤 | body, … | 身体	shēntǐ 生 shēng	  ⇔ status:  
 𓆓 𓏏 𓏤 | body, image, bodily form (statues) | ⇔ 𓏏 𓅱 𓏏 𓀾 tattoo, state, statue, statute 𓏏 𓇋 𓏏 𓂇 title  
-𓆓 𓏏 𓏤 | self | Sst⋍selbst 𓆓 𓆑 / 𓆓 𓋴 / 𓆓 𓊃  
+𓆓 𓏏 𓏤 | self | Sst∼selbst 𓆓 𓆑 / 𓆓 𓋴 / 𓆓 𓊃  
 
 𓂝 𓏏 𓄹 | limb, member (of body) |  
 
@@ -65,6 +65,6 @@ wassina- (a body) Wesen
 [𓄥](𓄥) σῶμα sôma “body”  
 [[𒋢]]𒈬    soma my body  
 𒍮𒊒 zum-ru •somar “body”  
-𒍮𒊒 zum-ru •somar (mar⋍mere⋍μέρος méros [[part]] > body )  
+𒍮𒊒 zum-ru •somar (mar∼mere∼μέρος méros [[part]] > body )  
 
 # [[BODY-PARTS]]

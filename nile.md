@@ -23,12 +23,12 @@ Other names:
 
 If biblical Pishon is identical to the Nile and there exists a phonetic connection to 𓎛 𓊪 𓈘 / 𓎛 𓂝 𓊪 𓈗 there are two explanations:  
 
-1. 𓎛 𓊪 𓈘 has to be read in reverse, as was the case with King names: 𓈘 𓊪 𓎛 Piḫoⁿ ⋍ Pichon ⋍ Pishon  
+1. 𓎛 𓊪 𓈘 has to be read in reverse, as was the case with King names: 𓈘 𓊪 𓎛 Piḫoⁿ ∼ Pichon ∼ Pishon  
 2. 𓎛 𓂝 𓊪 𓏮 𓈘 has to be analyzed with regional prefixes and suffixes:  
  a. [Ha](ה) being a semitic article, as also used in Hiddekel •[Ha](ה)Dicle < Tigriˢ ☑  
  b1. The unexplained 'shon' in _may_ be a combination of endings 𓏮 𓈘 -s -on similar IE noun markers  
- b2. The unexplained 'shon' in Pishon _may_ be a phonetic component 𓈘 ⋍ 水河 shuiⁿ ⋍ 江 gong Ganges kong jiang shon  
-  𓈙 ⋍ 𓏯 𓈘 𓈇 ☑ !?  
+ b2. The unexplained 'shon' in Pishon _may_ be a phonetic component 𓈘 ∼ 水河 shuiⁿ ∼ 江 gong Ganges kong jiang shon  
+  𓈙 ∼ 𓏯 𓈘 𓈇 ☑ !?  
 
 Pishon ⇔ one of these forms for [[fish]] :  
 𓃀 𓋴 𓆝 | bury | •fish ⇔ Fuß basket pisces *ɸēskos* ψάρι Fischerei ⇔ *piťa* (“food”), Sanskrit पितु (pitu, “food”)  

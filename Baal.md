@@ -1,4 +1,4 @@
-𓋏 Ba’at Bat 𓆤  [[𒂗]] ⋍ 𒉺𒋼𒋛𒃻 Patesi 
+𓋏 Ba’at Bat 𓆤  [[𒂗]] ∼ 𒉺𒋼𒋛𒃻 Patesi 
 
 𓋏 Ba’at Belet beloved belived Belit Polit- 𓅒 𓆥 paladin @ Palace 
 
@@ -18,7 +18,7 @@
 
 𒁁𒈝 BE.LUM Baal 𓎟 ᵇALL bowl 𓎟 ᵏALL [[𒆰]]𒆳  
 
-[[𒂗]] ⋍ 𒉺𒋼𒋛𒃻 Patesi ≈ [[puzur]] > pa'ria > [[𒂗]] Baal  
+[[𒂗]] ∼ 𒉺𒋼𒋛𒃻 Patesi ≈ [[puzur]] > pa'ria > [[𒂗]] Baal  
 
 𒁁𒉌 bar.ni > prince > be.eli baal bel  
 
@@ -41,7 +41,7 @@
 
 lord ⇔ [[en]] 𒂗  
 
-[[𓆤]] | king of Lower Egypt | ⲃⲁⲥⲓⲗⲉⲩⲥ ⋍ bee.lower/rex ⇔ Baal  
+[[𓆤]] | king of Lower Egypt | ⲃⲁⲥⲓⲗⲉⲩⲥ ∼ bee.lower/rex ⇔ Baal  
 
 𒁈 BÁRA preike(stuhl) 𒉺𒊩𒆠 pa-rak-ki preachers-throne-dais > [[Baal]]  
 

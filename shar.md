@@ -20,7 +20,7 @@
 𒐼 𒀸𒐼 𒎗 𒃻 𒋩 𒉻 ŠAʳ šar Ašur Assur Ashur Assyr 𒀸𒃻 aš.šá® 𒃻 GAR  [[𓆰]]  
 𒋩 ŠUR SUR 𒀸𒐼 šá 𒀸𒃻 [[𒃻]] GAR  
 𒊸 ŠAR₂ SHAR2 𒊺 SHE 𒉻 ŠUK  
-𒈗 ⋍ 𒊐 [[shar]] ≈ [[𒃲]] + [[𒇽]] 𓅨
+𒈗 ∼ 𒊐 [[shar]] ≈ [[𒃲]] + [[𒇽]] 𓅨
 
 𓇼𓇔 "Kings Star" Sirius ≈ Shar-i-Sharu [[Shar]]  
 
@@ -30,7 +30,7 @@
 
 [[𒎙]] ≈ 𜑹𜎄𜏳 Puzur ≈ [[𓄂]] Parter Perser bassileo [[𓆤]]  (orthography 2100 BC)  
 [[𒎙]] [[puzur]]₃ [[man]]/[[shar]] king ⇔ 𒌋𒌋 Ba'al "god" (𐏎), "king" (𐏋)  (late orthography)  
-[[𒂗]] ⋍ 𒉺𒋼𒋛𒃻 Patesi  
+[[𒂗]] ∼ 𒉺𒋼𒋛𒃻 Patesi  
 [[𒂗]] in 𒅤𒊭  Puzur PÙ.ENZI.ša® (orthography 2100 BC)  
 
 
@@ -60,8 +60,8 @@
 𓇓 𓈞 𓏏 ⲟⲩⲣⲱ shariš(a) ♀  
 
 𒋢𒄊 su-gìr > shar 𓇓 𓂋  
-𓇓 𓏏 𓈖 ⋍ 𓇓 𓈖 𓂋 / 𓇓 𓈖 𓎡 𒋢𒄒;𒋢𒌦𒄊;𒋢𒌦𒆠𒅕;𒋢𒌦𒆠𒅁;𒋢𒌦𒆠𒄒  
-𓇓 𓏏 𓈖 ⋍ 𓇓 𓈖 𓂋 / 𓇓 𓈖 𓎡 sunki; zunki; su-kip; su-un-gìr; su-un-ki-ir; su-un-ki-ip; su-un-ki-kip king congir  
+𓇓 𓏏 𓈖 ∼ 𓇓 𓈖 𓂋 / 𓇓 𓈖 𓎡 𒋢𒄒;𒋢𒌦𒄊;𒋢𒌦𒆠𒅕;𒋢𒌦𒆠𒅁;𒋢𒌦𒆠𒄒  
+𓇓 𓏏 𓈖 ∼ 𓇓 𓈖 𓂋 / 𓇓 𓈖 𓎡 sunki; zunki; su-kip; su-un-gìr; su-un-ki-ir; su-un-ki-ip; su-un-ki-kip king congir  
 𓇳 sun-king RA-Moses son of …  
 
 [[𓀻]] chair 🪑 •sher 𒊭 ša ⇔ 𓊨 seat < seabt ⇔ 𓋴 𓃀 𓇼 𓏤 specialist sophist sophia  

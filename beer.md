@@ -35,7 +35,7 @@
 𒄯𒈝𒆳𒅆𒅗𒊑 	beer foam  
 
 𒅆𒅗𒊒 ši-ka-ru ⇔ шар айраг shar airag  
-𒅆𒅗𒊑 ši-ka-ri 𒁉 šikaru™ ⋍ 𓎛 𓏘 𓏏 “beer”  scirp > sirup  
+𒅆𒅗𒊑 ši-ka-ri 𒁉 šikaru™ ∼ 𓎛 𓏘 𓏏 “beer”  scirp > sirup  
 
 𒅆𒅗𒊒 	…ka-ru գարեջուր gareǰur cerveza “beer”  
 

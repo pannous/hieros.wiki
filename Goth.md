@@ -23,7 +23,7 @@ The 'schütt' reading is very strong
 In Coptic Egypt we find another strong roots Q-B kippen (tilt/tip/dump)  
 𓈎 𓃀 𓏂 𓇯||wild fowl|aquatair  
 𓈎 𓃀 𓏂 𓈗||pour a libation (to)|  
-𓈎 𓃀 𓏂 𓈗||(v. trans.) pour out (water)|qub ⋍ kippen ⇔ kübel cup ...  
+𓈎 𓃀 𓏂 𓈗||(v. trans.) pour out (water)|qub ∼ kippen ⇔ kübel cup ...  
 𓈎 𓃀 𓏲 𓏁 𓈗 𓊡 𓏪||cool breeze|qubu / quvl vent +++ ENDE ⇔ kühl, Kübel  
 
 𓃂||pure, purify oneself, bathe, cleanse, purification, purity|pure, pour  
@@ -36,28 +36,28 @@ D60+	𓃂 pour pur(e) 𓃂 #WAB™ kipp vs 𓃂 schenk (shank;) 𓄐
 
 𓅱 𓂧 𓎛|WATER++|pour out, pour off|  
 𓅱 𓂧 𓎛||pour out, pour off|out-her ← water / ⇔ schütt, gush/giess  
-𓅱 𓂧 𓏴 𓂡|put|lay (a fire), appoint as, be bent on (a purpose)|µXend ⋍ bent -  
+𓅱 𓂧 𓏴 𓂡|put|lay (a fire), appoint as, be bent on (a purpose)|µXend ∼ bent -  
 
-𓇋 𓄿 𓂧 𓏏 𓏯 𓅪  𓏥||intruders    -vål|fatals? / ⋍fetch:net  
+𓇋 𓄿 𓂧 𓏏 𓏯 𓅪  𓏥||intruders    -vål|fatals? / ∼fetch:net  
 𓇋 𓄿 𓂧 𓏏 𓏯 𓇲||dew, pouring rain, pestilence, affliction, influence|Wattal tal=dew@HEB! / Vässt ⇔ Wasser Pest / Wässer / ← /  dew (as covering vegetation): dew.  
 𓇋 𓄿 𓂧 𓏏 𓏯 𓈗||influence|ƒ? / ⇔ Festung?  
 
-𓎛 𓎘 𓏌 𓂝||pour out|? ⋍curve? / schwuituro ⋍ schütt OK ^^ / //////////////  
-𓎘 𓎛 𓏌 𓂝||pour out, pour off|swappour / swapp ++ / whiHuro ⋍ wässer? / ←1/>  
+𓎛 𓎘 𓏌 𓂝||pour out|? ∼curve? / schwuituro ∼ schütt OK ^^ / //////////////  
+𓎘 𓎛 𓏌 𓂝||pour out, pour off|swappour / swapp ++ / whiHuro ∼ wässer? / ←1/>  
 𓋴 𓏏 𓏏||pour (water)|schütt ++ / shoot  
 𓋴 𓎡 𓎝 𓄡 𓏏 𓏤||pour out one's heart|^^schütte ... ⇔ scorn!?' / scourge  
 
 
 𓏂 𓈗||pour a libation (to)|gießen? ⇔ gush vs schütt / kippen: ⇔ qubu:  
-𓏂 𓈗||cold water|⇔ qubu ⋍ cool | gießen? ⇔ gush vs schütt / kippen: ⇔ qubu:  
+𓏂 𓈗||cold water|⇔ qubu ∼ cool | gießen? ⇔ gush vs schütt / kippen: ⇔ qubu:  
 D25 𓂏  goth : Gosche, gossib, gash 口 kǒush gloth soth⇔say  
 D26	𓂐 pour sp(R)it  𓂐  
 D27 𓂑 𓂒 bust 𓃀𓏏𓄹 ⇨ brustits 𓏏𓏏  
 --  
-𓎡 𓆑 𓂡||strip away (of sail), clear (of sky), gather (flowers)| kaftha ⋍ gather ⋍⋍-clear  
+𓎡 𓆑 𓂡||strip away (of sail), clear (of sky), gather (flowers)| kaftha ∼ gather ∼∼-clear  
 𓎡 𓆑 𓋳||strip away (of sail), clear (of sky), gather (flowers)|cuft ⇔ cut vs cover / (un--)cover as F/V ⇔ Malta  
 𓎡 𓆑 𓄖 𓏛||strip away (of sail), clear (of sky), gather (flowers)|  
-𓎡 𓆑 𓇋 𓇋 𓋳||strip away (of sail), clear (of sky), gather (flowers)|⋍gather  
+𓎡 𓆑 𓇋 𓇋 𓋳||strip away (of sail), clear (of sky), gather (flowers)|∼gather  
 𓎡 𓆑 𓄿 𓄖 𓂻||strip away (of sail), clear (of sky), gather (flowers)|  
 𓎡 𓆑 𓄿 𓄖 𓋳 𓂡||strip away (of sail), clear (of sky), gather (flowers)|  
 
@@ -77,7 +77,7 @@ D27 𓂑 𓂒 bust 𓃀𓏏𓄹 ⇨ brustits 𓏏𓏏
 𓇋 𓆛 𓈖 𓈎 𓂷 𓂡||unite (the Two Lands), collect, gather together|  
 𓇋 𓆛 𓈖 𓈖 𓍢 𓏥||cordage (of ship)|'innen: / leinen = lines  
 --  
-𓇋 𓈖 𓅓 𓂝||(int.) who ?|phthn ma ⋍ whon '?' VS / fthin who? / sein who? / ein phro? / ien who? / ←  
+𓇋 𓈖 𓅓 𓂝||(int.) who ?|phthn ma ∼ whon '?' VS / fthin who? / sein who? / ein phro? / ien who? / ←  
 𓇋 𓈖 𓈎||unite (the Two Lands), collect, gather together|iunique ? +++ ←  
 𓇋 𓈖 𓈎 𓂘||unite (the Two Lands), collect, gather together|  
 𓏲 𓂧 𓎛 𓀜||pour out, pour off|outer  

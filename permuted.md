@@ -66,11 +66,11 @@ An extended class is permutation
 
 𒆪𒁕𒉡 ku-da-nu “mule” kudna kunga 𓉻 𓂸 𓃘 ⇔  𒁕𒉡𒆪  da-nu-ku donkey permuted  
 
-𒉌𒋝 	ni-šik | bite | ⇔ šikni δάκνω dáknō  ( [[𒌨]]𒌆 TÚG ⋍ dog 𓃡 ) ⇔ suck ! +++  
+𒉌𒋝 	ni-šik | bite | ⇔ šikni δάκνω dáknō  ( [[𒌨]]𒌆 TÚG ∼ dog 𓃡 ) ⇔ suck ! +++  
 
 kernel : nukleus 𓂋 semi-permutation because n.𓂋 𓂋.n is atomic  
 
-𓂧 𓎼 𓇋 𓇋 𓏏 𓀃 𓅭 dugyt ⋍ duck™ drake 𓅭 اردک ordak 𓇳𓅭 itik  
+𓂧 𓎼 𓇋 𓇋 𓏏 𓀃 𓅭 dugyt ∼ duck™ drake 𓅭 اردک ordak 𓇳𓅭 itik  
 
 𒆠𒈤𒄷 	ki-maḫ-ḫu “tomb” ⇔ መቃብር mäḳabr makaber مقابر maqâbir قَبَرَ qabara “to bury”  permuted  
 

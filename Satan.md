@@ -3,7 +3,7 @@
 
 𒆳
 
-𓊃 𓏏 𓐮 𓇿 𓈉 𓀀 𓏼 | Setian | Sudanese Ta-setis “Nubians” Satans ⋍ Opponents  
+𓊃 𓏏 𓐮 𓇿 𓈉 𓀀 𓏼 | Setian | Sudanese Ta-setis “Nubians” Satans ∼ Opponents  
 𓋴 𓄝 𓅂 𓌙 𓀀 | Asiatics | A'Siatan ≠ Schotten scots  
 𓄝 𓏏 𓅂 𓌙 𓀀 𓅱 𓉐 | Asiatics | aSiatics A'Siaten  
 
@@ -27,7 +27,7 @@
 𓉿 𓅓 𓏏 𓁐 | Asiatic woman | Dames.kure? ++<<  
 𓉿 𓉿 𓂋 𓏤 | the two leaves of the door |  
 
-𓋫 𓈗 | pour (water) | ⋍gush?  
+𓋫 𓈗 | pour (water) | ∼gush?  
 
 𓋫 𓏏 𓅂 𓏥 | Asiatics |  
 𓋫 𓏏 𓏏 𓅂 𓌙 𓏪 | Asiatics |  

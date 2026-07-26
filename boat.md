@@ -32,7 +32,7 @@ log  𓆭 𓆮 󳽷
 raft * 800.000 ? Rafts using bamboo, logs or reeds  
 Kayak (hide over wooden frame) • 11 ka Ahrensburg, Husum, northern caribou hunt  
 Canoe Pesse 8040 BC Netherlands, Monoxylons Neolithic Egypt, Dufuna Canoe Nigeria 6000 BCE  
-log boat ≈ dugout canoe Indians * ⋍ 12,000 ya ? need advanced tools, like axes, adzes and chisels  
+log boat ≈ dugout canoe Indians * ∼ 12,000 ya ? need advanced tools, like axes, adzes and chisels  
 plank boat 𓊠 𓊟  
 hull boat  
 [[row]] boat 𒅆𒊒 ⇔ 𓐑 𓏏 𓊤 𓊥 𓊦 𓄢  
@@ -60,12 +60,12 @@ Kahn 𓎛 𓂝 𓅱 [[𓊞]]𓏥  кема kemə Kahn გემი ɡɛmi @𓆎(
 
 𓄿 𓏏 𓊪 𓇋 𓇋 𓏏 𓀋 | cargo | ad.phoid ⇔ φόρη [[port]] @ [[boat]] πορθμεῖον porthmeîon  
 
-𓅓 𓆞 𓄿 𓊛 | a boat | µButa ⋍ ein boat ⇔ barge βάρκα πλοίο⋍Floß ferry φέριμποτ! pot  
+𓅓 𓆞 𓄿 𓊛 | a boat | µButa ∼ ein boat ⇔ barge βάρκα πλοίο∼Floß ferry φέριμποτ! pot  
 
 𓎡 𓄿 𓇋 | boat (of Nubian type)  | qarib : boat Per qareb  ⇔ σκάφος shipper σχεδία  
 𓎡 𓄿 𓇋 | boat (of Nubian type)  | κρουαζιέρα cruise σαλτσιέρα salz?  
 
-𒆠𒌅 kar'tu ⋍ qarib  
+𒆠𒌅 kar'tu ∼ qarib  
 𒆠𒌅 (processional) boat  
 ⇔  
 𒆠𒌅 kitu  𒆤 kid  

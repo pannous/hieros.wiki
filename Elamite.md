@@ -472,7 +472,7 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 𜐩 ≈ 𜐫 in  
 𜎺 ḫa 𒆳 KUR [[𒄯]] Ḫar Ḫur UR  
 𜓘 šo 𜓗 šu šar شهر šahr < sahar 𓊖 e.g. shahr-e sukhteh  
-𜓘 šo 𜓗 šu [[𒊮]] ŠÀ ⋍ [[𒁲]] SA2 šar SAR 𒊬 < car < [[Kar]] [[KUR]] 𓊖 𐊨 𐘾 𐀏 𔕆 𔕇 𔕈 𐙝 𐙟 𒆠 KI®  
+𜓘 šo 𜓗 šu [[𒊮]] ŠÀ ∼ [[𒁲]] SA2 šar SAR 𒊬 < car < [[Kar]] [[KUR]] 𓊖 𐊨 𐘾 𐀏 𔕆 𔕇 𔕈 𐙝 𐙟 𒆠 KI®  
 𜓘 šo 𜓗 šu šar 𒄭 ŠAR₂ ⇔ ŠARA 𓇳 [[sun]] 𒊹	 ŠAR₂ 360 1 year = 1 sun  
 𜓘 šo 𜓗 šu šar vs •thur 𜏧 𜏂 𜏏 𜏝 𜏨 𓈇 town [[𒁲]] DI!  
 𜏊 ra URᵃ 𓊖 𜏋 𜓠 𜓠 𜒊 𒌷 𒌨 urban vs nagar
@@ -578,11 +578,11 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 𜎜 ≈ 𔒴 ≈ 𐊵 N @ Carian ≠ ψ Ψ [[9]]  
 𜎜 𜌗 𜒰
 𜑊 𜑋 𜑌 ni @ west ≈ 𜑍 𜑎 ni @ east  
-𜑊 𜑌 ⋍ 𓏠 𓈖 ni # numbers  
+𜑊 𜑌 ∼ 𓏠 𓈖 ni # numbers  
 𜑊 𜑋 𜑌 𜑍 𜑎 ni naós ⇔ 𐀝 nu 𐘯 NU  
 𜑊 𜑋 𜑌 𜑍 𜑎 nit [[𒎎]] NI+IT •nit 𓇋 𓈖 𓏏 𓊌 ᵇint le'bint 𐎍𐎁𐎐𐎚 lbnt (stone)  
-𜑊 𜑋 𜑌 𜑍 𜑎 ναός naós monument (temple) ⇔ mansion 𓉔 ⋍ 𓉧 ≈ 𓏠 𓉔  
-𜑌 ⋍ 𓏠 ⋍ 𓈙 ⋍ 𓊌 stone  
+𜑊 𜑋 𜑌 𜑍 𜑎 ναός naós monument (temple) ⇔ mansion 𓉔 ∼ 𓉧 ≈ 𓏠 𓉔  
+𜑌 ∼ 𓏠 ∼ 𓈙 ∼ 𓊌 stone  
 
 𜐪 Nagar 𜐬 𜐫 𒈾 ⇔ 𜐩 Gar  
 𜒇 Nagar? 𜒇 𜓠 𜒄 𜒊 𜒆 𜒅 𜒉 𜒂 𜒃 𜒁 𜒈 ⇔ 𜐪  
@@ -594,7 +594,7 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 # L	𜐙	𜎇	?	𜏿	𜎫	𜓟
 𜎇 l la lane line lone 1  𜎇 la ⇔ 𐝁 lo 𐘁 ro row
 𜎫 li lines le'medaⁿ ⌘ 𒇻 LU'MAS 𒈦 ly lu lund land 𜏿 limit?  
-𜏻 le lentil li₃ Linse 𓎫 ⋍ 𜏵 𜏳 R  
+𜏻 le lentil li₃ Linse 𓎫 ∼ 𜏵 𜏳 R  
 𜏿 lü •liter 𜏻 le Leermaß 𜆄 
 𜏿 lu lund Länder 𓇾 land ⇔ 𜏻 le
 𜌽 𜌾 𜐘 𜐙 𜐖 𜐔 𜐕 𜐗 #li leaf  lib  ♡ ...
@@ -604,9 +604,9 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 𜓟 ≈ 𜏯 𜏰 𜏱 𜏲 << ?  
 
 # R	𜒋	𜏊	𜎢	𜏞	𜏵	𜏳
-𓂋 ⋍ 𓎫 ≈ 𜏳 𜏴 𜏶 𜏷 𜏵 𓇳 ir  
+𓂋 ∼ 𓎫 ≈ 𜏳 𜏴 𜏶 𜏷 𜏵 𓇳 ir  
 𜏵 𜏳 日 rì 𓇳  
-𜏵 𜏳 𓎫 𓂋 ⋍ 𓁹 iris 𓁹 iri ראה ra'á  
+𜏵 𜏳 𓎫 𓂋 ∼ 𓁹 iris 𓁹 iri ראה ra'á  
 𜏵𜅸	𜏳𜆓  𜏊𜀗  may just be shorthands for 𜐀𜅵 𜐁𜆻𜅹𜆝  [[rad]]
 𜒋 ri rise <> 𛸬 right ◿  ❯
 𜒋 𜒌 𜒍 𜒎 𜒐 ⇔ 𜔃 𐠤 re ≈ 𜓕𛸬 𓄚 𜂉 𓃔 rind 𓂋 𓈖 𓇋 𓇋 𓃒 "calf"  𓆶 (rare) ⇔ 𜔃 𐠤 re  牛 󵋷 🐄
@@ -616,7 +616,7 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 𜏞 ru 𓇶 𒄯   right (hand?)
 𜏞 𓄟 Ramses  𓄟 𓋴 𓇳  
 𜎢 𜎣 ru 𜎣@west  
-𜎢 𜎣 ρρρ pϱσ pros ⋍ plus + [[ρ]] 𐘁 𐝁 RO 𐘁 ur 𐀫 ᵖro pro  
+𜎢 𜎣 ρρρ pϱσ pros ∼ plus + [[ρ]] 𐘁 𐝁 RO 𐘁 ur 𐀫 ᵖro pro  
 𜎢 𜎣 ⇔ 𜎆 𒌋 𓇋 𓆑 f ver  
 𜎢 𜎣 𐀳 te® ⇔ [[ter]]… three [[3]]  
 𜏊 rad 𒋥·⨀  ≈ 𐃏 ?
@@ -647,7 +647,7 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 𜑷 šeя 𒁹 + 𒀸 + 𒁹 = 3  
 𜓘 šo 𜓗 šu sheep 𓋴 𓇋 𓎛 𓃶  šarīf شريف "noble" 𓈙 𓆑 𓏏 𓄆 σέβας 𓋴 𓃜 𓃛 ⲉⲥⲱⲟⲩ
 𜓘 šo 𜓗 šu šar شهر šahr < sahar 𓊖 e.g. shahr-e sukhteh  
-𜓘 šo 𜓗 šu [[𒊮]] ŠÀ ⋍ [[𒁲]] šar [[𒊬]] < car < [[Kar]] [[KUR]] 𓊖 𐊨 𐘾 𐀏 𔕆 𔕇 𔕈 𐙝 𐙟 𒆠 KI®  
+𜓘 šo 𜓗 šu [[𒊮]] ŠÀ ∼ [[𒁲]] šar [[𒊬]] < car < [[Kar]] [[KUR]] 𓊖 𐊨 𐘾 𐀏 𔕆 𔕇 𔕈 𐙝 𐙟 𒆠 KI®  
 𜓘 šo 𜓗 šu šar vs •thur 𜏧 𜏂 𜏏 𜏝 𜏨 𓈇 town [[𒁲]] DI!  
 𜓘 šo 𜓗 šu ša vs  •stadt  
 𜓘 šu 𜓗 𜏼 𜏃 su₂ 𒄮 sur₃ 𓇳 šure 𓇷 סהרא sahrā 𒌗 𒌓 𒄭 𒌓 semi ⵙ sol 𜏄 𜏇 Hˢ @ [[Byblos]]  
@@ -733,14 +733,14 @@ u sunki-k hatamti-k ...		"ich, der König von Elam, ..."
 # Possessiv pronouns
 1a. u₃-me von-mir ( LE u≠u₂ )  𒅇
 1b. u₃-pi of-I  
-1c. -i-pi-na ⋍ ip-na ⋍ upo o von I  
+1c. -i-pi-na ∼ ip-na ∼ upo o von I  
 2. nun nu-un ni-von  
 3. -r  𓆑 •ver for er  
 
 # Ich ego ( Elamite )
 𒅇 U3 [[ego]] ich in :  
 
-# we ⋍ me ( Elamite )
+# we ∼ me ( Elamite )
 𒅇𒉿 u₃-pi of-I ⇔ upon-I  
 𒅇𒈨 u₃-me of-me ( 𒅇 ego )  
 
@@ -826,9 +826,9 @@ Many signs have clear Egyptian counterparts without (used) cuneiform antagonists
 
 
 # NUMBER representation UNKNOWN in Linear Elamite, all non-cuneiform variants conjectures!
-1. 𜏌 ≈ 𒆠  •𜏌𜏳 ≈ 𒆠𒅕			 ki⋍ek  
-2. 𜎎 ≈ 𒈥 •𜏠𜏳 ≈ 𒈠𒅕  𒈥𒊏	 ma⋍man 𒌋𒌋 ⋍ min 𒈫 andro  
-3. 𜒨𜎅 ≈ 𜎊 ⋍ 𒍢𒋾 cirt  
+1. 𜏌 ≈ 𒆠  •𜏌𜏳 ≈ 𒆠𒅕			 ki∼ek  
+2. 𜎎 ≈ 𒈥 •𜏠𜏳 ≈ 𒈠𒅕  𒈥𒊏	 ma∼man 𒌋𒌋 ∼ min 𒈫 andro  
+3. 𜒨𜎅 ≈ 𜎊 ∼ 𒍢𒋾 cirt  
 4. 𜓘? 	четꙑре ≈ ЧⲦⲞⲞⲨ  
 5. 𜒔 ≠ 𒌅𒆪 tuku?  
 
@@ -864,9 +864,9 @@ This is NOT the case! They are clearly related, once you remember that cuneiform
 𜎫 le 𒇻 lu 𜓟 𓇸 𓇷 
 𜒋 ri ≈ 𒊒 RU [[90°]] rotated 𜒍 𜒎 ri₂ •rü 
 𜎢 ro ≈ 𓈐 rod/road [[90°]] see there
-𜎣 rü 𒊑 ri⋍re [[90°]] 2*3* complement representation 𜎢 note 𒌋 in 𒊑 corresponding to dots 𜎆 •  
-𜏵	re ≈ 𓎫 ⋍ 𜏳 𜏴 𜏶 𜏷 𜏵 𜏊 ≈ 𓂋 r  
-𜏿 lu ≈ 𓎫 ⋍ lund lentil land Länder 𓇾 𐀳 
+𜎣 rü 𒊑 ri∼re [[90°]] 2*3* complement representation 𜎢 note 𒌋 in 𒊑 corresponding to dots 𜎆 •  
+𜏵	re ≈ 𓎫 ∼ 𜏳 𜏴 𜏶 𜏷 𜏵 𜏊 ≈ 𓂋 r  
+𜏿 lu ≈ 𓎫 ∼ lund lentil land Länder 𓇾 𐀳 
 𜏞 ru ≈ 𓇶 ray? ≈ 𓇳 re ≈ 𜏊 ra <> 日 rì ? see 𜎽 
 𜏊 ra ≈ ? arse 𒊩 𓂋 ⲣⲱ⳼ 𐀬 ru рот ?
 𜏊 ra ≈ 𒌷 ri? see 𓊖 urban series:
@@ -923,7 +923,7 @@ te-em-t te-ip-ti for •tempti "lord" hint at nasalizations.
 
 Unlike in Aegean Linear-B / A scripts R/L are distinguished.  
 
-du-ni-h ⋍= tu-ni-h I donated  
+du-ni-h ∼= tu-ni-h I donated  
 
 Some orthographic variations hint at some distinctions between b/p d/t g/k but in general these are NOT distinguished! 
 
@@ -944,7 +944,7 @@ See [[anatolian]] for open versus closed forms.
 
 𒆳 KUR 𜎺 ḫe huʳ as in 𜏙 𜏚 𜏛 𜏜  
 
-𒊑 re ⋍ ri 𜎣 ro ⋍ ru rotated 2*3* complement representation 𜎢 note 𒌋 in 𒊑 corresponding to dots 𜎆 •  
+𒊑 re ∼ ri 𜎣 ro ∼ ru rotated 2*3* complement representation 𜎢 note 𒌋 in 𒊑 corresponding to dots 𜎆 •  
 
 I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 𜒣 𜓥 𒐊 𒍝 Y:Z 𒅀 𒄿 𒍝 Y:I:Z  
 
@@ -1020,7 +1020,7 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 
 𒀝 ak 𜐩 ka 𜑁 𓄿 ?  
 𒅅 ik 𜐳 k 𒌋𒌋 ≈ 𜒣𜒣  
-𒄀 ge ⋍ gi 	𜐩 𜐳 ?  
+𒄀 ge ∼ gi 	𜐩 𜐳 ?  
 
 # M
 𒈨 me 𜎂 na ?  
@@ -1048,7 +1048,7 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 𒉌 ne 𜐪	 ne 𜒉 n  
 𒈾 na 𜐪 ne  
 𒈾 na 𜒉 n 𜒇 nagar  
-𒅔 in 𜒇 nagar	 𒊺 ⋍ 𜐧 ≈ 𜐛 @ 𜓚 𜎷 ?  
+𒅔 in 𜒇 nagar	 𒊺 ∼ 𜐧 ≈ 𜐛 @ 𜓚 𜎷 ?  
 𒌦 un unmatched  
 
 # T
@@ -1081,7 +1081,7 @@ z series is often realized with cuneiforms !
 
 #S  
 𒆜 iš 𜎗 š  
-𒆜 iš ⋍ uš 𜓘 so 𜓗 su  
+𒆜 iš ∼ uš 𜓘 so 𜓗 su  
 𒊮 šà 𜓘 šo 𜓗 šu 𜏼 su 𜑭 s  
 𒐼 šá 𜓘 šo 𜓗 šu 𜎗 Š  
 𒐼 šá 𜐇 ze 𜐰 si  
@@ -1094,7 +1094,7 @@ z series is often realized with cuneiforms !
 
 # L
 𒇻 lu 𜎫 le  
-𒇷 le ⋍ li 𜐙 :  
+𒇷 le ∼ li 𜐙 :  
 𒇷 LI •Linden "juniper" li 𜐘 𜐙 𜐕 𜐔 𜐖 𜐗 𜒤 林 lin.den10 𒊺  
 𒇷 LI  | juniper  | 𒊺 + 𒊭 eš+lis ėglis  
 𒌌 ul 𜓟 ( because 𒄠 = 𒄞⋅𒆳 ≈ 𜏰⋅𜎺 = 𜏜 )  
@@ -1110,14 +1110,14 @@ z series is often realized with cuneiforms !
 
 # #Cuneiform-Syllabary
 H/A 	𒅀 ya 𒄩 ha 𒀀 a 𒂊 e H 	𒄭 hi 𒄿 i 	𒄷 hu 𒌋 u, 𒌑 ú A 	𒄴 ah  
-b/p 𒉺 pa  𒁀 ba 𒁁 be 	𒉿 pe ⋍ pi 	𒁍 pu 𒀊 ap 	𒅁 ip (𒌈 íp) 	𒌒 up
-g/k 𒋡 ka4 	𒆠 ke ⋍ ki 𒄀 ge ⋍ gi 	𒆪 ku 𒀝 ak 	𒅅 ik 	𒊌 uk
+b/p 𒉺 pa  𒁀 ba 𒁁 be 	𒉿 pe ∼ pi 	𒁍 pu 𒀊 ap 	𒅁 ip (𒌈 íp) 	𒌒 up
+g/k 𒋡 ka4 	𒆠 ke ∼ ki 𒄀 ge ∼ gi 	𒆪 ku 𒀝 ak 	𒅅 ik 	𒊌 uk
 d/t 𒆪 da 𒋼 te 	𒋾 ti 	𒌅 tu, 𒌈 tu4 𒁺 du 𒀜 at 	  	𒌓 ut
-l 	𒆷 la 	𒇷 le ⋍ li 	𒇻 lu 			𒌌 ul  
+l 	𒆷 la 	𒇷 le ∼ li 	𒇻 lu 			𒌌 ul  
 m 	𒈠 ma 	𒈨 me 	𒈪 mi 	𒈬 mu 		𒄠 am 		𒌝 um  
-n 	𒈾 na 	𒉌 ne ⋍ ni 	𒉡 nu 		𒀭 an 	𒂗 en 	𒅔 in 	𒌦 un  
-r 	𒊏 ra 	𒊑 re ⋍ ri 	𒊒 ru 			𒅕 ir 	𒌨 ur  
-š 	𒐼 šá 𒊮 šà 	𒊺 še 	𒅆 ši 	𒋗 šu 𒀾 aš 	𒆜 iš ⋍ uš  z 𒊓 sa 𒍝 ca 𒋛 se 𒍢 ce ⋍ ci 	𒋢 su 𒊍 ac 	𒄑 ic  
+n 	𒈾 na 	𒉌 ne ∼ ni 	𒉡 nu 		𒀭 an 	𒂗 en 	𒅔 in 	𒌦 un  
+r 	𒊏 ra 	𒊑 re ∼ ri 	𒊒 ru 			𒅕 ir 	𒌨 ur  
+š 	𒐼 šá 𒊮 šà 	𒊺 še 	𒅆 ši 	𒋗 šu 𒀾 aš 	𒆜 iš ∼ uš  z 𒊓 sa 𒍝 ca 𒋛 se 𒍢 ce ∼ ci 	𒋢 su 𒊍 ac 	𒄑 ic  
 
 # ambi
 𜏐 m/p in 𜐌𜏐𜎅 zemt "compt, lord" 𓊃 𓇋 𓀀 •zemᵖate 𜐌𜏐𜎅 מָרָא sym'mārā™
@@ -1188,7 +1188,7 @@ M- 𐙁 MA 𐘋 ME 𐘒 MMO? 𐘕 MU
 N- 𐘅 NA 𐘗 NE! 𐘝 NI 𐙊•NO 𐘯 NU  
 P- 𐘂 PA _ PE  𐘢 PI 𐘊 PO 𐘫 PU	 𐘜 PU ? 𐘪  
 Q- 𐘌 QA 𐘿 QE 𐘏 QI 𐙴•Q QU  
-R- 𐘴 RA 𐘙 RE 𐙕•RI 𐝁𐘁RO  𐘘 RU  𐝁 ⋍ 𐤕 ⋍ x ⋍ ⵝ RO orthography  
+R- 𐘴 RA 𐘙 RE 𐙕•RI 𐝁𐘁RO  𐘘 RU  𐝁 ∼ 𐤕 ∼ x ∼ ⵝ RO orthography  
 S- 𐘞 SA 𐘈 SE 𐙛•SI 𐘤•SIo 𐘲 SU  
 T- 𐘳 TA 𐘃 TE 𐘠 TI 𐘄 TO  𐘹 TU  
 W- 𐘮 WA 𐘽•WR 𐘣 WI _ W WU  
@@ -1297,7 +1297,7 @@ Since this syllabary was certainly practised like our ABC, we might look into po
 The value me for is additionally confirmed by the fact that both the cuneiform Elamite syllable me (the suffix for abstract nouns) and the LE sign are optional in their actual use: cuneiform Elamite shows free variation between kušik-me u-me vs. kušik u-me “my construction” or sunki-me u-me vs. sunki u-me “my kingdom.” This pattern is reflected in LE sequences like vs. (Mäder et al. 2018: tabs. 12–14).  
 
 
-𐦊 ⋍ [[𒐏]] NIMIN  
+𐦊 ∼ [[𒐏]] NIMIN  
 𐦊 ≈ 𓋞 ♒︎ [[Nabu]] 𒀭𒀝  
 𐦊 nauti 𐊾 ND carian letter  
 
@@ -1510,7 +1510,7 @@ The best evidence for early Mesopotamian constellations and star names still rem
 𒌗 ≈ 𒎕 PIR is similar to late forms of the sun sign:  
 𒌓 ≈ 𒑊𒁹 para päivä (sun)  
 
-𓎫  ⋍ 𜏿 lu lund lentil Länder 𓇾  
+𓎫  ∼ 𜏿 lu lund lentil Länder 𓇾  
 𒎕 PIR, essence of "moon" ☾ ☽ see 𜑾 𜑿	 𜑹	pa po 🌗 🌓 also see perihel perifery [[π]]resh 𐩧 resh @ old arabic arabian vs 𐤓 [[raš]] 𜑽 𜑾 𜑿 𜑻  
 
 𒉿𒂖 pi-el piel "year" 𒊩+ mun+si ≈ 𒋜 su₄ sun + moon  

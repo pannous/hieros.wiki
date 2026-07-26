@@ -21,7 +21,7 @@
 
 𓂋 cereal > serial 𐀯-𐀵	 si-to	σιτάρι sitári	•sirto  
 𓋴 𓍱 𓂋 𓌽 𓏥 | corn | grain (𓋴 𓍱 gamma) ⇔ grist Schrot ?  
-𓍱 𓏤 𓌽 𓏥 | corn | cean ⋍ corn ⇔ capri'corn@sea!? ⇔ Schnitt Scheren ⋍ grain   ++ / ⇔  
+𓍱 𓏤 𓌽 𓏥 | corn | cean ∼ corn ⇔ capri'corn@sea!? ⇔ Schnitt Scheren ∼ grain   ++ / ⇔  
 𓍱 𓏤 𓌽 𓏥 | corn | Schnitt  
 𓍲 𓈖 𓏌 𓏲 𓁸 | grass | grains!? tṛ́ṇa ⇔ σιτάρι sitári  
 

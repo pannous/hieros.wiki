@@ -27,4 +27,4 @@ compare spit [𓂐](𓂐) [pour](pour) [𓃂](𓃂)
 𓅱 𓊃 𓈙 𓏏 𓂺 𓈗 𓐎 𓏥 | urine | uz-shit aus-schied  
 𒄿𒊭𒊒 	ᶴi-ša-ru™ 	penis ⇔ schütt  
 
-[[shit]] ⋍ schütt!  
+[[shit]] ∼ schütt!  

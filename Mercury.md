@@ -16,7 +16,7 @@
 
 𓅓 𓂝 𓃭 𓏤 𓎡 𓄿 𓃀 [[𓌝]] ma.rukub 𒈥𒁍𒁕	mar-gid₂da, 𒄑𒈥 mar.ĝeš  ⇔ Mercury  
 
-𓃭 𓎡 𓄿 𓃀 𓏲 𓍘 𓇋 󳈑 ≈ 𒇽𒊩𒁉𒋙𒌦 "messenger" ( 𒁉 ⋍ 𒑙 𓃀𓃀 Boten )  
+𓃭 𓎡 𓄿 𓃀 𓏲 𓍘 𓇋 󳈑 ≈ 𒇽𒊩𒁉𒋙𒌦 "messenger" ( 𒁉 ∼ 𒑙 𓃀𓃀 Boten )  
 
 𒀭♀  
 ≠  
@@ -98,7 +98,7 @@ The epithets of the planets do not contain anything that gives essential and per
 
 
 𓃀 𓈖 𓅣 Venus ≈ [[phoenix]]  
-Venus is normally called either “the phoenix bird” or “the heron bird” and linked with the god Osiris. All these beings are also attested in other contexts. Only in the Late Period is the name “the morning star” applied to her with certainty (but see “Possible Attestations of Specific Planets in Other Contexts”). She receives the epithet “the crossing star.” ϫⲓⲛⲥⲓⲛⲓ ⲙⲁⲛⲥⲓⲛⲓ •ⲓⲛⲥⲓⲛⲓ ⋍ venucin ⇔ wankel schwank : Mercury  
+Venus is normally called either “the phoenix bird” or “the heron bird” and linked with the god Osiris. All these beings are also attested in other contexts. Only in the Late Period is the name “the morning star” applied to her with certainty (but see “Possible Attestations of Specific Planets in Other Contexts”). She receives the epithet “the crossing star.” ϫⲓⲛⲥⲓⲛⲓ ⲙⲁⲛⲥⲓⲛⲓ •ⲓⲛⲥⲓⲛⲓ ∼ venucin ⇔ wankel schwank : Mercury  
 
 כּוֹכַב חַמָּה‎ (kokháv khamá)  
 

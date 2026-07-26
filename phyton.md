@@ -21,7 +21,7 @@ worm wíː-t @ Sudanic ⇔ 𓆑 𓈖 𓏏 [[𓆑]] ϥⲉⲛⲧ worm
 
 indirect spelling of python via  
 𓆑 𓏏 𓏏 𓄪 | lint |  
-𓊪 𓂧 𓋴 𓅱 𓄪 𓏤 | back | podγ ⋍ back  
+𓊪 𓂧 𓋴 𓅱 𓄪 𓏤 | back | podγ ∼ back  
 𓊪 𓂧 𓋴 𓅱 𓄩 𓏤 | back, spine |  
 𓄩 𓏏 𓏤 | honour | почит počit ☑  
 𓄩 𓏏 𓏤 | honour | почте́ние počténije  

@@ -5,8 +5,8 @@ The [[pronouns]] and grammatical features do NOT show any close relationship wit
  No. 	English  
 1	I 	ni na- (prefix)	✓️	 unë me ntwi  𓏏=>ø	(𓈖𓏏) 𓅱 𓇋 𓀀,  𓇋, 𓍢 𓇋 , 𓏌𓎡𓍢 	నేను /neːnu/	an’ nous 我 ngo5  
 2	you (singular) 	hi ha- / zu	✓️	his / cu	cu  𓏏=>ø	(𓈖𓏏) 𓎡, 𓏏𓍢, 𓏏𓅱, 𓏏𓅱𓎡  
-3	he 	hura / bera	✓️	he / her / er ? kur 𓆑,	𓇓𓅱, 𓊪𓈖	 ✓️ bera ⋍ వాడు /vɑːɽu/  
-4	we 	gu	𒂷𒂊 ĝá-e 我 ngo5 gwo⋍we⋍wo [[Ego]] Cum?  
+3	he 	hura / bera	✓️	he / her / er ? kur 𓆑,	𓇓𓅱, 𓊪𓈖	 ✓️ bera ∼ వాడు /vɑːɽu/  
+4	we 	gu	𒂷𒂊 ĝá-e 我 ngo5 gwo∼we∼wo [[Ego]] Cum?  
 5	you (plural) 	zuek	✓️	𓎡! cous  
 6	they 	haiek eux?  
 
@@ -89,7 +89,7 @@ to blow | putz egin | pust! फूँक phū̃k phusa push
 Basque preserves a remarkable mesolithic vocabulary concerning stone tools:  
 stone	Haitz  
 knife	aizto  
-hoe	aitzur		⋍adze  
+hoe	aitzur		∼adze  
 axe	aizkora	  (kora=bark)  
 
 𓊌 •aiztᵒⁿ stone 𒎎 [[𒌓]][[𒉌]] čito.NE Šatti.NE  “stone”  ⇔ chert ⇔ [[hard]]z ⇔ gneiss  

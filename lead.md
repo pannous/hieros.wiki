@@ -51,4 +51,4 @@ gar/par ⇔ կապար kapar
 
 [[𒄋]] #ditānu 𓂧 𓈖 𓋴 𓍖 𓊌  heavy •[[dense]]  
 
-𐌰𐌹𐍂𐌶𐌾𐌰𐌽 aιrzɕen aιrshe  ⋍urge delude,mislead ?  
+𐌰𐌹𐍂𐌶𐌾𐌰𐌽 aιrzɕen aιrshe  ∼urge delude,mislead ?  

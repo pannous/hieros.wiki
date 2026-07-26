@@ -31,7 +31,7 @@
 𒋫𒊒 ta-ru tree, wood  
 𒀀𒁕𒊒 	a-daru a tree  
 
-𓆭 ⋍ 𓏏 [[tree]] in  
+𓆭 ∼ 𓏏 [[tree]] in  
 𓇋 𓈙 𓂧 𓆭 =  
 𓇋 𓈙 𓂧 𓏏 Ast  
 𓆱 𓏏 𓏤 “tree”  (in Sinuhe)  
@@ -49,7 +49,7 @@
 
 𒄑𒋗𒁶 𒄑𒁶 timber ⇔ 𒁶 dim₂ τέμνω témnō “I cut” ⇔ 𒍝𒆳𒁶 𒍝𒁶 𒈯 stone cutter  
 
-𓏏 𓂋 𓇋 𓆴 𓆰 |  reed | ⋍ tree (PIE √dóru) < trewą Trieb struppe Gestrüpp strap strophe see [[book]]  
+𓏏 𓂋 𓇋 𓆴 𓆰 |  reed | ∼ tree (PIE √dóru) < trewą Trieb struppe Gestrüpp strap strophe see [[book]]  
 
 𓍿 𓂋 𓏏 𓆭 | willow | ⲑⲱⲣⲓ thori ≈ tšιrι™  
 𓍿 𓂋 𓏏 𓆭 | willow | ṯreet / treec / 𒋫𒀀𒊒 tāru™ víðir Trauer-Weide®  
@@ -59,7 +59,7 @@
 
 𒄑 GIŠ 𒋢 KUŠ 𒆧 QIŠ 𒆧𒌅 KIS-TU forest @ coast  
 
-[[𒄑]][[𒂞]] GIŠ geed EREN ⋍  
+[[𒄑]][[𒂞]] GIŠ geed EREN ∼  
 𓆭 abre arbra  
 
 𒀀𒁕𒊒 	a-da-ru  
@@ -155,7 +155,7 @@ Mongolian: мод mod > wood 木的
 𒂊𒊑𒉡 	c-red-nar > cedar  
 
 𒄬𒁍 	ḫal-pu   palūs palūdem [[reverse]] < •parus park > forest  
-𒄬𒁍 	forest, frost, ice  # forest ⋍ frost ⇔ cold  
+𒄬𒁍 	forest, frost, ice  # forest ∼ frost ⇔ cold  
 
 𒄬𒁍 	ḫal-pu > •gḫalpa > غَابَة ḡāba “forest”  ጫካ  
 
@@ -172,7 +172,7 @@ Mongolian: мод mod > wood 木的
 𓆭 мас (Tung.) “tree” 木	mù	mushù 树 meččä metsä “forest” mˈic-a mið @ Omotic  
 𓆭 мӯрр (mūrr) “tree” 木	mù ⇔ mhyrre muorra  
 
-вирь⋍bor* boreal forest  
+вирь∼bor* boreal forest  
 
 𒄑𒄷𒊓 tree ծառ t͡sɑrᵘⁿ green  
 

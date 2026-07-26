@@ -41,13 +41,13 @@
 𓌻 𓂋 𓅱 𓈉 | desert | Land of the dead 𓏱  
 𓌻 𓂋 𓅱 𓈉 | desert |  ⇔ 𓊿 ምዕራብ məʿrab [[West]]  
 
-𓌻 𓂋 𓅱 𓈉 | desert |  <⋍>  
+𓌻 𓂋 𓅱 𓈉 | desert |  <∼>  
 𓌻 𓂋 𓅱 𓀁 | desire |  
 
 𓋾 𓅱 𓏏 𓃙 𓏥 𓈉 𓏏 𓏤 | desert game | herds  
 
 𓎛 𓄿 | the desert god | Thor > Her = Har = Horus Herr Yah YHWH  
-𓀭 | the desert god | 𓀭 ≈ 𓀸 ⋍ 𓀮 ⋍ 𓀻  𓅄 𓅆 𓅃 𓅅 𓅊 𓅉 𓁛 𓁜 𓁝 𓁞  
+𓀭 | the desert god | 𓀭 ≈ 𓀸 ∼ 𓀮 ∼ 𓀻  𓅄 𓅆 𓅃 𓅅 𓅊 𓅉 𓁛 𓁜 𓁝 𓁞  
 
 𓊃 𓏏 𓈉 𓀀 𓏤 | necropolis worker | Sander ← Zander  
 𓊃 𓏏 𓈉 | desert, necropolis | 𒃻𒁺𒌋 šá-du-u šádū "desert" !  

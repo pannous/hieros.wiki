@@ -40,7 +40,7 @@ wine @ Pian : Kaspian/Kurbain/UrBan/Van … river/region Semitic (*wayn; Hebrew 
 𓎛 𓄿 𓈗||(type of) wine|Herb scHerb śarap: slurp / ŝ-r-p @ Semitic = drink  
 𓎛 𓄿 𓇋 𓇋 𓋳||be naked| ⇔ gym ⇔ gvine ⇔ nabiidh = ver¬bieten! ⲛⲉϩⲃⲁⲗ ↔ ⲛⲉϩⲃⲏⲗ haram⇔Hai(ked)  
 𓆓 𓋴 𓂋 𓅱 𓂡 𓏥||privacy|‘Djoseru‘ / shgren: secret ⇔ German Armenian Georgian = wine homeland  
-𓆓 𓋴 𓂋 𓏏 𓂦 𓌀 𓏏 𓏏 𓏌||milky wine?|sirup⋍Ssirt shagr:Sacred? sugar?  
+𓆓 𓋴 𓂋 𓏏 𓂦 𓌀 𓏏 𓏏 𓏌||milky wine?|sirup∼Ssirt shagr:Sacred? sugar?  
 𓐝 𓏏 𓎸||wine of Imt| ⇔  
 𓇋 𓅓 𓏏 𓎸||wine of Imt| ferment! ≠ mint  
 𓇋 𓂋 𓊪 𓇭||jó-bor[on] @ Hungarian  
@@ -48,7 +48,7 @@ wine @ Pian : Kaspian/Kurbain/UrBan/Van … river/region Semitic (*wayn; Hebrew 
 ⲉϩⲣⲱⲧ ↔ ϩⲣⲱⲧ 	 wine  
 ⲏⲣⲡ , ϣⲍ ⲁϣ pl.	 	m. wine : herb⇔irp  
 ⲉⲣ'ⲏⲣⲡ 	 become wine : fair herb  
-ⲥⲁⲩ ⲏⲣⲡ	 wine drinker ⋍ Säu-fer  
+ⲥⲁⲩ ⲏⲣⲡ	 wine drinker ∼ Säu-fer  
 
 मदिराि mdibri  
 badag, may  wine@persi  

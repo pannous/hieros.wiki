@@ -42,14 +42,14 @@
 
 𒄀𒅖𒇻 	gi-mil-lu  
 𒄀𒅖𒇻 	favor, requital  
-⋍  
+∼  
 𒂵𒈠𒇻 	ga-ma-lu ge.molba ++ PIE  *moldʰ-* “to ask, pray, speak”  
 𒂵𒈠𒇻 	to do a favor ⇔ •Gemelde  𒈠𒀀𒀠𒁲 (ma-a-al-di /māldi/ melden մաղթեմ małtʿem  
 
 
 
 𐌲𐌰𐍆𐌰𐌷	gefaḫ	gefetch, gefasst, gefangen <<	catch,caught  
-გაშრება ɡɑ.ʃr.ɛbɑ [[𓋴]]𓏲𓈙𓂋𓇳  ʃr < 𓇶  ʃrɛ⋍dry  
+გაშრება ɡɑ.ʃr.ɛbɑ [[𓋴]]𓏲𓈙𓂋𓇳  ʃr < 𓇶  ʃrɛ∼dry  
 გაკონტროლება gaḳonṭroleba განკარგვა ganḳargva (go control haben)  
 
 
@@ -78,7 +78,7 @@ Definative reanalysis between bud, पत्ता pattā पत्ती pattī
 
 𒇺 GeLade > Kelle "ladle" ?  
 
-𓌕 ⋍ 𓊃 𓈙 𓂋 𓌕 Schiesser  𒄑𒆕𒋛𒁲 gagsisaʳ Geschoss (𒋛𒁲 sisa₂ •sar)  
+𓌕 ∼ 𓊃 𓈙 𓂋 𓌕 Schiesser  𒄑𒆕𒋛𒁲 gagsisaʳ Geschoss (𒋛𒁲 sisa₂ •sar)  
 
 𒄩𒆷𒀝 ḫa-la-aḳ lack  
 𒄩𒆷𒀝 loss (of city)  

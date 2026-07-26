@@ -31,7 +31,7 @@ cry kū 哭 < 吅犬 口 koǔ 犬 quǎn > 唤 huan4  howl / call  口奂 koǔ hu
 𓐍𓂋𓊤 ყვირის qˀviris cry, shout  
 𓐍𓂋𓊤𓆑𓏮 says (he) Gerede  
 𓐍𓂋𓊤 𓋴𓈖𓏥 so say they  
-𓎛𓅱𓏮𓀁 proclaim ⋍ κηρύσσω (kērússō) √cry  
+𓎛𓅱𓏮𓀁 proclaim ∼ κηρύσσω (kērússō) √cry  
 𓎛𓅨𓂋𓅱𓀁 speak ill?, decry?  
 
 Krieger Krakelen im Kriegsgeschrei! [[guerre]]  

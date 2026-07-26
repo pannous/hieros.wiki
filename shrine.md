@@ -95,7 +95,7 @@ svatyně
 
 # crimina cross  
 
-𓐍 𓊃 𓅓 𓂜 𓉐 | shrine | ka'zim'n ⋍ crzimne ⋍ skrin/shrine ⇔ DIR/DAR!?  capitèl vs car'simon ?  
+𓐍 𓊃 𓅓 𓂜 𓉐 | shrine | ka'zim'n ∼ crzimne ∼ skrin/shrine ⇔ DIR/DAR!?  capitèl vs car'simon ?  
 𓐍 𓊃 𓅓 𓉐 | shrine | crossᵐ Wegekreuz  
 𓐍 𓊃 𓅓 𓉐 | shrine | crsm > храм hram  
 𓐍 𓊃 𓅓 𓊖 | (locality) Letopolis | Khezim/Khem, modern Ausim worship of Khenty-khem  

@@ -4,7 +4,7 @@ schinden ⇔ hindern
 |-----------------|----|----|  
 𓎛𓆰𓈖[𓎛](𓎛)𓆰𓈖𓂽 |hinder, detain|hindern ENDE++ / hinher / ⇔control  
 𓎛 𓆰 𓈖 𓎛 𓂽|hinder, detain|hinher hernhirn  
-𓎛 𓆰 𓈖 𓆰 𓈖 𓂻|hinder, detain|hin'ir ⋍ hinder  
+𓎛 𓆰 𓈖 𓆰 𓈖 𓂻|hinder, detain|hin'ir ∼ hinder  
 𓍲 𓈖 𓏏 𓍢|sheriff|Gendarm+++ / Schinder?  
 𓋴 𓇋 𓆛 𓈖 𓂧 𓅪|© make miserable    -vål|schinden DE ++  
 𓋴 𓇋 𓆛 𓈖 𓂻|© wait (for)|schinden (Zeit) DE ++ / ⇔  

@@ -6,9 +6,9 @@
 𓇜 𓏏 | date-palm | ϫⲁⲫⲁⲧ / ⲃⲏⲧ balahim palm-of-dates  
 
 𒁍𒁍𒄿 pú… [[phoenix]]  
-ⲃⲁⲓ ⲛ.ⲂⲈⲚⲒ	 m. ⋍PALM⋍branch ↔  funchal  
+ⲃⲁⲓ ⲛ.ⲂⲈⲚⲒ	 m. ∼PALM∼branch ↔  funchal  
 ⲃⲉⲛⲓ 	 	f. date of palm-tree ↔ ⲥⲉⲣⲃⲛⲛⲉ 	 [[thorn]] of date palm  
-ⲃⲉϭⲏⲛ , -ϫⲏⲛ 	 	n. a rush: Binsen Bülten ⋍ ⲃⲉϭⲏⲛ << ++!!:?? ↔ Besen biegen !!  
+ⲃⲉϭⲏⲛ , -ϫⲏⲛ 	 	n. a rush: Binsen Bülten ∼ ⲃⲉϭⲏⲛ << ++!!:?? ↔ Besen biegen !!  
 ⲃⲉⲗϩⲱⲗ 	 	f. kind of date-palm unripe date; the fruit `date`  bell↔bienroot  
 ⲃⲏⲧ 	 	m. palm-leaf; f. rib  Blatt bent Büschel ^^ ⲃⲉⲛⲓ™ Binsen Palme benroot! <<<  
 ϫⲁⲫⲁⲧ 	 	pl. fibers of palm tree  

@@ -54,7 +54,7 @@ Jericho < Yaraḥ 'moon' or lunar deity Yarikh, for whom the city was an early c
 
 𒌗  Le'Sîn լուսին lusin luˈsin lu'ne  "moon"  
 
-𒆷𒀀𒉌	lani; la-a-ni	"silver" 𒆬 ⋍ 𒆷 ⋍ 🌙 ?  
+𒆷𒀀𒉌	lani; la-a-ni	"silver" 𒆬 ∼ 𒆷 ∼ 🌙 ?  
 
 
 [[𓐧]] [[Amun]] [[monk]] shaman  
@@ -69,7 +69,7 @@ Jericho < Yaraḥ 'moon' or lunar deity Yarikh, for whom the city was an early c
 𓇋 𓂝 𓎛 | moon | VArH 𒁇𒄷 	war-ḫu[[ma]] 	the moon ⇔  
 
 𔓜 #luna moon 𔗓  
-𔗒 hiʳ hair < 𔗓 ⋍ 𔓜 Hera/sahrā < 𔗔 shair شَعْرَة šaʿra < θρίξ thríx ☽ տարի tari 𐌕𐌉𐌖𐌓 tiur  
+𔗒 hiʳ hair < 𔗓 ∼ 𔓜 Hera/sahrā < 𔗔 shair شَعْرَة šaʿra < θρίξ thríx ☽ տարի tari 𐌕𐌉𐌖𐌓 tiur  
 
 𒌋 mono vs lone luna < לְבָנָה l'vaná [[µ]]vaná νη! μήνη mḗnē [[η]]  
 
@@ -79,7 +79,7 @@ Jericho < Yaraḥ 'moon' or lunar deity Yarikh, for whom the city was an early c
 𒌋𒌋𒌋𒌋 [[4]] / [[5]] fingers at [[manu]] 𔑂 𔑁  
 ![](https://user-images.githubusercontent.com/516118/153754824-00b877f6-205a-4605-b0de-5e29ae23fc02.png)  
 
-𒇴×𒆳 LAM×mont ⋍ almond [[𒇵]] šiqdum ⋍ šat 𒆳  
+𒇴×𒆳 LAM×mont ∼ almond [[𒇵]] šiqdum ∼ šat 𒆳  
 
 
 ☾ 𒌋 YHWH 𓇋 𓂝 𓎛 jꜥḥ ⲓⲟϩ IOH ⲟⲟϩ ый ıy ай ay 𒀭𒂗𒍪 *āńk*  
@@ -116,7 +116,7 @@ Jericho < Yaraḥ 'moon' or lunar deity Yarikh, for whom the city was an early c
 𓇹 arcu 𒅈𒄷 	ar-ḫu cow, the moon 𓏠 𓈖 𓃒 ⇔  [[𓄏]] 𓄋 k[[horn]]  
 
 
-𒌚 month 𒌓𒌍 ⋍ 𒌚 ITI, ITU, TI₁₀ time [[𒌓]] UTU  
+𒌚 month 𒌓𒌍 ∼ 𒌚 ITI, ITU, TI₁₀ time [[𒌓]] UTU  
 
 𓇋𓂝𓎛 𐎊𐎗𐎃 yrḫ ⲓⲟϩ ioh 𐌕𐌉𐌖𐌓 tiur [[3]] 𒌗 Itir סהרא sahrā 𒌍 moon  
 
@@ -129,7 +129,7 @@ Jericho < Yaraḥ 'moon' or lunar deity Yarikh, for whom the city was an early c
 ⲉⲃⲟⲧ  embot mo't month  
 
 𓇋 𓂝 𓎛 | moon | IAH #jaḫ => jubilee  
-𓇋 𓂝 𓎛 | moon | IAHᵗ wegen ⲁⲃⲟⲧ ɑouːt yad 𓂞 īd 𓎛 θρίξ 𒌗 ITI 𓇋 feather ⋍ ⲉⲃⲁⲧⲉ ⋍ ⲁⲃⲟⲧ  
+𓇋 𓂝 𓎛 | moon | IAHᵗ wegen ⲁⲃⲟⲧ ɑouːt yad 𓂞 īd 𓎛 θρίξ 𒌗 ITI 𓇋 feather ∼ ⲉⲃⲁⲧⲉ ∼ ⲁⲃⲟⲧ  
 𓇋 𓂝 𓎛 | moon | IAHʳ wegen 𓂝 arm 𓎛 hair => Jahr year ayyur@Berber ma.werzi=>mwerzi@  
 𓇋 𓂝 𓎛 | moon | IAHⁿ wegen जून jūn जुन jun 𓂝 [[hand]] => june ый ėihn >  
 𓇋 𓂝 𓎛 | moon | IAH #jaḫ YHWH yuè 月⺝ < ᠪᡳᠶᠠ biya@Manchu > ай ay @ Turk ⇔ *āń(k) < •[blank](white)  
@@ -138,10 +138,10 @@ Jericho < Yaraḥ 'moon' or lunar deity Yarikh, for whom the city was an early c
 𓇋 𓎛 𓅆 | moon god | aher-mon  
 
 Montu monad "nomad" ≠ Khonsu  
-𓐍 𓈖 𓇓 𓅱 𓀭 Khonsu Moon(god) | Khenzu 𒁹𒀭𒂗𒍪 Enzu 𓐍 ⋍𒀭Enzu *Kranzler* consul  
+𓐍 𓈖 𓇓 𓅱 𓀭 Khonsu Moon(god) | Khenzu 𒁹𒀭𒂗𒍪 Enzu 𓐍 ∼𒀭Enzu *Kranzler* consul  
 𓐍 𓈖 𓇓 𓅱 𓀭 Khonsu Moon(god) | चन्द्र candra  🌑<🌕 סהרא sahrā!  
 𓐍 𓈖 𓇓 𓅱 𓅆 | Moon-god Khonsu, tenth month of the year |  
-𓏅 𓈖 𓏏 𓏮 𓆊 𓅆 | Khenti (a crocodile god) | ⋍ champsai ⇔ चाँद camd  
+𓏅 𓈖 𓏏 𓏮 𓆊 𓅆 | Khenti (a crocodile god) | ∼ champsai ⇔ चाँद camd  
 𓍿 𓈖 𓇋 𓀘 | old man | << senior consul?  
 
 𒀭 𒂗 𒍪   ჼʰen.ṣú Moon(god) | Sîn 𓇓 𓈖  [[reverse]]  
@@ -165,7 +165,7 @@ Montu monad "nomad" ≠ Khonsu
 𓇺 Moon Mond Monthu 𓁳 Toute Mundo 🌕  [[𒌋𒌋]] man [[门]]  
 𓇺 i'ḥ Iah JAHR ⇔ YHWH iAh.moses Ammon  
 𓇺 Iah 月 yuèri ayyur [[YEAR]] yua @ Berber 曰yuē 日rì  于 Yú  
-𓇺 ⋍ 𓁹 🌝 🌚 aggur agur ayyur yua yr “sky-eye®”  
+𓇺 ∼ 𓁹 🌝 🌚 aggur agur ayyur yua yr “sky-eye®”  
 
 # 𓇹 𓇺 mount ⇔ tell ⛰
 🌙 TAL 달 tal タtar tjahr 多 duor dyear 多 Day Taλ  

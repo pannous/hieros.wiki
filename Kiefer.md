@@ -8,7 +8,7 @@
 𓆼 𓄿 𓃀 𓃯 Keifer ⇔  
 𓆼 𓄿 𓃀 𓃀 𓄒 Kiefer  
 
-𓂧 𓃀 𓎛 𓏏 𓏛 𓏥  ⋍ 𓂧 𓄑 𓎛 𓅱 # dbḥ (requirements)  
+𓂧 𓃀 𓎛 𓏏 𓏛 𓏥  ∼ 𓂧 𓄑 𓎛 𓅱 # dbḥ (requirements)  
 
 𓌈 | white, bright | bei.de white  
 𓌈 𓄒 𓄒 | jaw | Beißer ^^  
@@ -19,7 +19,7 @@
 𓅱 𓎼 𓄿 𓇋 𓆭 | jaw | σιαγών siagṓn s'vagon causative?  
 𓅱 𓎼 𓄿 𓇋 𓆭 | jaw | 𓅱 gaifir ⇔ Kiefer (Kienföhre Kinn Föhre chin fir)  
 
-𓏲 𓎼 𓏏 𓄒 | jaw | ⲟⲩⲟⲛϫϥ oⲩonjϥ 𓂝𓂋𓏏𓄒 ꜥrt ⋍ roundg rahang@Malay  
+𓏲 𓎼 𓏏 𓄒 | jaw | ⲟⲩⲟⲛϫϥ oⲩonjϥ 𓂝𓂋𓏏𓄒 ꜥrt ∼ roundg rahang@Malay  
 𓏲 𓎼 𓏏 𓄒 | jaw | አገጭ ʾägäč̣ ⲟⲩⲟⲛϫϥ 𓂝𓂋𓏏𓄒 ꜥrt rahang@Malay  
 𓏲 𓎼 𓏏 𓄒 | jaw | jawgt Jagt жақ  jaq  q.e.d  
 𓏲 𓎼 𓇋 𓇋 𓏏 𓄒 | jaw | …eat 𓅱 𓎼 𓄿 𓇋 𓆭 vgaeat ⇔ ors,arse ⇔ mors ⇔ mouth! ծնօտ cnōt ?  
@@ -27,10 +27,10 @@
 𓏲 𓎼 𓇋 𓇋 𓏏 𓄒 | jaw | жақ jaq >> kaak käke Kjeew  
 
 𓂝 𓂋 𓏏 𓄒 | jaw | #ʿrt ꜥrt erüü @ Mongolian: эрүү үү=yd ⇔ ivory jawrgt jagt 𓏲𓎼𓏏𓄒  
-𓂝 𓂋 𓏏 𓄒 | jaw | ⲟⲩⲟⲛϫϥ ⋍ 'roundϥ rahang@Indonesian  𓏲 𓎼 𓏏 𓄒 'ꜥrt' ++ <<  
+𓂝 𓂋 𓏏 𓄒 | jaw | ⲟⲩⲟⲛϫϥ ∼ 'roundϥ rahang@Indonesian  𓏲 𓎼 𓏏 𓄒 'ꜥrt' ++ <<  
 𓂝 𓂋 𓏏 𓄖 | hinder part, hindquarter | 'art ⇔ achter  
 
-agyt ⋍ acrt Semitic pharyngal sound (xenotic foreign?)  
+agyt ∼ acrt Semitic pharyngal sound (xenotic foreign?)  
 
 𓌈 | white, bright | bei.de white  
 𓌈 𓄒 𓄒 | jaw | Beißer ^^  

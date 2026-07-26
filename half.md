@@ -30,7 +30,7 @@
 𓇸 si-in month @ Elamite  
 
 
-𒁁⋍𒉽𒄬Pa[[Demi]] foot/calf  
+𒁁∼𒉽𒄬Pa[[Demi]] foot/calf  
 
 𓎟 ᵏALL > half < all  
 𓎼 𓋴 𓐛 Grenze / gish < [[Kish]] = cosmos  

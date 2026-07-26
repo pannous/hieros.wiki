@@ -67,10 +67,10 @@ Adjectives -[[like]] -lich -lig -ly 𐰛𐰈𐰲𐰠𐰈𐰏 küčlüg  كۈچل
 
 𓆱 𓐍 𓏏 𓀜  •Kraft =>  
 𓈖 𓆱 𓐍 𓏏 𓀜 | strong, victorious, stiff, hard | νῑ́κη (nī́kē, “victory”  nvictory  
-𓈖 𓆱 𓐍 𓏏 𓀜 | strong, victorious, stiff, hard | ⋍mächtig nɨxɨta@Nenets Uralic ⋍ mebʸeta q.e.d ;) :( ++?  
+𓈖 𓆱 𓐍 𓏏 𓀜 | strong, victorious, stiff, hard | ∼mächtig nɨxɨta@Nenets Uralic ∼ mebʸeta q.e.d ;) :( ++?  
 𓈖 𓆱 𓐍 𓏏 𓀜 | strong, victorious, stiff, hard | nextor    nerthol √NAR naš   nyaɓi nan 难  
 𓈖 𓆱 𓐍 𓏏 𓀜 𓂝 𓏤 | strong of arm, adult, champion | nexus nicht...?  
-𓈖 𓆱 𓐍 𓏏 𓀜 𓀀 | strong man, champion | ⇔ mächtig ⋍ Meister < Mast 𓈖𓆱  
+𓈖 𓆱 𓐍 𓏏 𓀜 𓀀 | strong man, champion | ⇔ mächtig ∼ Meister < Mast 𓈖𓆱  
 𓈖 𓆱 𓐍 𓏏 𓀜 𓁷 𓏤 | violent | nadach@HEB +++?  
 
 nike  
@@ -98,7 +98,7 @@ nike
 
 𓐍 𓊪 𓈙 𓄗 𓀜 | strong arm, strength, power | CEPS [[Kraft]]  
 𓐍 𓊪 𓈙 | battle-axe | Kerbs > kirvis@Balt kapak +++ chopper чер čer > [[ger]] ⇔ топо́р topór تبر tabar  
-𓐍 𓊪 𓈙 𓄗 𓇼 𓀭 | constellation of the Great Bear | "Haxe⋍AXE" axe⇔ursa? ⇔ Krebs ♋? ^^ Cepsus Grapis?  
+𓐍 𓊪 𓈙 𓄗 𓇼 𓀭 | constellation of the Great Bear | "Haxe∼AXE" axe⇔ursa? ⇔ Krebs ♋? ^^ Cepsus Grapis?  
 
 𓎡 𓄿 𓏏 𓀁 | plan, thought, device, plot | Karte,chart,card => s'crit causative [[Kraft]] ?  
 𓊃 𓐍 𓂋 𓅱 𓏛 | plan | σχῆμα secret scheme [[scrit]] ⇔  

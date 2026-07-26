@@ -34,7 +34,7 @@ During the Harappan Period (Harappa Phase, 2600–1900 BC) there was a dramatic 
 Chariot Revolution  
 After the invention of the (bit-driven) Chariot from earlier carts and cards, some archaeological force, which is nowadays identified with the 'Aryens' captured the world by storm: They conquered pretty much every country in Eurasia. Their [crusade](kur) is easy to trace because they had the custom of burying their leaders in huge graves [Kurgans](Kurgans) with their gold and their chariots included.  
 
-Egypt was reached by around 1650BC, igniting the [Second Intermediate Period](https://en.wikipedia.org/wiki/Second_Intermediate_Period_of_Egypt). The reign of the so called Hyksos Ὑκσώς ([𓋾](𓋾)𓏘𓏮 𓐍𓆼𓋴𓏏𓈉 Herrscher Kr[𓆼](𓆼)st 𓆼=1000 𓐍𓆼𓋴𓏏𓈉<east/foreign < šarg ⋍ 𓐍𓆼𓋴?).  
+Egypt was reached by around 1650BC, igniting the [Second Intermediate Period](https://en.wikipedia.org/wiki/Second_Intermediate_Period_of_Egypt). The reign of the so called Hyksos Ὑκσώς ([𓋾](𓋾)𓏘𓏮 𓐍𓆼𓋴𓏏𓈉 Herrscher Kr[𓆼](𓆼)st 𓆼=1000 𓐍𓆼𓋴𓏏𓈉<east/foreign < šarg ∼ 𓐍𓆼𓋴?).  
 
 Their last king Khamudi was expelled from Egypt c. 1550 BC, possibly giving rise to a new stratum in Greek history, bringing the famous mummified golden mask of Minoa, [Linear-B](Linear-B) and of course the chariot.  
 
@@ -43,14 +43,14 @@ They associated with the Egyptian storm and desert god, Set, whom they called [s
 TarHundaRadus [𓁣](𓁣),  
 PiyamaRadus, ?  
 [RhadaMantys](Radhamanthys),  
-Meriones maryanna "Marion" ⋍ 馬mare⋍runner  
+Meriones maryanna "Marion" ∼ 馬mare∼runner  
 
 
 
 Four different theories for the spread of Indo-Germanic languages:  
 1. Via the early Anatolian Neolithic revolution  
-2. Via the Chalcolithic revolution which originated on the Danube around ⋍5500BC, spread to the Caucasus ⋍4200BC and reached much of the rest of Eurasia shortly afterwards.  
-3. Via the Chariot revolution starting ⋍2000BC somewhere between the Ural and the Harappan Civilization.  
+2. Via the Chalcolithic revolution which originated on the Danube around ∼5500BC, spread to the Caucasus ∼4200BC and reached much of the rest of Eurasia shortly afterwards.  
+3. Via the Chariot revolution starting ∼2000BC somewhere between the Ural and the Harappan Civilization.  
 
 Stages of Homo sapiens urbanis:  
 
@@ -80,7 +80,7 @@ order < worda [𓌃](𓌃)𓂧𓏏𓀁
 𓈖𓌸 𓂋 𓏏|||in merit = in order ++ EN  
 
 𓉔 𓊪 𓏛||law, ordinance|Hof ? <<  
-[𓌷](𓌷) 𓂝 𓏜 order vs [maat](Maat) ⋍ Maß  
+[𓌷](𓌷) 𓂝 𓏜 order vs [maat](Maat) ∼ Maß  
 𓋴 𓌷 𓂝 𓂻||put in order <?>  
 𓋴 𓈖 𓉔 𓀁||register, record, muster  
 𓊃 𓐙 𓂝||put in order| [Summer](Summer):Law  

@@ -28,7 +28,7 @@ Female syllable ⇔ [[con]]sort [[kin]]
 𓐍 𓈖 𓌰 𓅓 𓏏 𓁕   | nurse | •gynomate > negovatèljica  
 𓐍 𓈖 𓌰 𓅓 𓏏 𓁕   | nurse |  Kinders-Mutter q’nutrice-mother  
 𓐍 𓈖 𓌰 𓅓 𓋴 𓁒 𓀀 | friend | [[con]] [[com]]… Kumpel compagnon compāniō (with bread) compadre …  
-𓐍 𓈖 𓌰 𓅓 𓂉 𓀁 | breathe| hingama @ Estonian 𓌰⋍g? αναπνέω anapnéo 𓌰⋍pm⋍pn ?  
+𓐍 𓈖 𓌰 𓅓 𓂉 𓀁 | breathe| hingama @ Estonian 𓌰∼g? αναπνέω anapnéo 𓌰∼pm∼pn ?  
 
 𒂼𒃶 ama-gan √[[gyne]] "breeding female animal child-bearing mother" #ummu walittu  
 𒂼 ≈ [[𒂷]]+[[𒀭]] GY+AN gyne gvyne Giana Gyne **queen**  > Anika Anna нана nana / ummu : Mother  

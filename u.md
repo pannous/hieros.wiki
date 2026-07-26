@@ -17,7 +17,7 @@ u did not exist as pure letter for a long time but instead developed from syllab
 phone|sign|meaning  
 --|------|--------  
 U	| [[𒌋]] |  und ve'et with 𒉿 wi  
-U2	| [[𒌑]] | ú 1. we/I 我的 wode 2. wood 3. weed 4. food 5. with/v'et 𒌋  6. (bro)samen ⋍= 𒀀 _?_ seed  
+U2	| [[𒌑]] | ú 1. we/I 我的 wode 2. wood 3. weed 4. food 5. with/v'et 𒌋  6. (bro)samen ∼= 𒀀 _?_ seed  
 U3	| [[𒅇]] | [[igi]],𓇋𓎼𓂋𓀁,også,aussie,auch  
 U3  | 𒌋/𒌑/𒅇 | [[sumerian]] [[conditional]] 𓇋𓂋 ار ar < اگر agar अगर егер eğer either [[whether]]  
 U4	| [[𒌓]] | Uhr  
@@ -35,7 +35,7 @@ UBUR2	| [[𒁥]] |
 UBUR3	| [[𒁡]] |  
 UBUR4	| [[𒁢]] |  
 UD	| [[𒌓]] | at time/day  
-UD5	| [[𒍚]] | uzud⋍αἶγες ([[goat]])  
+UD5	| [[𒍚]] | uzud∼αἶγες ([[goat]])  
 UDU	| [[𒇻]] | Eud < gut/goat  
 UDUB	| [[𒇛]] |  
 UDUG	| [[𒌜]] |  
@@ -108,6 +108,6 @@ UTUL5	| [[𒁟]] | uterus?
 UTUKI	| [[𒍙]] | court… (honorific suffix)  
 UTUL10	| [[𒀖𒇻]] |  
 UZ	| [[𒊻]] | [[𒄷]][[𒊺]] HU-ŠE  [[goose]]  
-UZ3	| [[𒍚]] | uzud⋍αἶγες ([[goat]])  
+UZ3	| [[𒍚]] | uzud∼αἶγες ([[goat]])  
 UZU	| [[𒍜]] | flesh  
 UZUGX	| [[𒅗𒌑]] |  

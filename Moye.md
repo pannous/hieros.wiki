@@ -51,7 +51,7 @@ todo: merge with [[mir]]
 𓌵 tannammaru 𒁺 𒉆 𒈠 𒊒  
 
 
-1) oye = eye Auge 𒅆 IGI ⋍ 𒆠  
+1) oye = eye Auge 𒅆 IGI ∼ 𒆠  
 2) voye = [[see]] 𒅆𒍣  
 3) moye = möge = like [𓏇](𓏇)mi amicare > [[amur]]  
 4) maye = [[make]]  ⲙⲟⲩⲛⲕ  

@@ -40,7 +40,7 @@
 𓎛 𓋴 𓏠 𓈖 𓍖 𓏥 𓈒		[[natron]], bronze, amethyst	? ?  
 
 𓄑𓍘𓍖𓈔𓈓  铜色 tongsè [[tin]] taint ⇔ paint  
-𓄑 zahn ⋍ ZinnZe 橙色 zhongsè ⇔ BronZe  
+𓄑 zahn ∼ ZinnZe 橙色 zhongsè ⇔ BronZe  
 
 
 𒄷𒌒𒊒𒍑𒄭 ḫu-up-ru-uš-ḫi ḫuprušḫi إِبْرِيز pure gold, ὄβρυζα assaying of gold  

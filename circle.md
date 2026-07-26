@@ -166,7 +166,7 @@ PIE √kʷékʷlos •kʷérkʷr
 𒆠 KIᵒ Geo "earth" 𓊖 𓈋 𓇾 𓈉 land …  
 𒆠 KIᵒ Gaia in 𒆠𒁺  kiᵒreⁿ կայարան kayaran > gare "station"  
 𒊹 ŠAR₂ ǦEOR Geo® kiššatum (“totality, world”)  
-♁ Gaia ⋍ geo ⋍ gu古gǔ ⋍ ge ⋍ ki  
+♁ Gaia ∼ geo ∼ gu古gǔ ∼ ge ∼ ki  
 
 ## krumm krümm [[worm]] Gewürm
 𓐍 𓆼 𓄿 𓅓 𓂢  bend (arm in respect), bow down  
@@ -193,7 +193,7 @@ kör
 xirr خڕ  
 го  ɡō  gyr!  
 წრე čˀrɛ    gyr!  
-агьагьа ɑ ɡʲeɡʲel ⋍ circle  
+агьагьа ɑ ɡʲeɡʲel ∼ circle  
 կես kɛs Kreis kružnica  
 ديرة dayira dairə > turn,dreh > yira < •da.gyra  
 𒆪𒆪 durunaₓ  drehen turn √circle (𒆪𒆪 ku.ku)  
@@ -252,8 +252,8 @@ curl > [𓏲](𓏲) wrl > wr > w [𓍢](𓍢) > و w/v/u > vowel e
 
 # [[churn]]
 
-𓍱 | GN/GrN | [[Garn]] 𓍱 ⋍ corn 𓌽  
-𓍲 | XrN=Rin(d) | 𓍲 CHrN churn ⋍ Corn/Grain 𓍱γ 𓂋 𓎫  
+𓍱 | GN/GrN | [[Garn]] 𓍱 ∼ corn 𓌽  
+𓍲 | XrN=Rin(d) | 𓍲 CHrN churn ∼ Corn/Grain 𓍱γ 𓂋 𓎫  
 
 # round 𓂋 𓎫 •Gerundung  𓐍𓈖𓂧
 [[𒊒]] round radians 𓏹  
@@ -352,7 +352,7 @@ cricket (or alternatively, grasshopper) ⇔ stapel
 
 𓈎 𓄿 𓇋 𓇋 𓏏 𓈇 𓏤 | high ground, arable land |  
 𓄤 𓂋 𓅱 | ground level, base | [[zero]](un)ᵈᵉ > ground :  
-𓐍 𓈖 𓏏 𓈙 𓂉 𓈘 | orchard ? | ground ⋍ green garden  
+𓐍 𓈖 𓏏 𓈙 𓂉 𓈘 | orchard ? | ground ∼ green garden  
 [[𓌨]] 𓂋 𓅱 𓈇 𓏤  
 
 # square circles
@@ -459,7 +459,7 @@ ma.turn : مدور modavvar مُسْتَدِير mustadīr
 ma.rund : 丸い まるい marui ⇔ marble  
 gömbölyű gamble bowl  
 
-շիջանակ ʃiçʰɑnɑk  𓐍𓈖𓌰 ʃəɾçʰɑn circan⋍circul  (-chen=-cul)  
+շիջանակ ʃiçʰɑnɑk  𓐍𓈖𓌰 ʃəɾçʰɑn circan∼circul  (-chen=-cul)  
 շիջանակ ʃiçʰɑnɑk  < Susana?  
 
 κύκλος kúklos cyclos  
@@ -489,7 +489,7 @@ charm 𓋴𓂋𓆑𓊮 warm ⇔ worm < Gewürm GVR.ma ⇔ therma
 <???> STIR  խառնել  χɑrnɛl  
 <???> RINSE   ողողել  ʋɔʁɔʁɛl  
 
-𓐍 ⋍ 𓆇 Eggr ?  
+𓐍 ∼ 𓆇 Eggr ?  
 акəтаӷь ɑkʼətʼɑʁʲ  
 კვერცხი kˀvɛrčʰxi  
 
@@ -502,7 +502,7 @@ charm 𓋴𓂋𓆑𓊮 warm ⇔ worm < Gewürm GVR.ma ⇔ therma
 𓋴 𓐍 𓏏 𓌦 𓂡 | snare | [[𓍶]] SchnUr/Schnörkel 𓍲𓈖𓏌𓅱𓍶  
 
 ⚸ kll | khr 𓆼 Ϧ x   𓐍 𓆼 𓄿 … kraus, curly, kräuseln! :  
-𓈖 𓐍 𓆼 𓄿 𓐍 𓆼 𓄿 𓐍 𓂻 | ruffle (hair) | kräuseln 𓐍 𓆼 𓄿 𓐍  ⋍⋍⋍ sträuben 2 zerzausen  
+𓈖 𓐍 𓆼 𓄿 𓐍 𓆼 𓄿 𓐍 𓂻 | ruffle (hair) | kräuseln 𓐍 𓆼 𓄿 𓐍  ∼∼∼ sträuben 2 zerzausen  
 
 krumm ⇔ cramp shrimp  
 

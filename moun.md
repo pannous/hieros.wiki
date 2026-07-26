@@ -28,4 +28,4 @@
 
 𓉃||(Tu-ph)  Viper mountain/vale|  
 𓉆||! (Wenet) 'Hare' Khemenu (Hermopolis Magna) El Ashmounein Hasmunein Beni Hassan : Bunny Hassan !!!!! +++|  
-𓉆||! (Wenet) 'Hare' Khemenu (Hermopolis Magna) El Ashmounein HASmunein Beni Hassan : Bunny Hassan !!!!! +++|Ashmounein ⇔ Menes ⋍ Minia EasterBunny  
+𓉆||! (Wenet) 'Hare' Khemenu (Hermopolis Magna) El Ashmounein HASmunein Beni Hassan : Bunny Hassan !!!!! +++|Ashmounein ⇔ Menes ∼ Minia EasterBunny  

@@ -34,7 +34,7 @@ B10: '𓁚',
 𓋴 𓄟 𓋴 𓏯 | deliver (woman) |  
 
 𓊃 𓏏 𓁐 | woman, wife | ⇔ [[sit]]  
-𓊃 𓏏 𓁐 | woman, wife | ⋍associate? '𓊃 as sys'ta ⇔ sister (incest) > Zeterin  
+𓊃 𓏏 𓁐 | woman, wife | ∼associate? '𓊃 as sys'ta ⇔ sister (incest) > Zeterin  
 𓊃 𓏏 𓁐 | woman, wife | sētig@Irish soţie@Romanian +++	 зуда zuda زُوجَة zōja  
 𓊃 𓏏 𓁐 | woman, wife | choť@Czech zövcə қатын ceteri astrid?  
 𓊃 𓏏 𓁐 | woman, wife | choť xotin *katun@Turk > qatın Gattin *zattin* soţie  

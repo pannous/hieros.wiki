@@ -42,7 +42,7 @@ Altaic: kāp'á to cover, sack: Tung. *kup-; Mong. *kab-t-; Turk. *Kāp; Jpn. *k
 𓊶 𓊪 𓊋 𓀀 | cover, roof over, hide oneself, take cover, droop (of eyebrows)|cover  
 𓈎 𓃀 𓎛 𓏂 𓈗 | sky| qbH 𓎡𓈓 √COVER  ⇔ халлаан ciel? CURBAH? ουρανός ⇔ clouds  
 
-𓎡 𓆑 𓄖 𓏛 | uncover, unclothe, deprive, despoil | √[[COVER]] ! إكشف करि  पर्दा ⋍ दूर  
+𓎡 𓆑 𓄖 𓏛 | uncover, unclothe, deprive, despoil | √[[COVER]] ! إكشف करि  पर्दा ∼ दूर  
 
 𒌫 [[UR]] origin root base basic basis; limbs; cover  
 

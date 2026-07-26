@@ -147,7 +147,7 @@ Notably in [[Sumerian]] the micro etymology of compound characters reads [right 
 
 -GE 𒄀 𒆤 𒈪 𒀺 𒀹 (rectus)  
 -KA 𒅗 𒆍  (obliquus)  
--क -que -𓆑 -כ c/k/q = क -כ ⋍ c ⋍ с = s -ש š ⋍ -'s [[se]] ⋍ δe ⇔ [[de]]  
+-क -que -𓆑 -כ c/k/q = क -כ ∼ c ∼ с = s -ש š ∼ -'s [[se]] ∼ δe ⇔ [[de]]  
 
 á zid da lugal zag ge  
 at the side of thy regal king.  
@@ -365,7 +365,7 @@ similar to prefixes and prepositions ?
 -ta de (des,of,von)  𒋫 TA? 𒋬 TA*? 𒂆 ṭa?  
 -ta de : ud...ta from the days/time  
 -ta de from / with vs  
--ta to towards unto ⋍  
+-ta to towards unto ∼  
 -ta at the time (ud-bi-ta = ud-ba de shihou)  
 -da at locative  e-mu-da in my temple  
 -da 𒁕 (dextra) idû => 𒀉 á arm, right hand à  
@@ -391,7 +391,7 @@ za-da a-ba-a in-na-bal-e,
 ϩⲱ⳼             pron. of emphasis or contrastself, also, for (+pron.) part; but, on theother hand  
 
 
--šú [[𒋜]] su4 ⋍ 𒋗   ? 𒋙?  
+-šú [[𒋜]] su4 ∼ 𒋗   ? 𒋙?  
 -šú accusative object marker: kur-Sú gul-gul-la the land he has destroyed  
 -šú zu towards (sys syn)  
 -šú zu Fuß: with, by means of   ma-su=onto me  
@@ -413,7 +413,7 @@ za-da a-ba-a in-na-bal-e,
 -e •who subject marker nominative  
 -e à object marker accusative  
 -bi •of •which •be passive/object marker accusative  
--bi -y adverbial marker e.g. mag-bi mega ⋍ mag-šú  
+-bi -y adverbial marker e.g. mag-bi mega ∼ mag-šú  
 -bi bin ina in  
 -bi.šú (of)self  
 -ba by then passim  

@@ -15,4 +15,4 @@
 𓋴 𓌳 𓃒 | wild bull | گاو نر gâv-e nar <?> 𓋴 𓌬 𓂻 lead, guide  
 𓌴 𓐙 𓂝 𓂻 | lead, guide, direct, send, despatch, throw out (rope from ship) | *masteer* ++ / master / steer / دليل daɽiɽ = direct +++  
 𓌶 𓂝 𓏛 | lead, guide, direct, send, despatch, throw out, steer, extend, paddle, set out | lead / master / steer  
-𓐙 𓂻 | lead, guide, direct, send, despatch, throw out, steer, extend, paddle, set out | mayer muer™ ⇔ Muli⋍Mare=Horse !! ← / ⇔ murren, mourn/morn , more?, mars, merkur? / fahr  
+𓐙 𓂻 | lead, guide, direct, send, despatch, throw out, steer, extend, paddle, set out | mayer muer™ ⇔ Muli∼Mare=Horse !! ← / ⇔ murren, mourn/morn , more?, mars, merkur? / fahr  

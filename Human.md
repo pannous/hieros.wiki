@@ -4,7 +4,7 @@ Human race 人 Adam 𐀪 ris 𓂋 𓍿 𓀀
 
 Humans < Romans 𓂋 𓅓 𓍿 𓀀 | humans  | 𐦾  RMT @ Meroitic  
 
-𓂋 𓅓 𓍿 𓀀 ≈ * u̯i(h)-ró-m ‘man; slave’ → ES erum ‘(male) slave; servant.’ 𒀴 ir3 ⋍ 𒀵 ir11 [[er]] 𓀂 𓀁  
+𓂋 𓅓 𓍿 𓀀 ≈ * u̯i(h)-ró-m ‘man; slave’ → ES erum ‘(male) slave; servant.’ 𒀴 ir3 ∼ 𒀵 ir11 [[er]] 𓀂 𓀁  
 
 𒇽𒍇   lu₂lu₇ lu2-ulu3   human (being)
 𒇽𒍇𒇻   lu₂lu₇lu #lulu #lullû Leute #amēlu •male man  
@@ -147,7 +147,7 @@ ní @sumer
 E-Gypsies:Sinti&Roma vs Römer  
 
    mankind, Egyptians   𓂋  𓅓  𓍿  𓈓  
-Ramosser ++ <⇔> 𓂋 ⋍ Raman Ramund (pre?)Ramses? ⇔ Misraim  
+Ramosser ++ <⇔> 𓂋 ∼ Raman Ramund (pre?)Ramses? ⇔ Misraim  
 ⇔  
    (collective n.) men, mankind   𓂋  𓍿  𓏏  𓀀  𓏥  𓁐  
    (collective n.) men, mankind   𓂋  𓍿  𓏏  𓀀  𓏥  
@@ -182,7 +182,7 @@ Ar.I.Er
 
 
    totality of men, everyone   𓏏  𓍃  𓅓  𓅱  𓀀  𓏥  𓁐  
-timsah ⋍ caiman ⇔ human   𓆊 #MZH  
+timsah ∼ caiman ⇔ human   𓆊 #MZH  
 toumon ⇔ toulemond  
 ```  
 

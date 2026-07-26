@@ -3,7 +3,7 @@
 [[𓌟]] toe  
 [[𓈋]] dual  
 [[𓂓]] [[𓃒]] Taur vs Karbull  
-[[𓃅]] ⋍ 𓃃 𓄹 𓏤 toe ⇔ 𓌟  tau, endow  
+[[𓃅]] ∼ 𓃃 𓄹 𓏤 toe ⇔ 𓌟  tau, endow  
 [[𓌟]] toe  
 [[𓋲]] [[Tuch]] 𒌇𒆠𒈨 𒌇𒈾  
 [[𓌢]] twin šin kin ⲥⲛⲁⲩ ⇔ tong ≈ [[syn]]  

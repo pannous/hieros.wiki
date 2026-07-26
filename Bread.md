@@ -74,7 +74,7 @@ N18 𓈀 tight/Teig carne 𓊔  𓈁 N18A 𓈂 N19  𓈃
 𓈙 𓃀 𓃀 𓏴 𓂝 | knead (bread in brewing) |  
 
 
-ⲃⲉⲣⲥⲓϯ 	 	m. basket, bread basket ⋍ ⲃⲉⲣⲥⲓϯ +++ bersket ↔ bread !  
+ⲃⲉⲣⲥⲓϯ 	 	m. basket, bread basket ∼ ⲃⲉⲣⲥⲓϯ +++ bersket ↔ bread !  
 ⲕⲁⲛⲉⲟⲛ , ⲕⲁⲛⲟⲩⲛ 	 🇬🇷 m. basket of reedor cane, bread basket  
 ⲱⲓⲕ 	 	m. bread, loaf  
 ⲥⲁ ⲛ ⲱⲓⲕ 	 m. bread-seller  

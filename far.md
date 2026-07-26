@@ -4,7 +4,7 @@
 
 𓍯 𓄿 𓀜 | far, long ago, go! | roa' rachowq@SEM ++ / roga ➙ go! / gero ➙ hiero  
 𓍯 𓄿 𓂻 | fall (into a condition) | var > fall < para,burry …  
-𓍯 𓄿 𓈐 | fall (into a condition) | vra ⋍ fall ⋍ far:  
+𓍯 𓄿 𓈐 | fall (into a condition) | vra ∼ fall ∼ far:  
 𓍯 𓄿 𓈐 | vra! | far (from), long ago, for a long time past, go | rachiyq / rachowq @HEB ++ 'roady' / ruku rikhqa rahuqo distance, far / reach'ing / rad ready / raqa@Assyr escape vs throw ⇔ Rache ⇔ Schreck!?  
 𓈐 | far (from), long ago, for a long time past, go |  
 

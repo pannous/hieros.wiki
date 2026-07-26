@@ -40,7 +40,7 @@
 
 𓈎 𓋴 𓌟||BONE|Кость > iɣes ixṣ  
 𓈎 𓋴 𓌟||BONE|qurs ⇔ keros = horn! quras⇨kaulas@Prus  
-𓈎 𓋴 𓌟||BONE|qurs ⋍ corpus/carbone 𓎛𓂝𓄻𓏥 körper! 𓐍𓊪𓂋𓅱𓏛𓏥 𓆣  > √grave √curve √bent Bein! 𓂿 𓃀 𓃁  
+𓈎 𓋴 𓌟||BONE|qurs ∼ corpus/carbone 𓎛𓂝𓄻𓏥 körper! 𓐍𓊪𓂋𓅱𓏛𓏥 𓆣  > √grave √curve √bent Bein! 𓂿 𓃀 𓃁  
 
 
 [[𓄺]] 𓂋 𓀭||(divinity) Osiris| ⇔ [Osteo](bone)r  
@@ -57,7 +57,7 @@
 𓈎 𓊃 𓈖 𓌟||pain, troubling (by foes)|curse ⇔ kratzen / kitzeln?  
 𓄿 𓅓 𓂝 𓏏 𓂝||ramus (of jaw), fork (of bone), hinged bone|  
 𓂝 𓃀 𓂝 𓃀 𓇋 𓇋 𓏏||region of collar-bone|Obobit  
-𓅱 𓃀 𓈖 𓏌 𓌙 𓉐||⋍wound| ⇔ bane, pain  
+𓅱 𓃀 𓈖 𓏌 𓌙 𓉐||∼wound| ⇔ bane, pain  
 𓃀 𓇋 𓈖 𓅪||evil|ⲉⲙⲃⲟⲛ ↔ ⲙⲃⲟⲛ wrath ⇔ 𐌼𐍉𐌳𐌰𐌲𐍃 (moods) 𐌾𐌹𐌿𐌺𐌰 (Zank) 𐌷𐌰𐍄𐌹𐍃 (hate)  
 𓃀 𓇋 𓈖 𓅪||evil|bane !! official ⲃⲟⲛⲓ ↔ ⲃⲱⲛ Boone@copt / being foul ⇔ ϭⲓⲛϫⲟⲛⲥ ⲕⲁⲕⲏ,ⲕⲁⲕⲟⲥ kaka,kakos  
 𓃀 𓇋 𓈖 𓅪||(adj.) bad, evil|bane der Ruin kein Pl. +++++++++++ / bane der Fluch Pl.: die Flüche  

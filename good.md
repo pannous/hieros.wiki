@@ -4,7 +4,7 @@
 𐀁-𐀄	ᵍe-u good  
 
 𒄞 GUD 𒋭 good #LAL  
-𒄞 GUD ⋍ goods property  
+𒄞 GUD ∼ goods property  
 
 𒍥 ZID ≈ agade good innocent  
 
@@ -93,7 +93,7 @@ bäh bad => به better (improve, make less bad!) battle “getting better; impr
 
 𓐍 𓅜 𓏏 𓏥 | what is good, profitable, useful | great  > GUT agade ⲁⲅⲁⲑⲟⲥ agathos अच्छा acchā (m)ächtig [[Macht]]  
 𓐍 𓏏 | all well and good | GUT < GREAT < akkurat ++  
-𓐍 𓏏 𓆑 | with,according,… | κᾰτᾰ́  (against, towards, into … ) ⋍court ⇔ gratia… ?  
+𓐍 𓏏 𓆑 | with,according,… | κᾰτᾰ́  (against, towards, into … ) ∼court ⇔ gratia… ?  
 
 𓂝 𓈎 𓄿 𓂭 𓂭 𓏜 accurate, accordingly  
 
@@ -270,7 +270,7 @@ good vs mean
 
 იყავი კარგად (iqavi kargad)   “be well”  
 
-God ≈ Good/Sweet ᵍatum 𒁺𒄘 du-gu2 ⋍ ku7 > 𒆯𒁺 du-ug ⋍ 𒊌𒁺 du-k(a) > 𒅗𒁺𒌑 du-u2.  
+God ≈ Good/Sweet ᵍatum 𒁺𒄘 du-gu2 ∼ ku7 > 𒆯𒁺 du-ug ∼ 𒊌𒁺 du-k(a) > 𒅗𒁺𒌑 du-u2.  
 
 𓄤 𓂋 𓏏 𓃒 𓏥 | cattle | ⇔ good  
 

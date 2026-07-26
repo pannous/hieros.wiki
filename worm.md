@@ -12,7 +12,7 @@
 𓎛 𓆑 𓏏 𓆙 | intestinal worm | 
 
 𒌋𒌆𒌅 	tul-tu √tilt ትል təl دُودَة dūda “worm”  
-𒌋𒌆𒌅 ⋍ •𒆪𒌅 কীট kiṭ ⋍ quod  
+𒌋𒌆𒌅 ∼ •𒆪𒌅 কীট kiṭ ∼ quod  
 
 strong PIE wanderword see [[KUR]]  
 

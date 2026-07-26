@@ -1,7 +1,7 @@
-𒇵 ≈ 𒇴·𒆳 LAM·mont ⋍ almond [[𒇵]]  
+𒇵 ≈ 𒇴·𒆳 LAM·mont ∼ almond [[𒇵]]  
 𒇵 ≈ 𒆳·𒇴 mont·LAM ≈ Mandel ნუში nuši ნუშ nuš նուշ nuš Nuss [[nut]] لوز lūz [[NL]]  
 
-𒅆𒅅𒌈 ši-iq-tum šiqdum שִׁגּדּא šigdā ⋍ šat 𒆳·𒇴  
+𒅆𒅅𒌈 ši-iq-tum šiqdum שִׁגּדּא šigdā ∼ šat 𒆳·𒇴  
 
 𒋝𒁺 	šiq-du שָׁקֵד šāqḗḏ “almond” 𐤔𐤒𐤃 šqd 𐎘𐎖𐎄 ṯqd +++  
 𒋝𒁺 	šiq-du ስግድ səgd ስጋድ səgad, “almond tree; nut tree in general”) ሰገድ sägäd säggäd, “Pavetta abyssinica”  

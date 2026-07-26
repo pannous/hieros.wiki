@@ -6,7 +6,7 @@
 [[𒊿]] zin Zahn 𒊿𒉡 šin-nu šinnu  ስን sən  שִׁנָּא سِنّ sinn  [[tooth]] عَظْم ʿaẓm  
 [[𓈉]] 山 shān 산 зунтту zunt:u ⇔ [[zahn]]  
 [[𒅗]] ZU₂ Zahn 𒅆𒅔𒉌 𒅆𒅔𒈾 #šinnum “tooth”  
-[[𒅗]] zu₂ ⋍ Zahn in 𒅗𒄠𒋛 “ivory”  
+[[𒅗]] zu₂ ∼ Zahn in 𒅗𒄠𒋛 “ivory”  
 [[𒊓]] sa  
 [[𒍞]] Zahn  
 [[𒍝]] ZA 𒍝𒄢 Zahn  

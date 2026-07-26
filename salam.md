@@ -61,7 +61,7 @@
 𓋴 𓈖 𓂝 𓂝 𓏞 𓏛 𓄣 𓏤||© soothe, calm|smooth ➙ soothe +++  
 𓋴 𓈖 𓂝 𓂝 𓏞 𓏛 𓄣 𓏤||© soothe, calm|salam > calm +++  
 
-𓎼 𓂋 𓎛 𓂢 𓏛 | end, cessation | ⋍grind / grend➙end!! / ⇔ grein,gram++  
+𓎼 𓂋 𓎛 𓂢 𓏛 | end, cessation | ∼grind / grend➙end!! / ⇔ grein,gram++  
 
 
 𓐍 𓂝 𓅓 𓄈 𓄹 | throat |  garon גָּרוֹן gurgel gueille cram? ⇔ cry! gram  

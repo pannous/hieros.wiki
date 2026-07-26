@@ -89,7 +89,7 @@ VS Wǔfāng Shàngdì 五方上帝 Five Forms of the Highest Deity 4+1 = whole W
 
 完 玩 王 网 福  
 
-𓊡𓊹 4 Fahnen ⇔ narba=4!?   निर्वाण nirvāṇa ⋍ no wind  
+𓊡𓊹 4 Fahnen ⇔ narba=4!?   निर्वाण nirvāṇa ∼ no wind  
 𓅂 vạn ⇔ Phoenix 𓅂 凤凤 (see Samarra bowl and wiki)  
 Kali 𓎟 vs 𓊹 Poly 𓊹𓊹𓊹𓊹 fylfot viel/vier  
 

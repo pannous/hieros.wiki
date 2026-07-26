@@ -2,7 +2,7 @@
 𒍣𒀪𒊒𒋾 ziᵐhal-ru-ti  
 𒍣𒀪𒊒𒋾 smaller  
 
-𒌉 #zihruti ≈ chird ≈ Göre ⋍ 𓂧 χειρό ≈ 𓄡 krakki ≈ 𒋓𒊒 šer-ru  
+𒌉 #zihruti ≈ chird ≈ Göre ∼ 𓂧 χειρό ≈ 𓄡 krakki ≈ 𒋓𒊒 šer-ru  
 𒌉 cul.de ≈ child  
 
 𒍢𒄴𒊏𒄠 ṣe-eḫ-ra-am ṣeḫram ṣeḫra 𒍑𒂵 #šerru छोरी chorī  𓄡 𓇋 𓇋 𓂋 𓀔  

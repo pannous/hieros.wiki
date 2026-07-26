@@ -8,7 +8,7 @@
 
 𒂷𒆠 mal-ki malik "ruler"  
 
-𒂷𒆠 GÁ⋍KI ≈ king  
+𒂷𒆠 GÁ∼KI ≈ king  
 
 malik “Lord” mālik मालिक ⇔ Persian مالک mâlek ⇔ Arabic مَالِك mālik “king”  
 

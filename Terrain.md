@@ -1,5 +1,5 @@
 [𓇾](𓇾)  
-𓈉 𓈊 ⋍ [Шkара](https://en.wikipedia.org/wiki/Shkhara) = 1. Mount 2. Land  
+𓈉 𓈊 ∼ [Шkара](https://en.wikipedia.org/wiki/Shkhara) = 1. Mount 2. Land  
 
 [𐎘](𐎘)[𐎍](𐎍)𐎘 Kuras [𐎍](𐎍) ⇔ 三 sān 山 Shān Ш Sha [𓈉](𓈉) Schanze  
 

@@ -28,7 +28,7 @@ Khmer: កាំជណ្ដើរ (kam cŭəndaə)
 Korean: 계단 (ko) (gyedan)  
 
 
-𓂋 𓂧 𓌗 𓊍 | stairway | > stair 𓂧 𓌗 𓊍 ⋍ 𓋴 𓂋 𓂧 𓇟  [[reverse]] permutation or omission  
+𓂋 𓂧 𓌗 𓊍 | stairway | > stair 𓂧 𓌗 𓊍 ∼ 𓋴 𓂋 𓂧 𓇟  [[reverse]] permutation or omission  
 
 𓂋 𓂧 𓌗 𓇟 𓏜 | prosperous, prosper | rich, reach  
 𓂋 𓂧 𓌗 𓊍 | stairway | reach ⇔ [[road]] ? < portaat  

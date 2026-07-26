@@ -16,7 +16,7 @@
 𓈙 𓎡 𓂋 𓇋 𓇋 𓆭 𓀀 | coiffeur |  
 𓈙 𓎡 𓂋 𓇋 𓇋 𓐬 𓀀 | coiffeur |  
 
-𓆭 ⋍ 𓐬 script ⇔ (s)kreybʰ *(s)ker “to cut” scratch ⇔ Schere ⇔ Schnitt  
+𓆭 ∼ 𓐬 script ⇔ (s)kreybʰ *(s)ker “to cut” scratch ⇔ Schere ⇔ Schnitt  
 
 
 [se](causative)'[[cut]]  

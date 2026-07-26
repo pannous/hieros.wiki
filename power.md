@@ -4,7 +4,7 @@
 [[𓅜]] 𓐍 𓏛 ἀρχή arkhḗ …archy (authority, power) Wache  
 [[𓅜]] 𓐍 𓏛 κρατία kratía “power, rule” [[𓄂]]  
 [[𓄈]] boss basileo ⇔ bos [[𓃾]][[𓃒]] bull  
-[[𓄊]]  𓌂 ≈ 𓌀 ⋍ 𓌁 ⋍ 𓋆 ≈ 𓄊 in 𓄊 𓋴 𓂋 [[puzur]] > vesir  "Powerful one" 𓅨 𓂋 𓌂 𓍍  
+[[𓄊]]  𓌂 ≈ 𓌀 ∼ 𓌁 ∼ 𓋆 ≈ 𓄊 in 𓄊 𓋴 𓂋 [[puzur]] > vesir  "Powerful one" 𓅨 𓂋 𓌂 𓍍  
 [[𓄇]] Powⁿᵗer potenza  
 [[𓋭]] | dominion, power | #wꜣs √wachse- ἰσχύς iskhús "strength"; PIE *weh₂l-* "to be strong"; Lat. valēre; walten "rule" 
 
@@ -17,8 +17,8 @@ POLIT POLTER POTENTAT
 𒂗𒌋𒋾 bel-u-ti power @ palace 𒂗  
 𒁁𒇻𒋾 be-lu-ti power @ palace 𒂗  
 
-𒂗 ⋍ 𒉺𒋼𒋛 Patesi ⇔ Puzur > Basileo > Baal > Bel ?  
-𒂗 ⋍ 𒉺𒋼𒋛 Pater in Jupiter 𒀭𒂗 𒆤 ᵈen-lil₂  
+𒂗 ∼ 𒉺𒋼𒋛 Patesi ⇔ Puzur > Basileo > Baal > Bel ?  
+𒂗 ∼ 𒉺𒋼𒋛 Pater in Jupiter 𒀭𒂗 𒆤 ᵈen-lil₂  
 𒆑 ≈ 𒉾 PEŠ ≈ Basileo ≈ 𒉺𒋼𒋛 Patesi 𒋝  
 
 𓊠 𓂝 𓀁 𓄣 𓏤 | capable, skilled | potent ⇔ [[boat]] ?  
@@ -33,7 +33,7 @@ POLIT POLTER POTENTAT
 
 
 𓃀  di:walk direction al[[akt]]u act in-di [[ante]]  
-𓃀  pota > potenza potis ⋍ [[𓄇]] panther paw [[power]] 𐀤𐀊  
+𓃀  pota > potenza potis ∼ [[𓄇]] panther paw [[power]] 𐀤𐀊  
 𓂝 brachio > force, power  
 𓂞 derechia > direction 𐎏𐎗𐎋𐎚 drkt	 "rule, power" [decret](dice)  
 𓂝 ARAḪX 𒍑𒁍𒁕 (⇔ 𒀴 ÌR ARAD servant)  

@@ -44,8 +44,8 @@ Thyr ≈ adır @ Zazaki
 𒉺𒀪𒄯 pa-aḫ-ḫur /paḫḫur/ fire  
 𒉺𒄴𒄯 paḫḫur pyro, fire, fever πῦρ (pûr), Old Armenian հուր (hur),  Tocharian B puwar  
 
-𓍑 ⋍ 𓍒  🔥 Feu' pyr' fire 𓄿 𓆑 𓂋 𓇋 𓇋 'fry faire (drill)  
-𓍑 ⋍ 𓍒 𒉋 PEL pyro brazier 𒉋 BIL 불 bul, ACHTUALLY: phyr!  
+𓍑 ∼ 𓍒  🔥 Feu' pyr' fire 𓄿 𓆑 𓂋 𓇋 𓇋 'fry faire (drill)  
+𓍑 ∼ 𓍒 𒉋 PEL pyro brazier 𒉋 BIL 불 bul, ACHTUALLY: phyr!  
 𓃀 𓂋 𓃀 𓂋 𓊮 | boil | vs burn फोड़ा phoṛā 𑀨𑁄𑀟 phoḍa फुंसी phunsī pustola פוּרוּנְקֶל furúnkel furie [[doubling]]  
 
 Caucasian Hungarian Manchu Dravidian  
@@ -74,7 +74,7 @@ charm 𓐍𓅓𓊮 घर्म gharma [[warm]]
 charm 𓋴𓂋𓆑𓊮 warm ⇔ worm < Gewürm GVR.ma ⇔ therma  
 
 𓎡 𓎛 𓄿 𓏐 	| a meal | אֹכֶל ᶜókhel √cook carne comida ჭამა č̣ama 餐 cān  
-𓈎 𓂋 𓂋 𓊮 | cook  | cogh⋍corr კოცონი kˀɔčʰɔni kochen camp(fire)  
+𓈎 𓂋 𓂋 𓊮 | cook  | cogh∼corr კოცონი kˀɔčʰɔni kochen camp(fire)  
 
 𒄫 KIR⁴ kiln culīna “kitchen”  *kokʷlīna* kokeln  
 

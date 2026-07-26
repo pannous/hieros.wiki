@@ -25,7 +25,7 @@
 𒌋𒁍 	u-puˡ | cloud | pilv *pilwe@Uralic بولوت polawa'ti пӗлӗт pĕlĕt ⇔ ulap  
 𒌋𒁍 	u-puʳ | cloud | ⇔ Petrus 𒅎𒋛𒀀 erpetu ⇔ 𓊪 𓏏 𓇯 𓀭  बादर bādar  बादल bādal वार्दल vārdala  
 𒌋𒁍 	u-puʳ | cloud | اور evr < pour  
-𒌋𒁍 	u-buˡ | cloud | ღრუბელი ɣrubeli  𒌋⋍ɣru ?  
+𒌋𒁍 	u-buˡ | cloud | ღრუბელი ɣrubeli  𒌋∼ɣru ?  
 𒌋𒁍 	u-puʳ | cloud | ⇔ peret 𓉐 𓂋 𓏏 𓇳 ⇔ pĕlĕt  
 𒌋𒁍 	cloud, half iku as surface or capacity measure  
 

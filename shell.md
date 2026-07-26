@@ -7,9 +7,9 @@ scales@scallop ⇔ 𓄋 1. open 2. devide vs *(s)kelH
 𓊪 𓈎 𓏏 𓂂|shell|shell (of turtle, of [skull](skull))  
 𓊪 𓈎 𓏏 𓂂|shell|bokrá@Nepal petxina pˀatˀyan@ARM parsteha@HITTI blaosc  
 𓊪 𓈎 𓏏 𓂂|shell|贝壳 bèiké 𓈎.𓊪 car.pa>… !! खोल kuori [cowry](cowry)! kónxa pū  
-𓊪 𓈎 𓏏 𓂂|shell|па́шка (cara)páška па́нцыр páncyr panssari karp⋍𓈎𓊪 kilpi  
+𓊪 𓈎 𓏏 𓂂|shell|па́шка (cara)páška па́нцыр páncyr panssari karp∼𓈎𓊪 kilpi  
 𓊪 𓈎 𓏏 𓂂|shell|skull:penglog@Welsh puŋkluw bræg(en)panne pūniu por'cek bü 'esür  
-𓊪 𓈎 𓇋 𓇋 𓏏 𓊌|potsherd|⋍ 𓊪𓏏.𓈎𓇋𓇋𓏏 ++ 𓊪=pad ☑ padellàs  
+𓊪 𓈎 𓇋 𓇋 𓏏 𓊌|potsherd|∼ 𓊪𓏏.𓈎𓇋𓇋𓏏 ++ 𓊪=pad ☑ padellàs  
 𓊪 𓅮 𓊃 𓏋|water pot|POTha > Wasser Fass flask  
 𓊪 𓅮 𓄿 𓈎 𓏏 𓆁 𓂂|potsherd| air𓅮pod 𓊪𓅮𓄿𓏏  
 𓊪 𓅮 𓄿 𓈎 𓏏 𓂂|shell|skull: pealuu!^^ pr̃ʸa lovaža 𓊪 𓈎 𓏏 𓂂  
@@ -18,7 +18,7 @@ scales@scallop ⇔ 𓄋 1. open 2. devide vs *(s)kelH
 sea-shell  𓇋 𓈖 𓂋 𓊌 𓈖 𓂋 𓏤 𓈗  
 1) petra-naur² (stone (of) water) !  𓇋 as pter (feather)  
 2) watener-stoner (wet/water-stone, leading to 'wrong' load word petra in semitic languages!)  
-3) 𓊌 𓈖 𓂋 as scallop unlikely but supported: 𓊌 sc⋍chert 𓈖 l 𓂋 lip  
+3) 𓊌 𓈖 𓂋 as scallop unlikely but supported: 𓊌 sc∼chert 𓈖 l 𓂋 lip  
 
 pet𓈖ra = stone!  𓇋 𓈖 𓂋 𓊌  
 very old or corrupted arabian loanword  

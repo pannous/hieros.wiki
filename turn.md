@@ -33,7 +33,7 @@ torque ⇔ Turkic,Arabic,Persian,Mongolian:
 𓊡 𓏲 #ṯꜣw typhoon ⇔ Greek monster Τυφῶν Typhon Typhôn ≈ 𓇓 𓅱 𓏏 𓏮 𓁣 Seth Typhos Τυφώς, Typhṓs Τυφωεύς Typhōeús  
 𓊡 𓏲 #ṯꜣw ⇔ tornado √[[turn]]  
 
-𓆱 𓐍 𓏏 𓂻|||√⋍turn 退/褪 ⇔ *cr-t-ir(n) (ac)(c)retire ⇔ achter? ⇔ torque  
+𓆱 𓐍 𓏏 𓂻|||√∼turn 退/褪 ⇔ *cr-t-ir(n) (ac)(c)retire ⇔ achter? ⇔ torque  
 𓆱 𓐍 𓏏 𓂻||(preposition) through, throughout, pervading|⇔ echt.tir>through ! ←  
 𓆱 𓐍 𓏏 𓂽||retire, retreat|υποχώρηση ypochórisi ⇔ turvapaikka ☮  
 𓆱 𓐍 𓏏 𓂻||retire, retreat|terugtocht  

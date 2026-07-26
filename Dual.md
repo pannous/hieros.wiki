@@ -6,7 +6,7 @@
 
 𓏏𓏏 Teti² ≈ Tyréis 𓈋 天边 𓈌 ≈ 󴃱 𒌓 utu  󴃙 󴈗 󴌚 󴈘 󴈙 󴈚 
 
-𓈋 2 double  < dabr ⋍ደብር ⋍ ⲧⲱⲩ tvr 𒋛𒀀	diri 𓈋 > tell 𓏏𓏏 󴄬  
+𓈋 2 double  < dabr ∼ደብር ∼ ⲧⲱⲩ tvr 𒋛𒀀	diri 𓈋 > tell 𓏏𓏏 󴄬  
 
 𓈋 du₆ᵃˡ 𒇯 tell  
 
@@ -72,7 +72,7 @@ first? ⲓⲁⲧ⳼ (1. eye)
 bi/du/tu [𓏏](𓏏)𓏏 as syllable for duality already was present in Egypt:  
 
 1 𓌠𓏤 bone (Har)poon𓌡 vs 𓌟𓏤 boin (binary) [𓃀](𓃀)[𓃀](𓃀) [𓄹](𓄹)[𓄻](𓄻)vs  
-2 𓌟 thun,toe ⋍ keras [𓈎](𓈎)𓋴𓌟 (horn)  
+2 𓌟 thun,toe ∼ keras [𓈎](𓈎)𓋴𓌟 (horn)  
 2 𓈇 tawi   two-towns | two-lands dawlant(AR)=state vs län.der[𓇾](𓇾)  
 2 toe 𓃅  endow(dotier) deva 𓃅 devine [𓊹](𓊹)𓊹@Hindi vs 𓃃 𓊹𓊹𓊹 nTr  
 2 dvał [𓈋](𓈋) dual duo dos 2 tal dale! valley  
@@ -113,7 +113,7 @@ In Arabic, bahrayn is the dual form of bahr ("sea")
 [[𓃀]] 𓈖 𓏏 𓏮 𓂒 𓂒 | pair of breasts, nipples | bin*2* tittis = 𓏏𓏏𓏮𓂒 ☑  
 𓃀 𓈖 𓏏 𓏮 | two baboons (which greet the morning sun) | Viannas ⇔ Venus! [[  
 
-𓉿 ⋍ 𓈐 track *dorga* доро́га doróha drome 道路 どうろ dōro 도로 doro road [[reverse]]d  
+𓉿 ∼ 𓈐 track *dorga* доро́га doróha drome 道路 どうろ dōro 도로 doro road [[reverse]]d  
 𓉻 𓂝 𓈐 | dort | here, there, yonder | 𓉻 dart  
 𓉻 𓂝 𓉿 | door | 鬥門 dòumen [[dual]]  
 

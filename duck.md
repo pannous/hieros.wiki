@@ -3,11 +3,11 @@
 𓅿 | (used in offering formula) duck, bird (in general) |  
 [𓅭](𓅭) 󳳐  
 𓅭 # sa  󳈤 󳘓 󳏤 󳏴  
-𓅭𓇳 son ⋍ sun [[𓇳]] 𓅭 шенже šenže  ≈ 𓅬 gen/sen/sin@Persian χήν *źansís* *ǵʰh₂éns* gün=sun
+𓅭𓇳 son ∼ sun [[𓇳]] 𓅭 шенже šenže  ≈ 𓅬 gen/sen/sin@Persian χήν *źansís* *ǵʰh₂éns* gün=sun
 𓅭𓇳𓏏 sorzu "duck" ≈ soeur "sister, daughter"
 
-𓂧 𓎼 𓇋 𓇋 𓏏 𓀃 𓅭 | a type of bird | dugyt ⋍ duck™ ዳክየ dakyä ⋍ اردک ordak 𓇳𓅭 itik “a duck”  
-𓂧 𓎼 𓇋 𓇋 𓏏 𓅭    | bat (mammal) | 🦇 dracula™ ⋍ drake  ( L via ll 𓇋 𓇋 𓏏 carian 𓏏 𐊣 Λ deLata cul≈let )  
+𓂧 𓎼 𓇋 𓇋 𓏏 𓀃 𓅭 | a type of bird | dugyt ∼ duck™ ዳክየ dakyä ∼ اردک ordak 𓇳𓅭 itik “a duck”  
+𓂧 𓎼 𓇋 𓇋 𓏏 𓅭    | bat (mammal) | 🦇 dracula™ ∼ drake  ( L via ll 𓇋 𓇋 𓏏 carian 𓏏 𐊣 Λ deLata cul≈let )  
 
 𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 | male, man | ذَكَرِيّ ḏakariyy duck #ṯay.sen teuto  
 
@@ -43,9 +43,9 @@ duck ⇔ drake
 
 𒍖 UZ, US, UŠ, UŠ_X fish? duck!  
 
-𒍖 ᵍuz ⋍ gooze  
-𒍖 ᵖuz ⋍ 𒉺𒋢 pa-su “duck” ⇔ بت bat 𓅭 >  
-𒍖 ʷuz ⋍ ܘܐܙܐ wazzā “duck”  
+𒍖 ᵍuz ∼ gooze  
+𒍖 ᵖuz ∼ 𒉺𒋢 pa-su “duck” ⇔ بت bat 𓅭 >  
+𒍖 ʷuz ∼ ܘܐܙܐ wazzā “duck”  
 
 𒊻 ŠE ḪU ⇔ ḪU.ŠE “goose”  
 

@@ -21,7 +21,7 @@ There were two variants: QP and TQ
 
 sound | sign | meaning  
 --|------|--------  
-QA	| [[𒋡]] | K:kilo⋍1l [[𒄥]] Kor [[𒄖]][[𒌑]] qû  
+QA	| [[𒋡]] | K:kilo∼1l [[𒄥]] Kor [[𒄖]][[𒌑]] qû  
 QA2	| [[𒂵]] | carry  
 QAR	| [[𒃼]] | 𒈦𒄘𒃼 Tiger  
 QI2	| [[𒆠]] | Geo [[Kur]]  

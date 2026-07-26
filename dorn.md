@@ -16,6 +16,6 @@ thorn, spine | 𓋴  𓂋  𓏏  𓇮 | sarit > strî™ @ Kurd ⇔ dirrî™ د
 thorn, spine | 𓋴  𓂋  𓏏  𓇮 | sarat ⇔ 𓇶 🌞 ☀ ☼ ora  rwi  
 thorn, spine | 𓋴  𓂋  𓏏  𓇮 | ʾsarat > أَسَلَة ʾasala astel Diestel  
 thorn, spine | 𓋴  𓂋  𓏏  𓇮 | ʾsarat > خار xâr cierń  
-thorn, spine | 𓋴  𓂋  𓏏  𓇮 | thornat ⋍ thorn  ⇔ kern  
-thorn, spine | 𓋴  𓂋  𓏏  𓇮 | thorˢ ⋍ thorn 𐌸𐌰𐌿𐍂𐌽𐌿𐍃 reverse  
+thorn, spine | 𓋴  𓂋  𓏏  𓇮 | thornat ∼ thorn  ⇔ kern  
+thorn, spine | 𓋴  𓂋  𓏏  𓇮 | thorˢ ∼ thorn 𐌸𐌰𐌿𐍂𐌽𐌿𐍃 reverse  
 thorn, spine | 𓋴  𓂋  𓏏  𓇮 | thorn = трън trǎn трн tŕň tinik tunok duriⁿ dren Dorn  strî dirrî  

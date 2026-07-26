@@ -67,7 +67,7 @@ sitz [[sit]] [[set]] [[stand]] [[cess]] [[cede]] a-[[stanza]]
 𒍣𒁁 zi-ziz sit/stand  
 𒊺𒄷𒁁 uz-ziz assist/beistand  
 
-note the [[𒁁]] ziz ⋍ 𒊺𒁉𒄿 šepí šap [[𒁁]] ⋍ [[𒍗]] bad/pod [[𓃀]] determinant  
+note the [[𒁁]] ziz ∼ 𒊺𒁉𒄿 šepí šap [[𒁁]] ∼ [[𒍗]] bad/pod [[𓃀]] determinant  
 
 # stand
 astonishing [[PIE]] [[superroot]] with many familiar branches  

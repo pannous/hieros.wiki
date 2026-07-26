@@ -13,7 +13,7 @@ dom : [[DON]] 𓂞 doing
 dom : [[DON]] *dʰóh₁mos* put  
 [[doing]] see [[tum]]  
 
-DOM ⋍ DON : Lord  
+DOM ∼ DON : Lord  
 
 𐁄	DWO  
 
@@ -77,14 +77,14 @@ Ugaritic: 𐎄𐎐 (dn)
 Greek: δικάζομαι (dikázomai)  
 Arabic: حَكَمَ (ar) (ḥakama)  حْكم (ḥkəm)  
 
-𐌱𐌹𐌳𐍉𐌼𐌾𐌰𐌽 to judge ⋍ [[be]]denken [[𓄣]]𓏤  
+𐌱𐌹𐌳𐍉𐌼𐌾𐌰𐌽 to judge ∼ [[be]]denken [[𓄣]]𓏤  
 
-𓄿 𓂋 𓌗 | drive away, oppress | ⋍ arch?  
+𓄿 𓂋 𓌗 | drive away, oppress | ∼ arch?  
 𓄿 𓂋 𓏏 𓇯 | heaven, sky | airs ! / air-to-air / airrytair / ryt ⇔ morning  
 --  
 𓇋 𓂋 𓊪 𓇭 | wine |  
 𓇋 𓂋 𓌗 | drive away (from) | 'irve<drive ?  
-𓇋 𓂋 𓌗 𓂡 | drive away | ⋍fähren  
+𓇋 𓂋 𓌗 𓂡 | drive away | ∼fähren  
 
 𓌷 𓂝 𓏏 𓏮 𓆄 𓆄 𓆗 𓆗 | (dual) judgement | deem doom reverse  
 

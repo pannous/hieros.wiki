@@ -3,7 +3,7 @@
 𓋴 𓈙 𓏏 𓍔 𓄿 𓏜 | (adj.) secret | seç'et(tia) secretary  
 𓋴 𓈙 𓏏 𓍔 𓄿 𓏜 | © make secret, mysterious, make inaccessible |  
 𓋴 𓈙 𓏏 𓍔 𓏛 𓏥 | secret, confidential matter, (religious) mystery, problem |  
-𓊃 𓈙 𓇾 𓏛 | (adj.) secret | sšcepter ⋍ secret ⇔ Schrift  
+𓊃 𓈙 𓇾 𓏛 | (adj.) secret | sšcepter ∼ secret ⇔ Schrift  
 𓊃 𓈙 𓏏 𓍔 𓄿 𓅱 𓏜 | secretly | tajně  
 [[cover]] crypton κρυφῇ חפא châphâ' חבא châbâ kabale اّرس  
 

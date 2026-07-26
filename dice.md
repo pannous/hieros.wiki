@@ -85,7 +85,7 @@ Derived forms with [[𓅓]] [[𓂋]], and [[𓋴]] (all grammatically clear in E
 𓋴 𓆓  𓂧  |relate, recount, talk (of)| sagt gesagt ⇔ qiz?  
 𓋴 𓆓  𓂧  |relate, recount, talk (of)| spelled 𐍃𐍀𐌹𐌻𐌻𐍉𐌽  
 
-𓋴 𓆓 𓂧||© relate, recount, talk (of)|s'chat g'dice / gefasel: φασί ⇔ pthisi= ⋍ phrase  
+𓋴 𓆓 𓂧||© relate, recount, talk (of)|s'chat g'dice / gefasel: φασί ⇔ pthisi= ∼ phrase  
 𓋴 𓆓 𓂧 𓄿||© fatten|χοντρός chontrós +++?<< shether? trashë gras groß  
 𓋴 𓆓 𓂧 𓏏 𓀁||description, tale|Geschichte g.Sh.chr.t / s.D.dr.th stories !  
 𓋴 𓆓 𓂧 𓅱 𓀁 𓏪||tales|stories  Geschichte 故事 gùshì         历史 lìshǐ +++  
@@ -96,19 +96,19 @@ Derived forms with [[𓅓]] [[𓂋]], and [[𓋴]] (all grammatically clear in E
 𓆓 𓂧 𓎛 𓍢 𓂡||shut up, imprison|schd: shut her'einen ++/2  
 𓆓 𓂧 𓎡 𓅱 𓈗 𓈘||canal, channel|Tschadt chennel  
 
-𒅆𒌋𒌆𒌅 	ši-tul-tu chat ⋍ sultation ⇔ pact  
+𒅆𒌋𒌆𒌅 	ši-tul-tu chat ∼ sultation ⇔ pact  
 𒅆𒌋𒌆𒌅 	consultation, discussion  
 
 
 𐍄𐍅𐌹𐍃𐍃𐍄𐌰𐍃𐍃 (Zwist/Zweistanz) διχοστασία ? dispute …  
 
 
-ge'fasel: φασί ⇔ pthisi= ⋍ phrase  
+ge'fasel: φασί ⇔ pthisi= ∼ phrase  
 𓆓 𓂧 𓌃  𓏥||recitation|cite words ++ / chat unscharf! ßth ⇔ Schluss … -- / Schda Words / Stäbe / stabs / steps  
 𓆓 𓂧 𓌃 𓏤 𓏥||pronounced|cited-/ chat_ ➙ sayd  
 
 
-𓋴 𓆓 𐌿𐍃𐍃𐌹𐌲𐌲𐍅𐌰𐌽 𓆓  𐍃𐌰𐌲𐌲𐍅𐍃 Singen ⋍ Schlangen!  
+𓋴 𓆓 𐌿𐍃𐍃𐌹𐌲𐌲𐍅𐌰𐌽 𓆓  𐍃𐌰𐌲𐌲𐍅𐍃 Singen ∼ Schlangen!  
 
 𓆓𓂧𓈖[𓆑](𓆑) schnacken, schNattern vs talk [𓅭](𓅭)  
 ⲁϫⲟ          viper  

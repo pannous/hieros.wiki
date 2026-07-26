@@ -19,14 +19,14 @@
 
 𓄡 karś  ከርሥ ☑  
 
-𒄥 ⋍ 𒄨 GUR Göre 𐕘𐔰𐕙 ġar kurio KAL ကလေး ka.le: child  
+𒄥 ∼ 𒄨 GUR Göre 𐕘𐔰𐕙 ġar kurio KAL ကလေး ka.le: child  
 𒆗 ≈ 𒄨 g̃uruš Göre kurio 𓂓 KAR "young man, adult male worker"  
 𒆗 = 𒄨 GURUŠ groß KALAG [[kraft]]ig DAN strong ⇔ [KUR](kar) GURUŠ3   𒍀  
 
 𒈊 𒆸𒇽 GUR₄.LU Göre girl "offspring" #ešlug(sic)  
 
-𔐰 child Göre ⋍ 𓂧 χειρό ≈ 𓄡 krakki ≈ 𒋓𒊒 šer-ru 𓅭𓇳 ছলি soli ასული asuli  細路哥 sai3 lou6 go1 [[slave]]?  
-𔐰 child Göre ⋍ 𓂧 κόρη < 𐀒𐀷 koʳwa κόρFα kurva κούρη young woman, girl 𐀒𐀺 koʳwo κόρFος κούρος young man  
+𔐰 child Göre ∼ 𓂧 χειρό ≈ 𓄡 krakki ≈ 𒋓𒊒 šer-ru 𓅭𓇳 ছলি soli ასული asuli  細路哥 sai3 lou6 go1 [[slave]]?  
+𔐰 child Göre ∼ 𓂧 κόρη < 𐀒𐀷 koʳwa κόρFα kurva κούρη young woman, girl 𐀒𐀺 koʳwo κόρFος κούρος young man  
 
 𒂠 ĜIR₁₅ 𓄂 𓂝 𓀀 => 𒂠𒊩 ϣⲉⲣⲓⲛ̀ⲟⲩⲣⲱ šeriǹourō "princess" @ [[shar]]  
 

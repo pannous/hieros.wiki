@@ -37,11 +37,11 @@
 𓇋 𓈖 𓊪 𓅂 infant ≈ imp [𓇋](𓇋)[𓈖](𓈖)[𓊪](𓊪)[𓅂](𓅂) i.n.ph.an' :   royal chil  
 
 # Kerl ≈ girl
-𔐰 child Göre ⋍ 𓂧 χειρό ≈ 𓄡 krakki ≈ 𒋓𒊒 šer-ru 𓅭𓇳 ছলি soli ასული asuli  細路哥 sai3 lou6 go1 [[slave]]?  
-𔐰 child Göre ⋍ 𓂧 κόρη < 𐀒𐀷 koʳwa κόρFα kurva κούρη young woman, girl 𐀒𐀺 koʳwo κόρFος κούρος young man  
-𔐱 child Kind ⋍ 𓂝 Kante [[kin]] កូន koun ᱜᱳᱱ gon [[gene]] 仔女 zai2 neoi5 τέκνον téknon  
-𔐰 kid ⋍ qātu ⋍ 𓂧 ча́до čádo ⇔ chick keiki چک cukk çağa qeç@Zazaki শিশু śiśu 𓌢 𒋀 šeš  
-𔐱 lad ⋍ yaldá ⋍ 𓂝 yad  󸶔化 𠤎 󸶢󸶡󸶖匕 󸶣  lad ≈ ladle  
+𔐰 child Göre ∼ 𓂧 χειρό ≈ 𓄡 krakki ≈ 𒋓𒊒 šer-ru 𓅭𓇳 ছলি soli ასული asuli  細路哥 sai3 lou6 go1 [[slave]]?  
+𔐰 child Göre ∼ 𓂧 κόρη < 𐀒𐀷 koʳwa κόρFα kurva κούρη young woman, girl 𐀒𐀺 koʳwo κόρFος κούρος young man  
+𔐱 child Kind ∼ 𓂝 Kante [[kin]] កូន koun ᱜᱳᱱ gon [[gene]] 仔女 zai2 neoi5 τέκνον téknon  
+𔐰 kid ∼ qātu ∼ 𓂧 ча́до čádo ⇔ chick keiki چک cukk çağa qeç@Zazaki শিশু śiśu 𓌢 𒋀 šeš  
+𔐱 lad ∼ yaldá ∼ 𓂝 yad  󸶔化 𠤎 󸶢󸶡󸶖匕 󸶣  lad ≈ ladle  
 
 𒂠 ĜIR₁₅ 𓄂 𓂝 𓀀 => 𒂠𒊩 ϣⲉⲣⲓⲛ̀ⲟⲩⲣⲱ šeriǹourō "princess" @ [[shar]]  
 𒂠 ĜIR₁₅ ≈ gi7 𒂠 ≈ egir2 𒂠 ≈ egir3 𒊩𒂠 ≈ 𒎏 egi2 𒊩𒂠 ≈ 𒎏 egi3 𒆠𒊕 "princess"  
@@ -57,12 +57,12 @@
 
 𔐱 don ⇔ 𒌉 dumu doman@Zazaki@Turk@PIE diq  𔐱𔕬𔗬𔑰𔖱 daughter dú/tú-wa-ta-r дитя́ ditjá дете́ deté tut dziecię "child"  
 
-𒄥 ⋍ 𒄨 GUR Göre 𐕘𐔰𐕙 ġar kurio KAL ကလေး ka.le: child  
+𒄥 ∼ 𒄨 GUR Göre 𐕘𐔰𐕙 ġar kurio KAL ကလေး ka.le: child  
 𒆗 ≈ 𒄨 g̃uruš Göre kurio 𓂓 KAR "young man, adult male worker"  
 𒆗 = 𒄨 GURUŠ groß KALAG [[kraft]]ig DAN strong ⇔ [KUR](kar) GURUŠ3   𒍀  
 
 # small
-𒌉 #zihruti ≈ chird ≈ Göre ⋍ 𓂧 χειρό ≈ 𓄡 krakki ≈ 𒋓𒊒 šer-ru 𒌉 ṣeḫrum vs [[great]]  
+𒌉 #zihruti ≈ chird ≈ Göre ∼ 𓂧 χειρό ≈ 𓄡 krakki ≈ 𒋓𒊒 šer-ru 𒌉 ṣeḫrum vs [[great]]  
 𒇽𒌉𒁕  lu₂ banda₃da puny "small" "Bengel"   
 
 
@@ -98,7 +98,7 @@
 𓄡 𓇋 𓇋 𓂋 𓏏 𓀔 kreatura kriatura@Ladino  
 𓅭 𓇳 Sarah [[𓇳]] > 𓅭𓇳 ϣⲉⲣⲓ šeri ϣⲉⲉⲣⲉ šeere soeure chérie  
 𓈙 𓂋 𓇋 𓏏 𓅁 /𓅪 šrjt ⇔ 𓅭 [Sart](seed) zꜣt 𓅭 𓏏 (daughter) دُخْتَر doxtar "girl"  
-[𓆣](𓆣)[𓂋](𓂋)𓇋𓇋𓀀 ⋍chard = child ⇔ Marien 𓆣  
+[𓆣](𓆣)[𓂋](𓂋)𓇋𓇋𓀀 ∼chard = child ⇔ Marien 𓆣  
 𓄟 𓋴 𓏯 child  «Mäuschen» Maise / Mose / [[𓄟]] µNaisser / Messil / ಮಗು magu@Kannada / منداڵ mindall@Kurdish  
 𓐍 𓈖 𓀔 𓀀 Kind < 𓈖 𓐍 𓈖 𓀔 𓀀 Nachkommen ⲛⲉⳕϫⲉ Ahnen-Kind (child) maanak child-rich  
 𓐍 𓈖 𓀔 𓀀 [[Kin]](der) 𓌢 ⲥⲟⲛ ⇔ crann [[𓌢]] brataí Brut  
@@ -117,7 +117,7 @@ Kurdish zurryet “progeny” ⇔ ذُرِّيَّة ḏurriyya @ Arabic “prog
 𒀀𒄯𒊒   a-mu-ru toponym for Syria and the West, younger child  
 𒀀𒄯𒊒   Amorite(s), Amurru, junior, cultic performer  
 лъимер l'imer Lümmel  
-Greenlandic: meeraq ⇔ meeqqat ma.qātu ⋍ 𓂧 ча́до čádo 𔐰 kid  
+Greenlandic: meeraq ⇔ meeqqat ma.qātu ∼ 𓂧 ча́до čádo 𔐰 kid  
 Guaraní: mitã  
 
 # chérie
@@ -200,7 +200,7 @@ Egyptian pun, association or greek misunderstanding:
 Ἁρποκράτης Har-pa-khered "Horus the Child" God of SILENCE:  
 khered ⇔ 𓎼 𓂋 𓀁  خَرِسَ ḵarisa خرس ḵiris ⇔ خَرَسَ ḵarasa 𓎼 𓂋 𓍅 𓀁 lie  
 𓇋 𓌻 𓂋 𓄔 | deaf | 𓌻𓂋 care ⇔ ⲕⲁⲩⲣⲓ ⲕⲟⲩⲣ ! کر kar kurt xordu ყრუ q̇ru kuuro глух gluh глухі́ hluxí kuulovammainen  
-𓇋 𓌻 𓂋 𓄔 | deaf | 𓌻𓂋 care ⇔ ⲕⲁⲩⲣⲓ ⲕⲟⲩⲣ кар  חֵירֵשׁ kheresh کھڕ khirr @Kurd gehörlos (PSM) κωφός  ⲣ⋍ωφ phr ?  
+𓇋 𓌻 𓂋 𓄔 | deaf | 𓌻𓂋 care ⇔ ⲕⲁⲩⲣⲓ ⲕⲟⲩⲣ кар  חֵירֵשׁ kheresh کھڕ khirr @Kurd gehörlos (PSM) κωφός  ⲣ∼ωφ phr ?  
 𓇋 𓌻 𓂋 𓄔 | deaf | 𓌻𓂋 care ⇔ kerr (ku), guhgiran Latvian: kurls kurčias kurt xordu > sord (ab)surd  
 
 𓐍𓇋𓇋𓀔 gyerek chired ⇔ [[care]] chérie @crib  
@@ -220,8 +220,8 @@ khered ⇔ 𓎼 𓂋 𓀁  خَرِسَ ḵarisa خرس ḵiris ⇔ خَرَسَ
 𒌉 DUMUⁿ doman "Däumian"
 𒆷𒆪 laʳku "Lakai" लड़का laṛkā lorek 
 𒌅 #tud tut "toddler" 𒌅𒌓 tuᵏud τίκτω tíktō diq  <>  toğım "seed"  
-𒄯 ᵍḫuru 𒄷𒊒 ḪU.RU hûrik "Göre" < 𒄩𒊑 KU₆RI  𒀀𒄯𒀸 <> 𒄥 ⋍ 𒄨 GUR 𐕘𐔰𐕙 ġar kurio KAL ကလေး ka.le: child  
-𓐍 𓇋 𓇋 𓀒 kid 𔐰 ⋍ qātu ⋍ 𓂧 ча́до qeç "Geck"
+𒄯 ᵍḫuru 𒄷𒊒 ḪU.RU hûrik "Göre" < 𒄩𒊑 KU₆RI  𒀀𒄯𒀸 <> 𒄥 ∼ 𒄨 GUR 𐕘𐔰𐕙 ġar kurio KAL ကလေး ka.le: child  
+𓐍 𓇋 𓇋 𓀒 kid 𔐰 ∼ qātu ∼ 𓂧 ча́до qeç "Geck"
 
 abaĝara  [FETUS]  𒀀𒁀𒃻𒊏  a-ba-ĝar-ra  "fetus" #kūbu gaba abag reverse ⇔ Göre  
 

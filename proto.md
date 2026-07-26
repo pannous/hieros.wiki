@@ -38,19 +38,19 @@ Excessive prefix in myriad similar forms and meanings:
 𒀀𒊓𒊑𒁺 ᶠa-sa-ri-du first [[1]] proto 𓊪 𓅮 𓄿 𓏏 𓏮 𓏗 Protheus 𓏌 𓏌 𓏌 𓅱 𓇯 𓈗   𒀀 ≈ 𓏌  
 
 
-[[𒁇]][[𒈬]]  ⋍ 𓉐 𓂋 𓏏 𓇳 ( Mišil Šatti, [first](proto) [[season]] ⇔ [[proto]] )  
+[[𒁇]][[𒈬]]  ∼ 𓉐 𓂋 𓏏 𓇳 ( Mišil Šatti, [first](proto) [[season]] ⇔ [[proto]] )  
 
 𓌃 𓏤 bar ⇔ proto parler paleo 𓌃 𓀘 𓀀  
 
-𓍯 ⋍ ρ ⇔  
+𓍯 ∼ ρ ⇔  
 𓏲 𓍢 letters [[ⲣ]] wr/wn  
 
 [[𓄂]] πρό pró “(be)fore” forepart прамац pramac πρῷρα prôira pruva prow ⇔ paw  
 𓄂 𓏏 𓏤  •[[PROTO]] πρῶτος בראשית fore-part (leo)pard ⇔ panter front  [[𒊕]] 𒆗  vs [[head]]  
 
-𓄤 𓏏 𓃒 proto? par 𓄤 𓆑 𓂋 פר 𓃒 > bull Fiech Vieh alpha™ vs 𓄤 ⋍ 牛 niú  
+𓄤 𓏏 𓃒 proto? par 𓄤 𓆑 𓂋 פר 𓃒 > bull Fiech Vieh alpha™ vs 𓄤 ∼ 牛 niú  
 
-𓊪 𓅮 𓄿 𓏏 𓏮 𓏗 | (adj.) primaeval | proto ⋍poarty 𓊪 𓅮 𓄿 𓅱 𓏏 𓏗 𓀭 𓏥 PROTHEUS  
+𓊪 𓅮 𓄿 𓏏 𓏮 𓏗 | (adj.) primaeval | proto ∼poarty 𓊪 𓅮 𓄿 𓅱 𓏏 𓏗 𓀭 𓏥 PROTHEUS  
 𓊪 𓅮 𓄿 𓏏 𓏮 𓏗 | primaeval god, man of ancient family | Protheus? !!! Pater Vater Petrus++++ <<  
 
 𓊪 𓅮 proto > bird = 𓊪 𓅮  ⲡϩⲁⲗⲏⲧ p-halēt (flutter Vieh vol-  ⇔  

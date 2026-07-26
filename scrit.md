@@ -69,7 +69,7 @@ Scrit as Vorschrift (prescription,precept) in its widest senses:
 𓋴 𓐍 𓂋 𓅱 𓇋 𓇋 𓀀 𓏪 | those who govern | secure …KURIO  sceer > steer !  
 𓋴 𓐍 𓂋 𓇋 𓇋 𓏛 𓀀 | captain (of ship) | sceer > steer Steuermann  
 𓋴 𓐍 𓂋 𓇋 𓇋 𓏛 𓀀 | captain (of ship) | skhrvein > سروان sarvân > סֶרֶן séren +++ << 𐤈𐤓𐤍 tyrant ƒ  
-𓋴 𓐍 𓂋 𓏜 𓄡 𓏏 𓏤 | thought | thghr⋍thinker ←?? / ⇔gnost?  
+𓋴 𓐍 𓂋 𓏜 𓄡 𓏏 𓏤 | thought | thghr∼thinker ←?? / ⇔gnost?  
 
 𓊃 𓐍 𓂋 𓅱 𓏛 | plan | σχῆμα secret scheme scrit ⇔ causative of  
 

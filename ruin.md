@@ -11,7 +11,7 @@ Form I: رَانَ‎ (rāna)
 𓄿 𓈎 𓏲 𓅪 𓏥 | ruin, misfortune | iɣrman ighr[man](min) @Berber +++  
 𓄿 𓈎 𓏲 𓅪 𓏥 | ruin, misfortune | خَرَاب a'ḵarāb ≠  abracadabra @ARAB +  
 𓄿 𓈎 𓏲 𓅪 𓏥 | ruin, misfortune | خراب a'xarâb @Pers ⇔ го́ре ᵍhóre  
-𓄿 𓈎 𓏲 𓅪 𓏥 | ruin, misfortune | arquin ⋍ orroghina ⋍ roghina!!! ⋍ arruinu ⋍ruin ++!? @ Sardinian!!  
+𓄿 𓈎 𓏲 𓅪 𓏥 | ruin, misfortune | arquin ∼ orroghina ∼ roghina!!! ∼ arruinu ∼ruin ++!? @ Sardinian!!  
 𓄿 𓈎 𓏲 𓅪 𓏥 | ruin | 불운 [[bu]]run ⇔ 𓍯 𓄿 𓋴 𓎱 wrecked ῥῆγμα ⇔ 𓍉 𓊪 𓅪 Grab? ⇔ 𓌀 𓅓 𓅪 ruin ⇔ 𓈏 𓏏 𓏤 𓈇 mound, ruin  
 𓄿 𓈎 𓏲 𓅪 𓏥 | ruin | acropolis :  
 𓈏 𓏏 𓏤 𓈇 | mound, ruin | ἄκρος ákros, “topmost”, “tip”, “summit”  

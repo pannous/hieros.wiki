@@ -31,11 +31,11 @@ duce = dictate, talk, lead, command (seduce), Zügel, ᵈyoke
 
 𓅝 𓏏 𓏮 𓀭 | Thoth | ḏḥwt Drihten = "God" @ Anglo-Saxon 995  
 
-𐌰𐌹𐍂𐌶𐌾𐌰𐌽	aιrzɕen	aιrshe	⋍urge	delude,mislead  
+𐌰𐌹𐍂𐌶𐌾𐌰𐌽	aιrzɕen	aιrshe	∼urge	delude,mislead  
 𐌱𐌹𐌳𐌾𐌰𐌽	bedɕen	de	bitten, beg < plead, pledge	request,ask,pray,beg  
-𐌱𐌹𐍄𐌹𐌿𐌷𐌰𐌽	betιuḫen	tιuḫe	beziehen (Länder…) ⋍through?	traverse,move,through,go,about,lead,around,take,along,through  
+𐌱𐌹𐍄𐌹𐌿𐌷𐌰𐌽	betιuḫen	tιuḫe	beziehen (Länder…) ∼through?	traverse,move,through,go,about,lead,around,take,along,through  
 𐌱𐍂𐌹𐌲𐌲𐌰𐌽	brιngen	brιnge	bringen	bring,lead,conduct,make,render,become  
-𐌿𐍃𐍄𐌹𐌿𐌷𐌰𐌽	austιuḫen	tιuḫe	aus⋍ziehen aus…tücken?	lead,drive,out,finish,fulfil  
+𐌿𐍃𐍄𐌹𐌿𐌷𐌰𐌽	austιuḫen	tιuḫe	aus∼ziehen aus…tücken?	lead,drive,out,finish,fulfil  
 𐍄𐌹𐌿𐌷𐌰𐌽	tιuḫen	tιuḫe	ziehen till tear traction…	pull,draw,drag,lead  
 𐌱𐌹𐌳𐌰	beda	bida	Bitte, plead	request,plea,prayer  
 𐍃𐍅𐌽𐌰𐌲𐍉𐌲𐌰𐍆𐌰𐌸𐍃	swnagugafaƌs	svnagōgafaƒs	synagogue	leader,synagogue  

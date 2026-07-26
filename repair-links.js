@@ -12,7 +12,7 @@ for(f of files){
  text=text.replace(/<>/g,"⇔")
  text=text.replace(/<-/g,"⇦")
  text=text.replace(/->/g,"⇨")
- text=text.replace(/~/g,"⋍")
+ text=text.replace(/~/g,"∼")
  text=text.replace(/^  $/g,"")
  text=text.replace(/-⇨/g,"-->") // fix back
 	text=text.replace(/\[\[([^\]]+?)\]\]/g,"[$1]($1)")  // no textile links :(

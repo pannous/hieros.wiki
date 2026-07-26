@@ -2,9 +2,9 @@ Middle Egyptian is an astonishingly simple language, one might even say primitiv
 
 Negative [[𓂜]] **n** no, **𓂜𓈖non**, nein, 𓂜𓏏 **not** anti- **un-** [[𓅱]]-  
 Negation [[𓂜]] **m**anu-(keltic) ma- mo-(greek) [[𓅱]]- [[𓅓]]- don’t 𓏏[[𓍃]]  
-Feminine suffix [[𓏏]]  -t ⋍ **-tha** ⋍ -σα -ss [[𐍉]]⋍[[𓍲]] prince => princessa brewer⇨brewster 𓇓𓈞𓏏 ⲟⲩⲣⲱ [[shar]]iš  
+Feminine suffix [[𓏏]]  -t ∼ **-tha** ∼ -σα -ss [[𐍉]]∼[[𓍲]] prince => princessa brewer⇨brewster 𓇓𓈞𓏏 ⲟⲩⲣⲱ [[shar]]iš  
 Verb suffixes [[𓏏]] -tu -[[do]] [[𓂻]] -ir  [[𓉐]]𓏏𓂻  partir (to part)  
-[[preposition]] [[𓈖]] in, an, on, ina [[𒀸]] [[𓐝]] [[𓅓]] im, mi⋍mit=with, [[𓂋]] r:à, re-, [[𓏏]] to, at …  
+[[preposition]] [[𓈖]] in, an, on, ina [[𒀸]] [[𓐝]] [[𓅓]] im, mi∼mit=with, [[𓂋]] r:à, re-, [[𓏏]] to, at …  
 [[Comparatives]] via suffix [[𓂋]] -r hard —> harder -𔖱 -𔖲 -r better 𓂋 𐌷𐌰𐍂𐌳𐌹𐌶𐌰 hard.osa [[𓂋]] -𐍉𐌶𐌰 größer  
 [[Adjectives]] via suffix **-y** ـِيّ -iyy -[[𓇋𓇋]] -𓏮 fun => funny -ial -ly -ful -voll -[[faire]] [[𓅫]][[𓅪]][[𓅩]]  
 [[Adjectives]] via suffix **-ty** [[𓏏]][[𓏮]] -𓏏[[𓍔]] -다 high => haugh*ty*  **-tive** rime => primi*tive*  
@@ -25,7 +25,7 @@ Verb suffixes [[𓏏]] -tu -[[do]] [[𓂻]] -ir  [[𓉐]]𓏏𓂻  partir (to pa
 Conjunction explicit 𓅓𓅱𓏏𓅐 𓎛𓈖𓂝 𓇋𓏏𓆑𓀀 … Muta ḫanᵈ Fatav   Mother and/con Father …  
 [[Gerund]] prefix 𓅓 **am** Tanzen / **im** Tanze —> danc**ing**  ϫⲓⲛ- present participle  
 [[Particles]] and Interjections 𓄿 ah!   𓎛 𓄿 ha! ...  
-[[Plural]] [[𓅱]] ‘w’ wə ⋍ ən  [[𓏲]] / [[𓍢]] •wr/wn  children marche=>marchons⋍marchə ⋍ Sonne ⇨ Sonnen 
+[[Plural]] [[𓅱]] ‘w’ wə ∼ ən  [[𓏲]] / [[𓍢]] •wr/wn  children marche=>marchons∼marchə ∼ Sonne ⇨ Sonnen 
 
 Todo suffixes 𓅱𓏏𓏪 -ness -[[mes]] -[[tum]] -[[tion]] -ter [[𓏛]]  
 

@@ -84,7 +84,7 @@ Syrian [[stamp]] [[seal]]s developed into iconography of elaborate rituals durin
 𒆠𒍪    animal-trainer < 𒆠 Kir θήρ Tier 𓄛 @ court zoo  
 𒆠𒍪    animal-tamer   ⇔ dompteur domō trainer  
 
-𒆠𒍪    ki-zu ⋍ 𒌨𒊕 hur-saĝ  
+𒆠𒍪    ki-zu ∼ 𒌨𒊕 hur-saĝ  
 
 
 1) 𓏠𓈖 Menagerie Manege management [[MAN]]=[king](hero) [[Min]] [[Menes]] [[Amun]] ⇔  

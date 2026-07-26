@@ -6,7 +6,7 @@ Georbis  Γη  Γῆ Gêᵒⁿ ᵍorbis ᵍurbis Kreis
 
 𒊹 ŠAR₂ ǦEOR Geo® kiššatum (“totality, world”)  
 
-♁ Gaia ⋍ geo ⋍ gu古gǔ ⋍ ge ⋍ ki ⋍ 'earthu ⏚ ⼟  
+♁ Gaia ∼ geo ∼ gu古gǔ ∼ ge ∼ ki ∼ 'earthu ⏚ ⼟  
 
 𒆕𒋡𒊑 qaqari ᵈGeor 𒋡𒊑𒆕 •ᴳERDE  
 

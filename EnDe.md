@@ -229,7 +229,7 @@ probably
 beautiful	<< bellitā.voll  
 hit  
 lost	verlierst?  
-crazy	kratzig⋍  
+crazy	kratzig∼  
 late  
 easy wasig?  
 easy	<< empty aisle  
@@ -252,7 +252,7 @@ couple
 get|greift,klaut?  
 story	Wisster ⇔ Meister?  
 close	Klause --  
-means	mittel -- ⋍⋍  
+means	mittel -- ∼∼  
 lady	Lotte  
 walk	walten  
 different  
@@ -324,7 +324,7 @@ dig << Deich
 careful  
 careful	kummervoll?  
 apart	entfernt?  
-destroy	zerstör ⋍⋍⋍ Troya  
+destroy	zerstör ∼∼∼ Troya  
 empty	<  
 heavy	heben  
 crew	™  
@@ -369,7 +369,7 @@ record	xx Kord/Kerbe
 paid	pbezahlt?  
 bar	Barikade  
 bought	borgen beugen biegen ƒ?  
-certain ⋍⋍sicher?  
+certain ∼∼sicher?  
 history  
 proud  
 join  
@@ -414,7 +414,7 @@ prison
 cry  
 grand	groß? -  
 spot	Spuck?  
-experience	xx Erfahrung! x⋍r p⋍f c⋍g  
+experience	xx Erfahrung! x∼r p∼f c∼g  
 low	leg!  
 gay  
 angry	Gram / grr  
@@ -428,10 +428,10 @@ raise	reissen (heben)
 queen	Königin*2*  
 waste	Wüste!  
 further	fahrt?  
-sold	Sold ⋍ Schuld!  
+sold	Sold ∼ Schuld!  
 beg	bettel?<  
-taste	tasten ⋍ probieren!  
-cup	Kappe ⋍⋍  
+taste	tasten ∼ probieren!  
+cup	Kappe ∼∼  
 treat	tret?  
 duty	Debit <  
 conversation	xx zusamn-Versen versitzen;)  

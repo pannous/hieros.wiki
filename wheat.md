@@ -15,7 +15,7 @@
 𓎤 𓏤 𓌽 𓏥 #sšr süßer ⇔ zizer  
 
 𒍩 ZIZ2 = work team  √sys [[sym]] szem "corn"  
-𒍩 ZIZ2 = wheat ziz₂ ⋍ σιτ :  
+𒍩 ZIZ2 = wheat ziz₂ ∼ σιτ :  
 
 # [[seed]] semen
 
@@ -52,7 +52,7 @@
 𓊘 𓏏 𓉐 | granary | grain chamber খামার khamar хамба́р hambár hambar ամբար ambar anbar  
 
 
-𓋴 𓍱 𓂋 𓌽 𓏥 | [[corn]] | ⋍ sugaryn sitári •sirtari σιτηρά sitirá “cereals” cornal kernel :  
+𓋴 𓍱 𓂋 𓌽 𓏥 | [[corn]] | ∼ sugaryn sitári •sirtari σιτηρά sitirá “cereals” cornal kernel :  
 
 𒄒𒌅 	qip-tu √kept गंव gauva חיטה חִיטָּה khitá  ܚܛܬܐ σιτάρι sitári 𐍈𐌰𐌹𐍄𐌴𐌹𐍃 ƕaiteis  
 𒄒𒌅 	loan, wheat ⇔ kopf kauf  qiptu @gyptus ?  

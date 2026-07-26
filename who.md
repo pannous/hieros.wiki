@@ -35,8 +35,8 @@ The Who?
 𒀀𒁀 a'ba ≈ a'pu 𓇋 𓊪 𓅱 a'who 𒀀𒁀𒀀 a-ba-a abâ [[ergative]]  
 𒀀𒁀 of father 𓆑  
 
-𓇋 𓊪 𓅱 ⋍= 𓇋 𓊪 𓆑 who  
-𓇋 𓊪 𓅱 ⋍= 𓇋 𓊪 𓈖 wen,wem,welche(r/s) these one  
+𓇋 𓊪 𓅱 ∼= 𓇋 𓊪 𓆑 who  
+𓇋 𓊪 𓅱 ∼= 𓇋 𓊪 𓈖 wen,wem,welche(r/s) these one  
 𓊪 𓏏 𓂋 	who / what ⇔ welcher whether whother 	’what are’, welcher, wos, was  
 𓊪 𓆑 wancan  𓈖𓏏 ( 𓈖 vain)  
 tan*  

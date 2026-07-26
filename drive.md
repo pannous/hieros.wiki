@@ -3,13 +3,13 @@
 𓂧 𓂋 𓀜 | drive away | drive ++ ⇔ 𐎄𐎍 𐎍 dll •drr (oppress) ⇔ [[terror]]  
 𓄿 𓂋 𓌗 | drive away, oppress | < قَهَرَ qahara √courir < ჩაგვრა čagvra  
 𓇋 𓂋 𓌗 | drive away (from) |  
-𓂧 𓂋 𓀜 | destroy | ⋍ ⇔ [[Troy]]  
+𓂧 𓂋 𓀜 | destroy | ∼ ⇔ [[Troy]]  
 
 𓏏 𓉔 𓅓 𓂾 𓂻 | drive (cattle) | drome δρόμος drómos <+++  
 𓏏 𓉔 𓅓 𓂾 𓂻 | drive (cattle) | treiben 𐌳𐍂𐌴𐌹𐌱𐌰𐌽 𓂾 Bein  
 𓏏 𓉔 𓅓 𓂾 𓂻 | drive (cattle) | tocar (pt), tanger  
 𓏏 𓉔 𓅓 𓂾 𓂻 | drive (cattle) | terel(mak) sürmek @  
-𓏏 𓉐 𓃒 𓏥 | stalled cattle | [[Taur]] Tier 𓄛 ⋍ Tor ≠ Torben Thorbjørn  
+𓏏 𓉐 𓃒 𓏥 | stalled cattle | [[Taur]] Tier 𓄛 ∼ Tor ≠ Torben Thorbjørn  
 
 𒀜𒊒𒌓 	ad-ruᵛud drove @ road drive-back  
 𒀜𒊒𒊻 ad-ruᵛus drove  
@@ -30,7 +30,7 @@ tahto
 [[scribe]] < drive < treib [ضرب](https://en.wiktionary.org/wiki/%D8%B6%D8%B1%D8%A8)
 
 
-# drive ⋍ travel through-fare
+# drive ∼ travel through-fare
 𓂧 𓃀 𓈖 𓂂 𓂻 | go round (a place), travel round (a region) | 𐌳𐍂𐌴𐌹𐌱𐌰𐌽 “go” treiben > travel, drive +++  
 
 # drive (herd animals)
@@ -71,7 +71,7 @@ Treiben < 𓃒 [[Taur]][[ben]]
 
 𓍚 𓀜 | drive (cattle), drive away, ward off, oppose, repel |  
 
-𓋴 𓐟 𓄿 𓐍 𓆱 | forcibly drive (into) | ⋍ spakr ? σπάω (spáō, “to draw out, pull out”)  
+𓋴 𓐟 𓄿 𓐍 𓆱 | forcibly drive (into) | ∼ spakr ? σπάω (spáō, “to draw out, pull out”)  
 𓋴 𓐟 𓄿 𓋴 | drive back, repel, force (ship over), apply (oil) | ⇔ spasm σπασμός ^^  
 
 𒋾𒁍𒌓 ti-bu-ut •triboot Trabanten "troops" ! => "swarm"  

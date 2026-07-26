@@ -60,7 +60,7 @@ Central Kurdish: گورگ (gurg) / gur gura : mountain?  δεῖρος (deîros)
 Turkmen: gurt, böri (tk), möjek  
 Turkish: kurt (tr), böri (tr) Bär?  
 
-# fox ⋍ [[dog]]
+# fox ∼ [[dog]]
 Itelmen: хывнэ (hyvne) Hyena Hühne Hündin (dog)  
 Kannada: ತೋಳ (kn) (tōḷa) Töle ⇔ Fox  
 Komi-Zyrian: кӧин (köin) Chien [[dog]]  
@@ -75,11 +75,11 @@ Koyraboro Senni: ganjihanŝi
 𒌨𒆠	ʷur-ki	urki ka5 kuon "dog"  
 𒌨𒂠	ʷur-gir15	urgir	(domestic) dog "Würger"  
 
-# wolf ⋍ tiger
+# wolf ∼ tiger
 𒌨𒄊 ᵛUR.GÌR Würger վագր vagr "tiger"  
 𒌨𒄖𒆷	 ᵛur-gu-la ᵛurgula Würger "lion"  
 
-# wolf ⋍ Bär ?
+# wolf ∼ Bär ?
 wolf wolgh valgh varg борз borz  
 भेड़िया (hi) bheṛiyā бёрю (börü) пӱӱр (püür)  
 Ingush: борз (borz)  
@@ -89,15 +89,15 @@ Bashkir: бүре (büre)
 Khakas: пӱӱр (püür)  
 Akkadian: 𒌨 𒁇𒊏 m (barbaru [UR.BAR.RA]) ‘outer dog’  
 Bats: ბჺორწ (bʿorc̣) barker  
-Bär بالو m (bālǔ) ⋍ bvlv ⋍ wolf  
+Bär بالو m (bālǔ) ∼ bvlv ∼ wolf  
 Alviri-Vidari: پورسوغ (pursuğ) = Bär  
 
-Hebrew: דבא c (debā, ܕܒܐ debo) = Bär ⋍ דאבא c (de’vā’) = Wolf "Dieb"  
+Hebrew: דבא c (debā, ܕܒܐ debo) = Bär ∼ דאבא c (de’vā’) = Wolf "Dieb"  
 Hebrew: דבא ድብ (dəb) debā دبّ m debb Depp/Doof  
-Arapaho: wox = Bär ⋍ Fox  
-та̄лл (tāll) = Bär ⋍ Fox  
-Räuber = lion/fox ⋍ Bär  
-Armenian: արջ (hy) (arǰ) ⋍ Arian=Lion ƒ <  
+Arapaho: wox = Bär ∼ Fox  
+та̄лл (tāll) = Bär ∼ Fox  
+Räuber = lion/fox ∼ Bär  
+Armenian: արջ (hy) (arǰ) ∼ Arian=Lion ƒ <  
 Aromanian: ursâ f < ἄρκτος f (árktos) !  
 
 *wĺ̥kʷos* ⇔ Ulk ⇔ lustige List [[fox]]  

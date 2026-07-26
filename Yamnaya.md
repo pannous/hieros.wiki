@@ -7,7 +7,7 @@ It's relationship with [[Vinca]] [[Cucuteni]] [[Maykop]] and [[Afanasievo]] is o
 Mesolithic R1b-M269 lineages from the Caucasus as the source of CHG ancestry to Khvalynsk/Yamna, the reason why Reich wrote about a potential PIE homeland south of the Caucasus  
 
 
-Yamnaya had two components of CHG, together contributing around 50% of its genome: Unadmixed CHG with connections to Iran reaching the Volga in the 5th millennium, correlating with the arrival of agricultural settlements and domestication. Only later CHG admixed with Anatolian Farmers at 10-18%, likely via [[Tripolye]] (with signature elements of WHG ⋍3%).  
+Yamnaya had two components of CHG, together contributing around 50% of its genome: Unadmixed CHG with connections to Iran reaching the Volga in the 5th millennium, correlating with the arrival of agricultural settlements and domestication. Only later CHG admixed with Anatolian Farmers at 10-18%, likely via [[Tripolye]] (with signature elements of WHG ∼3%).  
 
 Interestingly Dnieper lacked both CHG and AF and was predominantly haplogroup I2a2.  
 From 5800 - 4300 BC the [[Tripolye]] culture seems to have actively avoided marriage with steppe people, as 95% had no steppe relatives, a tradition only broken by the elite starting in [[Varna]] (with recent Khvalynsk ancestors). This is surprising because even before Balkan copper ornaments reached the Volga and Caucasus, either via trade or looting.  

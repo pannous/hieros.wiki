@@ -7,7 +7,7 @@
 square  
 
 𓈎 𓄿 𓏏 𓀠||height|grait great height ++  
-𓈎 𓄿 𓇋 𓇋 𓏏 𓊩||high throne| ⋍crowned?  
+𓈎 𓄿 𓇋 𓇋 𓏏 𓊩||high throne| ∼crowned?  
 𓈎 𓄿 𓇋 𓇋 𓊎||hill, high GROUND|√KUR  
 𓈎 𓄿 𓅱 𓏘||hill, high ground|cairn ⇔ grain ++++  
 𓈎 𓄿 𓄿||hill, high ground|  
@@ -20,7 +20,7 @@ square
 
 𓈎 𓄿 𓀠||(adj. and v.) tall, high, exalted, be raised on high, uplifted|quer ®  
 𓈎 𓄿 𓏘||hill, high ground|cairn ++  
-𓋴 𓈎 𓄿 𓀠 𓏜||make high (a building), set upright (a person), exalt (a god, king)|s'quare ⋍ straight!  
+𓋴 𓈎 𓄿 𓀠 𓏜||make high (a building), set upright (a person), exalt (a god, king)|s'quare ∼ straight!  
 𓍯 𓄿 𓃀 𓏏 𓈇||high-lying agriculural land| arabit™ ⇔ arable  
 𓍯 𓄿 𓀜 ||far, long ago, go|reach rachowq@SEM  
 

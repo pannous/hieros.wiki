@@ -9,7 +9,7 @@
 
 𓅡 𓈎 | bright |  
 𓅱 𓃀 𓐍 𓏴 𓏛 | be bright | mBright  
-𓅱 𓃀 𓐍 𓏴 𓋳 | be bright | ⋍be bright  
+𓅱 𓃀 𓐍 𓏴 𓋳 | be bright | ∼be bright  
 
 𒈦𒄘𒃼 ≈ 𒁇𒄘𒃼 bargùgarᵗ bright (=> 𒁓 bur  )  
 

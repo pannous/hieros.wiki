@@ -44,7 +44,7 @@ Mercury as killer of Osiris was definately viewed negatively, but Venus?
 binge "Gelage"  
 bing 病 pain/sick ⇔ cold 冰 "bien=cool" ⇔ 炳 bling!  
 bing 病 sick ⇔ 崩 beng fallen "bang"  
-bèn 笨 bane bad/stupid ⋍  
+bèn 笨 bane bad/stupid ∼  
 wán 顽 vain? playin'   mischievous/obstinate/to play/stupid/stubborn/naughty  
 bude 坏 bad huài de hate 恨 hèn [shun](shun)  
 

@@ -36,7 +36,7 @@ mostly M+N Mengen:
 [𓏠](𓏠)𓈖 門 mén plural see [[min]] ene mene miste, ene mene mine mo  
 [𓏠](𓏠)𓈖 門 mén plural see [Gypsies](Gypsies) or below  
 [𓏠](𓏠)  Menge manche many Maß Maat math Mathematik salaMander[𓆈](𓆈)  
-[𓏠](𓏠)  mânâ ܡܢܐ  manû = 𐎎𐎐𐎚 mnt AMOUNT septim=seven •mn count = [għadd](cut) ⋍ cut⇔cattle Q.E.D.  
+[𓏠](𓏠)  mânâ ܡܢܐ  manû = 𐎎𐎐𐎚 mnt AMOUNT septim=seven •mn count = [għadd](cut) ∼ cut⇔cattle Q.E.D.  
 [𓋳](𓋳) [gar](gar)ment gameⁿ  
 [𓉻](𓉻) men 𐎎𐎐𐎋=manche much macha μακεδνοι mega 𒋰𒈫 MIN 门 門 mén zusammen -en  
 [𓇺](𓇺) mond moon months 𓇹 mount mound mountain mont  ⇔ mines menes?  

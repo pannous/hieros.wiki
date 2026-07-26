@@ -9,7 +9,7 @@
 [[𓅃]] HOR  
 [[𓎲]] HarVest  
 [[𓌗]] chord  
-[[𓊮]] charm 𓎃⋍𓎂  
+[[𓊮]] charm 𓎃∼𓎂  
 [[𓍛]] HarMace  
 [[𓌡]] HarPoone  
 [[𓌨]] Kar kyr CR  

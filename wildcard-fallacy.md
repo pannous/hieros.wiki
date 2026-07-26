@@ -55,7 +55,7 @@ W-U-OO-O-OA-A-AR W-R etc
 
 quickly all letters of the alphabet can be reached with just three or four consonants: M T P R  
 
-Thus giving a sign the infamous sequence µPTR can lead to almost all words in the dictionary if we allowed substrings. µPTR=map.tr µPTR⋍pthr⋍prth⋍price …  pick any word.  
+Thus giving a sign the infamous sequence µPTR can lead to almost all words in the dictionary if we allowed substrings. µPTR=map.tr µPTR∼pthr∼prth∼price …  pick any word.  
 
 Thus one needs to be very careful avoiding this sequence or extending known words with 'just an extra m or r'.  
 

@@ -72,7 +72,7 @@ Early on there was a correspondence between PA and QA
 5 penta 5 quinta …  
 
 Early on there was a correspondence between PA and δA  
-π ⋍ ת DA 	𐎭	 Δ δade 𐎕 śade  
+π ∼ ת DA 	𐎭	 Δ δade 𐎕 śade  
 
 𒉺𒌅 pa-tu pathos  
 𒉺𒌅 paʳtu paˣtu Furcht fear  
@@ -84,7 +84,7 @@ Early on there was a correspondence between PA and δA
 𒉺 PA in 𔓬 peak #MONS Berg mountain?  
 𒉺 PA in 𔗬 phai 𔗬 wi  
 𒉺 PA in 𔗮 ? 𔗯 [[Y]]psilon  
-𒉺 PA in 𔓂 𔓀 𔓆 𐇱	󲂄 	BEE 𔓀 pa pha ပျား pya 𔓀 bé bhai 𔓀 wí 𔓁 wà/bè Wabe 𔓁 wì eu- •bono⋍Biene  
+𒉺 PA in 𔓂 𔓀 𔓆 𐇱	󲂄 	BEE 𔓀 pa pha ပျား pya 𔓀 bé bhai 𔓀 wí 𔓁 wà/bè Wabe 𔓁 wì eu- •bono∼Biene  
 
 # super, per
 𒉺𒅁 sap/šap ligature

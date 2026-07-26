@@ -24,7 +24,7 @@
 𓍲 𓏌 𓏏 𓊘 | granary |   Indus 𓏒 𒞡 𒞢 𒞣 𒞤 𓎷 EZEN Essen 
 
 [𓈎](𓈎) 𓄿 [𓅱](𓅱) 𓈒 𓏥  
-q.air.un.𓈒𓏥 ⋍  
+q.air.un.𓈒𓏥 ∼  
 grain  
 
 [𓈎](𓈎) 𓄿 [𓅱](𓅱) 𓈒 𓏥 grains  
@@ -47,10 +47,10 @@ Dagan 𒀭𒁕𒃶 Deo GAN Grain KAN ḫé 𒃶
 𐀯-𐁀-𐀫	si-a2-ro		•fat hogs ⇔ σίαλος (Iliad XXI 363+)  
 𐀯-𐀀-𐀫	si-a-ro	Säue	porks  
 
-𒋡𒊑𒌅 	qa-ri-tu ⋍ grain …  
+𒋡𒊑𒌅 	qa-ri-tu ∼ grain …  
 𒋡𒊑𒌅 	grain-store  
 
-𒆥𒈬 	qeʳ-mu  ⋍ grain  
+𒆥𒈬 	qeʳ-mu  ∼ grain  
 𒆥𒈬 	flour, to grind  
 
 # grain harvest
@@ -103,7 +103,7 @@ Dagan 𒀭𒁕𒃶 Deo GAN Grain KAN ḫé 𒃶
 𒀀𒈛𒄷 	a-raḫ-ḫu  
 𒀀𒈛𒄷 	granary, storehouse  
 
-𒌋𒈛𒄷 	u-ruḫ-ḫu "hair"  ( ⋍grass see 𓇗 )  
+𒌋𒈛𒄷 	u-ruḫ-ḫu "hair"  ( ∼grass see 𓇗 )  
 
 𒃦 GA₂×ŠE+TUR ≈ ŠE×GA₂+TUR ≈ EŠ.AG+TUR esaĝtur reverse permutated  
 𒃦 esaĝtur [[guard]] granary  

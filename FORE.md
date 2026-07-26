@@ -1,5 +1,5 @@
 [𓏜](𓏜)  
-[[𓏃]] ⋍ [[𓏄]]  
+[[𓏃]] ∼ [[𓏄]]  
 
 𓏃 𓏄 𓏅 𓏆 𓈖 𓏏 #π.ḫnt / front  
 
@@ -79,7 +79,7 @@ F23 𓄗   leg hax foreleg of ox
 𓇥 𓂋 | (preposition) in, since, before, until | PRO! eher ++ / ere / ar  
 𓇥 𓂋 | (adv.) at an end | rear / ⇔corner / ⇔kern / ⇔kurn : keh @ P  
 𓇥 𓂋 𓂝 𓏤 | (adv.) long ago | (es) war einmal …  
-𓇥 𓂋 𓂺 𓏛 | (adv.) before, formerly | ⋍originally  
+𓇥 𓂋 𓂺 𓏛 | (adv.) before, formerly | ∼originally  
 
 𓎛𓇳𓎛 | forever eternal | herherî @ Kurdish 𓅘 𓎛 𓎛 𓇳 ++++  
 𓎛𓇳𓎛 | forever eternal |  Hittite harsar, Sanskrit siras  
@@ -94,7 +94,7 @@ F23 𓄗   leg hax foreleg of ox
 𒈠𒄯 ma-har marchée "before, front" mua 面儿 miàr 面 miàn أَمَام ʔamām 前 まえ mae 前側 まえがわ, maegawa  
 
 𓈙 𓌳 𓄿 𓅓 𓅱 𓀦 𓏥 𓀀 | foreigners | semites?  
-𓈙 𓈉 | foreigners | xeno ⋍ san  ⇔ [[saxon]]  
+𓈙 𓈉 | foreigners | xeno ∼ san  ⇔ [[saxon]]  
 
 𒍠 ZAG ceght cept 𓁷 “forehead, front”  
 

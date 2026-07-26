@@ -58,26 +58,26 @@ taken with him
 𓐍 𓊪 𓈙 𓄗 𓇼 𓀭 | constellation of the Great Bear | 𓐍 great 𓊪 𓈙 𓄗 •pursa > ursa  پورسوغ pursuğ ☑!  
 
 Faroese: bjørn  
-Bär بالو m (bālǔ) ⋍ bvlv ⋍ wolf  
+Bär بالو m (bālǔ) ∼ bvlv ∼ wolf  
 Bengali: ভালুক (bn) (bhaluk)  
 Alviri-Vidari: پورسوغ (pursuğ) = Bär  
 Ugaritic 𐎄𐎁 1. BärB ⇔ Bird=𐎄, ...  
 Ugaritic 𐎄𐎁 (d-b) :  
-Hebrew: דבא debā ܕܒܐ debo ድብ dəb  = Bär ⋍ דאבא (de’vā’) = Wolf (schlau) vs  
+Hebrew: דבא debā ܕܒܐ debo ድብ dəb  = Bär ∼ דאבא (de’vā’) = Wolf (schlau) vs  
 Hebrew: דבא debā دبّ m debb Depp/Doof  𒈚𒋚	dim₃-šah ?  
-Georgian: დათვი datvi ⋍ דבא  
+Georgian: დათვი datvi ∼ דבא  
 
 
-Arapaho: wox = Bär ⋍ Fox  
-та̄лл (tāll) = Bär ⋍ Fox  
-Räuber = lion/fox ⋍ Bär  
+Arapaho: wox = Bär ∼ Fox  
+та̄лл (tāll) = Bär ∼ Fox  
+Räuber = lion/fox ∼ Bär  
 
 Hittite: 𒄯𒁖𒂵𒀸 ᵖḫartakkaš > hartz  
 ἄρκτος f (árktos) !!!! >>>  
 Aromanian: ursâ  
 Asturian: osu (ast)  
 Akkadian: 𒊍 (asu)  
-Armenian: արջ (hy) (arǰ) ⋍ Arian=Lion ƒ <  
+Armenian: արջ (hy) (arǰ) ∼ Arian=Lion ƒ <  
 Ladin: lors  ⇔ URS / LUX (>>>)  
 
 # Bär ⇔

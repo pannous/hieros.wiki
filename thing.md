@@ -12,7 +12,7 @@
 𓋴 𓈙 𓂋 𓄹||things, actions, course, manner (of action)|Sasherˢ Sachen  
 𓇋 𓐍 𓏏||things, offerings, possessions, property, matter, affair, something, anything| agade : goods ⲉⲛⲭⲁⲓ  
 
-𓎤 𓏤 𓏛 𓏥||things, actions, course, manner (of action)|⋍ chose ← Sache / causa [[reverse]]  
+𓎤 𓏤 𓏛 𓏥||things, actions, course, manner (of action)|∼ chose ← Sache / causa [[reverse]]  
 
 𓐍 𓏳 𓏥||things, offerings, possessions, property, matter, affair, something, anything|goods / Güter  
 
@@ -55,7 +55,7 @@
 melk vs  менчик mençik ⇔ [[𓏠]]𓃒 , majetek 𓐍𓏏𓏛  
 [[𓏠]]𓃒 maoin [[mein]] eigen [[ego]]  𐌰𐌹𐌲𐌹𐌽 aigin  𐌰𐌹𐌷𐍄𐍃 aihts ιδιοκτησία ijoktisía 𓐍𓏏𓏛  
 
-ⲛⲭⲁⲓ ⲉⲛⲭⲁⲓ ˢʸⁿkhai 𓐍𓏏𓏛 κτῆ [[ⲁ]]⋍𐌳 da/ta!  
+ⲛⲭⲁⲓ ⲉⲛⲭⲁⲓ ˢʸⁿkhai 𓐍𓏏𓏛 κτῆ [[ⲁ]]∼𐌳 da/ta!  
 
 thing: דָּבָר davár dar:sein  
 bist वस्तू vastū ist ⇔ [[sit]]  

@@ -1,4 +1,4 @@
-bat > [[𓌉]] [[𓌌]] [[𓌈]] [[𓇅]] ⋍  وَتِد watid “stake, peg, rod” white  
+bat > [[𓌉]] [[𓌌]] [[𓌈]] [[𓇅]] ∼  وَتِد watid “stake, peg, rod” white  
 
 [[𒌓]] ʷUT white ʷḫad₂
 𒌓 ᴴUD húd 𒄩𒀜 ha-ad 𒌓 had₂ red hot white heat *h₂eydʰ* “burn; fire” ⇔ haute  
@@ -112,7 +112,7 @@ Sanskrit श्वेत (śvetá, “white, bright”.
 
 𓋴 𓈙 𓊪 𓇳 | be white, be bright | ⇔ ghost 𓋴𓈙 spuk 𓋴𓈙𓊪𓇳 ?  
 
-[[𓌌]] ⋍ 𓋴𓌈𓆓𓇳  
+[[𓌌]] ∼ 𓋴𓌈𓆓𓇳  
 [[ⲉ]][[ⲣ]]ⲟⲩⲱⲃϣ white ⇔ ivory ebony?  
 
 [𓇎](𓇎) boreal 𓃀𓈎[[𓆭]] bright [𓆰](𓆰)[arbor](herb)  ⇔ birch bagum Baum ⇔ white wood  

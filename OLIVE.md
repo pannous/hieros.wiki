@@ -26,7 +26,7 @@ zirdum ⇔ [Sard](seed)
 
 # 7 sacred oils  
 
-𓏏 𓍯 𓅱 𓏏 | one of the seven sacred oils | ™ ⋍⋍ tvrvt  
+𓏏 𓍯 𓅱 𓏏 | one of the seven sacred oils | ™ ∼∼ tvrvt  
 𓏏 𓍯 𓏏 𓎸 | one of the seven sacred oils | ™  
 
 𓎛 𓎡 𓏌 𓎯 | a sacred oil |  

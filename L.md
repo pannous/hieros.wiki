@@ -148,25 +148,25 @@ UGULA 𒉺
 𓂋 粒 lì little rice / little grain 𓂋 / granulate 𓂋 !  
 𓂋 砾 lì little grains 𓂋 米粒 millet seed 黍 shǔ 粟 su4 @ sweet süd 𓇔𓇗𓇘 vs 𓏅𓈖𓏏  
 𓂋 ⇔ [[fruit]] 𓉐 𓂋 𓏏 𓂺 𓈓   𓍁𓂋𓏏  [[fruit]] 𓅓 𓏏 𓂺 𓅱 𓏏 vs [[emmer]] 𓅓𓅓 𓏮 𓈓 𓈒 𓈒 𓈒  
-𓂋 ⇔ [[seed]]  𓋴 𓍿 𓅱 ⇔ chard זֶרַע zéra[[ע]] 𒆰 ⋍ [[seed]] 𓄝 𓏏 𓇋 𓇋 𓏏 𓂺 𓏥  
-𓂋 corn ⇔ serum սերմ serma semen sperma spreu [[essence]]  𓂸 𓏏 𓏲 𓏏 𓂺 𓏥 seed⋍thüd ⇔ [[title]] ?  
+𓂋 ⇔ [[seed]]  𓋴 𓍿 𓅱 ⇔ chard זֶרַע zéra[[ע]] 𒆰 ∼ [[seed]] 𓄝 𓏏 𓇋 𓇋 𓏏 𓂺 𓏥  
+𓂋 corn ⇔ serum սերմ serma semen sperma spreu [[essence]]  𓂸 𓏏 𓏲 𓏏 𓂺 𓏥 seed∼thüd ⇔ [[title]] ?  
 
 LM Lamda  
 𓌵 look/moyg 眉méi=𓂃 lin  
 𓌳 利 Lì 刂 刀刃 [[𓌱]][[𓌰]]? Dolch/dagger > 犁 lí  
-𓌳 利 Lì 刂 ⋍ 镰 lián [[𓌳]] LN (sickLe)  
+𓌳 利 Lì 刂 ∼ 镰 lián [[𓌳]] LN (sickLe)  
 𓌴 Machete  
 
 𓂋 line 刃 𓂋 ren4 RAND  
 
-Lì 刂 ⋍ 儿 ⋍ ér 二 èr 2 𓈖𓈖  
+Lì 刂 ∼ 儿 ∼ ér 二 èr 2 𓈖𓈖  
 
 丽 lì likeable  
 倆 liǎ =  
 俩 liǎ liaison:pair/alliance  
 林 lin LinDe*2* 森林 junglen  
 两 liǎng =  
-兩 liǎng liaison:pair TWO Lì 刂 ⋍ 儿 ⋍ ér 二 èr  
+兩 liǎng liaison:pair TWO Lì 刂 ∼ 儿 ∼ ér 二 èr  
 恋 liàn liaison:love  
 连 lián line:company [mil.]  
 链 liàn line/chain  
@@ -184,7 +184,7 @@ Similar like
 砾 lì little grains 𓂋  
 笠 lì 𓂋 👒  
 荔 lì [[𓎫]] lìzhi = lychee 荔枝  
-李 lǐ [[𓎫]] lichi⋍plum 🍐 pear shaped fruits…  
+李 lǐ [[𓎫]] lichi∼plum 🍐 pear shaped fruits…  
 李檬	 lǐmeng2 lemon  
 栗 lì [[𓎫]] chestnut  
 栎 lì [[𓎫]] lindeƒ oak!  
@@ -204,7 +204,7 @@ Similar like
 理 lǐ graininess 𓂋  
 鲡 lí eel  
 痢 lì 𓂋 ruhr  
-狸 lí lupo Luchs ⋍ [[wolf]]  
+狸 lí lupo Luchs ∼ [[wolf]]  
 
 立 lì lift, live, 𓎫  [put,stand,…] 𓂋 errichten, 𓂋 gründen < grain, ground  
 历 lì live through…  
@@ -223,7 +223,7 @@ Similar like
 列 liè line Reihe  
 列 liè line up  
 列 liè line:likeness / category 𓂋  
-裂 liè der Riss 𓂋 ⇔ 六 liù ⋍ 立 lì  
+裂 liè der Riss 𓂋 ⇔ 六 liù ∼ 立 lì  
 劣 liè low quality  
 鬣 liè lions mane  
 猎 liè lion ljagt  

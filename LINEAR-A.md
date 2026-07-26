@@ -2,7 +2,7 @@ see [[Linear-B]] (for now)
 
 https://lineara.xyz/  
 
-Linear-A sign |  
+Linear-A sign |  [[linear_a-texts]]
 [[Linear-B]]  
 Linear CH [[Cretan]] Hieroglyphs ≠  
 Linear CY [[Cypro-Minoan]] ≠ Cypriotic Syllabary ≠ [[Anatolian]] Hieroglyphs  
@@ -39,7 +39,7 @@ z-	𐀼	za 	𐀽	ze 	𐀿	zo	𐁙	zu
 
 R/L S/Š P/B C/Z series are collapsed W≈V≈F  
 
-𐙂𐝁 𐙂𐘁 KU-RO kuro 𓎟 [[total]] only deciphered word, see there 𒌦 >  𒄥 ⋍ 𒄨 ≈ 𒆗 𒉣  
+𐙂𐝁 𐙂𐘁 KU-RO kuro 𓎟 [[total]] only deciphered word, see there 𒌦 >  𒄥 ∼ 𒄨 ≈ 𒆗 𒉣  
 𐀓𐀱𐀞	ku-su-pa	ξύμπαν > σύμπαν	whole  (co)sympan  
 
 Linear-A sign list | Linear-B after devider  :  
@@ -78,7 +78,7 @@ Linear-A sign list | Linear-B after devider  :
 𐚩 𐚫 𐚪 𐚨 𐃠 TRI 𐃦 tripod 𐀴 ti •tri Topf 𐀉 du drei vs 𐀢 𐁕 𐚄 𐃦  
 
 
-# Syllabic signs  
+# Syllabic signs
 ( appearing within proper words, but are often ommited in matrix ) :  
 
 𐝥 looks like wavy flag ≈ 𐊥 /r/ @ Carian  
@@ -101,14 +101,14 @@ Linear-A sign list | Linear-B after devider  :
 𐙛 ⇔ 𐙯·𐘂 •sip  
 𐙯 ⇔ 𐙯·𐙫 𐘢 PI 𐀠 pi  
 𐙯 ⇔ 𐀴 ti 𓏏 t  
-𐘐 ewe? αἶγες? ⲱⲛϧ? sheep capre?  ⇔  𐘏 qi⋍goat | 𐘑 bock  | 𐚽 she-goat| 𐘏 qi ⋍ 𐘕 cattle  
+𐘐 ewe? αἶγες? ⲱⲛϧ? sheep capre?  ⇔  𐘏 qi∼goat | 𐘑 bock  | 𐚽 she-goat| 𐘏 qi ∼ 𐘕 cattle  
 
 𐘬 DU dude ⇔ 𐂁 𐂩 ?  
 
 prefix and suffix signs are ignored since they may be [[determinant]]s  
 Other signs which do not appear within known words yet but fit the matrix nicely:  
 
-# suggested matches  
+# suggested matches
 
 Since the syllabic correspondence between Linear-A and [[Linear-B]] seems near perfect regardless of the underlying language of Linear-A (possibly some Luwian dialect?), the following resemblances are proposed:  
 
@@ -151,7 +151,7 @@ Many animal [[gender]] series are identical to [[Linear-B]] :
 𐂊  SAU  die Sau  𓆄 𓅱 𓃟 shoat 𒋰𒋾𒆲 #šahītu 𓃟 𓏏 sod 𓁣 sog gilt  
 𐂋  ESAU der Eber 𓇋 𓊪 𓎛 𓃟 boar pig pork [[bull]] 𒋚 SHUBUR / ŠUBUR > εber  
 
-# dictionary  
+# dictionary
 The [dictionary](https://github.com/pannous/hieros/blob/master/dicts/Linear-A.tsv) gives very little to work with https://lineara.xyz/ but the entries on top are:  
 𐘇𐘬 		AⁿDU	andu andro 𐀪  
 𐘾 𐘂 		KA-PA	𐀏𐀡 ka-po καρπός karpós	"fruit" ⇔ 𐚰𐘾𐘁𐘰 KA-RO-PA₃  
@@ -243,12 +243,12 @@ AEGEAN Numbers:
 
 Numbers  
 
-# Cretian  
+# Cretian
 󲅈 󲅉 󲍔 󲍖 󲉟 󲌐 󲅆 󲅇 󲇉 󲀴 󲉵 󲆚 󲀲 󲋐 󲍽 󲀳 󲆠 󲆡  
 󲆢 󲆣 󲈲 󲀵 󲀶 󲈸 󲈪 󲈫 󲈬 󲈹 󲀷 󲈷 󲈰 󲈱 󲆛 󲆜 󲆞  
 󲆴 󲆵 󲆶 󲆷 󲈻 󲈳 󲈴  󲈭 󲉷 󲆥 󲈾 󲈿 󲊃 󲊄 󲊂  
 
-# Fractions 𓂋 󳚢 󳚣 󳚤 󳚥 󳚦 󳚧 󳚨 󳚩 󳝧 󲀊  
+# Fractions 𓂋 󳚢 󳚣 󳚤 󳚥 󳚦 󳚧 󳚨 󳚩 󳝧 󲀊
 ⅟ ½ ⅓ ⅔ ¼ ¾ ⅕ ⅖ ⅗ ⅘ ⅙ ⅚ ⅐ ⅛ ⅜ ⅝ ⅞  
 
 𐝐  𐝃 𐙽 𐘭 𐝅 in 𐛴 𐛵 𐛶  
@@ -294,8 +294,8 @@ On the other hand:
 𐛮 𐙉𐘐 ⇔ 𐘏 𐘑 𐚽 sheep rations?  
 
 
-# Gender  
-𐀥 qi ⋍ 𐘏 QI similar series in Linear B/A orthography  
+# Gender
+𐀥 qi ∼ 𐘏 QI similar series in Linear B/A orthography  
 𐁒  
 𐘏 𐘑 𐚽 𐘐 see [[gender]]  
 𐁒 𐘒 𐘓 𐘔 𐚾  
@@ -304,7 +304,7 @@ On the other hand:
 𐘖 amar bull 𐘋  ME mäh mun 𒊩 feminine  
 
 
-# Ligatures  
+# Ligatures
 𐙫 𐘇 𐘇 | 𐘂 𐀞 | 𐘠 𐀴 | 𐘡 𐙛 𐘠𐘂  
 𐘑 𐘏𐘂 qi.pa [[capre]] bull ram  
 𐚽 𐘏𐘤 qi•cow [[capre]] cow ewe  
@@ -534,15 +534,15 @@ Prefix
 𐘆 DI 𐚸 town circle?  
 𐚞 Pan 𐂚 band? 𐘜 PU ? 𐘪  
 
-# Special  
-𐘜 𐘪 𐁕 ⇔ 𐁆	PU2 phish ⋍ Ψ ψ psi  
+# Special
+𐘜 𐘪 𐁕 ⇔ 𐁆	PU2 phish ∼ Ψ ψ psi  
 
 𐚄 𔔓 	kī₄ court of cobra 𐚄 𓆑 𔔓 𓆓𓆕𓆔𓆘𓇴  
 𐂒 CYP	*126*  
 
 𐘹 TU 𐠮 te 𐂎 ? 𐚙 𐙯 𐘢 𐙊 𐙉 𐘤 𐙭 𐙹 𐚅 𐚇 ?  
 
-# Signs explained  
+# Signs explained
 𐙁 MA 𔓬 #MONS mountain ⇔ munus 𒊩 𐀴 𐘠 mon.ta feminine [[gender]]  
 𐛣  𐙁𐙁 MA.MA  
 𐛢  𐙁𐘘  MA.RU *580*  
@@ -550,7 +550,7 @@ Prefix
 
 𐘸 KI 𐀑 ki 𐘍·𐚠 ⇔ 𓋹 𓈖 𓐍  𐘹 TU  
 
-# Dictionary Lexical Words  
+# Dictionary Lexical Words
 𐙂𐘁 ku-ro 𐙂𐝁  "total, debit/credit?" difference≠0 => have,had,give,gave,expected,expecting  
 
 𐙁𐘳 ma-ta mother/mount  
@@ -589,7 +589,7 @@ a-na-ne ananéo "renew"
 
 𐘌𐘙𐘄 qa-re-to •quart 田 "field, lease of land"  ≈ 𐀑𐀴𐀕𐀙 ki-ti-me-na kitimena @ Linar-B  
 
-# Speculation  
+# Speculation
 𐘱𐘞 		JA-SA Yasser Yasir 𐘇𐘞𐘞𐘴𐙱 A-SA-SA-RA Ashur 𓂀 Osiris 𓁹 𓊩 because of 𐘱 eye 'secret, bound'  
 𐘇𐘳𐘩 𐘮𐘡 𐘱𐘞𐘞𐘴𐘋 A-ta-no dju-wa-e Ja-sa-sa-ra-me  Athena diva Ur Jerusalem  
 

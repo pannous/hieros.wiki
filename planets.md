@@ -133,7 +133,7 @@ The two inner Planets are distinguished from the three outer Planets which are c
 
 # Jupiter
 
-𒀭𒂗𒆤 ⋍ ᵈ𒉺𒋼𒋛 ᵈPatesi ≈ deopater Jupiter see [[𒂗]] [[𒆤]]? 𒀭𒂗𒆤 ᵈen-lil₂  𒀭 𒂗 𒆤 Enlil  
+𒀭𒂗𒆤 ∼ ᵈ𒉺𒋼𒋛 ᵈPatesi ≈ deopater Jupiter see [[𒂗]] [[𒆤]]? 𒀭𒂗𒆤 ᵈen-lil₂  𒀭 𒂗 𒆤 Enlil  
 
 
 Jupiter is Zeus Ζεύς Dias Δίας [[Peter]].  
@@ -182,7 +182,7 @@ One word, #gnm.w, attested once in the Pyramid Texts, clearly designates some ce
 
 # name of the planets
 
-Venus is normally called either “the phoenix bird” or “the heron bird” and linked with the god Osiris. All these beings are also attested in other contexts. Only in the Late Period is the name “the morning star” applied to her with certainty (but see “Possible Attestations of Specific Planets in Other Contexts”). She receives the epithet “the crossing star.” ϫⲓⲛⲥⲓⲛⲓ ⲙⲁⲛⲥⲓⲛⲓ •ⲓⲛⲥⲓⲛⲓ ⋍ venucin ⇔ wankel schwank : Mercury  
+Venus is normally called either “the phoenix bird” or “the heron bird” and linked with the god Osiris. All these beings are also attested in other contexts. Only in the Late Period is the name “the morning star” applied to her with certainty (but see “Possible Attestations of Specific Planets in Other Contexts”). She receives the epithet “the crossing star.” ϫⲓⲛⲥⲓⲛⲓ ⲙⲁⲛⲥⲓⲛⲓ •ⲓⲛⲥⲓⲛⲓ ∼ venucin ⇔ wankel schwank : Mercury  
 
 
 The names of some of the planets in the older texts are etymologically not transparent, or the orthographies of the different families show variations which indicate uncertainties about the exact origin of a compound form whose individual parts could be segmented in different ways. In addition to their proper names, the planets also receive epithets. It should be stressed that in several cases, these epithets are written down in a garbled form, especially concerning the word sequence, but sometimes also displaying confusion between hieroglyphs of vaguely similar shape. This is a good indication that the preserved monuments are often the product of mechanical copying from models more than a genuine understanding of the contents.  

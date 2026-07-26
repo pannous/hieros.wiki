@@ -4,11 +4,11 @@
 
 𒀀𒆳 a-mat mãt mind "will" @ [[mount]] 𒆳  
 
-𒄠 mount ⋍ maintenant!  
+𒄠 mount ∼ maintenant!  
 
 [[𒄯]] [[𒃻]] [[𒌋𒌋]] mountains  (𒌋𒌋 man)  
 
-𒁵 MUN ⲁⲙⲙⲟⲛⲓ ammonia ⋍ [[salt]] 盐 皿 mǐn @ mine @ mount 
+𒁵 MUN ⲁⲙⲙⲟⲛⲓ ammonia ∼ [[salt]] 盐 皿 mǐn @ mine @ mount 
 
 𓇺 [[moon]]  
 
@@ -18,8 +18,8 @@
 
 # karst
 𓈉 #ḫst 𔔉 #castrum ⇔ castle  
-𓈉 #ḫst ⋍ [[𒆳]] KUR-šat Karst хох  
-𓈉 #ḫst ⋍ [[𒆳]] ḫan-šat shan-šat ⇔ Kanzel ?  
+𓈉 #ḫst ∼ [[𒆳]] KUR-šat Karst хох  
+𓈉 #ḫst ∼ [[𒆳]] ḫan-šat shan-šat ⇔ Kanzel ?  
 
 𒄯𒊕 ḪUR.SAG  
 

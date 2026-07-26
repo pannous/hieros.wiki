@@ -4,7 +4,7 @@
 
 𓆼 lotus plant  
 
-𓊃 𓈙 𓈖 𓆰 Susanna™ ⋍ thousand 1000  
+𓊃 𓈙 𓈖 𓆰 Susanna™ ∼ thousand 1000  
 𓊃 𓈙 𓈖 𓆰 Susanna™ = lotus @ Susa (emblem)  
 
 𓊃 𓈙 𓈖 𓆸 | lotus | Susan™ Seshen Zesch'n ⇔ Tuschen! zeichnen!? /  

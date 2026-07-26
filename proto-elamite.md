@@ -172,7 +172,7 @@ Low status humans
 
 Mid status humans
 𒞎  𛷪 𒂟  𒞏 󵀘𐇚 󲄲 𓌔 𓌓 𓂚  𓀎 bowman / general @ army ?
-𓎫  ⋍ 𒩭 / 𒢕 𒢖 𒢗 𒢘 𒢙 ? 
+𓎫  ∼ 𒩭 / 𒢕 𒢖 𒢗 𒢘 𒢙 ? 
 𓂋 𓅓 𓍿 𓀀 ≈ * u̯i(h)-ró-m ‘man; slave’ → ES erum ‘slave’ 𒀴 ir3 ~ 𒀵 ir11 [[er]] 𓀂 𓀁
 𛻃𛻄𛻅𛻆  ≈ 𒇽 ≈ 𓀀 𓀂 𓀁 person suffix 𛻆 ≈ 𛶉𛸧≈ 𒉺𒊩  ≈ 𒌶𒊩 <> 𒆰   lu/man? 𛿰 !?
 

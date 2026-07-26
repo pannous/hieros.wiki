@@ -15,9 +15,9 @@ ball ≈ bowl (½ ball)
 𓁹 | beget | [[bau]]  
 
 
-𓊪 𓂧 𓋴 𓏏 𓈒 | pellet | ⋍bullet புல்லட் pullaṭ ꦥ꧀ꦭꦸꦫꦸ pluru^^  
-𓊪 𓂧 𓋴 𓏏 𓈒 | pellet | <ball:bhakunḍō! ++  भकुन्डो puŋḳolʸa posʸo pōpō pōkoʔa pooro > pulu ⋍ ball  
-𓊪 𓂧 𓋴 𓏏 𓈒 | pellet | <ball:purpura vs kurkur! guḍa 𓋴 𓏏 𓈒 <* pvd.gud ⋍ pokaka-da  
+𓊪 𓂧 𓋴 𓏏 𓈒 | pellet | ∼bullet புல்லட் pullaṭ ꦥ꧀ꦭꦸꦫꦸ pluru^^  
+𓊪 𓂧 𓋴 𓏏 𓈒 | pellet | <ball:bhakunḍō! ++  भकुन्डो puŋḳolʸa posʸo pōpō pōkoʔa pooro > pulu ∼ ball  
+𓊪 𓂧 𓋴 𓏏 𓈒 | pellet | <ball:purpura vs kurkur! guḍa 𓋴 𓏏 𓈒 <* pvd.gud ∼ pokaka-da  
 𓊪 𓂧 𓋴 𓏏 𓈒 | pellet | <ball:pila פּילקע pilke სფერო spero sphere σφαῖρα spabbɑ@sami  
 𓊪 𓂧 𓋴 𓏏 𓈒 | pellet | ⇔ catch: bivdit püüdüstææ  püüdma b[ə]r̃nel plomb  
 

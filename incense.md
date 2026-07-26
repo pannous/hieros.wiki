@@ -34,7 +34,7 @@ któyres  קטורת incense kadilo
 𓊹 𓌢 𓏏 𓂋 𓆴 𓈒 𓏥 =  
   𒋻 𒆸 𒉡  
 qut-rin-nu  
-šut 𓌢𓏏 ⋍ 𒋻 qut  
+šut 𓌢𓏏 ∼ 𒋻 qut  
 grain 𓂋 > 𒆸 rin  
 
 𓊹𓂨𓂋𓊸 ⇔ 𓎡𓊪[[𓊶]]  
@@ -47,7 +47,7 @@ grain 𓂋 > 𒆸 rin
 𒈾𒊑 na-degₓ  
 𒈾𒉈 na-de₃  
 
-𒆪 𒌓 QnD ⋍ Qad/Qat/Kat= Hand…  vs 𒋗  
+𒆪 𒌓 QnD ∼ Qad/Qat/Kat= Hand…  vs 𒋗  
 
 θυμίαμα   «thymian» incense  (naljutiti tamjan)  
 λίβανος   «Lebanon» incense  

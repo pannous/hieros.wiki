@@ -7,7 +7,7 @@
 𒀲𒅆𒂠;𒀲𒅆𒂠·(𒀲𒅆𒁳)	dusu₂;dusu x (|ANŠE.IGI.DIB|)	equid	donkey  
 
 𓐍 𓈖 𓌰 𓅓 𓋴 𓀙 𓅯 𓏛 𓏥 | mosquito | κώνωψ kṓnōps “mosquito” 𓅓 𓋴 𓀙 κουνούπι kounoúpi 𓐍 𓈖 𓌰 euphemism :  
-𓐍 𓈖 𓌰 𓅓 𓋴 𓀙 𓀀 | friend, relative | con[[opus]] ⋍ comrade  
+𓐍 𓈖 𓌰 𓅓 𓋴 𓀙 𓀀 | friend, relative | con[[opus]] ∼ comrade  
 𓐍 𓈖 𓌰 𓅓 𓋴 𓁒 𓀀 | friend | con AMIGO 𓌰 𓅓 𓋴 𓁒 𓀀 ⇔ a'Mücke ⇔ amicare [[𓌸]] 𓂋  
 𓐍 𓈖 𓌰 𓅓 𓋴 𓁒 𓀀 | friend | con-ⲙⲉⲧϣⲫⲏⲣ 𒀉𒁀𒊒 ᵐit-ba-ru 𓅓 𓋴 𓁒 𓀀  ⲙⲉⲧϣⲫⲏⲣ 𓁒 birth  
 𓐍 𓈖 𓌰 𓅓 𓋴 𓁒 𓀀 | friend | con-ⲙⲉⲧϣⲫⲏⲣ मित्रं mitraṁ friend @ mizraim 
@@ -21,7 +21,7 @@
 
 𓋴 𓁒 𓀀 ϣⲫⲏⲣ šphēr ϣⲃⲏⲣ šbēr “[[friend]]” •šopher (mit)Schöpfer [[super]]  ⇔ Schöpfung  
 𓋴 𓁒 𓀀 ϣⲫⲏⲣ ⇔ 𒅁 𒊒  ip-ruⁿᵈ ⲫⲏⲣᵒⁿ friend-ship® ϣⲫⲏⲣ  
-𓋴 𓁒 𓀀 ϣⲫⲏⲣ ⋍ 𒀉𒁀𒊒 •šōb-ba-ru wegen < ϣⲱⲃ šōb “arm” [[𒀉]]  
+𓋴 𓁒 𓀀 ϣⲫⲏⲣ ∼ 𒀉𒁀𒊒 •šōb-ba-ru wegen < ϣⲱⲃ šōb “arm” [[𒀉]]  
 𓋴 𓁒 𓀀 ϣⲫⲏⲣ ⇔ ἀγαπάω agapáō אָהַב ʾaháḇ חָבֵר khavér …  
 
 𓄟 𓁒 मित्रं mitraṁ friend  
@@ -42,12 +42,12 @@ friend •borned ⇔ 𓁒 born/birth ⇔ [[bear]]
 𓐍 𓈖 𓌰 𓅓 𓋴 𓁒 𓀀 | friend | [[com]]-ϣⲫⲏⲣ suffer סבל sub+ferō “carry bear” “Mitleidender” ⇔  πάσχω páskhō passion  
 
 𓐍 𓈖 𓌰 𓅓 𓏏 𓁕   | nurse |  Kinders-Mutter ᵏnutrice-mother •knumetrice?  
-𓐍 𓈖 𓌰 𓅓 𓋴 𓁒 𓀀 | friend | ⋍ Kindheits-Freund 𓁒 𓀀  
+𓐍 𓈖 𓌰 𓅓 𓋴 𓁒 𓀀 | friend | ∼ Kindheits-Freund 𓁒 𓀀  
 𓐍 𓈖 𓌰 𓅓 𓋴 𓁒 𓀀 | friend | [[con]]… [[com]]… Kumpel compagnon compāniō (with bread) compadre …  
 𓐍 𓈖 𓌰 𓅓 𓋴 𓀙 𓀀 | friend | con…[marschier](march) ⇔ pilgrim philie φίλος phílos, “beloved, dear” φιλέω philéō  
 𓐍 𓈖 𓌰 𓅓 𓋴 𓏏    | friend | conmesseat conmessit commissar gynmast => •gymnast γυμνάσ™  
 𓐍 𓈖 𓌰 𓅓 𓋴 𓁒 𓀀 | friend | con… ⲙⲉⲧϣⲫⲏⲣ •Mitschöpfer ⇔ Mitstreiter 𒀉𒁀𒊒 ᵐit-ba-ru !  
-𓐍 𓈖 𓌰 𓅓 𓂉 𓀁  | breathe| hingama @ Estonian 𓌰⋍g? αναπνέω anapnéo 𓌰⋍pm⋍pn ?  
+𓐍 𓈖 𓌰 𓅓 𓂉 𓀁  | breathe| hingama @ Estonian 𓌰∼g? αναπνέω anapnéo 𓌰∼pm∼pn ?  
 
 •gynmasophos sophomores  
 [gynmast]: secondary : •comnurse > γυμνός gumnós “naked” γυμνάσιον gumnásion “exercise, school”  

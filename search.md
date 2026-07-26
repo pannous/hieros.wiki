@@ -2,7 +2,7 @@
 
 
 𓎛 𓎛 𓂻 search => ⲁⲧϧⲟⲧϧⲉⲧ     adj. un-searchable  
-𓎛 ⋍ ⲧϧⲉ ⋍ 𓆓 𓂝 𓂋 𓆱 𓂻 search (tret/turn over?)  тъ́рсене tǎ́rsene > sireadh ἔρευνα > arama  
+𓎛 ∼ ⲧϧⲉ ∼ 𓆓 𓂝 𓂋 𓆱 𓂻 search (tret/turn over?)  тъ́рсене tǎ́rsene > sireadh ἔρευνα > arama  
 
 𓎛 𓎛 𓂻 | seek, search for, be missing (from) |  
 𓎛 𓎛 𓏮 𓂻 | seek, search for, be missing | cercar buscar [[duplication]]  
@@ -31,7 +31,7 @@
 
 𓆓𓂧 | chat ?  
 
-𓅱 𓆼 𓂻 | seek, wish | wxa ⋍ wish !! vs / µta ⋍ möchten ! / µXearch searching!  
+𓅱 𓆼 𓂻 | seek, wish | wxa ∼ wish !! vs / µta ∼ möchten ! / µXearch searching!  
 𓅱 𓆼 𓄿 𓂻 | seek, wish | wunscha  
 
 𓎛 𓎛 𓂻 search: etsintä etsiminen  

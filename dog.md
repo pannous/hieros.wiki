@@ -4,8 +4,8 @@
 
 𓄊 𓋴 𓂋 •tağ.gir dogger 𒌨𒂠
 
-[[𒌨]]𒌆 HuTu ⋍ Hund Hunta hunter
-[[𒌨]]𒌆 TÚG ⋍ dog 𓃡  
+[[𒌨]]𒌆 HuTu ∼ Hund Hunta hunter
+[[𒌨]]𒌆 TÚG ∼ dog 𓃡  
 
 𒌨 TEŠ₂, taš, •tağ "dog 𒌨𒂠 •tağ.gi₇ dogge, •tağ.gir₁₅ dogger <> tusge?
 𒌨 ʰURʷ, ʷḪULᵉᵒ lig/lik/liq 𓃢 "lion" 𓃭 󳢴 / 𓃡 <> wolf

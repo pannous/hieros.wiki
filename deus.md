@@ -28,7 +28,7 @@ Dies, goddess of the day ⇔ Greek Hemera
 # dawn  
 𓈍 [[Dawn]] din ("break of the day")  
 𓆓𓇳𓈖 = 旦 dàn dawn Tan@Turk 𒀭 DINGIR  
-[𓇼](𓇼) #DWA Doan ⋍ Stern Stunden Duan 𓇽	Du’ort	Dort  
+[𓇼](𓇼) #DWA Doan ∼ Stern Stunden Duan 𓇽	Du’ort	Dort  
 𓏏 𓇼 𓄿 𓇳 |dawn, morning| DAWN!  旦 dàn  ⇔ 𒀭 DINGIR  
 𓇼 𓄿 𓇳 djournéra ≈ Dorn ≈ dawn  𓆓 𓂝 𓈖  / 𓂝 𓈖 𓆓  𓇳 𓇯  𓈌  
 𒌓𒉌 UTU.NI  to dawn; to do something at daybreak  

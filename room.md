@@ -14,7 +14,7 @@
 𒀖𒊒𒌝  ab2-ru-um abrum …room  "storage facility"  
 
 
-𓉔 ⋍ 𓂋 room / Mauer in :  
+𓉔 ∼ 𓂋 room / Mauer in :  
 𓅓 𓂝 𓂋 𓇟 𓏜 μούρο moúro malve مېۋە mëwe میوه エマウリ emawri mango 莓果 méiguǒ  
 𓅓 𓂝 𓉔 𓇋 𓍢 𓏭 makrone 𓇨 𐌰𐌺𐍂𐌰𐌽 [[𓂋]]  
 

@@ -133,15 +133,15 @@ Unfortunately neither Elamaite nor Harappan/Indus script currently have unicode 
 Many Elamite signs are familiar from other systems:  
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Puzur-Shushinak.jpg/240px-Puzur-Shushinak.jpg)  
 [[𒅤]][[𒊭]][[𒀭]][[𒈹]] [[𒂞]] puzur𒀭šušinak = 𒌋𒌋𒀭𒈹𒂞  
-PU ⋍ Փ ⋍ ɸ ⋍ B ⋍ 𐊷𐎔 [[bi]][[part]] ⇔ 𐀟? 𐙐?  
-zu ⋍ ZA	[[𐎕]] Zain [[𐎑]] ZU Śade [[𐏂]] SSA  [[𒍝]] ZA ⇔ [[𒌉]] ⇔ 𓊃  
-R ⋍ 𓎫 ⋍ [[𓂋]]  
-Šu 𒈝 ⋍ 彡 shān  三 sān 巛 chuān 川, 巜 channel 𐙦? ⇔ [[sys]]  
-NA ⋍ 𓈖𓈖 ⋍ 𐦊 ⋍ niér 二 [2](2) nahr  نهر nāru  
-k ⋍ क ⋍ 𐌊K in one form:  
+PU ∼ Փ ∼ ɸ ∼ B ∼ 𐊷𐎔 [[bi]][[part]] ⇔ 𐀟? 𐙐?  
+zu ∼ ZA	[[𐎕]] Zain [[𐎑]] ZU Śade [[𐏂]] SSA  [[𒍝]] ZA ⇔ [[𒌉]] ⇔ 𓊃  
+R ∼ 𓎫 ∼ [[𓂋]]  
+Šu 𒈝 ∼ 彡 shān  三 sān 巛 chuān 川, 巜 channel 𐙦? ⇔ [[sys]]  
+NA ∼ 𓈖𓈖 ∼ 𐦊 ∼ niér 二 [2](2) nahr  نهر nāru  
+k ∼ क ∼ 𐌊K in one form:  
 ![](https://user-images.githubusercontent.com/516118/122801376-4e0f9880-d2c4-11eb-9003-0ac248eba5a9.png)  
 
-Only the letter shi seems like a mismatch wa? ⋍𐀷 ⋍𐘮? ⋍𓇯? pta?  
+Only the letter shi seems like a mismatch wa? ∼𐀷 ∼𐘮? ∼𓇯? pta?  
 
 While the 'n' in Inshushinak does contain an [[𓈖]] (n), we suspect a more complicated reading, similar to [[EN]] [[𒂗]]  
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Inshushinak_%28Linear_Elamite%29.jpg/140px-Inshushinak_%28Linear_Elamite%29.jpg)  
@@ -150,7 +150,7 @@ While the 'n' in Inshushinak does contain an [[𓈖]] (n), we suspect a more com
 The letters ta and ti in Ha-ta-m-ti seem about right given their similarity to [[θ]], [[𓊕]] and [[dual]]ity  
 One might be closer to t[[c]] though.  
 
-The letter ha corresponds graphically, phonetically to [[𒄬]], even in its usage (and semantically?) in 𒁹[[𒄬]][[𒆷]][[𒁶]][[𒋾]] 𒁹-Hal-La-tam-ti •haltamti ⋍ Hatamti  
+The letter ha corresponds graphically, phonetically to [[𒄬]], even in its usage (and semantically?) in 𒁹[[𒄬]][[𒆷]][[𒁶]][[𒋾]] 𒁹-Hal-La-tam-ti •haltamti ∼ Hatamti  
 Given the universal reading of [[kur]]-signs similar to [[𒆠]] ki, we suggest that Ha<Ka  
 
 [New evidence](https://www.academia.edu/36567114/Linear_Elamite_writing) shows that Elamite was continuously in use from proto-elamite 3200 BC to Linear Elamite 1850 BC, until it was fully replaced with the cuneiform representation of elamite and finally disappeared around 300BC. It developed as a sister system with the Sumerian language from a common ancestry of counting tablets with select logograms.  
@@ -184,7 +184,7 @@ name    hi-iš   heisse ⇔ near r.m in Elamite!
 other	'daae   ⇔ [[dual]]  
 to see  siya-   seeye  
 to kill     halba-  kill.ba  
-to fight    bet ⋍ beat ⋍ fight, battle  
+to fight    bet ∼ beat ∼ fight, battle  
 to cut  massi   [[messer]]  
 to come     ši-in-nu    [[syn]]…  
 to give     *tun-*   [[don]]  

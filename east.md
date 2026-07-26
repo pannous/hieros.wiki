@@ -66,10 +66,10 @@
 
 Lebanon 𓂋𓏠𓈖𓈖𓈉 old form Ruben? Rugammon El'Gammon > Canaan? ⇔ Rwanda?  
 
-ⲁⲛⲁⲧⲟⲗⲏ , -ⲏⲥ    🇬🇷 f. the rising of the sun or moon; east  AN`ATHON! +++ Athen ⋍ Eastern <<<+++  
+ⲁⲛⲁⲧⲟⲗⲏ , -ⲏⲥ    🇬🇷 f. the rising of the sun or moon; east  AN`ATHON! +++ Athen ∼ Eastern <<<+++  
 ⲁⲛⲁⲧⲟⲗⲏⲥ ↔ ⲁⲛⲁⲧⲟⲗⲏ   east Anatolia+++ (?)  
 ⲃⲁⲃⲩⲗⲱⲛ ⲛⲭⲏⲙⲓ    f. babylon egypt,lies opposite giza city east of the Nile  
-ⲉⲓⲉⲃⲧ ↔ ⲓⲉⲃⲧ     east ⋍ ieft ⋍ ⲓⲉⲃⲧ ⋍ levant +++-  
+ⲉⲓⲉⲃⲧ ↔ ⲓⲉⲃⲧ     east ∼ ieft ∼ ⲓⲉⲃⲧ ∼ levant +++-  
 ⲓⲉⲃⲧ        m. the east  
 ⲥⲁⲡⲉⲓⲉⲃⲧ     on the east side  
 ⲥⲁⲡⲉⲥⲏⲧ ↔ ⲉⲥⲏⲧ   downwards  east achter?? << ⲈⲤⲎⲦ  

@@ -43,10 +43,10 @@ followed by
 maybe shifted order:  
 
 Reš Šatti  𒊕𒈬 "rise"    𓉐 𓂋 𓏏 𓇳 proto > [[π]]reshid בראשית Reš 𒊕  
-Mišil Šatti 𒁇𒈬 "middle"    𓈙 𓈗 𓇳 š.mꜣ.r ⋍ 𓈗 𓈙 𓇳 mišil  ⇔ Egypt  
-Qīt Šatti   𒌀𒈬 "quit"  𓄿 𓆷 𓐍 𓏏 𓇳  ⋍  𓐍 𓏏 𓇳  Qīt settle Zeit ⇔ part  
+Mišil Šatti 𒁇𒈬 "middle"    𓈙 𓈗 𓇳 š.mꜣ.r ∼ 𓈗 𓈙 𓇳 mišil  ⇔ Egypt  
+Qīt Šatti   𒌀𒈬 "quit"  𓄿 𓆷 𓐍 𓏏 𓇳  ∼  𓐍 𓏏 𓇳  Qīt settle Zeit ⇔ part  
 
-Mišil Šatti 𒁇 𒈬 : 𒁇 bar ⋍ part 𓉐 𓂋 𓏏 𓇳  
+Mišil Šatti 𒁇 𒈬 : 𒁇 bar ∼ part 𓉐 𓂋 𓏏 𓇳  
 
 # Winter  
 𒂗𒋼𒂗 en-te-en  

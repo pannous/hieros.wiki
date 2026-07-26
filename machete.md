@@ -50,10 +50,10 @@ Korean: 사브르 (sabeureu)
 
 𓆑 𓏏 𓌪 | •blade | ब्लेड bleḍ pilta@Tocharian bilah penge ⇔ causative spalten  
 
-𓈖 𓐍 𓆼 𓄿 𓌈 | knife | ⋍knife / [[machete]]ioau ⇔  
+𓈖 𓐍 𓆼 𓄿 𓌈 | knife | ∼knife / [[machete]]ioau ⇔  
 
 𓈖 𓎡 𓈖 𓌫 𓏤 | sword | φάςγανα > ᵛankana > 𐀷𐀏𐀙 φᾰ́σγᾰνον phásganon  (⇔ vinci/niki/𐀷𐀏𐀙 wanax (king)  
-𓈖 𓎡 𓈖 𓌫 𓏤 | sword | mnechana? ⋍ 𓅓 𓈙 𓂝 𓅱 𓈔 𓏤  ?  
+𓈖 𓎡 𓈖 𓌫 𓏤 | sword | mnechana? ∼ 𓅓 𓈙 𓂝 𓅱 𓈔 𓏤  ?  
 𓈖 𓎡 𓈖 𓌫 𓏤 | sword | 军刀 jūn.katana かたな  
 𓈖 𓎡 𓈖 𓌫 𓏤 | sword | al'qilich قىلىچ urkic *kɨlɨ̄č.  (𓈖=L in loanwords)  
 𓈖 𓎡 𓈖 𓂿 | harm, injury, be injured | necken / injuren  

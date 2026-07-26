@@ -11,7 +11,7 @@ Y ≠ Υ ≠ Ⲩ ≠ 𐘞 see G[[ypsilon]]
 yà 亚 业 yè  
 -y < [[ty]]  
 -y < ig < lig < like > lich  
-y ⋍ λ (ii⋍ll in Lloret, [[child]] )  
+y ∼ λ (ii∼ll in Lloret, [[child]] )  
 
 支丫 zhiYa zweiGe  
 
@@ -41,7 +41,7 @@ AYA4	𒆹
 𓐍 𓇋 𓇋 𓀔 gyerek Göre chi𓀔 𓐍 gyermek κοιλία koilía [[𓄡]]) child  𐎊𐎍𐎄 [[y]]ld > הlad יֶלֶד  
 
 
-In turkic y can often be traced back to y < ğ < ǧ < ҫ ⋍ ś  
+In turkic y can often be traced back to y < ğ < ǧ < ҫ ∼ ś  
 𓋴 𓇋 𓅓 𓇲 | •rain | sambari > ҫумӑр śumăr >  
 𓋴 𓇋 𓅓 𓇲 | •rain | samgari > یَامْغُورْ yāmğūr  
 𓋴 𓇋 𓅓 𓇲 | fog, mist | 𒅎𒁀𒊒 ᵡim-ba-ru  [[𒅎]] [[𓇲]] !  

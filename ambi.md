@@ -27,7 +27,7 @@ te-em-ti / te-ip-ti for tempti "lord" hint at nasalizations in [[Elamite]]
 𒅎𒂂; 𒅎	muru9;muru₃ #murû #imbaru explicit ambivalence!  
 
 
-[[𓈋]] the [[peculiar]] ambivalent dual is captured in one word for [[𓈋]]⋍bridge : *qʷəmbər-* “beam” [qʷ](pq)[[ambi]]  
+[[𓈋]] the [[peculiar]] ambivalent dual is captured in one word for [[𓈋]]∼bridge : *qʷəmbər-* “beam” [qʷ](pq)[[ambi]]  
 [[𓈋]]  𓆭 tree [[timber]] [[amber]]  
 
 In South Arabic, the language in use in the southern portion of the Arabian Peninsula at the time of Muhammad, the b and m were interchangeable.  
@@ -57,10 +57,10 @@ Father with M : Hausa:mahaifi motua/tamai@Malay…
 𓆷 𓄿 𓅓||father-in-law|Schwäher = Schwieger Schwäger Schwager ++++ DE  
 𓆷 𓄿 𓅓||father-in-law|שווער shver.mpére svärfar vs sva.sir श्वशुर śvaśura सासरा sāsrā[m]  
 𓆷 𓄿 𓅓||father-in-law|שווער shver.mpére | pedar-šouhar < svigerfar 𓆷𓄿@Greif? sogro  
-𓆷 𓄿 𓅓||father-in-law|sver.shom ⲉⲣϣⲟⲙ suPére.sham ⋍ חָם ?  
+𓆷 𓄿 𓅓||father-in-law|sver.shom ⲉⲣϣⲟⲙ suPére.sham ∼ חָם ?  
 𓆷 𓄿 𓅓||father-in-law|skoonpa < ambi/ampu  schoonvader & schoonmoeder Schwéierpapp  
 𓆷 𓄿 𓅓||father-in-law|시아버지 siabeoji = Schwieger-Pa vs 시어머니 sieomeoni = Schwieger-Ma  
-𓆷 𓄿 𓅓||father-in-law|Shame/Shem ⇔ समधी (hi) SAMdhī svm.dad < संबन्धिन् saṃbandhin ⋍ skoonpa ++++  
+𓆷 𓄿 𓅓||father-in-law|Shame/Shem ⇔ समधी (hi) SAMdhī svm.dad < संबन्धिन् saṃbandhin ∼ skoonpa ++++  
 𓆷 𓄿 𓅓||father-in-law|Shame/Shem > სიმამრი simamri > חָם khám ሐም ḥäm حَم ḥam  장인 jang-in ++++  
 𓈙 𓅓?||father-in-law|ሐም ḥäm حَم ḥam חָם khám < ϣⲟⲙ : ⲉⲣϣⲟⲙ 	= be father-in-law (ⲉⲣ=be!) ++++-  
 𓈙 𓅓 𓏏||mother-in-law|חמות חָמוֹת ḫamót =  חָם khám+t𓏏 (feminine) حَمَاة ḥamāh…… حَم ḥam+aᵗ/𓏏 ++++  
@@ -92,7 +92,7 @@ bein⇔jaMB
 𒈥 mar/bar [[ambi]]valence  
 𒈥 mar/bar mer/bêr "shovel" <> pāla  s'mart s'part
 
-[[𒈥]]𒄩𒅆𒆠 Marhashi ⋍ [[Mergar]]  
+[[𒈥]]𒄩𒅆𒆠 Marhashi ∼ [[Mergar]]  
 [[𒈥]]𒄩𒅆𒆠 Parhasi Persia!  Akkadian:  𒁀𒊏𒄴𒋧𒆠 Parahshum  
 
 𓊪 > 𒈠 p>m 

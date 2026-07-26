@@ -6,7 +6,7 @@ The later spread of the horse, chariot and metallurgy from late [[Afanasievo]] c
 
 So far the data does not give any evidence of transmission of the inventions of agriculture and domestication to or fro china and Mesopotamia, so that two independent developments of a common plant-collecting-ancestry can't be ruled out. On the one hand people and ideas can traverse those two centers of later civilization in less than a century via early boating. On the other hand it took an astonishingly long time for Eastern Asian pottery to reach the Levante.  
 
-In a sense, the revolution came **back**, because it is quite possible that [Vinca](Vinca) proto-writing and all subsequent systems were inspired by pottery symbols from China. The invention of pottery in east Asia ⋍20000 years ago reached the Near East and Europe very late in pre-history:  
+In a sense, the revolution came **back**, because it is quite possible that [Vinca](Vinca) proto-writing and all subsequent systems were inspired by pottery symbols from China. The invention of pottery in east Asia ∼20000 years ago reached the Near East and Europe very late in pre-history:  
 
 Pottery reached Persia no later than 8,000 BCE, many centuries before it appeared in the Middle East. Ancient pottery has been found, for instance, at numerous sites in western Persia, including Ganj Dareh (Valley of Treasure) and Teppe Sarab in Kermanshah Province, as well as sites in and around the Zagros Mountains. Human and animal terracotta figurines were a particular specialty of Ganj Dareh. Pottery centres were also found at Susa and Chogha Mish, in south west Iran. It even reached the [step cultures](https://en.wikipedia.org/wiki/Bug%E2%80%93Dniester_culture) earlier than the Near East.  
 
@@ -82,7 +82,7 @@ Very specific bronze weapons (spears with hook) follow the same route. Even thou
 
 The archaeological Erlitou finds of central importance are nowadays more or less confidently connected to the (proto)historic [Xia](https://en.wikipedia.org/wiki/Xia_dynasty) and/or [Shang](https://en.wikipedia.org/wiki/Shang_dynasty) dynasties.  
 
-The Asian corridor, now called "Proto-Silk-Road" carried other inventions in the opposite direction(east to west):  [Millet](https://www.researchgate.net/publication/314237964_Tianshanbeilu_and_the_Isotopic_Millet_Road_Reviewing_the_late_NeolithicBronze_Age_radiation_of_human_millet_consumption_from_north_China_to_Europe) about 2000BC and much earlier **pottery** : from Korea 20000BC to the Levante ⋍6500BC. However *civilization* with metallurgy, typical [cities](kur), elite burials, cattle, the wheel and many other inventions only started to take off with the arrival of 'Aryan' or 'Uralian' charioteers.  
+The Asian corridor, now called "Proto-Silk-Road" carried other inventions in the opposite direction(east to west):  [Millet](https://www.researchgate.net/publication/314237964_Tianshanbeilu_and_the_Isotopic_Millet_Road_Reviewing_the_late_NeolithicBronze_Age_radiation_of_human_millet_consumption_from_north_China_to_Europe) about 2000BC and much earlier **pottery** : from Korea 20000BC to the Levante ∼6500BC. However *civilization* with metallurgy, typical [cities](kur), elite burials, cattle, the wheel and many other inventions only started to take off with the arrival of 'Aryan' or 'Uralian' charioteers.  
 
 Corridor of the Bronze Elite reaching China 2500BC-1800BC:  
 
@@ -94,7 +94,7 @@ The palace plan/style first seen in Erlitou served as a bases for every later co
 In a third wave, [charioteers](https://en.wikipedia.org/wiki/Chariots_in_ancient_China) (likely [PIE](PIE) proto-Tocharians) conquered the Xia dynasty and founded the [Shang dynasty](https://en.wikipedia.org/wiki/Shang_dynasty).  
 
 
- That was the last time speakers of Indo-European formed an elite in China. In the last 2200 years most traced of their language influencing the Sino-Tibetian populace have all but vanished. Unless one looks closely at important [words](https://github.com/pannous/hieros/blob/master/dicts/Chinese_PIE.csv) or the whole [dictionary by frequency](https://github.com/pannous/hieros/blob/master/dicts/chinese.freq.tsv) (⋍50% coincidence/mnemonics).  
+ That was the last time speakers of Indo-European formed an elite in China. In the last 2200 years most traced of their language influencing the Sino-Tibetian populace have all but vanished. Unless one looks closely at important [words](https://github.com/pannous/hieros/blob/master/dicts/Chinese_PIE.csv) or the whole [dictionary by frequency](https://github.com/pannous/hieros/blob/master/dicts/chinese.freq.tsv) (∼50% coincidence/mnemonics).  
 
 
 
@@ -150,7 +150,7 @@ Did indoeuropäers leave any generic footprint in china? They did, but the signa
 https://www.mpg.de/16470802/0222-evan-genomic-insights-into-the-origin-of-pre-historic-populations-in-east-asia-150495-x  
 It will be most interesting to analyze chinese mummies: For example the Xiaohe cemetery site, Lop Nur:  
 More than 30 extremely well preserved mummies have been discovered. These graves are believed to date from as early as c. 1000 BCE.  
-The [Shirenzigou](https://www.cell.com/current-biology/fulltext/S0960-9822(19)30771-7) iron culture ⋍0BC was initially published to be remnants of the early [[Yamnaya]] wave, not later [[Andronovo]]/[[Oxus]] agriculturists. They formed a heterogenous broad cline / bridge to NE-Asiatic populations (Hun⇔Han⇔Korean) :  
+The [Shirenzigou](https://www.cell.com/current-biology/fulltext/S0960-9822(19)30771-7) iron culture ∼0BC was initially published to be remnants of the early [[Yamnaya]] wave, not later [[Andronovo]]/[[Oxus]] agriculturists. They formed a heterogenous broad cline / bridge to NE-Asiatic populations (Hun⇔Han⇔Korean) :  
 ![](https://marlin-prod.literatumonline.com/cms/attachment/66403063-2250-4e6f-8b42-f0344840fbf9/gr2.jpg)  
 These results were [challenged](https://eurogenes.blogspot.com/2021/03/how-shirenzigou-nomads-became-proto.html):  
 “Interestingly, one of the Shirenzigou nomads belongs to Y-haplogroup R1a-Z93, which is an obvious Sintashta-related lineage. Both Ning et al. and Wang et al. missed this important fact.”  

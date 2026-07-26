@@ -14,7 +14,7 @@
 𓊨 𓁹 𓀭 | Osiris | a'stair Stier > שור 𓃾 Stigma   ⇔ 𓊁 𓄊 𓋴 𓏏 | 󳙝 
 𓄺 𓂋 𓀭 | (divinity) Osiris |  ⇔ [Osteo](bone)r Australis <> Boner Bonifazius 𓄤
 𓄺 𓂋 𓀭 | (divinity) Osiris |  Quasiris Кость Kostkar  
-[[𓄺]] 𓂋 𓀭 | (divinity) Osiris |   Qursai ⋍ K[[horn]]ed  
+[[𓄺]] 𓂋 𓀭 | (divinity) Osiris |   Qursai ∼ K[[horn]]ed  
 𓁹 𓊨 | Osiris | Astair / Moystair / may-star / master vs Mayesty, Hermaiesti  
 𓁹 𓊨 | Osiris | < Augurus Augustus 𒅆 𒅊 IGI > SI  
 

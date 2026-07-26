@@ -152,7 +152,7 @@ Middle Kingdom 	New Kingdom English[64] 	Egyptian 	Greek[93] 	Coptic
 11. Epiphi 	 	Ipt-hmt 	Ipip 	Ἐπιφί[af] 	Epiphí 	Ⲉⲡⲓⲡ 	Apip  
 12. Mesore 	 	Opening of the Year Wp Rnpt 	Birth of the Sun Mswt Rꜥ 	Μεσορή 	Mesorḗ 	Ⲙⲉⲥⲱⲣⲓ 	Masôri  
 
-𓏏 𓐍 𓏮 𓎱 | the second month | 𓏏𓐍𓏮 ⋍ second  ??  
+𓏏 𓐍 𓏮 𓎱 | the second month | 𓏏𓐍𓏮 ∼ second  ??  
 
 # Months in Senenmut
 ![Tomb_of_Senenmut](https://upload.wikimedia.org/wikipedia/commons/4/43/Astronomical_Ceiling%2C_Tomb_of_Senenmut_MET_DT207429.jpg)  
@@ -206,7 +206,7 @@ Pi Kogi Enavot / Nasī’	5 or 6 days
 https://www.timeanddate.com/calendar/coptic-calendar.html  
 
 𓇹 𓇼 𓂧 𓎲||monthly festival|  
-Month 2 = tecon 𓏏 𓐍 𓏮 𓎱||the second month|𓏏𓐍𓏮 ⋍ second +++	 vs 𓐍𓏏=third  
+Month 2 = tecon 𓏏 𓐍 𓏮 𓎱||the second month|𓏏𓐍𓏮 ∼ second +++	 vs 𓐍𓏏=third  
 Month 2 = Ma Cir 𓅓𓂝𓐍𓂋𓎱𓇳 2. month of Peret | Merkurion = 2 1/2 vs  
 Month 3 = Mon™ Cird 𓏠 𓈖 𓐍 𓏏 the third month  
 Month 5 = Sf-bdt  
@@ -259,7 +259,7 @@ Days of the lunar month Day  Name  Egyptian  Meaning (if known)
 17 𓋷 𓄿 𓏲 𓎲 Sı͗ꜣw  Second Quarter Day  
 18 𓇋 𓎛 𓇺 𓎲 	I͗ꜥḥ  "Day of the Moon"  
 19 𓄔 𓌃 𓌃 𓌃 𓆑𓎲 Sḏm Mdwf  	Unknown  
-20 𓍉 𓊪  𓎲 Stp  	Unknown ⋍stab/step?  
+20 𓍉 𓊪  𓎲 Stp  	Unknown ∼stab/step?  
 21 𓐢 𓂋 𓅱  𓎲 	Ꜥprw  	Unknown  
 22 𓄖 𓇮 𓏏 𓎲 Pḥ Spdt  	Unknown  
 23 𓂧 𓈖  𓇋 𓏏 𓍸  𓎲 Dnı͗t  	"Partial"; the third-quarter day.  

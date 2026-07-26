@@ -15,9 +15,9 @@
 
 contrast VERSUS  
 
-𓐍 𓏏 𓅓 𓋩 𓏛 | contract |  חוזה khozé[m]  qad.ma ⋍ عَقْد ʿaqd ⋍ akt ackord'maat?  
+𓐍 𓏏 𓅓 𓋩 𓏛 | contract |  חוזה khozé[m]  qad.ma ∼ عَقْد ʿaqd ∼ akt ackord'maat?  
 𓐍 𓏏 𓅓 𓏏 𓋩 𓏛 | contract | চুক্তি cukti[m]  契約 gyeyak 계약  
-𓐍 𓏏 𓅓 𓏏 𓏛 | contract | catomt⋍kasund +++ co'tramt ⋍ contract  قرارداد qerârdâd ⋍ 𓐍𓏏𓅓𓏏 qerrdamd  
+𓐍 𓏏 𓅓 𓏏 𓏛 | contract | catomt∼kasund +++ co'tramt ∼ contract  قرارداد qerârdâd ∼ 𓐍𓏏𓅓𓏏 qerrdamd  
 
 𓎝 𓎛 𓏜 CONTRA!?  
 
@@ -59,7 +59,7 @@ EG||meaning|note
 𓉔 𓄿 𓉔 𓃀 𓍁 𓀜|| descend | harhb [[𓌨]] kārp אַראָפּגיין  herabgehen < coborî! +++  
 𓉔 𓄿 𓉔 𓃀 𓍁 𓀜|| descend | καταβαίνω katabaínō 𓉔𓃀𓍁𓀜 هبط hbaṭ  
 𓉔 𓄿 𓉔 𓃀 𓍁 𓀜||come down, go down, descend, fall, befall (of age), drip, drop| ≠ hoch  
-𓉔 𓄿 𓂻||charge down upon (enemy), tackle (dangerous animal)|⋍hail down? 𐎊𐎗𐎄  יָרַד yarád उतरना utarnā  
+𓉔 𓄿 𓂻||charge down upon (enemy), tackle (dangerous animal)|∼hail down? 𐎊𐎗𐎄  יָרַד yarád उतरना utarnā  
 𓉔 𓄿 𓂻||charge down|𓌨 charge ចុះ coh  
 
 𓊪 𓐍 𓂧 𓀡||be turned upside down|verkehrt herum  

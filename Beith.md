@@ -5,7 +5,7 @@ todo merge with beth
 [[𓉔]] Beith > [[Hut]] / House  
 [[𓉔]] Hamma = Bad / bath  
 [[𒌷]]𒁁 URU.BÀD = fortified city •[[kur]][[beith]]   fort < port > beith > [[baut]]  
-[[𒂦]] bàd beith baut 𓉐 [[𒂡]] + [[𒁁]]  
+[[𒂦]] bàd beith baut 𓉐 [[𒂡]] + [[𒁁]] e.g. 𒂦𒅪 Bad-tibira
 [[𒂍]] bīt < part port 𓉐  
 𒌷 𒂍  UR-BIT urbis orbis orbit 𓊖  
 BEITH < PALACE > PLACE ?  
@@ -20,7 +20,7 @@ Baias Box "stall"
 𓍋 𓃀 𓏏 𓋭 | family | ꜣbt √birth PIE *bʰerdʰ-* "to bear"  
 𓍋 𓃀 𓏏 𓋭 | family | ꜣbt ≈ patria Aram.bēt-ʾab "father's house"  
 
-𒂍 ⋍ port Akk. bīt [[beith]]  
+𒂍 ∼ port Akk. bīt [[beith]]  
 𒂍𒁕 board {𒄑}  
 𒂍  
 

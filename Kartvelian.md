@@ -18,7 +18,7 @@ Kartvelebi ქართველები 'Kartvelians' in the Umm Leisun inscri
 3rd s.f. 	|𓋴 s	|es,eg 	|𓋴,Γ	 		|she, sie, es  (soft Γamma as gym)  
 1st p. 		|𓈖𓏪 νn	|chven 	|𓈖𓏤𓏤𓏤 νn 		|nu[𓍢](𓍢),nous,uns,on  
 2nd p. 		|𓏏𓈖𓏪 tνn|tkven 	|𓏏𓈖𓏤𓏤𓏤 t'n𓏤𓏤𓏤 		|ton,thine  
-3rd p. 		|𓋴𓈖𓏪 sνn |eseni	|𓋴𓈖𓏤𓏤𓏤 s'n𓏤𓏤𓏤 		|semn⋍them (their)  
+3rd p. 		|𓋴𓈖𓏪 sνn |eseni	|𓋴𓈖𓏤𓏤𓏤 s'n𓏤𓏤𓏤 		|semn∼them (their)  
 
 note the second person 𓏏𓎡𓈖𓏪 tkven!  
 This perfectly capsules the alternating Egyptian orthography between 𓏏&𓎡 t&k [[𐌶]]𐍅&[[𐌲]][[𐌵]]!!  

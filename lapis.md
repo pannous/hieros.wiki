@@ -56,7 +56,7 @@ Lapis is the Latin word for "stone" and lazulī is the genitive form of the Medi
 𒂟 𒍝 𒆳  lapis lazuli ⇔ 𒂟 ZÁLAG.ZA  
 𒂟 𒍝 𒆳  NA4.ZA.GÌN La.zu.… lazuli  (sic?)  
 𒂟 ⇔ 𓈖 𐦊 naila / Rhein ERIN  
-𒂟 nûru 𒉢 NU ⋍ 𒉡𒊑 نُور nūr : light 1/noir ⇔ [[nabu]] 𒀭𒀝  
+𒂟 nûru 𒉢 NU ∼ 𒉡𒊑 نُور nūr : light 1/noir ⇔ [[nabu]] 𒀭𒀝  
 𒀭𒂟 ZÁLAG day-light  
 
 
@@ -67,7 +67,7 @@ Lapis is the Latin word for "stone" and lazulī is the genitive form of the Medi
 𓐍 𓊃 𓃀 𓂧 𓈓 | lapis lazuli | ≠ Asbest ἄσβεστος “unquenchable”  
 
 𓐍 𓋴 𓃀 𓆓 𓂂 | blue, blue-black (of hair) | Kar-Schwartz Kars-Blau 𓆓  
-𓐍 𓋴 𓃀 𓆓 𓈒 𓏥 | lapis lazuli | caspic ore / op'lzlý lazuli@CES,latin Lapis=stone ⇔ pencil / Persian لاجورد lājavard ⋍ łaidzourad place where lapis lazuli was mined! / ⇔  
+𓐍 𓋴 𓃀 𓆓 𓈒 𓏥 | lapis lazuli | caspic ore / op'lzlý lazuli@CES,latin Lapis=stone ⇔ pencil / Persian لاجورد lājavard ∼ łaidzourad place where lapis lazuli was mined! / ⇔  
 
 
 

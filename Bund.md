@@ -2,7 +2,7 @@ Band Bund
 
 strong PIE [[Eurasian]] root for group affinity  
 
-𓊵 𓊪 𓏏 | bundle (of herbs) | botte @FR ⋍bundle ⇔ Bund  
+𓊵 𓊪 𓏏 | bundle (of herbs) | botte @FR ∼bundle ⇔ Bund  
 
 [[𓊹]] Bander > banner بنديرة bandēra  
 [[𓇩]]   bundles ⇔ fascies  
@@ -13,7 +13,7 @@ strong PIE [[Eurasian]] root for group affinity
 𓈎 𓄿 𓂋 𓍢 | bundle | cord |  
 𓐍 𓂋 𓈙 | bundle | ?  
 
-𓎛 𓃀 𓋴 𓅱 𓐡 | bundle ? | ⋍Korb? ⇔ cloth  
+𓎛 𓃀 𓋴 𓅱 𓐡 | bundle ? | ∼Korb? ⇔ cloth  
 
 𓆷 𓄿 𓇋 𓍢 𓇋 𓏏 𓏛 𓏥 | bundle ? (of flax) |  
 𓆷 𓄿 𓇋 𓍢 𓇋 𓏏 𓏛 𓏥 | bundle ? (of flax) | Schar™ > ϣⲟⲗ bundle  

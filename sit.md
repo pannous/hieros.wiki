@@ -47,7 +47,7 @@ sit << (be)sibt sipt 𒀀𒅆𒁍𒋾 as in Geschäft, shop ⇔ [[separate]] but
 𓎛 [[𓈞]] 𓋴 [[𓀉]] hinsetzen זיצן هنیشتن hëništen نشستن nešastan  նստել n[stel](stell)  
 𓎛 𓆑 𓂧 𓀉 hinsetzen ⇔ هنیشتن hëništen حنش ħanaš(ter) [[𓆙]]  
 𓎛 𓆑 𓂧 𓀉 قعد gaʿad seat sofaᵗ יָשַׁב  
-𓋴 𓇛 𓅓 𓀼||sit, be seated|sweat⋍seat snatem? ⋍> sitting  
+𓋴 𓇛 𓅓 𓀼||sit, be seated|sweat∼seat snatem? ∼> sitting  
 𓋴 𓇛 𓅓 𓀼||sit, be seated| qqim @ Berber  
 𓍿 𓋴 𓀉||sit|[[sess]] session [[𒊭]][[𒀸]] ša-aš ⇔ cease cushion  
 
@@ -71,7 +71,7 @@ sedatiq … > суух suukh duduk
 𒉿 𒅆𒅁   wa-ši-ib who sits ob  
 𒅆 sit < sight  
 
-set ⋍ ist ⋍ ištuda istuma ჯდომა ǯdoma ⋍ [[ism]]/[[tum]]  
+set ∼ ist ∼ ištuda istuma ჯდომა ǯdoma ∼ [[ism]]/[[tum]]  
 
 앉다 [anda](ante) “to sit”  
 

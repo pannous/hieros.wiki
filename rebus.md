@@ -6,7 +6,7 @@ The Bronze Age had one very prominent wanderword for [[duck]] :
 
 which happened to be associated with the word for bat.  
 
-𓂧 𓎼 𓇋 𓇋 𓏏 𓀃 𓅭 | a type of bird | dugyt ⋍ duck™ 𓅭  
+𓂧 𓎼 𓇋 𓇋 𓏏 𓀃 𓅭 | a type of bird | dugyt ∼ duck™ 𓅭  
 𓂧 𓎼 𓇋 𓇋 𓏏 𓅭    | bat (mammal) | 🦇 dracula?  
 
 This word 𓅭 بت bat “duck” was used as a rebus for 𓅭𓏏 बेटी beṭī “daughter”.  

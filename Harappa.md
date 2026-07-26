@@ -46,7 +46,7 @@ As Pargiter has pointed out, the north-West frontier never had any ancient sacre
 
 The only ‘migration myth’ mentioned in Vedic literatureis the one by the first man; [Manu](Menes), from the south; across the seas.  
 
-Conclusion: The composers of the Rgveda, "Aryans" must have been present at the flourishing of the Harappa civilization, likely being their [founders](PIE). That would make PIE slightly older, namely originating from ⋍4000BC. Harappans where [children of man](human), coming via Susa or most definately via the Persian sea.  
+Conclusion: The composers of the Rgveda, "Aryans" must have been present at the flourishing of the Harappa civilization, likely being their [founders](PIE). That would make PIE slightly older, namely originating from ∼4000BC. Harappans where [children of man](human), coming via Susa or most definately via the Persian sea.  
 
 The split of [R1a](https://en.wikipedia.org/wiki/Haplogroup_R1a) (M420) is computed to ca. 22,000 years ago. Of the European  R1a-M417  samples,  more  than  96%  were  assigned to R1a-Z282, whereas 98.4% of the 490 Central and South Asian R1a lineages belonged to hg R1a-Z93.” There is a common ancestor for the European branch of R1a (Z282) and Indian branch of R1a (M780) but neither is a parent of the other.  
 

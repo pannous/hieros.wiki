@@ -1,7 +1,7 @@
 [[𓇛]] [[𒉭]] NUNUZ [109x] Nüsse nuts [[𓇛]] : eggs  
 
 𒇵 ≈ 𒇴·𒆳 ნუში nuši ნუშ nuš նուշ nuš Nuss [[nut]] لوز lūz [[NL]] "almond"  
-𒇵 ≈ 𒇴·𒆳 LAM·mont ⋍ almond [[𒇵]]  
+𒇵 ≈ 𒇴·𒆳 LAM·mont ∼ almond [[𒇵]]  
 𒇵 ≈ 𒆳·𒇴 mont·LAM ≈ Mandel  
 𒇵 ≈ 𒆳·𒇴 šat… ≈ šiqdum 𒅆𒅅𒌈	ši-iq-tum  
 

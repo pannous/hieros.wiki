@@ -53,7 +53,7 @@ paɻam > பழம் (paḻam) ఫలము (phalamu) plum Pflaume
 
 P-R berry פרי բար bar ܦܐܪܐ pire bu-ur@Elamite  
 P-R-[[ma]] pruma plum  
-P-R-[ta](de) fruit > •ᶡourtah ⋍ ⲟⲩⲧⲁϩ outah (sic) ⇔ Uta 𒌓𒄒  
+P-R-[ta](de) fruit > •ᶡourtah ∼ ⲟⲩⲧⲁϩ outah (sic) ⇔ Uta 𒌓𒄒  
 
 𒉿𒌓	pi-ut pruit > fruit  fruct > frc > fig  
 

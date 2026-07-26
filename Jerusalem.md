@@ -5,7 +5,7 @@ Hiero = Old/holy/temple < [Kur](𓊖)/Uru
 Salem = Salomon/peace/[secure](https://en.wikipedia.org/wiki/%C5%A0-L-M)/healthy/whole/well/Shalim:  
 Salim: god of dusk vs Shahar: god of the dawn.  
 
-⚸ Venus ⋍ Salim "Evening Star" Shahar the "Morning Star" ♀  Venus < Bonus:  
+⚸ Venus ∼ Salim "Evening Star" Shahar the "Morning Star" ♀  Venus < Bonus:  
 
 S-L-M "whole, safe, intact, unharmed, to go free, without blemish"  
 

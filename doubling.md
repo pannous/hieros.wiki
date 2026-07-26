@@ -19,7 +19,7 @@ Unlike German, which has a similar rule, the whole word or syllable is repeated,
 𓎡 𓏏 𓎡 𓏏 quiet!  quuiieet vs chute-chute  
 𓃀 𓂋 𓃀 𓂋 𓊮 | boil | vs burn फोड़ा phoṛā 𑀨𑁄𑀟 phoḍa फुंसी phunsī pustola פוּרוּנְקֶל furúnkel furie  
 𓈖 𓆑 𓈖 𓆑 𓈖 𓍢  unwind 𓆑𓈖[𓊡](𓊡) [𓍬](𓍬) vs nvnvn 'unroll'  𓆑𓏲𓏏𓊡  
-𓊃 𓊃 𓆑 𓂉 | © soothe | syyssin ⋍ soothing [[doublication]] BUT:  
+𓊃 𓊃 𓆑 𓂉 | © soothe | syyssin ∼ soothing [[doublication]] BUT:  
 𓊃 𓊃 𓊮 | ashes |  
 𓏘  𓏘  𓀁 | eat | കഴിക്കുക kaḻikkuka !  
 𓏘  𓏘  𓀁 | eat | كل kal 𒅥 akālu  
@@ -57,7 +57,7 @@ somehow this doubling also encourages a 'ti'/'[di](Dual)' syllable :
 𓏠 𓈖 𓏠 𓈖 𓂻||be shifted (of boundary)|mWander ⇔ move  
 𓏠 𓈖 𓏠 𓈖 𓂻||move quickly (of person), move about (of army)|moving  
 
-𓈖 𓎛 𓎛 𓇳 𓈇||eternity, for ever|ⲉⲛⲉⲣⲍⲓⲁ < inhouratia ⲉⲛⲉⲣⲍⲓⲁ⋍eternia narration<know  
+𓈖 𓎛 𓎛 𓇳 𓈇||eternity, for ever|ⲉⲛⲉⲣⲍⲓⲁ < inhouratia ⲉⲛⲉⲣⲍⲓⲁ∼eternia narration<know  
 
 𓅓𓂝𓅓𓂝𓄛 MaMa ⇔ 马⻢ καμηλοπάρδαλις kamēlopárdalis Kamel-Pferd@Afrikaans  
 𓅓𓂝𓅓𓂝𓄛 shiraapher=𓋴𓂋𓃱 ? [mirrored](mirrored) and [𓄛](𓄛)shir(kan) and 𓅓br and doubling  
@@ -137,7 +137,7 @@ doubling has special orthographic provenance:
    sow    𓂋  𓂋  𓅱  𓏏  𓃟  
 𐀏-𐀫 ka-ro χοῖρος @GR  
 ```  
-using full [[𓂋]] χοῖροn ⋍ corn  
+using full [[𓂋]] χοῖροn ∼ corn  
 
 
 𓇋 𓐍 𓐍 𓅱 𓇶 | dusk | krēsla ⇔ 𓐍 Kreis  

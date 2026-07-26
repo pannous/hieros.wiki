@@ -26,7 +26,7 @@
 
 𓈖 𓏏 𓅐 | net | net-mesh ++++ Netz-Masche  mrȅža márška μέρμις < mêre  
 
-𓈖 𓆓 𓐩 | thread | ⋍Netz⋍mesh  
+𓈖 𓆓 𓐩 | thread | ∼Netz∼mesh  
 
 𓈖 𓍿 𓈖 𓍿 𓏏 𓌗 | bladder | مثانة f (masāna) Egyptian Arabic +++  
 𓈖 𓍿 𓈖 𓍿 𓏏 𓌗 | bladder | ⇔ mesh Netz  

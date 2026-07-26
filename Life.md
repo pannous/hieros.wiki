@@ -21,7 +21,7 @@
 生 shēng  
 身体 shēntǐ  
 𓋴𓋹𓈖𓐍  sank™ sanktum sankt  
-𓋹 ⲱⲛϧ ˢōnx ⲱⲛϩ ˢōnḫ sank™ [[ⲱ]] ⇔ 𓍲 𓈖 𓏌 𓍶 ⋍ 𓈙 𓈖 𓍶  
+𓋹 ⲱⲛϧ ˢōnx ⲱⲛϩ ˢōnḫ sank™ [[ⲱ]] ⇔ 𓍲 𓈖 𓏌 𓍶 ∼ 𓈙 𓈖 𓍶  
 𒋾 •Tink > •tank > tang  
 𜏂𜐶𜎦 tãk[[ma]] takme 𜏂𜐶𜎦 	ta-k-me  
 𒋫𒀝𒈨 ta-ak-me;  
