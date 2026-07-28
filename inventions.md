@@ -200,7 +200,7 @@ either worn as necklaces, headdresses, sewn onto clothing or attached to other a
 * 11 ka: Constructed stone monument, **megaliths** – Göbekli Tepe, in Turkey  
 * 11 ka: vat-fulls of **porridge** and **stew**, made from grain coarsely ground and processed on an almost industrial scale ⇨ [gobekli](https://www.nature.com/articles/d41586-021-01681-w)  
 * 11 ka: gobekli 10,000 grinding stones and nearly 650 carved stone platters and vessels, up to 200 litres of liquid  
-* 10 ka: 90m²+80m²Terrazzo **concrete** lime mortar plaster at 850°C @ Taštepler & Kfar HaHoresh  polished @ Çayönü
+* 10 ka: 90m²+80m²Terrazzo **concrete** lime mortar plaster at 850°C @ Taštepler & Kfar HaHoresh  
 * 10000 BC: [fig](https://en.wikipedia.org/wiki/Domestication_of_Ficus_carica) domestication! 𓈒 𓆳 𓇭  
 * 9700 BC Khiam worship of the Woman and the Bull  
 * ? ka: Sultanian replaced Khiam microliths by **bifacial* core knapped stone** tools: appearance of **axes** and [adzes](https://en.wikipedia.org/api/rest_v1/page/mobile-html/Adze).  
@@ -218,7 +218,8 @@ either worn as necklaces, headdresses, sewn onto clothing or attached to other a
 * 9000 BC-7000 BC: Domestication of rice in China  
 * 8500 BC: **millet** 米 cultivation 南庄头 Nánzhuāngtóu (& pottery)  
 * 8500 BC: **corral** 𓊖 pen 𓊪 Ain Ghazal for captured [[capre]] 𓃶 𓃙  󳧓 󳧔 < desert kites, fences, closures
-* 8500 BC — Cold-hammered native copper — Çayönü (SE Türkiye)
+* 8500 BC — Cold-hammered native copper: awl 𒀭 𒈾 𐀏𐀒 — Çayönü (SE Türkiye) 𓌢 Twins woven cloth >100 skulls
+* 8500 BC: grill plan architecture, polished lime plaster floor@Çayönü pig 𒂄 𓃟 & 𓇣 𒀾  Mount Karaca Dağ
 * 8000 BC — Copper chisel-axes — Gre Fılla (Upper Tigris, SE Türkiye)
 * 8000 BC: polished granite and [alabaster jars](https://en.wikipedia.org/wiki/Pre-Pottery_Neolithic_B) (in Near East before pottery)  
 * 8000 BC: [Gesher](https://en.wikipedia.org/wiki/Gesher_(archaeological_site)) basalt axes and various other tools, exported  

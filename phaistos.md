@@ -12,13 +12,21 @@ Linear CY [[Cypro-Minoan]] 1550 – 1050 BC (THIS!) ≠
 "Iouktas libation formula inscription" 8 words, 6 match
 
 𐇕𐇲𐇯𐇶𐇰 | 𐇑𐇘𐇪𐇐 | 𐇬𐇳𐇖𐇗𐇽 | 𐇬𐇗𐇜 | 𐇬𐇼𐇖𐇽 | 𐇥𐇬𐇳𐇖𐇗𐇽 | 𐇪𐇱𐇦𐇨 | 𐇖𐇡𐇲 | 𐇖𐇼𐇖𐇽 | 𐇖𐇦𐇡𐇧 | 𐇥𐇬𐇳𐇖𐇗𐇽 | 𐇘𐇭𐇶𐇡𐇖
-𐇑 𐇘 𐇪 𐇐  |  𐇬 𐇳 𐇖 𐇗𐇽   |  𐇬 𐇗 𐇜   |   𐇬 𐇼 𐇖𐇽   | 𐇥 𐇬 𐇳 𐇖 𐇗𐇽    |  𐇪 𐇱 𐇦 𐇨   |  𐇖 𐇡 𐇲  |  𐇖 𐇼 𐇖𐇽   |  𐇖 𐇡 𐇲 | 𐇥 𐇬 𐇳 𐇖 𐇗𐇽    
+𐇑 𐇘 𐇪 𐇐  |  𐇬 𐇳 𐇖 𐇗𐇽   |  𐇬 𐇗 𐇜   |   𐇬 𐇼 𐇖𐇽   | 𐇥 𐇬 𐇳 𐇖 𐇗𐇽    |  𐇪 𐇱 𐇦 𐇨   |  𐇖 𐇡 𐇲  |  𐇖 𐇼 𐇖𐇽   |  𐇖 𐇦 𐇡 𐇧 | 𐇥 𐇬 𐇳 𐇖 𐇗𐇽    
 i-𐇘-wi-jeʳ  | ʰau-ni-ti-noʳ au-no-pa au-ndi-tiʳ 𐇥-au-ni-ti-noʳ wa-pi-naᵐwa ti-ru-te ti-nd-tri ti-na-ru-he ʰau-ni-ti-noʳ 
 i-301-wa-ja/e | ʰau-...                  jaᵘ-di-ki-to                       i-pi-na-ma si-ru-te ta-na-ra te-ti-u       ta-na-te i-da
 𐘚 ᴴI 𐙕 𐘮 WA 𐘱 JA            𐘱 JA 𐘆 DI 𐘸 KI 𐘹 TU        𐘚 ᴴI 𐘢 PI 𐘅 NA 𐙁 MA (󲎘)
 A-TA-I-*301-WA-JA              · JA-DI-KI-TU · ... ...       · I-PI-NA-MA · SI-RU-TE · TA-NA-RA TE-U-TI-NU · I[-DA]
 missing JA-SA-SA-RA-ME · U-NA-KA-NA-SI from full libation formula in Linear A: IOZa2 (Iouktas)  
 A-TA-I-*301-WA-JA · JA-DI-KI-TU · JA-SA-SA-RA-ME · U-NA-KA-NA-SI · I-PI-NA-MA · SI-RU-TE · TA-NA-RA-TE-U-TI-NU · I
+# Libation
+IOZa 2 + APZa 2  𐇕𐇲𐇯𐇶𐇰 ≈ 𐘇𐘳 prelude?
+𐘇𐘳𐘚𐙕𐘮𐘱 𐄁 𐘱𐘆𐘸𐘹 𐘹 𐄁 𐘱𐘞𐘞𐘴 𐝫 𐘋 𐄁 𐘉𐘅𐘾𐘅 𐝫 𐘅𐘤 𐄁 𐘚𐘢𐘅𐙁 𐄁 | 𐘤𐘘𐘃 𐄁 𐘳𐘅𐘴𐘃𐘉𐘠𐘯 𐄁 𐘚𐙂𐘰𐘅𐘹𐘅𐘃 𐝫 | 𐝫 𐘢𐘻𐘅𐘃 𐄁 𐘚𐘅𐘱𐘙𐘳 𐝫 𐄁 𐝫 𐘌 
+a-ta-i-A301-wa-ja  ja-di-ki-tu AB69  ja-sa-sa-ra 𐝫 me  u-na-ka-na 𐝫 na-si i-pi-na-ma  | si-ru-te  ta-na-ra-te-u-ti-nu  
+i-ku-pa₃-na-tu-na-te 𐝫 | 𐝫 pi-mi-na-te  i-na-ja-re-ta 𐝫  𐝫 •qa   
+
+
+
 
 𐇑 𐘚 𐀂 I "I" yo [[ego]] ipso (I myself)
 𐙕 A301 •nawaya “to dwell.”
@@ -50,7 +58,7 @@ Cretan
 𐇢 𐘞 SA 𐘀 DA in da-ma-te    𓆱 ast zweig vs  𐇥   •your will
 𐇥 2 •bi/twi vs 𐇢 𐘞 SA zo 𐇰 󲊐 󲊑 𐇥 salmon ≈  𐘞 SA in sesame <> 𐀿 zo 𐘎 ZO  
 𐇥 2 •bi/duo => 𐇥-au-ni-ti-noʳ  bonitor / donitor  ? <> 𓄋 𓊪 𓏲 𓏏 𓏴 apart ?
-𐇥 𐰲	EC @ Turk
+𐇥 𐰲 EC @ Turk vs 𐇢 𐘞 SA
 𐇩 𔒂 	sú ceras [[horn]]  𓈎 𓋴 𓌟 𓄏 𓄋 •ʳja 𐀍jo -os in Linear-B ≠ evil snake
 𐇼 𐘽 •wr 𔕐𔕑 ᵛIAʳ 𓈘 way weir 𓍯𓄿𓏏𓈐  𐀞 pa path pons 𒿲 pe 𒾙 po 𐠟 pe ob heb bi 2 [[water]]
 𐇼 𐘽 𜎏 𜎎 so/mo  𐇼 𐘽 di 2 ≈ 𐀇 di in KN H071
@@ -61,8 +69,8 @@ Cretan
 𐇺 󲇞 󲅝 𜐙 li 𐊣 Λ deLata 𔖢 su/δuʳ  𒊩 𒉡 nu?  𐇺  ta?
 𐇡 󲃛 ṯc Eck 𒌋 & corner 𓊋 󲁂 𒆬 ≈ 𒌋𒍝 χρύσε 𓐍 𓋴 [[𓋞]]     [[𒋁]] [[𒂅]] [[𓂝]]   
 𐇡 qr/kr in 𓈎 𓈖 𓃀 𓏏 𓊋 <> 𓐍 𓂝 𓅱 𓂧 𓊋 𓏛 
-𐇡 ruᵍ 𓂝 right arᵐ 𐘴 RA in     𐙛 SI 𐘘 RU 𐘃 TE 𐀯 ≈ si 𐀬 ru 𐀳 te ≈  𐇖 ti 𐇡 ru 𐇲 te   <>  𓌻 𓂋 𓂋 𓏏 𓊋 
-𐇡 ruᵍ 𓂝 right arᵐ 𐘴 RA in     𐘳 TA 𐘅 NA 𐘘 RU 𐘃 TE ≈   𐀴 ti 𐀙 na 𐀬 ru 𐀁 ʰe  ≈  𐇖 ti 𐇦 na 𐇡 ru 𐇧 ᵇhe
+𐇡 ruᵍ 𒦕 RU 𒊒 RU  𓂝 right arᵐ 𐘴 RA in     𐙛 SI 𐘘 RU 𐘃 TE 𐀯 ≈ si 𐀬 ru 𐀳 te ≈  𐇖 ti 𐇡 ru 𐇲 te   <>  𓌻 𓂋 𓂋 𓏏 𓊋 
+𐇡 ruᵍ 𒦕 RU 𒊒 RU  𓂝 right arᵐ 𐘴 RA in     𐘳 TA 𐘅 NA 𐘘 RU 𐘃 TE ≈   𐀴 ti 𐀙 na 𐀬 ru 𐀁 ʰe  ≈  𐇖 ti 𐇦 na 𐇡 ru 𐇧 ᵇhe
 𐇭 󲁦 mi 𔒅 𔒄 ma  𔑺	µbø vs 𐇬 󲃼 
 𐇝 󲃊 ta 𐘳 TA 𐀲 ta [[dual]]  󲏆 𓏏𓏏 𓈋  𔕡 haₓ 󲁆 ja 	vs 𐇖 :
 𐇖 𓏏 tit 𐘠 TI 𐀴 ti  / 𐇖 𓏡 𓊪 boob / bottle / pot π.t? vs 𐇝 

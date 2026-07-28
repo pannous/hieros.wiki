@@ -273,11 +273,11 @@ Cypriotic correspondences (direct/abstraction)
 𐠞 pa 𐘂 PA 𐀞 pa  
 𐠩 se 𐘈 SE 𐀮 se  
 𐠒 	lo 𐝁 𐘁 LO = 𐝁 𐘁 RO = 𐀫 ro/lo (maybe the size differentiated between LO and RO ?)  
-𐠡 po 𐘊 PO 𐀡 po 𐤐 pe •Pfote! position?  
-𐠙 na	𐀙 na  
-𐠚 ne  𐀝 nu  
-𐠰 do 𐠰 to 𐘄 TO 𐀵 to  
-𐠯 ti 𐀴 ti  
+𐠡 po 𐘊 PO 𐀡 po 𐤐 pe 𜑾 𜑿 pa	
+𐠙 na	𐀙 na 𐘅 na 𐇦 na 𔕶 ná 𔕵 NEG₃ 𔕴 𒉡 no
+𐠚 ne  𐀝 nu 𐘯	 NU  𐘰 •NO 	𒉈 𐘗 NE  
+𐠰 do 𐠰 to 𐘄 TO 𐀵 to
+𐠯 ti 𐀴 ti 𐘠 TI 𐘎 ZO
 𐠨 sa 𐀭 sa 𐘞 SA ⇔ 𐘠 TI  
 𐠯 di 𐘠 TI 𐀴 ti top 𐘎 ZO 𐀿 zo sûr  
 𐠮 de	𐠮 te •teu 𐘹 TU түбән tübän tumble down(wards) 𐌰𐌻𐌰𐌸 dalaþ! تَحْت taḥt Czech: dolů nieder ni.dur Latin: deorsum  
@@ -345,7 +345,7 @@ A B CG D E F GZ H I JT K L M NX OW P Xu R S ps T Y V W X Y Z
 0 𐀊 Zero 𐀏𐀤𐃏𓊖𓐍Θ 𐀿 zo 𐀼 za 0+ NIX 𐀛 𐀙 𐀚 𐀝 𐀖  
 1 𐀫 Proto 𐀀 A 𐀄? 𐘠 Viana, Ella, Femme 𐀀 uMa  
 2 𐀞 Bi 𐀅 Di 𐀵 Tu 𐀴 𐁄 dval 𐀁𐀠 Epi  TER⇨POR 𐀷  
-3 𐀳 Ter 𐀴 𐀲 𐀇 𐂷 Tree 𐀀 Mwood 𐀦 qo® 𐀽 ze®  𐀉 𐀂  
+3 𐀳 Ter 𐀴 𐀲 𐀇 𐘃 TE 𐇲 te 𐠯 ti 𐂷 Tree 𐀀 Mwood 𐀦 qo® 𐀽 ze®  𐀉 𐀂  
 4 𐀑 QVTetra 𐀲 𐀯 𐀏𐀤𐃏𓊖𓐍  
 
 

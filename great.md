@@ -123,3 +123,7 @@ abigal  [FUNCTIONARY]  𒀀𒁉𒃲;𒀀𒉈𒀀𒃲;𒀀𒁉𒅅;𒀉𒁉𒅅  
 𓆐 γυρῖνος gurînos ≈ [[grand]] 10000
 
 𒄀𒆸 gi-rin green, grand, luxurious
+
+𐀡𐀵𐙂𐘁 po-to-ku-ro panta kuro 𓎟 "grand total" 𓇼 𓄥 / 𓋬 𓄥
+𐙂𐘁 ku-roˢ  kuro “gross”  / [[total]] see 𒌦 >  𒄥 ∼ 𒄨 ≈ 𒆗 𒉣  
+𐀑𐘁 ki-roˢ “kurz” shortfall, deficit

@@ -13,8 +13,8 @@ D-	𐘀	DA	𐘦	DE	𐘆	DI 	𐚋•DO	𐚩	DU₂
 J-	𐘱	JA	𐘧	JE	𐙎	•JI	𐙽•JO	𐙏•JU  
 K-	𐘾	KA	𐘥	KE	𐘸	KI 	𐘺	KO	𐙂	KU  
 M	𐙁	MA	𐘋	ME	𐘻	MI 	𐙗•MO	𐘕	MU 
-N-	𐘅	NA	𐘗	NE!	𐘝	NI 	𐘩	nwa	𐘯	NU  
-P-	𐘂	PA	𐙠•PE	𐘢	PI 	𐘊	PO	𐘫	PU  
+N-	𐘅	NA	𐘗	NE!	𐘝	NI 	𐘩	nwa 	𐘯	NU   𐘰 •NOᵖ
+P-	𐘂	PA	𐙠•PE	𐘢	PI 	𐘊	PO	𐘫	PU   𐘰 PA₃ paⁿ
 Q-	𐘌	QA	𐘿	QE	𐘏	QI 	𐙴	•QO	/QU  
 R-	𐘴	RA	𐘙	RE	𐘬𐚌•RI 	𐘁	RO	𐘘	RU  
 S-	𐘞	SA	𐘈	SE	𐘤≈𐙛•SI	𐙰•SO	𐘲	SU  
@@ -39,8 +39,41 @@ z-	𐀼	za 	𐀽	ze 	𐀿	zo		𐁙	zu
 
 R/L S/Š P/B C/Z series are collapsed W≈V≈F  
 
-𐙂𐘁 KU-RO ≠ 𐝁 kuro 𓎟 [[total]] only deciphered word, see there 𒌦 >  𒄥 ∼ 𒄨 ≈ 𒆗 𒉣  
+# Libation
+IOZa 2 + APZa 2  [[phaistos]] 𐇕𐇲𐇯𐇶𐇰 ≈ 𐘇𐘳 prelude?
+
+𐇑 𐇘 𐇪 𐇐  |  𐇬 𐇳 𐇖 𐇗𐇽   |  𐇬 𐇗 𐇜   |   𐇬 𐇼 𐇖𐇽   | 𐇥 𐇬 𐇳 𐇖 𐇗𐇽    |  𐇪 𐇱 𐇦 𐇨   |  𐇖 𐇡 𐇲  |  𐇖 𐇼 𐇖𐇽   |  𐇖 𐇡 𐇲 | 𐇥 𐇬 𐇳 𐇖 𐇗𐇽    
+i-𐇘-wi-jeʳ  | ʰau-ni-ti-noʳ au-no-pa au-ndi-tiʳ 𐇥-au-ni-ti-noʳ wa-pi-naᵐwa ti-ru-te ti-nd-tri ti-na-ru-he 𐇥-ʰau-ni-ti-noʳ 
+𐘚 𐙕 𐘮 𐘱 𐄁 𐘱 𐘆 𐘸 𐘹    𐘹 𐄁 𐘱 𐘞 𐘞 𐘴  𐝫 𐘋 𐄁  𐘉 𐘅 𐘾 𐘅 𐝫          𐘅 𐘤 𐄁 𐘚 𐘢 𐘅 𐙁 𐄁 | 𐘤 𐘘 𐘃 𐄁 𐘳 𐘅 𐘴 𐘃 𐘉 𐘠 𐘯 𐄁 𐘚 𐙂 𐘰 𐘅 𐘹 𐘅 𐘃
+i-𐙕-wa-ja 𐄁 jaᵘ-di-ki-tu 𐘹  ja-sa-sa-ra 𐝫 me  u-na-ka-na 𐝫 na-si i-pi-na-ma  | si-ru-te  ta-na-ra-te-u-ti-nu  i-ku-pa₃-na-tu-na-te
+
+𐘚 𐙕 𐘮 𐘱 i-𐙕-wa-ja ≈  𐇑 𐇘 𐇪 𐇐 i-𐇘-wi-jeʳ
+𐘚 𐘢 𐘅 𐙁 i-pi-na-ma   𐇪 𐇱 𐇦 𐇨  wa-pi-na-wa
+𐘤 𐘘 𐘃 si-ru-te ≈ 𐇖 𐇡 𐇲 ti-ru-te
+𐘳 𐘅 𐘴 𐘃 ta-na-ra-te ≈ 𐇖 𐇼 𐇖𐇽 ti-nd-tri 
+𐘳 𐘅 𐘴 𐘃 ta-na-ra-te ≈ 𐇖 𐇦 𐇡 𐇧 ti-na-ru-he
+𐘰 𐘅 𐘹 𐘅 𐘃 pa₃-na-tu-na-te  ≈ 𐇥 𐇬 𐇳 𐇖 𐇗𐇽 ᵖʰau-ni-ti-noʳ 
+𐘋 𐄁  𐘉 𐘅 𐘾 𐘅 ≈ 𐇥 𐇬 𐇳 𐇖 𐇗𐇽 ?
+
+ 𐇬 𐇳 𐇖 𐇗𐇽   |  𐇬 𐇗 𐇜   |   𐇬 𐇼
+ʰau-ni-ti-noʳ au-no-pa au
+ 𐘱 𐘆 𐘸 𐘹   𐘹 𐄁 𐘱 𐘞 𐘞 𐘴  𐝫 𐘋
+jaᵘ-di-ki-tu 𐘹  ja-sa-sa-ra
+
+𐇖 𐇼 𐇖𐇽   |  𐇖 𐇦 𐇡 𐇧 | 𐇥 𐇬 𐇳 𐇖 𐇗𐇽 
+ti-nd-tri ti-na-ru-he ʰau-ni-ti-noʳ 
+𐘳 𐘅 𐘴 𐘃 𐘉 𐘠 𐘯 𐄁 𐘚 𐙂 𐘰 𐘅 𐘹 𐘅 𐘃
+ta-na-ra-te-u-ti-nu  i-ku-pa₃-na-tu-na-te
+
+
+# dictionary
+𐀡𐀵𐙂𐘁 po-to-ku-ro panta kuro 𓎟 "grand total" 𓇼 𓄥 / 𓋬 𓄥
+𐙂𐘁 ku-roˢ  kuro “gross”  / [[total]] see 𒌦 >  𒄥 ∼ 𒄨 ≈ 𒆗 𒉣  
+𐀑𐘁 ki-roˢ “kurz” shortfall, deficit
 𐘺𐘘 ko-ru koru ≈ kuro But without number at end of document 
+ku-•nü-nu
+𐀀𐀉 a-du "and, up to"?
+
 𐀓𐀱𐀞	ku-su-pa	ξύμπαν > σύμπαν	whole  (co)sympan  
 𐘞𐘽 sa-ra₂  before quantity (lists) 𐘞𐘽 𐙉 𐄋  𐘞𐘽 𐙗 𐄊 
 𐘞𐘘 𐄑 sa-ru (mostly 20;) / 𐘾𐘞𐘘 𐄌
@@ -104,11 +137,17 @@ Linear-A sign list | Linear-B after devider  :
 𐁔 𐘨 •KR χρυσ  
 𐙛 •ŠI ≈ 𐀯 si ≈ 𐘤 SI  
 𐙛 ⇔ 𐙯·𐘂 •sip  
-𐙯 ⇔ 𐙯·𐙫 𐘢 PI 𐀠 pi  
+𐙯 ⇔ 𐙯·𐙫 𐘢 PI 𐀠 pi   𐙯 𐘢 𐙛 𐜠 𐙈 𐜣	| 𐀠 𐀯 𐁄 𐃝 𐂪 𐂫 𓋳  𐃸 𔘮  
+𐘢 = 𐇱 pi in  𐘚 𐘢 𐘅 𐙁 i-pi-na-ma ≈ 𐇪 𐇱 𐇦 𐇨  wa-pi-na-wa
+𐘅 = 𐇦 na  in  𐘚 𐘢 𐘅 𐙁 i-pi-na-ma ≈ 𐇪 𐇱 𐇦 𐇨  wa-pi-na-wa
+𐘅 = 𐀙 na 𐠙 na 
+𐙁 ≈ 𐇨 ma ≈ wa •marine boat ^^
+
 𐙯 ⇔ 𐀴 ti 𓏏 t  
 𐘐 OVISf ewe αἶγες? ⲱⲛϧ? sheep capre?  ⇔  𐘏 qi∼goat | 𐘑 bock  | 𐚽 she-goat| 𐘏 qi ∼ 𐘕 cattle  
 
-𐘬 DU dude ⇔ 𐂁 𐂩 ?  
+𐘬 DU dude 𐀪 ri ⇔ 𐂁 𐂩 ?  
+𐙗•MO ≈ 𐀗 mo manu NOT used as syllable! no other mo- either
 
 prefix and suffix signs are ignored since they may be [[determinant]]s  
 Other signs which do not appear within known words yet but fit the matrix nicely:  
@@ -182,7 +221,7 @@ Many animal [[gender]] series are identical to [[Linear-B]] :
 # dictionary
 The [dictionary](https://github.com/pannous/hieros/blob/master/dicts/Linear-A.tsv) gives very little to work with https://lineara.xyz/ but the entries on top are:  
 𐘇𐘬 		AⁿDU	andu andro 𐀪  
-𐘾 𐘂 		KA-PA	𐀏𐀡 ka-po καρπός karpós	"fruit" ⇔ 𐚰𐘾𐘁𐘰 KA-RO-PA₃  
+𐘾𐘂 		KA-PA	𐀏𐀡 ka-po καρπός karpós	"fruit" ⇔ 𐚰𐘾𐘁𐘰 KA-RO-PA₃  
 𐘻𐘯𐘃 		MI-NU-TE minute ≈ manu 𐘻 established as hand 𐀗 moⁿ PIE √mon-u- manu-  
 𐘂𐘳𐘗 		PA-TA-NE	potane ⇔ 𐀡𐀴𐀛𐀊 πότνια potinia 'mistress'  
 𐘇𐘳𐘚𐙕𐘮𐘱 AⁿTA HI-𐙕-WA anta hierwa ( 𐘚 𐀂 ἱερεύς ἱερός ἅγιος ὑγιός hágio hugió 𓎛 𓂓 𓄿 𓀁 𓏪 𓋾 )  
@@ -605,6 +644,7 @@ Prefix
 𐘸 KI 𐀑 ki 𐘍·𐚠 ⇔ 𓋹 𓈖 𓐍  𐘹 TU  
 
 # Dictionary Lexical Words
+
 𐙂𐘁 ku-ro 𐙂𐝁  "total, debit/credit?" difference≠0 => have,had,give,gave,expected,expecting  
 
 𐙁𐘳 ma-ta mother/mount  

@@ -54,3 +54,7 @@ other words for small:
 buru5ḪU ḪU.ĝu10 hu.mu-dal-dal 
 𒉅𒄷 𒄷𒈬 𒄷𒈬𒊑𒊑      
 My small birds and fowl have flown away 
+
+𐀡𐀵𐙂𐘁 po-to-ku-ro panta kuro 𓎟 "grand total" 𓇼 𓄥 / 𓋬 𓄥
+𐙂𐘁 ku-roˢ  kuro “gross”  / [[total]] see 𒌦 >  𒄥 ∼ 𒄨 ≈ 𒆗 𒉣  
+𐀑𐘁 ki-roˢ “kurz” shortfall, deficit

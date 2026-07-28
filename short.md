@@ -44,3 +44,7 @@ short ⇔ shrew : [[mouse]] micra 𓈖𓐍𓅪 minuscule [[small]]
 ?𒆪𒊒 	mak-ku-ru Micker √micro +++
 ?𒆪𒊒 	dwarf, short (person) 
 𒆪𒆪;𒆪𒆪𒆪	eh₃; ehehhe	cripple, dwarf	kur*pol*  korrigan  ка́рлік kárlik کوتوله kutule kurcaci
+
+𐀡𐀵𐙂𐘁 po-to-ku-ro panta kuro 𓎟 "grand total" 𓇼 𓄥 / 𓋬 𓄥
+𐙂𐘁 ku-roˢ  kuro “gross”  / [[total]] see 𒌦 >  𒄥 ∼ 𒄨 ≈ 𒆗 𒉣  
+𐀑𐘁 ki-roˢ “kurz” shortfall, deficit

@@ -15,3 +15,7 @@ see [[KUR]]
 
 𓈎 𓂋 𓏏 𓂂 | depression, hollow place | Grotte  
 𓈎 𓂋 𓂋 𓏏 𓂂 | cavity | խորշ xorš חור khor соҡор carved > cavity < cor.dug 𒋛𒅗;𒇂;𒇄 soqor +++  
+
+𐀡𐀵𐙂𐘁 po-to-ku-ro panta kuro 𓎟 "grand total" 𓇼 𓄥 / 𓋬 𓄥
+𐙂𐘁 ku-roˢ  kuro “gross”  / [[total]] see 𒌦 >  𒄥 ∼ 𒄨 ≈ 𒆗 𒉣  
+𐀑𐘁 ki-roˢ “kurz” shortfall, deficit
