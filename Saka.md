@@ -6,7 +6,7 @@ PIE ethnonym, maybe as illdefined as Tartar
 
 
 Saka < Massa[[getae]] < Ma.sanktae [𓋹](𓋹)  
-[Saka](Saka) = Sakae [[𓐠]]𓎼𓋴𓎡𓈙 sꜣgskš / ghasaks !!!  
+[Saka](Saka) = Sakae 𓐠𓎼𓋴𓎡𓈙 sꜣgskš / ghasaks kazakh !!! 𓐠 
 𐎧𐏁𐏂 Xšāça 'The Empire' Achaemenid/[[Persian]] Empire  
 [Saka](Saka) = शक Śaka ساکا Σάκαι Sákai Sacae 塞 *Sək* Sāi  
 [Saxon](Saxen)s  
@@ -19,6 +19,7 @@ Saka: Cossack Kosak @ Kasachstan [[𒌨]]𒊕 KaSag = [[Hero]]
 [Tagar](https://en.wikipedia.org/wiki/Tagar_culture) culture  
 ⇔ Turk Tartar (formerly loconyms with different ethnie)  
 
+𐎿𐎢𐎥𐎭𐎶 Sugdam Sogdiana ≈ Scythia
 Sug 肅 Symbol omnipresent in Soghdian/BMCA/[oxus](Oxus) ⇔ [Gansu](https://en.wikipedia.org/wiki/Gansu) province !!  
 Sug 肅 ⇔ Silk road  
 
@@ -26,3 +27,6 @@ Sug 肅 ⇔ Silk road
 
 𓊃 𓈙 𓈖 𓆸   | flower | Susan™ > schön  𒅔𒁍 ≈ 𓇬 𓈖 𓃀  
 𓊃 𓈙 𓈖 𓆸   |  flower | •Susank seseg зезаг сәскә säskä çiçək сэсэг zezag чечек čeč̬ek "flower" 𒊺𒉌𓇬𓋹  
+
+𐎿𐎣𐎡𐎲𐎡𐏁 𐏐 𐎫𐎹𐎡𐎹 𐏐 𐎱𐎼 𐏐 𐎿𐎢𐎥𐎭𐎶 
+s-k-i-b-i-š : t-y-i-y : p-r : s-u-g-d-m /Sakaibiš tayaiy para Sugdam/)

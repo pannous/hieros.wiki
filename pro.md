@@ -179,3 +179,7 @@ From Proto-Hellenic *prā́ťťō, from Proto-Indo-European *pr̥h₂-k-yé-ti, 
 𒅁𒊒𒊻𒑑 ip-ru-usᵗva/ma преставам prestavam "cease" ≠ übersteh
 
 𒄯 ᵠur₅ •pore in 𒈠𒄯 µBAᵠur₅ "before"
+
+
+𐎿𐎣𐎡𐎲𐎡𐏁 𐏐 𐎫𐎹𐎡𐎹 𐏐 𐎱𐎼 𐏐 𐎿𐎢𐎥𐎭𐎶 
+s-k-i-b-i-š : t-y-i-y : p-r : s-u-g-d-m /Sakaibiš tayaiy para Sugdam/)

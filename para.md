@@ -24,7 +24,7 @@ to look at
 
 𐀀-𐀢	a-pu	apo- off ab,from a-pi ἁπύ ἀπό ὑπό  
 
-### ubiquitous variants (todo: own article)  
+### ubiquitous variants (todo: own article)
 
 𐀟-𐀩-𐁚	pe-re-*82*  •theonym 'old man' ⇔ πρέσβυς  ⇔ 𐀞-𐀨-𐀍	pa-ra-joold (𐀞-𐀨 pa-ra fore…) ⇔ gero ⇔  
 𐀟-𐀬-𐀯-𐀝-𐀺	pe-ru-si-nu-wo	last years “Vor-Sonnen”  
@@ -35,3 +35,7 @@ to look at
 
 𒉺𒃼𒊭 pa-gàr-ša ⇔ paragon  
 𒉺𒃼𒊭 protect (herself)  
+
+
+𐎿𐎣𐎡𐎲𐎡𐏁 𐏐 𐎫𐎹𐎡𐎹 𐏐 𐎱𐎼 𐏐 𐎿𐎢𐎥𐎭𐎶 
+s-k-i-b-i-š : t-y-i-y : p-r : s-u-g-d-m /Sakaibiš tayaiy para Sugdam/)

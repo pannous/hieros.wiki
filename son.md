@@ -16,7 +16,7 @@ son ∼ zwein ∼ teen [[2]] ≠ [[twin]]  dumu > son
 
 󳈤  
 
-𓅭𓇳 puer ≈ 𐩨' brˢ Bursche ሰ'| brⁿ [[born]] @ [[Halaham]]  "son" parrulo papero Erpel drake
+𓅭𓇳 puer ≈ 𐩨' brˢ Bursche 𐎱𐎢𐏂 puça ሰ'| brⁿ [[born]] @ [[Halaham]]  "son" parrulo papero Erpel drake
 𓅬 הpūr hipūr 𒄭𒁍𒌨 𒅁𒁍𒌨	 hi-pu-ur; ip-pu-ur	"goose"  
 𓅭𓇳 sœur 𒈬𒊒 seḫ-ru swésōr Geschwist  
 𓅭𓇳 son ∼ sun  

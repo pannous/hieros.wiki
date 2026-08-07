@@ -21,6 +21,8 @@ Subaria Assurinum
 
 𐎠𐎰𐎢𐎼𐎠 a-θ-u-r-a /aθurā/ Assyria  
 
+𐎠𐎢𐎼𐎶𐏀𐎭𐎠 Ahuramazda [[Ashur]]  (𐎢 ᵗhūʳ ᶜhūʳ ᶴhūʳ)
+
 𒀀𒄯𒊒     a-ᵍḪAR-RU ≈ Ašur  
 𒀀𒄯𒊒     toponym for Syria and the West, younger child  
 

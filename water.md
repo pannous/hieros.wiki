@@ -298,3 +298,5 @@ adag  [RAFT]  𒄀𒀀𒁖  gi ʷa-dag ᠠᡩᠠ ada "water raft" 𒀀𒁖 ba.da
 𒆬 𒈹𒁲          𒀀𒅆 𒂊𒉈 𒁀𒋁𒋁
 kug dinana-ke4 er2  e-ne   ba-ce8-ce8
 But holy Inana cried!
+
+𐎺𐏀𐎼𐎣 vazrka vigor वाज vā́ja, “strength, vigor, energy” <> woke awake

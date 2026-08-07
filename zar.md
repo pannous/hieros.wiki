@@ -50,3 +50,6 @@ Tarḫunz (weather) [[god]]
 
 𓊃 | man, person | sir PIE *suH-* "self" > Lat. suus; ἑ he "him"; Skt. स्व sva "self"; self 
 𓊃 𓂋 𓏲 | officials | srw | Ar. سَيِّد sayyid "lord, sir"; שַׂר sar "prince"; Akk. šarru "king" 
+
+𐏋 𐏐 𐏋  king of kings
+𐏋 xs. xš. xšāyaθiya <> 𐎧𐏁𐏂𐎶 xšaçam zardom

@@ -9,6 +9,8 @@
 
 𒊕 SAĜ •SAKA < •DUKA 𒅗 DUG/KA δ!  
 
+𐎰𐎠𐎫𐎡𐎹 θātiy said declare(d)
+
 # directions
 𒁲𒊑𒁕;𒋾𒊑𒁕;𒋼𒊑𒋫	di-ri-da;ti-riᶜda;te-riᶜta 	dirida	directions, (divine) instruction, order			#têrtu  
 

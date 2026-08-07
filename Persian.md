@@ -24,9 +24,9 @@ YA	𐎹	YA	ƒ? IG/IC/IK ??
 KA	𐎣	K/C	Ca 𐎕 vs 𐎔 pica  
 LA	𐎾	L	↔ 𐎼Ra 𐎎𐎍  
 MA	𐎶 	aM / Ma	Mata𐎶𐎠𐎫𐎠	𐎎𐎍 Lam	MU 𒈬 ≈ 𒀸𒀹𒑋 ≈ 𐎶 ≈ 𒋰𒋰𒐈 ≈ 𒌝 UM ≠ 𒁾 ≈ 𒇹𒐈 ≈ 𒋰𒐈 TAB.L ≈ 𐎫 TA 𒋙𒋰𒐈 𒂖 EL  
-MI	𐎷	Mi?  
-MU	𐎸	Mu?	Khm? 𓆎  
-NA	𐎴	N	N, Na, Nia, Naun vs 𐎡 IN / IL	CN!  
+MI	 	𐎷	Mi?  
+MU	𐎸	Mu?	Khm? 𓆎  mir 𓁹 𓁺 𓁻 𓁼 𓁿 𐎼 RA 𐎽 RU 𐎖 QU Auge
+NA	𐎴	N	N, Na, 二 Nia, Naun vs 𐎡 IN / IL	CN!  
 NU	𐎵	NG	AuGN 𐎓𐎓	NV!  
 PA	𐎱	P	Π 𐎛 Fi vs 𐎺 Va 𐎻Vi vs 𐎳 F PH	∼𐎫pTa !	𐎱𐎫patar 𐎡 I 𓇌 PHAY EE 𐎔𐎀 / zAI 𐎕𐎀  
 KU	𐎤	Qu  
@@ -41,8 +41,8 @@ VI	𐎻	Phi/Ve	Π Pit 𐎈 Pihr?	𐎝
 XA	𐎧	X CS KS	K? 𐎀𐎕za	𐎑  
 YA	𐎹	Y	vs 𐎡 I	𐎇  
 ZA	𐏀	Z 𓊃	Δ δ vs 𐎭 D 	𐎄  
-SHA *ASH* š	𐏁	as, os, us	σ vs ς vs ζ vs -ON -ING !!?!	𐎉  
-SSA	𐏂	*d* 𐎭 !	𐏂𐎶∼dom = -tum 𐎕za	𐎟 Ç  
+SHA	𐏁	Š *ASH*  as, os, us	σ ς ζ  -on -ing	𐎉  
+SSA	𐏂	*Ḏ* 𐎭 DA 	𐏂𐎶∼dom = -tum 𐎕za	𐎟 Ç  𐏁 š
 
 Persis (Fars province?) attested in Assyrian sources since the third millennium B.C.E. under the form:  
 𒈥𒄩𒅆𒆠 Parhasi 𒁀𒊏𒄴𒋧𒆠 = 𒁀𒊏𒄴𒋳𒆠 Parahšum 'polity east of Elam' 𐎱𐎠𐎼𐎿 Pârsa Fars@Persis/Persia  

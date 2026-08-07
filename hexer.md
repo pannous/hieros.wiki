@@ -16,6 +16,9 @@ PIE √H4eğ- ‘mener, guider’ (a well-established root)
 
 𓉔 𓎡 𓄿 | magic | ḥkꜣ | Ar. حِكْمَة ḥikma "wisdom"; חֲכָמָה ḥoḵmā; μαγεία mageía; Pers. حکمت ḥekmat 
 
+अभिचार abhicāraᶠ "witchcraft"
+
+𒆠𒅖𒁉 ki-iš-pí kišpíᵐ כְּשָׁפִים kshafím "witchcraft"
 
 𒇽𒅗𒅗𒈠 lu'HeKa man? 囗囗魅 he/kou mèi "magical expert"  
 
@@ -41,3 +44,5 @@ PIE √H4eğ- ‘mener, guider’ (a well-established root)
 𒀀𒅆𒁍 	magician, sorcerer  
 
 𐏃𐎧𐎠𐎶𐎴𐎡𐏁 (Haxāmaniš) Achaemenes 'old men' ⇔ Magi  
+
+ կախարդություն kaxardutʻyun Hexertum
