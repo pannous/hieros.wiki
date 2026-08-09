@@ -1,4 +1,4 @@
-𓅓 𴂫 [[𒄷]] mušen Musen 󲎘 ma 𝈤   ṃ ḿ ṁ m̥
+𓅓 𴂫 [[𒄷]] mušen Musen 󲎘 ma 𝈤   ṃ ḿ ṁ m̥ מ ם  
 [[𓅓]] [[𓆲]] 𓅱 ?  
 [[𓐝]] #M ≈ ⵎ M @ Berber  
 [[𓐝]] #M imper… mǣre mere (border, part)  
@@ -13,11 +13,11 @@
 [[𓏠]] [[main]]  
 [[𒈹]] M mim₂  
 [[𓏶]] mark  
-[[𓇇]] #mḥw marshes "Lower Egypt" 𓎔 𓏏 North 
-[[𓎔]] [[𓎕]] [[𓄞]] 𓎖 𳎔  measure "cubit"
+[[𓇇]] #mḥw marshes "Lower Egypt" 𓎔 𓏏 North  
+[[𓎔]] [[𓎕]] [[𓄞]] 𓎖 𳎔  measure "cubit"  
 
 
-𐦨 ≠ 𐦯 ∑ sum
+𐦨 ≠ 𐦯 ∑ sum  
 
 m- 𐀔 ma 𐀕 me 𐀖 mi 𐀗 mo 𐀘 mu  
 

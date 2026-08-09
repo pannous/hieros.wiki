@@ -1,18 +1,20 @@
-𓋏 Ba’at Bat 𓆤  [[𒂗]] ∼ 𒉺𒋼𒋛𒃻 Patesi 
+𓋏 Ba’at Bat 𓆤  [[𒂗]] ∼ 𒉺𒋼𒋛𒃻 Patesi  
 
-𓋏 Ba’at Belet beloved belived Belit Polit- 𓅒 𓆥 paladin @ Palace 
+𓋏 Ba’at Belet beloved belived Belit Polit- 𓅒 𓆥 paladin @ Palace  
 
-𒁄 BAL / PAL palî palê "rule, reign" @ Baal 
+𒁄 BAL / PAL palî palê "rule, reign" @ Baal  
 
-𒉈 BIL ≈ Bel / Baal in 𒉈𒉿𒄩𒋾 bel piˡḫa-ti polit-commisioner
+𒉈 BIL ≈ Bel / Baal in 𒉈𒉿𒄩𒋾 bel piˡḫa-ti polit-commisioner  
 
-𒁈 BÁRA Führer "Barak" 𓏏 𓆤 debora •ba[sil](sultan)  𒉆𒁈   bir₅barag  royalty  π.regal <> מלוכה meluchá 𒉆𒈗
-𒁈 BÁRA Balik 𒈗 велик 𒉆𒃲 greatness  bir₅gal बड़ा baṛāī <>  Berg كبر kiber
+𒁁𒂖 be-el bēl bearer, owner  
 
-𓉞 Hathor ⇔ Bat ⇔ 𓉔 Balat B‘LT 𓉧 
+𒁈 BÁRA Führer "Barak" 𓏏 𓆤 debora •ba[sil](sultan)  𒉆𒁈   bir₅barag  royalty  π.regal ⇔ מלוכה meluchá 𒉆𒈗  
+𒁈 BÁRA Balik 𒈗 велик 𒉆𒃲 greatness  bir₅gal बड़ा baṛāī ⇔  Berg كبر kiber  
+
+𓉞 Hathor ⇔ Bat ⇔ 𓉔 Balat B‘LT 𓉧  
 "The Semites writing these [[Alphabet]] texts (on a sphinx) appear to equate Hathor with their goddess, Ba‘alat."  
 
-𓂸 phallus => 𒉢	 pil₆	 “male”  𒁀𒇷𒈾	ba-li-na balina 
+𓂸 phallus => 𒉢	 pil₆	 “male”  𒁀𒇷𒈾	ba-li-na balina  
 
 𒀭𒂗 𒌑 𒀭𒃽𒐊 Bēl and Bēltija  
 

@@ -43,3 +43,7 @@
 
 𒀭𒂍𒅎𒈨 dé-im-me deem, deify, hail  
 𒌤𒅎𒈨 dé-im-me deem, deify, hail  
+
+𒋳𒈠 𒁕𒀀𒀀𒉡𒌝 𒁲𒉆 𒄿𒁲𒅔  
+šum-ma daʸa-a-nu-um di-nam i-di-in  
+If a judge adjudicated a decision,  

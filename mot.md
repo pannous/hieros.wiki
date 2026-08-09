@@ -1,19 +1,21 @@
 [[𓌃]] 𓂧 #MD מדע MATTER™ mot/mythos/word MWD￫WRT mówić  
-𓌃 𴄝 מלתא melthā meltho "word" < [[mund]] [[mind]] 
+𓌃 𴄝 מלתא melthā meltho "word" < [[mund]] [[mind]]  
 𓌃 עמוד ʿamud column, pillar  
 
-𓌳 𓂧 𓅱 | words, speech | #mdw Akk. amātu "word"; Ar. مَدَحَ madaḥa "to praise (with words)"  מִלָּה millā "word"; 
-𓌳 𓂧 𓅱 | words, speech | motto < mantra μῦθος mûthos mythos
+𓌳 𓂧 𓅱 | words, speech | #mdw Akk. amātu "word"; Ar. مَدَحَ madaḥa "to praise (with words)"  מִלָּה millā "word";  
+𓌳 𓂧 𓅱 | words, speech | motto < mantra μῦθος mûthos mythos  
 
-# word
-𒆀 mu13 𒅲 mu7 𒅗 INIM #awātum  كلمة kilma™
-𒀀𒉿𒌈  a-wa-tum awātum a'word
+# word  
+𒆀 mu13 𒅲 mu7 𒅗 INIM #awātum  كلمة kilma™  
+𒀀𒉿𒌈  a-wa-tum awātum a'word  
 𒀀𒉿𒀀𒀜 a-wa-a-at a' word  
 𒀀𒉿𒀀𒀜 mu-wa-a-at mot  
 𒀀𒉿𒀀𒀜 command  
 
-𒌋𒁵𒉈𒂁𒆪 	u-mun-ne-duk-ku
-𒌋𒁵𒉈𒂁𒆪 	letter
+𒈬𒌦𒁺𒂊 mu-un-du₁₁-e "spoke"  
+
+𒌋𒁵𒉈𒂁𒆪 	u-mun-ne-duk-ku  
+𒌋𒁵𒉈𒂁𒆪 	letter  
 
 mot < mond "say, tell!" ⇔ ment 𓄣 mind  
 𒀀 𒆳 ᵠamat pheme™  
@@ -25,7 +27,7 @@ mot < mond "say, tell!" ⇔ ment 𓄣 mind
 
 𓅓 𓆓 𓂧 motto ⇔ mi[[dice]] “as one says”  
 
-𒈨  ≈ 𓄓  мез mez me.zu₂ 𒈨𒅗 in 𒅴 миц mic mihi "tongue" <> 𓌃 mot mund
+𒈨  ≈ 𓄓  мез mez me.zu₂ 𒈨𒅗 in 𒅴 миц mic mihi "tongue" ⇔ 𓌃 mot mund  
 
 𒌝𒈠 ᵠumma pheme  
 𒌝𒈠 woman ⇔ gymna  
@@ -45,14 +47,14 @@ mot < mond "say, tell!" ⇔ ment 𓄣 mind
 → Persian: مَثَل (masal)  
 → Uyghur: مەسەل (mesel)  
 
-𓌃 𓂧 𓏲 [[tongue]] 
+𓌃 𓂧 𓏲 [[tongue]]  
 
-𓋴 𓆓 𓆑 𓄿 𓅰 𓀁 𓏏 𓂋 𓇋 𓇋 𓏏 𓆵 𓀢 𓅪  𓏥 | oath of allegiance | sacramentum ... 𒈠𒌀 𒈠𒁁 𒈠𒍗
-
-
-𒈠𒌀 ma-mit <> 𓌃 mot
-𒈠𒁁 ᵐoath
+𓋴 𓆓 𓆑 𓄿 𓅰 𓀁 𓏏 𓂋 𓇋 𓇋 𓏏 𓆵 𓀢 𓅪  𓏥 | oath of allegiance | sacramentum ... 𒈠𒌀 𒈠𒁁 𒈠𒍗  
 
 
-𒈬𒈾 𒌤𒂊  mu-na.de2-e draw (water for her)
-𒈬𒈾 𒌤𒂊  mu-na-de2-e draw (𒅗 gu3) words => mund dice "say"
+𒈠𒌀 ma-mit ⇔ 𓌃 mot  
+𒈠𒁁 ᵐoath  
+
+
+𒈬𒈾 𒌤𒂊  mu-na.de2-e draw (water for her)  
+𒈬𒈾 𒌤𒂊  mu-na-de2-e draw (𒅗 gu3) words => mund dice "say"  

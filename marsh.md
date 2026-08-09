@@ -1,4 +1,4 @@
-[[𓇇]] #mḥw marshes "Lower Egypt"
+[[𓇇]] #mḥw marshes "Lower Egypt"  
 
 [[𒀂]] = 𒀀𒍗 A×MUERT marsh  
 [[𒀂]] = 𒀀𒁁 A×BAD AGAM agammum “Äcker,marsh”  
@@ -66,10 +66,17 @@ marsh ⇔ march :
 √moor ἀμαυρόω amauróō darken  
 
 𓅹 ≈ 𓆷 in 𓅹𓈇 "marsh, swamp" ϩⲉⲗⲟⲥ helos 𓈙 জলাহ zolah 沼泽 zhǎozé ճահիճ čahič :  
-𓅹 𓅸 <> 𓄟 ⲙⲁϩⲟⲩⲁⲗ , ⲙⲁϩⲃⲁⲗ 	 m. nest @ marsh
+𓅹 𓅸 ⇔ 𓄟 ⲙⲁϩⲟⲩⲁⲗ , ⲙⲁϩⲃⲁⲗ 	 m. nest @ marsh  
 
-𓆷 𓄿 𓆭 | šꜣyt | dues, taxes | Hebrew מַס mas "tax, tribute"; Berber amazir (tribute) | Afro-Asiatic (Semitic mas)
+𓆷 𓄿 𓆭 | šꜣyt | dues, taxes | Hebrew מַס mas "tax, tribute"; Berber amazir (tribute) | Afro-Asiatic (Semitic mas)  
 
-[[𓈗]] mer̂ga márška “fishing net” 𓈖 @ naut / marsh
+[[𓈗]] mer̂ga márška “fishing net” 𓈖 @ naut / marsh  
 
-𓐛 𓏤 | border | mǣreˢ PIE merǵ  𒈩𒊒 mis-ru  border, boundary 𒈪𒈲 me₂sir boundaries
+𓐛 𓏤 | border | mǣreˢ PIE merǵ  𒈩𒊒 mis-ru  border, boundary 𒈪𒈲 me₂sir boundaries  
+
+
+𒋗𒄩 ŠU.ḪAˢ  заһсч zağsç  
+𒋗𒄩 ŠU.ḪA™ صَيَّاد ṣayyād דייג / דַּיָּג dayág 𓅭  
+𒋗𒄩 µŠU.ḪAʳ ماسیگر masîgir ماہی گِیر māhī gīr مَچھیرا macherā моҳигир mohigir ਮਛੇਰਾ macherā  
+𒋗𒄩 πŠU.ḪAʳ pišuḫaʳ  ψαρού  
+𒋗𒄩 fisher(man)  

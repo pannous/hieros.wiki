@@ -166,3 +166,8 @@ guerre < courir •𓐍𓂻 < [[circle]]
 
 𒅅𒆠𒊒 ik-ki-ru  
 𒅅𒆠𒊒 revolt, deny, disagree ≈ ärger? √guerre  
+
+
+𒄯𒊏𒀭 ḫar-ra-an heran(gehen)  
+𒄯𒊏𒀭ᵍḫar-ra-an gieren  
+𒄯𒊏𒀭 going / campaign  

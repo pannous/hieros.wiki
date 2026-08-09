@@ -3,16 +3,16 @@
 𒀀 opus #epēšu 𒂊𒉿𒅖  
 𒀀 faire [[𒀝]] AK “act” [[do]] [[make]]  
 
-𓄋 𓊪 𓏲 𓏏 | job | opus (Tale of Sinuhe)
+𓄋 𓊪 𓏲 𓏏 | job | opus (Tale of Sinuhe)  
 
-𒂊 𒉿𒋗 ᵍepēšu 𓐍 𓊪 𓂋 𓂋 𓆣 Käfers ⲥⲓⲡ / ⲥⲉⲣⲫⲱⲧ
-𒂊𒁍𒋙 eʳpuˡšú erbaut / gebaut 
+𒂊 𒉿𒋗 ᵍepēšu 𓐍 𓊪 𓂋 𓂋 𓆣 Käfers ⲥⲓⲡ / ⲥⲉⲣⲫⲱⲧ  
+𒂊𒁍𒋙 eʳpuˡšú erbaut / gebaut  
 
-𒂊𒄫 e-piš [opus](oracc.museum.upenn.edu/rinap/rinap5/sig?☣%40rinap%2Frinap5%25akk%3Ae-peš%3Depēšu[do%2F%2Fperforming]V´N%24epēš)  𓆣 ≈ 🦞 ≈ 𒆨
-𒂊𒉿𒋗 opēšu opus
+𒂊𒄫 e-piš [opus](oracc.museum.upenn.edu/rinap/rinap5/sig?☣%40rinap%2Frinap5%25akk%3Ae-peš%3Depēšu[do%2F%2Fperforming]V´N%24epēš)  𓆣 ≈ 🦞 ≈ 𒆨  
+𒂊𒉿𒋗 opēšu opus  
 𒂊𒉿𒋗  ᵍe-pe-šu build, make, to do  
-𒂊𒉿𒋗 ᵍepēšu 𓐍 𓊪 𓂋 𓂋 𓆣 Käfers ⲥⲓⲡ / ⲥⲉⲣⲫⲱⲧ
-𒂊𒉿𒋗  [[ge]]pose gepass ⇔ ge[[baut]] potentat passiert passiv
+𒂊𒉿𒋗 ᵍepēšu 𓐍 𓊪 𓂋 𓂋 𓆣 Käfers ⲥⲓⲡ / ⲥⲉⲣⲫⲱⲧ  
+𒂊𒉿𒋗  [[ge]]pose gepass ⇔ ge[[baut]] potentat passiert passiv  
 
 𒂊𒁍  e-pu  𒁍 buᵏ bake 𒁍 buˡ “full”  
 𒂊𒁍  to bake, to be thick ⇔ Gebäck bulk  
@@ -24,15 +24,15 @@
 𒂊𒁍𒍑 e-bu-us gebaut (he)built ⇔ opus  
 𒂊𒁍𒊻𒍑 e-bu-us erbaut (he)built 𓊅 𒁶 𓐪  
 
-𒅁 bau opus in 
-𒅁𒍑 ibus2 
-𒅁𒆕 ibdu 
-𒅁𒃻 ibšá (build, settle, make nest)
-𒅁𒃻 ib-ĝar perform 𓁹
+𒅁 bau opus in  
+𒅁𒍑 ibus2  
+𒅁𒆕 ibdu  
+𒅁𒃻 ibšá (build, settle, make nest)  
+𒅁𒃻 ib-ĝar perform 𓁹  
 
 ᵏopus [[𓆣]] schaffe shop opera opfer operation  
 
-# [[𓂡]] opus in
+# [[𓂡]] opus in  
 𓂝 𓍯 𓂡 ha[rob]]ˢ 𒄷𒁍𒌓 ʳḫubut  (ˢ≈𓋴 in 𓂡 opus)  
 
 𓐍 𓈖 𓌰 𓅓 𓋴 𓀙 𓅯 𓏛 𓏥 | mosquito | κώνωψ kṓnōps “mosquito” κουνούπι kounoúpi [[𓌰]]  
@@ -56,7 +56,7 @@ baculum (“staff”), Latvian bakstît (“to poke”), Ancient Greek βάκτ�
 ⇔ faz potentat fait effekt able ⇔ beetle [[𓆣]]  
 ⇔ [[bear]] [[being]] 𒁀𒉌  
 
-# semi unfamiliar suffix -up : [[cut]][[up]] …
+# semi unfamiliar suffix -up : [[cut]][[up]] …  
 ר־כ־ב r-c-b •rück[[up]]  
 ר־כ־ב r-c-b Arabic رَكِبَ rakiba, “to embark” and Ugaritic 𐎗𐎋𐎁 rkb, “to ride, to mount”  
 רָכַב rakháv  
@@ -76,5 +76,8 @@ baculum (“staff”), Latvian bakstît (“to poke”), Ancient Greek βάκτ�
 𒋼𒅁𒋾𒁴 cultivation  
 ⇔ 𒅁𒋾𒁴 ep-ti-tim 𐭠𐭡𐭠𐭣𐭠𐭭𐭩𐭤 ʾbʾdʾnyh /ābādānīh/ opus  
 
-𒆕 DÙᵍ 𒆕𒋙 DÙᵍSU [[duce]] rule <> [[opus]]
+𒆕 DÙᵍ 𒆕𒋙 DÙᵍSU [[duce]] rule ⇔ [[opus]]  
 
+𒁍𒊒𒍝𒄠 𒅁𒊒𒍑  
+pu-ru-sà-am ip-ru-ús  
+rendered a verdict,  

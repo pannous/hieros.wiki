@@ -1,12 +1,14 @@
-# mind
+# mind  
 
-[[𓄣]] [[ment]]  闷 
+[[𓄣]] [[ment]]  闷  
 
 [[𓄣]] 𒊩𒅗  mi₂dug₄ [[mind]] [[care]]  
 
-𐙁 MA 𓐒 𓋬 𓅑 Mut 𓂤  # math [[Maat]] Ma'at 𓁦 Wahrheit 
+𐙁 MA 𓐒 𓋬 𓅑 Mut 𓂤  # math [[Maat]] Ma'at 𓁦 Wahrheit  
 
-𓌃 𓂧 #MD מדע matter™ מַדָּע madá [[math]] mot/word mwd￫wrt mówić "science, understand(ing)" [[mind]]
+𓌃 𓂧 #MD מדע matter™ מַדָּע madá [[math]] mot/word mwd￫wrt mówić "science, understand(ing)" [[mind]]  
+
+𒈬𒁲 mu-de muᵛidû wit, recognize  𒈬𒁲 認める みとめる, mitomeru  
 
 [[deem]] 𒁶𒈠 𒁆𒈠 dimma #ţēmu dämmer denk  
 
@@ -41,15 +43,17 @@
 𒈬𒁲 muⁿdi √mend mind  
 𒈬𒁲 know  
 
-𓅓 𓎛 𓎛 𓏮 𓂻 𓈖 𓄣 𓏤 | with ingenious mind | im cherching mind 
+𓅓 𓎛 𓎛 𓏮 𓂻 𓈖 𓄣 𓏤 | with ingenious mind | im cherching mind  
 
-𐎎𐎐𐎄𐎓 • (mndʿ) perhaps, maybe
-𒈪𒅔𒁲 (minde, “perhaps, maybe (lit. "what do I know?"”). 
+𐎎𐎐𐎄𐎓 • (mndʿ) perhaps, maybe  
+𒈪𒅔𒁲 (minde, “perhaps, maybe (lit. "what do I know?"”).  
 
 
-𒈠𒌀 ma-mit "oath" 맹세 盟誓 maengse  yamini
-𒈠𒌀 ma-mit "oath" memed mot  يَمِين yamīn "oath" Schwur√mind  serment assurement xuramentu sacramentum
-𓋴 𓆓 𓆑 𓄿 𓅰 𓀁 𓏏 𓂋 𓇋 𓇋 𓏏 𓆵 𓀢 𓅪  𓏥 | oath of allegiance | Schwur/swear! 𓋴𓆑𓄿! ++?
-<> sapiens शपथ śapath សបថ saʼpaʼthaʼ שבועה \ שְׁבוּעָה shvuá Schwur sumpah серт sert assertion assertment
+𒈠𒌀 ma-mit "oath" 맹세 盟誓 maengse  yamini  
+𒈠𒌀 ma-mit "oath" memed mot  يَمِين yamīn "oath" Schwur√mind  serment assurement xuramentu sacramentum  
+𓋴 𓆓 𓆑 𓄿 𓅰 𓀁 𓏏 𓂋 𓇋 𓇋 𓏏 𓆵 𓀢 𓅪  𓏥 | oath of allegiance | Schwur/swear! 𓋴𓆑𓄿! ++?  
+⇔ sapiens शपथ śapath សបថ saʼpaʼthaʼ שבועה \ שְׁבוּעָה shvuá Schwur sumpah серт sert assertion assertment  
 
-𒊮𒅗 𒀀𒁶 𒆕𒈬𒌦  šag4-zu a.gin7 du3-mu-un 𓄣  how is your heart ......!
+𒊮𒅗 𒀀𒁶 𒆕𒈬𒌦  šag4-zu a.gin7 du3-mu-un 𓄣  how is your heart ......!  
+
+𒈬𒌦𒁺𒂊 mu-un-du₁₁-e √mund "spoke"  

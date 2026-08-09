@@ -1,8 +1,8 @@
 [[zar]] => [[shar]] ⇔ [[sir]]  
 
-[[𓇓]] shar < zar < zār za-ar 𒍝 𒅈  Zeuger 𓊃 𓇋 𓀀 #zikarīm 𒋝𒊒 zík-ru "begetter" <> 𒍨 
+[[𓇓]] shar < zar < zār za-ar 𒍝 𒅈  Zeuger 𓊃 𓇋 𓀀 #zikarīm 𒋝𒊒 zík-ru "begetter" ⇔ 𒍨  
 
-[[𒆰]] zêrᵗ zirᵗ "seed" descendant(s)
+[[𒆰]] zêrᵗ zirᵗ "seed" descendant(s)  
 
 [[𓂦]] Tosorthros  
 
@@ -35,21 +35,23 @@ ENSIK!    𒅖𒊕𒆪 	   iš-šak-ku® “ensi” ☑ Sumerian: ensik, "lord o
 𓋴 𓇋 𓎛 𓃶 | noble | šarīf شريف "noble" ⇔ [[sheep]]  
 𓋴 𓇋 𓎛 𓃶 | noble | [[sir]] [[syrer]] [[super]] "noble" ⇔ 𒋓 ŠIR 𒁍 SÍR  
 
-𓊃 𓂝 𓎛 𓋩 𓏛 | noble |
-𓊃 𓂝 𓎛 𓀭 | noble |
-𓊃 𓂝 𓎛 𓃶 𓀽 | noble |
-𓊃 𓂝 𓎛 𓀾 | mummy | τάριχος tárikhos •tsárighᵒˢ •tsárighᵒⁿ shirgane @ Manx @ [[zar]]
-ταρχύω (tarkhúō, “to bury like a god or hero”) used for the Lycian last rites, Hesychian 
-ταρχάνιον (tarkhánion, “funeral feast”), 
-τέρχανον (térkhanon), τάρχανον (tárkhanon, “grief”) and connected to 
-Lycian trqqas /*tarḫants/ “god”), 
-Milyan trqqiz /*tarḫints/ “god”), 
-Luwian tarḫu(nt), “the storm-god”) 
-Tarḫunz (weather) [[god]]
+𓊃 𓂝 𓎛 𓋩 𓏛 | noble |  
+𓊃 𓂝 𓎛 𓀭 | noble |  
+𓊃 𓂝 𓎛 𓃶 𓀽 | noble |  
+𓊃 𓂝 𓎛 𓀾 | mummy | τάριχος tárikhos •tsárighᵒˢ •tsárighᵒⁿ shirgane @ Manx @ [[zar]]  
+ταρχύω (tarkhúō, “to bury like a god or hero”) used for the Lycian last rites, Hesychian  
+ταρχάνιον (tarkhánion, “funeral feast”),  
+τέρχανον (térkhanon), τάρχανον (tárkhanon, “grief”) and connected to  
+Lycian trqqas /*tarḫants/ “god”),  
+Milyan trqqiz /*tarḫints/ “god”),  
+Luwian tarḫu(nt), “the storm-god”)  
+Tarḫunz (weather) [[god]]  
 
 
-𓊃 | man, person | sir PIE *suH-* "self" > Lat. suus; ἑ he "him"; Skt. स्व sva "self"; self 
-𓊃 𓂋 𓏲 | officials | srw | Ar. سَيِّد sayyid "lord, sir"; שַׂר sar "prince"; Akk. šarru "king" 
+𓊃 | man, person | sir PIE *suH-* "self" > Lat. suus; ἑ he "him"; Skt. स्व sva "self"; self  
+𓊃 𓂋 𓏲 | officials | srw | Ar. سَيِّد sayyid "lord, sir"; שַׂר sar "prince"; Akk. šarru "king"  
 
-𐏋 𐏐 𐏋  king of kings
-𐏋 xs. xš. xšāyaθiya <> 𐎧𐏁𐏂𐎶 xšaçam zardom
+𐏋 𐏐 𐏋  king of kings  
+𐏋 xs. xš. xšāyaθiya ⇔ 𐎧𐏁𐏂𐎶 xšaçam zardom  
+
+𒋻 TAR/SILA 𓋺 •shield  𒋻𒇻 sil-lu ṣillu צל ṣēl ẓill ظل 𒄑𒈪 ṣillum 𐎑𐎍 ẓl "shade" 2. Sultan tzar  

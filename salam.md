@@ -1,4 +1,4 @@
-𒊨 shur2  šur₂ “sure” "calm" > [[salam]]
+𒊨 shur2  šur₂ “sure” "calm" > [[salam]]  
 [[𓊵]] hotep هَادِئ hādiʾ  
 𓎼 𓂋 𓀁 | silence | Grimm & خرس ḵiris Gram & Groll / ϱro➙ Ruh! ⇔ DE/SEM++ / qarar @ SEM! ← /  
 𒁲 ☮ 𒊩 SAL [[salam]] < Garam 𓎼 𓂋 𓀁  
@@ -11,20 +11,20 @@
 [[𒁲]] [[salam]] ☮ < 𓋴 𓎼 𓂋 𓎛 𓏜  σιγή sigḗ®.[am](ma) Schweigerim ⇔ Sieger?  
 [[𒍪]] ṣúˡ in 𒍪𒌒 ṣú.ub save < salve ⇔ salbe salam 𓋴 𓈖 𓃀 𓏜  
 
-𐇖	𔕥	𔗔 •sa₂ 𔓉 𔗦 шало́м šalóm "helmet" √shield?
+𐇖	𔕥	𔗔 •sa₂ 𔓉 𔗦 шало́м šalóm "helmet" √shield?  
 
-𓆎 𓅓 𓁸 calm ṣalmuᵐ ṣalim™ "black"
+𓆎 𓅓 𓁸 calm ṣalmuᵐ ṣalim™ "black"  
 
 𓋴 𓎼 𓂋 𓎛 𓏜  secret שקט shéket سُكُوت sukūt سکوت sokut sükut@Turk ησυχία ἡσυχία [hē](h)sukhía 静けさ shizukesa 静寂 seijaku  
 
-# free saved slaves
+# free saved slaves  
 
 𒊩 SAL 𒊩𒎌 šal-meš salves save 𓋴 𓈖 𓃀 𓏜 salambus seelig (wegen leg) saalık sağlıq [[salam]]  
 
 𒐼𒇴𒋫 sa3-lam-ta [[salam]] salvat slavat "slave" follower attendant  
 
 
-# causative of Lahm:
+# causative of Lahm:  
 𐩡𐩲𐩣 "L(M"  make a peace settlement  
 
 
@@ -129,15 +129,19 @@ there is nothing to worry about, (everything) is well.
 
 𓈙 𓌴 𓄿 𓏮 𓀐 | distress, disease | śoka ≈ sickle szorongás ṣēru sār ¬šulmu 1/salam  
 
-silam ≈ baptism in Tengrism see [[Tian]]
+silam ≈ baptism in Tengrism see [[Tian]]  
 
-𒐼𒀪𒀠 šá-haᶥalᵖ "hail, pray for help / salvation"  𓃾 <> salam
+𒐼𒀪𒀠 šá-haᶥalᵖ "hail, pray for help / salvation"  𓃾 ⇔ salam  
 
-imzalamak	  ratify, underwrite	 @ Turk
+imzalamak	  ratify, underwrite	 @ Turk  
 
-darkness [dzalima]
-dzalama : oppress [Sem dz-l-m, Syr ttlam] Swa dhulumu 
-eng-spa.dic:affectionate 		mimoso zalamero 
+darkness [dzalima]  
+dzalama : oppress [Sem dz-l-m, Syr ttlam] Swa dhulumu  
+eng-spa.dic:affectionate 		mimoso zalamero  
 
-szalamu	𒊭𒆷𒈬	
-szalamtu	𒊭𒇴𒌅	
+szalamu	𒊭𒆷𒈬  
+szalamtu	𒊭𒇴𒌅  
+
+
+𒋻𒇻 	sil-lu ṣillu צל ṣēl ẓill ظل 𒄑𒈪 ṣillum 𐎑𐎍 ẓl "shade" ⇔ Sultan ⇔ ظِلَال ẓilāl or ظُلُول ẓulūl أَظْلَال ʔaẓlāl  
+𒋻𒇻 ⇔ ṣalāmu ẓalama ظلمUgar. ẓlm, Geʿez ṣlm "dark/black" calm  

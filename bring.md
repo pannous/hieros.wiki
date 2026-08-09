@@ -1,10 +1,10 @@
 𓈞 ∼ 𓈟 Brunn ⇔  
 𓏎 𓈖 მოიტანს mɔitˀɑns 𐌼𐌰𐌹𐌸𐌼𐍃 mizdan @ Goth (Mitgift) mit.don  ta med ⇔ [[mission]] ⇔ getirmek นำ nam ⇔ [[nehm]]  
 
-𒁺 ≈ 𒁁𒐀𒁹 ≈ 𒁁𒀭 bař.anᵍ "bring" 𓃁 𓃀 𓂾 𓂻 𒅕 ᵇIR bear [[port]]
+𒁺 ≈ 𒁁𒐀𒁹 ≈ 𒁁𒀭 bař.anᵍ "bring" 𓃁 𓃀 𓂾 𓂻 𒅕 ᵇIR bear [[port]]  
 
-𓉐 𓂋 𓂻 | bring | 
-𓂠 𓏏 𓉐 
+𓉐 𓂋 𓂻 | bring |  
+𓂠 𓏏 𓉐  
 
 𓉔 𓃀 𓂻 | send | harbinger / bring  
 𓈙 𓃀 𓏴 | send (message, words) | 𒌑𒊺𒉈 ʰú-še-bil 𓉔 𓃀 𓂻 house [[bear]] ?  
@@ -28,12 +28,12 @@
 𒋢𒊒 	suᵏruᵛ | bring | 𓋴 𓐍 𓊪 𓂻  
 
 
-𒌑𒍣𒍣 u2-se-zi
-𒌑𒍣𒍣 •pro-ce-zi
-𒌑𒍣𒍣  process "bring"
+𒌑𒍣𒍣 u2-se-zi  
+𒌑𒍣𒍣 •pro-ce-zi  
+𒌑𒍣𒍣  process "bring"  
 
-𒌑 𒍣𒍝𒄠 u2-se-za-av
-𒌑𒍣𒍝𒄠 •pro-ce-za-av process "brought"
+𒌑 𒍣𒍝𒄠 u2-se-za-av  
+𒌑𒍣𒍝𒄠 •pro-ce-za-av process "brought"  
 
 
 [[eigen]]  
@@ -47,6 +47,14 @@
 𓋴 𓌫 𓅓 𓏛 𓏥 | guidance, procedure, conduct, business |  
 𓋴 𓈙 𓌬 | conduct |  
 
-𒄒 #bura ⲡⲉⲣⲉ 𒁓 [[fruit]] offering 𒌓𒄒𒉣 bring
+𒄒 #bura ⲡⲉⲣⲉ 𒁓 [[fruit]] offering 𒌓𒄒𒉣 bring  
 
-𒁀𒉌 𒅔𒆭𒊑 ba-ni-in-kur9-re bring in, carry in
+𒁀𒉌 𒅔𒆭𒊑 ba-ni-in-kur9-re bring in, carry in  
+
+
+
+𒇻𒌒𒇴 lu-ub-lam  
+𒇻𒌒𒇴 produce (witness)  
+⇔  
+𒀉𒁀𒇴 it-ba-lam out-bring 𓃀𓂾 √wabālum ("to bring, carry, transport")  
+𒀉𒁀𒇴 produce (witness)  

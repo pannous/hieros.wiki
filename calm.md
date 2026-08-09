@@ -19,3 +19,6 @@
 𓎼 𓂋 𓀁 | silence | ⲭⲁ ⲣⲱϥ  
 𓎼 𓂋 𓀁 | silence | chalāre խաղաղ xałał kluss χαλάω khaláō calm χαλάω [[silent]]  
 𓎼 𓂋 𓀁 | silence | خاموشی khâmuši xâmuši ख़ामोशी xāmośī  
+
+𒋻𒇻 	sil-lu ṣillu צל ṣēl ẓill ظل 𒄑𒈪 ṣillum 𐎑𐎍 ẓl "shade" ⇔ Sultan ⇔ ظِلَال ẓilāl or ظُلُول ẓulūl أَظْلَال ʔaẓlāl  
+𒋻𒇻 ⇔ ṣalāmu ẓalama ظلمUgar. ẓlm, Geʿez ṣlm "dark/black" calm  

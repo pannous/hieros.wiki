@@ -40,11 +40,11 @@ Un Got hot gerufn dem aysshprajtˢ himl.
 𒅆𒈬 ⁿlim-mu name, call, eponym  
 
 
-# ʳomen
+# ʳomen  
 𓂋 𓏠 𓈖 𓂢 | shoulder | rgmn [[rück]] [[main]] ≈ firm-back ⇔ 𓋴 𓏠 𓈖 𓏌 𓍖 𓏥 / 𓈖 | support :  
 𓂋 𓏠 𓈖 𓂢 | shoulder | rgmn [[rück]] [[manu]] Cushitic -man- “strong” ’omen “support” ☑  
 
-# sumero
+# sumero  
 𓋴 𓅓 𓇋 | report, announce | #smj | Ar. سَمَّى sammā "to name, announce"; שָׁמַע šāmaʿ "to hear (report)"  𓋴𓅓𓂸𓏏𓄔  
 
 𒉆 SIM 𒋳 šumma ᶴomen, sign ∼ sigma σῆμα sêma σημάδι simádi šīmtum οιωνός 𒄑𒁍 ĝiškim ≈ 𒄑𒁶𒈬  
@@ -52,7 +52,7 @@ Un Got hot gerufn dem aysshprajtˢ himl.
 𒈬𒅗𒊐𒀀  sumi ka-rab-a  
 𒈬𒅗𒊐𒀀  Thy great name  
 
-# The honorary conventions to add 𓇳 behind the name was not recorded by Greeks:
+# The honorary conventions to add 𓇳 behind the name was not recorded by Greeks:  
 𓊽 ˢtojdh in 𓇳𓊽𓆑 Ῥατοίσης Rá-toises Rhatoisēs Radjedef 𓇳𓊽𓆑 Djed-f-re Djedefre (modern)  
 
 𒉆 NAM name™ "determined order; will, testament; fate, destiny" nomen es'omen  
@@ -82,7 +82,7 @@ nominate him!
 𒅗 ᵠinim phoneme 𒂊𒉈𒉘	ᵠe-ne-eg₃	word, matter (of affairs)	⇔ pheme fame  
 
 
-# reign ⇔ name ⇔ year
+# reign ⇔ name ⇔ year  
 𓂋 𓈖 𓊪 ⲣⲟⲙⲡⲓ 𓆵 𓆶 ⇔ 𒈬 MU months, name, year, [[season]] 𒊑 demotic  rnpt  
 𓂋 𓈖 𓊪 𓅱 𓆴 𓀔 renew  
 𓆵 𓆶, 𓇋 𓆵 𓇳 , 𓏏 𓂋 𓇋 𓆵 𓇳, 𓈖 𓂋 𓇋 𓆵 𓇳, 𓂋 𓈖 𓊪 𓅱 𓆴 𓀔, 𓆶, 𓆳 regnal year ⲗⲁⲙⲡⲓ  
@@ -138,7 +138,7 @@ Sumero means número
 𓏠 𓈖 𓏛 𓀀 | someone, so-and-so | man "one"; man; PIE *man-* "man, person"  
 
 
-# FAME
+# FAME  
 There are hundreds of euphemism for this 𓂸 delicate object.  
 
 𒈬 MU wood 木	 mù [[𓄟]] ⇔  
@@ -151,7 +151,7 @@ There are hundreds of euphemism for this 𓂸 delicate object.
 𒊏𒈠𒉌 ra-ma-ni  
 𒊏𒈠𒉌 reknown, own   (𒉺𒊏𒊍 part/district) ⇔ [[nome]]  
 
-# Names
+# Names  
 Names with Egyptian origins  
 𓌸 𓂋 Maria Amir  
 𓌸 𓂋 𓏏 Murat  
@@ -179,41 +179,41 @@ Horus ≈ Kurios? "Prince Name" vs "King Name" ?
 𒈾𒄀𒂊 naᵐge-e  
 𒈾𒄀𒂊 nome , district  
 
-𒈬𒇻 mu-lu "She of" ... (titulary goddess) 𒀯 𒀭
+𒈬𒇻 mu-lu "She of" ... (titulary goddess) 𒀯 𒀭  
 
 
 
-𐎴𐎠𐎶 (n-a-m /nāma/)
+𐎴𐎠𐎶 (n-a-m /nāma/)  
 
-From Proto-Iranian *Hnā́ma (compare Avestan 𐬥𐬅𐬨𐬀𐬥- (ną̇man-)), from Proto-Indo-Iranian *Hnā́ma (compare Sanskrit नामन् (nā́man)), from Proto-Indo-European *h₁nómn̥ (“name”) (compare Hittite 𒆷𒀀𒈠𒀭 (lāman), Old Armenian անուն (anun), Ancient Greek ὄνομα (ónoma), Latin nōmen, Tocharian A ñom, and Old English nama (English name)).
-Adverb
-    by name, named, called
+From Proto-Iranian *Hnā́ma (compare Avestan 𐬥𐬅𐬨𐬀𐬥- (ną̇man-)), from Proto-Indo-Iranian *Hnā́ma (compare Sanskrit नामन् (nā́man)), from Proto-Indo-European *h₁nómn̥ (“name”) (compare Hittite 𒆷𒀀𒈠𒀭 (lāman), Old Armenian անուն (anun), Ancient Greek ὄνομα (ónoma), Latin nōmen, Tocharian A ñom, and Old English nama (English name)).  
+Adverb  
+    by name, named, called  
 
 
-Usually after masculine names.
-Related terms
+Usually after masculine names.  
+Related terms  
 
-    𐎴𐎠𐎶𐎠 (n-a-m-a /⁠nāmā⁠/)
+    𐎴𐎠𐎶𐎠 (n-a-m-a /⁠nāmā⁠/)  
 
-Descendants
+Descendants  
 
-    Middle Persian: (/⁠nām⁠/)
+    Middle Persian: (/⁠nām⁠/)  
 
-        Manichaean script: 𐫗𐫀𐫖 (nʾm)
-        Book Pahlavi script: ŠM (ŠM)
-        Inscriptional Pahlavi script: 𐭱𐭬 (ŠM)
-        Psalter Pahlavi script: 𐮐𐮋 (ŠM)
+        Manichaean script: 𐫗𐫀𐫖 (nʾm)  
+        Book Pahlavi script: ŠM (ŠM)  
+        Inscriptional Pahlavi script: 𐭱𐭬 (ŠM)  
+        Psalter Pahlavi script: 𐮐𐮋 (ŠM)  
 
-        Lurish:
+        Lurish:  
 
-            Northern Luri: نوم (nom)
-            Bakhtiari: نووم (num)
-            Southern Luri: نووم (num)
+            Northern Luri: نوم (nom)  
+            Bakhtiari: نووم (num)  
+            Southern Luri: نووم (num)  
 
-        Classical Persian: نام (nâm)
-            Dari: نام (nâm)
-            Iranian Persian: نام (nâm)
-            Tajik: ном (nom)
-                → Uzbek: nom
-            → Ottoman Turkish: نام (nâm)
-                Turkish: nam
+        Classical Persian: نام (nâm)  
+            Dari: نام (nâm)  
+            Iranian Persian: نام (nâm)  
+            Tajik: ном (nom)  
+                → Uzbek: nom  
+            → Ottoman Turkish: نام (nâm)  
+                Turkish: nam  

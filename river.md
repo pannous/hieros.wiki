@@ -1,21 +1,21 @@
 [𓈘](𓈘)  
 [[𒌫]] ᵛur₂ weir ⲉⲓⲟⲟⲣ ⲓⲟⲣ ᵛior "river" ⇔ fjord  
 [[𒀀𒇉]] ÍD #nar  
-𒀭𒀀𒇉 "The River" @ Hammurabi  "Don Jordan?"
+𒀭𒀀𒇉 "The River" @ Hammurabi  "Don Jordan?"  
 
 𒀀 𒚐 𒮩 𒮪 𒮫  𒚔 𒚒 𒚓 𒚑 𒣜 𒣙 𒣚 𒣛   𒣧  
-𒌫 𒮨 𓈘 𓈐 
-𒈱𒋞 𛷶𛷷𛷸𛷹𛷺𛷻𛷼𛷽𛷾𛷿𛸀𛸁𛸂 
+𒌫 𒮨 𓈘 𓈐  
+𒈱𒋞 𛷶𛷷𛷸𛷹𛷺𛷻𛷼𛷽𛷾𛷿𛸀𛸁𛸂  
 𒈝 𒣥 𒈞 𒈟𛸃𛸄𛸅𛸆𛸇𛸈𛸉𛸊𛸋𛸌  
-𒋥 𒦐  𒦑  𒦒 𓈐 󴂮 󴄝 󴄞 󴄟 󴄠 󴂯 󴂰 󴂱 󴂲 󴂳 󴂴 󴂵 󴂶 󴂷 𓐦 𓐥   
-𒈠  𒀁 𒀂 𒀃 𒀄 𒀅 𒀆 𒀇 𒀈 
+𒋥 𒦐  𒦑  𒦒 𓈐 󴂮 󴄝 󴄞 󴄟 󴄠 󴂯 󴂰 󴂱 󴂲 󴂳 󴂴 󴂵 󴂶 󴂷 𓐦 𓐥  
+𒈠  𒀁 𒀂 𒀃 𒀄 𒀅 𒀆 𒀇 𒀈  
 
 
 𓇋 𓏏 𓂋 𓏲 𓈘 𓈇 𓏤 | river | water  
 
 𓎛 𓂝 𓊪 𓏭 𓈙 𓈗 𓈘 𓈇| Nile | Hapi™  
 
-𒀊 ᴴAB 💧 𓎛 𓃀 𓃀 𓈅 𓈗 h₂ep  <> 𒇥 PÚ 𓊪 ∈ 𒚖 𒚗  𒀀𒀊𒁀 ʰa-ab-ba a'abak "Bach"
+𒀊 ᴴAB 💧 𓎛 𓃀 𓃀 𓈅 𓈗 h₂ep  ⇔ 𒇥 PÚ 𓊪 ∈ 𒚖 𒚗  𒀀𒀊𒁀 ʰa-ab-ba a'abak "Bach"  
 
 
 rīpāria river  
@@ -43,4 +43,4 @@ rīpāria river
 
 Lycian: 𐊜𐊂𐊀 χba 𐊜𐊂𐊀𐊆 χbai “to irrigate”  
 
-https://en.wikipedia.org/wiki/Rigvedic_rivers
+https://en.wikipedia.org/wiki/Rigvedic_rivers  

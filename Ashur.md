@@ -1,4 +1,4 @@
-# Ashur Assur ⇔ [[Shar]] & 𒀭𒅖𒋻 iš-tar Ishtar
+# Ashur Assur ⇔ [[Shar]] & 𒀭𒅖𒋻 iš-tar Ishtar  
 
 𒀭 ≈ 𒐀𒁹  
 𒀭𒊹 ≈ 𒐀𒁹𒎗 Aššur  
@@ -10,10 +10,10 @@
 
 𒀸𒋩𒆠 Aššūr “Assur” 𒋩 𒀸𒃻 𒀸𒐼  𒐀𒐼 𒐀𒃻  
 
-# 𓂀
+# 𓂀  
 𐘱𐘞   JA-SA Yasser Yasir 𐘇𐘞𐘞𐘴𐙱 A-SA-SA-RA Ashur 𓂀 Osiris 𓁹 𓊩 because of 𐘱 eye 'secret, bound'  
 
-# Syria Assyria
+# Syria Assyria  
 Subartu Azuḥinum  
 Subaria Assurinum  
 
@@ -21,7 +21,7 @@ Subaria Assurinum
 
 𐎠𐎰𐎢𐎼𐎠 a-θ-u-r-a /aθurā/ Assyria  
 
-𐎠𐎢𐎼𐎶𐏀𐎭𐎠 Ahuramazda [[Ashur]]  (𐎢 ᵗhūʳ ᶜhūʳ ᶴhūʳ)
+𐎠𐎢𐎼𐎶𐏀𐎭𐎠 Ahuramazda [[Ashur]]  (𐎢 ᵗhūʳ ᶜhūʳ ᶴhūʳ)  
 
 𒀀𒄯𒊒     a-ᵍḪAR-RU ≈ Ašur  
 𒀀𒄯𒊒     toponym for Syria and the West, younger child  
@@ -106,8 +106,8 @@ Cuneiform spellings Logograms 	Phonetic
 é-ḫur-sag-gal-kur-kur-ra É AN.ŠÁR  
 Eḫursaggalkurkurra™ ( Eḫur-ziggurat ) , 𒂍(temple of) Aššur!  
 
-Atropatene (→ Azerbaijan) from Ātṛpāta (“protected by fire”)
+Atropatene (→ Azerbaijan) from Ātṛpāta (“protected by fire”)  
 
-𒂍𒂠  e₂EŠ₂   e'EŠ     prison     <> Asiri asir "prisoner" @ Kurd
+𒂍𒂠  e₂EŠ₂   e'EŠ     prison     ⇔ Asiri asir "prisoner" @ Kurd  
 
-𓀬 amansir <> Ashur Mazda 𒁍 SÍR 𓋴 𓂋 𓏮 
+𓀬 amansir ⇔ Ashur Mazda 𒁍 SÍR 𓋴 𓂋 𓏮  

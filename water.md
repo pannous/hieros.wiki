@@ -3,23 +3,23 @@ WATER roots (continuum)
 󱁆 𒾫 𜎌  Oᵇ eau 𜎔 𜎕 𜎖 𜎋 𜎍 𐘽 𐀸 we wo 𜏡 "I" 𓈘 𓈐 𔕑 via 𔓩 wi 𔓱 water way weg 𐘵 O ob vs hebb  
 
 𒀀 𒚐 𒮩 𒮪 𒮫  𒚔 𒚒 𒚓 𒚑 𒣜 𒣙 𒣚 𒣛   𒣧  
-𒌫 𒮨 𓈘 𓈐 
-𒈱𒋞 𛷶𛷷𛷸𛷹𛷺𛷻𛷼𛷽𛷾𛷿𛸀𛸁𛸂 󱁆 𒾫 𜎌 
+𒌫 𒮨 𓈘 𓈐  
+𒈱𒋞 𛷶𛷷𛷸𛷹𛷺𛷻𛷼𛷽𛷾𛷿𛸀𛸁𛸂 󱁆 𒾫 𜎌  
 𒈝 𒣥 𒈞 𒈟𛸃𛸄𛸅𛸆𛸇𛸈𛸉𛸊𛸋𛸌  
-𒋥 𒦐  𒦑  𒦒 𓈐 󴂮 󴄝 󴄞 󴄟 󴄠 󴂯 󴂰 󴂱 󴂲 󴂳 󴂴 󴂵 󴂶 󴂷 𓐦 𓐥   
-𒈠  𒀁 𒀂 𒀃 𒀄 𒀅 𒀆 𒀇 𒀈 
+𒋥 𒦐  𒦑  𒦒 𓈐 󴂮 󴄝 󴄞 󴄟 󴄠 󴂯 󴂰 󴂱 󴂲 󴂳 󴂴 󴂵 󴂶 󴂷 𓐦 𓐥  
+𒈠  𒀁 𒀂 𒀃 𒀄 𒀅 𒀆 𒀇 𒀈  
 
 
-𜎋 𛷶 wo 𜎖 𜎕 as syllable
-𜎍 𛷺  water 𜎌  𜎔  full word with -ter [[3]] 𓏏 𓂋 𓏲 suffix :
+𜎋 𛷶 wo 𜎖 𜎕 as syllable  
+𜎍 𛷺  water 𜎌  𜎔  full word with -ter [[3]] 𓏏 𓂋 𓏲 suffix :  
 
-𓇋 𓏏 𓂋 𓏲 𓈘 𓈇 𓏤 | river | water 𒀀 𒇉 ÍD iter ≈
+𓇋 𓏏 𓂋 𓏲 𓈘 𓈇 𓏤 | river | water 𒀀 𒇉 ÍD iter ≈  
 
-𓍇 𓏌 𓇋 𓇋 𓈘 d͡ʒuɾ ջուր ǰur aquaʳ 𒀀𒎌 water     
+𓍇 𓏌 𓇋 𓇋 𓈘 d͡ʒuɾ ջուր ǰur aquaʳ 𒀀𒎌 water  
 
-𓈘 ob ≈ wapa- = web- = [[weave]] 
+𓈘 ob ≈ wapa- = web- = [[weave]]  
 
-𓈄   #wḏb  riverbank ≈ 𓇋 𓂧 𓃀 𓈅 #jdb riverbank 
+𓈄   #wḏb  riverbank ≈ 𓇋 𓂧 𓃀 𓈅 #jdb riverbank  
 
 See [𓈗](𓈗) for egyptian variants  
 
@@ -33,7 +33,7 @@ See [𓈗](𓈗) for egyptian variants
 𓈞 ≈ 𒅁 •BR ( old reading ) > 𒅁 ʰIB ⇔ 𓎛 𓃀 𓃀 𓈅 𓈗 hybro hydro hygro  
 𓈞 = 𒁓 burᵒⁿ in 𒁓𒌅   bur-tu “cistern, well”  𒁓𒋢  pur-su “bowl” ⇔  
 
-𓏊 #wd •water pot in 𓏊 𓅱 𓀜 𓀀 𓏥 waiter وَصِيف waṣīf
+𓏊 #wd •water pot in 𓏊 𓅱 𓀜 𓀀 𓏥 waiter وَصِيف waṣīf  
 
 [[pot]] 𜎯 𔕷 𔕹 𐃢 𓎺 𓎻 𓐐 𓊸 𓈞 𓈟 Braut  
 
@@ -83,12 +83,12 @@ See [𓈗](𓈗) for egyptian variants
 eau < آبی âbi™ < Ob < ebb < h₂ep > 𒍱 AB×A ABAᵗ a bath / blue  
 eau < ab < Ob < Ebbe < Elbe alba (white)  
 
-𓎛 𓃀 𓃀 𓈅 𓈗 | water | PIE root *h₂ep-* ⇔ ϩⲟⲣⲡ horp “wet” <> gleb "wet"
-𓎛 𓃀 𓃀 𓈅 𓈗 | water | 
+𓎛 𓃀 𓃀 𓈅 𓈗 | water | PIE root *h₂ep-* ⇔ ϩⲟⲣⲡ horp “wet” ⇔ gleb "wet"  
+𓎛 𓃀 𓃀 𓈅 𓈗 | water |  
 𓎛 𓃀 𓃀 𓈅 𓈗 | water | 𒄷𒁓 Hubur "watercourse" or "netherworld"  
 𓎛 𓃀 𓃀 𓈅 𓈗 | water| < 𓈎 𓃀 𓃀 𓈗 quib aqua cool pool 𒆸 𒇥 𒇧  
 𓎛 𓃀 𓃀 𓈅 𓈗 | water| Hwabbdre  
-𓎛 𓃀 𓃀 𓏏 𓈗 | water| Hwabbter   湖泊 húbó húpò lake
+𓎛 𓃀 𓃀 𓏏 𓈗 | water| Hwabbter   湖泊 húbó húpò lake  
 ⇔  
 𓎛 𓂝 𓊪 𓈗 | inundation | Heben high (Tiden)Hub  
 ⇔  
@@ -202,7 +202,7 @@ water wasser waᵗer wa'er वार् vār 𐬬𐬀𐬭 var
 [[𓆛]] ⲣⲁⲙⲓ rami 𓂋 𓅓 𓆛 𓂻 URIM [[𒌶]] URIN ⲣⲁⲙⲓ pêma πῆμα @ [[Rhein]] arrain @ basque  
 [[𓆘]] Fortuna urania! [Uraeus] οὐραῖος jꜥrt rearing cobra[[𓏌]] urn ⇔ [[nur]] 𓈖 𓂝 𓂋 𓆛  
 
-# Gewässer
+# Gewässer  
 כ־ב־ס =>  
 כְּבִיסָה a washing, A laundering  
 
@@ -257,46 +257,46 @@ adag  [RAFT]  𒄀𒀀𒁖  gi ʷa-dag ᠠᡩᠠ ada "water raft" 𒀀𒁖 ba.da
 𓏲 𓈙 𓈙 𓂺 | urinate | wuššᵖ ∼ wassern piss u'schütt  
 
 
-𓍇 dz in 𓍇 𓏌 𓇋 𓇋 𓈘 d͡ʒuɾ ջուր ǰur aquaʳ 𒀀𒎌 water <> 𒀀𒇉 ÍD iter [[water]]
+𓍇 dz in 𓍇 𓏌 𓇋 𓇋 𓈘 d͡ʒuɾ ջուր ǰur aquaʳ 𒀀𒎌 water ⇔ 𒀀𒇉 ÍD iter [[water]]  
 
-𓎛 𓃀 𓃀 𓈅 𓈗 in 
-永 ≈ 𓎛𓇳𓎛 ≈ 水     (𓃀 ≈ 氷 冰 )
+𓎛 𓃀 𓃀 𓈅 𓈗 in  
+永 ≈ 𓎛𓇳𓎛 ≈ 水     (𓃀 ≈ 氷 冰 )  
 
-𓃯 ≈ 𓃗 in 𓄿 𓊃 𓃀 [[𓄁]] asb 𓃗 اسب [[𓊩]]  河马 hémǎ hippopotamus
+𓃯 ≈ 𓃗 in 𓄿 𓊃 𓃀 [[𓄁]] asb 𓃗 اسب [[𓊩]]  河马 hémǎ hippopotamus  
 
-𐇼 𐘽 •wr 𔕐𔕑 ᵛIAʳ 𓈘 way weir 𓍯𓄿𓏏𓈐  𐀞 pa path pons 𒿲 pe 𒾙 po 𐠟 pe ob heb bi 2 [[water]]
+𐇼 𐘽 •wr 𔕐𔕑 ᵛIAʳ 𓈘 way weir 𓍯𓄿𓏏𓈐  𐀞 pa path pons 𒿲 pe 𒾙 po 𐠟 pe ob heb bi 2 [[water]]  
 
-𓇋 𓂋 𓏏 𓏏 𓏈 | milk | veyʳtät > ወተት wätät ≠ water
-𓇋 𓁹 𓏏 𓏏 𓏊 | milk | veyʳtät > ወተት wätät ≠ water
+𓇋 𓂋 𓏏 𓏏 𓏈 | milk | veyʳtät > ወተት wätät ≠ water  
+𓇋 𓁹 𓏏 𓏏 𓏊 | milk | veyʳtät > ወተት wätät ≠ water  
 
-𓆷 𓂧 𓂡 | dig | wáàdí, wà nílẹ̀, walẹ̀ 𓈖
+𓆷 𓂧 𓂡 | dig | wáàdí, wà nílẹ̀, walẹ̀ 𓈖  
 
-𓐎 𓏏 𓈉 | oasis | #wt •woatis waters ⲟⲩⲁϩⲉ ouahe واحة wāḥa "oasis" <> wadi
-𓇏 𓏏 𓈇 Wadi in 𓇏 𓎛 𓌳 𓏏𓊖𓏪 | Wadi Natron | 𓎛 𓋴 𓏠 𓈖 𓍖 𓏥 𓈒 Natron 
+𓐎 𓏏 𓈉 | oasis | #wt •woatis waters ⲟⲩⲁϩⲉ ouahe واحة wāḥa "oasis" ⇔ wadi  
+𓇏 𓏏 𓈇 Wadi in 𓇏 𓎛 𓌳 𓏏𓊖𓏪 | Wadi Natron | 𓎛 𓋴 𓏠 𓈖 𓍖 𓏥 𓈒 Natron  
 
-𓈎 𓃀 𓃀 | cool, refreshment | qbb | قَبَّ qabba "to be dry/cool";  Akkadian qabû "to cool"  𓏁
-κρύος krýos "cold"; PIE *gel-* "cold, freeze"; cool, cold " Heb. קַר qar "cool"; 𓏂
+𓈎 𓃀 𓃀 | cool, refreshment | qbb | قَبَّ qabba "to be dry/cool";  Akkadian qabû "to cool"  𓏁  
+κρύος krýos "cold"; PIE *gel-* "cold, freeze"; cool, cold " Heb. קַר qar "cool"; 𓏂  
 
-# pure bar bach:
-𒄰 TU₇ 𜏝 tu 𓈗 θάλασσα thálassa Tall Sea [[3]] oceans Tümpel Teich? √bar ☑ <>
+# pure bar bach:  
+𒄰 TU₇ 𜏝 tu 𓈗 θάλασσα thálassa Tall Sea [[3]] oceans Tümpel Teich? √bar ☑ ⇔  
 
-𓅱 𓂝 𓃀 | pure, clean | wꜥb | Heb. טָהוֹר ṭāhōr "pure"; طَاهِر ṭāhir "pure"; Akkadian ebbu "pure, bright"; Lat. albu"white" (pure); PIE *h₂elbʰ-* "white"; ἀλφός alphós "white" "
+𓅱 𓂝 𓃀 | pure, clean | wꜥb | Heb. טָהוֹר ṭāhōr "pure"; طَاهِر ṭāhir "pure"; Akkadian ebbu "pure, bright"; Lat. albu"white" (pure); PIE *h₂elbʰ-* "white"; ἀλφός alphós "white" "  
 
-𒋭 lal₃ 𒃮𒋭 gaba-lilin 𓎡 𓈖 𓈖 𓆱 "cup-wax" 𓈖 𓈖 మైనం mainaṁ موم мум мом mum "wax"
+𒋭 lal₃ 𒃮𒋭 gaba-lilin 𓎡 𓈖 𓈖 𓆱 "cup-wax" 𓈖 𓈖 మైనం mainaṁ موم мум мом mum "wax"  
 
-𒀝𒋡𒀀 aq-qa-a aqqā aqua "pour (water)" echar լցնել  ᎠᏨᎥᏍᎦ  jactar
+𒀝𒋡𒀀 aq-qa-a aqqā aqua "pour (water)" echar լցնել  ᎠᏨᎥᏍᎦ  jactar  
 
-𒇻 ʷUDU·TAR 𒪦 Widder 𒪥 ≈ 𒚐 water ?
+𒇻 ʷUDU·TAR 𒪦 Widder 𒪥 ≈ 𒚐 water ?  
 
-𒫮 ʷUSHUR31 𒚐·𒚐 𒀀·𒀀 𒗯 
-𒫯 ʷUSHUR32 𒃡 ?
+𒫮 ʷUSHUR31 𒚐·𒚐 𒀀·𒀀 𒗯  
+𒫯 ʷUSHUR32 𒃡 ?  
 
-𒆒 𒡲  𒡳 𓏁
-𒆒 peš₅ “wash” "clean, comb" 𒆒   kam₃
+𒆒 𒡲  𒡳 𓏁  
+𒆒 peš₅ “wash” "clean, comb" 𒆒   kam₃  
 
 
-𒆬 𒈹𒁲          𒀀𒅆 𒂊𒉈 𒁀𒋁𒋁
-kug dinana-ke4 er2  e-ne   ba-ce8-ce8
-But holy Inana cried!
+𒆬 𒈹𒁲          𒀀𒅆 𒂊𒉈 𒁀𒋁𒋁  
+kug dinana-ke4 er2  e-ne   ba-ce8-ce8  
+But holy Inana cried!  
 
-𐎺𐏀𐎼𐎣 vazrka vigor वाज vā́ja, “strength, vigor, energy” <> woke awake
+𐎺𐏀𐎼𐎣 vazrka vigor वाज vā́ja, “strength, vigor, energy” ⇔ woke awake  

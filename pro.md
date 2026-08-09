@@ -1,8 +1,8 @@
-# pro > par (equal [[pair]]) < 𐎁𐎋𐎗 bkr בכור bkhor ?
+# pro > par (equal [[pair]]) < 𐎁𐎋𐎗 bkr בכור bkhor ?  
 
 𓃾 𓄀 par  
 𓁶 𓊪  paɣi [[head]] @ Hurrian  
-𓉐 𓂋 𓂻 ...
+𓉐 𓂋 𓂻 ...  
 
 Excessive prefix in myriad similar forms and meanings:  
 [[proto]] protho first fore for pre per für para  
@@ -13,10 +13,10 @@ Excessive prefix in myriad similar forms and meanings:
 
 𐰋𐰃𐰼 bir bīr “one” بِرِنْجْ birinč “first” ⇔ prince  
 
-𒊏 	ᵖra 	≈ 𓂋 à  "for, to"  dative [[pro]]
+𒊏 	ᵖra 	≈ 𓂋 à  "for, to"  dative [[pro]]  
 
 𓂋 ⲣⲱ⳼ ⲣⲟ rō < ⲧⲁⲡⲣⲟ tapro!!! ⲑⲣⲱϥ?  [[pro]] [[proto]] [[ratio]] [[rad]]  
-𓂋 ᵖra pro 𒊏  ᵖra   ≈ 𓂋 à  "for, to"  dative 𒋛 ≈ 𓄏 𓄋 •pra [[part]] @ [par](bull)
+𓂋 ᵖra pro 𒊏  ᵖra   ≈ 𓂋 à  "for, to"  dative 𒋛 ≈ 𓄏 𓄋 •pra [[part]] @ [par](bull)  
 
 𒋗𒌓 su-par "over the top" [[super]]  
 
@@ -33,7 +33,7 @@ Excessive prefix in myriad similar forms and meanings:
 α ≈ 𒁍 ≈ 𒀫 aˡbūru 𒀠𒁍 al-puʳ first proto character ᚠ Fehu ≈ Vieh  
 
 𓋹 pro > [[vir]]  
-𓋹 pro ապրել aprel ɑpˈɾɛl	appear "to live" 𓋹 𓈖 NL
+𓋹 pro ապրել aprel ɑpˈɾɛl	appear "to live" 𓋹 𓈖 NL  
 𓋹 𓈖 𓐍 Prunk ⇔ 𓋴 𓋹 𓈖 𓐍 spring  
 𓋹 𓈖 𓐍 ⲱⲛϧ Phoenike [[venus]] [[phoenix]] Nike  wanata "feminine"  
 
@@ -76,7 +76,7 @@ Excessive prefix in myriad similar forms and meanings:
 PU  𒊒 𓂋 pà  
 RUᵇ 𒊒 𓂋 RUⁿ rund [[𓅱]] RU[[™]] rotaᵐ  
 
-# PRO as verb !
+# PRO as verb !  
 
 amīcōs parāre ― befriend ⇔  pariō “to produce” and properus “ready”  
 PIE √per- “produce, procure, bring forward, bring forth” prepare provide furnish comparo apparō purpose  
@@ -124,7 +124,7 @@ PIE √per- “produce, procure, bring forward, bring forth” prepare provide f
 
 𓂝 𓊪 𓂋 𓐢 𓏜 | provide, equip (with), man (a vessel), aquire, incur (injury) | apropriate? offer aphuire aquire  
 
-# in [[Front]] < im Vor…
+# in [[Front]] < im Vor…  
 𓅓 𓄂 𓏤 mahir 𓁹 𒈤𒊑𒅀 maḫ-ri-ia  ⇔ [[mayor]]  
 
 𒁍𒊑 bu-ri φορβή phorbḗ фура́ж furáž forage 𒁍𒊑 buᵗri fodder 𐍆𐍉𐌳𐍂 fōdrą food pābulum ⇔ Fahr Fuhre?  
@@ -163,23 +163,23 @@ PIE √per- “produce, procure, bring forward, bring forth” prepare provide f
 𓊃 𓊪 𓂋 𓄭 𓂻 | arrive |saabuma < dospeti prispeti ≠ ժամանել žamanel  
 𓊪 𓂋 𓄭 𓂻 | arrive, reach, come | bereiken पहुँचना pahũcnā pervenio pro-  
 
-𒉺𒉡  paʳnu front, prime, first
+𒉺𒉡  paʳnu front, prime, first  
 
-# pro:active
-From Proto-Hellenic *prā́ťťō, from Proto-Indo-European *pr̥h₂-k-yé-ti, a *k-enlargement of *per-* (“to go over, cross”).[1]
-    IPA(key): /prǎːs.sɔː/ → /ˈpras.so/ → /ˈpra.so/ πρᾱ́σσω • (prā́ssō) (Koine) to do, practice
- pragmatic πραγματικός (pragmatikós, “active, versed in affairs”), from πρᾶγμα (prâgma, “a thing done, a fact”), in plural πράγματα (prágmata, “affairs, state affairs, public business, etc.”)
+# pro:active  
+From Proto-Hellenic *prā́ťťō, from Proto-Indo-European *pr̥h₂-k-yé-ti, a *k-enlargement of *per-* (“to go over, cross”).[1]  
+    IPA(key): /prǎːs.sɔː/ → /ˈpras.so/ → /ˈpra.so/ πρᾱ́σσω • (prā́ssō) (Koine) to do, practice  
+ pragmatic πραγματικός (pragmatikós, “active, versed in affairs”), from πρᾶγμα (prâgma, “a thing done, a fact”), in plural πράγματα (prágmata, “affairs, state affairs, public business, etc.”)  
 
-𒊕𒌅 ᵉris-tu erst < first (born) <> #istin ersten
-𒀀𒊓𒊑𒁺 ᶠa-sa-ri-du first [[1]] proto 𓊪 𓅮 𓄿 𓏏 𓏮 𓏗 Protheus 𓏌 𓏌 𓏌 𓅱 𓇯 𓈗   𒀀 ≈ 𓏌
-
-
-𒅁𒊒𒊻  ip-ru-us  "cease" <> √hypo 𓉐 𓂋 por-raus   evade
-𒅁𒊒𒊻  ip-ru-us parar pārirā perdre "cease" 
-𒅁𒊒𒊻𒑑 ip-ru-usᵗva/ma преставам prestavam "cease" ≠ übersteh
-
-𒄯 ᵠur₅ •pore in 𒈠𒄯 µBAᵠur₅ "before"
+𒊕𒌅 ᵉris-tu erst < first (born) ⇔ #istin ersten  
+𒀀𒊓𒊑𒁺 ᶠa-sa-ri-du first [[1]] proto 𓊪 𓅮 𓄿 𓏏 𓏮 𓏗 Protheus 𓏌 𓏌 𓏌 𓅱 𓇯 𓈗   𒀀 ≈ 𓏌  
 
 
-𐎿𐎣𐎡𐎲𐎡𐏁 𐏐 𐎫𐎹𐎡𐎹 𐏐 𐎱𐎼 𐏐 𐎿𐎢𐎥𐎭𐎶 
-s-k-i-b-i-š : t-y-i-y : p-r : s-u-g-d-m /Sakaibiš tayaiy para Sugdam/)
+𒅁𒊒𒊻  ip-ru-us  "cease" ⇔ √hypo 𓉐 𓂋 por-raus   evade  
+𒅁𒊒𒊻  ip-ru-us parar pārirā perdre "cease"  
+𒅁𒊒𒊻𒑑 ip-ru-usᵗva/ma преставам prestavam "cease" ≠ übersteh  
+
+𒄯 ᵠur₅ •pore in 𒈠𒄯 µBAᵠur₅ "before"  
+
+
+𐎿𐎣𐎡𐎲𐎡𐏁 𐏐 𐎫𐎹𐎡𐎹 𐏐 𐎱𐎼 𐏐 𐎿𐎢𐎥𐎭𐎶  
+s-k-i-b-i-š : t-y-i-y : p-r : s-u-g-d-m /Sakaibiš tayaiy para Sugdam/)  

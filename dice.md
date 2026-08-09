@@ -1,17 +1,17 @@
-# dictum
+# dictum  
 𒅗𒂵	dug₄-ga	duga	command	, talk 	#qibītu gebiete Gebot  
 
 𓆓 𓂧    𒂊 ᵈīkum “dyke, ditch”  
 
-𒊨 DUL •tell < 𒅗 DUG talk [[dice]] 𓆓 𓂧 𒊨 kuš₂ "quatschen" 𒊨𒅇𒉈 kuš₂ᵗù.ne questions !
+𒊨 DUL •tell < 𒅗 DUG talk [[dice]] 𓆓 𓂧 𒊨 kuš₂ "quatschen" 𒊨𒅇𒉈 kuš₂ᵗù.ne questions !  
 
 𒂊 ég Eck ᵈīkum  𒅗 du₁₁ dug₄  [[dice]] "say"  
 
 𒊕 SAĜ •SAKA < •DUKA 𒅗 DUG/KA δ!  
 
-𐎰𐎠𐎫𐎡𐎹 θātiy said declare(d)
+𐎰𐎠𐎫𐎡𐎹 θātiy said declare(d)  
 
-# directions
+# directions  
 𒁲𒊑𒁕;𒋾𒊑𒁕;𒋼𒊑𒋫	di-ri-da;ti-riᶜda;te-riᶜta 	dirida	directions, (divine) instruction, order			#têrtu  
 
 𒁕𒀊𒁀𒆪 da-ab-ba-ku 𓆓𓃀𓂧 δabaku > speak 𓆓𓂧 davk talk  
@@ -66,7 +66,7 @@ QUOTH < [[𒅗]][[𒆤]] kiti <
 [𒆠𒁉𒋾](kur) qí-bi-ti **Gebot** 𐌲𐌰𐌱𐌰𐌹𐌳 !!!  
 𒆠𒉈𒈠 qí-bí-ma [quoth](chat)  
 
-# Dictum 𓂧 𓏏 𓏜 ditum [[ma]]dita :
+# Dictum 𓂧 𓏏 𓏜 ditum [[ma]]dita :  
 𓌃 𓂧 𓏏 𓏜  MATTER  
 𓌃 𓂧 𓏏 𓏜 | matter, affair |  
 𓌃 𓂧 𓏏 𓈓 | 𐌼𐌰𐌸𐌻𐌴𐌹𐌽 “speech,discourse” | [[mouth]]eln mauscheln  masln ⇔ [quasseln](chat)  
@@ -149,8 +149,8 @@ VOICE   ձայն    δɑjn    "sayin ⇔ տոն     tɔn   Ton"
 
 𓈙 𓂧 | read, recite | šd | שַׁדָּר šiddēr "to recite"; Ar. شَرَدَ šarada "to narrate"; Skt. शद् śad "to recite"  
 
-𒋛𒀀𒁺 dirig-ĝen make claims
-𒋛𒀀𒁺 si-a-gen "sagen" make claims
+𒋛𒀀𒁺 dirig-ĝen make claims  
+𒋛𒀀𒁺 si-a-gen "sagen" make claims  
 
-𒈬𒈾 𒌤𒂊  mu-na.de2-e draw (water for her)
-𒈬𒈾 𒌤𒂊  mu-na-de2-e draw (𒅗 gu3) words => mund dice "say"
+𒈬𒈾 𒌤𒂊  mu-na.de2-e draw (water for her)  
+𒈬𒈾 𒌤𒂊  mu-na-de2-e draw (𒅗 gu3) words => mund dice "say"  

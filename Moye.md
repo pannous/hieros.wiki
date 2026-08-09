@@ -80,8 +80,11 @@ D7  𓁿 creye rain rayn rays
 𓁹 ⇔ PIE √men- [[mind]] μνάομαι mnáomai “to be mindful (of), remember” μνήμων mnḗmōn, “mindful (one)” अम्नासिषु amnāsiṣu  
 𓁹 𒈠𒈾𒀀𒋾	ma-na-a-ti /manāti/ see, to look at, to experience   Proto-Anatolian *manā-* PIE √mn-eh₂- ?  
 
-ⲙⲁϩ⳼ ↔  ⲙⲟϩ malû מָלֵא malé መልአ mälʾä مَلَأَ malaʾa 弥 mí 满 mǎn "fill" <> (aus)malen? 🖌 𓁺 𓁻 𓁼
+ⲙⲁϩ⳼ ↔  ⲙⲟϩ malû מָלֵא malé መልአ mälʾä مَلَأَ malaʾa 弥 mí 满 mǎn "fill" ⇔ (aus)malen? 🖌 𓁺 𓁻 𓁼  
 
 
-𒆠𒅊𒀩 #ulutim2(ki-igi-na₂) √Kucken appearance 
-𒈬𒂊 𒅆𒆥𒆥 muʸe ši-kiĝ2-kiĝ2 seek
+𒆠𒅊𒀩 #ulutim2(ki-igi-na₂) √Kucken appearance  
+𒈬𒂊 𒅆𒆥𒆥 muʸe ši-kiĝ2-kiĝ2 seek  
+
+𒈬𒁲 mu-de mind muᵛidû wit 𓁹 𓁺  
+𒈬𒁲 recognize  

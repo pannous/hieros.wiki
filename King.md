@@ -2,9 +2,9 @@
 
 🜲 REGULUS 🜳 🜴 🜵  
 
-𓇓 𓏏 𓈖 [[sultan]] [[shar]]
+𓇓 𓏏 𓈖 [[sultan]] [[shar]]  
 
-𓈖 𓇓 𓏏 ነገሥት nägäst "king" !
+𓈖 𓇓 𓏏 ነገሥት nägäst "king" !  
 
 𐀓𐀙𐀊   ku-na-ja  γυναία  queen, woman  
 𐀓𐀙𐀑𐀯  ku-na-ki-si γυναιξί [[gyne]]… woman  
@@ -13,30 +13,30 @@
 𒂷𒆠 GÁ∼KI ≈ king  
 𒂷𒆠 mal-ki [[malik]] "ruler"  
 
-𐏋 𐏐 𐏋  king of kings
-𐏋 xs. xš. xšāyaθiya <> 𐎧𐏁𐏂𐎶 xšaçam zardom
+𐏋 𐏐 𐏋  king of kings  
+𐏋 xs. xš. xšāyaθiya ⇔ 𐎧𐏁𐏂𐎶 xšaçam zardom  
 
 Kings as humans and gods:  
 A40 …	𓀭 𓀮 𓀯 𓀰 𓀱 𓀲 𓀳 𓀴 𓀵 𓀶 𓀷 𓀸 𓀹 𓀺 𓀻 𓀼 𓀽 𓁚  
 C1 …  𓁛 𓁜 𓁝 𓁞 𓁟 𓁠 𓁡 𓁢 𓁣 𓁤 𓁥 𓁦 𓁧 𓁨 𓁩 𓁪 𓁫 𓁬 𓁭 𓁮 𓁯 𓁰 𓁱 𓁳 𓁴 𓁵  
-# 𓇓 𓏏 𓀻 sultan 𓇓 𓏏 𓈖 ⇔ [[sit]] 𓀭 𓀻 𓀼 𓁖 ⇔ [[seat]] 𓈖 𓇓 𓏏  [[Ensi]]ᵗ
+# 𓇓 𓏏 𓀻 sultan 𓇓 𓏏 𓈖 ⇔ [[sit]] 𓀭 𓀻 𓀼 𓁖 ⇔ [[seat]] 𓈖 𓇓 𓏏  [[Ensi]]ᵗ  
 󳂘 󳂙 󳂚 󳂛 󳂜 󳂝 󳂞 󳂟 󳂠 󳂡 󳂢 󳂣 󳂤 󳂥 󳂦 󳂧 󳂨 󳂩 󳂪 󳂫 󳂬 󳂭 󳂮 󳂯 󳂰 󳂱 󳂲 󳂳 󳂴 󳂵 󳂶 󳂷 󳂸 󳂹 󳂺 󳂻 󳂼 󳂽 󳂾 󳂿 󳃀 󳃁 󳃂 󳃃 󳃄 󳃅 󳃆 󳃇  
 󳃘 󳃙 󳃚 󳃛 󳃜 󳃝 󳃞 󳃟 󳃠 󳃡 󳃢  
 
-FULL:
-󳂘 󳂙 󳂚 󳂛 󳂜 󳂝 󳂞 󳂟 󳂠 󳂡 󳂢 󳂣 󳂤 󳂥 󳂦 󳂧 󳂨 󳂩 󳂪 󳂫 󳂬 󳂭 󳂮 󳂯 󳂰 󳂱 󳂲 󳂳 󳂴 󳂵 󳂶 󳂷 󳂸 󳂹 󳂺 󳂻 󳂼 󳂽 󳂾 󳂿 󳃀 󳃁 󳃂 󳃃 󳃄 󳃅 󳃆 󳃇 󳃈 󳃉 󳃊 󳃋 󳃌 󳃍 󳃎 󳃏 󳃐 󳃑 󳃒 󳃓 󳃔 󳃕 󳃖 󳃗 󳃘 󳃙 󳃚 󳃛 󳃜 󳃝 󳃞 󳃟 󳃠 󳃡 󳃢 󳃣 󳃤 󳃥 󳃦 󳃧 󳌊 󳌋 󳌌 󳆜 󳆝 
-󳈿 󳉀 󳉁 󳉂 󳉃 󳉄 󳉎 󳉏 󳉐 󳉑 󳉒 󳉓 󳉚 󳉛 󳉜 󳉝 󳉞 󳉟 󳉠 󳉡 󳉢 󳉣 󳉤 󳉥 󳉦 󳉧 󳉨 󳉩 󳉮 󳉯 󳉰 󳉱 󳉲 󳉿 󳊀 
-󳐋 󳐌 󳐍 󳐎 󳐐 󳌕 󳌖 󳌗 󳃾 
-󳈶 󳈷 󳈸 󳈹 󳈺 󳈻 󳈼 󳈽 󳈾 󳉪 󳉫 󳉬 󳑫 󳉭 󳌘 󳌙 󳌚 
-󳑞 󳑟 󳑠 󳑡 󳑢 󳑣 󳑤 󳑥 󳑦 󳑧 󳑨 󳑩 󳑪 󳑫 󳑬 󳑭 󳑮 󳑯 󳑰 󳑱 󳑶 󳑷 󳑸 󳑹 󳑺 󳑻 󳑼 󳑽 󳐻 󳐼
-󳋺 󳉔 󳉕 󳉖 󳉗 󳉘 󳉙 󳉳 󳉴 󳉵 󳉶 󳉷 󳉸 󳉹 󳉺 󳉻 󳉼 󳉽 󳉾 󳉅 󳉆 󳉇 󳉈 󳉉 󳉊 󳉋 󳉌 󳉍 󳇼 󳇽 󳇾 󳇿 󳈀 
-󳌛 󳌜 󳌝 󳌞 󳌟 󳌠 󳌡 󳌢 󳌣 󳌤 󳌦 󳌨  󳌬  󳌵 󳌶 󳌷 󳌹  󳍃 󳍄 󳍅 󳍆 󳍇 󳍈 
-󳑾 󳑿 󳒀 󳒁 󳒂 󳒃 󳒄 
-󳓿 󳔀 󳔊 󳔋 󳔌 󳔍 󳔐 󳔑 󳔒 󳔓 󳔔 󳔕 󳔖 󳔗 󳔘 󳔙 󳔚 󳔛 󳔜 󳔝 󳔞 󳔟 󳔠 󳔡 󳔢 󳔣 󳔤 󳔥 󳔦 󳔧 󳔨 󳔩 󳔪 󳔫 
-󳔬 󳔭 󳔮 󳔯 󳔰 󳔱 󳔲 󳔳 󳔴 󳔵 󳔶 󳔷 󳔸 󳔹 
-󳕙 󳕚 󳕛 󳕜 󳕝 󳕞 󳕟 󳕠 󳕡 󳕢 󳕣 󳕤 󳕥 󳕦 󳕧 󳕨 󳕩 󳕪 󳕫 󳕬 󳕭 󳕮 󳕯 󳕰 󳕱 󳕲 
-󳗔 󳗕 󳗖 󳗗 󳒤 󳒥 󳒦 
-󳘹 󳘻 󳘼 󳘽 󳘪 󳘾 󳙢 󳙣 󳕾 󳕿 󳖀 󳙵 󳙶
+FULL:  
+󳂘 󳂙 󳂚 󳂛 󳂜 󳂝 󳂞 󳂟 󳂠 󳂡 󳂢 󳂣 󳂤 󳂥 󳂦 󳂧 󳂨 󳂩 󳂪 󳂫 󳂬 󳂭 󳂮 󳂯 󳂰 󳂱 󳂲 󳂳 󳂴 󳂵 󳂶 󳂷 󳂸 󳂹 󳂺 󳂻 󳂼 󳂽 󳂾 󳂿 󳃀 󳃁 󳃂 󳃃 󳃄 󳃅 󳃆 󳃇 󳃈 󳃉 󳃊 󳃋 󳃌 󳃍 󳃎 󳃏 󳃐 󳃑 󳃒 󳃓 󳃔 󳃕 󳃖 󳃗 󳃘 󳃙 󳃚 󳃛 󳃜 󳃝 󳃞 󳃟 󳃠 󳃡 󳃢 󳃣 󳃤 󳃥 󳃦 󳃧 󳌊 󳌋 󳌌 󳆜 󳆝  
+󳈿 󳉀 󳉁 󳉂 󳉃 󳉄 󳉎 󳉏 󳉐 󳉑 󳉒 󳉓 󳉚 󳉛 󳉜 󳉝 󳉞 󳉟 󳉠 󳉡 󳉢 󳉣 󳉤 󳉥 󳉦 󳉧 󳉨 󳉩 󳉮 󳉯 󳉰 󳉱 󳉲 󳉿 󳊀  
+󳐋 󳐌 󳐍 󳐎 󳐐 󳌕 󳌖 󳌗 󳃾  
+󳈶 󳈷 󳈸 󳈹 󳈺 󳈻 󳈼 󳈽 󳈾 󳉪 󳉫 󳉬 󳑫 󳉭 󳌘 󳌙 󳌚  
+󳑞 󳑟 󳑠 󳑡 󳑢 󳑣 󳑤 󳑥 󳑦 󳑧 󳑨 󳑩 󳑪 󳑫 󳑬 󳑭 󳑮 󳑯 󳑰 󳑱 󳑶 󳑷 󳑸 󳑹 󳑺 󳑻 󳑼 󳑽 󳐻 󳐼  
+󳋺 󳉔 󳉕 󳉖 󳉗 󳉘 󳉙 󳉳 󳉴 󳉵 󳉶 󳉷 󳉸 󳉹 󳉺 󳉻 󳉼 󳉽 󳉾 󳉅 󳉆 󳉇 󳉈 󳉉 󳉊 󳉋 󳉌 󳉍 󳇼 󳇽 󳇾 󳇿 󳈀  
+󳌛 󳌜 󳌝 󳌞 󳌟 󳌠 󳌡 󳌢 󳌣 󳌤 󳌦 󳌨  󳌬  󳌵 󳌶 󳌷 󳌹  󳍃 󳍄 󳍅 󳍆 󳍇 󳍈  
+󳑾 󳑿 󳒀 󳒁 󳒂 󳒃 󳒄  
+󳓿 󳔀 󳔊 󳔋 󳔌 󳔍 󳔐 󳔑 󳔒 󳔓 󳔔 󳔕 󳔖 󳔗 󳔘 󳔙 󳔚 󳔛 󳔜 󳔝 󳔞 󳔟 󳔠 󳔡 󳔢 󳔣 󳔤 󳔥 󳔦 󳔧 󳔨 󳔩 󳔪 󳔫  
+󳔬 󳔭 󳔮 󳔯 󳔰 󳔱 󳔲 󳔳 󳔴 󳔵 󳔶 󳔷 󳔸 󳔹  
+󳕙 󳕚 󳕛 󳕜 󳕝 󳕞 󳕟 󳕠 󳕡 󳕢 󳕣 󳕤 󳕥 󳕦 󳕧 󳕨 󳕩 󳕪 󳕫 󳕬 󳕭 󳕮 󳕯 󳕰 󳕱 󳕲  
+󳗔 󳗕 󳗖 󳗗 󳒤 󳒥 󳒦  
+󳘹 󳘻 󳘼 󳘽 󳘪 󳘾 󳙢 󳙣 󳕾 󳕿 󳖀 󳙵 󳙶  
 
 
 𒌋𒌋 MAN 𓀀 & women 𓁐 = 𒌍 𒌋𒌋 sin-niš gynes female  
@@ -60,7 +60,7 @@ sunki-me  "Königtum"  < sunki-  "König" •cun'ki
 𐀷𐀙𐀏𐀵  wa-na-ka-to Fανάκτει  Phoenix wanax wanax, king,leader aristocrat  
 𐀷𐀙𐀭   wa-na-sa    Fάνασσα Phoenicia Φάνης Phánēs Vanessa Venus queen  
 
-# [[PRO]]… Führer Basil
+# [[PRO]]… Führer Basil  
 𒁈 BARA2, barag = [423x] ruler, king; dais, seat; [52x] sack; a part of an animal's body; [7x] mix  
 𒁈 BÁRA Führer •ba[sil](sultan)  
 𒁈 BÁRA führen ⇔ 𓉐  
@@ -71,7 +71,7 @@ sunki-me  "Königtum"  < sunki-  "König" •cun'ki
 𓂾 𓏏 𓇋 𓇋 𓏏 | administratrix | potith / potisse ⇔ ba'alat [[baal]]  
 
 
-# 𓇓 𓏏 𓈖 sultan
+# 𓇓 𓏏 𓈖 sultan  
 
 𓇓 𓏏 𓈖  𐌸𐌹𐌿𐌳𐌰𐌽 þiudan “king” ⇔  
 𓇓 𓏏 𐀯-𐀵	si-to	σιτάρι sitári	σιτηρά sitirá [[seed]] •'grain'  σιτάριον sitárion “wheat”  στάρι stári > starch  
@@ -85,7 +85,7 @@ sunki-me  "Königtum"  < sunki-  "König" •cun'ki
 𐎧𐏁𐎠𐎹𐎰𐎡𐎹 xšāyaθiya •xsaratyan  
 
 
-# 𓇔 Roggen rye ⇔ Ray Raj Rex Regul regent 𓇓 𓏏 𓈖
+# 𓇔 Roggen rye ⇔ Ray Raj Rex Regul regent 𓇓 𓏏 𓈖  
 
 𓂋 𓐍 𓏛 𓀀 | wise man | Rick rekmer ⇔ regent raj king  latin reading 𓂋 𓐍 sage ( 𓂋 os ) ⇔ gudrys  
 𓂋 𓐍 𓏛 𓀀 | wise man | 𐎈𐎋𐎎 ḥkm חכם khakhám حَكِيم ḥakīm חַכִּים ḥakkīm ⇔ Joachim "brother"!?  
@@ -108,16 +108,16 @@ sunki-me  "Königtum"  < sunki-  "König" •cun'ki
 
 [[ma]]rog' =>  
 
-# 𓌽 دَخْن daḵn da'king ⇔ duke
+# 𓌽 دَخْن daḵn da'king ⇔ duke  
 
 𓎝 𓎛 𓏏 𓌽 𓏥 ___ ⇔ ⲇⲟⲩⲭ 	 🇬🇷 m. duke, prince, king, leader  
 
-# cross grass Hirse
+# cross grass Hirse  
 
 𒆜 כַּרְסֹ karso cross of windmill 𓐩  ∼ 𒆜𒋛𒁖𒆪 | miller  
 𒆜 κεχρί kechrí ∼ 米 mǐ millet  
 
-# 米 mǐ millet ⇔ malik
+# 米 mǐ millet ⇔ malik  
 
 𓐩 mill milled mehl ⇔ Mark?  
 
@@ -126,20 +126,20 @@ sunki-me  "Königtum"  < sunki-  "König" •cun'ki
 
 emergent =>  
 
-# [[𓇣]] Emmer 𓇔 Emir
+# [[𓇣]] Emmer 𓇔 Emir  
 
 𒆪𒈾𒋗 | emmer |	ku-na-šu kunašu ⇔ König king  
 
 𓌸𓂋 Amur 𒌋𒌋 Menes ?  
 
-# King ≈ Priest
+# King ≈ Priest  
 𓍛 ḥm hammer ⇔ 𓍋 #mer  
 𓍛 kómer כֹּמֶר "priest"  
 𓍛 Kahn ካህን kahn ࡊࡀࡄࡍࡀ kahna כָּהֲנָא kāhănā כֹּהֵן kōhḗn Cohen kuhani כהן kohen 𐤊𐤄𐤍 khn 𐎋𐎅𐎐 khn "priest"  
 𓍛 Kahn kunigas ຄຸນພໍ່ khun phǭ king-priest ᚴᚢᚾᚢᚴᛁ kunuki  
 𓍛 ϩⲟⲛⲧ hontʳ 𓊹 𓍛 •ḥm-ntr 𒂗 ENᵗ ᴴENᵗ •[[hand]] "priest" chant ⇔ song  
 
-# [[𓇗]] barley ⇔ basileús ?
+# [[𓇗]] barley ⇔ basileús ?  
 
 𓇡 [[𓇗]] | barley | •šamīr > Emmer 𓇣  
 
@@ -158,14 +158,14 @@ parsley ⇔ [[Peter]] Poter Potenza
 𓊪 𓎛 𓄖 𓏏 𓏮 𓀜 | power| POTENCE poter > poher > power  
 
 
-# ???
+# ???  
 𒆗𒌅  rub-tu Rübe™ “turnip”  
 𒆗𒌅  nap-tu napo™ “turnip”  
 𒆗𒌅  lap-tu לֶפֶת lefet “turnip”  
 𒆗𒌅  lap-tu tulip [[reverse]]  
 
 
-# ⲟⲩⲣⲟ ∼ [[shar]]ⲟ
+# ⲟⲩⲣⲟ ∼ [[shar]]ⲟ  
 ⲟⲩⲣⲟ king ∼ souros [[ⲟ]]=𐤏=ס=σ  /houro/ in sic dialects  
 ⲟⲩⲣⲟ , ϥ. ⲟⲩⲣⲱ , pl. ⲟⲩⲣⲱⲟⲩ 	 	m king, f. queen  
 ⲉⲣⲟⲩⲣⲟ 	 be king, reign  
@@ -197,7 +197,7 @@ Graf ⇔ կռիվ kṙiv [[guerre]] קְרָב krav Krieg @ Kring > king (Krist)
 𐀣𐀯𐀩𐀄 qa-si-re-u ⇔ Quasiris ⇔ ᶜOsiris  
 
 
-# ŠAKKAN₂ šagin king
+# ŠAKKAN₂ šagin king  
 𒄊𒀴 [Shakkanakku](https://en.wikipedia.org/wiki/Shakkanakku) or šagina, Mari dynasty “kings” <  
 𒄊𒀴  GIR.NITA 𒇽𒃻𒃶𒅘𒆪 (LU) šá.KÁM.úš.ku #Shakkanakku a title designating a military governor  
 𒄊𒀴 ŠAKKAN₂.NITA ≠ Schikane chicane schicken send *skeg-* *skek-* move …  
@@ -205,10 +205,10 @@ Graf ⇔ կռիվ kṙiv [[guerre]] קְרָב krav Krieg @ Kring > king (Krist)
 𒅤𒊭𒀭𒈹𒂞 𒑐𒋼𒋛 𒈹𒂞𒆠 𒄊𒀴 𒈣𒋾 𒉏𒆠  
 Puzur-Šušina(k) Ensi of Susaⁿ, šagin of Elam"  
 
-# 𓇓 𓈖 𓏏 zemt
+# 𓇓 𓈖 𓏏 zemt  
 𜐇𜏩𜎅 𜎼𜒇𜏦𜏵 zemt anzari "King of Anshan"  
 
-# sunki zunki •cungi king
+# sunki zunki •cungi king  
 𒋢𒄊				su-gìr  
 𒋢𒄒				su-kip  
 𒋢𒌦𒄊		su-un-gìr  
@@ -220,42 +220,42 @@ Puzur-Šušina(k) Ensi of Susaⁿ, šagin of Elam"
 𒋢𒄊 𓇓 𓂋 su-gìr > [[shar]]  
 
 
-# other associations
+# other associations  
 𓇓 𓏏 𐀯-𐀵	si-to	σιτάρι sitári	[[𓊨]] [[𓇼]] [[𒀭]]  
 
-# 🟥 𓃗
+# 🟥 𓃗  
 𒍽𒈠  ʳHUŠ-ma  "king" HUŠma rouge regime riçma ⇔ مَلِك malik  #šarru  
 𒍽;𒄊 ʳhuš ʳhuš₂ rose •rouge ≈ rage "furious, angry; (to be) reddish, ruddy" #ezzu  
 
-# [[PRO]] про́са prósa Preußen? << Gothic !
+# [[PRO]] про́са prósa Preußen? << Gothic !  
 𓃗 P'Ross Führer  
 
-# βασιλεύς µβαιλύς embassador boss ?
+# βασιλεύς µβαιλύς embassador boss ?  
 
 
 𒆲𒋗 	kun-šu •kemmer…  ⇔ mayor consul  
 𒆲𒋗 	emmer  
 
-# Elamite Kings
+# Elamite Kings  
 https://en.wikipedia.org/wiki/List_of_Elamite_kings  
 
-# Egyptian Kings "pharaoh"
+# Egyptian Kings "pharaoh"  
 
-# Lord
+# Lord  
 ܡܪܝܐ  māryā ≈ Mark ≈ [[malik]]  
 [[𓎟]]  
 𒈛  𒈤 SUKKAL MAḪ, 𓎟 maḫa, exalted vizier  
 
-# big man
+# big man  
 رَبّ rabb اَلرَّبّ ar-rabb  
 
-# 𓂔 a'Kaᵒⁿ
+# 𓂔 a'Kaᵒⁿ  
 𓅜 𐌰𐌷𐌰 ≈ 𓄿 𓐍 | spirit | 𓂔 a'Ka  
 
 𓂓 𓏤 | kingship, will (of king), goodwill, phantom, soul, spirit, essence (of a being), personality, fortune,  
 
 
-# Queen
+# Queen  
 𒊬 sar [[zar]]  
 𒊬𒋥 sar-rat  цары́ца carýca 𒈗𒋾 அரசி araci Regina rigina reina arreina రాణి rāṇi رانی rānī  
 𓎟 𓏏 𓁐 𓇾 𓈇 𓏤 queen "(Lady of the Land)" ⇔ Belat  
@@ -276,16 +276,16 @@ https://en.wikipedia.org/wiki/List_of_Elamite_kings
 
 𓅭 𓇳 [SaRe](shar) / Günre Jünger ⇔ Kinger  
 
-# Erb-Priester
-𓂋𓊪𓂝 #Iry-pat #jrj-pꜥt "member of the elite" <> 𓊪 𓂝 𓏏 𓆇 𓀀 𓁐 𓏥 | patricians, mankind | 
-𓂋𓊪𓂝 Patriarch ⲡⲁⲧⲣⲓⲁⲣⲭⲓⲕⲟⲥ father or chief of arace, title of the bishops of alexandria
-𓂋𓊪𓂝 Hereditary Prince, crown prince, holder was the second ruler in the country 
-𓂋𓊪𓂝𓏏  Hereditary Princess iryt-p`t  <> Cleopatra
-(e.g. 𓇳 𓅭 𓏏 Sitre Re-Sait "Tia" God’s Mother, Great King’s Mother of Seti I / Ramses I)
+# Erb-Priester  
+𓂋𓊪𓂝 #Iry-pat #jrj-pꜥt "member of the elite" ⇔ 𓊪 𓂝 𓏏 𓆇 𓀀 𓁐 𓏥 | patricians, mankind |  
+𓂋𓊪𓂝 Patriarch ⲡⲁⲧⲣⲓⲁⲣⲭⲓⲕⲟⲥ father or chief of arace, title of the bishops of alexandria  
+𓂋𓊪𓂝 Hereditary Prince, crown prince, holder was the second ruler in the country  
+𓂋𓊪𓂝𓏏  Hereditary Princess iryt-p`t  ⇔ Cleopatra  
+(e.g. 𓇳 𓅭 𓏏 Sitre Re-Sait "Tia" God’s Mother, Great King’s Mother of Seti I / Ramses I)  
 
-The title is already attested in the First Dynasty: one of the first holders was Merka,[2] official under king Qa'a. 
+The title is already attested in the First Dynasty: one of the first holders was Merka,[2] official under king Qa'a.  
 
-sultan 𓇓 𓏏 𓈖 𒈗𒀀𒉌𒅕 lugal-anir HIS king
-he 	𒅔 𒉌	in, ni	hin, on, neutral,  𓆑 natter
+sultan 𓇓 𓏏 𓈖 𒈗𒀀𒉌𒅕 lugal-anir HIS king  
+he 	𒅔 𒉌	in, ni	hin, on, neutral,  𓆑 natter  
 
-𓋹 ≈ 𓃶 ≈ 羊 ≈ 央 in 英 noble hero <> 王 ᵏWáng 皇 ᵏhuáng 国 guóⁿ 主 zhǔᵒⁿ 全 quán 𓎟 玉玊⺩匡 kuāng ☑
+𓋹 ≈ 𓃶 ≈ 羊 ≈ 央 in 英 noble hero ⇔ 王 ᵏWáng 皇 ᵏhuáng 国 guóⁿ 主 zhǔᵒⁿ 全 quán 𓎟 玉玊⺩匡 kuāng ☑  

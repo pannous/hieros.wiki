@@ -1,26 +1,29 @@
-# sheep < [[capre]] 󳧔 󳧓 󳨬 󳢯 󳩎 𓃙 𓃚 𓃶 󳩻 𓄅 𓄆𓃝 <> 𓃜 𓃛
+# sheep < [[capre]] 󳧔 󳧓 󳨬 󳢯 󳩎 𓃙 𓃚 𓃶 󳩻 𓄅 𓄆𓃝 ⇔ 𓃜 𓃛  
 
 󳥊 󳥋 󳥌 󳥍 󳥎 󳨺 󳩈 󳢤 󳢥 󳢦 󳢧 󳢨 󳢩 󳢪 󳢫 󳩎 󳢯 󳧓 󳨬 󳧔 󳧕 󳣗 󳣘 󳣙 󳣚 󳣛 󳣜 󳣝 󳣞 󳣟 󳤓 󳤔 󳤕 󳤖 󳤗 󳤘 󳤙 󳤚 󳤛 󳤜 󳤝 󳤞 󳤟 󳤠 󳤡 󳤢 󳢬 󳢭 󳢮 󳧙 󳧚 󳧜 󳨜 󳨝 󳨞 󳨟 󳧌 󳧍 󳧎 󳧏 󳧐 󳧹 󳧑 󳧒 󳩟 󳩠 󳩡 󳩢 󳩣 󳮞 󳩹 󳩺 󳩻 󳩼 󳩽 󳩾 󳩿 󳫻 󳫼 󳫽 󳫾 󳮬 󳮃 󳮄 󳮇 󳩷 󳩸  
 
-see [[gender]]
+see [[gender]]  
 
 [[𓃝]] كَبْش kabš  כֶּבֶשׂ kɛ́ḇɛś 𐤊𐤁𐤔 kbš “sheep” > כָּבוֹד kavód > 𓈙 𓆑 𓏏 𓄆 σέβας "awe" > ewe  
 
-[[𒄾]] KUŠ₈ ≈ kvš כבש keves 🐑  <>  𓐍 𓃀 𓏴 𓀤  
+[[𒄾]] KUŠ₈ ≈ kvš כבש keves 🐑  ⇔  𓐍 𓃀 𓏴 𓀤  
 
-𓋴 𓇋 𓎛 𓃶  šarīf شريف "noble"    𓃙 𳃙 ...f 𴂪
+𓋴 𓇋 𓎛 𓃶  šarīf شريف "noble"    𓃙 𳃙 ...f 𴂪  
 
 𓋴 𓃜 𓃛 | sheep, ram | ⲉⲥⲱⲟⲩ ˢcwoƒ Schaf 𓃙  
 𓋴 𓃜 𓃛 | sheep, ram | ⲉⲥⲱⲟⲩ ˢcשoƒ scšoƒ 𓃙  
 𓋴 𓃜 𓃛 | sheep, ram | ǧavre ⇔ [[capre]]  
 𓋴 𓃜 𓃛 | sheep | s'ba / s'pu / she-bull ⇔ 𓃜 𓂸 phallo  
 
+𓋴 𓃜 𓃛 | sheep |  ṣēnuᵐ ↔ غنم ġanam "sheep"  צאן ṣōʾn /zohn/ ḍaʾn  
+𓋴 𓃜 𓃛 | sheep |  𒍢𒉌 𒍢 𒂊𒉡 ṣe-e-nu ṣēnuᵐ ↔ 𒍣  𒃮 غنم ġanam "sheep" 𒁳 ḍaʾn 𒌅 𒍧 ZIB  𒍦	ZIB sheep  
+
 𓈙 𓆑 𓄅 Schaf [[sheep]] σέβας sevas "awe, reverence, wonder" ⇔ schau? 𓁿 𓂀  
 
 𓈙 𓆑 𓈙 𓆑 𓏏 𓄅 | ram's head | sheep™ ⇔ cheps cephalos Sebastian Kopf  
 
 𒉺𒅁𒉺𒊒 	šap-pa-ru šaparu šapparu sheep-bull 𒁍 púʳ par פר 𒀠𒁍  
-𒉺𒅁𒉺𒊒 	a wild animal, phps. wild ram
+𒉺𒅁𒉺𒊒 	a wild animal, phps. wild ram  
 
 Alshat (ν Capricorni) الشاة al-shāṭ “the sheep”  
 
@@ -35,7 +38,7 @@ sheep @ [[cattle]] :
 
 𓏠 𓈖 𓃒 𓀸 ⲙⲁⲛⲉⲥⲱⲟⲩ man@ⲉⲥⲱⲟⲩ "sheep" => shepherd  
 
-# ibex bock
+# ibex bock  
 𓃵 > 𓃲 > 𓃶 > 𓃙  
 𓇋 𓁺 | Barbary sheep | 𓐍 𓁺 | bearded ones |  
 𓇋 𓃀 𓏡 𓅱 𓃲  | Barbary sheep | ⇔ ewe  
@@ -89,7 +92,7 @@ caprice ⇔ surprise rise
 𓊃 𓂋 𓃜||ram, sheep|crp capri sheep? syrer? zyram? serb?  
 𓊃 𓂋 𓃜 ||ram, sheep|zrm the ram syram [[bu]]ram ⇔ бара́н barán  
 
-# ewe
+# ewe  
 𒇇 u3 ewe  
 𐀥	OVIS ávi-  
 𓃛	Vieh eVe  
@@ -101,7 +104,7 @@ caprice ⇔ surprise rise
 
 𓃀 𓅡 𓇋 𓇋 | foot-ewer  
 
-# [[bock]]
+# [[bock]]  
 𒁍𒃵𒌅 	bu-qam-tu  
 𒁍𒃵𒌅 	ewe lamb  
 𒁍 buᵏ 𒂊𒁍 	e-pu to bake  
@@ -134,7 +137,7 @@ Punic: 𐤔 s (sheep)
 
 𒊑 𒂍𒌝 re'ûm, “to pasture” «roam»  رَاعِي rāʿī “herdsman” רֹעֶה roʿɛ̂ “herdsman”  
 
-# sharp carve
+# sharp carve  
 Degen ⇔ dacun "sharp" šulihun, šolonggo, sliceing  
 𓈖 𓈙 𓅓 𓌪 | cut, sharpen ? |  
 𓌒 | sharpen (a knife) |  
@@ -155,4 +158,4 @@ Degen ⇔ dacun "sharp" šulihun, šolonggo, sliceing
 𓃅𓇼󳹖 Orion ≈ 𓋴 𓐟 𓄿 𓎛 𓃃 𓏜 ≈ 𓋴 𓃀 𓇼 •al-Šabar الجَبَار al-jabār Shephard/Giant  
 𓃅𓇼󳹖 Orion •an-Sobhor ensifer ēnsi “sword” -fer “-carrying” ξιφήρης xiphḗrēs  
 
-𒄾 ḪUL₂  <> [[Haraham]] خروف  ᶴḫarūf 🐑
+𒄾 ḪUL₂  ⇔ [[Haraham]] خروف  ᶴḫarūf 🐑  

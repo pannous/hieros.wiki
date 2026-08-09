@@ -1,22 +1,22 @@
 [[𓂡]] [[𓂞]] 𓂩 𓂫 [[𓂧]] 𓂦  
-[[𓂧]] 𒛷 DA
-[[𓂞]] da ⇔ 𒛻 DAM [[dom]] [[𓂟]] ϯⲙ (give) [[don]] 𒛸 DA 𒛹 DA
-[[𒁕]] DAᵘ Daumen Dauer 𒛶 DA
+[[𓂧]] 𒛷 DA  
+[[𓂞]] da ⇔ 𒛻 DAM [[dom]] [[𓂟]] ϯⲙ (give) [[don]] 𒛸 DA 𒛹 DA  
+[[𒁕]] DAᵘ Daumen Dauer 𒛶 DA  
 
 Deen see [[Deem]] "judge"  
 
 don "give" ⇔ tend, tenēō "hold, contain" ⇔ tense (stretch) ⇔ [extend](https://en.wiktionary.org/wiki/%CF%84%CE%B5%CE%AF%CE%BD%CF%89#Ancient_Greek)  
 𓂧 𓋬 𓆓 𓏛 , 𓎛 𓏏 𓂝 extend, spread (hand) 𓍑 𓄿 𓏴 𓊠 , 𓄫 𓏲 𓏏 𓀁 𓀀  
 
-𓂧 𓅱 𓂡, 𓏙 𓂝 𓂋 𓂞 dar(reiche) teil- տալ tal tɑl "to give"
+𓂧 𓅱 𓂡, 𓏙 𓂝 𓂋 𓂞 dar(reiche) teil- տալ tal tɑl "to give"  
 
-𒀜𒁷 ad+din "give" 
+𒀜𒁷 ad+din "give"  
 
-𒁲 di deed decision deeming #dīnu  	lawsuit, trial; legal 
+𒁲 di deed decision deeming #dīnu  	lawsuit, trial; legal  
 
-𒁕𒄩𒌅 da-ha-tu data 𒁲𒁕 (to) judgments @ Sumerian !
-𒁕𒄩𒌅 da-ku-tu ducto (@doctor)
-𒁕𒄩𒌅 donation, bribe
+𒁕𒄩𒌅 da-ha-tu data 𒁲𒁕 (to) judgments @ Sumerian !  
+𒁕𒄩𒌅 da-ku-tu ducto (@doctor)  
+𒁕𒄩𒌅 donation, bribe  
 
 
 𒀭 ᵈAn Don Janus male Venus : Deon [[Deus]] is voiced in  
@@ -25,7 +25,7 @@ don "give" ⇔ tend, tenēō "hold, contain" ⇔ tense (stretch) ⇔ [extend](ht
 𒀭𒀀𒉣𒈾 ᵈAnunnaki 𒁕𒉡𒁲𒉈 da-nuna-ke4-ne 𒁕𒉣𒈾 da-nun-na 𒁕𒉡 da-nuna Deon  
 𒀭𒀀𒉣𒈾 ≈ "offspring of An" 𓀔 𓈖 𓈖 "princely offspring"  
 
-男 Don
+男 Don  
 
 󳲌 𓂧 𓈖 Den Don Daniel, founding father [[pharaoh]] of 1.st dynasty 'God is my Judge'  
 
@@ -45,12 +45,12 @@ da-/ta- (to take) [IE *dó-* (to give, to take, to exchange), CA *da-* (to give)
 𒁺𒉌𒄴;𒁺𒉌𒄩;𒁺𒈾𒀸;𒁺𒈾𒋡;𒇷;𒇷𒄴;𒇷𒅅 duna-; duni-; du-ni-h; du-ni-ha; du-na-áš; du-na-qa don	"give"  
 𒁺𒈠;𒁺𒈠𒅖 take 	duma; du-ma; du-ma-iš	⇔ don @ Elamite  
 
-# donations
+# donations  
 𒁺𒌦 𒄣 DU-UN-KU Dank "favour"  
 
 [[𓂜]] [[𓈖]]  
 
-# Don [[𓈖]]
+# Don [[𓈖]]  
 𒆗 ≈ 𒄑𒀀 Gishamu ≈ Kishon :  
 𒆗 DAN DON 𐦊 strong •strohm drome  
 
@@ -134,21 +134,28 @@ Persian تنیدن (tanidan, “to weave”)
 ⇔ tennon tendon ≈ tant (“string of a musical instrument”)  
 ≠ taunt < tempt ⇔ cut  
 
-# donations
-𒈾𒆗 na-dan "gift"
-𒉡𒁺𒈾𒄠 nu-du-na-am
-𒊩𒅆𒎕 #damqati damn good "favours"
-𒅆𒎕𒁕 damqatu damn'good benefits (𒁕 droit:right)
+# donations  
+𒈾𒆗 na-dan "gift"  
+𒉡𒁺𒈾𒄠 nu-du-na-am  
+𒊩𒅆𒎕 #damqati damn good "favours"  
+𒅆𒎕𒁕 damqatu damn'good benefits (𒁕 droit:right)  
 
-𒋚 𒈪𒁺𒉌 sah-mi-du-ni submit, send √ don
+𒋚 𒈪𒁺𒉌 sah-mi-du-ni submit, send √ don  
 
-# datum
-𒎙𒁕𒀜𒌅 man-da-at-tu mandate "tribute"
+# datum  
+𒎙𒁕𒀜𒌅 man-da-at-tu mandate "tribute"  
 
 
-𒀉𒆗 ᵍiᵛd-dan
-𒀉𒆗 id-dan
-𒀉𒆗 given-to, belonging
+𒀉𒆗 ᵍiᵛd-dan  
+𒀉𒆗 id-dan  
+𒀉𒆗 given-to, belonging  
 
-𒁲 di deed decision deeming #dīnu  	lawsuit, trial; legal 
-𒁲𒁕 𒄑 𒁀𒌇 di-da ĝiš ba-tuku listen to judgments
+𒁲 di deed decision deeming #dīnu  	lawsuit, trial; legal  
+𒁲𒁕 𒄑 𒁀𒌇 di-da ĝiš ba-tuku listen to judgments  
+
+𒈾 ᵛNA 𒈾𒁲𒈾𒉌 ᵛna-di-na-ni vendor "giver" π  𓂞  
+
+𒈾𒁲𒅔 𒀉𒁲𒉡𒋳  
+na-di-in    id-di-nu.šum  
+seller sold it to him,  
+

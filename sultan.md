@@ -46,5 +46,7 @@ While the distinction between king and queen in coptic (as in english) was merel
 
 𓇓 𓏏 𓀻 𓋴 𓏛 𓏏 𓁐 | king's lady | Sutan zat 𓊨 𓏏 𓁐  
 
-𒃶 𒋗𒋾 kan-šuˡti 
-𒃶 𒋗𒋾 submissive  <> insult consult 
+𒃶 𒋗𒋾 kan-šuˡti  
+𒃶 𒋗𒋾 submissive  ⇔ insult consult  
+
+𒋻𒇻 	sil-lu ṣillu צל ṣēl ẓill ظل 𒄑𒈪 ṣillum 𐎑𐎍 ẓl  1. shade 2. Sultan  

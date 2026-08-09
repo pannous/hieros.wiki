@@ -1,18 +1,18 @@
 [[𓀻]] 𓀼 𓁖 𓀻𓊃𓊃 𓈙𓊪𓋴𓋴𓀻𓏥  𔒔  
 
-𓈞 𓋴 𓀔 | sit |  𓀔 TUMU < batᵐ 𓅭
+𓈞 𓋴 𓀔 | sit |  𓀔 TUMU < batᵐ 𓅭  
 
-subtil ≈ /suttle/ sibtil ≈ /settle/
+subtil ≈ /suttle/ sibtil ≈ /settle/  
 
-𒋢𒁁 su-bat subat su'at seat 𓊨 𓀻
+𒋢𒁁 su-bat subat su'at seat 𓊨 𓀻  
 
 sit << (be)sibt sipt 𒀀𒅆𒁍𒋾 as in Geschäft, shop ⇔ [[separate]] butaca বসা bośa יָשַׁב << 𐎊𐎘𐎁 yṯb  
 
-𒋃 sit •seat 90º
+𒋃 sit •seat 90º  
 
-𒈨 šip 𒌑𒈨 [[sit]] 𒌑𒈨 ἕζομαι ˢhézomai <> κάθημαι káthēmai  
+𒈨 šip 𒌑𒈨 [[sit]] 𒌑𒈨 ἕζομαι ˢhézomai ⇔ κάθημαι káthēmai  
 
-𓇋 𓋴 𓃀 𓏏 | throne, stool | isbt | Akkadian ašābu "to sit, dwell"; Heb. יָשַׁב yašab "to sit, dwell"; 
+𓇋 𓋴 𓃀 𓏏 | throne, stool | isbt | Akkadian ašābu "to sit, dwell"; Heb. יָשַׁב yašab "to sit, dwell";  
 
 [𓊨](𓊨) sit [[set]] [[stand]] [[steh]] vs 𓊄 cess 𓈞 𓋴 𓏏 𓁑 preside related megaroots  
 
@@ -145,43 +145,47 @@ OE sik settled down, established: si-ik es faßte Fuß (?).
 
 𓊪 𓂧 𓏏 𓌒 𓌙 𓀀 𓏥 | (collective n.) foreigners | परदेशी pardeśī.tan  
 
-# seed
+# seed  
 𒃻 šá Saat seed in 𒃻𒆥 šáᵗkin 𐍃𐌰𐍄𐌾𐌰𐌽 setzen : (who)put ⇔ Šabaṭu [[sit]]  
 
-Berber əzdi "to sit"; PIE *sed-* "to sit" > Lat. sedēs "seat", sit; āsana "seat" "
+Berber əzdi "to sit"; PIE *sed-* "to sit" > Lat. sedēs "seat", sit; āsana "seat" "  
 
-𒌑 𒋗𒊻 u-šu-uz setz- set up
-𒌑𒋗𒍪  u-šu-zu setze- set up
+𒌑 𒋗𒊻 u-šu-uz setz- set up  
+𒌑𒋗𒍪  u-šu-zu setze- set up  
 
-𒆜 KAS 𒆝 casa  𒆜𒆸 𒆜𒇥 "dwelling"    #šubtu₆ settlement 
+𒆜 KAS 𒆝 casa  𒆜𒆸 𒆜𒇥 "dwelling"    #šubtu₆ settlement  
 
-7th gate?
+7th gate?  
 
-𒄑𒐼 𒐼𒁕𒋾 gišsaʳ sadati "war seat" chariot ≈
+𒄑𒐼 𒐼𒁕𒋾 gišsaʳ sadati "war seat" chariot ≈  
 
-𓊪 𓊃 𓈙 𓏏 𓏴 𓏛 𓏥 | portion | 𓎅 position 𓊨 𓀻
-𓊪 𓊃 𓈙 𓏏 𓏮 𓏴 𓏛 | part, division | 
+𓊪 𓊃 𓈙 𓏏 𓏴 𓏛 𓏥 | portion | 𓎅 position 𓊨 𓀻  
+𓊪 𓊃 𓈙 𓏏 𓏮 𓏴 𓏛 | part, division |  
 
 
-𒌌𒍩 ul-ziz
-𒌌𒁁 ul-ziz5
-𒌌𒁁 ul-bad
-𒌌 𒁁 put, set (up/down)
+𒌌𒍩 ul-ziz  
+𒌌𒁁 ul-ziz5  
+𒌌𒁁 ul-bad  
+𒌌 𒁁 put, set (up/down)  
 
-𒄿𒉺𒇻𒁍𒋾 iᵐ-sib-bu-ti 𓈟𓈞sibt
-𒄿𒉺𒇻𒁍𒋾 seat
+𒄿𒉺𒇻𒁍𒋾 iᵐ-sib-bu-ti 𓈟𓈞sibt  
+𒄿𒉺𒇻𒁍𒋾 seat  
 
-# 𒆪 TUŠ šed₆ [[sit]] @ Tisch
-𒍝𒂊 𒆪 𒀀 za-e tuš-a I shall sit down at
-𒁀𒁕𒀭𒆪 ba-da-an.tuš sit down (an Tisch?)
-𒆪𒅇𒉈 tuš-u3-de3 tušude (to)sit
-𒆪𒉈𒂗 tuc-de3-en sitzen (sit) ≈
-𒈿𒉈𒂗 nu2-de3-en nächtigen (lie down)
-𒀠𒆪 al'tuš  he sits (at Ziegeln 𒋞 𒁹𒁹𒀀 sig4 2-a )
-𒌈𒆪 ib-šed₆ aufsitz : sit (on throne)
+# 𒆪 TUŠ šed₆ [[sit]] @ Tisch  
+𒍝𒂊 𒆪 𒀀 za-e tuš-a I shall sit down at  
+𒁀𒁕𒀭𒆪 ba-da-an.tuš sit down (an Tisch?)  
+𒆪𒅇𒉈 tuš-u3-de3 tušude (to)sit  
+𒆪𒉈𒂗 tuc-de3-en sitzen (sit) ≈  
+𒈿𒉈𒂗 nu2-de3-en nächtigen (lie down)  
+𒀠𒆪 al'tuš  he sits (at Ziegeln 𒋞 𒁹𒁹𒀀 sig4 2-a )  
+𒌈𒆪 ib-šed₆ aufsitz : sit (on throne)  
 
-# chair
-𒆪 KUʳˢ 𓈞 𓋴 𓀔 <> 𒆪 ≈  𓈟 ≈ 𓈞  TUŠ šed₆ [[sit]] 
+# chair  
+𒆪 KUʳˢ 𓈞 𓋴 𓀔 ⇔ 𒆪 ≈  𓈟 ≈ 𓈞  TUŠ šed₆ [[sit]]  
 𒄑𒄖𒍝  ᴳᴵˢ GU.ZA kussī chaisseˡ **[[chair]]**s*  
 𒄑𒄖𒍝  ᴳᴵˢ GU.ZA kussī kursəyā כורסיא  कुर्सी kursī كُرْسِيّ καρέκλα karékla  
 𒄑𒄖𒍝  ᴳᴵˢ GU.ZA kussī كُرْسِيّ kursiyy kyrios [[𓋞]] kakkīya 𒄑𒄖𒍝 kussī  
+
+
+𒍝𒀊𒌅 ṣa-ab-tu  
+𒍝𒀊𒌅 seized √seat  

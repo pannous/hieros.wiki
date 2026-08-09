@@ -12,6 +12,9 @@ Teil [[2]] [[dual]] entzwei
 
 𒀉𒉿 a2tal2 a'tal [SPREAD]  "'to spread the arms'"  
 
+𓋴𓊪𓂋𓄭 [[separate]] spir •spill •svir •svil 𐎕𐎍𐎓 ṣlʿ צלע tsela ḍilʿ ضلع "rib" Teil  
+
+
 𒆸 dil in dilim₃ 𒇌 ≈ 𒆸𒅎  
 𒇥 dul₂/ḫab₂ dull deep(en) ⇔ Teil  
 
@@ -75,8 +78,8 @@ Gothic
 𓈖 𓊃 𓊪 𓊗 | together, at once | unseparated unison π… insimul unisamban 𐍃𐌰𐌼𐌰𐌽𐌰 uni-tuhuupe  
 𓈖 𓊃 𓊪 𓊗 | together, at once | na•sypol ⇔ супо́льна supólʹna ⇔ сообща́ soobščá  
 
-𒌑𒉺𒅁𒁲𒆷  u-sab-di-la "cause to cease" √sub √teil
+𒌑𒉺𒅁𒁲𒆷  u-sab-di-la "cause to cease" √sub √teil  
 
 
-𒋫𒀀𒆷𒄴𒄷𒌦 ta-a-la-ah-hu-un  Teil : dāla- leave + alone = 
-𒋫𒀀𒆷𒄴𒄷𒌦 leave alone
+𒋫𒀀𒆷𒄴𒄷𒌦 ta-a-la-ah-hu-un  Teil : dāla- leave + alone =  
+𒋫𒀀𒆷𒄴𒄷𒌦 leave alone  
