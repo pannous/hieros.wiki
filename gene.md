@@ -2,6 +2,8 @@ see [con](CON) [and](and) [add](add) creation genesis root and [PIE](PIE) for ge
 
 Gene > Sein 𒄀;𒄀𒈾;𒄀𒅔;𒍻𒂗;𒁺 gin "Sein"  
 
+𒆵 GEME female slave 𒂖𒀀‍𒀭 (be) virgine 𒊩
+
 𒃶 GAN [[gene]] [[gyne]]	bear young; child-bearing  gende @ Kurdish
 
 𒃶 KÁM GAN	gene 𓃹 [[sein]] sei! hé "he be; be he; be it"  

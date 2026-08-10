@@ -34,13 +34,11 @@ Most frequent in old proto-elamite AND elamite, most are (semi)vowels ☑:
 𜒔 𜄲 𜄱 pu 𓊪 𒆸 𒇥 ≈ 𒅤 𒉻 portion
 𛽔 𛵷 𜑳 ≈  𜒙𛽤 𜐰𛽹 𜒓𛽤	
 𜐧𛷰
-𓌻 M66 _?_ missing? 𛷱𛷲𛷳𛷴𛷵 apin  𒚽 𒚾 𒚿 𒀳 𓍁 𓌸 𓌹 ?
+𛸗 𛻛  𜐂𜐅 𜐆≠𛺊   𛻛 vs 𜐇𜐎𛻛𛸛 I/Z!
 𛷶 𛷺 𜎋 𜎌 𜎍 𜎔 𜎕 𜎖
 𜀈 𜏂 ta
-𛸗𛻛  𜐂𜐅 𜐆≠𛺊   𛻛 vs 𜐇𜐎𛻛𛸛 I/Z!
-
-
-
+𛹜 𓌻  ?
+<>
 𜂼 𜏇𜀖 hu ḥūt ≈ [[cod]] "fish" @ Fomalhaut  𜂧 fish <> vessel <> Huhn 𒄷 ≈
 𜃃 𜎽𜀴 ħa 𒄩 𒢪 𒢫 𒢬 𒢭 ≈𜂣   •halibut holy flat "fish"
 𜃃 𜂣 flip via 𜃂 𜂽 𜃊
@@ -103,9 +101,13 @@ R 		 | 𜒋𜂉	 | 𜏊𜀗	 | 𜎢𜊯	 | 𜏞𜁵	 | 𜏵𜅸	 | 𜏳𜆓    �
 Zᶜ 	 | 𜑅𛵮  	 | 𜏥𜁺	 | 𜎄𛵓	 | 𜑇𛽑	 | 𜐇𜐎𛻛𛸛 | 𜒣𛺄  
 Most need 90º right rotation, some don't, few  90º left ⚡︎  
 
-# Proto-Elamite Numbers 𜉇 ≠ 𒖪
-𛴄½𛴀1𛴆10𛴓 60𛴝 600𛴚 3600  Shared Sumerian Sexagesimal S inanimate
-𛴀1𛴆10 𜋾 100𛴡 1000𛴤 10000 Decimal D  animals & laborers
+𜐂 𛸗 𛻛 ᵛiⁿ 𒥈 𒥆 𒭕 𒉌 ni
+𛻘𛻙𛻚𛻛𛻜𛻝𛻞𛻟𛻠𛻡𛻢𛻣𛻤𛻥
+
+# Proto-Elamite Accounting Numbers 𜉇 ≠ 𒖪
+Derived from 2-3 numerical tablet systems shared with cuneiform:
+𛴄½ 𛴀1𛴆10 𛴓 60 𛴝 600 𛴚 3600  Shared Sumerian Sexagesimal S inanimate
+𛴀1𛴆10 𜋾 100𛴡 1000𛴤 10000 Decimal D  animals & laborers ( sheep goat gazelle caprid equid)
 𛴀1𛴆10 𛴓 60𛴞 120𛴢 1200 Bisexagesimal B grain rationing
 𛴁 1𛴇 10 𛴔 60𛴋120 𛴣 1200 Bisexagesimal B#
 𛴙𛴐𛴍𛴊𛴖⅕ 𛴀1𛴆6  𛴚 60 𛴓180 𛴝1800 Capacity C ⚡️
@@ -145,6 +147,14 @@ having 𛴆6 as base unit is at odds with our counting, where 12 (dozen) is an a
 12 = one per worker plus a double for the leader?
 𒇽𒆪 corvée workers
 
+# equivalents
+𛷱 plough 12 liter per acre? 𛷱𛷲𛷳𛷴𛷵 apin  𒚽 𒚾 𒚿 𒀳 𓍁 𓌸 𓌹  per .8 acre = 𒂽 iku₂ 𒄿𒆪 i-kuʳ 𒂊𒃷 = 2 𒌋𒁍 u-pu
+𓌹 𓌸 𓌻 𴭷 󴟑 󴟒 󴟓 󴟔 󴟕 󴟖 󴟗 󴟘 󴟙 󴟟 󴟠 󴟡 󴟢 󴟣 󴟤 󴟥 󴡋 󴡌 󳴟 󳴠 󳴡 󳄿  󲌛 󲋔 󲀩 󲀪  "plow"  
+15 liter per 𛷪 man (per week/month?)
+60 liter per animal
+
+
+
 
 𛶞𛶟𛶠𛶡𛶢𛶣𛶤𛶥𛶦𛶧𛶨𛶩𛶪𛶫𛶬 ≈ 𒃲 𒟞 𒟟 gal used in numbers __ (missing)
 𛸉 𛸊𛸋𛸆𛸇
@@ -152,7 +162,8 @@ having 𛴆6 as base unit is at odds with our counting, where 12 (dozen) is an a
 𒟻𒟹𒟺 GESHTU 𒉿 GEŠTU  𒉿 𒊇 𒊄 𒊅 𒊆 TODO align:
 𛶎𛶦 Grain measures 𒟺 ☑  (Dahl 2015) 𛶎𛶏𛶐𛶒𛶓𛶔𛶕𛶗𛶙𛶚𛶜𛶝𛶘𛶖𛶛𛶑 <> 𒉒 ƒ
 𛶎 ≠ 𜅇 overseer <> 𛶣 <>  𜅇𜅈<>  𜅂𜅃𜅄𜅅𜅉 𜅆  𜒿?  𓇯 𓌔 | troop commander | 
-𜄱 𜄲𜄳   𜒔 pu "portion" (grain) rations ≈ 𒊺 ŠE  see 𒠵 capacity 𜄱 1/𜅸
+𜄱 𜄲𜄳   𜒔 pu "portion" (grain silo?) rations ≈ 𒊺 ŠE  see 𒠵 capacity 𜄱 1/𜅸  pit for corn ?
+𜄱 𜄲𜄳 𜄴 𜄵 𜄶 𜄷 𜄸 𜄹 𜄺𜌴𜄻 𜄼 𜄽 𜄾𜄿𜅀𜄭𜄮𜄯𜄰 <> bevel-rim bowl
 𜄳  ≈ 𜄱 ·𛴕 ≈ 𒊕·𛴕 ≈ 𒠵  𒅥 ≈ 𒅗𒃻 KU2 𒦘 𒟯 cup 𓎡 cup capacity 𒊔 𒅗 𒅤 
 𒖶𜈻 pot/bowl ≈ 𛴀𛴓 𒕐𒕫 in portion 𜎯 𜑿 B ≈ 𜑽 𐤐 P 𜈻 𜒀 󴃰 󴃱 󴃯 𒌓 pa 𒦎 yearly / daily?
 𜅘𜅜 ≈ 𜎯 biᵏʳ piᵗ 𜄍 pithos 𒁉 BI beer bottle beaker base 𓊪 𓊃 vase 𓈟 𓏊 𓏡 𓎿 𓎰 𓏋 𜁨𜅙
@@ -163,6 +174,10 @@ having 𛴆6 as base unit is at odds with our counting, where 12 (dozen) is an a
 𜄉𜄍  ghee?  🧈 𒉌𒋩  𒉌𒀖  𒉌𒉣  𒅔𒥇 𒥉 𒥊 ≈
 𜃸𜃽 Beer vessel (Dahl 2015) 𒁉  𒜹 𒢉 𒢅  KAŠ 𓏊 𜂵 ...
 
+# categories
+𜇟 'worker' ? kar 𓂓 𒆸  𜇟 𜇠 𜇡 𜇢 𜇣 𜇤 𜇥 𜇦 𜇧 𜇨
+𜇟 ≈ 𜅴 𓊪 arbeiter 𜅸 R 𒀴 ÈR ᵛÌR ʷARAD   / 𜆛   𒇽 lu  𜄱
+𛽔 authority 𓍷 or 𒁾 accounting term? 
 
 Low status humans
 𒊩𒆳  𒦡𒢯 𛸧𜌓  чура čura "slave"
@@ -171,12 +186,13 @@ Low status humans
 𒌉 𒩷 𜊠 : 𜊢𜊣𜊡 𛷇!  𓀔𓈖𓈖  vs 𒉒𒉓 𛿯𛿱𛿰?
 
 Mid status humans
-𒞎  𛷪 𒂟  𒞏 󵀘𐇚 󲄲 𓌔 𓌓 𓂚  𓀎 bowman / general @ army ?
+𒞎 𛷪 𒂟  𒞏 󵀘𐇚 󲄲 𓌔 𓌓 𓂚  𓀎 bowman / general @ army ? 𒞏 𒂟 ERIM 'yoked ones' <> 𐇓 𓀏 𓀐 ? 𛷨𛷩𛷪𛷫𛷬𛷭𛷮𛷯𛷰
 𓎫  ∼ 𒩭 / 𒢕 𒢖 𒢗 𒢘 𒢙 ? 
 𓂋 𓅓 𓍿 𓀀 ≈ * u̯i(h)-ró-m ‘man; slave’ → ES erum ‘slave’ 𒀴 ir3 ~ 𒀵 ir11 [[er]] 𓀂 𓀁
 𛻃𛻄𛻅𛻆  ≈ 𒇽 ≈ 𓀀 𓀂 𓀁 person suffix 𛻆 ≈ 𛶉𛸧≈ 𒉺𒊩  ≈ 𒌶𒊩 <> 𒆰   lu/man? 𛿰 !?
 
-𛻃 ≈ 𒦘 sag in  𛶹𛻃  ≈ 𒉣 נָסִיךְ •nuseg prince? <> pour, libate, cast 
+𛻃 ≈ 𒦘 sag in  𛶹𛻃  ≈ 𒉣 נָסִיךְ •nuseg prince? <> pour, libate, cast  <> 𒣧  𒈠 ?
+
 
 in human context (𛻃 prefix OR suffix or alone or not):  
 semantic compounds or spelled out words (or both) :
@@ -195,26 +211,69 @@ Likely taxation OR rations per group / payment per profession, not individuals!
 𜊲 𛴀
 𛿯 𛴀
 
-𛴪𛴥𛴀 
+𛴪𛴥𛴀   𜋝 𜋜 ? 
+
 
 High status humans?
 𜇟 𓍷 !? 𒂗 < 𒆥  𒞇 𒞈 𒞉 𒞊 𒞋 𒞌  𜇼𜈃𜇽𜇾𜈀𜈁 ? 𜇿𜈂𜈄𜈅  𒃲!  𛾤
+𛷄 𛷂𛷃𛷅 𛷀𛷁 ? 'basket'ƒ  distributor of 15l per 𛷪
 𜇶  𜇷 𜇸 𛽌 𜋆 𜋁  𓅩? 𓅃󳲌? 
+𛼎 "Chief Overseer" ?
 𜅇 𒟟 𒟞 𒃲 ? 𜅇𜅂𜅉  ♀?
 𜊽  ??
-𛻉 𒞊   𒞋   <> 𛹗𛹎  𓇓 𓏏 𓈖 ... ?  𛹏𛹐𛹑𛹒𜇶𛹓𛹔𛹕𛹖𛹘𛹙𛹚𛹛 𜇶
+𒦅 𒦆 𒦇 𛵍 pap 𒉺 pa 𒉽 papa 𜎮 𛵍 𛵉 p #pêre 𜔀 𜎭 𜎮 𜓴 𜏫 𜏬 ? "pro-" Vorsteher? puzur !   𛹘𛹙𛶼𛶽𛶾𛶿 
+𛸮𛸯𛸰𛸱𛸲𛸳𛸴𛸵𛸶𛸷𛸸𛸹𛸺𛸻𛸼𛸽𛸾𛸿𛹀𛹁𛹂𛹃𛹄𛹅𛹆𛹇𛹈𛹉𛹊𛹋𛹌𛹍 ?
+[[𒂗]] ∼ 𒉺𒋼𒋛𒃻 Patesi  𒅤𒊭 [[𒎙]] ≈ 𜑹𜎄𜏳 Puzur ≈ [[𓄂]] Parter Perser bassileo [[𓆤]]  
+𛻫 𜎷 magistrate vs 𛻫 ≈ 𒈗 vs
+𛻦𛻧𛻨𛻩𛻪𛻫𛻬𛻭𛻮 𒋦 suḫur < [[super]] crown Schur 𓎛 𓁸  𒊨 𒩏 𒩐 shur2  <> 𒩎 Schur  𒨂 ≠ 𓋯 
+𛻯𛻰𛻱𛻲𛻳𛻴𛻵𛻶𛻷𛻸𛻹𛻺𛻻𛻼𛻽𛻾𛻿𛼀𛼁𛼂𛼃𛼄𛼅𛼆𛼇𛼈𛼉𛼊𛼋 royal 𓄂 𓃭 𓃬 𒈤 𒂍 𒆍 𓉧 𓊅 𓉫 ?
 
-Titles / Names
+𜇶 <<< !?
+𛶈𛶉𛶊𛶋𛶌 <> 𒋀 ? 
+𛻉 𒞊 𒞋  <> 𛹗𛹎  𓇓 𓏏 𓈖 ... ?  𛹏𛹐𛹑𛹒𜇶𛹓𛹔𛹕𛹖𛹘𛹙𛹚𛹛 𜇶
+
+# 'houses'
+institutions
+𓃬 𛻰  <> 𒎙 "king"≈ 𐏋 ≈ 𒋰𒌋𒁹𒌋 ≈ 𒋰𒁹𒎙 xšāyaθiya "king"    𒈗 ≈ 𒃲𒇽 ≈ 𒃲𒆕 ≈ 𛻰  <> 𔐃  𓀬  𓇓 𒊊 𓃭 
+𓃵 𛽤  <> 𛽽𛽾𛾕  <> 𓉐 𓉻  <> 𓊁 󴇙 󴇚 󴇛 󴇜  𓍷
+𓃶 𜈲·𜈒 ≈ 𜈙  𜈴𜈳  𛾢𛾣𛾤𛾥𛾦𛾧𛾨𛾩𛾪𛾫𛾬𛾭𛾮𛾯𛾰𛾱𛾲𜍙𜈒𜈓𜈔𜈕𜈖𜈗𜈘𜈙𜈚𜈛𜈜𜈝𜈞𜈟𜈠𜈡𜈢𜈣𜈤𜈥𜈦𒦵 𒦷 𒦸 𓃾 𓃒 𜊅·𜈒 ≈ 𜈙 𜊅
+𓃶 𜈲·𜈒 ≈ 𜈙  scribal office similar to that represented by the stylus wielding caprids with long curved horns
+𓃝 𓄅 𓎸 𓅱 𓀭 / 𓐪 𓐍 𓂧 𓏌 "Potter" ≠  𓅞 𓏏 𓏮 𓁟 Thoth god of writing
+
+# events festivals
+𒂡 EZEN  𓎱 𓆘 ⲱⲥq
+𓌽  harvest 𓂓 𓏤 𓐝 𓏪 | grape-harvest
+
+𒂊𒁍𒊒 e-bu-ru •haburuˢᵗ  harvest, first harvest 𓎛 𓇳 𓎱 𓃀
+𒂙 ≈ 𒂘 = 𒂗·𒃷 ≈ 𒂗·𒃸 ≈ 𓎲 ≈ 𓎟·𒊮 in harvest  𒂘;𒄦;𒆳   buru₁₄;gur₇;gur₁₆   buru    harvest, summer
+𒂙(𒂘) ᶴebūrim (BURU14) 𒂙(𒂘) šibir₂ shepherd's scepter 𓋾 harvest time 
+
+
+𜈚   M327+M044   𜈙 𛷂
+𜈛   M327+M057   𜈙 𛷶
+𜈜   M327+M059   𜈙 𛸅
+𜈝   M327+M074~a 𜈙 𛸮
+𜈞   M327+M320   𜈙 𜇶
+𜈟   M327+M342   𜈙 𜈳
+𜈠   M327+M348   𜈙 𜉈
+𜈡   M327+M365   𜈙 𜊅
+𜈢   M327+M367   𜈙 𜊊
+
+Titles / Names / Professions
 
 
 
-Mountain
+𜋝 Mountain 𓈉 ( 6 / 10 in seals) 𒣢 @ cuneiform
+𜋒𜋓𜋔𜋕𜋖𜋗𜋘𜋙𜋚𜋛 kur 𒆳 𜋒 𜌓 𜐩  𒆳 𒢰 𒢯 𒢮 𒢱 𒢲 𒣟
+𜋝 𜋜𜋞𜋟𜋠𜋡𜋢𜋣𜋤𜋥𜋦𜋧𜋨𜋩𜋪𜋫𜋬𜋭𜋮𜋯𜋰𜋱𜋲𜋳𜋴𜋵𜋶𜋷  𒣡 𒣠 𒣢 
 𒜿𒝑  𛻗
 𜂧𜂴  
 𜅴𜆄  𜏾𜏿  <> 𜎅𛵀𜋊
 𛿻𜀫 𜎼𜓰 ≈ 𜏿 
 𛿯𛿱   
-𛻰𛻵  𜀮𜀶𜀱𜀳𜀴𜀵   𛻖𛻑   
+𛻰𛻵  royal
+𜀮𜀶𜀱𜀳𜀴𜀵   
+𛻖𛻑   
 
 capacity
 𜐧 𛷰 capacity and object?
@@ -246,6 +305,7 @@ Gunu means "young" or "goat" in sheep, see Gender
 𛾚𛾟𜍐
 𜅓𜅎
 𜄱𜅀   𜒔
+𜄱𜄷
 𛾢𛾮  
 𛾵𛾶
 𛿺𜀒  𜏰 𜏁 𜏯 𜏒 𜏱 𜏲  
@@ -531,6 +591,8 @@ indus  𜦴 𜦵 𜦶 𜦷 𜦸 | 𜐳 𜐲 𜐵 𜐶 K
 𛻉
  
 𛹎𛹏𛹐𛹑𛹒𜇶𛹓𛹔𛹕𛹖𛹗𛹘𛹙𛹚𛹛
+
+# animal products
 
 𜑊 𜑋 𜑌 𜑍 𜑎 𜑏 𜑐 𜑑 𜑒 𜑓 𜑔 𜑕 𜑖 𜑗 𜑘 𜑙 𜑚 𜑜
 𛿧𛿨𛿩𛿪𛿫𛿬𛿭𛿮𛿯𛿰𛿱𛿲𛿳𛿴𛿵𛿶𛿷𛿸𛿹𛿣𛿤𛿥𛿦
