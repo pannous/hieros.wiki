@@ -32,6 +32,8 @@
 𓅭 𓇳 puer ≈ 𐩨' brˢ Bursche @ [[Halaham]] "son"  
 𓅡 𓎡 𓀀 | servant | bursag barsaq Bursche "servant"  <>  𒋚  SUBUR 𒈛 subur₂ 
 
+𓄡 ≈ 𳅾 ? 𛻉 𓅾 goose [[genes]]
+
 𓅷 𓏤 | fledgling (figurative for Child) |  
 
 𓇋 𓈖 𓊪 𓅂 infant ≈ imp [𓇋](𓇋)[𓈖](𓈖)[𓊪](𓊪)[𓅂](𓅂) i.n.ph.an' :   royal chil  

@@ -12,7 +12,7 @@ Already highly abstract, ligatured & numeric continuum
 𜈲𜈳𜈴𜈵𜍋𜌢𜌣𜌤𜌥𜌦𜌧𜌨𜌩 𜈫𜈬𜈭𜈮𜈯𜈰𜈱 𜍁𜍄𜍅𜍆   𜍝𜍞𜌪𜌫𜌬𜍂𜍃
 𜌭𜌮𜌰𜌱𜌲𜌳𜌵𜌶𜌷𜌺𜌸𜌹𜌻𜌼𜌽𜌾𜍑𜍗𜍘𜍚𜍛𜍜𜍠𜍢 
 
-𛴺𛴾𛵓𛵀𛵜𛵪𛵤𛵥𛵝𛵞𛵟𛵠𛵡𛵢𛵣𛵦𛵧𛵨𛵩𛵫𛵬𜍣  𛷀𛷂𛵍𛵉𛵴𜍓𜍔𜍕𛼌𛴀𜊊 𜊶 𜊽 𜈒𜈓𜈔𜍣 𛴀𛴁𛴂𛴃𛴄𛴅𛴆𛴇𛴈𛴉𛴊𛴋𛴌𛴍𛴎𛴏𛴐𛴑𛴒𛴓𛴔𛴕𛴖𛴗𛴘𛴙𛴚𛴛𛴜𛴝𛴞𛴟𛴠𛴡𛴢𛴣𛴤𛴥𛴦𛴧𛴨𛴩𛴪𛴫𛴬𛴭𛴮𛴯𛴰𛴱𛴲𛴳𛴴𛴵𛴶𛴷𛴸𛴹𛴺𜍌𛴻𛴼𛴽𛴾𛴿𛵀𛵁𛵂𛵃𛵄𛵅𛵆𛵇𛵈𛵉𛵊𛵋𛵌𛵍𛵎𛵏𛵐𛵑𛵒𛵓𛵔𛵕𛵖𛵗𛵘𛵙𛵚𛵛𛵜𛵝𛵞𛵟𛵠𛵡𛵢𛵣𛵤𛵥𛵦𛵧𛵨𛵩𛵪𛵫𛵬𜍓 𜍔 𜍕
+𛴺𛴾𛵓𛵀𛵜𛵪𛵤𛵥𛵝𛵞𛵟𛵠𛵡𛵢𛵣𛵦𛵧𛵨𛵩𛵫𛵬𜍣  𛷀𛷂𛵍𛵉𛵴𜍓𜍔𜍕𛼌𛴀𜊊 𜊶 𜊩 𜊽 𜈒𜈓𜈔𜍣 𛴀𛴁𛴂𛴃𛴄𛴅𛴆𛴇𛴈𛴉𛴊𛴋𛴌𛴍𛴎𛴏𛴐𛴑𛴒𛴓𛴔𛴕𛴖𛴗𛴘𛴙𛴚𛴛𛴜𛴝𛴞𛴟𛴠𛴡𛴢𛴣𛴤𛴥𛴦𛴧𛴨𛴩𛴪𛴫𛴬𛴭𛴮𛴯𛴰𛴱𛴲𛴳𛴴𛴵𛴶𛴷𛴸𛴹𛴺𜍌𛴻𛴼𛴽𛴾𛴿𛵀𛵁𛵂𛵃𛵄𛵅𛵆𛵇𛵈𛵉𛵊𛵋𛵌𛵍𛵎𛵏𛵐𛵑𛵒𛵓𛵔𛵕𛵖𛵗𛵘𛵙𛵚𛵛𛵜𛵝𛵞𛵟𛵠𛵡𛵢𛵣𛵤𛵥𛵦𛵧𛵨𛵩𛵪𛵫𛵬𜍓 𜍔 𜍕
 𜈒𜈓𜈔𜈕𜈖𜈗𜈘𜈙𜈚𜈛𜈜𜈝𜈞𜈟𜈠𜈡𜈢𜈣𜈤𜈥𜈦𜈧𜈨𜈩𜈪𜈶𜈷𜈸𜈹𜈺𜈻𜈼𜈽𜈾𜈿𜉀𜉁𜉂𜉃𜉄𜉅𜉆𜉇𜉈𜉉𜉊𜉋𜉌𜉍𜉎𜉏𜉐𜉑𜉒𜉓𜉔𜉕𜉖𜉗𜉘𜉙𜉚𜉛𜉜𜉝𜉞𜉟𜉠𜉡𜉢𜉣𜉤𜉥𜉦𜉧𜉨𜉩𜉪𜉫𜉬𜉭𜉮𜉯𜉰𜉱𜉲𜉳𜉴𜉵𜉶𜉷𜉸𜉹𜉺𜉻𜉼𜉽𜉾𜉿𜊀𜊁𜊂𜊃𜊄𜊅𜊆𜊇𜊈𜊉𜌠𜍟𜍒𜊊𜌡𜊋𜊌𜊍𜊎𜊏𜊐𜊑𜊒𜊓𜊔𜊕𜊖𜊗𜊘𜊙𜊚𜊛𜊜𜊝𜊞𜊟𜊠𜊡𜊢𜊣𜊦𜊧𜊨𜊩𜊪𜊫𜊬𜊭𜊮𜊯𜊰𜊱𜊲𜊳𜊴𜊵𜊶𜊷𜊸𜊹𜊺𜊻𜍇𜊼𜊽𜊾𜊿𜋀𜋁𜋂𜋃𜋄𜋅𜋆𜋇𜋈𜋉𜋊𜋋𜋌𜋍𜋎𜋏𜋐𜋑𜋒𜋓𜋔𜋕𜋖𜋗𜋘𜋙𜋚𜋛𜋜𜋝𜋞𜋟𜋠𜋡𜋢𜋣𜋤𜋥𜋦𜋧𜋨𜋩𜋪𜋫𜋬𜋭𜋮𜋯𜋰𜋱𜋲𜋳𜋴𜋵𜋶𜋷𜋸𜋹𜋺𜋻𜋼𜋽𜋾𜋿𜌀𜌁𜌂𜌃𜌄𜌅𜌆𜌇𜌈𜌉𜌊𜌋𜌌𜌍𜌎𜌏𜌐𜌑𜌒𜌓𜌔𜌕𜌖𜌗𜌘𜌙𜌚𜌛𜌜 
 
 
@@ -39,15 +39,6 @@ Most frequent in old proto-elamite AND elamite, most are (semi)vowels ☑:
 𜀈 𜏂 ta
 𛹜 𓌻  ?
 <>
-𜂼 𜏇𜀖 hu ḥūt ≈ [[cod]] "fish" @ Fomalhaut  𜂧 fish <> vessel <> Huhn 𒄷 ≈
-𜃃 𜎽𜀴 ħa 𒄩 𒢪 𒢫 𒢬 𒢭 ≈𜂣   •halibut holy flat "fish"
-𜃃 𜂣 flip via 𜃂 𜂽 𜃊
-𜃃 𜂣 variants: 𜂢 𜂣 𜂤 𜂥 𜂦 𜂧 𜂨 𜂩 𜂪 𜂫 𜂬 𜂭 𜂮 𜂯 𜂰 𜂱 𜂲 𜂳 𜂴 𜂵 𜂶 𜂷 𜂸 𜂹 𜂺 𜂻 𜂼 𜂽 𜂾 𜂿 𜃀 𜃁 𜃂 𜃃 𜃄 𜃅 𜃆 𜃇 𜃈 𜃉 𜃊 𜃋 𜃌 𜃍 𜃎 𜃏 𜃐 𜃑 𜃒 𜂼 𜂽 𜂾 𜂿 𜃀
-𒨄 𒨇  𒨅 𒨍 𒨆 𒨈 𒨉 𒨊 𒭐
-𜐩 kaᵘ 𒄩 KU₆  M257~a MISSING ≠ 𜂢  ≈
-𜐩 kaᵘ 𜒵 <> 𜐫𜄚 𜐪𜄘 𜐬𜄗   𜃡𜄖𜄙𜄛𜄜𜄝𜄞𜄟 𜓳
-𜐩 kaᵘ <> 𜐪𜍏 ≈ 𜐪𜄘 ne 𜐫𜐪𜐬 ≠ 𛸩 <<<  𜐾𛹧𜄭 𜎾𛹾𜇯𜇬𛹑
-𜐩 kaʳ𜋒 ≈ 𜎺 hi hill  <> 𓏘 𓌨 𓊖
 𜏌𜏍 𜂓𜂋 𜏎𜁑  <>  𜂌 𜂍 𜂎 𜂏 𜂐 𜂑 𜂒 𜂓 𜂔 𜂕 𜂖 𜂗 𜂘 𜂙 𜂚 𜂛 𓐍 !
 𜏌 𜏍 𜂓 𜂋 #ki grab @ crab   𒄈𒋰 𓆫 󵑵= 𓋿 𑁣  󲏯 󲏰  scorpion <> 𓐍 𓊪 𓈙 𓄗 / 𓐍 𓊪 𓂋 𓂋 𓆣
 𓂓 𜄤 𜄥 𜄦 𜄧 𜄨 𜄩 𜄪 𜄫 𜄬  𛸍𛸎𛸏  𛸦𛸝𛸞𛸟𛸠𛸡𛸢𛸣𛸤𛸥𛸦𛸔𛸕𛸖𜊤𜊥𛸧𛸨𛸩𛸪𛸫𛸬
@@ -228,7 +219,7 @@ Likely taxation OR rations per group / payment per profession, not individuals!
 𛾳𛸧   female ... vs
 𛾳𛻃  free male vs 𜌓 
 𛷶𛸧  𛽞 𜅻 𛸧
-𜊘 𛻃  𜊽 𛻃   𜊶 clusters with cattle <> herder/ward #2 ?
+𜊘 𛻃  𜊽 𛻃   𜊶 clusters with cattle 𜊩 <> herder/ward #2 ?
 𜇂𛻃
 𜇂𛷪  
 𜇂𛷇
@@ -296,17 +287,27 @@ institutions
 # headers
 rank    glyph   base    count   share
 1   𛽔   M157    272 47%
-2   𜈙   M327    21   
-3   𜈟   M327+M342   20     𜈒𜈳  𜈧 𜈳  𜈟 𜈟
-4   𛻰   M136    19  
-5   𜋾   M387    17  
-6   𛵇   M005    15  
-7   𜆡   M305    15  
-
+2   𜈙   M327    41    𜈟   M327+M342   20     𜈒𜈳  𜈧 𜈳  𜈟 𜈟  𒂡 ezen, essen, feast, festival?
+4   𛻰   M136    19   Fahne < banner < bander 𓊹 bund <> 𛻰 bunting pennant pennon
+5   𜋾   M387    17  •kin? <> 𜌓
+6   𛵇   M005    15  <>  𜇼 𜇽 𒂗 ?  𛵁 𛵂 𛵄  𜎮 p 𒉽 pap   𓆤 𓆥 puzur patesi “boss” ?
+7   𜆡   M305    15  ?? <<<
 
 # sub headers ≈ groups
+by frequency 45 -> 1
+𛷱 𛻃 𛷶 𛾥 𜅊 𛼌 𛶡 𜋀 𛼫 𜈱 𜃉 𛵅 𛸅 𛶹 𜌗 𜂼 𛾾 𛾳 𛼢 𛿯 𜇳 𜇶 𜊵 𛻰 𛵇 𜉇 𜂣 𛾢 𜁃 𜉜 𛷌 𜀈 𜆛 𜊊 𜉠 𜆌 𜉈 𛾣 𜂧 𜋏 𜆄 𜋸 𜅘 𜇟 𜇩 𛶭 𜁱 𜀰 𛺑 𜂸 𜇏 𛼰 𜈒 𜊯 𛶈 𛵜 𛼙 𜋨 𜍄 𛻇 𛹌 𜅒 𜁒 𜋒 𛺹 𜈧 𜀺 𛹥 𜂁 𜈩 𜉨 𜁞 𜃟 𛽆 𜊶 𛷔 𜇔 𜃪 𛷤 𛵮 𜀕 𛴾 𛻌 𜈭 𛺍 𛹆 𜉏 𜈌 𜂔 𛼗 𛼺 𜉮 𜅂 𜋁 𛼐 𛹾 𛹧 𛺌 𛸧 𜈜 𜊅 𜁽 𜀚 𜋜 𛹸 𜌕 𛶋 𛵏 𜀥 𛹮 𜀌 𜃷 𛿈 𜁨 𜅇 𜃓 𛾑 𜄭 𜊛 𛺄 𜄉 𜈙 𛵁 𛹐 𛶟 𛵉 𛻳 𛹪 𜀓 𜈻 𛺣 𜋂 𛾍 𜇖 𜄄 𜌘 𛼸 𜈚 𜈵 𛽻 𜍛 𜍜 𜈳 𜅴 𛽉 𜇼 𜂢 𜇇 𛸅 𛵷 𛺸 𜉉 𛶍 𛽿 𜋔 𛻛 𜋄 𛸪 𛹓 𛽽 𛾸 𛹀 𜇟𜃪 𜋊 𛽭 𜀞 𛸐 𛸒 𛹅 𜀏 𜍇 𜄚 𛵱 𛼔 𛷂 𜆝 𛾚 𛵫 𛹽 𛿙 𛷨 𜄠 𜀣 𛽹 𛹘 𜉾 𜄾 𜀢 𜍐 𛹚 𜌞 𜃾 𛾏 𛿥 𛹂 𛹦 𛻱 𜅵 𛾇 𛻘
+=> 100-200 sign syllabary 
+
 𜀀  fuses two category signs
-𜌓 M388 (155), 𜋾 M387-family (64), 𜅸 M297-family (59), 𛿺 M218 (54), 𛷱 M056-family (45), 𛷪 M054-family (40), 𜃁 M263-family (36), 𛸗 M066-family (32).
+𜌓 M388 (155), kur 𓊖 𒆳 𒓟 male / slave ( 𓈉 tell / city?) 
+𜋾 M387 (64), ^^^ 𓈋 ?
+𜅸 M297 (59), r...? <> 𜆡
+𛿺 M218 (54), herder
+𛷱 M056 (45), plow  => field area => seed-equivalent
+𛷪 M054 (40), wi 𜐧 [[vir]] man
+𜃁 M263 (36), 𜎽 ≈ 𜃁 ≈ 𓆛 ≈ 𒄩 ḫail (butt) fish-vessel
+𛸗 M066 (32)
+
 𜌁   𛺹 𜌁 𛷪 𜌓
 𜌓
 𜈔 𜄱    𛾤 𜁸 𜄱   𛾤 𛽊 𜄱  𛾥 𜌓 𛼢 𜋀 𛷶 𜄱    𜈔 𜌓 𛼢 𜊩 𜄱   𜌗 𛷲 … 𜄱   𛾥 𜀀 𛴺 𜄱 
@@ -317,191 +318,6 @@ rank    glyph   base    count   share
 𜌓 𛹜 x 𛵓 𜂤 𛿺 𜄱  𛴆 
 𜆡 𜌓 𜀰 𛹥 𛵅 𛿺 𜃁  𛴀
 𜁥 𛻃 𜊵 𛻃 
-
-# special kinds titles profession names?
-ABA
-𛿺 𜅘 𛿺   #6   in P008006, P008049, ...  𛿺 𜅲𛿺   𛿺 𜊛 𜀈 𜃁 
-𜊩 𛵓 𜊩   #5   in P008105, P008125, ...
-𛿺 𜂣 𛿺   #5   in P008221, P008688, ...
-𛿺 𛵅 𛿺   #3   in P008144, P008958, ...
-𛷶 𛸃 𛷶   #3   in P008186, P008444, ...
-𜃁 𛿺 𜃁   #3   in P008979, P008987, ...
-ABA'
-𜀄 𜈭 𛿺       P008084 
-𜃁 𛿺 𜃃       P008987 
-𜀄 𜅘 𛿺       P368478 
-𛷶 𜌓 𛷻       P368480 
-𛷼 𛷊 𛷸       P008164 
-𛷼 𜀱 𛷸       P008448 
-
-𜊩 used in spellings: 𜊩 𛵓 𜊩 𛵄
-𜌎 𜌎 𜌓 𜌕 𛻍 𛵏 𛹜 𜌓 
-𛽊 𛸗 𜀼 𛹜 𜌉 𛵅 𜈽  𛴀𛴀𛴀𛴀𛴀 
-𛵈 𜂢 𜉈 𜈽 ...’s ewes: 98   𓃶 𛻶 𛵈 !? 
-𜉨 𛶡 𛶌 𛴽 𜈽 <> 𛿐 <> 𛽇 <> 𛶪 𜌗
-𜆡 𜌓 𛿺 𜂥 𜊩 𛶈 𛸗 𜈽 
-𛼞 𛹻 𛼚 𛹥 𛵅 𛿺 𜈽
-𛵓 𛹻 𛼢 𛸗 𛹜 𜈽
-𛹻 𜋾 𛷋 𜇶 𜈽
-𛻃 𜈕 𛿺 𛶨 𜈽
-𛿗 𜈽
-𜁶 𜈭 𛷺 𜈽  𛴀𛴀 
-𛹥 also used in 𜊢𜈽 context => syllable or general 'young'
-𜌓 𛸗 𜉚 𜊛 𛿺 𜄱 
-𜌓 𜂼 𜊯 𜌓 𜋅 𜉇
-𜌓 𛼢 𜊩 𜅸 
-𛻃 𜊛 𛵮 𜊩 
-𜈭 𛵮 𜊩 𜊽 𜊛 
-𜈮 𜀥 𜊩 
-𜊛 𜊽 𛸧
-𜌓 𜊽 𛴺 
-𜊟 ≠ 𜊣
-𛻃 𜊩 𛵓 𜊩 𛵂
-𜄖 𛵂
-𜉇 𜁐 𛻌 𛹜 
-𛾣 𜌓 𜄷 𛿺 𛿺 𜄱 
-
-# category groups
-𜄱  for pretty much anything 
-𛿯 𜁟  :  … 𛵂 , 𛻃, 𛷇, 𛸧,  𛿺, 𛷪, 𛴺, 𜊛 𛼰 𜌓,  𜊛 𜀺 𜊊, 𜊲, 𜊛 𜊘, 𜊩 , …𜊽 !! whole family + cattle??
-𜅸 for 𜃅 𜃁 𜅻, 𜁄, 𜅑 𛿺 𜁊 𜅸  measured by 𛶎 𛶱𛴐 𛶭𛴐 𛴍 
-𜂧 for 𜃋, 𛷺 𜂧, 𜃇, 𜃁, 𜋾 𜊽 , 𛴾 𛶎𛴊 !? <> 𜇳 𛸆 𜆉 𛴾, 𜅻 𛴾 , 𜂽 𜅸 , 𜃆, 𛶨 𛴽 𜃋, 𛽟 𛶡 𛴽 𜃎
-𜇇 𜇋 fish/vessel ??
-M311 (𜇄)    13  85% boundary
-M310 (𜇂)    12  33% boundary ⚠️
-
-𜊵 ≈ 𜋾 ≈ 𛼰  but distinct! 𛶡 𛵸 𛼰 𜌓 𜋾, 𛶨 𜋾, 𜍞 𛼙 𜋾, 𛷉 𜋾, 𛻸 𛵹 𜋾, 𛽛 𜊵
-𜊽 : 𛿐, 𜊽 𜌓 𜂄 𛵓 𜊽, 𜇅 𜊽  •products
-
-# countables 𛴀 …
-𜄱   𛾢 𜅴 𜄱   𜂕 𜊰 𜄱
-𛶥 !
-𛵇
-𛶃, 𛵂 𛽹 𛶃 
-𛼙 𛼡 𛶃 𛶸 𛶵, 𛵅, 𜈇  (𛴓!) !?! tools?
-𛾥 or implicit 𜄱
-𜈽 𒇻    𜆡 𛷖 𛸗 𜉄 see special kinds above
-𜊅 ≈ 𓃒 see seal <> 𛵅 𜊩  team / pair / quadriga?
-𛹜  in 𜂨 𛹜   𜄖 𛹜   𜂽 𛹜  𜉜 𛹥    <>  𒋫 𜧟 𜧀 𜧢 𜦾 α 󵒀 𓃾 🐃 𒁍  𒧟  𒧊 𒧫 𒋡   ( 𛻃 𛿺𛹜  𓀭 𓀸 𓀜 herder of 𛹜 / 𜊲 )
-𜊩 in 𛵓 𜊩   𛵮 𜊩   𛻛 𛹧 𜊩    𛻃 𜋺 𛵮 𜊩   𜋅 𜉇 𜊩   𛻃 𜇫 𛵓 𜊩   ≈ 𜊲      𓇋 𓂧 𓂋 𓎩 𓃒 𓏥 / 𓎸𓃝  => 𜇫 𛵓 𜊩 𜄱  
-𜈬  with 𛹜  and 𜊩   𜎆 ᵛu 𜑁 ᵛe  "Vieh"  brute cattle stock <> 𜊩 𜎆 kuh 𐎖 𐩤 q ≈ 𐩻 thaw [[taur]]i 𐎘 𓆼 α = 1000
-𛸩 𒧛  𒋡
-𜄚 in 𛻃 𛷻 𜀶 𜅛 𜄙 header • fish(er)
-𜉜  <>  𜉜 𛹥  <> 𜉜 𜁬  𜉚 𛸗   𒁍  ☑ PÚʳ BUʳ SÍR GID₂   𜁻 𛿺  / 𛹥 𜀄 𜁻 (herder person) 
-𛿺  , 𛹧 𜌕 𛿺
-𛷏 𛿺 𜀈 
-𜀈 𜋾 𛿺, 𛿺 𜅛 𛿺,  𜀕 𜀚 𛿺 𜄱 !
-𜂨 𛿺   𜂼 𛿺  𜃁 𛿺 𛹪   𛿺 𜅟 𛿺  𜀈 𜅩 𛿺   𜀞 𛶃 𜀄  𜋺 𛻛 𜃁 𛿺   <> 𜂣 𛵓 𜊩   𛿺 𜅠 𛷪
-𛹤 𜀄 𜁻 𜃁 
-𜋾 𜃋  => ∑ 𜄱 ! gets portion / pay
-𜊵
-𜊽  in 𜋏 𜊩 𜊽, 𛻃 𛷘 𛷖 𛷸 𜊽, 𜌗 𛶬 𛹜 𜊽, 𛼢 𜀓 𛿺 𜊽, 𜀄 𜈭 𛿺 𜊽, 𜊩 𜅨 𛸘 𜊽  <> 𜌗 𜇪
-𛶎𛴐   𛶎𛴆 ( 𜃁 / 𜃇 ) 𛶭𛴐  𛶱𛴐
-𜃁 / 𜃇 : 
-     𜆡 𜌓 𜀰 𛹥 𛵅 𛿺 𜃁  𛴀 , 𜆡 𜌓 𛻌 𛻌 𛹜 𜃇  𛴀 , 𛵔 𜆡 𜌓 𛿯 𛶍 𛸗 𜃇  𛴀 
-𜈺 𜆡 𜌓 𜉇 𛹥 𛵅 𛿺 𜃁  𛴀
-
-# water buffalo  𛽢 𜌓 𛷽 𜋾 𛿺  𛴃
-𛷸 in 𛷸 𜊱 𜊩   𛺑 𜀲 𛷸   𛷒 𜀱 𛷸 𜀲 𛷸  (𜈽!?)   𛷃𛵹 𛷸    𛼿 𛷻   𛻃 𛷘 𛷖 𛷸 𜊽     𛵱 𜂠 𛷸 𜄵
-𛷶 𜉚 𛵅 𛿺    𛺌 𛹜 𛷶   (𛴃𛴃!?)
-𛷷 𜉜 𛵅 
-𛸃 𜉜 𜁬 𛵨 
-𛷻 in 𛼿 𛷻, 𜄵 𜌓 𛻃 𛷻 𜀶 𜅛 𜄙 header
-
-𜃇 , 𜃲  𛴍 𛴐 ∑ 𜄱
-
-𜋾 𜀛 
-𛵅 𛿺 𜊽 
-𜄧  ≈ 𓂓𜊩 ? 𛹜  <>  𜦾𜄤𜄨𜄥𜄦𜄧𜄩𜄪𜄫𜄬 guard/ward? <> 𜂈 𜊩   𜄧 𜄱   <> 𛸍𛸎𛸏 𛸦   𓂓 ! 𓄅 ? 𛼚 𜊩
-𛸗  in 𛵺 𜌆 𛸗 
-𛺪
-𜈆 𛺒
-𜅊 𛺒
-𜈱
-
-# products?
-𜈩 𜊽  but with 𛻃, 𛿑 , 𛼰 !?
-𛻛
-𜆡
-𛿐 •[[tuch]] textiles 𒌆 ≈ 𒉇 𐂰 𐂭 𐂮 𐂯 𐂢 ≈ 𐂮𐘺 𐂮𓄜 𔕬 tú •Tuch 𔕪 tex 𔕫 𔕩 𔕪 ∼ 𒋳 TUKU !!
-𛿐 <> 𛽇 <> 𛶪 𜌗 <> 𜉨 𛶡 𛶌 𛴽 𜈽 
-𜈩, 𜈩 𛷪 𜄱, 𜌓 𛹜 𜈩 /  𛿯 𜉭 𜈩 𜀖  /  𛿧 𛿺 𜅦 𜈩  𓏠 𓈖 𓃒 𓀭 𓀸 𓀜   𜅦 𒋫 𒊭  with 𛸘 𜋐 𜊩
-𜀖 in 𛿺 𜅸  / 𜀯 𜋈 𛿺 𜀖 /  𛿯 𜉭 𜈩 𜀖 / 𜋅 𛹥 𜂽 
-𜅣 in 𛵮 𜅣, 𛿧 𛿺 𜅦 𜈩
-𜀮 𛵮 𛶈
-𜈀 , 𜇳 𛿺 𜈁, 𜈃
-𛶃
-𜊽  / 𜇄 𜊽
-
-# distinct professions? phonetic?
-𜀻
-𛿺 𜀻 
-𛼚 𜀕
-𜄱 𜀕
-𛿺 𜅡 𜀕 see 𛿺 𜅟 𛿺  𜀈 𜅩 𛿺 in context  𛹜 𜊩
-𛵅 𛿺 𛵅   • cow herder
-𛵮 𜀈 𛹜  • bull  herder
-𜃂 𛷆 𜀯 
-𜈩
-𛵹 𛸪
-𛺵 𜄗
-𜂕 𜆄 𜅵 
-𛻃 𛿺 𜅴 
-𛻃 𜌕 𛻕 
-𜂂 𛵓
-
-# !? P008119
-𜌗
-𜈔 𛶃 
-𜆫 𛶃  <> 𜆯 𛵞 
-𛴺
-𜊽 , 𛹜 𜄜 𛹜 𜊽 
-𛼰  = 𛼱
-𜆍 
-𛾳
-
-#
-𜇏 𛶃 𛹜 𜄱
-𜃷  x 𛹜 𜄱  
-𜃁 𜌆 𛸗 𜄱
-𜀕 𛸗 𛿺 𜄱
-𛸗 𜉜 𛹢 𜄱
-
-#
-𛽆 𛹜 𛹜 𛸗 𜉈  ≈ 𜈽
-𜂼 𜉚 𜇶  ≈ 𜈽
-𜆡 𜌓 𛻌 …
-𜂕 𜃁  …  
-𛹇 𛴽
-
-
-#
-𛷳, 𜆮 𛷳  ^^
-𛾤# 𜆄 𛷳
-𜆄 ≈ 𓇾 !!
-𛷶 countable something
-
-# events festivals
-𒂡 EZEN  𓎱 𓆘 ⲱⲥq
-𓌽  harvest 𓂓 𓏤 𓐝 𓏪 | grape-harvest
-
-𒂊𒁍𒊒 e-bu-ru •haburuˢᵗ  harvest, first harvest 𓎛 𓇳 𓎱 𓃀
-𒂙 ≈ 𒂘 = 𒂗·𒃷 ≈ 𒂗·𒃸 ≈ 𓎲 ≈ 𓎟·𒊮 in harvest  𒂘;𒄦;𒆳   buru₁₄;gur₇;gur₁₆   buru    harvest, summer
-𒂙(𒂘) ᶴebūrim (BURU14) 𒂙(𒂘) šibir₂ shepherd's scepter 𓋾 harvest time 
-
-
-𜈚   M327+M044   𜈙 𛷂
-𜈛   M327+M057   𜈙 𛷶
-𜈜   M327+M059   𜈙 𛸅
-𜈝   M327+M074~a 𜈙 𛸮
-𜈞   M327+M320   𜈙 𜇶
-𜈟   M327+M342   𜈙 𜈳
-𜈠   M327+M348   𜈙 𜉈
-𜈡   M327+M365   𜈙 𜊅 𜈡 
-𜈢   M327+M367   𜈙 𜊊
-
-Titles / Names / Professions
-
 
 
 𜋝 Mountain 𓈉 ( 6 / 10 in seals) 𒣢 @ cuneiform
@@ -574,18 +390,21 @@ Gunu means "young" or "goat" in sheep, see Gender
 Gunu semantically unimportant(?) in 
 𒪪 𒪨 𒪩 𒫰 𒫲 ᵍUTUA 𒇻 UDU𜈽 widder 𒫱 (young) "male goat" <> 𒧵
 
-### Gender in Proto-Cuneiform
-See [[Elamite]] 𛿓𛿔𛿕𛿖𛿗𛿘𛿙𛿚𛿛𛿜𛿝𛿞𛿟𛿠𛿡  𛿢𛿣𛿤
+### Gender in Proto-Elamite ≈ Proto-Cuneiform
+See [[Elamite]] 𛿓𛿔𛿕𛿖𛿗𛿘𛿙𛿚𛿛𛿜𛿝𛿞𛿟𛿠𛿡  𛿢𛿣𛿤 𒇻
 𜉨𜉾 combined goats: 𜉮female + 𜊊 male  
-𜉗 sheep 𜈽 female + 𛵉 male 𜎮 𛵉 p #pêre 𒉽 papa 𒦅 𒦆 𒦇 𛵍 pap 𛵉 plus 𓂸 𒀀𒉽 a pipe
-𜈽 female adult sheep 𜈾𜉄𜉅𜉆𜉇𜉈𜉉𜉊𜉋𜉌𜉍𜉎𜉏 ?
-𜈿  female juvenile sheep 𜈿𜉀𜉁𜉂𜉃   𛵖 ≈ 𒪥 
-𛵉 male adult sheep 𛵈 𛵇 𜉗?
+𜉗 sheep 𜈽 female + 𛵉 male 𒈦 𜎮 𛵉 p #pêre 𒉽 papa 𒦅 𒦆 𒦇 𛵍 pap 𛵉 plus 𓂸 𒀀𒉽 a pipe 𒇻
+𜈽 female adult sheep 𜈾𜉄𜉅𜉆𜉇𜉈𜉉𜉊𜉋𜉌𜉍𜉎𜉏 ? 𒇻
+𜈿  female juvenile sheep 𜈿𜉀𜉁𜉂𜉃   𛵖 ≈ 𒪥  𒇻
+𛵉 male adult sheep 𛵈 𛵇 𜉗?   𒈦 𒈧  𒤅 𒤆 𒤇
 𛵊 male juvenile sheep  𛵋𛵌 𒇻𛵆 卍 luck 
-𜊊 male adult goats   𜊏𜊐𜊑𜊘𜊙𜊚 ... 𜊎 𜊒𜊓 :
+𜊊 male adult goats   𜊏𜊐𜊑𜊘𜊙𜊚 ... 𜊎 𜊒𜊓 horned cattle 𜊩 
 𜊌 male juvenile goats  𜊋𜊖 𜊗 𜊍𜊔𜊕 𜉩
-𜊊 vs 𜊛 [[taur]] [[tur]] 𜊠𜊞𜊜𜊝𜊞𜊟𜊡𜊢𜊣𜊦𜊧𜊨 𒌉 𒯟
+𜊊 vs 𜊛 [[taur]] [[tur]] infant kid 𜊠𜊞𜊜𜊝𜊞𜊟𜊡𜊢𜊣𜊦𜊧𜊨 𒌉 𒯟 
 𜊊 in 𜈢, 𜉈 in 𜈠, 𜊅 in𜈡  <> 𜉪
+𜊩 Vieh, via, alpha u,v,w 𜊬 𜎣 rind, road 𛹦 𐎘 ṯ > 𐩻 ≈ 𓍿𓎀 track
+𒁁 ≈ 𛹦  𒄞 GU₄ vs
+𒁁 ≈ 𜊩  𜁬 𒁍 púʳ   bull 𓃾 𓃒  𒛅 𒁁 ≈ 𜊽 ≈ 𜊶𜊷 𜊲 𜊩  𜉜  <>  𜉜 𛹥  <> 𜉜 𜁬 vs bock 𛵉𜉗  𒈧
 
 𜈽𛷎 wool-sheep or sheep-wool? 𛷋𛷌𛷍𛷏𜍖 / 𜅏 wool standard measure / carpet? !
 
@@ -778,14 +597,154 @@ Numbers!  𛴀𛴄𛴅
 𜎄 zo ≈ 𓍼 zieh in 𜄲 ≈ 󴤔 portion 𓊪 𓊃 𓈙 𓏏 𓏴 𓏛 𓏥 ≈ 𓎅 part ition
 
 
-𛹢 ≠    
-𛹢 𛹜  <> 𒋡  𒧫  𒧊 𛸔𛸕 <>  𒊩 𛸧𛸨 <> 𜊤𜊥 ???
-𛹢 𛹜 𛹟  𛹛𛹝𛹞𛹠𛹡𛹣𛹤𛹥 ≈ 𒧊  !?! 𒜨 ? 𒨹
-𛹜 ≈𛹢 𛴺 ≈𛹢𜎆 ≈ 𜑁
-𜑁 ≈ 𛹜 ≈ 𒂊 ≈ 𒋰𒀀 late form  ≠ 𒂍 É ≠ 𒂋  ≈ 𒋰𒁹𒀀 ≈ 𒆗  <> 𒌋 𜎆 𜊩
-𜑁 ≈ 𜦮·𜎆   𜦭 𜦮 𜦯 𜦰 𜦱 𜦲 𜦳 | 𐚌 𐙪 𐋁 𐋄 𐀋 𔕊 𔕋 𔕌 𔕍 𔕎  
-indus  𜦴 𜦵 𜦶 𜦷 𜦸 | 𜐳 𜐲 𜐵 𜐶 K  
-𜦾 𜧟 𜦹 𜦺 𜦻 𜦼 𜦽 𜦾 𜦿 𜧀 𜧁 𜧂 𜧃 𜧄 𜧅 𜧆 𜧇 𜧈 𜧉 𜧊 𜧋 𜧌 𜧍 𜧎 𜧏 𜧐 𜧑 𜧒 𜧓 𜧔 𜧕 𜧖 𜧗 𜧘 𜧙 𜧚 𜧛 𜧜 𜧝 𜧞 𜧞 𜧟 𜧠 𜧡 𜧢
+
+# special kinds titles profession names?
+ABA
+𛿺 𜅘 𛿺   #6   in P008006, P008049, ...  𛿺 𜅲𛿺   𛿺 𜊛 𜀈 𜃁 
+𜊩 𛵓 𜊩   #5   in P008105, P008125, ...
+𛿺 𜂣 𛿺   #5   in P008221, P008688, ...
+𛿺 𛵅 𛿺   #3   in P008144, P008958, ...
+𛷶 𛸃 𛷶   #3   in P008186, P008444, ...
+𜃁 𛿺 𜃁   #3   in P008979, P008987, ...
+ABA'
+𜀄 𜈭 𛿺       P008084 
+𜃁 𛿺 𜃃       P008987 
+𜀄 𜅘 𛿺       P368478 
+𛷶 𜌓 𛷻       P368480 
+𛷼 𛷊 𛷸       P008164 
+𛷼 𜀱 𛷸       P008448 
+
+𜊩 used in spellings: 𜊩 𛵓 𜊩 𛵄
+𜌎 𜌎 𜌓 𜌕 𛻍 𛵏 𛹜 𜌓 
+𛽊 𛸗 𜀼 𛹜 𜌉 𛵅 𜈽  𛴀𛴀𛴀𛴀𛴀 
+𛵈 𜂢 𜉈 𜈽 ...’s ewes: 98   𓃶 𛻶 𛵈 !? 
+𜉨 𛶡 𛶌 𛴽 𜈽 <> 𛿐 <> 𛽇 <> 𛶪 𜌗
+𜆡 𜌓 𛿺 𜂥 𜊩 𛶈 𛸗 𜈽 
+𛼞 𛹻 𛼚 𛹥 𛵅 𛿺 𜈽
+𛵓 𛹻 𛼢 𛸗 𛹜 𜈽
+𛹻 𜋾 𛷋 𜇶 𜈽
+𛻃 𜈕 𛿺 𛶨 𜈽
+𛿗 𜈽
+𜁶 𜈭 𛷺 𜈽  𛴀𛴀 
+𛹥 also used in 𜊢𜈽 context => syllable or general 'young'
+𜌓 𛸗 𜉚 𜊛 𛿺 𜄱 
+𜌓 𜂼 𜊯 𜌓 𜋅 𜉇
+𜌓 𛼢 𜊩 𜅸 
+𛻃 𜊛 𛵮 𜊩 
+𜈭 𛵮 𜊩 𜊽 𜊛 
+𜈮 𜀥 𜊩 
+𜊛 𜊽 𛸧
+𜌓 𜊽 𛴺 
+𜊟 ≠ 𜊣
+𛻃 𜊩 𛵓 𜊩 𛵂
+𜄖 𛵂
+𜉇 𜁐 𛻌 𛹜 
+𛾣 𜌓 𜄷 𛿺 𛿺 𜄱 
+
+# category groups
+𜄱  for pretty much anything 
+𛿯 𜁟  :  … 𛵂 , 𛻃, 𛷇, 𛸧,  𛿺, 𛷪, 𛴺, 𜊛 𛼰 𜌓,  𜊛 𜀺 𜊊, 𜊲, 𜊛 𜊘, 𜊩 , …𜊽 !! whole family + cattle??
+𜅸 for 𜃅 𜃁 𜅻, 𜁄, 𜅑 𛿺 𜁊 𜅸  measured by 𛶎 𛶱𛴐 𛶭𛴐 𛴍 
+𜂧 for 𜃋, 𛷺 𜂧, 𜃇, 𜃁, 𜋾 𜊽 , 𛴾 𛶎𛴊 !? <> 𜇳 𛸆 𜆉 𛴾, 𜅻 𛴾 , 𜂽 𜅸 , 𜃆, 𛶨 𛴽 𜃋, 𛽟 𛶡 𛴽 𜃎
+𜇇 𜇋 fish/vessel ??
+M311 (𜇄)    13  85% boundary
+M310 (𜇂)    12  33% boundary ⚠️
+
+𜊵 ≈ 𜋾 ≈ 𛼰  but distinct! 𛶡 𛵸 𛼰 𜌓 𜋾, 𛶨 𜋾, 𜍞 𛼙 𜋾, 𛷉 𜋾, 𛻸 𛵹 𜋾, 𛽛 𜊵
+𜊽 : 𛿐, 𜊽 𜌓 𜂄 𛵓 𜊽, 𜇅 𜊽  •products
+
+# countables 𛴀 …
+𜄱   𛾢 𜅴 𜄱   𜂕 𜊰 𜄱
+𛶥 !
+𛵇
+𛶃, 𛵂 𛽹 𛶃 
+𛼙 𛼡 𛶃 𛶸 𛶵, 𛵅, 𜈇  (𛴓!) !?! tools?
+𛾥 or implicit 𜄱
+𜈽 𒇻    𜆡 𛷖 𛸗 𜉄 see special kinds above
+𜊅 ≈ 𓃒 see seal <> 𛵅 𜊩  team / pair / quadriga?
+𛹜  in 𜂨 𛹜   𜄖 𛹜   𜂽 𛹜  𜉜 𛹥    <>  𒋫 𜧟 𜧀 𜧢 𜦾 α 󵒀 𓃾 🐃 𒁍  𒧟  𒧊 𒧫 𒋡   ( 𛻃 𛿺𛹜  𓀭 𓀸 𓀜 herder of 𛹜 / 𜊲 )
+𜊩 in 𛵓 𜊩   𛵮 𜊩   𛻛 𛹧 𜊩    𛻃 𜋺 𛵮 𜊩   𜋅 𜉇 𜊩   𛻃 𜇫 𛵓 𜊩   ≈ 𜊲      𓇋 𓂧 𓂋 𓎩 𓃒 𓏥 / 𓎸𓃝  => 𜇫 𛵓 𜊩 𜄱  
+𜈬  with 𛹜  and 𜊩   𜎆 ᵛu 𜑁 ᵛe  "Vieh"  brute cattle stock <> 𜊩 𜎆 kuh 𐎖 𐩤 q ≈ 𐩻 thaw [[taur]]i 𐎘 𓆼 α = 1000
+𛸩 𒧛  𒋡
+𜄚 in 𛻃 𛷻 𜀶 𜅛 𜄙 header • fish(er)
+𜉜  <>  𜉜 𛹥  <> 𜉜 𜁬  𜉚 𛸗   𒁍  ☑ PÚʳ BUʳ SÍR GID₂   𜁻 𛿺  / 𛹥 𜀄 𜁻 (herder person) 
+𛿺  , 𛹧 𜌕 𛿺
+𛷏 𛿺 𜀈 
+𜀈 𜋾 𛿺, 𛿺 𜅛 𛿺,  𜀕 𜀚 𛿺 𜄱 !
+𜂨 𛿺   𜂼 𛿺  𜃁 𛿺 𛹪   𛿺 𜅟 𛿺  𜀈 𜅩 𛿺   𜀞 𛶃 𜀄  𜋺 𛻛 𜃁 𛿺   <> 𜂣 𛵓 𜊩   𛿺 𜅠 𛷪
+𛹤 𜀄 𜁻 𜃁 
+𜋾 𜃋  => ∑ 𜄱 ! gets portion / pay
+𜊵
+𜊽  in 𜋏 𜊩 𜊽, 𛻃 𛷘 𛷖 𛷸 𜊽, 𜌗 𛶬 𛹜 𜊽, 𛼢 𜀓 𛿺 𜊽, 𜀄 𜈭 𛿺 𜊽, 𜊩 𜅨 𛸘 𜊽  <> 𜌗 𜇪
+𛶎𛴐   𛶎𛴆 ( 𜃁 / 𜃇 ) 𛶭𛴐  𛶱𛴐
+𜃁 / 𜃇 : 
+     𜆡 𜌓 𜀰 𛹥 𛵅 𛿺 𜃁  𛴀 , 𜆡 𜌓 𛻌 𛻌 𛹜 𜃇  𛴀 , 𛵔 𜆡 𜌓 𛿯 𛶍 𛸗 𜃇  𛴀 
+𜈺 𜆡 𜌓 𜉇 𛹥 𛵅 𛿺 𜃁  𛴀
+
+
+# distinct professions? phonetic?
+𜀻
+𛿺 𜀻 
+𛼚 𜀕 •field guard
+𜄱 𜀕 •silo guard
+𛿺 𜅡 𜀕 see 𛿺 𜅟 𛿺  𜀈 𜅩 𛿺 in context  𛹜 𜊩
+𛵅 𛿺 𛵅   • cow herder
+𛵮 𜀈 𛹜  • bull herder
+𜃂 𛷆 𜀯 
+𜈩  <<< 𜃞  𓀆 ?
+𛵹 𛸪
+𛺵 𜄗  𓈋 fisher?
+𜂕 𜆄 𜅵 
+𛻃 𛿺 𜅴 
+𛻃 𜌕 𛻕 
+𜂂 𛵓
+𛻃 ≈𜂂   𓀭 ≈ 𓀸 ≠ 𓀀 𓀁 𓀂 𓀜 !?
+
+# !? P008119
+𜌗
+𜈔 𛶃 
+𜆫 𛶃  <> 𜆯 𛵞 
+𛴺
+𜊽 , 𛹜 𜄜 𛹜 𜊽 
+𛼰  = 𛼱
+𜆍 
+𛾳
+
+#
+𜇏 𛶃 𛹜 𜄱
+𜃷  x 𛹜 𜄱  
+𜃁 𜌆 𛸗 𜄱
+𜀕 𛸗 𛿺 𜄱
+𛸗 𜉜 𛹢 𜄱
+
+#
+𛽆 𛹜 𛹜 𛸗 𜉈  ≈ 𜈽
+𜂼 𜉚 𜇶  ≈ 𜈽
+𜆡 𜌓 𛻌 …
+𜂕 𜃁  …  
+𛹇 𛴽
+
+#
+𛷳, 𜆮 𛷳  plow 𛾤# 𜆄 𛷳 𜆄 ≈ 𓇾 !!
+𛷶 countable something
+
+# events festivals
+𒂡 EZEN  𓎱 𓆘 ⲱⲥq ≈ house
+𓌽  harvest 𓂓 𓏤 𓐝 𓏪 | grape-harvest
+
+𒂊𒁍𒊒 e-bu-ru •haburuˢᵗ  harvest, first harvest 𓎛 𓇳 𓎱 𓃀
+𒂙 ≈ 𒂘 = 𒂗·𒃷 ≈ 𒂗·𒃸 ≈ 𓎲 ≈ 𓎟·𒊮 in harvest  𒂘;𒄦;𒆳   buru₁₄;gur₇;gur₁₆   buru    harvest, summer
+𒂙(𒂘) ᶴebūrim (BURU14) 𒂙(𒂘) šibir₂ shepherd's scepter 𓋾 harvest time 
+
+𜈟   M327+M342   𜈙 𜈳   𓃝 𓄅
+𜈠   M327+M348   𜈙 𜉈  •≈󳧓
+𜈡   M327+M365   𜈙 𜊅 𜈡  𓃾 𓃒
+𜈢   M327+M367   𜈙 𜊊  𓃶/𓃒
+𜈞   M327+M320   𜈙 𜇶  <<<<<<<<<<
+𜈝   M327+M074~a 𜈙 𛸮
+𜈚   M327+M044   𜈙 𛷂
+𜈛   M327+M057   𜈙 𛷶
+𜈜   M327+M059   𜈙 𛸅
 
 
 # Titles ≈ names
@@ -820,28 +779,117 @@ indus  𜦴 𜦵 𜦶 𜦷 𜦸 | 𜐳 𜐲 𜐵 𜐶 K
 𛹄 ≈ 𛷎 in 𜅊𜅋𜅌𜅍𜅎𜅏 •granary 𜅏 ≈  ≠ 𜆥
 
 # animals
-𜈲𜈳𜈴
-𜈫𜈬𜈭𜈮 𜈰 𜍋 𒂄 𒋚  𒌨 
-𜌢𜌣𜌤𜌥𜌦𜌧𜌨𜌩
-𜍁𜍄𜍅𜍆 
+𛻰 bunting 𓊹 panther 𓄂 𓃮 𓃭 𓃬 <> 𓆤 𒂗 patesi puzur 𓆥 
+𜈫𜈬𜈭𜈮 𜈰 𜍋 𒂄 𒋚  𒌨 𓃟 𓃡 󳧖 ... 
+𜌢𜌣𜌤𜌥𜌦𜌧𜌨𜌩 𓃗 𓃘
+𜍁𜍄𜍅𜍆  𓃗 𓃘
 𜈱 𒢷 𒆵 𓆊 𓆌 𓆍 𓆏 𛽠 ≈ 𓆋 󳹻 󳺚 / 𓃣 𓃤 / 󳣤 / 󴍖 󴍑   
 𜁨𜁩𜁮 𜀸𜀺𜀻𜀼𜀽𜀾𜀿𜁀𜁁𜁂 ? 𒀫?
-𜇹𜀭 ?
+𜉨 𜉗 𜈽 𜈿 𛵉 𛵊 sheep  󳧓 󳧔𓄅
+𜊊 𜊌 𜊩  goat & cattle 𓏠 𓈖 𓃒 , 󳧔 
 
-𜇻 𜇺  𜇶  𜇷 𜇸 𛽌 𜋆 𜋁  𓅩? 𓅃󳲌?   𜀥𜀧𜀨𜀣 𜆯 𜆸 bird @ house / oracle / trap ?  
-<> 𓉉 𓈺 𓈷 𓈯 𓈢 󳲌 󳲍 󳲎 󳲏 󳲐 󴈼 󴈽 󴈾 󴊁 𓉡 𓉢 𓉣 
+## bovids 𜊩
+𛹢 ≠     𓃒 𛹢 𛹜  𒋫 𒋖 [[taur]] 
+𛹢 𛹜  <> 𒋡  𒧫  𒧊 𛸔𛸕 <>  𒊩 𛸧𛸨 <> 𜊤𜊥 ???
+𛹢 𛹜 𛹟  𓄋 𛹛𛹝𛹞𛹠𛹡𛹣𛹤𛹥 ≈ 𒧊  !?! 𒜨 ? 𒨹  𓄏 𓄋 𓄌  𒯜
+𛹜 ≈𛹢 𛴺 ≈𛹢𜎆 ≈ 𜑁
+𜑁 ≈ 𛹜 ≈ 𒂊 ≈ 𒋰𒀀 late form  ≠ 𒂍 É ≠ 𒂋  ≈ 𒋰𒁹𒀀 ≈ 𒆗  <> 𒌋 𜎆 𜊩
+𜑁 ≈ 𜦮·𜎆   𜦭 𜦮 𜦯 𜦰 𜦱 𜦲 𜦳 | 𐚌 𐙪 𐋁 𐋄 𐀋 𔕊 𔕋 𔕌 𔕍 𔕎  indus  𜦴 𜦵 𜦶 𜦷 𜦸 | 𜐳 𜐲 𜐵 𜐶 K
+𜦾 𜧟 𜦹 𜦺 𜦻 𜦼 𜦽 𜦾 𜦿 𜧀 𜧁 𜧂 𜧃 𜧄 𜧅 𜧆 𜧇 𜧈 𜧉 𜧊 𜧋 𜧌 𜧍 𜧎 𜧏 𜧐 
+𜧑 𜧒 𜧓 𜧔 𜧕 𜧖 𜧗 𜧘 𜧙 𜧚 𜧛 𜧜 𜧝 𜧞 𜧞 𜧟 𜧠 𜧡 𜧢
+𛵅 𛿺 𛵅   • cow herder
+𛵮 𜀈 𛹜  • bull herder
+𜁞 bull / bock / 𓋹 𓎃 𓋩 𓃶  𜌝 𜍜 𒈧 ?
+𜁝𜁞𜁟𜁠𜁢𜁦𜁡𜁣𜁤𜁥𜁧   team yoke 𓎛 𓏏 𓂋 𓃒   𓃒𓃒𓌝/𓍄  
+𜂼 𜏇𜀖 hu ḥūt ≈ [[cod]] 𓆛 "fish" @ Fomalhaut  𜂧 fish <> vessel <> Huhn 𒄷 ≈
+𜃃 𜎽𜀴 ħa 𒄩 𒢪 𒢫 𒢬 𒢭 ≈𜂣  𓆛  •halibut holy flat "fish"
+𜃃 𜂣 flip via 𜃂 𜂽 𜃊 vessels
+𜃃 𜂣 variants: 𜂢 𜂣 𜂤 𜂥 𜂦 𜂧 𜂨 𜂩 𜂪 𜂫 𜂬 𜂭 𜂮 𜂯 𜂰 𜂱 𜂲 𜂳 𜂴 𜂵 𜂶 𜂷 𜂸 𜂹 𜂺 𜂻 𜂼 𜂽 𜂾 𜂿 𜃀 𜃁 𜃂 𜃃 𜃄 𜃅 𜃆 𜃇 𜃈 𜃉 𜃊 𜃋 𜃌 𜃍 𜃎 𜃏 𜃐 𜃑 𜃒 𜂼 𜂽 𜂾 𜂿 𜃀
+𒨄 𒨇  𒨅 𒨍 𒨆 𒨈 𒨉 𒨊 𒭐
+𜐩 kaᵘ 𒄩 KU₆  M257~a MISSING ≠ 𜂢  ≈
+𜐩 kaᵘ 𜒵 <> 𜐫𜄚 𜐪𜄘 𜐬𜄗   𜃡𜄖𜄙𜄛𜄜𜄝𜄞𜄟 𜓳
+𜐩 kaᵘ <> 𜐪𜍏 ≈ 𜐪𜄘 ne 𜐫𜐪𜐬 ≠ 𛸩 <<<  𜐾𛹧𜄭 𜎾𛹾𜇯𜇬𛹑
+𜐩 kaʳ𜋒 ≈ 𜎺 hi hill  <> 𓏘 𓌨 𓊖
 
-𜌪𜌫𜌬𜍂𜍃 ??
+## rind
+𜒋 ri 𒊒 RU 𔗅 round missing? 𜂁𜂂𜂃𜂄𜂅𜂆𜂇𜂈𜂉  <> 𜀽 <> 𒌓𜌺𜌹𜌻 ra 𓇶 𓇳 <> 𜌮
+𜒋 𜒌 𜒍 𜒎 𜒐 ≈ 𜓕𛸬 𓄚 𜂉 𓃔 rind 𓂋 𓈖 𓇋 𓇋 𓃒 "calf"  𓆶 (rare) ⇔ 𜔃 𐠤 re  牛 󵋷 🐄
+𜒋 𛸒  ri •rind-vieh 𓂋 𓈖 𓊪 𓅱 𓆶 𓏝 ren "young"  𓃶 𜂉 <> 𓋹𓈖𓐍 
+𜒋 𒚴 𒠳 𒠴 𒞫 𒞬 𒞭 GA 𒄞 𒂵  AMAR 𒀫    𒚵 AMAR·TAR 𒀫𒋻  𒚴·𒩡 [[taur]] 
 
-𛻉
- 
-𛹎𛹏𛹐𛹑𛹒𜇶𛹓𛹔𛹕𛹖𛹗𛹘𛹙𛹚𛹛
+## water buffalo
+𛷸 in 𛷸 𜊱 𜊩   𛺑 𜀲 𛷸   𛷒 𜀱 𛷸 𜀲 𛷸  (𜈽!?)   𛷃𛵹 𛷸    𛼿 𛷻   𛻃 𛷘 𛷖 𛷸 𜊽     𛵱 𜂠 𛷸 𜄵
+𛷶 𜉚 𛵅 𛿺    𛺌 𛹜 𛷶   (𛴃𛴃!?)
+𛷷 𜉜 𛵅  in 𛽢 𜌓 𛷽 𜋾 𛿺  𛴃 header
+𛸃 𜉜 𜁬 𛵨 
+## water ...
+𛷻 in 𛼿 𛷻
+𛷻 in  𜄵 𜌓 𛻃 𛷻 𜀶 𜅛 𜄙 fisher? (header)
+𜄙 fish ≈ vessel ? 𜂢𜂣𜂤𜂥𜂦𜂧𜂨𜂩𜂪𜂫𜂬𜂭𜂮𜂯𜂰𜂱𜂲𜂳𜂴𜂵𜂶𜂷𜂸𜂹𜂺𜂻𜂼𜂽𜂾𜂿𜃀𜃁𜃂𜃃𜃄𜃅𜃆𜃇𜃈𜃉𜃊𜃋𜃌𜃍𜃎𜃏𜃐𜃑𜃒𜃓𜃔𜃕𜃖𜃗𜃘𜃙𜃚𜃛𜃜𜃝𜃞𜃟𜃠𜃡𜃢𜃣𜃤𜃥𜃦𜃧𜃨𜃩𜃪𜃫𜃬𜃭𜃮𜃯𜃰𜃱𜃲𜃳𜃴𜃵𜃶𜃷𜃸𜃹𜃺𜃻𜃼𜃽𜃾𜃿𜄀𜄁𜄂𜄃𜄄𜄅𜄆𜄇𜄈𜄉𜄊𜄋𜄌𜄍𜃽𜄎𜄏𜄐𜄑𜄒𜄓𜄔𜄕𜄖𜄗𜄘𜄙𜄚𜄛𜄜𜄝𜄞𜄟
 
-# animal products
+𛻉 𓅾 goose 𳅾 ?
+𜇶 𜇷 𜇸 𛽌 𜋆 𜋁  𓅩? 𓅃󳲌?  <> 𓉉 𓈺 𓈷 𓈯 𓈢 󳲌 󳲍 󳲎 󳲏 󳲐 󴈼 󴈽 󴈾 󴊁 𓉡 𓉢 𓉣 
+𛹎𛹏𛹐𛹑𛹒𜇶𛹓𛹔𛹕𛹖𛹗 𛹘𛹙𒀫 ?
+𛹚 𜇹𜀭 ? 𜇻 𜇺  
+
+𜀥𜀧𜀨𜀣 𜍃  𜆯 𜆸 bird @ house / oracle / trap ?
+
+𜌪𜌫𜌬𜍂 ?? 𜍇 𜍈
+
+# animal (products)
+𜈲𜈳𜈴 horn 𒋛 si 𜒚 sa ≈ 𔒂 sar 𔒂 sú® “horn” ቀርን qarnu [[𓄏]] symbol of 𜈟 "house of ram?"
+𛺄 𛺣  cheese ( 𛺄 sheep 𛺣𛺉 goat ) 🧀 🧈🥛 𔖆 ≈ 𒢟 𒢠 𒢡 𒆨 ≠ Kessel  
+𛺄 𛺳 kaskh ≈ kak 𒆕 (yo)qurt yogurt   cheese kisim 𒆨 
+𜄉𜂧 "milk"
+𜃪𜃬 "dairy" ... gunu goat / fermentation?
+𜄉𜄍  ghee?   𒭶𒭷  🧈 𒉌𒋩  𒉌𒀖  𜓢 𜓵 𜎯 pot  𒉌𒉣  𒅔𒥇 𒥉 𒥊 oil
+
+
+# cow vessels and products
+
+𛺄𛺅𛺆𛺇𛺈𛺉𛺊𛺋𛺌𛺍𛺎𛺏𛺐𛺑𛺒𛺓𛺔𛺕𛺖𛺗𛺘𛺙𛺚𛺛𛺜𛺝𛺞𛺟𛺠𛺡𛺢𛺣𛺤𛺥𛺦𛺧𛺨𛺩𛺪𛺫𛺬𛺭𛺮𛺯𛺰𛺱𛺲𛺳𛺴𛺵𛺶𛻋𛺷𛺸𛺹𛺺𛺻𛺼𛺽𛺾𛺿  <> 𛹢 𛹜 𛹟  𛹦 𛹧 𛹨 𜄭𜄮
+𛺄 𛺣  cheese ( 𛺄 sheep 𛺣𛺉 goat ) 🧀 🧈🥛 𔖆 ≈ 𒢟 𒢠 𒢡 𒆨 ≠ Kessel  
+𛺴𛺵𛺶𛻋 ≈ 𒆩  <>  𜂧 𜅘 ≠ 𒜿 𒝳 <> 𒢚 KISAL 𒞫 GA 𒄞 𒂵 GA galac milk carafe
+𒞬 GA·KASKAL 𒂵𒆜  𒞩·𒢄 𒞭 GA·N14 𒂵  𒞩·𒖂
+𜃸𜃽 Beer vessel (Dahl 2015) 𒁉  𒜹 𒢉 𒢅  KAŠ 𓏊 𜂵 ... 
+𜄉𜂧 "milk"
+𜃪𜃬 "dairy" ... gunu goat / fermentation?
+𜄉𜄍  ghee?  🧈 𒉌𒋩  𒉌𒀖  𒉌𒉣  𒅔𒥇 𒥉 𒥊 ≈
+𜄉𜄍  𒭶𒭷
+𜄉𜄍  𜓢 𜓵 𜎯 pot
+𛺄𛺳 kaskh ≈ kak 𒆕 (yo)qurt yogurt 
+𛺄𛺳 kaskh cheese kisim 𒆨 
 
 𜑊 𜑋 𜑌 𜑍 𜑎 𜑏 𜑐 𜑑 𜑒 𜑓 𜑔 𜑕 𜑖 𜑗 𜑘 𜑙 𜑚 𜑜
 𛿧𛿨𛿩𛿪𛿫𛿬𛿭𛿮𛿯𛿰𛿱𛿲𛿳𛿴𛿵𛿶𛿷𛿸𛿹𛿣𛿤𛿥𛿦
 𛿩 ≈ 𒮿 ZATU778 <> 𒯆 ZATU787 𓏠 𜑊 𛿩
+
+𜃇 , 𜃲  𛴍 𛴐 ∑ 𜄱
+𜋾 𜀛 
+𛵅 𛿺 𜊽 
+𜄧  ≈ 𓂓𜊩 ? 𛹜  <>  𜦾𜄤𜄨𜄥𜄦𜄧𜄩𜄪𜄫𜄬 guard/ward? <> 𜂈 𜊩   𜄧 𜄱   <> 𛸍𛸎𛸏 𛸦   𓂓 ! 𓄅 ? 𛼚 𜊩
+𛸗  in 𛵺 𜌆 𛸗 
+𛺪
+𜈱
+𜊽  / 𜇄 𜊽
+
+
+
+# products?
+𜈆 𛺒
+𜅊 𛺒  •wool, hair
+𜈩 𜊽  but with 𛻃, 𛿑 , 𛼰 !?
+𛻛 𒉌 •oil, ointment
+𜆡 ??? rags?
+𛿐 •[[tuch]] textiles 𒌆 ≈ 𒉇 𐂰 𐂭 𐂮 𐂯 𐂢 ≈ 𐂮𐘺 𐂮𓄜 𔕬 tú •Tuch 𔕪 tex 𔕫 𔕩 𔕪 ∼ 𒋳 TUKU !!
+𛿐 <> 𛽇 <> 𛶪 𜌗 <> 𜉨 𛶡 𛶌 𛴽 𜈽 
+𜈩, 𜈩 𛷪 𜄱, 𜌓 𛹜 𜈩 /  𛿯 𜉭 𜈩 𜀖  /  𛿧 𛿺 𜅦 𜈩  𓏠 𓈖 𓃒 𓀭 𓀸 𓀜   𜅦 𒋫 𒊭  with 𛸘 𜋐 𜊩
+𜀖 in 𛿺 𜅸  / 𜀯 𜋈 𛿺 𜀖 /  𛿯 𜉭 𜈩 𜀖 / 𜋅 𛹥 𜂽 
+𜅣 in 𛵮 𜅣, 𛿧 𛿺 𜅦 𜈩
+𜀮 𛵮 𛶈
+
+𜈀 , 𜇳 𛿺 𜈁, 𜈃
+𛶃
 
 𜍍𜍎𜍏
 
@@ -899,8 +947,6 @@ KAK Kage
 
 󵁰≠  ≠󵄴冎骨 ≠  bone 𛻇
 
-𜁞 bull / bock / 𓋹 𓎃 𓋩 𓃶  𜌝 𜍜 𒈧 ?
-𜁝𜁞𜁟𜁠𜁢𜁦𜁡𜁣𜁤𜁥𜁧   team yoke 𓎛 𓏏 𓂋 𓃒 
 
 𜇔𜇕 ≈ 𛴖 ≈ 𒟯 𒟰 𒟱 𒐼 𒃻 ?  𒟯 ≈𛴕!
 𜁨𜁩𜁮 𜀸𜀺𜀻𜀼𜀽𜀾𜀿𜁀𜁁𜁂
@@ -917,7 +963,7 @@ KAK Kage
 𜏂 𜏹 𜏺 𜓖 𜏝 𜏸 𜏻  𜏬 𜏭 𜏧 𜏨 𜏩 𜏪  𜓗 𜓘 
 𜏧𜀑𛿿 ti  𜏂𜀌  ta  𜏝𜀞  tu 𜏭𜀎 tu₂   𜏏𜀞  •to ≈ 𜓗𜀞 šo 𜓘𜀓 šu  𜏺𜏹𜓖𜀏𜀝𜀛 __??
 𜀌𜀏𜀐𜀑𜀍𜀒𜀚𜀛𜀜𜀝 𜀔 𜀎  𜀗𜀘 𜀕𜀙
-𜏌 𜏍 𜏎  𜂓𜂍  ≠ 𜁑𜁆𜀇
+𜏌 𜏍 𜏎  𜂓 𜂍  ≠ 𜁑𜁆𜀇
 𜁑𜁒𜁓𜁔𜁕𜁖𜁗𜁘𜁛𜁝 𜍃 sir 𒋓𒉢 𜉹𜉶   𜁑 ≠ 𒭽 𜌵
 𜂓𜂜   𒋓𒉢 NU 𜀻𜀮𛸩𜐪 𛴾 𜎂𜎝𜈒𜎜𜈓	
 𜂠𜂔
@@ -941,25 +987,8 @@ KAK Kage
 𛹙  𒛆 𒑙 ? (rare)
 
 
-# cow vessels and products
-𜒋 ri 𒊒 RU 𔗅 round missing? 𜂁𜂂𜂃𜂄𜂅𜂆𜂇𜂈𜂉  <> 𜀽 <> 𒌓𜌺𜌹𜌻 ra 𓇶 𓇳 <> 𜌮
-𜒋 𜒌 𜒍 𜒎 𜒐 ≈ 𜓕𛸬 𓄚 𜂉 𓃔 rind 𓂋 𓈖 𓇋 𓇋 𓃒 "calf"  𓆶 (rare) ⇔ 𜔃 𐠤 re  牛 󵋷 🐄
-𜒋 𛸒  ri •rind ren "young"  𓃶 𜂉 <> 𓋹𓈖𓐍 
-
-𛺄𛺅𛺆𛺇𛺈𛺉𛺊𛺋𛺌𛺍𛺎𛺏𛺐𛺑𛺒𛺓𛺔𛺕𛺖𛺗𛺘𛺙𛺚𛺛𛺜𛺝𛺞𛺟𛺠𛺡𛺢𛺣𛺤𛺥𛺦𛺧𛺨𛺩𛺪𛺫𛺬𛺭𛺮𛺯𛺰𛺱𛺲𛺳𛺴𛺵𛺶𛻋𛺷𛺸𛺹𛺺𛺻𛺼𛺽𛺾𛺿  <> 𛹢 𛹜 𛹟  𛹦 𛹧 𛹨 𜄭𜄮
-𛺄 𛺣  cheese ( 𛺄 sheep 𛺣𛺉 goat ) 🧀 🧈🥛 𔖆 ≈ 𒢟 𒢠 𒢡 𒆨 ≠ Kessel  
-𛺴𛺵𛺶𛻋 ≈ 𒆩  <>  𜂧 𜅘 ≠ 𒜿 𒝳 <> 𒢚 KISAL 𒞫 GA 𒄞 𒂵 GA galac milk carafe
-𒞬 GA·KASKAL 𒂵𒆜  𒞩·𒢄 𒞭 GA·N14 𒂵  𒞩·𒖂
-𜃸𜃽 Beer vessel (Dahl 2015) 𒁉  𒜹 𒢉 𒢅  KAŠ 𓏊 𜂵 ... 
-𜄉𜂧 "milk"
-𜃪𜃬 "dairy" ... gunu goat / fermentation?
-𜄉𜄍  ghee?  🧈 𒉌𒋩  𒉌𒀖  𒉌𒉣  𒅔𒥇 𒥉 𒥊 ≈
-𜄉𜄍  𒭶𒭷
-𜄉𜄍  𜓢 𜓵 𜎯 pot
-𛺄𛺳 kaskh ≈ kak 𒆕 (yo)qurt yogurt 
-𛺄𛺳 kaskh cheese kisim 𒆨 
-𜐧𛷰 capacity and object?
-𜓴𜆽𜆾𜆿𜇀  balls / nuts [[𒉭]] ? "animal product"
+𜐧𛷰 wi vir "man" capacity and object?
+𜓴𜆽𜆾𜆿𜇀  balls / nuts [[𒉭]] ? "animal product" ≈ 
 𜄭𜄮𜄯 𜑀𜐿𜐾  𜔁 𒟘 𒟙 GAAR  си̏р  ciral  'dry cheese' 𒟚 𒟛  𓋭 
 𜄭𜄮𜄯 𒫻 𒫺 𒫹  𒍠 ZAG •ṢÁK 6 𜐌 <> 𓍿 Zügel(tier)
 𜄭𜄮𜄯 𜒢 𜐼 𜐻 𜒡 𜐽 pa <>
@@ -1002,6 +1031,7 @@ KAK Kage
 𜎀 𜎁 𜎂 𜎃 𜎄 𜎅 𜎆 𜎇 𜎈 𜎉 𜎊 𜎋 𜎌 𜎍 𜎔 𜎕 𜎖 𜎎 𜎏 𜎐 𜎑 𜎒 𜎓  <> 
 𛷶𛷷𛷸𛷹𛷺𛷻𛷼𛷽𛷾𛷿𛸀𛸁𛸂𛸃𛸄𛸅𛸆𛸇𛸈𛸉𛸊𛸋𛸌
 𛴺𛵅𛵄𛵁𛵂𛴾𛵓𛵔𛵀𛵜𛵪𛴀𜊊 𜊶 𜊽 𜈒𜈓𜈔𜍣 
+𜊩 𜊪 𜊫 𜊬 𜊭 𜊮 𜊯 𜊰 𜊱 𜊲 𜊳 𜊴 𜊵 𜊶 𜊷 𜊸 𜊹 𜊺 𜊻 𜊼 𜊽 𜊾 𜊿 𜋀
 𒉽 𒦅 𒦆 𒦇 𛵄𛵁𛵂 in  𒉽𒄬 •pod 𒜟
 
 𒞒 ≠ 𒚖 𒭽! 𜌵 𒀊 𒚜 𒀋 𒚘 𒚜 
@@ -1016,7 +1046,7 @@ KAK Kage
 𛺋	 𜐔 li 𜌽 𜌾 𜐘 𜐙 𜐖 𜐔 𜐕 𜐗 #li leaf  lib ♡ ...
 𜈲𜈴 𜈳 𜉐 𒦬𒦵 𒦷 𒦸 𒋛 si ṣi śing •ċir cerᵒˢ 𓈎 𓋴 𓌟 keros "horn" 𜍑 in 𛽪 𜆞𜆲  𒋰 ≈ 𒯭 in 𜊊  ≈ 𓄋
  
-𜍁  𜍄 𜍅 𜍆  <>        | 虫 ≈ 中  
+𜍁 𜍄 𜍅 𜍆  <>        | 虫 ≈ 中  
 𜍇 𜍈𜍂 
 𜍉 𜍊 𜍋  𜍐  𜍖 𜍗 𜍘  𜍚 𜍛  𜍝 𜍞 𜍟 𜍠 𜍡  𜍣
 𜌬 𜌭 𜌮 𜌯 𜌰 𜌱 
@@ -1041,7 +1071,7 @@ Already highly abstract, ligatured & numeric continuum
 𜈫𜈬𜈭𜈮𜈯𜈰𜈱𜈲𜈳𜈴𜈵𜍋𜌢𜌣𜌤𜌥𜌦𜌧𜌨𜌩𜌪𜌫𜌬𜍂𜍃 𜍁𜍄𜍅𜍆 𜍍𜍎𜍏
 𜌭𜌮𜌯𜌰𜌱𜌲𜌳𜌵𜌶𜌷𜌺𜌸𜌹𜌻𜌼𜌽𜌾𜌿𜍀𜍇𜍈𜍉𜍊𜍌𜍐𜍑𜍒𜍖𜍗𜍘𜍙𜍚𜍛𜍜𜍝𜍞𜍟𜍠𜍡𜍢 
 
-𛴺𛴾𛵓𛵀𛵜𛵪𛵤𛵥𛵝𛵞𛵟𛵠𛵡𛵢𛵣𛵦𛵧𛵨𛵩𛵫𛵬𜍣  𛷀𛷂𛵍𛵉𛵴𜍓𜍔𜍕𛼌𛴀𜊊 𜊶 𜊽 𜈒𜈓𜈔𜍣 𛴀𛴁𛴂𛴃𛴄𛴅𛴆𛴇𛴈𛴉𛴊𛴋𛴌𛴍𛴎𛴏𛴐𛴑𛴒𛴓𛴔𛴕𛴖𛴗𛴘𛴙𛴚𛴛𛴜𛴝𛴞𛴟𛴠𛴡𛴢𛴣𛴤𛴥𛴦𛴧𛴨𛴩𛴪𛴫𛴬𛴭𛴮𛴯𛴰𛴱𛴲𛴳𛴴𛴵𛴶𛴷𛴸𛴹𛴺𛴻𛴼𛴽𛴾𛴿𛵀𛵁𛵂𛵃𛵄𛵅𛵆𛵇𛵈𛵉𛵊𛵋𛵌𛵍𛵎𛵏𛵐𛵑𛵒𛵓𛵔𛵕𛵖𛵗𛵘𛵙𛵚𛵛𛵜𛵝𛵞𛵟𛵠𛵡𛵢𛵣𛵤𛵥𛵦𛵧𛵨𛵩𛵪𛵫𛵬𜍓 𜍔 𜍕
+𛴺𛴾𛵓𛵀𛵜𛵪𛵤𛵥𛵝𛵞𛵟𛵠𛵡𛵢𛵣𛵦𛵧𛵨𛵩𛵫𛵬𜍣  𛷀𛷂𛵍𛵉𛵴𜍓𜍔𜍕𛼌𛴀𜊊 𜊶 𜊩 𜊽 𜈒𜈓𜈔𜍣 𛴀𛴁𛴂𛴃𛴄𛴅𛴆𛴇𛴈𛴉𛴊𛴋𛴌𛴍𛴎𛴏𛴐𛴑𛴒𛴓𛴔𛴕𛴖𛴗𛴘𛴙𛴚𛴛𛴜𛴝𛴞𛴟𛴠𛴡𛴢𛴣𛴤𛴥𛴦𛴧𛴨𛴩𛴪𛴫𛴬𛴭𛴮𛴯𛴰𛴱𛴲𛴳𛴴𛴵𛴶𛴷𛴸𛴹𛴺𛴻𛴼𛴽𛴾𛴿𛵀𛵁𛵂𛵃𛵄𛵅𛵆𛵇𛵈𛵉𛵊𛵋𛵌𛵍𛵎𛵏𛵐𛵑𛵒𛵓𛵔𛵕𛵖𛵗𛵘𛵙𛵚𛵛𛵜𛵝𛵞𛵟𛵠𛵡𛵢𛵣𛵤𛵥𛵦𛵧𛵨𛵩𛵪𛵫𛵬𜍓 𜍔 𜍕
 𜈒𜈓𜈔𜈕𜈖𜈗𜈘𜈙𜈚𜈛𜈜𜈝𜈞𜈟𜈠𜈡𜈢𜈣𜈤𜈥𜈦𜈧𜈨𜈩𜈪𜈶𜈷𜈸𜈹𜈺𜈻𜈼𜈽𜈾𜈿𜉀𜉁𜉂𜉃𜉄𜉅𜉆𜉇𜉈𜉉𜉊𜉋𜉌𜉍𜉎𜉏𜉐𜉑𜉒𜉓𜉔𜉕𜉖𜉗𜉘𜉙𜉚𜉛𜉜𜉝𜉞𜉟𜉠𜉡𜉢𜉣𜉤𜉥𜉦𜉧𜉨𜉩𜉪𜉫𜉬𜉭𜉮𜉯𜉰𜉱𜉲𜉳𜉴𜉵𜉶𜉷𜉸𜉹𜉺𜉻𜉼𜉽𜉾𜉿𜊀𜊁𜊂𜊃𜊄𜊅𜊆𜊇𜊈𜊉𜌠𜍒𜊊𜌡𜊋𜊌𜊍𜊎𜊏𜊐𜊑𜊒𜊓𜊔𜊕𜊖𜊗𜊘𜊙𜊚𜊛𜊜𜊝𜊞𜊟𜊠𜊡𜊢𜊣𜊦𜊧𜊨𜊩𜊪𜊫𜊬𜊭𜊮𜊯𜊰𜊱𜊲𜊳𜊴𜊵𜊶𜊷𜊸𜊹𜊺𜊻𜊼𜊽𜊾𜊿𜋀𜋁𜋂𜋃𜋄𜋅𜋆𜋇𜋈𜋉𜋊𜋋𜋌𜋍𜋎𜋏𜋐𜋑𜋒𜋓𜋔𜋕𜋖𜋗𜋘𜋙𜋚𜋛𜋜𜋝𜋞𜋟𜋠𜋡𜋢𜋣𜋤𜋥𜋦𜋧𜋨𜋩𜋪𜋫𜋬𜋭𜋮𜋯𜋰𜋱𜋲𜋳𜋴𜋵𜋶𜋷𜋸𜋹𜋺𜋻𜋼𜋽𜋾𜋿𜌀𜌁𜌂𜌃𜌄𜌅𜌆𜌇𜌈𜌉𜌊𜌋𜌌𜌍𜌎𜌏𜌐𜌑𜌒𜌓𜌔𜌕𜌖𜌗𜌘𜌙𜌚𜌛𜌜 
 
 
