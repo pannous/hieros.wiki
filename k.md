@@ -1,4 +1,4 @@
-𓎡 K [[𓎡]] 𴂹 𒋡 > Ϭ c > σ s Hieratic Brahmi 𑀘 (90°)  
+𓎡 K [[𓎡]] 𴂹 𒋡 > Ϭ c > σ s Hieratic Brahmi 𑀘 (90°)    𓎪 𓂋 𓃒 𓈓 ≈ 𓎸 𓅓 𓄛 𓏥 | herd |
 Kr 𓐍 Khr Ϧ “KHEI”  
 𓉻 𓊪 𓅱 #kꜣpw кровъ krovŭ cover "roof"  
 𓊶 𓊪 𓊋 𓀀 cover  

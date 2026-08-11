@@ -4,6 +4,8 @@
 
 𓃝 𓄅 Khnum 𓋉 khem ⇔ Min 𓋉  
 
+𓎪 𓂋 𓃒 𓈓 ≈ 𓎸 𓅓 𓄛 𓏥 | herd |
+
 Khnum-Khufwy "Khnum is my Protector", the full name of Khufu, builder of the Great Pyramid of Giza  
 
 𓐍𓆑𓅱 Khafra Khufu=Cheops Suphis Chnoubos dedicated to the god Khnum  

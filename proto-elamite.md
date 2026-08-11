@@ -31,7 +31,7 @@ Most frequent in old proto-elamite AND elamite, most are (semi)vowels ☑:
 𜃁 𜏠𜏡 ma/we ? 𜃃 vs 𜂣
 𜅸 𜏵 ≈ 𜆛 𜏻  ro/le 1/𜄱
 𜉇𜑹 po 𜈻 pot/bowl 
-𜒔 𜄲 𜄱 pu 𓊪 𒆸 𒇥 ≈ 𒅤 𒉻 portion
+𜒔 𜄲 𜄱 pu 𓊪 𒆸 𒇥 ≈ 𒅤 𒉻 portion part ∑ (sub)total
 𛽔 𛵷 𜑳 ≈  𜒙𛽤 𜐰𛽹 𜒓𛽤	
 𜐧𛷰
 𛸗 𛻛  𜐂𜐅 𜐆≠𛺊   𛻛 vs 𜐇𜐎𛻛𛸛 I/Z!
@@ -53,6 +53,8 @@ Most frequent in old proto-elamite AND elamite, most are (semi)vowels ☑:
 𓂓 𜄤 𜄥 𜄦 𜄧 𜄨 𜄩 𜄪 𜄫 𜄬  𛸍𛸎𛸏  𛸦𛸝𛸞𛸟𛸠𛸡𛸢𛸣𛸤𛸥𛸦𛸔𛸕𛸖𜊤𜊥𛸧𛸨𛸩𛸪𛸫𛸬
 𓂓 ka 𜑳𜑱 ku 𛵷 
 𜑳𜑱 ku 𛵷 court 𒂷 𒃣 
+
+TODO Proto-Elamite PE Name/Title Signs by frequency!!!
 
 Proto-Elamite PE Signs by frequency (minus numbers)
 M288       𜄱
@@ -94,12 +96,27 @@ Sᵟ 	 | 𜐰𛽹	 | 𜒚𛽆	 | 𜎏𛸃	 | 𜏼𜀌	 | 𜐐𛺌	 | 𜑭𜑩�
 Ḫˢ 	 | 𜑯𜉌	 | 𜎽𜃁 	 | 𜏇𜀖	 | 𜎼𛿺	 | 𜎺𜋒	 | 𜑐𛿹 𛺺𜎳? 𜐾𛹧𜄭 𜎾𛹾𜇯𜇬𛹑ƒ  𛺺
 Kᵍ 	 | 𜏌𜁑	 | 𜐩𜍏	 | 𜑳𛵷	 | 𜐺𛽑	 | 𜑤𜉍	 | 𜐳𜐲𜐵  𛹨𜄮 𒋡 𒧫 𒧊 𛸔𛸕 Kappa:  
 Pᴮ	 	 | 𜎯𜄍	 |𜑾𜑿𛸐𜌺| 𜑹𜉇	 | 𜒔𜄱	 | 𜎩𛷇	 | 𜐻𛹧𜄭𜄮  𜐣𛷯 𜎮𛵄 
-M 	 	 | 𜓚𛻭	 | 𜏠𜁲	 | 𜎎𛸇	 | 𜎷𛻧	 | 𜎥𛵏𛵋| 𜏐𜁆 𜏔𜁎  𜏚𜏩  
+M 	 	 | 𜓚𛻭	 | 𜏠𜁲	 | 𜎎𛸇	 | 𜎷𛻧	 | 𜎥𛵏𛵋| 𜏐𜁆𜁃 𜏔𜁎  𜏚𜏩  
 N 		 | 𜑊𜑎𛿩𛶺	| 𜎂𛴾	 | 𜎝𜈒	 | 𜎜𜈓	 | 𜐪𛸩	 | 𜒉 𜒇   𜑽   𜀻𜀮ƒ
 L 		 | 𜐙𜌽	 | 𜎇𛵅 	 | 𜏻𜆛	 | 𜏿𜆄	 | 𜎫𜇵	 | 𜓟𜁚 𜁙
 R 		 | 𜒋𜂉	 | 𜏊𜀗	 | 𜎢𜊯	 | 𜏞𜁵	 | 𜏵𜅸	 | 𜏳𜆓    𜐀𜐁 𜅵 𜆻𜅹𜆝
 Zᶜ 	 | 𜑅𛵮  	 | 𜏥𜁺	 | 𜎄𛵓	 | 𜑇𛽑	 | 𜐇𜐎𛻛𛸛 | 𜒣𛺄  
 Most need 90º right rotation, some don't, few  90º left ⚡︎  
+
+Synthesis between Dahl's view (ignorant sign usage from 0) vs Desset's continuum:
+Phonetic Sign values were preserved (through leather/textiles) but repurposed:
+Frequent logograms were now used as pure syllables.
+1)  Clean matches (frequent, low boundary-likeness, best pure syllable candidates):
+𜐟𛷐/𛷌/𛷍/𛷎 M048 · 𜑷𛿯 M217 · 𜎇𛵅 M004 · 𜑹𜉇 M347 · 𜑅𛵮 M024 · 𜏿𜆄 M301 · 𜒋𜂁 M251 · 𜁽/𜁻 M250 · 𜀺 M242 · 𜇩 M318 · 𛺌 M109 · 𜏊𜀗 M226 (𜀖𜀕) · 𜎏𛸃 M058
+2) (Re)used classifiers / category signs:
+𜎁𛴺 M001 · 𜎄𛵓 M009 · 𜑶𛶃 M032 · 𜐧𛷪 M054 · 𜎌𛷺𛷶 M057 · 𜐂𛸗 M066 · 𜑁𛹜 M096 · 𜒙𛽔 M157 · 𜎼𛿺 M218 · 𜎽𜃁 M263 · 𜒔𜄱 M288 · 𜏵𜅸 M297 · 𜎆𜊩 M371 · 𜋾 M387
+2b) 𜏵𜅸𜆌 M302 (74%) · 𜏐𜁆𜁃 M243 (92%) · 𜓚𛻭?𛺹 M122 (70%) · ?𛹾 M105 (82%) · 𜎮𛵄𛵁 M003 (84%) · 𜎂𛴾 M002 (94%) · ?𛵉 M006 (92%) · 𒀭𛷇 M046 (92%) · 𜑾𛸐 M062 (100%) · ?𛸔 M064 (90%) · 𜒣𛺄 M106 (95%) · 𜓚𛻭𛻦 M134 (77%) · 𜏂𜀌𜀏 M221 (69%) · 𜏌𜁑 M244 (83%) · 𜎯𜄍𜄉 M278 (95%) · 𜑯𜉌 M349 (100%) · 𜐙𜌽 M449 (100%) · 𜐩𜍏𜇶𜍎 M471 (100%)
+3) Ambiguous (30-70% boundary usage):
+𜏊𜀗𜀕 M223 · 𜎢𜊯 M372 · 𜒚𛽆 M153 · 𜎝𜈒 M325 · 𜎫𜇵𜇳 M319 · 𜏻𜆛 M304 · 𜐰𛽹 M175 · 𜐇𜐎𛻛 M131 · 𜑎𛶹 M041 · 𜏏𜀓 M222 · 𜐪𛸩 M073 · 𜎎𛸇𛸅 M059 · 𜑾𜑿𛸐𜌺𜌸 M447 · 𜎺𜋒 M381 · 𜑠𛷂 M044 · 𜑊𛿩 M214 · 𜏼𜀌 M220 · 𜁒 M246 · 𜎥𛵏 M007 · 𜑇𛽑 M155 · 𜑤𜉍 M351 · 𜏳𜆓𜆻 M308 · 𛹑 M087
+
+This distribution is necessary. It would be highly suspicious if all classifiers would map out the whole syllabary. 
+
+𜒋𜂁  𒊒 ru 𒈧 𓂋 𓈖 𓇋 𓇋 𓃒 rind 𓄚
 
 𜐂 𛸗 𛻛 ᵛiⁿ 𒥈 𒥆 𒭕 𒉌 ni
 𛻘𛻙𛻚𛻛𛻜𛻝𛻞𛻟𛻠𛻡𛻢𛻣𛻤𛻥
@@ -110,9 +127,13 @@ Derived from 2-3 numerical tablet systems shared with cuneiform:
 𛴀1𛴆10 𜋾 100𛴡 1000𛴤 10000 Decimal D  animals & laborers ( sheep goat gazelle caprid equid)
 𛴀1𛴆10 𛴓 60𛴞 120𛴢 1200 Bisexagesimal B grain rationing
 𛴁 1𛴇 10 𛴔 60𛴋120 𛴣 1200 Bisexagesimal B#
+𛴀 1 𛴆12 𛴚 120 in &P008020 = MDP 06 221 
 𛴙𛴐𛴍𛴊𛴖⅕ 𛴀1𛴆6  𛴚 60 𛴓180 𛴝1800 Capacity C ⚡️
+
+
     𛴑𛴎𛴋𛴗⅕ 𛴁 1𛴇 6 𛴛 60𛴓180 ⚡️  Capacity C#  𛴦𛴩𛴫 enclosed
     𛴒𛴏𛴌𛴘    𛴂   𛴈  𛴠 ?     ?         Capacity C''   hatched
+
 
 # Numbers
 𛴙 1/1000  "1/120"𛴘
@@ -197,22 +218,48 @@ Mid status humans
 in human context (𛻃 prefix OR suffix or alone or not):  
 semantic compounds or spelled out words (or both) :
 Likely taxation OR rations per group / payment per profession, not individuals!
+𛴃 dead / fractional / unused / lacking provision? but 𛵓 𜊩 𜋺  𛴀  !?
 𛾳𛴀 (count prefix 𛴀 omitted from now:)
-𛾳𒦡   female ... vs
+𛾳𛸧   female ... vs
 𛾳𛻃  free male vs 𜌓 
+𛷶𛸧  𛽞 𜅻 𛸧
+𜊘 𛻃  𜊽 𛻃   𜊶 clusters with cattle <> herder/ward #2 ?
+𜇂𛻃
+𜇂𛷪  
+𜇂𛷇
 𛶹𛻃   ≈ male prince? ≈ 𒉣 nun נָסִיךְ 󴇙 𜑊𜑎𛿩𛶺 ni ☑<> 𒂊;𒎏  𛶹𛶺𛶻𛶼 𒝿 𒤤𒫌 ≈ 󳲌
 𜊛𛾳𛻃  child prefix ?
-𜊛𛷪𛴀   # 𜊠 ≈ 𜊛 
+𜊛𛷪𛴀   # 𜊠 ≈ 𜊛  ≈ 𓍑 𓏌 𓅱  / 𜊠 𒩷  𒌉 𜊣 𜊟 𜊝
+𜊛𛷪 vs 𛻀𛷪 !  𛻀  • old 𒌌 ? 𓀗 𓏏 𓈖 𓀘 𓀓
 𛷪𛴀
 𛷨𛴀
-𛻃𛿺𛹜   𛿺 ≈ herder of 𛹜 ?
+𜊛 𜊽 𛸧  𜊛 𜀺 𜊊 
+𜊛 𜊽 𛻃 
+𜊲 
+𜊵 ≈ 𜋾 ≈ 𛼰  but distinct! 𛶡 𛵸 𛼰 𜌓 𜋾, 𛶨 𜋾, 𜍞 𛼙 𜋾, 𛷉 𜋾, 𛻸 𛵹 𜋾, 𛽛 𜊵
+
+𛻃𛿺 herder  e.g. 𛷶 𛵅 𛿺  herder of water buffalo
+𛻃𛿺𛹜   𛿺 ≈ herder of 𛹜 ?  𓀭 𓀸 𓀜
 𛻃𛿺𛹤   𛿺 ≈ herder of 𛹜 𜊊  (male adult goats) ?
+𛻃𛿺 𜊩 𜈭  ≈ herder of 𜊩 𜈭  ≈ 𛿺 𜌓 𜈭  <> 𛻃 𜉜 𜀮 <> 𛻃 𛿺 𛷋 x 𛵅  <> 𛻃 𛿺 𜁒
+
+𛻃 𛵈 𜊽 𛸧 •slave holder
+𛻃 𛺄𜄱 𛿺  •silo guard <> 𛺄𜄱 𛸘
 𛻃𛵷𛸪 ku.kaᵏ  court...
 𜊲 𛴀
+𜊛 𜊲 
+𛻃 𜊽  𛴀 
 𛿯 𛴀
+𛷇 𛴀
+𜈩 𛷪 𜄱
+𜇶 𛷪
 
 𛴪𛴥𛴀   𜋝 𜋜 ? 
-
+𜌓 𜌁 𜉞 𜈒 𛷪
+𜌓 𜇏 𛸗 𛿺
+𛼰 𜌓 𛿺 𜅘 
+𜊛 𛼰 𜌓
+𛻃 𜃂 𛺌 𛸗
 
 High status humans?
 𜇟 𓍷 !? 𒂗 < 𒆥  𒞇 𒞈 𒞉 𒞊 𒞋 𒞌  𜇼𜈃𜇽𜇾𜈀𜈁 ? 𜇿𜈂𜈄𜈅  𒃲!  𛾤
@@ -220,7 +267,7 @@ High status humans?
 𜇶  𜇷 𜇸 𛽌 𜋆 𜋁  𓅩? 𓅃󳲌? 
 𛼎 "Chief Overseer" ?
 𜅇 𒟟 𒟞 𒃲 ? 𜅇𜅂𜅉  ♀?
-𜊽  ??
+𜊽  cattle(herder)
 𒦅 𒦆 𒦇 𛵍 pap 𒉺 pa 𒉽 papa 𜎮 𛵍 𛵉 p #pêre 𜔀 𜎭 𜎮 𜓴 𜏫 𜏬 ? "pro-" Vorsteher? puzur !   𛹘𛹙𛶼𛶽𛶾𛶿 
 𛸮𛸯𛸰𛸱𛸲𛸳𛸴𛸵𛸶𛸷𛸸𛸹𛸺𛸻𛸼𛸽𛸾𛸿𛹀𛹁𛹂𛹃𛹄𛹅𛹆𛹇𛹈𛹉𛹊𛹋𛹌𛹍 ?
 [[𒂗]] ∼ 𒉺𒋼𒋛𒃻 Patesi  𒅤𒊭 [[𒎙]] ≈ 𜑹𜎄𜏳 Puzur ≈ [[𓄂]] Parter Perser bassileo [[𓆤]]  
@@ -235,10 +282,199 @@ High status humans?
 # 'houses'
 institutions
 𓃬 𛻰  <> 𒎙 "king"≈ 𐏋 ≈ 𒋰𒌋𒁹𒌋 ≈ 𒋰𒁹𒎙 xšāyaθiya "king"    𒈗 ≈ 𒃲𒇽 ≈ 𒃲𒆕 ≈ 𛻰  <> 𔐃  𓀬  𓇓 𒊊 𓃭 
+𓃶 𛻶 𛵈  in list of 𜈽 !
 𓃵 𛽤  <> 𛽽𛽾𛾕  <> 𓉐 𓉻  <> 𓊁 󴇙 󴇚 󴇛 󴇜  𓍷
-𓃶 𜈲·𜈒 ≈ 𜈙  𜈴𜈳  𛾢𛾣𛾤𛾥𛾦𛾧𛾨𛾩𛾪𛾫𛾬𛾭𛾮𛾯𛾰𛾱𛾲𜍙𜈒𜈓𜈔𜈕𜈖𜈗𜈘𜈙𜈚𜈛𜈜𜈝𜈞𜈟𜈠𜈡𜈢𜈣𜈤𜈥𜈦𒦵 𒦷 𒦸 𓃾 𓃒 𜊅·𜈒 ≈ 𜈙 𜊅
-𓃶 𜈲·𜈒 ≈ 𜈙  scribal office similar to that represented by the stylus wielding caprids with long curved horns
+𓃶 𜈒𜈳 ≈ 𜈟  𜈴𜈳𜈙  𛾢𛾣𛾤𛾥𛾦𛾧𛾨𛾩𛾪𛾫𛾬𛾭𛾮𛾯𛾰𛾱𛾲𜍙𜈒𜈓𜈔𜈕𜈖𜈗𜈘𜈙𜈚𜈛𜈜𜈝𜈞𜈟𜈠𜈡𜈢𜈣𜈤𜈥𜈦𒦵 𒦷 𒦸 𓃾 𓃒 𜊅·𜈒 ≈ 𜈡 𜊅    
+𓃶 𜈲·𜈒 ≈ 𜈟  scribal office similar to that represented by the stylus wielding caprids with long curved horns
 𓃝 𓄅 𓎸 𓅱 𓀭 / 𓐪 𓐍 𓂧 𓏌 "Potter" ≠  𓅞 𓏏 𓏮 𓁟 Thoth god of writing
+
+# headers
+rank    glyph   base    count   share
+1   𛽔   M157    272 47%
+2   𜈙   M327    21   
+3   𜈟   M327+M342   20     𜈒𜈳  𜈧 𜈳  𜈟 𜈟
+4   𛻰   M136    19  
+5   𜋾   M387    17  
+6   𛵇   M005    15  
+7   𜆡   M305    15  
+
+
+# sub headers ≈ groups
+𜀀  fuses two category signs
+𜌓 M388 (155), 𜋾 M387-family (64), 𜅸 M297-family (59), 𛿺 M218 (54), 𛷱 M056-family (45), 𛷪 M054-family (40), 𜃁 M263-family (36), 𛸗 M066-family (32).
+𜌁   𛺹 𜌁 𛷪 𜌓
+𜌓
+𜈔 𜄱    𛾤 𜁸 𜄱   𛾤 𛽊 𜄱  𛾥 𜌓 𛼢 𜋀 𛷶 𜄱    𜈔 𜌓 𛼢 𜊩 𜄱   𜌗 𛷲 … 𜄱   𛾥 𜀀 𛴺 𜄱 
+… 𜄱  e.g.  𛷪 𜄱    𛶃 𜅸 𜄱    𛽔 𛸀 𜄱   𛻟 𜌓 𛿺 𛶍 𛵅 𛿺 𜄱      𜌓 𜂨 𜋐 𜌓 𜂽 𜀚 𜄱   𛻃 𜊩 𛵓 𜄱   𛹺 𛿹 𛷃 𜄱 
+𛽤 … 𜌓  e.g.   𛽤 𛼲 𜌓  𛾄 𛶰 𜌓   𛽤 𛶃    
+𛻟 𜌓 𛿺 𛶍 𛵅 𛿺 𜄱
+𜌓 x 𛵅 𜃁 𛿺 𜉈  herder of 𜉈 <> 𛻃 𜈽 <> 𜊩 𜈭 𛿺 <> 𜃁 𜈩
+𜌓 𛹜 x 𛵓 𜂤 𛿺 𜄱  𛴆 
+𜆡 𜌓 𜀰 𛹥 𛵅 𛿺 𜃁  𛴀
+𜁥 𛻃 𜊵 𛻃 
+
+# special kinds titles profession names?
+ABA
+𛿺 𜅘 𛿺   #6   in P008006, P008049, ...  𛿺 𜅲𛿺   𛿺 𜊛 𜀈 𜃁 
+𜊩 𛵓 𜊩   #5   in P008105, P008125, ...
+𛿺 𜂣 𛿺   #5   in P008221, P008688, ...
+𛿺 𛵅 𛿺   #3   in P008144, P008958, ...
+𛷶 𛸃 𛷶   #3   in P008186, P008444, ...
+𜃁 𛿺 𜃁   #3   in P008979, P008987, ...
+ABA'
+𜀄 𜈭 𛿺       P008084 
+𜃁 𛿺 𜃃       P008987 
+𜀄 𜅘 𛿺       P368478 
+𛷶 𜌓 𛷻       P368480 
+𛷼 𛷊 𛷸       P008164 
+𛷼 𜀱 𛷸       P008448 
+
+𜊩 used in spellings: 𜊩 𛵓 𜊩 𛵄
+𜌎 𜌎 𜌓 𜌕 𛻍 𛵏 𛹜 𜌓 
+𛽊 𛸗 𜀼 𛹜 𜌉 𛵅 𜈽  𛴀𛴀𛴀𛴀𛴀 
+𛵈 𜂢 𜉈 𜈽 ...’s ewes: 98   𓃶 𛻶 𛵈 !? 
+𜉨 𛶡 𛶌 𛴽 𜈽 <> 𛿐 <> 𛽇 <> 𛶪 𜌗
+𜆡 𜌓 𛿺 𜂥 𜊩 𛶈 𛸗 𜈽 
+𛼞 𛹻 𛼚 𛹥 𛵅 𛿺 𜈽
+𛵓 𛹻 𛼢 𛸗 𛹜 𜈽
+𛹻 𜋾 𛷋 𜇶 𜈽
+𛻃 𜈕 𛿺 𛶨 𜈽
+𛿗 𜈽
+𜁶 𜈭 𛷺 𜈽  𛴀𛴀 
+𛹥 also used in 𜊢𜈽 context => syllable or general 'young'
+𜌓 𛸗 𜉚 𜊛 𛿺 𜄱 
+𜌓 𜂼 𜊯 𜌓 𜋅 𜉇
+𜌓 𛼢 𜊩 𜅸 
+𛻃 𜊛 𛵮 𜊩 
+𜈭 𛵮 𜊩 𜊽 𜊛 
+𜈮 𜀥 𜊩 
+𜊛 𜊽 𛸧
+𜌓 𜊽 𛴺 
+𜊟 ≠ 𜊣
+𛻃 𜊩 𛵓 𜊩 𛵂
+𜄖 𛵂
+𜉇 𜁐 𛻌 𛹜 
+𛾣 𜌓 𜄷 𛿺 𛿺 𜄱 
+
+# category groups
+𜄱  for pretty much anything 
+𛿯 𜁟  :  … 𛵂 , 𛻃, 𛷇, 𛸧,  𛿺, 𛷪, 𛴺, 𜊛 𛼰 𜌓,  𜊛 𜀺 𜊊, 𜊲, 𜊛 𜊘, 𜊩 , …𜊽 !! whole family + cattle??
+𜅸 for 𜃅 𜃁 𜅻, 𜁄, 𜅑 𛿺 𜁊 𜅸  measured by 𛶎 𛶱𛴐 𛶭𛴐 𛴍 
+𜂧 for 𜃋, 𛷺 𜂧, 𜃇, 𜃁, 𜋾 𜊽 , 𛴾 𛶎𛴊 !? <> 𜇳 𛸆 𜆉 𛴾, 𜅻 𛴾 , 𜂽 𜅸 , 𜃆, 𛶨 𛴽 𜃋, 𛽟 𛶡 𛴽 𜃎
+𜇇 𜇋 fish/vessel ??
+M311 (𜇄)    13  85% boundary
+M310 (𜇂)    12  33% boundary ⚠️
+
+𜊵 ≈ 𜋾 ≈ 𛼰  but distinct! 𛶡 𛵸 𛼰 𜌓 𜋾, 𛶨 𜋾, 𜍞 𛼙 𜋾, 𛷉 𜋾, 𛻸 𛵹 𜋾, 𛽛 𜊵
+𜊽 : 𛿐, 𜊽 𜌓 𜂄 𛵓 𜊽, 𜇅 𜊽  •products
+
+# countables 𛴀 …
+𜄱   𛾢 𜅴 𜄱   𜂕 𜊰 𜄱
+𛶥 !
+𛵇
+𛶃, 𛵂 𛽹 𛶃 
+𛼙 𛼡 𛶃 𛶸 𛶵, 𛵅, 𜈇  (𛴓!) !?! tools?
+𛾥 or implicit 𜄱
+𜈽 𒇻    𜆡 𛷖 𛸗 𜉄 see special kinds above
+𜊅 ≈ 𓃒 see seal <> 𛵅 𜊩  team / pair / quadriga?
+𛹜  in 𜂨 𛹜   𜄖 𛹜   𜂽 𛹜  𜉜 𛹥    <>  𒋫 𜧟 𜧀 𜧢 𜦾 α 󵒀 𓃾 🐃 𒁍  𒧟  𒧊 𒧫 𒋡   ( 𛻃 𛿺𛹜  𓀭 𓀸 𓀜 herder of 𛹜 / 𜊲 )
+𜊩 in 𛵓 𜊩   𛵮 𜊩   𛻛 𛹧 𜊩    𛻃 𜋺 𛵮 𜊩   𜋅 𜉇 𜊩   𛻃 𜇫 𛵓 𜊩   ≈ 𜊲      𓇋 𓂧 𓂋 𓎩 𓃒 𓏥 / 𓎸𓃝  => 𜇫 𛵓 𜊩 𜄱  
+𜈬  with 𛹜  and 𜊩   𜎆 ᵛu 𜑁 ᵛe  "Vieh"  brute cattle stock <> 𜊩 𜎆 kuh 𐎖 𐩤 q ≈ 𐩻 thaw [[taur]]i 𐎘 𓆼 α = 1000
+𛸩 𒧛  𒋡
+𜄚 in 𛻃 𛷻 𜀶 𜅛 𜄙 header • fish(er)
+𜉜  <>  𜉜 𛹥  <> 𜉜 𜁬  𜉚 𛸗   𒁍  ☑ PÚʳ BUʳ SÍR GID₂   𜁻 𛿺  / 𛹥 𜀄 𜁻 (herder person) 
+𛿺  , 𛹧 𜌕 𛿺
+𛷏 𛿺 𜀈 
+𜀈 𜋾 𛿺, 𛿺 𜅛 𛿺,  𜀕 𜀚 𛿺 𜄱 !
+𜂨 𛿺   𜂼 𛿺  𜃁 𛿺 𛹪   𛿺 𜅟 𛿺  𜀈 𜅩 𛿺   𜀞 𛶃 𜀄  𜋺 𛻛 𜃁 𛿺   <> 𜂣 𛵓 𜊩   𛿺 𜅠 𛷪
+𛹤 𜀄 𜁻 𜃁 
+𜋾 𜃋  => ∑ 𜄱 ! gets portion / pay
+𜊵
+𜊽  in 𜋏 𜊩 𜊽, 𛻃 𛷘 𛷖 𛷸 𜊽, 𜌗 𛶬 𛹜 𜊽, 𛼢 𜀓 𛿺 𜊽, 𜀄 𜈭 𛿺 𜊽, 𜊩 𜅨 𛸘 𜊽  <> 𜌗 𜇪
+𛶎𛴐   𛶎𛴆 ( 𜃁 / 𜃇 ) 𛶭𛴐  𛶱𛴐
+𜃁 / 𜃇 : 
+     𜆡 𜌓 𜀰 𛹥 𛵅 𛿺 𜃁  𛴀 , 𜆡 𜌓 𛻌 𛻌 𛹜 𜃇  𛴀 , 𛵔 𜆡 𜌓 𛿯 𛶍 𛸗 𜃇  𛴀 
+𜈺 𜆡 𜌓 𜉇 𛹥 𛵅 𛿺 𜃁  𛴀
+
+# water buffalo  𛽢 𜌓 𛷽 𜋾 𛿺  𛴃
+𛷸 in 𛷸 𜊱 𜊩   𛺑 𜀲 𛷸   𛷒 𜀱 𛷸 𜀲 𛷸  (𜈽!?)   𛷃𛵹 𛷸    𛼿 𛷻   𛻃 𛷘 𛷖 𛷸 𜊽     𛵱 𜂠 𛷸 𜄵
+𛷶 𜉚 𛵅 𛿺    𛺌 𛹜 𛷶   (𛴃𛴃!?)
+𛷷 𜉜 𛵅 
+𛸃 𜉜 𜁬 𛵨 
+𛷻 in 𛼿 𛷻, 𜄵 𜌓 𛻃 𛷻 𜀶 𜅛 𜄙 header
+
+𜃇 , 𜃲  𛴍 𛴐 ∑ 𜄱
+
+𜋾 𜀛 
+𛵅 𛿺 𜊽 
+𜄧  ≈ 𓂓𜊩 ? 𛹜  <>  𜦾𜄤𜄨𜄥𜄦𜄧𜄩𜄪𜄫𜄬 guard/ward? <> 𜂈 𜊩   𜄧 𜄱   <> 𛸍𛸎𛸏 𛸦   𓂓 ! 𓄅 ? 𛼚 𜊩
+𛸗  in 𛵺 𜌆 𛸗 
+𛺪
+𜈆 𛺒
+𜅊 𛺒
+𜈱
+
+# products?
+𜈩 𜊽  but with 𛻃, 𛿑 , 𛼰 !?
+𛻛
+𜆡
+𛿐 •[[tuch]] textiles 𒌆 ≈ 𒉇 𐂰 𐂭 𐂮 𐂯 𐂢 ≈ 𐂮𐘺 𐂮𓄜 𔕬 tú •Tuch 𔕪 tex 𔕫 𔕩 𔕪 ∼ 𒋳 TUKU !!
+𛿐 <> 𛽇 <> 𛶪 𜌗 <> 𜉨 𛶡 𛶌 𛴽 𜈽 
+𜈩, 𜈩 𛷪 𜄱, 𜌓 𛹜 𜈩 /  𛿯 𜉭 𜈩 𜀖  /  𛿧 𛿺 𜅦 𜈩  𓏠 𓈖 𓃒 𓀭 𓀸 𓀜   𜅦 𒋫 𒊭  with 𛸘 𜋐 𜊩
+𜀖 in 𛿺 𜅸  / 𜀯 𜋈 𛿺 𜀖 /  𛿯 𜉭 𜈩 𜀖 / 𜋅 𛹥 𜂽 
+𜅣 in 𛵮 𜅣, 𛿧 𛿺 𜅦 𜈩
+𜀮 𛵮 𛶈
+𜈀 , 𜇳 𛿺 𜈁, 𜈃
+𛶃
+𜊽  / 𜇄 𜊽
+
+# distinct professions? phonetic?
+𜀻
+𛿺 𜀻 
+𛼚 𜀕
+𜄱 𜀕
+𛿺 𜅡 𜀕 see 𛿺 𜅟 𛿺  𜀈 𜅩 𛿺 in context  𛹜 𜊩
+𛵅 𛿺 𛵅   • cow herder
+𛵮 𜀈 𛹜  • bull  herder
+𜃂 𛷆 𜀯 
+𜈩
+𛵹 𛸪
+𛺵 𜄗
+𜂕 𜆄 𜅵 
+𛻃 𛿺 𜅴 
+𛻃 𜌕 𛻕 
+𜂂 𛵓
+
+# !? P008119
+𜌗
+𜈔 𛶃 
+𜆫 𛶃  <> 𜆯 𛵞 
+𛴺
+𜊽 , 𛹜 𜄜 𛹜 𜊽 
+𛼰  = 𛼱
+𜆍 
+𛾳
+
+#
+𜇏 𛶃 𛹜 𜄱
+𜃷  x 𛹜 𜄱  
+𜃁 𜌆 𛸗 𜄱
+𜀕 𛸗 𛿺 𜄱
+𛸗 𜉜 𛹢 𜄱
+
+#
+𛽆 𛹜 𛹜 𛸗 𜉈  ≈ 𜈽
+𜂼 𜉚 𜇶  ≈ 𜈽
+𜆡 𜌓 𛻌 …
+𜂕 𜃁  …  
+𛹇 𛴽
+
+
+#
+𛷳, 𜆮 𛷳  ^^
+𛾤# 𜆄 𛷳
+𜆄 ≈ 𓇾 !!
+𛷶 countable something
 
 # events festivals
 𒂡 EZEN  𓎱 𓆘 ⲱⲥq
@@ -256,7 +492,7 @@ institutions
 𜈞   M327+M320   𜈙 𜇶
 𜈟   M327+M342   𜈙 𜈳
 𜈠   M327+M348   𜈙 𜉈
-𜈡   M327+M365   𜈙 𜊅
+𜈡   M327+M365   𜈙 𜊅 𜈡 
 𜈢   M327+M367   𜈙 𜊊
 
 Titles / Names / Professions
@@ -511,6 +747,9 @@ Numbers!  𛴀𛴄𛴅
 𜆽𜆾𜆿𜇀𜇁𜇂𜇃𜇄𜇅𜇆𜇇𜇈𜇉𜇊𜇋𜇌𜇍𜇎𜇏𜇐𜇑𜇒𜇓𜇔𜇕
 𜇟𜇠𜇡𜇢𜇣𜇤𜇥𜇦𜇧𜇨  𜅵 𜆻𜆼𜆝 •room <> 𛿄𛿃
 
+# subscripts
+𛻟 𛴺
+
 # Special
 𒦟 𒦞 𒦘 𒛮 𒮠 "no humans and body parts in elamite art and script(?)"
           differentiation / rejection?
@@ -650,7 +889,7 @@ KAK Kage
 
 𛻗𛻍𛻎𛻌𛻏𛻐𛻑𛻒𛻓𛻔𛻕𛻖 ≠ 𒢆 𒤜
 𛻀𛻁𛻂 ≈ 𒩣 𒩤 𒩥 𒩦 ≈ 𓌕 𓉻 𓌇
-𛻃𛻄𛻅𛻆𛻇𛻈𛻉𛻊 lu 𒣤 ≈ 𒇽 ≈ 𛻃𛻅  ≈ 𓀂 𓀁 person suffix 
+𛻃𛻄𛻅𛻆𛻇𛻈𛻉𛻊 lu 𒣤 ≈ 𒇽 ≈ 𛻃𛻅  ≈ 𓀂 𓀁 person suffix  𛻃 𛵓  𛻃𛿺𛹜   herder of 𛵓 / 𛹜  𓀭 𓀸 𓀜
 
 󵁰≠  ≠󵄴冎骨 ≠  bone 𛻇
 
@@ -725,18 +964,19 @@ KAK Kage
 𛹦 𛹧 𛹨 𜑀𜐿𜐾 𓋉 𓋭 𓊃 𐦔 SA₂ 𒓻 
 𛹦 𛹧 𛹨  ≈ 𜐲 𜐵 𜐶 #k cut 𛹢 ≈ 𒄞 GUD 
 𛹦 𛹧 in𛺀 𛺂 𛺁
-𛹢 ≈ 𒄞 GUD  𒠳 𒠴 ? 𓍱 gap Gawʳ 𐙪 𐋁 ⴴ  Cow Taur <> 𛹢  𜐻 al'pha!  𒟘 gaar
-𛹢 𛹜 𛹟  𜑂 𜑁 𜎛 𛹛𛹝𛹞𛹠𛹡𛹣𛹤𛹥 ≠ 𜇊 ≠ 𜂼 in 𛽴  𜑳𛵷𛹠 kuʰ ☑?
+𛹢 ≈ 𒄞 GUD  𒠳 𒠴 ? 𓍱 gap Gawʳ 𐙪 𐋁 ⴴ  Cow Taur 𛹟 𒋫 𒋖  <> 𛹢  𜐻 al'pha!  𒟘 gaar
+𛹢 𛹜 𛹟  𜑂 𜑁 𜎛 𛹛𛹝𛹞𛹠𛹡𛹣𛹤𛹥 ≠ 𜇊 ≠ 𜂼 in 𛽴  𜑳𛵷𛹠 kuʰ ☑? 
 𛹜  𜑂   indus connects 𜐳 𜐲 𜐵 𜐶 Kappa  
 𛹜    𜦮 𜦳 𜦭  | 𐚌 𐙪 𐋁 𜎺 𜎻 𜎵 𐋄 𜎹 𐀋 𜑃 𒡎 𐘥 ke 𔕊 𔕋 𔕌 𔕍 𔕎  𐋄 NG
 𛹢 𛹜 𛹟  𜦮 𜦳 𜦭  󳪆 󳪇 󳪈 󳪉 󳪊 󳪋 󳭃 󳭄 󳭅 󳭆 󳭇 󳭈 󳮉 󳮋 󳮑 󳮒 󳮆 󳮛 󳮜 󳮝 󳮟 󳮡 󳮢 󳮣 󳮭 
 𜦮 𜦳 𜧇 𜧞 𜧐  they have a tail 𜧞 and they live in water 𜧐 
+𛹢 ≈ 𛸩 in 𛺄𜄱 𛿺𛸩  ≈  𛺎 𜊩 
 
 # Semantics, phonetics need sorting:
 𛹢  ≈ alpha α  󵒀!  𜦮  𜦳 𐤀 <>  𒋼 𓃾 󵘪󵒃vs 󵏡󵑒@󵒜󵀈󵂸󵖰 'head' also of snake!
 𛹜 𛹟  𜑂 𜑁 𜎛 ᵛe vieh ≈
 𛹧 𜐻 ≈ al'pha 𛹢  ≈ 𓄋 part  𛹢 𛹜 𛹟
-𛹦 ≈ 𜒢 ≈ 𒁁 bař [[bull]] par Paar pair
+𛹦 ≈ 𜒢 ≈ 𒁁 ≈ 𜊩 bař [[bull]] par Paar pair
 𛹦  taur 𓏏 𓊪 𓇋 𓅱 𓃒 tapir two-par 𓁶𓊪  top 𒋼 tête 𓃾 <> tab 𒋰 ≈ 𓄋  𐀶𐁊 tu-ro2 𐂤 "cheese"
 𛹦 ≈ 𜦮 𓄛 𓄜 𓄝𛹟  tier dairy der
 𛹦 ≈ 𒑙 𒛆  ÚŠ ZIZ ox sys 𓋭 𓊃 𐦔 SA₂ 
@@ -1049,7 +1289,7 @@ Already highly abstract, ligatured & numeric continuum
 𛷮	M054~b	M54~b
 𛷯	M054~c	M54~c
 𛷰	M054~i	M54~i
-𛷱	M056	M56
+𛷱	M056	M56  plow => field area => seed-equivalent
 𛷲	M056~e	M56~e
 𛷳	M056~f	M56~f
 𛷴	M056~g	M56~g
@@ -1154,22 +1394,22 @@ Already highly abstract, ligatured & numeric continuum
 𛹗	M092	M92
 𛹘	M093	M93
 𛹙	M093~a	M93~a
-𛹚	M094~e	M94~e
-𛹛	M094~i	M94~i
-𛹜	M096	M96
+𛹚	M094~e	M94~e •ox 𛹢 · 
+𛹛	M094~i	M94~i •ox / horn 󳪆
+𛹜	M096	M96 •ox 𛹢 ·𒯶   
 𛹝	M096~1	M96~1
 𛹞	M096~2	M96~2
 𛹟	M096~3	M96~3
 𛹠	M096+M029	𛹜 𛵷 
 𛹡	M096+M139	𛹜 𛼌
-𛹢	M096~c	M96~c
-𛹣	M096~d	M96~d
-𛹤	M097~f	M97~f
-𛹥	M097~h	M97~h
-𛹦	M098	M98
+𛹢	M096~c	M96~c •ox
+𛹣	M096~d	M96~d 𛹜·𛶡 big ox 
+𛹤	M097~f	M97~f  𛹜·𜊊 horned ox
+𛹥	M097~h	M97~h 𛹜·𜊛 young ox
+𛹦	M098	M98 
 𛹧	M099	M99
 𛹨	M099~a	M99~a
-𛹩	M099~b	M99~b
+𛹩	M099~b	M99~b 𒋫
 𛹪	M101	
 𛹫	M101~b	
 𛹬	M102~a	
@@ -1177,7 +1417,7 @@ Already highly abstract, ligatured & numeric continuum
 𛹮	M102~d	
 𛹯	M102~d1	
 𛹰	M102~da	
-𛹱	M102~e	
+𛹱	M102~e	scribal Signature 
 𛹲	M102~e(2)	
 𛹳	M102~k	
 𛹴	M102~k1	
@@ -2252,11 +2492,11 @@ Already highly abstract, ligatured & numeric continuum
 𜊡	M370~b+M046	𜊠 𛷇
 𜊢	M370~b+M072	𜊠 𛸧
 𜊣	M370~b+M388	𜊠 𜌓
-𜊤	M370~c	
-𜊥	M370~d	
 𜊦	M370~da	
 𜊧	M370~k	
 𜊨	M370~m	
+𜊤	M370~c	
+𜊥	M370~d	
 𜊩	M371	
 𜊪	M371~a	
 𜊫	M371~b	
