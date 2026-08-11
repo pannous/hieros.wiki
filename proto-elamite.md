@@ -112,9 +112,15 @@ Frequent logograms were now used as pure syllables.
 𜎁𛴺 M001 · 𜎄𛵓 M009 · 𜑶𛶃 M032 · 𜐧𛷪 M054 · 𜎌𛷺𛷶 M057 · 𜐂𛸗 M066 · 𜑁𛹜 M096 · 𜒙𛽔 M157 · 𜎼𛿺 M218 · 𜎽𜃁 M263 · 𜒔𜄱 M288 · 𜏵𜅸 M297 · 𜎆𜊩 M371 · 𜋾 M387
 2b) 𜏵𜅸𜆌 M302 (74%) · 𜏐𜁆𜁃 M243 (92%) · 𜓚𛻭?𛺹 M122 (70%) · ?𛹾 M105 (82%) · 𜎮𛵄𛵁 M003 (84%) · 𜎂𛴾 M002 (94%) · 𜎝𛵉 M006 (92%) · 𜎗𛷉𒀭𛷇 M046 (92%) · 𜑾𛸐 M062 (100%) · 𜐳𒋡𒧫𛸔 M064 (90%) · 𜒣𛺄 M106 (95%) · 𜓚𛻭𛻦 M134 (77%) · 𜏂𜀌𜀏 M221 (69%) · 𜏌𜁑 M244 (83%) · 𜎯𜄍𜄉 M278 (95%) · 𜑯𜉌 M349 (100%) · 𜐙𜌽 M449 (100%) · 𜐩𜍏𜇶𜍎 M471 (100%)
 3) Ambiguous (30-70% boundary usage):
-𜏊𜀗𜀕 M223 · 𜎢𜊯 M372 · 𜒚𛽆 M153 · 𜎝𜈒 M325 · 𜎫𜇵𜇳 M319 · 𜏻𜆛 M304 · 𜐰𛽹 M175 · 𜐇𜐎𛻛 M131 · 𜑎𛶹 M041 · 𜏏𜀓 M222 · 𜐪𛸩 M073 · 𜎎𛸇𛸅 M059 · 𜑾𜑿𛸐𜌺𜌸 M447 · 𜎺𜋒 M381 · 𜑠𛷂 M044 · 𜑊𛿩 M214 · 𜏼𜀌 M220 · 𜓟𜏔𜁚𜁙𜁎𜁒 M246 · 𜎥𛵏 M007 · 𜑇𛽑 M155 · 𜑤𜉍 M351 · 𜏳𜆓𜆻 M308 · ?𛹑 M087
+𜏊𜀗𜀕 M223 · 𜎢𜊯 M372 · 𜒚𛽆 M153 · 𜎝𜈒 M325 · 𜎫𜇵𜇳 M319 · 𜏻𜆛 M304 · 𜐰𛽹 M175 · 𜐇𜐎𛻛 M131 · 𜑎𛶹 M041 · 𜏏𜀓 M222 · 𜐪𛸩 M073 · 𜎎𛸇𛸅 M059 · 𜑾𜑿𛸐𜌺𜌸 M447 · 𜎺𜌓𜋒 M381 · 𜑠𛷂 M044 · 𜑊𛿩 M214 · 𜏼𜀌 M220 · 𜓟𜏔𜁚𜁙𜁎𜁒 M246 · 𜎥𛵏 M007 · 𜑇𛽑 M155 · 𜑤𜉍 M351 · 𜏳𜆓𜆻 M308 · ?𛹑 M087
 
 This distribution is necessary. It would be highly suspicious if all classifiers would map out the whole syllabary. 
+
+FIXME:
+M249 (ma/ru/we), M099 and M286 (each k?/p?/ḫ?), M066 (vi/ze). M046 pe/š?
+check:
+M032 še/ši, M134 mi/mu, M157 wo/wu, M220 su/ta/tu, M058 so/ša
+M218 va/ḫu, M223 ra/ḫo, M217 š?/ḫ?
 
 𜒋𜂁  𒊒 ru 𒈧 𓂋 𓈖 𓇋 𓇋 𓃒 rind 𓄚
 𜐇𜐎𛻛 𒉌 ZAL 𛸛  𜒣𛺄 𛻘𛻙𛻚𛻛𛻜𛻝𛻞𛻟𛻠𛻡𛻢𛻣𛻤𛻥
@@ -605,7 +611,7 @@ Compared to cuneiform there is only a very limited set of ligatures and only in 
 𜒔 𜒕 𜒖 𜒗  𜑙 𜑚 𜑜
 𜑄  𜑐 𜑑 𜑒 𜑓 𜑔 𜑕 𜑖 𜑗 𜑘 𜑝 𜑞 𜑟 𜑠 𜑡 𜑢 𜑣 
 𜎺 𜎻 𜎼 𜎽 𜎾 𜎿 𜏀 𜏁 𜏂 𜏃 𜏄 𜏅 𜏆 𜏇 𜏈 𜏉 𜏊 𜏋 𜏌 𜏍 𜏎 𜏐  𜏖 𜏗 𜏘 
-𜏙 𜏚 𜏛 𜏜 𜏝 𜏞 𜏟 𜏠 𜏡 𜏢 𜏣 𜏤 𜏥 𜏦 𜏧 𜏨 𜏩 𜏪 𜏫 𜏬 𜏭 𜏮 𜏯   𜏱 𜏲
+𜏙 𜏚 𜏛 𜏜 𜏝 𜏞 𜏟 𜏠 𜏡 𜏢 𜏣 𜏤 𜏥 𜏦 𜏧 𜏨 𜏩 𜏪 𜏫 𜏬 𜏭 𜏮 𜏯 𜓟 𜏱 𜏲
 𛽹 ≈ 𜏰 :
 𛾑 ≈ 𜏒 𜏓 𜏔 𜏕 𜏏 𜏑 ?
 𛾃 ≈ 𜓝 𜏝 𜒁  !? 𜒁 𜒂 𜒃 𜒄 𜒅 𜒆 𜒇 𜒈 𜒉 𜒊   
@@ -1126,22 +1132,22 @@ Already highly abstract, ligatured & numeric continuum
 𛵌	M006@g~2	M06@g~2
 𛵍	M006~b	M06~b
 𛵎	M006~b@g	M06~b@g
-𛵏	M007~a	M07~a
+𛵏	M007~a	M07~a  <> 𛵴   M026~b  M26~b
 𛵐	M007~b	M07~b
-𛵑	M007~c	M07~c
+𛵑	M007~c	M07~c ⚠️ too far?
 𛵒	M007~d	M07~d
 𛵓	M009	M09
 𛵔	M009~a	M09~a
 𛵕	M009~c	M09~c
-𛶍	M009~d ≈ M035M09~d ≈ M3
+𛶍	M009~d ≈ M035M09~d ≈ M3 ƒƒƒ ⚠️ DERIVED, NOT VARIANT/allograph!! ⚠️
 𛵖	M009~d+M346+M009~d	  𛶍𜈽 𛶍
 𛵗	M009~e	M09~e
 𛵘	M009~f	M09~f
 𛵙	M009~g	M09~g
 𛵚	M009~h	M09~h
 𛵛	M009~i	M09~i
-𛵜	M010	M10
-𛵝	M010~1	M10~1
+𛵜	M010	M10  3=2+1 :  𛵓   M009 + 𛴺    M001
+𛵝	M010~1	M10~1  5=2+3 ⚠️ NOT VARIANT
 𛵞	M010~2	M10~2
 𛵟	M010~3	M10~3
 𛵠	M010~4	M10~4
@@ -1157,7 +1163,7 @@ Already highly abstract, ligatured & numeric continuum
 𛵪	M016	M16
 𛵫	M017	M17
 𛵬	M018	M18
-𛵭	M021	M21
+𛵭	M021	M21 ≈ 𛵜  M010 + dot
 𛵮	M024	M24
 𛵯	M024~1	M24~1
 𛵰	M024~a	M24~a
@@ -2538,7 +2544,7 @@ Already highly abstract, ligatured & numeric continuum
 𜋏	M380	
 𜋐	M380~b	
 𜋑	M380~c	
-𜋒	M381	
+𜋒	M381 𜌓 M388	
 𜋓	M381~e	
 𜋔	M382	
 𜋕	M382~a	
