@@ -1,1 +1,1 @@
-Fahne < banner < bander [[𓊹]] [[bund]] <> 𛻰 bunting pennant pennon
+Fahne < banner < bander [[𓊹]] [[bund]] ⇔ 𛻰 bunting pennant pennon  

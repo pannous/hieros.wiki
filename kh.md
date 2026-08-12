@@ -1,4 +1,4 @@
-𓐍 KH Kr  
+𓐍 KH kḫr Kr  
 𓈍 KHA crown  
 𓌨 Kher 'Kherty' 𓌨𓏏𓇋 𓃝  
 𓆎 KHEM  

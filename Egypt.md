@@ -3,7 +3,7 @@ Mycenaean 𐁁𐀓𐀠𐀴𐀍 ai-ku-pi-ti-jo (egyptian)
 ⲁⲓⲍⲩⲡⲧⲓⲁ ↔ ⲁⲓⲍⲩⲡⲧⲓⲟⲥ Egyptian Αἴγυπτος Aíguptos  
 [[𒄭]][[𒆪]][[𒌒]][[𒋫]][[𒀪]] ḫikuptaḫ  
 
-𓇾 𓇇 𓊖 #mḥw marshes "Lower Egypt" 
+𓇾 𓇇 𓊖 #mḥw marshes "Lower Egypt"  
 
 𒄀 GI •Egypt via 𓇓 , 𓆥 and 𒆬𒄀 KU₃.GI 𓐍 𓋴 𓋞 χρῡσός [[gold]]  
 
@@ -22,7 +22,7 @@ Likely but unattested are [[PSM]] associations of
 
 𓃷 𒌋𒅗𒆪𒁉 ukubi #uqūpu u-gu₅-bi ugubi @ Egypt 𓎡 𓇋 𓇋 𓃷 ky •kubi gibbon 𓎼 𓇋 𓆑 gif 𓎼 𓄿 𓆑 Gaffe Qooph  
 
-# [[Mose]]s Land
+# [[Mose]]s Land  
 𒆳𒈣𒃶 KUR.má-kan > Mosean ( 𓄟 secondary Masani "Gods" 𒀭𒎌 AN.MES MES.AN )  
 𒆳𒈬𒀫 KUR.mu-ṣur muṣur [[Mizraim]] "Egypt"  
 𒆳𒈬𒀫 KUR.mu-ṣur Kuramessiah :  
@@ -51,8 +51,8 @@ E as abbrevation for Hut(house) compare
 
 Other names:  
 
-# Beloved
-ⲁⲍⲁⲡⲏⲧⲟⲥ "beloved" Egyptos <> 𓌸 𓂋 [[Mizraim]]
+# Beloved  
+ⲁⲍⲁⲡⲏⲧⲟⲥ "beloved" Egyptos ⇔ 𓌸 𓂋 [[Mizraim]]  
 
 𓇾 𓌻 𓂋 𓇋 𓈙 𓊖 CarMis® ⲭⲏⲙⲓ khēmi (Bahairic) ⲕⲏⲙⲉ kēmes (Sahidic)  
 𓇾 𓌻 𓂋 𓇋 𓈙 𓊖 māt muṣur 𒆳𒈬𒀫   𒆳=[𓇾](𓇾)  
@@ -119,23 +119,23 @@ Simplified Four Quarters of the world:
 4.) Yemen, Oman & Egypt  
 
 One of these great maritime trading partners must be Egypt:  
-𒇶 𒃸·𒊒·𒆳 Aratta 𓇋 𓁹 𓏏 𓅂 𓈒 𓏥 [[Lapis]]  Afghanistan Badakhshan via Tepe Hissar
-𒉌𒌇𒆠 Dilmun/Telmun 𒜗 see 𜇚𒠝𒬩? [[𒉌]] was Arabia, Bahrain, and Qatar ⇔ Tihamah!? Yemen Amun “west” 
-𒉌𒌇𒆠 Dilmun <> [[𓊿]] Amun #IMNT immense “west” 𒍠 𒫹 imittu የመን  yaman Yemen 𓇋𓏠𓈖𓏏𓈉 ( right side west )   
-𒉌𒌇𒆠 NIˡTUK 𓈖 𓇾 𓈋  𓈉 𓈇 𓊖  nile land
+𒇶 𒃸·𒊒·𒆳 Aratta 𓇋 𓁹 𓏏 𓅂 𓈒 𓏥 [[Lapis]]  Afghanistan Badakhshan via Tepe Hissar  
+𒉌𒌇𒆠 Dilmun/Telmun 𒜗 see 𜇚𒠝𒬩? [[𒉌]] was Arabia, Bahrain, and Qatar ⇔ Tihamah!? Yemen Amun “west”  
+𒉌𒌇𒆠 Dilmun ⇔ [[𓊿]] Amun #IMNT immense “west” 𒍠 𒫹 imittu የመን  yaman Yemen 𓇋𓏠𓈖𓏏𓈉 ( right side west )  
+𒉌𒌇𒆠 NIˡTUK 𓈖 𓇾 𓈋  𓈉 𓈇 𓊖  nile land  
 𒈨𒈛𒄩𒆠 Meluḫḫa is provably? [[Indus]]  
-𒈣𒃶𒆠 ≈ "Makkan" "Makran" ≈ Baluchistan ≈ Pakistan [[Indus]] 𜧞 ≈ 𒃶 🐃 ? ƒ :
-𒈣𒃶𒆠 O'Magan > Oman 4 Diorite Gudea statues prove Oman / Bandar Abbas (≈Hormuz) in Iran, same for copper
-𒈣𒃶𒆠 Magan's king Manium defeated by Naram-Sin who honored Akkadian city Manium-ki <> 𓏠 𓈖 𓇋 𓋊 !?
+𒈣𒃶𒆠 ≈ "Makkan" "Makran" ≈ Baluchistan ≈ Pakistan [[Indus]] 𜧞 ≈ 𒃶 🐃 ? ƒ :  
+𒈣𒃶𒆠 O'Magan > Oman 4 Diorite Gudea statues prove Oman / Bandar Abbas (≈Hormuz) in Iran, same for copper  
+𒈣𒃶𒆠 Magan's king Manium defeated by Naram-Sin who honored Akkadian city Manium-ki ⇔ 𓏠 𓈖 𓇋 𓋊 !?  
 𒈣𒃶 Magan ≈ 𒃶 KÁM ≈ 𓆎 Khem ⇔ 𓃝 𓄅 Khnum  Magan ≈ Ma'in @ Yemen  
 𒈥𒄩𒅆𒆠 Marḫaši near Elam ≈ [[Jiroft]] ? ≈  
 𒁀𒊏𒄴𒋧𒆠 pa2-ra-ah-shum2-ki Parhasi Barhasi Waraḫše [[Persian]]  
-𒁈𒊑 𒅖 𒄭 par6ri-iš-ḫi parrišḫu, parrušḫu, Persian pyrite “marcasite” 𓊌
+𒁈𒊑 𒅖 𒄭 par6ri-iš-ḫi parrišḫu, parrušḫu, Persian pyrite “marcasite” 𓊌  
 
-So Magan is the best and only candidate for Egypt.  Magan later proven to be Egypt => Landsberger's semantic shift?
+So Magan is the best and only candidate for Egypt.  Magan later proven to be Egypt => Landsberger's semantic shift?  
 
-𒁹𒈬𒀫𒄿 Muṣuri ("the Egyptian," borne by a 7th-century king of Moab installed by Assyria) 
-the geographical name in the Neo-Assyrian inscriptions is now understood to refer to ancient Egypt, not a country in northern Arabia as once believed.
+𒁹𒈬𒀫𒄿 Muṣuri ("the Egyptian," borne by a 7th-century king of Moab installed by Assyria)  
+the geographical name in the Neo-Assyrian inscriptions is now understood to refer to ancient Egypt, not a country in northern Arabia as once believed.  
 
 Akkadian campaigns against Magan took place in the twenty-third century BCE  
 => need for fortifications, Naram-Sin and Manishtusu, wrote of campaigning against '32 lords of Magan'  

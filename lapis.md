@@ -1,12 +1,12 @@
 Lapis lazuli  
 
-# [[phono-semantic-matching]]
+# [[phono-semantic-matching]]  
 
 𓇋 𓁹 𓏏 𓅂 𓈒 𓏥 वैडूर्य vaiḍūrya 𓃀 𓂧 𓈒 𓏥 •bιdura 𓃀 𓇋 𓏏 𓊌 petra  
 
-𒇶 𒃸·𒊒·𒆳 ᵏAratta 𓇋 𓁹 𓏏 𓅂 𓈒 𓏥 [[Lapis]]  Afghanistan Badakhshan via Tepe Hissar
+𒇶 𒃸·𒊒·𒆳 ᵏAratta 𓇋 𓁹 𓏏 𓅂 𓈒 𓏥 [[Lapis]]  Afghanistan Badakhshan via Tepe Hissar  
 
-𒍝𒆳 zagin zerqîn @ Kurdish 𒎎𒍝𒆳 na4 za-gin3  "shining; lapis lazuli" #ᶻuqnû ≈ zagin 
+𒍝𒆳 zagin zerqîn @ Kurdish 𒎎𒍝𒆳 na4 za-gin3  "shining; lapis lazuli" #ᶻuqnû ≈ zagin  
 
 𒎎𒍝𒆳𒀀  la-za-kurᵇduru₅ ლაჟვარდი lažvardi…[[dura]] वैडूर्य vaiḍūrya  
 
@@ -32,7 +32,7 @@ Lapis lazuli
 𐀓𐀷𐀜 ku-wa-no < kusbano 𓐍 𓊃 𓃀 𓂧  
 𐀓𐀷𐀜 ku-wa-no ukuano 𐎛 𐎖 𐎐𐎜 ỉqunu ỉqnủ  
 
-# [[phono-semantic-matching]]
+# [[phono-semantic-matching]]  
 
 La piece l'azure  
 Piece of Blue  

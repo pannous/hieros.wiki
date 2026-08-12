@@ -1,13 +1,13 @@
-𓎡 K [[𓎡]] 𴂹 𒋡 > Ϭ c > σ s Hieratic Brahmi 𑀘 (90°)    𓎪 𓂋 𓃒 𓈓 ≈ 𓎸 𓅓 𓄛 𓏥 | herd |
+𓎡 K [[𓎡]] 𴂹 𒋡 > Ϭ c > σ s Hieratic Brahmi 𑀘 (90°)    𓎪 𓂋 𓃒 𓈓 ≈ 𓎸 𓅓 𓄛 𓏥 | herd |  
 Kr 𓐍 Khr Ϧ “KHEI”  
 𓉻 𓊪 𓅱 #kꜣpw кровъ krovŭ cover "roof"  
 𓊶 𓊪 𓊋 𓀀 cover  
 𓆼 Kilo  
-𓂓 
-𓏘 
+𓂓  
+𓏘  
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Demotic-character-k.png/57px-Demotic-character-k.png)  
 
-𒋡 Kilo ≈ SILA3 𒋻
+𒋡 Kilo ≈ SILA3 𒋻  
 
 Ⱌ   Ci  Ц   /t͡s/   Tsi         Final form of Hebrew tsade ץ[30]  
 
@@ -65,7 +65,7 @@ KEŠ3	|	[[𒋙𒀭𒄲]] |
 KEŠDA	|	[[𒂡]] |  
 KI		|	[[𒆠]] |  
 KI2		|	[[𒄀]] |  
-KIBIR2	|	[[𒋙𒀾]] |  gibil2   𒋙𒀾
+KIBIR2	|	[[𒋙𒀾]] |  gibil2   𒋙𒀾  
 KID		|	[[𒆤]] |  
 KID2	|	[[𒋺]] |  
 KIĜ2	|	[[𒆥]] |  
