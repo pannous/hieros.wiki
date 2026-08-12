@@ -82,7 +82,7 @@ frequent signs are signs of either grain products, containers or persons.
 Vʷ 	 | 𜐂𛸗	 | 𜎼𛿺	 | 𜎌𛷺	 | 𜎆𜊩	 	 | 𜑁𛹜	 | 𜎁𛴺  𜎈𛴽  
 Wᵠ 	 | 𜐧𛷰	 | 𜐟𛷎	 | 𜒓𛽤	 | 𜒙𛽤	 | 𜏡𜁳	 | 𜎆𜊩𜋾  
 Tᴰ 	 | 𜏧𜀑	 | 𜏂𜀌	 | 𜏏𜀞	 | 𜏝𜀎	 | 𜑠𛷂	 | 𜎅𛵀  
-Sᵟ 	 | 𜐰𛽹	 | 𜒚𛽆	 | 𜎏𛸃	 | 𜏼𜀌	 | 𜐐𛺌	 | 𜑭𜑩𜑪𜉌  
+Sᵟ 	 | 𜐰𛽹	 | 𜒚𛽆	 | 𜎏𛸃	 | 𜏼𜀌	 | 𜐐𛺌	 | 𜑭𜑩𜑪𜌠𜉌  
 Šʰ 	 | 𜑰𛶅	 | 𜎊𛸄	 | 𜓗𜀞	 | 𜓘𜀓	 | 𜑷𜑶𛶃 | 𜎗𛷉𛷇  𜑐𛿹  
 Ḫˢ 	 | 𜑯𜉌	 | 𜎽𜃁 	 | 𜏇𜀖	 | 𜎼𛿺	 | 𜎺𜋒	 | 𜑐𛿹 𛺺𜎳? 𜐾𛹧𜄭 𜎾𛹾𛹑ƒ  
 Kᵍ 	 | 𜏌𜁑	 | 𜐩𜍏	 | 𜑳𛵷	 | 𜐺𛽑	 | 𜑤𜉍	 | 𜐳𜐲𜐵  𛹨𜄮 𒋡 𒧫 𒧊 𛸔𛸕 Kappa:  
@@ -143,7 +143,7 @@ Derived from 2-3 numerical tablet systems shared with cuneiform:
 𛴚 60(·60) 󴪛  
 𛴓 60  (180)  
 𛴞 120 (𛴡 1000)  
-𜋾 100 (flock of cattle?)
+𜋾 100 ( flock of 100 𓅱𓍢 / cattle? 𜋾 ≈ centurion leader of gangs of 10 * 10  κεντυρίων  ʰἑκατόνταρχος )
 𛴝 600 (1800)  
 𛴡 1000 𛴞  ≠ 𛴊  𜉈 borrowed from cuneiform with new values  
 𛴢 1200 ≈  
@@ -151,31 +151,45 @@ Derived from 2-3 numerical tablet systems shared with cuneiform:
 𛴚 3600 𒊹 šar 𒐬 (𛴚 60²)  6·𛴝   𓎆 𓂭  
 
 # elusive 𜊩
+𜊩 pair pêre par
 Directly as countable person:
 15'. 𜊛 𛷨  𛴀 
-16'. 𜊩  𛴀𛴀𛴀  'adult/parent/father' ?  "𜋾 100 month old?"
+16'. 𜊩  𛴀𛴀𛴀  'adult/parent/father' ?  "𜋾 100 month old?" after 𜊛 𜊲 
 17'. 𜄱  𛴀𛴀𛴀 𛴖 
 18'. 𛻃 𛹥 𛿺  𛴀 
+
 68'. 𜊩  𛴀 
 69'. 𜊣  𛴀 
 70'. 𛷪  𛴀 
+
+# pêre bull
+ in 𛷸 𜊱 𜊩 , 𛷶 𜉚 𛵅 𛿺
+ 𜀄 𜈭 𛿺 𜊽 
+𜊩 𜅨 𛸘 𜊽 
+
 # phoneme?
 𜋏 𜊩
 𛸘 𜋐 𜊩
 𜋺 𜋏 𜊩
 𜇭 𜊩 𜌓
 𜇭 𜊩 𜅸
+𜇫 𛵓 𜊩 𜄱 
 𜂣 𜊩 𜀕
 𜉇 𛺍 𜊩
-𜇫 𛵓 𜊩 𜄱 
 𛻛 𛹧 𜊩  
-𛻃 𜋺 𛵮 𜊩 
+𜂈 𜊩 
 𛻃 𜊩 𛵓 𜄱 
-𜂂 𛵓 𜊩
+𜂂 𛵓 𜊩  * 2
+𛻃 𜋺 𛵮 𜊩  * 2 <> hunter?
+𛻃 𜊛 𛵮 𜊩  !!!
+𛻃 𜊩 𛵓 𜊩 𛵂
+𜈭 𛵮 𜊩 𜊽 𜊛
 𜋅 𜉇 𜊩
 𜂣 𛵓 𜊩 
+𛿺 𜊩 𛶈 
 𜌓 𛷽 𛹧 𜊩 𜄱  # header
-
+𛺎 𜊩
+𛼚 𜊩
 
 𜋾  ≠ 𜊩  ≈ 𛵓 doubling    𜁙 𛵓 𜊩 𜊽 
 𛵓 𛵔 𛵕 𛶍 𛵖 𛵗 𛵘 𛵙 𛵚 𛵛
@@ -231,13 +245,16 @@ Low status humans
 𒢯 𜌓 •kurion  
 𒦡 𛸧 •minne / •kuria  
 𒌉 𒩷 𜊠 : 𜊢𜊣𜊡 𛷇!  𓀔𓈖𓈖  vs 𒉒𒉓 𛿯𛿱𛿰?  
+𜊛  𓃀  𓂾 Bursche puer  𓅭 
 
 Mid status humans  
-𒞎 𛷪 𒂟  𒞏 󵀘𐇚 󲄲 𓌔 𓌓 𓂚  𓀎 bowman / general @ army ? 𒞏 𒂟 ERIM 'yoked ones' ⇔ 𐇓 𓀏 𓀐 ? 𛷨𛷩𛷪𛷫𛷬𛷭𛷮𛷯𛷰  
+𒞎 𛷪 𒂟  𒞏 󵀘𐇚 󲄲 𓌔 𓌓 𓂚  𓀎 bowman / general @ army ? 𒞏 𒂟 ERIM 'yoked ones' ⇔ 𐇓 𓀏 𓀐 ? 
+𛷨 𛷩 𛷪 𛷫𛷬𛷭𛷮𛷯𛷰   𜊛 𛷨  before 𜊛 𜊲  in lists before 𜊩
 𓎫  ∼ 𒩭 / 𒢕 𒢖 𒢗 𒢘 𒢙 ?  
 𓂋 𓅓 𓍿 𓀀 ≈ * u̯i(h)-ró-m ‘man; slave’ → ES erum ‘slave’ 𒀴 ir3 ∼ 𒀵 ir11 [[er]] 𓀂 𓀁  
 𛻃 𛻄 𛻅 𛻆  ≈ 𒇽 ≈ 𓀀 𓀂 𓀁 person suffix 𛻆 ≈ 𛶉𛸧≈ 𒉺𒊩  ≈ 𒌶𒊩 ⇔ 𒆰   lu/man? 𛿰 !?  
-𜂂  𓀭 𓀸 𓀜
+𜂂 𜂈  𓀭 𓀸 𓀜
+
 
 𛻃 ≈ 𒦘 sag in  𛶹𛻃  ≈ 𒉣 נָסִיךְ •nuseg prince? ⇔ pour, libate, cast  ⇔ 𒣧  𒈠 ?  
 
@@ -703,14 +720,22 @@ M310 (𜇂)    12  33% boundary ⚠️
 𜀈 𜋾 𛿺, 𛿺 𜅛 𛿺,  𜀕 𜀚 𛿺 𜄱 !  
 𜂨 𛿺   𜂼 𛿺  𜃁 𛿺 𛹪   𛿺 𜅟 𛿺  𜀈 𜅩 𛿺   𜀞 𛶃 𜀄  𜋺 𛻛 𜃁 𛿺   ⇔ 𜂣 𛵓 𜊩   𛿺 𜅠 𛷪  
 𛹤 𜀄 𜁻 𜃁  
-𜋾 𜃋  => ∑ 𜄱 ! gets portion / pay  
+𜋾 𜃋  => ∑ 𜄱 ! gets portion / pay    but 𜃋 liquid?
 𜊵  
 𜊽  in 𜋏 𜊩 𜊽, 𛻃 𛷘 𛷖 𛷸 𜊽, 𜌗 𛶬 𛹜 𜊽, 𛼢 𜀓 𛿺 𜊽, 𜀄 𜈭 𛿺 𜊽, 𜊩 𜅨 𛸘 𜊽  ⇔ 𜌗 𜇪  
+𜊽 ≈ 𜊔 as 'adjunct' role many 𜄱  𛴀𛴀 get half 𜊽 𛴄 'extra'?
 𛶎𛴐   𛶎𛴆 ( 𜃁 / 𜃇 ) 𛶭𛴐  𛶱𛴐  
 𜃁 / 𜃇 :  
      𜆡 𜌓 𜀰 𛹥 𛵅 𛿺 𜃁  𛴀 , 𜆡 𜌓 𛻌 𛻌 𛹜 𜃇  𛴀 , 𛵔 𜆡 𜌓 𛿯 𛶍 𛸗 𜃇  𛴀  
 𜈺 𜆡 𜌓 𜉇 𛹥 𛵅 𛿺 𜃁  𛴀  
 
+# ORDERS
+𛻳  … 𛼲  𛴀 𜊽  𛴀 𛹬  𛴀 𛽳 𛹽 𜃪  𛴀 𜃫  𛴀 𛺧 𜋾 𜅊  𛴆 𜁜  𛴆
+𜇼 1𛵇3 𛼲13
+𛵂 𛼲 𛴺 𛷪
+𛼲 𜉞 𜊩 𜄱 ,  𜊽
+𜊽  𛼲 * 2
+𛼲 𛷪𛴀  𜊣𛴀
 
 # distinct professions? phonetic?
 𜀻  
