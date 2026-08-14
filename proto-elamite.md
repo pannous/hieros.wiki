@@ -1,5 +1,5 @@
 See [[Elamite]]  
-Already highly abstract, ligatured & numeric continuum  
+Already highly abstract, ligatured & numeric continuum (or just stylistic?)
 𛵭𛵮𛵯𛵰𛵱𛵲𛵳𛵴𛵵𛵶𛵷𛵸𛵹𛵺𛵻𛵽𛵾𛵿𛶀𛶁𛶂𛵼𛶃𛶄𛶅𛶆𛶇𛶈𛶉𛶊𛶋𛶌𛶍𜍀𛶎𛶏𛶐𛶑𛶒𛶓𛶔𛶕𛶖𛶗𛶘𛶙𛶚𛶛𛶜𛶝𛶞𛶟𛶠𛶡𛶢𛶣𛶤𛶥𛶦𛶧𛶨𛶩𛶪𛶫𛶬𛶭𛶮𛶯𛶰𛶱𛶲𛶳𛶴𛶵𛶶𛶷𛶸𛶹𛶺𛶻𛶼𛶽𛶾𛶿𛷀𛷁𛷂𛷃𛷄𛷅𛷑𛷒𛷓𛷔𛷕𛷖𛷗𛷘 𛷊𛷋𛷌𛷍𛷎𛷏𜍖𛷐𛷙𛷚𛷛𛷜𛷝𛷞𛷟𛷠𛷡𛷢𛷣𛷤𛷥𛷦𛷧𛷨𛷩𛷪𛷫𛷬𛷭𛷮𛷯𛷰𛷆𛷇𛷈𛷉𛷱𛷲𛷳𛷴𛷵𛷶𛷷𛷸𛷹𛷺𛷻𛷼𛷽𛷾𛷿𛸀𛸁𛸂𛸃𛸄𛸅𛸆𛸇𛸈𛸉𛸊𛸋𛸌𛸍𛸎𛸏𛸐𛸑𛸒𛸓𛸗𛸘𛸙𛸚𛸛𛸜𛸝𛸞𛸟𛸠𛸡𛸢𛸣𛸤𛸥𛸦𛸔𛸕𛸖𜊤𜊥𛸧𛸨𛸩𛸪𛸫𛸬𛸭𛸮𛸯𛸰𛸱𛸲𛸳𛸴𛸵𛸶𛸷𛸸𛸹𛸺𛸻𛸼𛸽𛸾𛸿𛹀𛹁𛹂𛹃𛹄𛹅𛹆𛹇𛹈𛹉𛹊𛹋𛹌𛹍𛹎𛹏𛹐𛹑𛹒𛹓𛹔𛹕𛹖𛹗𛹘𛹙𛹚𛹢𛹜𛹝𛹞𛹟𛹠𛹡𛹣𜍡𛹛𛹤𛹥𛹦𛹧𛹨𛹩𛹪𛹫𛹬𛹭𛹮𛹯𛹰𛹱𛹲𛹳𛹴𛹵𛹶𛹷𛹸𛹹𛹺𛹻𛹼𛹽𛹾𛹿𛺀𛺁𛺂𛺃𛺄𛺅𛺆𛺇𛺈𛺉𛺋𛺊𛺌𛺍𛺎𛺏𛺐𛺑𛺒𛺓𛺔𛺕𛺖𛺗𛺘𛺙𛺚𛺛𛺜𛺝𛺞𛺟𛺠𛺡𛺢𛺣𛺤𛺥𛺦𛺧𛺨𛺩𛺪𛺫𛺬𛺭𛺮𛺯𛺰𛺱𛺲𛺳𛺴𛺵𛺶𛻋𛺷𛺸𛺹𛺺𛺻𛺼𛺽𛺾𛺿𛻀𛻁𛻂𛻃𛻄𛻅𛻆𛻇𛻈𛻉𛻊𛻌𛻍𛻎𛻏𛻐𛻑𛻒𛻓𛻔𛻕𛻖𛻗𛻘𛻙𛻚𛻛𛻜𛻝𛻞𛻟𛻠𛻡𛻢𛻣𛻤𛻥𛻦𛻧𛻨𛻩𛻪𛻫𛻬𛻭𛻮𛻯𛻰𛻱𛻲𛻳𛻴𛻵𛻶𛻷𛻸𛻹𛻺𛻻𛻼𛻽𛻾𛻿𛼀𛼁𛼂𛼃𛼄𛼅𛼆𛼇𛼈𛼉𛼊𛼋𛼌𛼍𛼎𛼏𛼐𛼑𛼒𛼓𛼔𛼕𛼖𛼗𛼘𛼙𛼚𛼛𛼜𛼝𛼞𛼟𛼠𛼡𛼢𛼣𛼤𛼥𛼦𛼧𛼨𛼩𛼪𛼫𛼬𛼭𛼮𛼯𛼰𛼱𛼲𛼳𛼴𛼵𛼶𛼷𛼸𛼹𛼺𛼻𛼼𛼽𛼾𛼿𛽀𛽁𛽂𛽃𛽄𛽅𛽆𛽇𛽈𛽉𛽊𛽋𛽌𛽍𛽎𛽏𛽐𛽑𛽒𛽓𛽔𛽕𛽖𛽗𛽘𛽙𛽚𛽛𛽜𛽝𛽞𛽟𛽠𛽡𛽢𛽣𛽤𛽥𛽦𛽧𛽨𛽩𛽪𛽫𛽬𛽭𛽮𛽯𛽰𛽱𛽲𛽳𛽴𛽵𛽶𛽷𛽸𛽹𛽺𛽻𛽼𛽽𛽾𛽿𛾀𛾁𛾂𛾃𛾄𛾅𛾆𛾇𛾈𛾉𛾊𛾋𛾌𛾍𛾎𛾏𛾐𛾑𛾒𛾓𛾔𛾕𛾖𛾗𛾘𛾙𛾚𛾛𛾜𛾝𛾞𛾟𛾠𛾡𛾢𛾣𛾤𛾥𛾦𛾧𛾨𛾩𛾪𛾫𛾬𛾭𛾮𛾯𛾰𛾱𛾲𜍙𜍉𛾳𛾴𛾵𛾶𛾷𛾸𛾹𛾺𛾻𛾼𛾽𛾾𛾿𛿀𛿁𛿂𛿃𛿄𛿅𛿆𛿇𛿈𛿉𛿊𛿋𛿌𛿍𛿎𛿏𛿐𛿑𛿒𛿓𛿔𛿕𛿖𛿗𛿘𛿙𛿚𛿛𛿜𛿝𛿞𛿟𜌯𛿠𛿡𛿢𛿣𛿤𛿥𛿦𛿧𛿨𛿩𛿪𛿫𛿬𛿭𛿮𛿯𛿰𛿱𛿲𛿳𛿴𛿵𛿶𛿷𛿸𛿹𛿺𛿻𛿼𛿽𛿾𛿿𜀀𜀁𜀂𜀃𜀄𜀅𜀆𜀇𜀈𜀉𜀊𜀋𜀌𜀍𜀎𜀏𜀐𜀑𜀒𜀓𜀔𜀕𜀖𜀗𜀘𜀙𜀚𜀛𜀜𜀝𜀞𜀟𜀠𜀡𜀢𜀣𜀤𜀥𜀦𜀧𜀨𜀩𜀪𜀫𜀬𜀭𜀮𜀯𜀰𜀱𜀲𜀳𜀴𜀵𜀶𜀷𜀸𜀹𜀺𜀻𜀼𜀽𜀾𜀿𜁀𜁁𜁂𜁃𜁄𜁅𜁆𜁇𜁈𜁉𜁊𜁋𜁌𜁍𜁎𜁏𜁐𜁑𜁒𜁓𜁔𜁕𜁖𜁗𜁘𜁙𜁚𜁛𜁜𜁝𜁞𜁟𜁠𜁢𜁡𜁣𜁤𜁥𜁦𜁧𜁨𜁩𜁪𜁫𜁬𜁭𜁮𜁯𜁰𜁱𜁲𜁳𜁴𜁵𜁶𜁷𜁸𜁹𜁺𜁻𜁼𜁽𜁾𜁿𜂀𜂁𜂂𜂃𜂄𜂅𜂆𜂇𜂈𜂉𜂊𜂋𜂌𜂍𜂎𜂏𜂐𜂑𜂒𜂓𜂔𜂕𜂖𜂗𜂘𜂙𜂚𜂛𜂜𜂝𜂞𜂟𜂠𜂡𜂢𜂣𜂤𜂥𜂦𜂧𜂨𜂩𜂪𜂫𜂬𜂭𜂮𜂯𜂰𜂱𜂲𜂳𜂴𜂵𜂶𜂷𜂸𜂹𜂺𜂻𜂼𜂽𜂾𜂿𜃀𜃁𜃂𜃃𜃄𜃅𜃆𜃇𜃈𜃉𜃊𜃋𜃌𜃍𜃎𜃏𜃐𜃑𜃒𜃓𜃔𜃕𜃖𜃗𜃘𜃙𜃚𜃛𜃜𜃝𜃞𜃟𜃠𜃡𜃢𜃣𜃤𜃥𜃦𜃧𜃨𜃩𜃪𜃫𜃬𜃭𜃮𜃯𜃰𜃱𜃲𜃳𜃴𜃵𜃶𜃷𜃸𜃹𜃺𜃻𜃼𜃽𜃾𜃿𜄀𜄁𜄂𜄃𜄄𜄅𜄆𜄇𜄈𜄉𜄊𜄋𜄌𜄍𜃽𜄎𜄏𜄐𜄑𜄒𜄓𜄔𜄕𜄖𜄗𜄘𜄙𜄚𜄛𜄜𜄝𜄞𜄟  
 𜄭𜄮𜄯𜄰𜄱𜄲𜄳𜄴𜄵𜄶𜄷𜄸𜄹𜄺𜌴𜄻𜄼𜄽𜄾𜄿𜅀𜅁𜅂𜅃𜅄𜅅𜅉𜅆𜅇𜅈  
 𜅊𜅋𜅌𜅍𜅎𜅏𜅐𜅑𜅒𜅓𜅔𜅕𜅖𜄠𜄡𜄢𜄣𜍐𜄤𜄥𜄦𜄧𜄨𜄩𜄪𜄫𜄬 𜍈𜅗  
@@ -26,7 +26,7 @@ Most frequent in old proto-elamite AND elamite, most are (semi)vowels ☑:
 𜎄 𛵓 𒋰 zwo/tab doubling 
 𜎆𜊩𜋾 wa𛴊𛴾 𜎂 na 𛵅𜎇 la  
 𛶎𛶏𛶐 ⇔  𜒿    𜑷𜑶𛶃 ŠE !?  
-𜈽 𜑤𜉍 𜓘𜀓 / 𜏏𜀞 ? 𜉚 𜑨 𜑦 𜑥  capre Confirmed variants  
+𜈽 𜑤𜉍 𜓘𜀓 / 𜏏𜀞 ? 𜉚 𜑨 𜑦 𜑥  capre ☑ confirmed variants 𜉳
 𜋒𜎺𜌓𜐩 ḪUʳ 𒆳𒓟 KUR 𒄷/𒄩 𜒵𜐩𜍏 𛿹 ?  
 𜃁 𜏠𜏡 ma/we ? 𜃃 vs 𜂣  
 𜅸 𜏵 ≈ 𜆛 𜏻  ro/le 1/𜄱  
@@ -84,7 +84,7 @@ Wᵠ 	 | 𜐧𛷰	 | 𜐟𛷎	 | 𜒓𛽤	 | 𜒙𛽤	 | 𜏡𜁳	 | 𜎆𜊩�
 Tᴰ 	 | 𜏧𜀑	 | 𜏂𜀌	 | 𜏏𜀞	 | 𜏝𜀎	 | 𜑠𛷂	 | 𜎅𛵀  
 Sᵟ 	 | 𜐰𛽹	 | 𜒚𛽆	 | 𜎏𛸃	 | 𜏼𜀌	 | 𜐐𛺌	 | 𜑭𜑩𜑪𜌠𜉌  
 Šʰ 	 | 𜑰𛶅	 | 𜎊𛸄	 | 𜓗𜀞	 | 𜓘𜀓	 | 𜑷𜑶𛶃 | 𜎗𛷉𛷇  𜑐𛿹  
-Ḫˢ 	 | 𜑯𜉌	 | 𜎽𜃁 	 | 𜏇𜀖	 | 𜎼𛿺	 | 𜎺𜋒	 | 𜑐𛿹 𛺺𜎳? 𜐾𛹧𜄭 𜎾𛹾𛹑ƒ  
+Ḫˢ 	 | 𜑯𜉕	 | 𜎽𜃁 	 | 𜏇𜀖	 | 𜎼𛿺	 | 𜎺𜋒	 | 𜑐𛿹 𛺺𜎳? 𜐾𛹧𜄭 𜎾𛹾𛹑ƒ  
 Kᵍ 	 | 𜏌𜁑	 | 𜐩𜍏	 | 𜑳𛵷	 | 𜐺𛽑	 | 𜑤𜉍	 | 𜐳𜐲𜐵  𛹨𜄮 𒋡 𒧫 𒧊 𛸔𛸕 Kappa:  
 Pᴮ	 	 | 𜎯𜄍	 |𜑾𜑿𛸐𜌺| 𜑹𜉇	 | 𜒔𜄱	 | 𜎩𛷇	 | 𜐻𛹧𜄭𜄮  𜐣𛷯 𜎮𛵄  
 M 	 	 | 𜓚𛻭	 | 𜏠𜁲	 | 𜎎𛸇	 | 𜎷𛻧	 | 𜎥𛵏𛵋| 𜏐𜁆𜁃 𜏔𜁎𜁚  𜏚𜏩  
@@ -101,7 +101,7 @@ Frequent logograms were now used as pure syllables.
 𜐟𛷐/𛷌/𛷍/𛷎 M048 · 𜑷𛿯 M217 · 𜎇𛵅 M004 · 𜑹𜉇 M347 · 𜑅𛵮 M024 · 𜏿𜆄 M301 · 𜒋𜂁 M251 · 𜏥𜁺𜁻𜁽 M250 · ?𜒉𜀺 M242 · 𜏻𜇯𜇬𜇩 M318 · 𛺌 M109 · 𜏊𜀗 M226 (𜀖𜀕) · 𜎏𛸃 M058  
 2) (Re)used classifiers / category signs:  
 𜎁𛴺 M001 · 𜎄𛵓 M009 · 𜑶𛶃 M032 · 𜐧𛷪 M054 · 𜎌𛷺𛷶 M057 · 𜐂𛸗 M066 · 𜑁𛹜 M096 · 𜒙𛽔 M157 · 𜎼𛿺 M218 · 𜎽𜃁 M263 · 𜒔𜄱 M288 · 𜏵𜅸 M297 · 𜎆𜊩 M371 · 𜋾 M387  
-2b) 𜏵𜅸𜆌 M302 (74%) · 𜏐𜁆𜁃 M243 (92%) · 𜓚𛻭?𛺹 M122 (70%) · ?𛹾 M105 (82%) · 𜎮𛵄𛵁 M003 (84%) · 𜎂𛴾 M002 (94%) · 𜎝𛵉 M006 (92%) · 𜎗𛷉𒀭𛷇 M046 (92%) · 𜑾𛸐 M062 (100%) · 𜐳𒋡𒧫𛸔 M064 (90%) · 𜒣𛺄 M106 (95%) · 𜓚𛻭𛻦 M134 (77%) · 𜏂𜀌𜀏 M221 (69%) · 𜏌𜁑 M244 (83%) · 𜎯𜄍𜄉 M278 (95%) · 𜑯𜉌 M349 (100%) · 𜐙𜌽 M449 (100%) · 𜐩𜍏𜇶𜍎 M471 (100%)  
+2b) 𜏵𜅸𜆌 M302 (74%) · 𜏐𜁆𜁃 M243 (92%) · 𜓚𛻭?𛺹 M122 (70%) · ?𛹾 M105 (82%) · 𜎮𛵄𛵁 M003 (84%) · 𜎂𛴾 M002 (94%) · 𜎝𛵉 M006 (92%) · 𜎗𛷉𒀭𛷇 M046 (92%) · 𜑾𛸐 M062 (100%) · 𜐳𒋡𒧫 M064 (90%) · 𜒣𛺄 M106 (95%) · 𜓚𛻭𛻦 M134 (77%) · 𜏂𜀌𜀏 M221 (69%) · 𜏌𜁑 M244 (83%) · 𜎯𜄍𜄉 M278 (95%) · 𜑯𜉌 M349 (100%) · 𜐙𜌽 M449 (100%) · 𜐩𜍏𜇶𜍎 M471 (100%)  
 3) Ambiguous (30-70% boundary usage):  
 𜏊𜀗𜀕 M223 · 𜎢𜊯 M372 · 𜒚𛽆 M153 · 𜎝𜈒 M325 · 𜎫𜇵𜇳 M319 · 𜏻𜆛 M304 · 𜐰𛽹 M175 · 𜐇𜐎𛻛 M131 · 𜑎𛶹 M041 · 𜏏𜀓 M222 · 𜐪𛸩 M073 · 𜎎𛸇𛸅 M059 · 𜑾𜑿𛸐𜌺𜌸 M447 · 𜎺𜌓𜋒 M381 · 𜑠𛷂 M044 · 𜑊𛿩 M214 · 𜏼𜀌 M220 · 𜓟𜏔𜁚𜁙𜁎𜁒 M246 · 𜎥𛵏 M007 · 𜑇𛽑 M155 · 𜑤𜉍 M351 · 𜏳𜆓𜆻 M308 · ?𛹑 M087  
 
@@ -151,45 +151,7 @@ Derived from 2-3 numerical tablet systems shared with cuneiform:
 𛴚 3600 𒊹 šar 𒐬 (𛴚 60²)  6·𛴝   𓎆 𓂭  
 
 # elusive 𜊩
-𜊩 pair pêre par
-Directly as countable person:
-15'. 𜊛 𛷨  𛴀 
-16'. 𜊩  𛴀𛴀𛴀  'adult/parent/father' ?  "𜋾 100 month old?" after 𜊛 𜊲 
-17'. 𜄱  𛴀𛴀𛴀 𛴖 
-18'. 𛻃 𛹥 𛿺  𛴀 
-
-68'. 𜊩  𛴀 
-69'. 𜊣  𛴀 
-70'. 𛷪  𛴀 
-
-# pêre bull
- in 𛷸 𜊱 𜊩 , 𛷶 𜉚 𛵅 𛿺
- 𜀄 𜈭 𛿺 𜊽 
-𜊩 𜅨 𛸘 𜊽 
-
-# phoneme?
-𜋏 𜊩
-𛸘 𜋐 𜊩
-𜋺 𜋏 𜊩
-𜇭 𜊩 𜌓
-𜇭 𜊩 𜅸
-𜇫 𛵓 𜊩 𜄱 
-𜂣 𜊩 𜀕
-𜉇 𛺍 𜊩
-𛻛 𛹧 𜊩  
-𜂈 𜊩 
-𛻃 𜊩 𛵓 𜄱 
-𜂂 𛵓 𜊩  * 2
-𛻃 𜋺 𛵮 𜊩  * 2 <> hunter?
-𛻃 𜊛 𛵮 𜊩  !!!
-𛻃 𜊩 𛵓 𜊩 𛵂
-𜈭 𛵮 𜊩 𜊽 𜊛
-𜋅 𜉇 𜊩
-𜂣 𛵓 𜊩 
-𛿺 𜊩 𛶈 
-𜌓 𛷽 𛹧 𜊩 𜄱  # header
-𛺎 𜊩
-𛼚 𜊩
+𜊩 pair pêre par before 𛸧 see proto-elamite-notes
 
 𜋾  ≠ 𜊩  ≈ 𛵓 doubling    𜁙 𛵓 𜊩 𜊽 
 𛵓 𛵔 𛵕 𛶍 𛵖 𛵗 𛵘 𛵙 𛵚 𛵛
@@ -241,11 +203,11 @@ having 𛴆6 as base unit is at odds with our counting, where 12 (dozen) is an a
 𛽔 authority 𓍷 or 𒁾 accounting term?  
 
 Low status humans  
-𒊩𒆳  𒦡𒢯 𛸧𜌓  чура čura "slave"  
+𒊩𒆳  𒦡𒢯 𛸧𜌓  kur чура čura "slave"  
 𒢯 𜌓 •kurion  
 𒦡 𛸧 •minne / •kuria  
 𒌉 𒩷 𜊠 : 𜊢𜊣𜊡 𛷇!  𓀔𓈖𓈖  vs 𒉒𒉓 𛿯𛿱𛿰?  
-𜊛  𓃀  𓂾 Bursche puer  𓅭 
+𜊛 𓃀 𓂾 in 𜊢 => Bursche puer 𜊛 beak of 𓅭 part pato <>  了󵃑 子 󵉠  𓋴 𓃀 𓏘 servant
 
 Mid status humans  
 𒞎 𛷪 𒂟  𒞏 󵀘𐇚 󲄲 𓌔 𓌓 𓂚  𓀎 bowman / general @ army ? 𒞏 𒂟 ERIM 'yoked ones' ⇔ 𐇓 𓀏 𓀐 ? 
@@ -326,7 +288,7 @@ Likely taxation OR rations per group / payment per profession, not individuals!
 institutions  
 𓃬 𛻰  ⇔ 𒎙 "king"≈ 𐏋 ≈ 𒋰𒌋𒁹𒌋 ≈ 𒋰𒁹𒎙 xšāyaθiya "king"    𒈗 ≈ 𒃲𒇽 ≈ 𒃲𒆕 ≈ 𛻰  ⇔ 𔐃  𓀬  𓇓 𒊊 𓃭  
 𓃶 𛻶 𛵈  in list of 𜈽 !  
-𓃵 𛽤  ⇔ 𛽽𛽾𛾕  ⇔ 𓉐 𓉻  ⇔ 𓊁 󴇙 󴇚 󴇛 󴇜  𓍷  
+𓃵 𛽤  ⇔ 𛻰 𛽽𛽾𛾕  ⇔ 𓉐 𓉻  ⇔ 𓊁 󴇙 󴇚 󴇛 󴇜  𓍷  
 𓃶 𜈒𜈳 ≈ 𜈟  𜈴𜈳𜈙  𛾢𛾣𛾤𛾥𛾦𛾧𛾨𛾩𛾪𛾫𛾬𛾭𛾮𛾯𛾰𛾱𛾲𜍙𜈒𜈓𜈔𜈕𜈖𜈗𜈘𜈙𜈚𜈛𜈜𜈝𜈞𜈟𜈠𜈡𜈢𜈣𜈤𜈥𜈦𒦵 𒦷 𒦸 𓃾 𓃒 𜊅·𜈒 ≈ 𜈡 𜊅  
 𓃶 𜈲·𜈒 ≈ 𜈟  scribal office similar to that represented by the stylus wielding caprids with long curved horns  
 𓃝 𓄅 𓎸 𓅱 𓀭 / 𓐪 𓐍 𓂧 𓏌 "Potter" ≠  𓅞 𓏏 𓏮 𓁟 Thoth god of writing  
@@ -352,7 +314,7 @@ by frequency 45 ⇨ 1
 𛿺 M218 (54), herder  
 𛷱 M056 (45), plow  => field area => seed-equivalent  
 𛷪 M054 (40), wi 𜐧 [[vir]] man  
-𜃁 M263 (36), 𜎽 ≈ 𜃁 ≈ 𓆛 ≈ 𒄩 ḫail (butt) fish-vessel  
+𜃁 M263 (36), 𜎽 ≈ 𜃁 ≈ 𓆛 ≈ 𒄩 ḫail (butt) fish-vessel  => 𛻃 𜃁 fisher
 𛸗 M066 (32)  
 
 𜌁   𛺹 𜌁 𛷪 𜌓  
@@ -430,8 +392,8 @@ Gunu means "young" or "goat" in sheep, see Gender
 # dotted gunu
 𛷶𛷻𛷽  
 𜈒𜈓 𜎟𜎞𜎜𜎝𛵉  
-𛸧𛸨   𒊩  (Dahl)  
-𛸔𛸕  
+𛸧𛸨   𒊩  (Dahl) female
+𛸔𛸕   𒊩 simplified (same statistics as 𛸧)
 𜊤𜊥  
 
 Gunu semantically unimportant(?) in  
@@ -543,6 +505,7 @@ number six itself has series!?
 
 sheep series  
 𜉨𜉾 combined sheep: 𜉮female + 𜊊 male in 𜈢  
+𜉮	M362  nanny goats (most valuable!) 𜉯	≈𜉮 𛵇  genitive?
 # .       𒤈𛵮𛵶𛶼𛸅𛸉 𜇶𛽲𛼫𜁑𛻀 𜁤 𜇈 𜇟𜊅 𜋝 𜋟
 𜉮𜊄𜉨𜊂𜉯𜉰𜉱𜉲𜉳𜉴𜉵𜉷𜉸𜉹𜉶𜉺𜉻𜉼𜉽𜊀𜉿𜊁𜊃  
 # 𛷶𛷀𛷂𛸅  𛹑 𛷰
@@ -703,7 +666,7 @@ M310 (𜇂)    12  33% boundary ⚠️
 # countables 𛴀 …
 𜄱   𛾢 𜅴 𜄱   𜂕 𜊰 𜄱  
 𛶥 !  
-𛵇  
+𛵇   in 𜉮	M362  nanny goats (most valuable!) 𜉯	≈𜉮 𛵇  genitive?
 𛶃, 𛵂 𛽹 𛶃  
 𛼙 𛼡 𛶃 𛶸 𛶵, 𛵅, 𜈇  (𛴓!) !?! tools?  
 𛾥 or implicit 𜄱  
@@ -730,6 +693,11 @@ M310 (𜇂)    12  33% boundary ⚠️
 𜈺 𜆡 𜌓 𜉇 𛹥 𛵅 𛿺 𜃁  𛴀  
 
 # ORDERS
+𜊩 vs 𜆾
+𜊀 𜃪 𛺉 𛵓 𛿃 𛹱 𜆾  
+𜉳 𜃫 𛺉 𛵓 𛿃 𛹱 𜆾 ...
+𜉳 𜃪/𜃫/𜃭/𜃱 /𜂧 𛺉/𛺄 𛵓 𛿃 𛹱 𜆾
+
 𛻳  … 𛼲  𛴀 𜊽  𛴀 𛹬  𛴀 𛽳 𛹽 𜃪  𛴀 𜃫  𛴀 𛺧 𜋾 𜅊  𛴆 𜁜  𛴆
 𜇼 1𛵇3 𛼲13
 𛵂 𛼲 𛴺 𛷪
@@ -737,6 +705,7 @@ M310 (𜇂)    12  33% boundary ⚠️
 𜊽  𛼲 * 2
 𛼲 𛷪𛴀  𜊣𛴀
 
+ 
 # distinct professions? phonetic?
 𜀻  
 𛿺 𜀻  
@@ -867,6 +836,7 @@ M310 (𜇂)    12  33% boundary ⚠️
 𜐩 kaʳ𜋒 ≈ 𜎺 hi hill  ⇔ 𓏘 𓌨 𓊖  
 
 ## rind
+herder
 𜒋 ri 𒊒 RU 𔗅 round missing? 𜂁𜂂𜂃𜂄𜂅𜂆𜂇𜂈𜂉  ⇔ 𜀽 ⇔ 𒌓𜌺𜌹𜌻 ra 𓇶 𓇳 ⇔ 𜌮  
 𜒋 𜒌 𜒍 𜒎 𜒐 ≈ 𜓕𛸬 𓄚 𜂉 𓃔 rind 𓂋 𓈖 𓇋 𓇋 𓃒 "calf"  𓆶 (rare) ⇔ 𜔃 𐠤 re  牛 󵋷 🐄  
 𜒋 𛸒  ri •rind-vieh 𓂋 𓈖 𓊪 𓅱 𓆶 𓏝 ren "young"  𓃶 𜂉 ⇔ 𓋹𓈖𓐍  
@@ -893,12 +863,14 @@ M310 (𜇂)    12  33% boundary ⚠️
 
 # animal (products)
 𜈲𜈳𜈴 horn 𒋛 si 𜒚 sa ≈ 𔒂 sar 𔒂 sú® “horn” ቀርን qarnu [[𓄏]] symbol of 𜈟 "house of ram?"  
+𒋰 𒯭 in 𜊊 𜌡 𜌠 𛹢 𛹛  ≈ 𓄋 𓄌  𒯜 horn
 𛺄 𛺣  cheese ( 𛺄 sheep 𛺣𛺉 goat ) 🧀 🧈🥛 𔖆 ≈ 𒢟 𒢠 𒢡 𒆨 ≠ Kessel  
 𛺄 𛺳 kaskh ≈ kak 𒆕 (yo)qurt yogurt   cheese kisim 𒆨  
 𜄉𜂧 "milk"  
 𜃪𜃬 "dairy" ... gunu goat / fermentation?  
 𜄉𜄍  ghee?   𒭶𒭷  🧈 𒉌𒋩  𒉌𒀖  𜓢 𜓵 𜎯 pot  𒉌𒉣  𒅔𒥇 𒥉 𒥊 oil  
-
+𜉯 𛿊  𛴀𛴀𛴀 ≈ 3 𛿊 of nanny goats 
+𜉴 𜇈  𛴀𛴀𛴀𛴀𛴀𛴀 #  𜇈  of 6 nanny goats   or 6 𜇈  of nanny goats 
 
 # cow vessels and products
 
@@ -998,7 +970,8 @@ KAK Kage
 
 𛻗𛻍𛻎𛻌𛻏𛻐𛻑𛻒𛻓𛻔𛻕𛻖 ≠ 𒢆 𒤜  
 𛻀𛻁𛻂 ≈ 𒩣 𒩤 𒩥 𒩦 ≈ 𓌕 𓉻 𓌇  
-𛻃𛻄𛻅𛻆𛻇𛻈𛻉𛻊 lu 𒣤 ≈ 𒇽 ≈ 𛻃𛻅  ≈ 𓀂 𓀁 person suffix  𛻃 𛵓  𛻃𛿺𛹜   herder of 𛵓 / 𛹜  𓀭 𓀸 𓀜  
+𛻃𛻄𛻅𛻆𛻇𛻈𛻊𛻉 lu 𒣤 ≈ 𒇽 ≈ 𛻃𛻅  ≈ 𓀂 𓀁 person suffix  𛻃 𛵓  𛻃𛿺𛹜   herder of 𛵓 / 𛹜  𓀭 𓀸 𓀜  
+𜂁 𜂂 𜂃 𜂄 𜂅 𜂆 𜂇 𜂈 𜂉  𛻈 𜂁 
 
 󵁰≠  ≠󵄴冎骨 ≠  bone 𛻇  
 
@@ -1735,7 +1708,7 @@ Already highly abstract, ligatured & numeric continuum
 𛽑	M155  
 𛽒	M155∼f  
 𛽓	M156  
-𛽔	M157  
+𛽔	M157   𓉐 ≈ 𒌷 ≈ 𓊖
 𛽕	M157+M029	𛽔 𛵷  
 𛽖	M157+M057	𛽔 𛷶  
 𛽗	M157+M059	𛽔 𛸅  
@@ -1816,8 +1789,8 @@ Already highly abstract, ligatured & numeric continuum
 𛾢	M195  
 𛾣	M195+M038	𛾢 𛶡  
 𛾤	M195+M038∼a	𛾢 𛶡  
-𛾥	M195+M057	𛾢 𛷶  
-𛾦	M195+M057∼a4	𛾢 𛷻  
+𛾥	M195+M057	𛾢 𛷶    𒀭𒍝𒀭 / 𒀭𒊓𒀭𒆠 Anshan?
+𛾦	M195+M057∼a4	𛾢 𛷻   ≈
 𛾧	M195∼a 	𛾢 𛷀  
 𛾨	M195∼b  
 𛾩	M195∼c 	𛾢𛵴𜍓  
@@ -2045,7 +2018,7 @@ Already highly abstract, ligatured & numeric continuum
 𜂇	M251∼h  
 𜂈	M251∼i  
 𜂉	M251∼m  
-𜂊	M252  
+𜂊	M252   	𒋓 𒋤 sir  𜂊 𒈧  𓋹 𒉣𒄭
 𜂋	M252∼a  
 𜂌	M252∼h  
 𜂍	M252∼i  
@@ -2478,7 +2451,7 @@ Already highly abstract, ligatured & numeric continuum
 𜈸	M343∼h  
 𜈹	M343∼h+M353	𜈸 𜉟  
 𜈺	M343∼h+M354	𜈸 𜉠  
-𜈻	M344  
+𜈻	M344  not numeric, start of words in one tablet about 𜈙 𛺹 , 𛼔 𛺹 
 𜈼	M344∼d  
 𜈽	M346  
 𜈾	M346∼1  
@@ -2699,8 +2672,8 @@ Already highly abstract, ligatured & numeric continuum
 𜌕	M390  
 𜌖	M390+N14	𜌕 𛴆  
 𜌗	M391  
-𜌘	M393∼a  
-𜌙	M393∼b  
+𜌘	M393∼a  𓊎
+𜌙	M393∼b  𓊎
 𜌚	M393∼e  
 𜌛	M393∼f  
 𜌜	M393∼fa  

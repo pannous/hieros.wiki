@@ -1,4 +1,4 @@
-see [[KUR]]  
+𒆳 see [[KUR]]  
 [[𒆳]] KUR  
 [𓈍](𓈍) ⲕⲁϩⲓ ground  
 [𓂓](𓂓)  

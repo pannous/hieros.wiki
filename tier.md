@@ -19,6 +19,8 @@
 
 𒁰 ⇔ 𒄊 ⇔ 𒊊 󳧖 𓃬 𓃮  
 
+𒀲𒎌 anše.mes ≈ 𒈧𒀲 mas.anše "animals"
+
 𜧖 𜧗 𜧘 𜧙 𜧚 𜧛 𜧜 𜧝 𜧞 𜧞 tail @ [[taur]]  
 
 𒁲 DI ≈ drome in dromedar 🐫 𒁲𒁉𒀉	ti-bi-id тибе tibe > deve "camel"(toe)  
