@@ -2,7 +2,7 @@
 󲀅 󲏓 󲃧 󲍘 󲊚 󲈟 󲀇 󲈓 󲃦 𐙀 𐁙 !  
 𒧉󵑒󺍒 
 
-𓂝 𓈖 𓁹 | eyeⁿ | عيون ayn עין ʿáyin עינא 眼 yǎn  
+𓂝 𓈖 𓁹 | eyeⁿ | عيون ayn עין ʿáyin עינא 眼 yǎn  oο omicron ≠ ω 
 
 [[𓁹]] ojú @ Yoruba, Niger <> ẹyin [[𓆇]]
 [[𓁹]] aja- (to make) [Hittite aia-]  

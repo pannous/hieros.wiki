@@ -5,3 +5,5 @@
 𒅋 IL > 𒀧 IL  
 
 𒀭 ILum ILim ilû ili god(s)  
+
+𒀭𒀀𒇳𒊬  A.LA₂.ŠAR [[Il]] •Al'Ašar Aššur

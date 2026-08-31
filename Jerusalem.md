@@ -1,6 +1,8 @@
 "Hierosolyma" in Latin  
 "Rušalim/Urusalim" on ancient Egyptian tablets (19th/1330BC) probably meaning "City of Shalem" Ūrsālim (أْوْرْسَـالِـم)  
 
+𒌨𒊓𒇷𒅎𒈬 Jerusalem 𒌨 Jeru ≈ 𒌷 ᶜURU 𓊖
+
 Hiero = Old/holy/temple < [Kur](𓊖)/Uru  
 Salem = Salomon/peace/[secure](https://en.wikipedia.org/wiki/%C5%A0-L-M)/healthy/whole/well/Shalim:  
 Salim: god of dusk vs Shahar: god of the dawn.  

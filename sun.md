@@ -1,4 +1,4 @@
-[[𓇳]] 𓇶 ☉ ☀ ☼ 🌞  
+[[𓇳]] 𓇶 ☉ ☀ ☼ 🌞    𓏏 𓈍  𴄊 󴂩 dawn 𓈏 𒭿
 𓇳 󴃯 󴃱 󴃰 𒌓 proto-cuneiform 𒌗 󴢓 𓇺 𒡂
 𓇳 *RA* árì 𓇳 rad 🔴 < Xander > Sandra > SunRay > SaRah  
 𒄭 ḫi 𜎼 hu 𜑯 ḫi •HEL 𜏇ˢho ˢhelio < 𜑩𜑪𜑭 solar 𒌓 salah šara₉ < šure 𓆄 𓅱 𓇳 

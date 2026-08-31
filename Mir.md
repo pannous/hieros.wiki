@@ -6,6 +6,8 @@
 [[𐘱]] @ Mars 𐀀𐀩𐘱 	ᵐa-re-ja Mars	αρεία	Άρης	divine epithet  
 𓅓 𓂋 mayor მმართველი mmartveli  
 
+𓂝 𓈖 𓁹 | eyeⁿ | عيون ayn עין ʿáyin עינא 眼 yǎn  oο oMICROn ≠ ω 
+
 𓁹 𓂋 𓄿 mira ⇔  
 𓌻 𓂋 𓏏 𓏮 𓁹 𓁹 | eyes | μάτια mátia mirati [[2]] [[moyer]] !  
 𓌻 𓂋 𓏏 𓏮 𓁹 𓁹 | eyes | amurtu ≈ īmurūšuma 𒄿 𒈬 𒊒 𒋗 𒈠  

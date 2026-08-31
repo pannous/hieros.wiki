@@ -21,18 +21,18 @@ F ϝ digamma: enough => enaϝ ϑβ  𐀣 γκϝέ.si.le.u = basileus !
 φ qv! φή Queen vs φός Qvons⇔Kon/Gon!  
 γ gh vs ɣ sh:"J" marge ! γράμμ=schreibm  
 μ γράμμ=schreibm [ambi!]  
-χ ᵗch>gh>kh! ⇔ νήχ>nagar/nadar<naut:swim χ<tur/kur! TC! צ tc tz ts ⇔ sz ज़  
-ξ cr ह<ḫξ<hr<𓎛 curly Hair  
+χ ᵗch>gh>kh! ⇔ νήχ>nagar/nadar < naut:swim χ < tur/kur! TC! צ tc tz ts ⇔ sz ज़  
+ξ cr ह < ḫξ < hr < 𓎛 curly Hair  
 и letter Tsan и ∼ ZN  
-λ ɽ/ר/l/ƪ lip<𓂋 lamda ल !  
+λ ɽ/ר/l/ƪ lip < 𓂋 lamda ल !  
 ύ lύ    apο.layv=leave lay lee legen  
-η ∼ ə ∼ on ∼ ον !!! < ONT/END !  
-η ħ hηᵎᵗ αἰ'σχύνη = Schand' החת H<ʾ<D/G! change **  
-α ᵖaᵈ al.pha < der.pater  μηνία=Mond...  
-υ vuy << feuil x 'why' zet wind 𓈖𓆑𓏏𓊡𓏲  nauvis nauwind  
+η ∼ ə ∼ on ∼ ον !!!  <  ONT/END !  
+η ħ hηᵎᵗ αἰ'σχύνη = Schand' החת H < ʾ < D/G! change **  
+α ᵖaᵈ al.pha  <  der.pater  μηνία=Mond...  
+υ vuy  <  <  feuil x 'why' zet wind 𓈖𓆑𓏏𓊡𓏲  nauvis nauwind  
 νφnt = vent: wind = ων[d] ++ vs ἄνεμ 'anem'ﬀ  
 νφ=v νβ=b νπ=b μπλε=blue  μπεγ=beige ...  
--thlon = -θλον -θλη !  Slavic: *-dlo* < *-dʰlom* or *-tlom*  ⇔ -bulum -bula (by anaptyxis)  
+-thlon = -θλον -θλη !  Slavic: *-dlo*  <  *-dʰlom* or *-tlom*  ⇔ -bulum -bula (by anaptyxis)  
 
 al pha be ta gaᵐᵃ  delta 
 𐦀   𐦆  𐦇 𐦘  𐦗  𐦝 𐦁 𐦁

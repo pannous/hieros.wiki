@@ -333,8 +333,9 @@ Simplification of the gunu variants 𜐕 𜐔, 𜑤 𜑥 may suggest a 𒉺 P co
 
 # indentified cluster confusion continuum
 𜐂 [allographs](https://hatamti-elam.uliege.be/sign/10)
-I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 
-𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 𜒣  𒐊 𒍝 Y:Z 𒄿 𒍝 Y:Z  𐎡:𐏀 I:Z  
+I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI?  𒉌 Ì 𛻛 𛸗 𒉌 NI resolved: 𜒂 𜒅 in
+𜐈 𜐇 𜐌 𜐎 ZE 𒉌 ZAL 𒌇 𜐍 𜒨 Z 𜒣  𒐊 𒍝 Y:Z 𒄿 𒍝 Y:Z  𐎡:𐏀 I:Z   
+𜓿 𜐈 in 𜒂 𜒅 𜒉 𜒇 𜒄 𜒇 𜒆 𒅔 /in/ <>  𜒈 𜒃 𜒁 <>𜏊 𜏋 𜒊 𜓠  
 𜏹 𜏺  
 W:B:P 𜐛 𜐜 𜐝 𜐞 𜐟 𜐠 𜐡 𜐢 𜐣 𜐤 𜐥 𜐦 𜐧 𜐨  
 W? 𜓐 𜐝 𜐛 𜓚 𜑐 𜒇 woman female feminine  

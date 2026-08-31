@@ -20,7 +20,7 @@ https://exceptnull.github.io/indus-character-map/
 
           |  𓃒  
           | 馬 马  𓃗 𓃘  mare mule maya  
-                         | 𓏠 𓈖 𓃒  ≈ 󱁕 𔒁 𔑾 ᵍmiⁿ 𜑊 𜑎 牛 ᵍniú  par ?  
+                         | 𓏠 𓈖 𓃒  ≈ 󱁕 𔒁 𔑾 ᵍmiⁿ 𜑊 𜑎 𛿩𛶺  牛 ᵍniú  par ?  
                         | 鳥 鸟 | 𓃠 󳥫?   与 ma,mouse,matta elephant  
             |  𔒗 li₃/lìᵍ •leg 𔒖 LIₓ 𓄙 REgel    Rhein 𑀍	L  𑀎	LL	𑀉	U	𑀑	O	𑀒	AU	 𑀊	UU  
               | ⲣⲁⲙⲓ  

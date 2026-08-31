@@ -13,3 +13,4 @@ names for cheese:
 ϩⲁⲗⲱⲙ halōm ⇔ ϩⲁⲗⲙⲓ slime, dung ⇔ serum, sīr  
 ϩⲁⲗⲱⲙ halōm ⇔ halab : half&half kalb [kuhlab](milk) ⇔ 酪 lào 乾酪 干酪 gānlào 乳酪 rǔlào 奶酪 nǎilào  
 
+𒉌 ≈ 𜄉 ≈ 𒥆  in 𒉌𒋩  𒉌𒀖  𒉌𒉣 ghee 𜄍  🧈  𒆕 kak kaskh  𛺄 𛺳 🧀 cheese

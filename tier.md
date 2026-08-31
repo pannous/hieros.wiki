@@ -19,7 +19,7 @@
 
 𒁰 ⇔ 𒄊 ⇔ 𒊊 󳧖 𓃬 𓃮  
 
-𒀲𒎌 anše.mes ≈ 𒈧𒀲 mas.anše "animals"
+𒀲 𒎌 anše.mes ≈ 𒈧𒀲 mas.anše "animals"
 
 𜧖 𜧗 𜧘 𜧙 𜧚 𜧛 𜧜 𜧝 𜧞 𜧞 tail @ [[taur]]  
 

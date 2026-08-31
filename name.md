@@ -32,6 +32,8 @@
 
 𓂋 𓈖  ism (latin os + mn ) *šim-* Proto-Afroasiatic *sim-* "name" [[semit]]  
 
+זֵכֶר zēkher  𒍨𒊒  zik-ru  name @ scribe
+
 און גאָט האָט גערופֿן דעם אױסשפּרײט הימל.  
 Un Got hot gerufn dem aysshprajtˢ himl.  
 „Gott nannte das Gewölbe ‘Himmel’.“  
@@ -40,11 +42,11 @@ Un Got hot gerufn dem aysshprajtˢ himl.
 𒅆𒈬 ⁿlim-mu name, call, eponym  
 
 
-# ʳomen  
+# ʳomen
 𓂋 𓏠 𓈖 𓂢 | shoulder | rgmn [[rück]] [[main]] ≈ firm-back ⇔ 𓋴 𓏠 𓈖 𓏌 𓍖 𓏥 / 𓈖 | support :  
 𓂋 𓏠 𓈖 𓂢 | shoulder | rgmn [[rück]] [[manu]] Cushitic -man- “strong” ’omen “support” ☑  
 
-# sumero  
+# sumero
 𓋴 𓅓 𓇋 | report, announce | #smj | Ar. سَمَّى sammā "to name, announce"; שָׁמַע šāmaʿ "to hear (report)"  𓋴𓅓𓂸𓏏𓄔  
 
 𒉆 SIM 𒋳 šumma ᶴomen, sign ∼ sigma σῆμα sêma σημάδι simádi šīmtum οιωνός 𒄑𒁍 ĝiškim ≈ 𒄑𒁶𒈬  
@@ -52,7 +54,7 @@ Un Got hot gerufn dem aysshprajtˢ himl.
 𒈬𒅗𒊐𒀀  sumi ka-rab-a  
 𒈬𒅗𒊐𒀀  Thy great name  
 
-# The honorary conventions to add 𓇳 behind the name was not recorded by Greeks:  
+# The honorary conventions to add 𓇳 behind the name was not recorded by Greeks:
 𓊽 ˢtojdh in 𓇳𓊽𓆑 Ῥατοίσης Rá-toises Rhatoisēs Radjedef 𓇳𓊽𓆑 Djed-f-re Djedefre (modern)  
 
 𒉆 NAM name™ "determined order; will, testament; fate, destiny" nomen es'omen  
@@ -82,7 +84,7 @@ nominate him!
 𒅗 ᵠinim phoneme 𒂊𒉈𒉘	ᵠe-ne-eg₃	word, matter (of affairs)	⇔ pheme fame  
 
 
-# reign ⇔ name ⇔ year  
+# reign ⇔ name ⇔ year
 𓂋 𓈖 𓊪 ⲣⲟⲙⲡⲓ 𓆵 𓆶 ⇔ 𒈬 MU months, name, year, [[season]] 𒊑 demotic  rnpt  
 𓂋 𓈖 𓊪 𓅱 𓆴 𓀔 renew  
 𓆵 𓆶, 𓇋 𓆵 𓇳 , 𓏏 𓂋 𓇋 𓆵 𓇳, 𓈖 𓂋 𓇋 𓆵 𓇳, 𓂋 𓈖 𓊪 𓅱 𓆴 𓀔, 𓆶, 𓆳 regnal year ⲗⲁⲙⲡⲓ  
@@ -138,7 +140,7 @@ Sumero means número
 𓏠 𓈖 𓏛 𓀀 | someone, so-and-so | man "one"; man; PIE *man-* "man, person"  
 
 
-# FAME  
+# FAME
 There are hundreds of euphemism for this 𓂸 delicate object.  
 
 𒈬 MU wood 木	 mù [[𓄟]] ⇔  
@@ -151,7 +153,7 @@ There are hundreds of euphemism for this 𓂸 delicate object.
 𒊏𒈠𒉌 ra-ma-ni  
 𒊏𒈠𒉌 reknown, own   (𒉺𒊏𒊍 part/district) ⇔ [[nome]]  
 
-# Names  
+# Names
 Names with Egyptian origins  
 𓌸 𓂋 Maria Amir  
 𓌸 𓂋 𓏏 Murat  

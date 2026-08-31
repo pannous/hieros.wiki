@@ -17,6 +17,7 @@
 
 𒄃 GIB चाप cāpaʷ "bow"  
 
+𓌔 𓏏 𓏤 𓆱  <> 𒋡𒀸𒌅 ḳa-ašᵃtu qešet קֶשֶׁת "bow"
 
 [[𒉼]] PAN	in tilPanu 𒌀𒉺𒉡 til-pa-nu “bow” < ⲫⲓϯ phoi™ 𓌔 𓏏 𓏤 𓆱  
 𓌔 𓏏 𓏤 𓆱  τόξον Tocharian  

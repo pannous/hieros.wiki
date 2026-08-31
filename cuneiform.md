@@ -4,6 +4,8 @@ https://oracc.museum.upenn.edu/
 https://build-oracc.museum.upenn.edu/projectlist.html  
 https://cdli.mpiwg-berlin.mpg.de (broken links)  
 
+https://files.pannous.com/cuneiform/ Cuneiform signs across 11 fonts
+
 7500 to 3500 BC over 8,000 clay tokens from across the Near East were symbols of multiple shapes used to count, store, and communicate economic data in preliterate oral cultures.
 Denise Schmandt-Besserat of University of Texas at Austin crucial insight is that the token system was already performing **monetary** functions — accounting, debt tracking, and wealth storage — millennia before writing existed.
 

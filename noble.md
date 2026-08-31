@@ -26,6 +26,8 @@
 𓋴 𓇋 𓎛 𓃶  esahi exalted  
 𓋴 𓇋 𓎛 𓃶  SAG-ḪUN ˢḪUN schön [[𓄤]] fair ⇔ 𒈧 maš₂  
 𓋴 𓇋 𓎛 𓃶  noble, [[good]] ≈ [[goat]] 贵族 guìzú “noble”  
+𓋴 𓇋 𓎛 𓃶  soy noble => soylu 𒇽 nobleman   [[al]] ـلی ـلو -lı, -li, -lu, -lü from Turkic -lig [[ler]]  
+
 
 𒆗;𒊷;𒅆;𒆂;𒅊	sag₈;sag₉;sag₁₀;šeg₁₀;sag₁₂	sag	good, sweet, beautiful; goodness, good (thing)	
 

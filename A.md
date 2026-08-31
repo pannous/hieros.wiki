@@ -12,6 +12,9 @@
 [[𓌹]] 𓌸 𓌻 amore  
 
 
+"ʿ" There once was more:  see  𒂊 ʰeʿ  𒊒 RUʿ
+
+
 a- 𐀀 a 𐀁 e 𐀂 i 𐀃 o 𐀄 u  
 
 a'… [[ge]]…  

@@ -25,6 +25,7 @@ Tor תרעא tar‘ā դուռ duṙ  দুৱাৰ duar ဒွာရ dwara ד
 󴇚 󴇛 󴇜 󴇙 󴇝 󴇞 󴊆 󴊇 󴊈 󴊉 󴫇 󴊊 󴊃 𓊁 𒞀 𒞁 𒞂 𒞃 𒞄 :
 [[𒊓]] [[𒂍]] [[𒆍]] [[𒁖]] [[𒂊]] 𒂍 𒒩 𒒪 𒂓 𒂎 𒂏 𒂐 𒂑 𒂒 [[𒂡]] [[𒆟]] "house" of ...
 
+𒊑 di₅ dalᵉ Diele 𒊑𒌅 	dalᵉtu דֶּלֶת delet 	"door™"
 
 𓂋 𓅱 𓂧 𓌗 𓉐 | tomb-shaft |  
 

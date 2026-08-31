@@ -10,6 +10,8 @@
 
 𒈤 maḫ "great" > 𒎏𒀠𒈤 nin al-maḫᵃˡ "the lady is great" <> [megalo](mega)
 
+𒇽  ـلی -lı, -li, -lu, -lü from ـلو (-lı, -li, -lu, -lü), from Proto-Turkic -lig [[ler]]  Tokatlı “[a person] from Tokat”
+
 ⲁⲗ / ⲁⲗⲁ al- à'la see (greek) [[coptic]]
 
 The semitic prefix and suffix al is very recognizable  

@@ -74,3 +74,5 @@ recorded on this inscribed object
 
 𒅆𒆍𒋾 si₃kit-ti ≈ sculpture
 𒅆𒆍𒋫 si-kit-ta ≈ sculpture
+
+זֵכֶר zēkher  𒍨𒊒  zik-ru  name @ scribe

@@ -1,13 +1,13 @@
 𒂊 𒂍
-e < w < v vowel  
-e < [[𓍢]] [𓏲](𓏲) •wound [[و]] wāw  
-e ⇔ Ə Schwa :  
+ʰe < w < v vowel  
+ʰe < [[𓍢]] [𓏲](𓏲) •wound [[و]] wāw  
+ʰe ⇔ Ə Schwa :  
 ε < [[∑]]  
 E < [[∑]]  
 ẽ  
 
 𐀁  
-𒂊 Eⁿ Eᶥᵐ 𒂊 EF  
+𒂊 ʰEⁿ ʰEᶥᵐ 𒂊 EF  
 𒂍 É E₂ #bî  
 
 end < Wende < •vnt < finito  

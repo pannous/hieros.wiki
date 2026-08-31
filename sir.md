@@ -2,6 +2,14 @@
 
 𒊹	 šar₂ 𓁨  
 
+[[𒉪]] šer sir "lord"  
+[[𒋓]] ŠIR ≈  
+[[𒁍]] SÍR 𓋴 𓂋 𓏮 𓃱 "great"  
+[[𒋤]] ⇔ [[𒈲]] serpent  
+[[𒂔]] zir  
+[[𒊕]]𒀸 SAĜʳ ᶻSieger 𓋴 𓇋 𓎛 𓃶 "noble" 𒉌𒍝𒀠 zal  
+
+
 𒀭𒌋𒌋 𒀭𒉽 Azur Mazda see Mars ≈ 𜑰𜎐𜎅 Šimut 𒀭♂ •Sir Martʰ  
 
 [[𓇓]] shar < zar < Zeuger < 𓊃 𓇋 𓀀 #zikarīm "begetter"
@@ -32,12 +40,6 @@
 
 𐚵 𐘞𐙕 SA·RI ≈ 𐘀𐙕 DA·RI sir 𐀪 𜗚 𜗖 vir hero guard ?  
 
-[[𒉪]] šer sir "lord"  
-[[𒋓]] ŠIR ≈  
-[[𒁍]] SÍR 𓋴 𓂋 𓏮 𓃱 "great"  
-[[𒋤]] ⇔ [[𒈲]] serpent  
-[[𒂔]] zir  
-[[𒊕]]𒀸 SAĜʳ ᶻSieger 𓋴 𓇋 𓎛 𓃶 "noble" 𒉌𒍝𒀠 zal  
 
 𒍣𒊒𒌝 ṣi-ru-um exalted  
 

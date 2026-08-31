@@ -2,6 +2,7 @@
 𒁍𒁍𒄿 palm : ration 𓂩  
 
 [𓂩](𓂩) 𓊏 𓊪 𓇹 | palm (of hand) | 手 shǒu-palm ⇔ spathe :  
+[[𓂧]] χειρό 𓂩 󲀏  ≈ kaph kāp	palm (of a hand) 𒋡 ka₄, qa 𐤊 𐡊 𐡪 𐢎 𐢏 𐣪 𐩫 𐫐 𐭊 𐭪 𐮉 𐼋 𐼸 𐽷 𐾻 𐿪  ٠ כ ך	ܟ	ﻙ	ከ		
 
 𓇜 𓏏 | date-palm | ϫⲁⲫⲁⲧ / ⲃⲏⲧ balahim palm-of-dates  
 
