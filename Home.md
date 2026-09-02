@@ -1,6 +1,6 @@
-## Traces of Old Egyptian in Eurasian languages
+## Traces of Old Egyptian in Eurasian languages  
 
-### 𓉔 Historical Context
+### 𓉔 Historical Context  
 
 𐀂𐀋𐀫 ʰi-je-ro ἱερό- hieró- holy, sacred, priestly  
 
@@ -55,7 +55,7 @@ Varna King, Romania ∼4000BC [R1b-V88](PIE)
 Only recently has the Caucasian [Maykop culture](https://en.wikipedia.org/wiki/Maykop_culture) been redated to begin about 4000BC. As it contains more gold and artifacts from Sumer than the rest of the whole Mesopotamia, its central position in the formation of urbanization becomes more and more evident. Their [kurgan](https://en.wikipedia.org/wiki/Kurgan) mounds, some still reaching over 50 meters in height, can be seen as predecessors of Egyptian, [Iranian](https://en.wikipedia.org/wiki/Tepe_Sialk) and [Peruvian pyramids](https://de.wikipedia.org/wiki/Caral), which appeared some thousand years later. The Maykop culture united two genetically distinguishable clusters which may have given rise to a Sprachbund.  
 
 
-# Inventions
+# Inventions  
 
 Central to the [Kurgan Copper Revolution](https://www.academia.edu/14001057/Kurgan_Copper_Revolution) was a bag of [inventions](inventions), including metallurgy, brewing, proto-writing, kingship and the **sail** boat, which became a cult object in the [Ubaid period](https://en.wikipedia.org/wiki/Ubaid_period) - 3800BC. The first **carts** pulled by bulls (only later by donkeys and horses) appeared about the same time. Trade exploded in the so called [secondary products revolution](https://en.wikipedia.org/wiki/Secondary_products_revolution): Industrial milk, wool wheel and wine production, the first leather shoes in Europe and Armenia… This earth-transforming metamorphosis reached Egypt comparatively late, in the 4th millennium, though one of its hallmarks, [industrial brewing](https://www.researchgate.net/publication/298191529_City_of_the_hawk_-_From_ancient_breweries_to_the_earliest_mummies_excavations_at_Hierakonpolis_are_rewriting_the_origins_of_Egyptian_civilization), can be found as early as 3700BC. Still, this new dramatic wave reached remote [China](china) a thousand years later; the real push there came with the [Seima-Turbino_phenomenon](https://en.wikipedia.org/wiki/Seima-Turbino_phenomenon) and chariots after 2000BC.  
 
@@ -85,7 +85,7 @@ If nothing else, the little introduction above demonstrates how well the world w
 
 Here, we investigate how deeply the roots go and how the Egyptian system, its [cosmology](cosmos) and language are intertwined with our own:  
 
-# Hieroglyphics and Alphabets
+# Hieroglyphics and Alphabets  
 
 The Egyptian Hieroglyphic writing system started as an extended [syllabary](https://en.wikipedia.org/wiki/Syllabary) but soon converged to a rather small set of frequent signs and sounds plus [determinants](Determinants) (like [𓈉](𓈉) for land).  
 
@@ -95,7 +95,7 @@ Babylon is written [𓃀](𓃀)[𓃀](𓃀)[𓂋](𓂋)[𓏤](𓏤)[𓈉](𓈉) 
 
 Using the conventional Egyptian [alphabet](Alphabet) in its late form, which is preserved to us by comparisons with the derived Coptic and demotic languages, as well as comparisons to Greek and Semitic languages.  
 
-# The Egyptian [[Alphabet]]
+# The Egyptian [[Alphabet]]  
 
 Open collection of most frequent signs  
 
@@ -124,8 +124,8 @@ Q|[𓏘](𓏘)|kurgan
 R|[𓂋](𓂋)|rim  
 S|[𓋴](𓋴)|sit  
 T|[𓏏](𓏏)|tell 𓏏𓏏tit  
-U|[𓅱](𓅱)[𓍢](𓍢)𓏲|wren
-V|[𓆑](𓆑)|viper
+U|[𓅱](𓅱)[𓍢](𓍢)𓏲|wren  
+V|[𓆑](𓆑)|viper  
 W|[𓅳](𓅳)|wren  
 X|[𓎛](𓎛)|helix  
 Y|[𓏭](𓏭)|𓇌ee  
@@ -137,7 +137,7 @@ With this alphabet, which linguists deciphered 200 years ago, and which received
 
 One similar word might be coincidence, especially one with so few syllables, but whole clusters of words hint at connections which need renewed investigation:  
 
-# [[preserved]] roots
+# [[preserved]] roots  
 
 We subscribe to the [idea](Eurasian) that central words of frequent use and large semantic clusters have a much lower probability of mutating than other words, similar to ultra-conserved genes. Especially if they are codefied as those words that had a glyph of their own.  
 
@@ -161,7 +161,7 @@ Since the vocalization of Egyptian linguistic material from pre-Coptic times is 
 
 Even the pronunciation of some characters as vowels, which in the vast majority of cases lacks authenticity, was not sufficient to ensure that, for example, only those phonetic sequences would occur in the transcription that could have been used effortlessly by scholars of Romanesque, Slavic, Semitic or Germanic tongues.  
 
-# Order in chaos
+# Order in chaos  
 
 Sumerian / Akkadian cuneiform is notorious for having sometimes half a dozen reconstructed and assumed readings for a single sign. Fortunately, in Egypt, there are fewer signs with ambiguous readings, which makes interpretation much less arbitrary, and much less error-prone.  
 

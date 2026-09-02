@@ -1,4 +1,4 @@
-𒂊 𒂍
+𒂊 𒂍  
 ʰe < w < v vowel  
 ʰe < [[𓍢]] [𓏲](𓏲) •wound [[و]] wāw  
 ʰe ⇔ Ə Schwa :  

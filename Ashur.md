@@ -1,21 +1,21 @@
-# Ashur Assur ⇔ [[Shar]] & 𒀭𒅖𒋻 iš-tar Ishtar
+# Ashur Assur ⇔ [[Shar]] & 𒀭𒅖𒋻 iš-tar Ishtar  
 
 𒀭 ≈ 𒐀𒁹  
-𒀭𒊹 ≈ 𒐀𒁹𒎗 Aššur 𒎗
+𒀭𒊹 ≈ 𒐀𒁹𒎗 Aššur 𒎗  
 𒀭𒊹 ≈ 𒐀𒐼 Aššur ⇔  𒃻 šá 𒀸𒐼 ≈ 𒋩 𒉻 šar Ašur 𒀭𒊹 Aštar 𓇼 [[Ishtar]]  
 𒀭𒊹 ≈ 𒀸𒋩 Assur  
 
-𒀭𒀀𒇳𒊬  A.LA₂.ŠAR [[Il]] •Al'Ašar Aššur
+𒀭𒀀𒇳𒊬  A.LA₂.ŠAR [[Il]] •Al'Ašar Aššur  
 
 𒁹 dašer 10 ᵈašur עֲסַר ʿăsar עַסְרָא ʿasrā  
 𒁹 dasher 10 ᵈassur ዐሥር ʿäśśər  ⇔ 𒀭𒁹 ᵈ[[Ashur]]  
 
 𒀸𒋩𒆠 Aššūr “Assur” 𒋩 𒀸𒃻 𒀸𒐼  𒐀𒐼 𒐀𒃻  
 
-# 𓂀
+# 𓂀  
 𐘱𐘞   JA-SA Yasser Yasir 𐘇𐘞𐘞𐘴𐙱 A-SA-SA-RA Ashur 𓂀 Osiris 𓁹 𓊩 because of 𐘱 eye 'secret, bound'  
 
-# Syria Assyria
+# Syria Assyria  
 Subartu Azuḥinum  
 Subaria Assurinum  
 

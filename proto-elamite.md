@@ -1,6 +1,6 @@
 See [[Elamite]]  
-Derived from tokens and numeric tablets (which are only found in Uruk, Susa and Godin), WIDE SPREAD!
-Already highly abstract, ligatured & numeric continuum (or just stylistic?)
+Derived from tokens and numeric tablets (which are only found in Uruk, Susa and Godin), WIDE SPREAD!  
+Already highly abstract, ligatured & numeric continuum (or just stylistic?)  
 𛵭𛵮𛵯𛵰𛵱𛵲𛵳𛵴𛵵𛵶𛵷𛵸𛵹𛵺𛵻𛵽𛵾𛵿𛶀𛶁𛶂𛵼𛶃𛶄𛶅𛶆𛶇𛶈𛶉𛶊𛶋𛶌𛶍𜍀𛶎𛶏𛶐𛶑𛶒𛶓𛶔𛶕𛶖𛶗𛶘𛶙𛶚𛶛𛶜𛶝𛶞𛶟𛶠𛶡𛶢𛶣𛶤𛶥𛶦𛶧𛶨𛶩𛶪𛶫𛶬𛶭𛶮𛶯𛶰𛶱𛶲𛶳𛶴𛶵𛶶𛶷𛶸𛶹𛶺𛶻𛶼𛶽𛶾𛶿𛷀𛷁𛷂𛷃𛷄𛷅𛷑𛷒𛷓𛷔𛷕𛷖𛷗𛷘 𛷊𛷋𛷌𛷍𛷎𛷏𜍖𛷐𛷙𛷚𛷛𛷜𛷝𛷞𛷟𛷠𛷡𛷢𛷣𛷤𛷥𛷦𛷧𛷨𛷩𛷪𛷫𛷬𛷭𛷮𛷯𛷰𛷆𛷇𛷈𛷉𛷱𛷲𛷳𛷴𛷵𛷶𛷷𛷸𛷹𛷺𛷻𛷼𛷽𛷾𛷿𛸀𛸁𛸂𛸃𛸄𛸅𛸆𛸇𛸈𛸉𛸊𛸋𛸌𛸍𛸎𛸏𛸐𛸑𛸒𛸓𛸗𛸘𛸙𛸚𛸛𛸜𛸝𛸞𛸟𛸠𛸡𛸢𛸣𛸤𛸥𛸦𛸔𛸕𛸖𜊤𜊥𛸧𛸨𛸩𛸪𛸫𛸬𛸭𛸮𛸯𛸰𛸱𛸲𛸳𛸴𛸵𛸶𛸷𛸸𛸹𛸺𛸻𛸼𛸽𛸾𛸿𛹀𛹁𛹂𛹃𛹄𛹅𛹆𛹇𛹈𛹉𛹊𛹋𛹌𛹍𛹎𛹏𛹐𛹑𛹒𛹓𛹔𛹕𛹖𛹗𛹘𛹙𛹚𛹢𛹜𛹝𛹞𛹟𛹠𛹡𛹣𜍡𛹛𛹤𛹥𛹦𛹧𛹨𛹩𛹪𛹫𛹬𛹭𛹮𛹯𛹰𛹱𛹲𛹳𛹴𛹵𛹶𛹷𛹸𛹹𛹺𛹻𛹼𛹽𛹾𛹿𛺀𛺁𛺂𛺃𛺄𛺅𛺆𛺇𛺈𛺉𛺋𛺊𛺌𛺍𛺎𛺏𛺐𛺑𛺒𛺓𛺔𛺕𛺖𛺗𛺘𛺙𛺚𛺛𛺜𛺝𛺞𛺟𛺠𛺡𛺢𛺣𛺤𛺥𛺦𛺧𛺨𛺩𛺪𛺫𛺬𛺭𛺮𛺯𛺰𛺱𛺲𛺳𛺴𛺵𛺶𛻋𛺷𛺸𛺹𛺺𛺻𛺼𛺽𛺾𛺿𛻀𛻁𛻂𛻃𛻄𛻅𛻆𛻇𛻈𛻉𛻊𛻌𛻍𛻎𛻏𛻐𛻑𛻒𛻓𛻔𛻕𛻖𛻗𛻘𛻙𛻚𛻛𛻜𛻝𛻞𛻟𛻠𛻡𛻢𛻣𛻤𛻥𛻦𛻧𛻨𛻩𛻪𛻫𛻬𛻭𛻮𛻯𛻰𛻱𛻲𛻳𛻴𛻵𛻶𛻷𛻸𛻹𛻺𛻻𛻼𛻽𛻾𛻿𛼀𛼁𛼂𛼃𛼄𛼅𛼆𛼇𛼈𛼉𛼊𛼋𛼌𛼍𛼎𛼏𛼐𛼑𛼒𛼓𛼔𛼕𛼖𛼗𛼘𛼙𛼚𛼛𛼜𛼝𛼞𛼟𛼠𛼡𛼢𛼣𛼤𛼥𛼦𛼧𛼨𛼩𛼪𛼫𛼬𛼭𛼮𛼯𛼰𛼱𛼲𛼳𛼴𛼵𛼶𛼷𛼸𛼹𛼺𛼻𛼼𛼽𛼾𛼿𛽀𛽁𛽂𛽃𛽄𛽅𛽆𛽇𛽈𛽉𛽊𛽋𛽌𛽍𛽎𛽏𛽐𛽑𛽒𛽓𛽔𛽕𛽖𛽗𛽘𛽙𛽚𛽛𛽜𛽝𛽞𛽟𛽠𛽡𛽢𛽣𛽤𛽥𛽦𛽧𛽨𛽩𛽪𛽫𛽬𛽭𛽮𛽯𛽰𛽱𛽲𛽳𛽴𛽵𛽶𛽷𛽸𛽹𛽺𛽻𛽼𛽽𛽾𛽿𛾀𛾁𛾂𛾃𛾄𛾅𛾆𛾇𛾈𛾉𛾊𛾋𛾌𛾍𛾎𛾏𛾐𛾑𛾒𛾓𛾔𛾕𛾖𛾗𛾘𛾙𛾚𛾛𛾜𛾝𛾞𛾟𛾠𛾡𛾢𛾣𛾤𛾥𛾦𛾧𛾨𛾩𛾪𛾫𛾬𛾭𛾮𛾯𛾰𛾱𛾲𜍙𜍉𛾳𛾴𛾵𛾶𛾷𛾸𛾹𛾺𛾻𛾼𛾽𛾾𛾿𛿀𛿁𛿂𛿃𛿄𛿅𛿆𛿇𛿈𛿉𛿊𛿋𛿌𛿍𛿎𛿏𛿐𛿑𛿒𛿓𛿔𛿕𛿖𛿗𛿘𛿙𛿚𛿛𛿜𛿝𛿞𛿟𜌯𛿠𛿡𛿢𛿣𛿤𛿥𛿦𛿧𛿨𛿩𛿪𛿫𛿬𛿭𛿮𛿯𛿰𛿱𛿲𛿳𛿴𛿵𛿶𛿷𛿸𛿹𛿺𛿻𛿼𛿽𛿾𛿿𜀀𜀁𜀂𜀃𜀄𜀅𜀆𜀇𜀈𜀉𜀊𜀋𜀌𜀍𜀎𜀏𜀐𜀑𜀒𜀓𜀔𜀕𜀖𜀗𜀘𜀙𜀚𜀛𜀜𜀝𜀞𜀟𜀠𜀡𜀢𜀣𜀤𜀥𜀦𜀧𜀨𜀩𜀪𜀫𜀬𜀭𜀮𜀯𜀰𜀱𜀲𜀳𜀴𜀵𜀶𜀷𜀸𜀹𜀺𜀻𜀼𜀽𜀾𜀿𜁀𜁁𜁂𜁃𜁄𜁅𜁆𜁇𜁈𜁉𜁊𜁋𜁌𜁍𜁎𜁏𜁐𜁑𜁒𜁓𜁔𜁕𜁖𜁗𜁘𜁙𜁚𜁛𜁜𜁝𜁞𜁟𜁠𜁢𜁡𜁣𜁤𜁥𜁦𜁧𜁨𜁩𜁪𜁫𜁬𜁭𜁮𜁯𜁰𜁱𜁲𜁳𜁴𜁵𜁶𜁷𜁸𜁹𜁺𜁻𜁼𜁽𜁾𜁿𜂀𜂁𜂂𜂃𜂄𜂅𜂆𜂇𜂈𜂉𜂊𜂋𜂌𜂍𜂎𜂏𜂐𜂑𜂒𜂓𜂔𜂕𜂖𜂗𜂘𜂙𜂚𜂛𜂜𜂝𜂞𜂟𜂠𜂡𜂢𜂣𜂤𜂥𜂦𜂧𜂨𜂩𜂪𜂫𜂬𜂭𜂮𜂯𜂰𜂱𜂲𜂳𜂴𜂵𜂶𜂷𜂸𜂹𜂺𜂻𜂼𜂽𜂾𜂿𜃀𜃁𜃂𜃃𜃄𜃅𜃆𜃇𜃈𜃉𜃊𜃋𜃌𜃍𜃎𜃏𜃐𜃑𜃒𜃓𜃔𜃕𜃖𜃗𜃘𜃙𜃚𜃛𜃜𜃝𜃞𜃟𜃠𜃡𜃢𜃣𜃤𜃥𜃦𜃧𜃨𜃩𜃪𜃫𜃬𜃭𜃮𜃯𜃰𜃱𜃲𜃳𜃴𜃵𜃶𜃷𜃸𜃹𜃺𜃻𜃼𜃽𜃾𜃿𜄀𜄁𜄂𜄃𜄄𜄅𜄆𜄇𜄈𜄉𜄊𜄋𜄌𜄍𜃽𜄎𜄏𜄐𜄑𜄒𜄓𜄔𜄕𜄖𜄗𜄘𜄙𜄚𜄛𜄜𜄝𜄞𜄟  
 𜄭𜄮𜄯𜄰𜄱𜄲𜄳𜄴𜄵𜄶𜄷𜄸𜄹𜄺𜌴𜄻𜄼𜄽𜄾𜄿𜅀𜅁𜅂𜅃𜅄𜅅𜅉𜅆𜅇𜅈  
 𜅊𜅋𜅌𜅍𜅎𜅏𜅐𜅑𜅒𜅓𜅔𜅕𜅖𜄠𜄡𜄢𜄣𜍐𜄤𜄥𜄦𜄧𜄨𜄩𜄪𜄫𜄬 𜍈𜅗  
@@ -24,16 +24,16 @@ Most frequent in old proto-elamite AND elamite, most are (semi)vowels ☑:
 𜎼𛿺  ᵛA  
 𛹜 𜑁 e  
 𜎁𛴺 ,  
-𜎄 𛵓 𒋰 zwo/tab doubling 
+𜎄 𛵓 𒋰 zwo/tab doubling  
 𜎆𜊩𜋾 wa𛴊𛴾 𜎂 na 𛵅𜎇 la  
 𛶎𛶏𛶐 ⇔  𜒿    𜑷𜑶𛶃 ŠE !?  
-𜈽 𜑤𜉍 𜓘𜀓 / 𜏏𜀞 ? 𜉚 𜑨 𜑦 𜑥  capre ☑ confirmed variants 𜉳
+𜈽 𜑤𜉍 𜓘𜀓 / 𜏏𜀞 ? 𜉚 𜑨 𜑦 𜑥  capre ☑ confirmed variants 𜉳  
 𜋒𜎺𜌓𜐩 ḪUʳ 𒆳𒓟 KUR 𒄷/𒄩 𜒵𜐩𜍏 𛿹 ?  
 𜃁 𜏠𜏡 ma/we ? 𜃃 vs 𜂣  
-𜅸 𜏵 ≈ 𜆛 𜏻  ro/le 1/𜄱  𒛔𒛖
+𜅸 𜏵 ≈ 𜆛 𜏻  ro/le 1/𜄱  𒛔𒛖  
 𜉇𜑹 po 𜈻 pot/bowl  
-𜒔 𜄲 𜄱 pu 𓊪 𒆸 𒇥 ≈ 𒅤 𒉻 portion part ∑ (sub)total  𒄥 GUR grain
-𛽔 𛵷 𜑳 ≈  𜒙𛽤 𜐰𛽹 𜒓𛽤   
+𜒔 𜄲 𜄱 pu 𓊪 𒆸 𒇥 ≈ 𒅤 𒉻 portion part ∑ (sub)total  𒄥 GUR grain  
+𛽔 𛵷 𜑳 ≈  𜒙𛽤 𜐰𛽹 𜒓𛽤  
 𜐧𛷰  
 𛸗 𛻛  𜐂𜐅 𜐆≠𛺊   𛻛 vs 𜐇𜐎𛻛𛸛 I/Z!  
 𛷶 𛷺 𜎋 𜎌 𜎍 𜎔 𜎕 𜎖  
@@ -79,7 +79,7 @@ frequent signs are signs of either grain products, containers or persons.
 
 ----	 | ---- 	| ----- 	 | -----	 | ------	 | ---- 	 | -------  
 5·12  | 𝑰    	| A    	 | ʷO    	 | U   	 | EЯ   	 | øˡ ʿ 𜎇  
-------- | ------- | -------- | ------- | -------- | -------	 | -----------
+------- | ------- | -------- | ------- | -------- | -------	 | -----------  
 Vʷ 	 | 𜐂𛸗	 | 𜎼𛿺	 | 𜎌𛷺	 | 𜎆𜊩	 	 | 𜑁𛹜	 | 𜎁𛴺 𜎈𛴽  
 Wᵠ 	 | 𜐥𛷰	 | 𜐜𛷎	 | 𜒓𛽤	 | 𜒙𛽤	 | 𜏡𜁳	 | 𜎆𜊩𜋾  
 Tᴰ 	 | 𜏧𜀑	 | 𜏂𜀌	 | 𜏏𜀞	 | 𜏝𜀎	 | 𜑠𛷂	 | 𜎅𛵀  
@@ -89,7 +89,7 @@ Sᵟ 	 | 𜐰𛽹	 | 𜒚𛽆	 | 𜎏𛸃	 | 𜏼𜀌	 | 𜐐𛺌	 | 𜑭𜑩�
 Kᵍ 	 | 𜏌𜁑	 | 𜐩𜍏	 | 𜑳𛵷	 | 𜐺𛽑	 | 𜑤𜉍	 | 𜐳𜐲𜐵  𛹨𜄮 𒋡 𒧫 𒧊 𛸔𛸕 Kappa:  
 Pᴮ	 	 | 𜎯𜄍	 |𜑾𜑿𛸐𜌺| 𜑹𜉇	 | 𜒔𜄱	 | 𜎩𛷇	 | 𜐻𛹧 𜄭𜄮  𜐣𛷯 𜎮𛵄  
 M 	 	 | 𜓚𛻭	 | 𜏠𜁲	 | 𜎎𛸇	 | 𜎷𛻧	 | 𜎥𛵏𛵋| 𜏐𜁆𜁃 𜏔𜁎𜁚  𜏚𜏩  
-N 		 | 𜑊𜑎𛿩𛶺| 𜎂𛴾	 | 𜎝𛵉	 | 𜎜𜈓	 | 𜐪𜄘	 | 𜒉 𜒇  𜀻𜀮ƒ   𜑽𜌺   
+N 		 | 𜑊𜑎𛿩𛶺| 𜎂𛴾	 | 𜎝𛵉	 | 𜎜𜈓	 | 𜐪𜄘	 | 𜒉 𜒇  𜀻𜀮ƒ   𜑽𜌺  
 L 		 | 𜐙𜌽	 | 𜎇𛵅 	 | 𜏻𜇩𜆛 | 𜏿𜆄	 | 𜎫𜇵	 | 𜓟𜁚  
 R 		 | 𜒋𜂉	 | 𜏊𜀗	 | 𜎢𜊯	 | 𜏞𜁵	 | 𜏵𜅸	 | 𜏳𜆓    𜐀𜐁 𜅵𜆻𜅹𜆝  
 Zᶜ 	 | 𜑅𛵮  	 | 𜏥𜁺	 | 𜎄𛵓	 | 𜑇𛽑	 | 𜐇𜐎𛻛𛸛 | 𜒣𛺄  
@@ -119,7 +119,7 @@ M218 va/ḫu, M223 ra/ḫo, M217 š?/ḫ?
 𜐇𜐎𛻛 𒉌 ZAL 𛸛  𜒣𛺄 𛻘𛻙𛻚𛻛𛻜𛻝𛻞𛻟𛻠𛻡𛻢𛻣𛻤𛻥  
 𜐂 𛸗 𛻛 ᵛiⁿ 𒥈 𒥆 𒭕 𒉌 ni  
 
-# Proto-Elamite Accounting Numbers 𜉇 ≠ 𒖪
+# Proto-Elamite Accounting Numbers 𜉇 ≠ 𒖪  
 Derived from 2-3 numerical tablet systems shared with cuneiform:  
 𛴄½ 𛴀1𛴆10 𛴓 60 𛴝 600 𛴚 3600  Shared Sumerian Sexagesimal S inanimate  
 𛴀1𛴆10 𜋾 100𛴡 1000𛴤 10000 Decimal D  animals & laborers ( sheep goat gazelle caprid equid)  
@@ -133,7 +133,7 @@ Derived from 2-3 numerical tablet systems shared with cuneiform:
     𛴒𛴏𛴌𛴘    𛴂   𛴈  𛴠 ?     ?         Capacity C''   hatched  
 
 
-# Numbers
+# Numbers  
 𛴙 1/1000  "1/120"𛴘  
 𛴐 1/100 𛴑 "1/60"  
 𛴍 1/60 𛴎 "1/30"  
@@ -145,23 +145,23 @@ Derived from 2-3 numerical tablet systems shared with cuneiform:
 𛴚 60(·60) 󴪛  
 𛴓 60  (180)  
 𛴞 120 (𛴡 1000)  
-𜋾 100 ( flock of 100 𓅱𓍢 / cattle? 𜋾 ≈ centurion leader of gangs of 10 * 10  κεντυρίων  ʰἑκατόνταρχος )
+𜋾 100 ( flock of 100 𓅱𓍢 / cattle? 𜋾 ≈ centurion leader of gangs of 10 * 10  κεντυρίων  ʰἑκατόνταρχος )  
 𛴝 600 (1800)  
 𛴡 1000 𛴞  ≠ 𛴊  𜉈 borrowed from cuneiform with new values  
 𛴢 1200 ≈  
 𛴤 10000  
 𛴚 3600 𒊹 šar 𒐬 (𛴚 60²)  6·𛴝   𓎆 𓂭  
 
-# elusive 𜊩
-𜊩 pair pêre par before 𛸧 see proto-elamite-notes
+# elusive 𜊩  
+𜊩 pair pêre par before 𛸧 see proto-elamite-notes  
 
-𜋾  ≠ 𜊩  ≈ 𛵓 doubling    𜁙 𛵓 𜊩 𜊽 
-𛵓 𛵔 𛵕 𛶍 𛵖 𛵗 𛵘 𛵙 𛵚 𛵛
+𜋾  ≠ 𜊩  ≈ 𛵓 doubling    𜁙 𛵓 𜊩 𜊽  
+𛵓 𛵔 𛵕 𛶍 𛵖 𛵗 𛵘 𛵙 𛵚 𛵛  
 𛴺𛴾𛵓𛵀𛵜𛵪𛵤𛵥𛵝𛵞𛵩𛵦𛵟𛵫𛵡𛵢𛵠 𛵣𛵬  
 𒀸𒐀𒋰𒐁𒐺 𒐂 𒐉  
 𜈷𜈸𜈹𜈺 in 𛶜𛶝𛶘𛶖𛶑𛶛 ?? ≈ 𜊽 ?  
 
-# factor 2?
+# factor 2?  
 𛴞 12*10 and 𛴢 12*100 'centis' is familiar  
 having 𛴆6 as base unit is at odds with our counting, where 12 (dozen) is an atom.  
 100 𜋾 centurion 10 gangs of 10 laborers plus 𒉺 ≈ 𜅇 "ugula" foremen 𛴀 ∑ 111 𜌓  
@@ -170,7 +170,7 @@ having 𛴆6 as base unit is at odds with our counting, where 12 (dozen) is an a
 12 = one per worker plus a double for the leader?  
 𒇽𒆪 corvée workers  
 
-# equivalents
+# equivalents  
 𛷱 plough 12 liter per acre? 𛷱𛷲𛷳𛷴𛷵 apin  𒚽 𒚾 𒚿 𒀳 𓍁 𓌸 𓌹  per .8 acre = 𒂽 iku₂ 𒄿𒆪 i-kuʳ 𒂊𒃷 = 2 𒌋𒁍 u-pu  
 𓌹 𓌸 𓌻 𴭷 󴟑 󴟒 󴟓 󴟔 󴟕 󴟖 󴟗 󴟘 󴟙 󴟟 󴟠 󴟡 󴟢 󴟣 󴟤 󴟥 󴡋 󴡌 󳴟 󳴠 󳴡 󳄿  󲌛 󲋔 󲀩 󲀪  "plow"  
 15 liter per 𛷪 man (per week/month?)  
@@ -197,9 +197,9 @@ having 𛴆6 as base unit is at odds with our counting, where 12 (dozen) is an a
 𜄉𜄍  ghee?  🧈 𒉌𒋩  𒉌𒀖  𒉌𒉣  𒅔𒥇 𒥉 𒥊 ≈  
 𜃸𜃽 Beer vessel (Dahl 2015) 𒁉  𒜹 𒢉 𒢅  KAŠ 𓏊 𜂵 ...  
 
-# categories
+# categories  
 
-## humans
+## humans  
 𜇟 'worker' ? kar 𓂓 𒆸  𜇟 𜇠 𜇡 𜇢 𜇣 𜇤 𜇥 𜇦 𜇧 𜇨  
 𜇟 ≈ 𜅴 𓊪 arbeiter 𜅸 R 𒀴 ÈR ᵛÌR ʷARAD   / 𜆛   𒇽 lu  𜄱  
 𛽔 authority 𓍷 or 𒁾 accounting term?  
@@ -209,15 +209,15 @@ Low status humans
 𒢯 𜌓 •kurion  
 𒦡 𛸧 •minne / •kuria  
 𒌉 𒩷 𜊠 : 𜊢𜊣𜊡 𛷇!  𓀔𓈖𓈖  vs 𒉒𒉓 𛿯𛿱𛿰?  
-𜊛 𓃀 𓂾 in 𜊢 => Bursche puer 𜊛 beak of 𓅭 part pato <>  了󵃑 子 󵉠  𓋴 𓃀 𓏘 servant
+𜊛 𓃀 𓂾 in 𜊢 => Bursche puer 𜊛 beak of 𓅭 part pato ⇔  了󵃑 子 󵉠  𓋴 𓃀 𓏘 servant  
 
 Mid status humans  
-𒞎 𛷪 𒂟  𒞏 󵀘𐇚 󲄲 𓌔 𓌓 𓂚  𓀎 bowman / general @ army ? 𒞏 𒂟 ERIM 'yoked ones' ⇔ 𐇓 𓀏 𓀐 ? 
-𛷨 𛷩 𛷪 𛷫𛷬𛷭𛷮𛷯𛷰   𜊛 𛷨  before 𜊛 𜊲  in lists before 𜊩
+𒞎 𛷪 𒂟  𒞏 󵀘𐇚 󲄲 𓌔 𓌓 𓂚  𓀎 bowman / general @ army ? 𒞏 𒂟 ERIM 'yoked ones' ⇔ 𐇓 𓀏 𓀐 ?  
+𛷨 𛷩 𛷪 𛷫𛷬𛷭𛷮𛷯𛷰   𜊛 𛷨  before 𜊛 𜊲  in lists before 𜊩  
 𓎫  ∼ 𒩭 / 𒢕 𒢖 𒢗 𒢘 𒢙 ?  
 𓂋 𓅓 𓍿 𓀀 ≈ * u̯i(h)-ró-m ‘man; slave’ → ES erum ‘slave’ 𒀴 ir3 ∼ 𒀵 ir11 [[er]] 𓀂 𓀁  
 𛻃 𛻄 𛻅 𛻆  ≈ 𒇽 ≈ 𓀀 𓀂 𓀁 person suffix 𛻆 ≈ 𛶉𛸧≈ 𒉺𒊩  ≈ 𒌶𒊩 ⇔ 𒆰   lu/man? 𛿰 !?  
-𜂂 𜂈  𓀭 𓀸 𓀜
+𜂂 𜂈  𓀭 𓀸 𓀜  
 
 
 𛻃 ≈ 𒦘 sag in  𛶹𛻃  ≈ 𒉣 נָסִיךְ •nuseg prince? ⇔ pour, libate, cast  ⇔ 𒣧  𒈠 ?  
@@ -268,7 +268,7 @@ Likely taxation OR rations per group / payment per profession, not individuals!
 𜊛 𛼰 𜌓  
 𛻃 𜃂 𛺌 𛸗  
 
-### High status humans
+### High status humans  
 𜇟 𓍷 !? 𒂗 < 𒆥  𒞇 𒞈 𒞉 𒞊 𒞋 𒞌  𜇼𜈃𜇽𜇾𜈀𜈁 ? 𜇿𜈂𜈄𜈅  𒃲!  𛾤  
 𛷄 𛷂𛷃𛷅 𛷀𛷁 ? 'basket'ƒ  distributor of 15l per 𛷪  
 𜇶  𜇷 𜇸 𛽌 𜋆 𜋁  𓅩? 𓅃󳲌?  
@@ -286,16 +286,16 @@ Likely taxation OR rations per group / payment per profession, not individuals!
 𛶈𛶉𛶊𛶋𛶌 ⇔ 𒋀 ?  
 𛻉 𒞊 𒞋  ⇔ 𛹗𛹎  𓇓 𓏏 𓈖 ... ?  𛹏𛹐𛹑𛹒𜇶𛹓𛹔𛹕𛹖𛹘𛹙𛹚𛹛 𜇶  
 
-# 'houses'
+# 'houses'  
 institutions  
 𓃬 𛻰  ⇔ 𒎙 "king"≈ 𐏋 ≈ 𒋰𒌋𒁹𒌋 ≈ 𒋰𒁹𒎙 xšāyaθiya "king"    𒈗 ≈ 𒃲𒇽 ≈ 𒃲𒆕 ≈ 𛻰  ⇔ 𔐃  𓀬  𓇓 𒊊 𓃭  
 𓃶 𛻶 𛵈  in list of 𜈽 !  
-𓃵 𛽤  ⇔ 𛻰 𛽽𛽾𛾕  ⇔ 𓉐 𓉻  ⇔ 𓊁 󴇙 󴇚 󴇛 󴇜  𓍷   𒜮 𒜯 𒜰 𒜱 𒜲 𒜳 𒜴 𒜵 𒜶 𒜷
+𓃵 𛽤  ⇔ 𛻰 𛽽𛽾𛾕  ⇔ 𓉐 𓉻  ⇔ 𓊁 󴇙 󴇚 󴇛 󴇜  𓍷   𒜮 𒜯 𒜰 𒜱 𒜲 𒜳 𒜴 𒜵 𒜶 𒜷  
 𓃶 𜈒𜈳 ≈ 𜈟  𜈴𜈳𜈙  𛾢𛾣𛾤𛾥𛾦𛾧𛾨𛾩𛾪𛾫𛾬𛾭𛾮𛾯𛾰𛾱𛾲𜍙𜈒𜈓𜈔𜈕𜈖𜈗𜈘𜈙𜈚𜈛𜈜𜈝𜈞𜈟𜈠𜈡𜈢𜈣𜈤𜈥𜈦𒦵 𒦷 𒦸 𓃾 𓃒 𜊅·𜈒 ≈ 𜈡 𜊅  
 𓃶 𜈲·𜈒 ≈ 𜈟  scribal office similar to that represented by the stylus wielding caprids with long curved horns  
 𓃝 𓄅 𓎸 𓅱 𓀭 / 𓐪 𓐍 𓂧 𓏌 "Potter" ≠  𓅞 𓏏 𓏮 𓁟 Thoth god of writing  
 
-# headers
+# headers  
 rank    glyph   base    count   share  
 1   𛽔   M157    272 47%  
 2   𜈙   M327    41    𜈟   M327+M342   20     𜈒𜈳  𜈧 𜈳  𜈟 𜈟  𒂡 ezen, essen, feast, festival?  
@@ -304,7 +304,7 @@ rank    glyph   base    count   share
 6   𛵇   M005    15  ⇔  𜇼 𜇽 𒂗 ?  𛵁 𛵂 𛵄  𜎮 p 𒉽 pap   𓆤 𓆥 puzur patesi “boss” ?  
 7   𜆡   M305    15  ?? <<<  
 
-# sub headers ≈ groups
+# sub headers ≈ groups  
 by frequency 45 ⇨ 1  
 𛷱 𛻃 𛷶 𛾥 𜅊 𛼌 𛶡 𜋀 𛼫 𜈱 𜃉 𛵅 𛸅 𛶹 𜌗 𜂼 𛾾 𛾳 𛼢 𛿯 𜇳 𜇶 𜊵 𛻰 𛵇 𜉇 𜂣 𛾢 𜁃 𜉜 𛷌 𜀈 𜆛 𜊊 𜉠 𜆌 𜉈 𛾣 𜂧 𜋏 𜆄 𜋸 𜅘 𜇟 𜇩 𛶭 𜁱 𜀰 𛺑 𜂸 𜇏 𛼰 𜈒 𜊯 𛶈 𛵜 𛼙 𜋨 𜍄 𛻇 𛹌 𜅒 𜁒 𜋒 𛺹 𜈧 𜀺 𛹥 𜂁 𜈩 𜉨 𜁞 𜃟 𛽆 𜊶 𛷔 𜇔 𜃪 𛷤 𛵮 𜀕 𛴾 𛻌 𜈭 𛺍 𛹆 𜉏 𜈌 𜂔 𛼗 𛼺 𜉮 𜅂 𜋁 𛼐 𛹾 𛹧 𛺌 𛸧 𜈜 𜊅 𜁽 𜀚 𜋜 𛹸 𜌕 𛶋 𛵏 𜀥 𛹮 𜀌 𜃷 𛿈 𜁨 𜅇 𜃓 𛾑 𜄭 𜊛 𛺄 𜄉 𜈙 𛵁 𛹐 𛶟 𛵉 𛻳 𛹪 𜀓 𜈻 𛺣 𜋂 𛾍 𜇖 𜄄 𜌘 𛼸 𜈚 𜈵 𛽻 𜍛 𜍜 𜈳 𜅴 𛽉 𜇼 𜂢 𜇇 𛸅 𛵷 𛺸 𜉉 𛶍 𛽿 𜋔 𛻛 𜋄 𛸪 𛹓 𛽽 𛾸 𛹀 𜇟𜃪 𜋊 𛽭 𜀞 𛸐 𛸒 𛹅 𜀏 𜍇 𜄚 𛵱 𛼔 𛷂 𜆝 𛾚 𛵫 𛹽 𛿙 𛷨 𜄠 𜀣 𛽹 𛹘 𜉾 𜄾 𜀢 𜍐 𛹚 𜌞 𜃾 𛾏 𛿥 𛹂 𛹦 𛻱 𜅵 𛾇 𛻘  
 => 100-200 sign syllabary  
@@ -316,7 +316,7 @@ by frequency 45 ⇨ 1
 𛿺 M218 (54), herder  
 𛷱 M056 (45), plow  => field area => seed-equivalent  
 𛷪 M054 (40), wi 𜐧 [[vir]] man  
-𜃁 M263 (36), 𜎽 ≈ 𜃁 ≈ 𓆛 ≈ 𒄩 ḫail (butt) fish-vessel  => 𛻃 𜃁 fisher
+𜃁 M263 (36), 𜎽 ≈ 𜃁 ≈ 𓆛 ≈ 𒄩 ḫail (butt) fish-vessel  => 𛻃 𜃁 fisher  
 𛸗 M066 (32)  
 
 𜌁   𛺹 𜌁 𛷪 𜌓  
@@ -351,7 +351,7 @@ capacity
 
 𛻧 ≈ 𒭅 ≈ 𓈞 Brunn > 𓈟 inn   󴄦 󴄧   𒊩 ≈ 𜓚 𜎷 miⁿ ⇔ 𒊩𒆳 minions  ?  
 
-# Gunu Forms
+# Gunu Forms  
 Gunu means "young" or "goat" in sheep, see Gender  
 𜎤 𜎥 𜎦 𜎧 𜎨 𛵏 𛵋 𜍣𛵬  
 𜉌𜉍 𜒥𜑤  
@@ -391,17 +391,17 @@ Gunu means "young" or "goat" in sheep, see Gender
 𜅴𜆓𜆗𜆎𜆇𜆄 𜏾 𜏳 𜏿  
 𜅴𜆒𜅸𜆡  𜏽 𜏵 𜏷 𜓽 1/𜄱  
 𜅴𜆛𜆜 𜏻 𜏸  𜏴 𜏶  ?  
-# dotted gunu
+# dotted gunu  
 𛷶𛷻𛷽  
 𜈒𜈓 𜎟𜎞𜎜𜎝𛵉  
-𛸧𛸨   𒊩  (Dahl) female
-𛸔𛸕   𒊩 simplified (same statistics as 𛸧)
+𛸧𛸨   𒊩  (Dahl) female  
+𛸔𛸕   𒊩 simplified (same statistics as 𛸧)  
 𜊤𜊥  
 
 Gunu semantically unimportant(?) in  
 𒪪 𒪨 𒪩 𒫰 𒫲 ᵍUTUA 𒇻 UDU𜈽 widder 𒫱 (young) "male goat" ⇔ 𒧵  
 
-### Gender in Proto-Elamite ≈ Proto-Cuneiform
+### Gender in Proto-Elamite ≈ Proto-Cuneiform  
 See [[Elamite]] 𛿓𛿔𛿕𛿖𛿗𛿘𛿙𛿚𛿛𛿜𛿝𛿞𛿟𛿠𛿡  𛿢𛿣𛿤 𒇻  
 𜉨𜉾 combined goats: 𜉮female + 𜊊 male  
 𜉗 sheep 𜈽 female + 𛵉 male 𒈦 𜎮 𛵉 p #pêre 𒉽 papa 𒦅 𒦆 𒦇 𛵍 pap 𛵉 plus 𓂸 𒀀𒉽 a pipe 𒇻  
@@ -431,7 +431,7 @@ See [[Elamite]] 𛿓𛿔𛿕𛿖𛿗𛿘𛿙𛿚𛿛𛿜𛿝𛿞𛿟𛿠𛿡  �
 𜉪𜉫𜉬𜉭 pen?  
 𜉐 horn ...𜉑𜉒𜉔𜉖𜉗𜉘𜉙𜉚𜉛𜉜𜉝𜉟𜉠𜉡𜉢𜉣 𜊅𜊆𜊇𜊈𜊉  
 
-# basic ligatures
+# basic ligatures  
 Compared to cuneiform there is only a very limited set of ligatures and only in a very limited context.  
 
 𛶃 𛶅  
@@ -458,7 +458,7 @@ Compared to cuneiform there is only a very limited set of ligatures and only in 
 
 
 ALL in 𛽔 / 𛽹 / 𛽤 / 𒞮 GA₂  𒂷  see 𒟐 𒟒 𒟕 𛼽 𛼾  
-# 𛵷 𛷶 𛸅 𛹋𛹈 𛶡 𛻛𛻝𛻞𛻰 𛺕𛺰𜄱 𛾳𛹟𜉋𜈳𜈴𜈱𜈒𜋒𜌓𜊽 𛹟𜄭𜌁  𒯿 𒯭 𒯶 𒯷 𒯿 𛵍𛵉𜍓𛼌𛴀
+# 𛵷 𛷶 𛸅 𛹋𛹈 𛶡 𛻛𛻝𛻞𛻰 𛺕𛺰𜄱 𛾳𛹟𜉋𜈳𜈴𜈱𜈒𜋒𜌓𜊽 𛹟𜄭𜌁  𒯿 𒯭 𒯶 𒯷 𒯿 𛵍𛵉𜍓𛼌𛴀  
 𛽓 𒫩𛽒 𛽑   𛵺𛽆𛽇𛽈𛽉𛽊𛽋𛽍𛽏𛽐  𛽌𛽎 ≈ 𒟐  
 𛽔𛽛𛽜𛽘𛽚𛽡𛽝𛽣𛽕𛽖𛽗𛽙𛽞𛽟𛽠𛽴𛽷𛽢𛽲𛽮𛽳𛽯𛽵𛽶𛽸  
 𛽤𛽧𛽩𛽦𛽨𛽫𛽪𛽥 # 𛽬𛽭𛽰𛽱   # 𛼇𛻴𛹈𛻞𜊊  
@@ -468,7 +468,7 @@ ALL in 𛽔 / 𛽹 / 𛽤 / 𒞮 GA₂  𒂷  see 𒟐 𒟒 𒟕 𛼽 𛼾
 𛽛 = 𛽧 = 𛽻 ≈ 𛽜 = 𛽩 = 𛽼  ? 𜏩 ≠ 𜏪 !? 𒟓 𒟔  
 𜄱 in 𜀁𜀆𛿼𜀤 𜀀 𛾄 𛽟 𜀅  𜄱 ≈ 𓊁 ≈ 𒝿 in 𒞰 𒟏 𒟓 𒟔 ≈ 𛾄 𛽟  
 𜄱 vs 𜌿 𜆡 𒟐  
-# 𛵸 𛶡 𛶼 𛶾 𛸳 𛺕 𛻰𜈴𜈳𛽔𛾑𛿞𛽆 𜇶 𜈭 𜈎 ≈𛹔𜂓
+# 𛵸 𛶡 𛶼 𛶾 𛸳 𛺕 𛻰𜈴𜈳𛽔𛾑𛿞𛽆 𜇶 𜈭 𜈎 ≈𛹔𜂓  
 𜆡𜆣𜆤𜆥𜆜𜆦𜆧𜆨𜆞𜆲𜆩𜆪𜆫𜆬𜆭𜆮𜆯𜆱𜆰𜆸 𜆷 # 𜆟𜆠𜆶𜆢𜆹𜆺𜆳𜆴𜆵 𜆝𜆻𜆼  
 𜏾 𜏽 𜏵 𜏷 𜓽 𜏳  𜏿 𜐀 𜐁  𜏸 𜏻    𜏴 𜏶 𜏼 𜏹 𜏺  
 
@@ -508,15 +508,15 @@ number six itself has series!?
 
 sheep series  
 𜉨𜉾 combined sheep: 𜉮female + 𜊊 male in 𜈢  
-𜉮	M362  nanny goats (most valuable!) 𒪠 ≈ 𜉯	≈𜉮 𛵇  genitive?
-# .       𒤈𛵮𛵶𛶼𛸅𛸉 𜇶𛽲𛼫𜁑𛻀 𜁤 𜇈 𜇟𜊅 𜋝 𜋟
-𜉮𜊄𜉨𜊂𜉯𜉰𜉱𜉲𜉳𜉴𜉵𜉷𜉸𜉹𜉶𜉺𜉻𜉼𜉽𜊀𜉿𜊁𜊃  𒪠 𒪡 𒪢 𒪣 𒪤 𒪥 𒪦 𒪧 𒪨 𒪩 𒪪 𒠽 𒠾 𒠿 𒡀 
-# 𛷶𛷀𛷂𛸅  𛹑 𛷰
+𜉮	M362  nanny goats (most valuable!) 𒪠 ≈ 𜉯	≈𜉮 𛵇  genitive?  
+# .       𒤈𛵮𛵶𛶼𛸅𛸉 𜇶𛽲𛼫𜁑𛻀 𜁤 𜇈 𜇟𜊅 𜋝 𜋟  
+𜉮𜊄𜉨𜊂𜉯𜉰𜉱𜉲𜉳𜉴𜉵𜉷𜉸𜉹𜉶𜉺𜉻𜉼𜉽𜊀𜉿𜊁𜊃  𒪠 𒪡 𒪢 𒪣 𒪤 𒪥 𒪦 𒪧 𒪨 𒪩 𒪪 𒠽 𒠾 𒠿 𒡀  
+# 𛷶𛷀𛷂𛸅  𛹑 𛷰  
 𜉤𜉥𜉦𜉧  
 𜉪𜉫𜉬𜉭 sheep pen?  
 𜉍𜉎𜉩𜉖𜉔𜉑𜉏𜉒𜉗𜉘𜉙𜉚𜉛𜉜𜉝𜉡𜉢𜉣 𜉐 horn  
 
-# feasts
+# feasts  
 𓏒 𒞡 𒞢 𒞣 𒞤 𓎷 EZEN Essen   Indus  
 𛵴𒬔 𒞨 𒞧 𒞦𒞥 𒬋 𒬌  EZINU Proto-Cuneiform 𒮴 𒯕  
 𒂡 𒔁 > 𒇫 ḫir < šir₃ < gir₁₁ 𒆟 [[kur]] EZEN 𒇫 gurun₄  
@@ -525,13 +525,13 @@ sheep series
 𛾰𛾢𛾣𛾤𛾥𛾦𛾧𛾨𛾩𛾪𛾫𛾬𛾭𛾮𛾯𛾰𛾱𛾲 Proto-Elamite  
 𜍙 ⇔           Indus  
 𜒫 𜒩 Elamite  
-# 𛷶𛷂𛸅𜇶 𜈴 𜊊𜉈𜊅
+# 𛷶𛷂𛸅𜇶 𜈴 𜊊𜉈𜊅  
 𜈙𜈛𜈚𜈜𜈝𜈞𜈟𜈢𜈠𜈡𜈣𜈤𜈥𜈦𜈧𜈨⇔ 𓏶𜈒𜈓𜈔𜈕𜈖𜈗𜈘  
 𓏶 𜈒𜈓𜈔𜈕𜈖𜈗𜈘 ⇔ 𜈙  
 𜎫 𜇵𜇳𜇴  
 
 
-# other ligatures
+# other ligatures  
 Numbers!  𛴀𛴄𛴅  
 𜄱 𜄲𜄳  
 𜒢 in  𜏝 𜓝 𜒁 ≈ 𛾃!?  
@@ -546,10 +546,10 @@ Numbers!  𛴀𛴄𛴅
 𜄤𜄨𜄥𜄦𜄧𜄩𜄪𜄫𜄬  
 𜌴𜄱𜄲𜄳𜄴𜄵𜄶𜄷𜄸𜄹𜄺𜄻𜄼𜄽𜄾𜄿𜅀𜅁  
 
-# 𛷇𛸧𜌓
+# 𛷇𛸧𜌓  
 𜊠𜊡𜊜𜊢𜊝𜊣𜊟𜊞 𜊚𜊙 (J. Dahl)  
 
-# LIMITED ligatures
+# LIMITED ligatures  
 𒯬 𒯭 𒯮 𒯶 𒯷 𒯿  𛷀𛷂𛵍𛵉𛼌𛴀𜋊 ( 𜊊 𜊶 𜊽 ) numeric / phonetic modifications in these groups:  
 𛶎𛶏𛶐𛶑𛶒𛶓𛶔𛶕𛶖𛶗𛶘𛶙𛶚𛶛𛶜𛶝  
 𜀇𜀈𜀉𜀊𜀋𜀌𜀍𜀎𜀏𜀐𜀑𜀒𜀓𜀔𜀕𜀖𜀗𜀘𜀙𜀚𜀛𜀜𜀝𜀞𜀟𜀠𜀡𜀢𜀩𜀪𜀫𜀬 ⇔ 𒬉  
@@ -570,7 +570,7 @@ Numbers!  𛴀𛴄𛴅
 𛾑 ≈ 𜏒 𜏓 𜏔 𜏕 𜏏 𜏑 ?  
 𛾃 ≈ 𜓝 𜏝 𜒁  !? 𜒁 𜒂 𜒃 𜒄 𜒅 𜒆 𜒇 𜒈 𜒉 𜒊  
 
-# (almost) unligatured
+# (almost) unligatured  
 𛼢𛼣𛼤𛼥𛼦𛼧𛼩𛼖 𛼻𛼼𛼸𛼫𛼬𛼭𛼮𛼯𛼰𛼱𛼲𛼳𛼴𛼵𛼶𛼷  
 𛼓𛼔𛼕𛼗𛼘𛼙𛼚𛼛𛼜𛽆 ≠ 𛼫𛼝𛼞𛼟𛼠𛼡  
 𛶞𛶟𛶠𛶡𛶢𛶣𛶤𛶥𛶦𛶧𛶨𛶩𛶪𛶫𛶬  
@@ -585,10 +585,10 @@ Numbers!  𛴀𛴄𛴅
 𜆽𜆾𜆿𜇀𜇁𜇂𜇃𜇄𜇅𜇆𜇇𜇈𜇉𜇊𜇋𜇌𜇍𜇎𜇏𜇐𜇑𜇒𜇓𜇔𜇕  
 𜇟𜇠𜇡𜇢𜇣𜇤𜇥𜇦𜇧𜇨  𜅵 𜆻𜆼𜆝 •room ⇔ 𛿄𛿃  
 
-# subscripts
+# subscripts  
 𛻟 𛴺  
 
-# Special
+# Special  
 𒦟 𒦞 𒦘 𒛮 𒮠 "no humans and body parts in elamite art and script(?)"  
           differentiation / rejection?  
 
@@ -611,7 +611,7 @@ Numbers!  𛴀𛴄𛴅
 
 
 
-# special kinds titles profession names?
+# special kinds titles profession names?  
 ABA  
 𛿺 𜅘 𛿺   #6   in P008006, P008049, ...  𛿺 𜅲𛿺   𛿺 𜊛 𜀈 𜃁  
 𜊩 𛵓 𜊩   #5   in P008105, P008125, ...  
@@ -654,7 +654,7 @@ ABA'
 𜉇 𜁐 𛻌 𛹜  
 𛾣 𜌓 𜄷 𛿺 𛿺 𜄱  
 
-# category groups
+# category groups  
 𜄱  for pretty much anything  
 𛿯 𜁟  :  … 𛵂 , 𛻃, 𛷇, 𛸧,  𛿺, 𛷪, 𛴺, 𜊛 𛼰 𜌓,  𜊛 𜀺 𜊊, 𜊲, 𜊛 𜊘, 𜊩 , …𜊽 !! whole family + cattle??  
 𜅸 for 𜃅 𜃁 𜅻, 𜁄, 𜅑 𛿺 𜁊 𜅸  measured by 𛶎 𛶱𛴐 𛶭𛴐 𛴍  
@@ -666,10 +666,10 @@ M310 (𜇂)    12  33% boundary ⚠️
 𜊵 ≈ 𜋾 ≈ 𛼰  but distinct! 𛶡 𛵸 𛼰 𜌓 𜋾, 𛶨 𜋾, 𜍞 𛼙 𜋾, 𛷉 𜋾, 𛻸 𛵹 𜋾, 𛽛 𜊵  
 𜊽 : 𛿐, 𜊽 𜌓 𜂄 𛵓 𜊽, 𜇅 𜊽  •products  
 
-# countables 𛴀 …
+# countables 𛴀 …  
 𜄱   𛾢 𜅴 𜄱   𜂕 𜊰 𜄱  
 𛶥 !  
-𛵇   in 𜉮	M362  nanny goats (most valuable!) 𜉯	≈𜉮 𛵇  genitive?
+𛵇   in 𜉮	M362  nanny goats (most valuable!) 𜉯	≈𜉮 𛵇  genitive?  
 𛶃, 𛵂 𛽹 𛶃  
 𛼙 𛼡 𛶃 𛶸 𛶵, 𛵅, 𜈇  (𛴓!) !?! tools?  
 𛾥 or implicit 𜄱  
@@ -686,57 +686,57 @@ M310 (𜇂)    12  33% boundary ⚠️
 𜀈 𜋾 𛿺, 𛿺 𜅛 𛿺,  𜀕 𜀚 𛿺 𜄱 !  
 𜂨 𛿺   𜂼 𛿺  𜃁 𛿺 𛹪   𛿺 𜅟 𛿺  𜀈 𜅩 𛿺   𜀞 𛶃 𜀄  𜋺 𛻛 𜃁 𛿺   ⇔ 𜂣 𛵓 𜊩   𛿺 𜅠 𛷪  
 𛹤 𜀄 𜁻 𜃁  
-𜋾 𜃋  => ∑ 𜄱 ! gets portion / pay    but 𜃋 liquid?
+𜋾 𜃋  => ∑ 𜄱 ! gets portion / pay    but 𜃋 liquid?  
 𜊵  
 𜊽  in 𜋏 𜊩 𜊽, 𛻃 𛷘 𛷖 𛷸 𜊽, 𜌗 𛶬 𛹜 𜊽, 𛼢 𜀓 𛿺 𜊽, 𜀄 𜈭 𛿺 𜊽, 𜊩 𜅨 𛸘 𜊽  ⇔ 𜌗 𜇪  
-𜊽 ≈ 𜊔 as 'adjunct' role many 𜄱  𛴀𛴀 get half 𜊽 𛴄 'extra'?
+𜊽 ≈ 𜊔 as 'adjunct' role many 𜄱  𛴀𛴀 get half 𜊽 𛴄 'extra'?  
 𛶎𛴐   𛶎𛴆 ( 𜃁 / 𜃇 ) 𛶭𛴐  𛶱𛴐  
 𜃁 / 𜃇 :  
      𜆡 𜌓 𜀰 𛹥 𛵅 𛿺 𜃁  𛴀 , 𜆡 𜌓 𛻌 𛻌 𛹜 𜃇  𛴀 , 𛵔 𜆡 𜌓 𛿯 𛶍 𛸗 𜃇  𛴀  
 𜈺 𜆡 𜌓 𜉇 𛹥 𛵅 𛿺 𜃁  𛴀  
 
-# ORDERS
-𜊩 vs 𜆾
+# ORDERS  
+𜊩 vs 𜆾  
 
-𜊀 𜃪 𛺉 𛵓 𛿃 𛹱 𜆾 
-𜃫 𛺉 𛵓 𛿃 𛹱 𜆾 𜉳 
-𜂧/𜃫/𜃱 /𜃭/𜃪/𜃰/𜃯/𛺉/𛺄 𛵓 𛿃 𛹱/𛹮 𜉳 
+𜊀 𜃪 𛺉 𛵓 𛿃 𛹱 𜆾  
+𜃫 𛺉 𛵓 𛿃 𛹱 𜆾 𜉳  
+𜂧/𜃫/𜃱 /𜃭/𜃪/𜃰/𜃯/𛺉/𛺄 𛵓 𛿃 𛹱/𛹮 𜉳  
 
 
-𜆾𜉹/𜉴/𜊀/𜉳/𜉿/𜉶/𜉵
-𜊊/𜊋/𜊐/𜊓/𜊏/𜊐 𜈾/𜈽/𜉁/𜉅
-𜊊 𜈾
-𜊊 𜈽
-𜊊 𜉁
-𜊊  𜉅
-𜊋  𜈿
-𜊐 𜈽
-𜊓 𜈽
-𜊏 𜉁
-𜊏 𜈽
-𜊐 𜈿
-	
-	
-𜃬	
-𜃫	
-𜃫	
-𜃱	
-𜃳	
-𜃭	
-𜃰	
-𜃯	
+𜆾𜉹/𜉴/𜊀/𜉳/𜉿/𜉶/𜉵  
+𜊊/𜊋/𜊐/𜊓/𜊏/𜊐 𜈾/𜈽/𜉁/𜉅  
+𜊊 𜈾  
+𜊊 𜈽  
+𜊊 𜉁  
+𜊊  𜉅  
+𜊋  𜈿  
+𜊐 𜈽  
+𜊓 𜈽  
+𜊏 𜉁  
+𜊏 𜈽  
+𜊐 𜈿  
 
-𜊊 𜈽 𛵉
 
-𛻳  … 𛼲  𛴀 𜊽  𛴀 𛹬  𛴀 𛽳 𛹽 𜃪  𛴀 𜃫  𛴀 𛺧 𜋾 𜅊  𛴆 𜁜  𛴆
-𜇼 1𛵇3 𛼲13
-𛵂 𛼲 𛴺 𛷪
-𛼲 𜉞 𜊩 𜄱 ,  𜊽
-𜊽  𛼲 * 2
-𛼲 𛷪𛴀  𜊣𛴀
+𜃬  
+𜃫  
+𜃫  
+𜃱  
+𜃳  
+𜃭  
+𜃰  
+𜃯  
 
- 
-# distinct professions? phonetic?
+𜊊 𜈽 𛵉  
+
+𛻳  … 𛼲  𛴀 𜊽  𛴀 𛹬  𛴀 𛽳 𛹽 𜃪  𛴀 𜃫  𛴀 𛺧 𜋾 𜅊  𛴆 𜁜  𛴆  
+𜇼 1𛵇3 𛼲13  
+𛵂 𛼲 𛴺 𛷪  
+𛼲 𜉞 𜊩 𜄱 ,  𜊽  
+𜊽  𛼲 * 2  
+𛼲 𛷪𛴀  𜊣𛴀  
+
+
+# distinct professions? phonetic?  
 𜀻  
 𛿺 𜀻  
 𛼚 𜀕 •field guard  
@@ -754,7 +754,7 @@ M310 (𜇂)    12  33% boundary ⚠️
 𜂂 𛵓  
 𛻃 ≈𜂂   𓀭 ≈ 𓀸 ≠ 𓀀 𓀁 𓀂 𓀜 !?  
 
-# !? P008119
+# !? P008119  
 𜌗  
 𜈔 𛶃  
 𜆫 𛶃  ⇔ 𜆯 𛵞  
@@ -764,25 +764,25 @@ M310 (𜇂)    12  33% boundary ⚠️
 𜆍  
 𛾳  
 
-# 
+#  
 𜇏 𛶃 𛹜 𜄱  
 𜃷  x 𛹜 𜄱  
 𜃁 𜌆 𛸗 𜄱  
 𜀕 𛸗 𛿺 𜄱  
 𛸗 𜉜 𛹢 𜄱  
 
-# 
+#  
 𛽆 𛹜 𛹜 𛸗 𜉈  ≈ 𜈽  
 𜂼 𜉚 𜇶  ≈ 𜈽  
 𜆡 𜌓 𛻌 …  
 𜂕 𜃁  …  
 𛹇 𛴽  
 
-# 
+#  
 𛷳, 𜆮 𛷳  plow 𛾤# 𜆄 𛷳 𜆄 ≈ 𓇾 !!  
 𛷶 countable something  
 
-# events festivals
+# events festivals  
 𒂡 EZEN  𓎱 𓆘 ⲱⲥq ≈ house  
 𓌽  harvest 𓂓 𓏤 𓐝 𓏪 | grape-harvest  
 
@@ -801,7 +801,7 @@ M310 (𜇂)    12  33% boundary ⚠️
 𜈜   M327+M059   𜈙 𛸅  
 
 
-# Titles ≈ names
+# Titles ≈ names  
 𜎼𜎅𜏧 ᵛAtta father (𜎼 VA < PA 𓊪 )  ☑  
 𛿺𜀌𛿺  ≈ 𜎼𜏂𜎼 ᵛataaᵛ •father in name  
 𛿺𛶃𛹜  ᵛašeʳ ≈ father  
@@ -810,7 +810,7 @@ M310 (𜇂)    12  33% boundary ⚠️
 𜊯 𜎢 ≈ 𜊬 𜎣 roᵈ 𓈐 𜊭 riᵛ 𛹂  𒈶 road 𒁽   𜊮 𜊰 𜊱 𜊲 𜊳 𜊴 𜊵 ⇔ 𜊩 𜊪 𜊫 path  
 
 
-# Questions:
+# Questions:  
 𜐺 vs 𜑅  𜑭 𜎆𜊩 vs 𜎅𛵀  𜒉 𜒇 𜏚𜏩  
 𜎢𜊯 rare, but variants 𜊬 𜎣 𜊭 ... ?  
 𜏞 ???  
@@ -832,7 +832,7 @@ M310 (𜇂)    12  33% boundary ⚠️
 𜅏 wool / hair ? (Dahl) 𒊨 𒩏 𒩐 shur2  ⇔ 𒩎 Schur  vs  
 𛹄 ≈ 𛷎 in 𜅊𜅋𜅌𜅍𜅎𜅏 •granary 𜅏 ≈  ≠ 𜆥  
 
-# animals
+# animals  
 𛻰 bunting 𓊹 panther 𓄂 𓃮 𓃭 𓃬 ⇔ 𓆤 𒂗 patesi puzur 𓆥  
 𜈫𜈬𜈭𜈮 𜈰 𜍋 𒂄 𒋚  𒌨 𓃟 𓃡 󳧖 ...  
 𜌢𜌣𜌤𜌥𜌦𜌧𜌨𜌩 𓃗 𓃘  
@@ -842,7 +842,7 @@ M310 (𜇂)    12  33% boundary ⚠️
 𜉨 𜉗 𜈽 𜈿 𛵉 𛵊 sheep  󳧓 󳧔𓄅  
 𜊊 𜊌 𜊩  𜋾 𜈽 𜌁 𜈽 𜋾 𛸠 𜋾 𛵓 goat & cattle 𓏠 𓈖 𓃒 , 󳧔  
 
-## bovids 𜊩
+## bovids 𜊩  
 𛹢 ≠     𓃒 𛹢 𛹜  𒋫 𒋖 [[taur]]  
 𛹢 𛹜  ⇔ 𒋡  𒧫  𒧊 𛸔𛸕 ⇔  𒊩 𛸧𛸨 ⇔ 𜊤𜊥 ???  
 𛹢 𛹜 𛹟  𓄋 𛹛𛹝𛹞𛹠𛹡𛹣𛹤𛹥 ≈ 𒧊  !?! 𒜨 ? 𒨹  𓄏 𓄋 𓄌  𒯜  
@@ -865,19 +865,19 @@ M310 (𜇂)    12  33% boundary ⚠️
 𜐩 kaᵘ ⇔ 𜐪𜍏 ≈ 𜐪𜄘 ne 𜐫𜐪𜐬 ≠ 𛸩 <<<  𜐾𛹧𜄭 𜎾𛹾𜇯𜇬𛹑  
 𜐩 kaʳ𜋒 ≈ 𜎺 hi hill  ⇔ 𓏘 𓌨 𓊖  
 
-## rind
-herder
+## rind  
+herder  
 𜒋 ri 𒊒 RU 𔗅 round missing? 𜂁𜂂𜂃𜂄𜂅𜂆𜂇𜂈𜂉  ⇔ 𜀽 ⇔ 𒌓𜌺𜌹𜌻 ra 𓇶 𓇳 ⇔ 𜌮  
 𜒋 𜒌 𜒍 𜒎 𜒐 ≈ 𜓕𛸬 𓄚 𜂉 𓃔 rind 𓂋 𓈖 𓇋 𓇋 𓃒 "calf"  𓆶 (rare) ⇔ 𜔃 𐠤 re  牛 󵋷 🐄  
 𜒋 𛸒  ri •rind-vieh 𓂋 𓈖 𓊪 𓅱 𓆶 𓏝 ren "young"  𓃶 𜂉 ⇔ 𓋹𓈖𓐍  
 𜒋 𒚴 𒠳 𒠴 𒞫 𒞬 𒞭 GA 𒄞 𒂵  AMAR 𒀫    𒚵 AMAR·TAR 𒀫𒋻  𒚴·𒩡 [[taur]]  
 
-## water buffalo
+## water buffalo  
 𛷸 in 𛷸 𜊱 𜊩   𛺑 𜀲 𛷸   𛷒 𜀱 𛷸 𜀲 𛷸  (𜈽!?)   𛷃𛵹 𛷸    𛼿 𛷻   𛻃 𛷘 𛷖 𛷸 𜊽     𛵱 𜂠 𛷸 𜄵  
 𛷶 𜉚 𛵅 𛿺    𛺌 𛹜 𛷶   (𛴃𛴃!?)  
 𛷷 𜉜 𛵅  in 𛽢 𜌓 𛷽 𜋾 𛿺  𛴃 header  
 𛸃 𜉜 𜁬 𛵨  
-## water ...
+## water ...  
 𛷻 in 𛼿 𛷻  
 𛷻 in  𜄵 𜌓 𛻃 𛷻 𜀶 𜅛 𜄙 fisher? (header)  
 𜄙 fish ≈ vessel ? 𜂢𜂣𜂤𜂥𜂦𜂧𜂨𜂩𜂪𜂫𜂬𜂭𜂮𜂯𜂰𜂱𜂲𜂳𜂴𜂵𜂶𜂷𜂸𜂹𜂺𜂻𜂼𜂽𜂾𜂿𜃀𜃁𜃂𜃃𜃄𜃅𜃆𜃇𜃈𜃉𜃊𜃋𜃌𜃍𜃎𜃏𜃐𜃑𜃒𜃓𜃔𜃕𜃖𜃗𜃘𜃙𜃚𜃛𜃜𜃝𜃞𜃟𜃠𜃡𜃢𜃣𜃤𜃥𜃦𜃧𜃨𜃩𜃪𜃫𜃬𜃭𜃮𜃯𜃰𜃱𜃲𜃳𜃴𜃵𜃶𜃷𜃸𜃹𜃺𜃻𜃼𜃽𜃾𜃿𜄀𜄁𜄂𜄃𜄄𜄅𜄆𜄇𜄈𜄉𜄊𜄋𜄌𜄍𜃽𜄎𜄏𜄐𜄑𜄒𜄓𜄔𜄕𜄖𜄗𜄘𜄙𜄚𜄛𜄜𜄝𜄞𜄟  
@@ -891,18 +891,18 @@ herder
 
 𜌪𜌫𜌬𜍂 ?? 𜍇 𜍈  
 
-# animal (products)
+# animal (products)  
 𜈲𜈳𜈴 horn 𒋛 si 𜒚 sa ≈ 𔒂 sar 𔒂 sú® “horn” ቀርን qarnu [[𓄏]] symbol of 𜈟 "house of ram?"  
-𒋰 𒯭 in 𜊊 𜌡 𜌠 𛹢 𛹛  ≈ 𓄋 𓄌  𒯜 horn
+𒋰 𒯭 in 𜊊 𜌡 𜌠 𛹢 𛹛  ≈ 𓄋 𓄌  𒯜 horn  
 𛺄 𛺣  cheese ( 𛺄 sheep 𛺣𛺉 goat ) 🧀 🧈🥛 𔖆 ≈ 𒢟 𒢠 𒢡 𒆨 ≠ Kessel  
 𛺄 𛺳 kaskh ≈ kak 𒆕 (yo)qurt yogurt   cheese kisim 𒆨  
 𜄉𜂧 "milk"  
 𜃪𜃬 "dairy" ... gunu goat / fermentation?  
 𜄉𜄍  ghee?   𒭶𒭷  🧈 𒉌𒋩  𒉌𒀖  𜓢 𜓵 𜎯 pot  𒉌𒉣  𒅔𒥇 𒥉 𒥊 oil  
-𜉯 𛿊  𛴀𛴀𛴀 ≈ 3 𛿊 of nanny goats 
-𜉴 𜇈  𛴀𛴀𛴀𛴀𛴀𛴀 #  𜇈  of 6 nanny goats   or 6 𜇈  of nanny goats 
+𜉯 𛿊  𛴀𛴀𛴀 ≈ 3 𛿊 of nanny goats  
+𜉴 𜇈  𛴀𛴀𛴀𛴀𛴀𛴀 #  𜇈  of 6 nanny goats   or 6 𜇈  of nanny goats  
 
-# cow vessels and products
+# cow vessels and products  
 
 𛺄𛺅𛺆𛺇𛺈𛺉𛺊𛺋𛺌𛺍𛺎𛺏𛺐𛺑𛺒𛺓𛺔𛺕𛺖𛺗𛺘𛺙𛺚𛺛𛺜𛺝𛺞𛺟𛺠𛺡𛺢𛺣𛺤𛺥𛺦𛺧𛺨𛺩𛺪𛺫𛺬𛺭𛺮𛺯𛺰𛺱𛺲𛺳𛺴𛺵𛺶𛻋𛺷𛺸𛺹𛺺𛺻𛺼𛺽𛺾𛺿  ⇔ 𛹢 𛹜 𛹟  𛹦 𛹧 𛹨 𜄭𜄮  
 𛺄 𛺣  cheese ( 𛺄 sheep 𛺣𛺉 goat ) 🧀 🧈🥛 𔖆 ≈ 𒢟 𒢠 𒢡 𒆨 ≠ Kessel  
@@ -918,7 +918,7 @@ herder
 𛺄𛺳 kaskh cheese kisim 𒆨  
 
 𜑊 𜑋 𜑌 𜑍 𜑎 𜑏 𜑐 𜑑 𜑒 𜑓 𜑔 𜑕 𜑖 𜑗 𜑘 𜑙 𜑚 𜑜  
-𛿧𛿨𛿩𛿪𛿫𛿬𛿭𛿮𛿯𛿰𛿱𛿲𛿳𛿴𛿵𛿶𛿷𛿸𛿹𛿣𛿤𛿥𛿦  | 𒮍 𓊁
+𛿧𛿨𛿩𛿪𛿫𛿬𛿭𛿮𛿯𛿰𛿱𛿲𛿳𛿴𛿵𛿶𛿷𛿸𛿹𛿣𛿤𛿥𛿦  | 𒮍 𓊁  
 𛿩 ≈ 𒮿 ZATU778 ⇔ 𒯆 ZATU787 𓏠 𜑊 𛿩  
 
 𜃇 , 𜃲  𛴍 𛴐 ∑ 𜄱  
@@ -933,9 +933,9 @@ herder
 
 person 𜈩, 𜈩 𛷪 𜄱, 𜌓 𛹜 𜈩 /  𛿯 𜉭 𜈩 𜀖  /  𛿧 𛿺 𜅦 𜈩  𓏠 𓈖 𓃒 𓀭 𓀸 𓀜   𜅦 𒋫 𒊭  with 𛸘 𜋐 𜊩  
 
-# products?
+# products?  
 𜈆 𛺒  
-𛿃 ≈? 𜅊 𛺒  •wool, hair
+𛿃 ≈? 𜅊 𛺒  •wool, hair  
 𜈩 𜊽  but with 𛻃, 𛿑 , 𛼰 !?  
 𛻛 𒉌 •oil, ointment  
 𜆡 ??? rags?  
@@ -1001,7 +1001,7 @@ KAK Kage
 𛻗𛻍𛻎𛻌𛻏𛻐𛻑𛻒𛻓𛻔𛻕𛻖 ≠ 𒢆 𒤜  
 𛻀𛻁𛻂 ≈ 𒩣 𒩤 𒩥 𒩦 ≈ 𓌕 𓉻 𓌇  
 𛻃𛻄𛻅𛻆𛻇𛻈𛻊𛻉 lu 𒣤 ≈ 𒇽 ≈ 𛻃𛻅  ≈ 𓀂 𓀁 person suffix  𛻃 𛵓  𛻃𛿺𛹜   herder of 𛵓 / 𛹜  𓀭 𓀸 𓀜  
-𜂁 𜂂 𜂃 𜂄 𜂅 𜂆 𜂇 𜂈 𜂉  𛻈 𜂁 
+𜂁 𜂂 𜂃 𜂄 𜂅 𜂆 𜂇 𜂈 𜂉  𛻈 𜂁  
 
 󵁰≠  ≠󵄴冎骨 ≠  bone 𛻇  
 
@@ -1065,7 +1065,7 @@ KAK Kage
 𜦮 𜦳 𜧇 𜧞 𜧐  they have a tail 𜧞 and they live in water 𜧐  
 𛹢 ≈ 𛸩 in 𛺄𜄱 𛿺𛸩  ≈  𛺎 𜊩  
 
-# Semantics, phonetics need sorting:
+# Semantics, phonetics need sorting:  
 𛹢  ≈ alpha α  󵒀!  𜦮  𜦳 𐤀 ⇔  𒋼 𓃾 󵘪󵒃vs 󵏡󵑒@󵒜󵀈󵂸󵖰 'head' also of snake!  
 𛹜 𛹟  𜑂 𜑁 𜎛 ᵛe vieh ≈  
 𛹧 𜐻 ≈ al'pha 𛹢  ≈ 𓄋 part  𛹢 𛹜 𛹟  
@@ -1738,7 +1738,7 @@ Already highly abstract, ligatured & numeric continuum
 𛽑	M155  
 𛽒	M155∼f  
 𛽓	M156  
-𛽔	M157   𓉐 ≈ 𒌷 ≈ 𓊖
+𛽔	M157   𓉐 ≈ 𒌷 ≈ 𓊖  
 𛽕	M157+M029	𛽔 𛵷  
 𛽖	M157+M057	𛽔 𛷶  
 𛽗	M157+M059	𛽔 𛸅  
@@ -1819,8 +1819,8 @@ Already highly abstract, ligatured & numeric continuum
 𛾢	M195  
 𛾣	M195+M038	𛾢 𛶡  
 𛾤	M195+M038∼a	𛾢 𛶡  
-𛾥	M195+M057	𛾢 𛷶    𒀭𒍝𒀭 / 𒀭𒊓𒀭𒆠 Anshan?
-𛾦	M195+M057∼a4	𛾢 𛷻   ≈
+𛾥	M195+M057	𛾢 𛷶    𒀭𒍝𒀭 / 𒀭𒊓𒀭𒆠 Anshan?  
+𛾦	M195+M057∼a4	𛾢 𛷻   ≈  
 𛾧	M195∼a 	𛾢 𛷀  
 𛾨	M195∼b  
 𛾩	M195∼c 	𛾢𛵴𜍓  
@@ -2048,7 +2048,7 @@ Already highly abstract, ligatured & numeric continuum
 𜂇	M251∼h  
 𜂈	M251∼i  
 𜂉	M251∼m  
-𜂊	M252   	𒋓 𒋤 sir  𜂊 𒈧  𓋹 𒉣𒄭
+𜂊	M252   	𒋓 𒋤 sir  𜂊 𒈧  𓋹 𒉣𒄭  
 𜂋	M252∼a  
 𜂌	M252∼h  
 𜂍	M252∼i  
@@ -2481,7 +2481,7 @@ Already highly abstract, ligatured & numeric continuum
 𜈸	M343∼h  
 𜈹	M343∼h+M353	𜈸 𜉟  
 𜈺	M343∼h+M354	𜈸 𜉠  
-𜈻	M344  not numeric, start of words in one tablet about 𜈙 𛺹 , 𛼔 𛺹 
+𜈻	M344  not numeric, start of words in one tablet about 𜈙 𛺹 , 𛼔 𛺹  
 𜈼	M344∼d  
 𜈽	M346  
 𜈾	M346∼1  
@@ -2702,8 +2702,8 @@ Already highly abstract, ligatured & numeric continuum
 𜌕	M390  
 𜌖	M390+N14	𜌕 𛴆  
 𜌗	M391  
-𜌘	M393∼a  𓊎
-𜌙	M393∼b  𓊎
+𜌘	M393∼a  𓊎  
+𜌙	M393∼b  𓊎  
 𜌚	M393∼e  
 𜌛	M393∼f  
 𜌜	M393∼fa  

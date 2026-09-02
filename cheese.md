@@ -1,6 +1,6 @@
 names for cheese:  
 
-𒟵 ≈ 回 ≈ 𒃢 GAZI cheese  𒂊𒆥𒁺 ᵏe-qi-du ᵏeqidu qiδu qeso keqi
+𒟵 ≈ 回 ≈ 𒃢 GAZI cheese  𒂊𒆥𒁺 ᵏe-qi-du ᵏeqidu qiδu qeso keqi  
 
 𒆨 kiši in 𒁞 [[ant]] 𒆜𒄴  
 𒆨 kiši in 𒁛 cheese 𒁬 kisim 	𒁦 kisim3 …  
@@ -13,4 +13,4 @@ names for cheese:
 ϩⲁⲗⲱⲙ halōm ⇔ ϩⲁⲗⲙⲓ slime, dung ⇔ serum, sīr  
 ϩⲁⲗⲱⲙ halōm ⇔ halab : half&half kalb [kuhlab](milk) ⇔ 酪 lào 乾酪 干酪 gānlào 乳酪 rǔlào 奶酪 nǎilào  
 
-𒉌 ≈ 𜄉 ≈ 𒥆  in 𒉌𒋩  𒉌𒀖  𒉌𒉣 ghee 𜄍  🧈  𒆕 kak kaskh  𛺄 𛺳 🧀 cheese
+𒉌 ≈ 𜄉 ≈ 𒥆  in 𒉌𒋩  𒉌𒀖  𒉌𒉣 ghee 𜄍  🧈  𒆕 kak kaskh  𛺄 𛺳 🧀 cheese  

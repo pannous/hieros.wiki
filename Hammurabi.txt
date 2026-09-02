@@ -1,1 +1,4314 @@
-../texts/Hammurabi.txt
+𒄩𒄠𒈬𒊏𒁉 Ḫa-am-mu-ra-bi  
+
+Codex Hammurabi - Jurisprudence  
+
+https://ehammurabi.org/#laws  
+
+Bergmann (1953) : cuneiform  
+Abulhab 2017 : transliteration  
+Richardson (2004): translation  
+
+Most beautiful document in which the unicode fonts match the preserved forms closely,  
+the grammar is mostly clear and the vocabulary is sufficiently repetative.  
+
+§1.  
+𒋳𒈠 𒀀𒉿𒈝 𒀀𒉿𒇴 𒌑𒌒𒁉𒅕𒈠 𒉈𒅕𒌓 𒂊𒇷𒋗 𒀉𒁲𒈠 𒆷 𒊌𒋾𒅔 𒋗 𒈬𒌒𒁉𒅕 𒋗 𒀉𒁕𒀝  
+šum-ma a-wi-lum a-wi-lam ú-ub-bi-ir-ma ne-er-tam e-li.šu id-di-ma la uk-ti-in.šu mu-ub-bi-ir.šu id-da-ak  
+šumma awīlum awīlam ubbir-ma nērtam elīšu iddī-ma lā uktīššu, mubbiršu iddâk.  
+If a man accused a man and laid (a charge of) murder against him but has not convicted him, his accuser will be executed.  
+
+𒋳𒈠 𒀀𒉿𒈝 𒆠𒅖𒁉 𒂊𒇷 𒀀𒉿𒅆 𒀉𒁲𒈠 𒆷 𒊌𒋾𒅔𒋗  
+šum-ma a-wi-lum ki-iš-pí e-li a-wi-lim id-di-ma la uk-ti-in.šu  
+If a man laid a charge of witchcraft against a man but has not convicted him,  
+
+𒊭 𒂊𒇷 𒋗 𒆠𒅖𒁍 𒈾𒁺𒌑 𒀀𒈾 𒀭𒀀𒇉 𒄿𒅋𒆷𒀝 𒀭𒀀𒇉 𒄿𒊭𒀠𒇷𒀀𒄠𒈠  
+ša e-li.šu ki-iš-pu na-du-ú a-na dÍD i-il-la-ak dÍD i-ša-al-li-a-am-ma  
+the one against whom the witchcraft charge was laid will go to the River; he will dive into the River,  
+
+𒋳𒈠 𒀭𒀀𒇉 𒅅𒋫𒊭 𒍪  𒈬𒌒𒁉𒅕 𒋗 𒂍𒍪 𒄿𒋰𒁀𒀠  
+šum-ma dÍD ik-ta-ša.sú           mu-ub-bi-ir.šu É.sú i-tab-ba-al  
+and if the River has defeated him, his accuser will take away his estate;  
+
+2.  
+𒋳𒈠 𒀀𒉿𒇴 𒋗𒀀𒋾 𒀭𒀀𒇉 𒌑𒋼𒅁𒁉𒁀𒀸 𒋗𒈠 𒅖𒋫𒀠𒈠𒄠  
+šum-ma a-wi-lam šu-a-ti dÍD ú-te-eb-bi-ba-aš.šu-ma iš-ta-al-ma-am  
+if the River has cleared that man and he has come out alright,  
+
+𒊭 𒂊𒇷𒋗 𒆠𒅖𒁉 𒀉𒁺𒌑 𒀉𒁕𒀝  
+ša e-li.šu ki-iš-pí id-du-ú id-da-ak  
+the one who laid the witchcraft charge against him will be executed;  
+
+𒊭 𒀭𒀀𒇉 𒅖𒇷𒀀𒄠 𒂍 𒈬𒌒𒁉𒊑𒋗 𒄿𒋰𒁀𒀠  
+ša dÍD iš-li-a-am            É mu-ub-bi-ri.šu i-tab-ba-al  
+the one who dove into the River will take away the estate of his accuser.  
+
+3.  
+𒋳𒈠 𒀀𒉿𒈝 𒄿𒈾 𒁲𒉏 𒀀𒈾 𒅆𒁍𒌓 𒍝𒅈𒊏𒁴 𒌑𒍣𒀀𒄠𒈠 𒀀𒉿𒀜 𒅅𒁍𒌑 𒆷 𒊌𒋾𒅔  
+šum-ma a-wi-lum i-na di-nim a-na ši-bu-ut sà-ar-ra-tim ú-ṣí-a-am-ma a-wa-at iq-bu-ú la uk-ti-in  
+If a man came forth in a legal case for (presenting) false testimony (lit. testimony of falsehoods), and has not proved the word/words he spoke,  
+
+𒋳𒈠 𒁲𒉡𒌝 𒋗𒌑 𒁲𒅔 𒈾𒁉𒅖𒁴 𒀀𒉿𒈝 𒋗𒌑 𒀉𒁕𒀝  
+šum-ma di-nu-um šu-ú di-in na-pí-iš-tim a-wi-lum šu-ú id-da-ak  
+if that case is a capital case, that man will be executed.  
+
+4.  
+𒋳𒈠 𒀀𒈾 𒅆𒁍𒌓 𒊺 𒅇 𒆬𒌓 𒌑𒍣𒀀𒄠  
+šum-ma a-na ši-bu-ut ŠE ù KUG.BAR ú-ṣí-a-am  
+If he came forth for testimony about grain or silver,  
+
+𒀀𒊏𒀭 𒁲𒉏 𒋗𒀀𒋾 𒀉𒋫𒈾𒀸𒅆  
+a-ra-an di-nim šu-a-ti it-ta-na-aš-ši.  
+he will bear the penalty of that case.  
+
+5.  
+𒋳𒈠 𒁕𒀀𒀀𒉡𒌝 𒁲𒉆 𒄿𒁲𒅔  
+šum-ma daʸa-a-nu-um di-nam i-di-in  
+If a judge adjudicated a decision,  
+
+𒁍𒊒𒍝𒄠 𒅁𒊒𒍑  
+pu-ru-sà-am ip-ru-ús  
+rendered a verdict,  
+
+𒆪𒉡𒊌𒄭𒁁 𒌑𒊺𒍣𒅁  
+ku-nu-uk-kam ú-še-zi-ib  
+had a sealed document deposited,  
+
+𒉿𒅈𒅗𒉡𒌝𒈠 𒁲𒅔𒋗 𒄿𒋼𒉌  
+wa-ar-ka-nu-um-ma di-in.šu i-te-ni  
+(and) later on changed his decision,  
+
+𒁕𒀀𒀀𒉆 𒋗𒀀𒋾 𒄿𒈾 𒁲𒅔 𒄿𒁲𒉡 𒂊𒉈𒅎 𒌑𒅗𒀭𒉡𒋗𒈠  
+da-a-a-nam šu-a-ti i-na di-in i-di-nu e-ne-em ú-ka-an-nu.šu-ma  
+that judge will be convicted of changing the decision he adjudicated  
+
+𒊒𒄖𒌝𒈠𒄠 𒊭 𒄿𒈾 𒁲𒉏 𒋗𒀀𒋾 𒅁𒁀𒀸𒋗𒌑 𒀀𒁺 𒌋𒈫 𒋗 𒄿𒈾𒀜𒁲𒅔  
+ru-gu-um-ma-am ša i-na di-nim šu-a-ti ib-ba-aš.šu-ú A.RÁ 12.šu i-na-ad-di-in  
+and will give up to twelve times the fine that was in force in that judgment;  
+
+𒅇 𒄿𒈾 𒁍𒌔𒊑𒅎 𒄿𒈾 𒄑𒄖𒍝 𒁕𒀀𒀀𒉡𒋾𒋗 𒌑𒊺𒀉𒁍𒌑𒋗  
+ù i-na pu-úḫ-ri-im i-na gišGU.ZA da-a-a-nu-ti.šu ú-še-et-bu-ú.šu  
+further, he will be removed from his judicial seat in the assembly,  
+
+𒈠 𒌑𒌌 𒄿𒋫𒅈𒈠 𒀉𒋾 𒁕𒀀𒀀𒉌 𒄿𒈾 𒁲𒉏 𒌑𒌌 𒍑𒊭𒀊  
+ma ú-ul i-ta-ar-ma it-ti da-a-a-ni i-na di-nim ú-ul uš-a(!TA)-ab  
+and will not longer sit with the judges in decision(s).  
+
+
+6.  
+𒋳𒈠 𒀀𒉿𒈝 𒃻𒂵 𒀭 𒅇 𒂍𒃲 𒅖𒊑𒅅 𒀀𒉿𒈝 𒋗𒌑 𒀉𒁕𒀝  
+šum-ma a-wi-lum NÍG.GA DINGIR ù É.GAL iš-ri-iq, a-wi-lum šu-ú id-da-ak;  
+If a man stole property of a god or the palace, that man will be executed;  
+
+𒅇 𒊭 𒋗𒌫𒂵𒄠 𒄿𒈾 𒂵𒋾𒋗 𒅎𒄷𒊒 𒀉𒁕𒀝  
+ù ša šu-úr-qá-am i-na qá-ti.šu ⁿim-ḫu-ru id-da-ak  
+moreover, whoever received stolen property from him will be executed.  
+
+7.  
+𒋳𒈠 𒀀𒉿𒈝 𒇻 𒆬𒌓 𒇻 𒆬𒄀 𒇻 𒀴 𒇻 𒊩𒆳 𒇻 𒄞 𒇻 𒇻 𒇻 𒀲 𒅇 𒇻 𒈪𒅎𒈠 𒋳𒋗  
+[s]um-ma a-wi-lum lu KUG.BABBAR lu KUG.SIG17 lu ᵛÌR lu GEME2 lu GUD lu UDU lu ANŠE ù lu mi-im-ma šum.šu  
+If a man has either silver or gold or a male slave or a female slave or an ox or a sheep or a donkey or anything at all  
+
+𒄿𒈾 𒂵𒀜 𒌉 𒀀𒉿𒅆 𒅇 𒀴 𒀀𒉿𒅆 𒁀𒈝 𒅆𒁉 𒅇 𒊑𒅅𒊓𒁴 𒅖𒋫𒄠 𒅇 𒇻 𒀀𒈾 𒈠𒍝𒊒𒁴 𒅎𒄷𒌨 𒀀𒉿𒈝 𒋗𒌑 𒊬𒊏𒀝 𒀉𒁕𒀝  
+i-na qá-at DUMU a-wi-lim!(LUM) ù lu ÌR a-wi-lim ba-lum ši-bi ù ri-ik-sa-tim iš-ta-am ù lu ana ma-ṣa-ru-tim im-ḫu-ur a-wi-lum šu-ú šar-ra-aq id-da-ak  
+purchased or accepted for safekeeping from a member of the awīlum class or an awīlum’s slave without witnesses and contracts, said man is a thief; he will be execut  
+
+
+𒋳𒈠 𒀀𒉿𒈝 𒇻 𒄞 𒇻 𒇻 𒇻 𒀲 𒇻 𒋚 𒅇 𒇻 𒄑𒈣 𒅖𒊑𒅅  
+šum-ma a-wi-lum lu GUD lu UDU lu ANŠE lu šaḫâm(ŠAḪ) ù lu gišMÁ iš-ri-iq  
+If a man stole either an ox or a sheep or a donkey or a pig or a boat,  
+
+𒋳𒈠 𒊭 𒄿𒅆 𒋳𒈠 𒊭 𒂍𒃲 𒀀𒁺 𒌍 𒋗 𒄿𒈾 𒀜𒁲𒅔  
+šum-ma ša i-lim šum-ma ša É.GAL A.RÁ 30.šu i-na.ad-di-in  
+if it belonged to the god or the palace, he will give up to thirty-fold; 𓂋  
+
+𒋳𒈠 𒊭  𒈦𒂗𒆕           𒀀𒁺 𒌋 𒋗 𒄿𒊑𒀀𒀊  
+šum-ma ša MAŠ.EN.GAG A.RÁ 10.šu i-ri-a-ab  
+if it belonged to a muškēnum, he will give back up to ten-fold;  
+
+𒋳𒈠  𒊬𒊏𒂵𒉡𒌝  𒊭 𒈾𒁕𒉏 𒆷 𒄿𒋗 𒀉𒁕𒀝  
+šum-ma šar-ra-qá-nu-um ša na-da-nim   la  ʰi.šu   id-da-ak  
+if the thief in question does not have what must be given (or, anything to give) he will be executed.  
+
+
+𒋳𒈠 𒀀𒉿𒈝 𒊭 𒈪𒅎𒈬𒋗 𒄬𒆪 𒈪𒅎𒈠𒋗 𒄬𒂵𒄠 𒄿𒈾 𒂵𒋾 𒀀𒉿𒅆 𒄑𒍝𒁀𒀜  
+šum-ma a-wi-lum ša mi-im-mu.šu ḫal-qú mi-im-ma.šu ḫal-qá-am i-na qá-ti a-wi-lim iṣ-ṣa-ba-at  
+If a man whose property is missing has seized his missing property in a(nother) man’s possession,  
+
+𒀀𒉿𒈝 𒊭 𒄷𒌌𒄣  
+a-wi-lum ša ḫu-ul-qum  
+the man in whose possession the missing(stolen) property ..   √ḫalāqu "lost"  
+
+𒄿𒈾 𒂵𒋾𒋗 𒍝𒀊𒌅  
+i-na qá-ti.šu ṣa-ab-tu  
+was seized in his possession,  
+
+𒈾𒁲𒈾𒉡𒌝𒈪 𒀉𒁲𒉆  
+na-di-na-nu-um-mi id-di-nam  
+"A seller sold (it) to me,"  
+
+𒈠𒄯    𒅆𒁉𒈪 𒀀𒊭𒄠 𒅅𒋫𒁉  
+ma-ḫar ši-bi-mi       a-ša-am   iq-ta-bi  
+"I purchased (it) before witnesses,"  
+
+𒅇 𒁁𒂖 𒄷𒌌𒆠𒅎  
+ù      be-el   ḫu-ul-qí-im  
+and the owner(bearer) of the missing property  
+
+𒅆𒁉 𒈬𒁲 𒄷𒌌𒆠𒅀𒈪 𒇻𒌒𒇴 𒅅𒋫𒁉  
+ši-bi     mu-de ḫu-ul-qí.ia-mi     lu-ub-lam iq-ta-bi  
+has said, "Let me produce witnesses who recognize(mind) my missing property."  
+
+𒊭𒀀𒀀𒈠𒉡𒌝     𒈾𒁲𒅔 𒀉𒁲𒉡𒋳  
+ša-a-a-ma-nu-um na-di-in    id-di-nu.šum  
+The buyer has produced the seller who sold it to him,  
+
+𒅇 𒅆𒁉 𒊭 𒄿𒈾 𒈤𒊑𒋗𒉡 𒄿𒊭𒈬 𒀉𒁀𒇴  
+ù       ši-bi     ša i-na    maḫ-ri.šu-nu i-ša-mu it-ba-lam  
+and the witnesses before whom he purchased it (out-bring),  
+
+𒅇 𒁁𒂖 𒄷𒌌𒆠𒅎  
+ù be-el ḫu-ul-qí-im  
+and the owner of the missing property  
+
+𒅆𒁉 𒈬𒁲 𒄷𒌌𒆠𒋗 𒀉𒁀𒇴  
+ši-bi      mu-de ḫu-ul-qí.šu it-ba-lam  
+has produced the witnesses who recognize his missing property.  
+
+𒁕𒀀𒀀𒉡   𒀀𒉿𒀀𒋾𒋗𒉡 𒄿𒅎𒈠𒊒𒈠  
+da-a-a-nu a-wa-a-ti.šu-nu i-im-ma-ru-ma  
+The judges shall examine their statements,  
+
+𒅆𒁍 𒊭 𒄿𒈾 𒈤𒊑𒋗𒉡   𒅆𒈬𒌝 𒅖𒊭𒈬  
+ši-bu ša maḫ-ri.šu-nu ši-mu-um iš-ša-mu  
+and if the witnesses before whom the purchase was made  
+
+𒅇 𒅆𒁍 𒈬𒁲 𒄷𒌌𒆠𒅎 𒈬𒁺 𒍪𒉡  
+ù      ši-bu  mu-de  ḫu-ul-qí-im      mu-du.sú-nu  
+together with the witnesses who recognize the missing property  
+
+𒈠𒄯   𒄿𒅆 𒄿𒂵𒀊𒁍𒈠  
+ma-ḫar i-lim  i-qá-ab-bu-ma  
+declare what they know before the god,  
+
+𒈾𒁲𒈾𒉡𒌝   𒊬𒊏𒀝 𒀉𒁕𒀝  
+na-di-na-nu-um šar-ra-aq   id-da-ak  
+then the seller is a thief; he shall be put to death.  
+
+𒀀𒉿𒈝 𒊭 𒄷𒌌𒄣 𒄿𒈾 𒂵𒋾𒋗 𒍝𒀊𒌅 𒈾𒁲𒈾𒉡𒌝𒈪 𒀉𒁲𒉆 𒈠𒄯 𒅆𒁉𒈪 𒀀𒊭𒄠 𒅅𒋫𒁉 𒅇 𒁁𒂖 𒄷𒌌𒆠𒅎 𒅆𒁉 𒈬𒁲 𒄷𒌌𒆠𒅀𒈪 𒇻𒌒𒇴 𒅅𒋫𒁉 𒊭𒀀𒀀𒈠𒉡𒌝 𒈾𒁲𒅔 𒀉𒁲𒉡𒋳 𒅇 𒅆𒁉 𒊭 𒄿𒈾 𒈤𒊑𒋗𒉡 𒄿𒊭𒈬 𒀉𒁀𒇴 𒅇 𒁁𒂖 𒄷𒌌𒆠𒅎 𒅆𒁉 𒈬𒁲 𒄷𒌌𒆠𒋗 𒀉𒁀𒇴 𒁕𒀀𒀀𒉡 𒀀𒉿𒀀𒋾𒋗𒉡 𒄿𒅎𒈠𒊒𒈠 𒅆𒁍 𒊭 𒄿𒈾 𒈤𒊑𒋗𒉡 𒅆𒈬𒌝 𒅖𒊭𒈬 𒅇 𒅆𒁍 𒈬𒁲 𒄷𒌌𒆠𒅎 𒈬𒁺 𒍪𒉡 𒈠𒄯 𒄿𒅆 𒄿𒂵𒀊𒁍𒈠 𒈾𒁲𒈾𒉡𒌝 𒊬𒊏𒀝 𒀉𒁕𒀝  
+
+a-wi-lum ša ḫu-ul-qum i-na qá-ti.šu ṣa-ab-tu na-di-na-nu-um-mi id-di-nam ma-ḫar ši-bi-mi a-ša-am iq-ta-bi ù be-el ḫu-ul-qí-im ši-bi mu-de ḫu-ul-qí-ia-mi lu-ub-lam iq-ta-bi ša-a-a-ma-nu-um na-di-in id-di-nu.šum ù ši-bi ša i-na maḫ-ri.šu-nu i-ša-mu it-ba-lam ù be-el ḫu-ul-qí-im ši-bi mu-de ḫu-ul-qí.šu it-ba-lam da-a-a-nu a-wa-a-ti.šu-nu i-im-ma-ru-ma ši-bu ša maḫ-ri.šu-nu ši-mu-um iš-ša-mu ù ši-bu mu-de ḫu-ul-qí-im mu-du.sú-nu ma-ḫar i-lim i-qá-ab-bu-ma na-di-na-nu-um šar-ra-aq id-da-ak  
+
+(and) the man in whose possession the missing property was seized has said, “A seller sold to me; I bought before witnesses,” and the owner of the stolen property has said, “Let me produce witnesses who recognize my stolen property,” (and) the buyer has produced the seller who sold to him and the witnesses before whom he bought and the owner of the stolen property has produced the witnesses who recognize his stolen property, the judges will consider their words and if the witnesses before whom the purchase was made and the witnesses who recognize the stolen property say what they know before the god then the seller is a thief; he will be executed;  
+
+𒁁𒂖 𒄷𒌌𒆠𒅎  𒄷𒇻𒊌𒋗 𒄿𒇷𒆠  
+be-el ḫu-ul-qí-im ḫu-lu-uq.šu i-le-qé  
+the owner of the stolen property will receive his stolen property;  
+
+𒊭𒀀𒀀𒈠𒉡𒌝     𒄿𒈾 𒁉𒀉 𒈾𒁲𒈾𒉏 𒆬𒌓 𒅖𒆪𒇻 𒄿𒇷𒆠  
+ša-a-a-ma-nu-um i-na    bi-it       na-di-na-nim KUG.BABBAR iš-qú-lu i-le-qé  
+the buyer will receive the silver he weighed out from the seller’s estate.  
+
+§10  
+𒋳𒈠 𒊭𒀀𒀀𒈠𒉡𒌝 𒈾𒁲𒅔 𒀉𒁲𒉡𒋳 𒅇 𒅆𒁉 𒊭 𒄿𒈾 𒈤𒊑𒋗𒉡 𒄿𒊭𒈬 𒆷 𒀉𒁀𒇴  
+šum-ma ša-a-a-ma-nu-um na-di-in id-di-nu.šum ù ši-bi ša i-na maḫ-ri.šu-nu i-ša-mu la it-ba-lam  
+If the buyer has not produced the seller who sold to him and the witnesses before whom he bought,  
+
+𒁁𒂖 𒄷𒌌𒆠𒅎𒈠 𒅆𒁉 𒈬𒁲 𒄷𒌌𒆠𒋗 𒀉𒁀𒇴  
+be-el   ḫu-ul-qí-im-ma     ši-bi     mu-de ḫu-ul-qí.šu it-ba-lam  
+but the owner of the stolen property has produced witnesses who recognize his stolen property,  
+
+𒊭𒀀𒀀𒈠𒉡𒌝     𒊬𒊏𒀝 𒀉𒁕𒀝    𒁁𒂖 𒄷𒌌𒆠𒅎 𒄷𒇻𒊌𒋗 𒄿𒇷𒆠  
+ša-a-a-ma-nu-um šar-ra-aq id-da-ak         be-el ḫu-ul-qí-im ḫu-lu-uq.šu i-le-qé  
+the buyer is a thief; he will be executed;    the owner of the property will receive his stolen property.  
+
+§11  
+𒋳𒈠  𒁁𒂖 𒄷𒌌𒆠𒅎 𒅆𒁉 𒈬𒁲 𒄷𒌌𒆠𒋗  𒆷 𒀉𒁀𒇴 𒍝𒅈  
+šum-ma  be-el ḫu-ul-qí-im        ši-bi  mu-de    ḫu-ul-qí.šu      la it-ba-lam sà-ar  
+If the owner of the property has not produced witnesses who recognise his stolen property he is a liar;  
+
+𒌅𒍑𒊭𒄠𒈠 𒀉𒆠 𒀉𒁕𒀝  
+tu-uš-ša-am-ma   id-ke   id-da-ak  
+he raised only slander; he will be executed.  
+
+§12  
+𒋳𒈠 𒈾𒁲𒈾𒉡𒌝 𒀀𒈾 𒅆𒅎𒁴 𒀉𒋫𒆷𒀝  
+šum-ma na-di-na-nu-um a-na ši-im-tim it-ta-la-ak  
+If the seller has passed on (the buyer),  
+
+𒊭𒀀𒀀𒈠𒉡𒌝 𒄿𒈾 𒁉𒀉 𒈾𒁲𒈾𒉏 𒊒𒄖𒌝𒈨𒂊   𒁲𒉏 𒋗𒀀𒋾 𒀀𒁺 𒐊 𒋗 𒄿𒇷𒆠  
+ša-a-a-ma-nu-um i-na bi-it na-di-na-nim      ru-gu-um-me-e di-nim šu-a-ti A.RÁ 5.šu i-le-qé  
+the buyer will receive up to five times the fine for that judgment from the seller’s estate.  
+
+§13  
+𒋳𒈠 𒀀𒉿𒈝 𒋗𒌑 𒅆𒁍𒋗 𒆷 𒄫𒁍 𒁕𒀀𒀀𒉡 𒀀𒁕𒉆 𒀀𒈾 𒌗 𒐋𒄰 𒄿𒊭𒀝𒅗𒉡𒋳𒈠  
+šum-ma a-wi-lum šu-ú ši-bu.šu la qer-bu, da-a-a-nu a-da-nam a-na ITI.6.KAM i-ša-ak-ka-nu.šum-ma  
+If that man’s witnesses are not nearby, the judges will set for him a period of six months,  
+
+𒋳𒈠 𒄿𒈾 𒌗 𒐋𒄭𒁁  𒅆𒁉𒋗  𒆷 𒅕𒁲𒀀𒄠   𒀀𒉿𒈝  𒋗𒌑 𒍝𒅈  
+šum-ma i-na ITI.6. KAM   ši-bi.šu      la   ir-de-a-am a-wi-lum šu-ú sà-ar  
+and if in six months he has not brought forward his witnesses, that man is a liar;  
+
+a-ra-an   di-nim   šu-a-ti    it-ta-na-aš-ši  
+𒀀𒊏𒀭   𒁲𒉏 𒋗𒀀𒋾   𒀉𒋫𒈾𒀸𒅆  
+he will bear the penalty of that case.  
+
+§14  
+𒋳𒈠  𒀀𒉿𒈝  𒌉   𒀀𒉿𒅆   𒍢𒄴𒊏𒄠   𒅖𒋫𒊑𒅅 𒀉𒁕𒀝  
+šum-ma a-wi-lum DUMU a-wi-lim ṣe-eḫ-ra-am    iš-ta-ri-iq       id-da-ak  
+If a man has kidnapped (lit., stolen) the young son of a man, he will be executed.  
+
+§15  
+𒋳𒈠  𒀀𒉿𒈝  𒇻 𒀴 𒂍𒃲 𒇻 𒊩𒆳 𒂍𒃲    𒇻 𒀴 𒈦𒂗𒆕     𒇻 𒊩𒆳   𒈦𒂗𒆕     𒆍𒃲 𒍑𒋼𒍣 𒀉𒁕𒀝  
+šum-ma a-wi-lum lu ÌR É.GAL lu GEME2 É.GAL lu ÌR MAŠ.EN.GAG lu GEME2 MAŠ.EN.GAG ABUL uš-te-ṣí id-da-ak  
+
+§16  
+𒋳𒈠  𒀀𒉿𒈝  𒇻 𒀴     𒇻 𒊩𒆳   𒄬𒂵𒄠  𒊭  𒂍𒃲 𒅇 𒇻 𒈦𒂗𒆕     𒄿𒈾 𒁉𒋾𒋗 𒅕𒋫𒆠𒈠    𒀀𒈾 𒅆𒋛𒀉   𒈾𒄀𒊑𒅎 𒆷  𒍑𒋼𒍣𒀀𒄠   𒁁𒂖  𒂍   𒋗𒌑  𒀉𒁕𒀝  
+šum-ma a-wi-lum lu wardam lu amtam ḫal-ga-am ša êkallim u lu MAŠ.EN.KAK i-na bi-ti.šu ir-ta-ki-ma a-na ši-si-it na-gi-ri-im la uš-te-zi-a-am be-el bîtim šu-u id-da-ak  
+If a man has hidden in his house a slave or slave-girl who has disappeared from the temple or from a workman and does not produce them when the alarm is raised, the owner of that house shall be killed.  
+
+§17  
+𒋳𒈠  𒀀𒉿𒈝  𒇻 𒀴 𒇻 𒊩𒆳   𒄬𒂵𒄠   𒄿𒈾 𒍢𒊑𒅎 𒄑𒁀𒀜𒈠   𒀀𒈾  𒁁𒇷𒋗  𒅕𒋼𒁲𒀀𒀸𒋗      𒈫 𒂆 𒆬𒌓 𒁁𒂖 𒀴 𒄿𒈾𒀜𒁲𒅖𒋳  
+šum-ma a-wi-lum lu ÌR lu GEME2 ḫal-qá-am i-na ṣe-ri-im iṣ-ba-at-ma a-na be-lí.šu ir-te-de-a-aš.šu 2 GÍN KUG.BABBAR be-el ÌR i-na-ad-di-iš.šum  
+If a man captured an escaped male or female slave in the hinterland and has conducted him to his owner, the slave’s owner will give him two shekels of silver.  
+
+𒋳𒈠 𒀴 𒋗𒌑 𒁁𒂖𒋗 𒆷 𒄑𒍝𒆗 𒀀𒈾 𒂍𒃲 𒄿𒊑𒀉𒁲𒋗 𒉿𒅈𒅗𒍪 𒅁𒉺𒅈𒊏𒀸𒈠 𒀀𒈾 𒁁𒇷𒋗 𒌑𒋫𒅈𒊒𒋗  
+šum-ma ÌR šu-ú be-el.šu la iz-za-kar a-na É.GAL i-re-ed-de.šu wa-ar-ka.sú ip-pa-ar-ra-ás-ma a-na be-lí.šu ú-ta-ar-ru.šu  
+If said slave has not named his owner, he will conduct him to the palace; the circumstances of his case will be investigated and he will be returned to his owner.  
+
+§ 19  
+𒋳𒈠 𒀴 𒋗𒀀𒋾 𒄿𒈾 𒁉𒋾𒋗 𒅅𒋫𒆷𒋗 𒉿𒅈𒅗 𒀴 𒄿𒈾 𒂵𒋾𒋗 𒀉𒋫𒊍𒁀𒀜 𒀀𒉿𒈝 𒋗𒌑 𒀉𒁕𒀝  
+šum-ma ÌR šu-a-ti i-na bi-ti.šu ik-ta-la.šu wa-ar-ka ÌR i-na qá-ti.šu it-ta-aṣ-ba-at a-wi-lum šu-ú id-da-ak.  
+If he has kept that slave in his house (and) later the slave has been caught in his possession, that man will be executed.  
+
+𒋳𒈠 𒀴 𒄿𒈾 𒂵𒀜 𒍝𒁉𒋫𒉌 𒋗 𒄴𒋫𒇷𒅅  
+šum-ma ÌR i-na qáᵇat ṣa-bi-ta-ni.šu iḫ-ta-li-iq  
+If the slave has escaped from his captor(s),  
+𒀀𒉿𒈝 𒋗𒌑 𒀀𒈾 𒁁𒂖 𒀴 𒉌𒅖 𒄿𒅆 𒄿𒍝𒆗𒈠 𒌑𒋫𒀸𒊬  
+a-wi-lum šu-ú a-na be-el      ÌR   ni-iš   i-lim  i-za-kar-ma ú-ta-aš-šar  
+that man will swear by the life of the god to the slave’s owner and be released.  
+
+Law § 21 - Cuneiform - Law Code of Hammurabi  
+𒋳𒈠  𒀀𒉿𒈝 𒁉𒌓   𒅁𒇻𒍑   𒄿𒈾 𒉺𒉌 𒁉𒅋𒅆𒅎 𒋗𒀀𒋾 𒄿𒁺𒊌𒆪𒋗𒈠 𒄿𒄩𒀠𒆷𒇻𒋗  
+šum-ma a-wi-lum  bi-tam    ip-lu-uš    i-na     pa-ni  pí-il-ši-im              šu-a-ti    i-du-uk-ku.šu-ma i-ʾa4-al-la-lu.šu  
+If a man broke into a house, he will be executed and hung in front of that breach. (𒇲 la₂ 𒇳 lal₂)  
+
+𒋳𒈠 𒀀𒉿𒈝   𒄷𒌒𒌓     𒄴𒁍𒌓𒈠    𒀉𒋫𒊍𒁀𒀜   𒀀𒉿𒈝 𒋗𒌑 𒀉𒁕𒀝  
+šum-ma a-wi-lum  ʳḫu-ub-tam iḫ-bu-ut-ma    it-ta-aṣ-ba-at         a-wi-lum šu-ú  id-da-ak  
+If a man committed a robbery and has been caught, that man will be executed.  
+
+§ 23  
+𒋳𒈠 𒄩𒀊𒁀𒌈 𒆷 𒀉𒋫𒊍𒁀𒀜  
+šum-ma ḫa-ab-ba-tum la it-ta-aṣ-ba-at  
+If the robber has not been caught,  
+
+𒀀𒉿𒈝 𒄩𒀊𒌈 𒈪𒅎𒈠𒋗 𒄬𒂵𒄠 𒈠𒄩𒅈 𒄿𒅆 𒌑𒁀𒅈𒈠  
+a-wi-lum ʳḫa-ab-tum   mi-im-ma.šu ḫal-qá-am  ma-ḫa-ar   i-lim ú-ba-ar-ma  
+the robbed man will establish his missing property before the god  
+
+𒌷 𒅇 𒊏𒁉𒀀𒉡𒌝 𒊭 𒄿𒈾 𒅕𒍢𒋾𒋗𒉡 𒅇 𒉺𒁲𒋗𒉡 𒄷𒌒𒌈 𒄴𒄩𒀊𒌅  
+URU ù ra-bi-a-nu-um ša i-na er-ṣe-ti.šu-nu ù pa-ṭi.šu-nu ḫu-ub-tum iḫ-ḫa-ab-tu  
+and the town and mayor in whose region and district the robbery was committed  
+
+𒈪𒅎𒈠𒋗 𒄬𒂵𒄠 𒄿𒊑𒀀𒀊𒁍𒋳  
+mi-im-ma.šu ḫal-qá-am   i-ri-a-ab-bu.šum  
+will replace his missing property for him.  
+
+THATS NICE!!  
+
+𒋳𒈠  𒈾𒁉𒅖𒌈  𒌷 𒅇 𒊏𒁉𒀀𒉡𒌝  𒄿 𒈠𒈾 𒆬𒌓     𒀀𒈾 𒉌𒅆𒋗 𒄿𒊭𒂵𒇻  
+šum-ma na-pí-iš-tum   URU ù ra-bi-a-nu-um      1 MA.NA SIL.BAR a-na ᵛni-ši.šu i-ša-qá-lu  
+If a life (was lost), the town and mayor will weight [sic] out one mina of silver to his people. (?)  
+
+§ 25  
+𒋳𒈠 𒄿𒈾 𒂍 𒀀𒉿𒅆 𒄿𒊭𒌈 𒅔𒈾𒁉𒄴𒈠  
+šum-ma i-na É a-wi-lim ᵖi-ša-tum in-na-pí-iḫ-ma  
+If fire broke out in a man’s house  
+
+𒀀𒉿𒈝 𒊭 𒀀𒈾 𒁍𒌌𒇷𒅎 𒅋𒇷𒆪 𒀀𒈾 𒉡𒈠𒀜 𒁁𒂖 𒂍 𒄿𒅔𒋗 𒅖𒅆𒈠 𒉡𒈠𒀜 𒁁𒂖 𒂍 𒅋𒋼𒆠  
+a-wi-lum ša a-na bu-ul-li-im il-li-ku a-na nu-ma-at be-el É i-in.šu iš-ši-ma nu-ma-at be-el É il-te-qé(!DI)  
+and a man who went to extinguish (it) cast his eye on the house owner’s furnishings  
+and has taken the house owner’s furnishings,  
+
+𒀀𒉿𒈝 𒋗𒌑 𒀀𒈾 𒄿𒊭𒁴 𒋗𒀀𒋾 𒅔𒈾𒀜𒁲  
+a-wi-lum šu-ú a-na i-ša-tim šu-a-ti in-na-ad-di  
+that man will be thrown on that fire.  
+
+§ 26  
+𒋳𒈠 𒇻 𒂇𒍑   𒅇 𒇻 𒋗𒄩    𒊭 𒀀𒈾  𒄯𒊏𒀭  𒊬𒊑𒅎 𒀀𒆷𒀝𒋗 𒂵𒁍𒌑 𒆷 𒅋𒇷𒅅  
+šum-ma lu AGAᶥʳÚS ù lu πŠU.ḪA ša a-na ᵍḫar-ra-an šar-ri-im    ʷa-la-ak.šu qá-bu-úᵗ     la   ʷil-li-ik,  
+Sei mal Aegaeʳus ù'or pišuḫaʳ ša ana guerrein zarim walak šu gebot nula willig  
+If either a "rēdûm" footsoldier or a “fisherman” whose going on a royal campaign was commanded did not go,  
+𓂋 𓂧 𓂾  
+
+𒅇 𒇻 𒇽𒆪𒂷           𒄿𒄥𒈠 𒁍𒄴𒋗 𒀉𒁕𒊏𒀜 𒇻 𒂇𒍑 𒅇 𒇻 𒋗𒄩 𒋗𒌑 𒀉𒁕𒀝  
+ù lu lú.agram(ḪUN.GÁ) i-gur-ma pu-úḫ.šu iṭ-ṭa-ra-ad lu AGA.ÚS ù lu ŠU.ḪA šu-ú id-da-ak;  
+or hired a hireling and has sent (him as) his substitute, said footsoldier or “fisherman” will be executed;  
+
+𒈬𒈾𒀝𒄀𒅕𒋗 𒂍𒍪 𒄿𒋰𒁀𒀠  
+mu-na-ag-ge-er.šu É.sú i-tab-ba-al  
+his denouncer will take his estate [for himself].  
+
+𒋳𒈠 𒇻 𒂇𒍑 𒅇 𒇻𒌑 𒋗𒄩 𒊭 𒄿𒈾 𒆗𒈾𒀜 𒊬𒊑𒅎 𒌅𒌨𒊒 … XXX  
+šum-ma lu AGA.ÚS ù lu ŠU.ḪA ša i-na dan-na-at šar-ri-im tu-úr-⸢ru⸣ wa-ar-[k]i.šu A.ŠÀ.šu ù gišKIRI6.šu a-na ša-ni-im id-di-nu-ma i-li-ik.šu it-ta-la-ak šum-ma i[t]-tu-ra-am-ma URU.šu ik-ta-áš-dam A.ŠÀ.šu ù gišKIRI6.šu ú-ta-ar-ru.šum-ma šu-ma i-li-ik.šu i-il-la-ak  
+If, after the departure of either a rēdûm or a bāʾerum who was taken captive in royal military service,  
+his field or orchard was given to another and he has performed his ilkum-service, if he has come back and reached his town, his field or orchard will be returned to him and he himself will perform his ilkum-service.  
+
+
+𒋳𒈠 𒇻 𒂇𒍑 𒅇 𒇻𒌑 𒋗𒄩 𒊭 𒄿𒈾 𒆗𒈾𒀜 𒊬𒊑𒅎 𒌅𒌨𒊒 𒌉𒋗 𒅋𒄭𒁁 𒀀𒆷𒄭𒁁 𒄿𒇷𒄿 𒀀𒊮 𒅇 𒄑𒊬 𒅔𒈾𒀜𒁲𒅖𒋳𒈠 𒄿𒇷𒅅 𒀀𒁉𒋗 𒄿𒅋𒆷𒀝  
+šum-ma lu AGA.ÚS ù lu-ú ŠU.ḪA ša i-na dan-na-at šar-ri-im tu-ú[r]-ru DUMU.šu ʷil-kam ʷa-la-kam ʷi-le-i  A.ŠÀ ù gišKIRI6 in-na-ad-di-iš.šum-ma ʷi-li-i[k a]-bi.šu ʷi-il-[la-a]k  
+If the son of either a rēdûm or a bāʾerum who was taken captive in royal military service is able to perform the ilkum-service, the field or orchard will be given to him to perform his father’s ilkum-service.  
+
+§ 29  
+𒋳𒈠 𒌉𒋗 𒍢𒄭𒅕𒈠 𒄿𒇷𒅅 𒀀𒁉𒋗 𒀀𒆷𒄭𒁁 𒆷 𒄿𒇷𒄿  
+šum-ma DUMU.šu ṣe-ḫe-er-[m]a ʷi-li-ik a-bi.šu ʷa-la-kam la ʷi-le-i,  
+If his son is (too) young and cannot perform his father’s ʷilkum-service,  
+
+𒊭𒇻𒍑𒋾 𒀀𒊮  𒅇 𒄑𒊬   𒀀𒈾 𒌝𒈪𒋗 𒅔𒈾𒀜𒁲𒅔𒈠 𒌝𒈠𒋗 𒌑𒊏𒀊𒁀𒋗  
+ša-lu-uš-ti    AᶜŠÀ ù giš.KIRI6 a-na um-mi.šu in-na-a[d]-di-in-ma um-ma.šu ú-ra-ab-ba.šu  
+one-third of the field or orchard will be given to his mother and his mother will raise him.  
+++  
+
+§ 30  
+𒋳𒈠 𒇻 𒂇𒍑 𒅇 𒇻 𒋗𒄩 𒀀𒊮𒋗 𒄑𒊬𒋗 𒅇 𒂍𒍪 𒄿𒈾 𒉺𒉌 𒅋𒆠𒅎 𒀉𒁲𒈠  
+šum-ma lu AGA.ÚS ù lu ŠU.ḪA A.ŠÀ.šu gišKIRI6.šu ù É.sú i-na pa-ni il-ki-im id-di-ma  
+If either a rēdûm or a bāʾerum abandoned his field, orchard, or house on account of the ilkum-service  
+𒌓𒁕𒀊𒁉𒅕 𒊭𒉡𒌝 𒉿𒅈𒆠𒋗 𒀀𒊮𒋗 𒄑𒊬𒋗 𒅇 𒂍𒍪 𒄑𒁀𒀜𒈠  
+ud-da-ap-pí-ir ša-nu-um wa-ar-ki.šu A.ŠÀ.šu gišKIRI6.šu ù É.sú iṣ-ba-at-ma  
+and has gone away, (and) after his departure another took over his field, orchard, or house  
+𒈬 𒐈 𒄰 𒄿𒇷𒅅𒋗 𒀉𒋫𒆷𒀝 𒋳𒈠 𒀉𒌅𒊏𒄠𒈠 𒀀𒊮𒋗 𒄑𒊬𒋗 𒅇 𒂍𒍪 𒄿𒅕𒊑𒅖 𒌑𒌌 𒅔𒈾𒀜𒁲𒅖𒋳 𒊭 𒄑𒍝𒀊𒌅𒈠 𒄿𒇷𒅅𒋗 𒀉𒋫𒀠𒆪 𒋗𒈠 𒄿𒅋𒆷𒀝  
+MU.3.KAM i-li-ik.šu it-ta-la-ak šum-ma it-tu-ra-am-ma A.ŠÀ.šu gišKIRI6.šu ù É.sú i-ir-ri-iš ú-ul in-na-ad-di-iš.šum ša iṣ-ṣa-ab-tu-ma i-li-ik.šu it-ta-al-ku šu-ma i-il-la-ak  
+and has performed his ilkum-service for three years, if he has returned and wants his field, orchard, or house, it will not be given to him; it is the one who took over and has performed his ilkum-service who will perform (it).  
+HARD ŠATTAM  
+
+§ 31  
+𒋳𒈠   𒊭𒀜𒌓  𒅖𒋾𒀀𒀜𒈠 𒌓𒁕𒀊𒁉𒅕𒈠 𒀉𒌅𒊏𒄠  
+šum-ma ša-at-tam iš-ti-a-at-ma    ud-da-ap-pí-ir-ma it-tu-ra-am  
+If it is only for a single year that he has gone away, and he has returned,  
+
+𒀀𒊮𒋗 𒄑𒊬𒋗 𒅇 𒂍𒍪 𒅔𒈾𒀜𒁲𒅖𒋳𒈠  
+A.ŠÀ.šu gišKIRI6.šu ù É.sú in-na-ad-di-iš.šum-ma  
+his field, orchard, or house will be given to him [and]  
+
+𒋗𒈠 𒄿𒇷𒅅𒋗 𒄿𒅋𒆷𒀝  
+šu-ma i-li-ik.šu i-il-la-ak  
+he is the one who will "walk his walk" i.e. perform his ilkum-service.  
+
+§ 32  
+𒋳𒈠 𒇻 𒂇𒍑 𒅇 𒇻 𒋗𒄩 𒊭 𒄿𒈾 𒄯𒊏𒀭 𒊬𒊑𒅎 𒌅𒌨𒊒  
+[š]um-ma lu AGA.ÚS ù lu ŠU.ḪA(BÂ’IRAM) ša i-na ḫar-ra-an šar-ri-im tu-úr-ru,  
+If either a rēdûm or a bāʾerum who was taken captive on a royal campaign,  
+
+𒁮𒃼     𒅁𒌅𒊏𒀸 𒋗𒈠 𒌷𒋗 𒍑𒋫𒀝𒅆𒁕𒀸𒋗  
+DAM.GÀR  ip-ṭú-ra-aš.šu-ma  URU.šu uš-ta-ak-ši-da-aš.šu  
+was ransomed by a merchant(KARUM) (and) allowed him to reach his town, …  
+
+𒋳𒈠 𒄿𒈾 𒁉𒋾𒋗 𒊭 𒉺𒁕𒊑𒅎 𒄿𒁀𒀸𒅆 𒋗𒈠 𒊏𒈠𒀭𒋗 𒄿𒉺𒀜𒁕𒅈  
+šum-ma i-na bi-ti.šu    ša pa-ṭa-ri-im          i-ba-aš-ši šu-ma ra-ma-an.šu i-pa-aṭ-ṭa-ar  
+If there is enough in his estate to ransom him, he will ransom himself;  
+
+𒋳𒈠 𒄿𒈾 𒁉𒋾𒋗 𒊭 𒉺𒁕𒊑𒋗 𒆷 𒄿𒁀𒀸𒅆 𒄿𒈾 𒂍 𒀭 𒌷𒋗 𒅁𒉺𒀜𒁯  
+šum-ma i-na bi-ti.šu    ša pa-ṭa-ri.šu          la i-ba-aš-ši, i-na É DINGIR(ILI) URU.šu ip-pa-aṭ-ṭár  
+if there is not enough in his estate to ransom him, he will be ransomed through the temple of his town;  
+
+𒋳𒈠 𒄿𒈾 𒂍 𒀭 𒌷𒋗 𒊭 𒉺𒁕𒊑𒋗 𒆷 𒄿𒁀𒀸𒅆  
+šum-ma i-na É DINGIR(ILI) URU.šu ša pa-ṭa-ri.šu la i-ba-aš-ši,  
+if there is not enough to ransom him in the temple of his town, the palace will ransom him.  
+
+𒂍𒃲 𒄿𒉺𒀜𒁕𒊑(=AR)𒋗 𒀀𒊮𒋗 𒄑𒊬𒋗 𒅇 𒂍𒍪 𒀀𒈾 𒅁𒋼𒊑𒋗 𒌑𒌌 𒅔𒈾𒀜𒁲𒅔  
+É.GAL(ÊKALLUM) i-pa-aṭ-ṭa-ar(!RI).šu A.ŠÀ.šu gišKIRI6(KIRÛ).šu ù É.sú a-na ip-ṭe4-ri.šu ú¬ul in-na-ad-di-in  
+His field, orchard, and estate will not be sold as his ransom price.  
+
+§ 33  
+𒋳𒈠 𒇻 𒉺𒉺 𒅇 𒇻𒌑 𒉡𒌉 𒂟 𒉌𒄑𒄩𒁴 𒅕𒋫𒅆 𒅇 𒇻 𒀀𒈾 ḪARRÂN 𒊬𒊑𒅎 𒇽𒆪𒂷 𒁍𒄩𒄠 𒅎HU𒌨𒈠 𒅕𒋼𒁲  
+šum-ma lu PA.PA ù lu-ú NU.TUR(NU.BANDA5 laputtûm) ERIN2(ṣāb) ni-is-ḫa-tim ir-ta-ši ù lu a-na ḫarrān(KASKAL) šar-ri-im lúagram (ḪUN.GÁ) pu-ḫa-am im-ḫu-ur-ma ir-te-de  
+If either a “captain” or a “lieutenant” has had deserters/has acquired conscripts(?) or accepted and has led a hireling as substitute on a royal campaign,  
+𒇻 𒉺𒉺 𒅇 𒇻 𒉡𒌉 𒋗𒌑 𒀉𒁕𒀝  
+lu PA.PA ù lu laputtûm(NU.BANDA5) šu-ú id-da-ak  
+said “captain” or “lieutenant” will be executed.  
+
+§ 34  
+𒋳𒈠 𒇻 𒉺𒉺 𒅇 𒇻 𒉡𒌉 𒉡𒈠𒀜 𒂇𒍑 𒅋𒋼𒆠 𒂇𒍑 𒄴𒋫𒁀𒀠 𒂇𒍑 𒀀𒈾 𒅅𒊑𒅎 𒀉𒋫𒁲𒅔 𒂇𒍑 𒄿𒈾 𒁲𒉏 𒀀𒈾 𒆗𒉏 𒅖𒋫𒊏𒀝 𒆠𒅖𒋾 𒊬𒊒𒌝 [A]𒈾 𒂇𒍑 𒀉𒁲𒉡 𒅋𒋼DI(=ḲI) 𒇻 𒉺𒉺 𒅇 𒇻 𒉡𒌉 𒋗𒌑 𒀉𒁕𒀝  
+šum-ma lu PA.PA u lu NU.TUR nu-ma-at AGA.UŠ(rid ṣâbê) bil-te-ḳi AGA.UŠ iḫ-ta-ba-al AGA.UŠ a-na ig-ri-im it-ta-di-in AGA.UŠ i-na di-nim a-na dan-nim iš-ta-ra-aḳ ḳi-iš-ti šar-ru-um [a]-na AGA.UŠ id-di-nu il-te-di(=ḳi) lu PA.PA u lu NU.TUR šu-u id-da-ak  
+If a captain or an inspector has taken the private property of a soldier, has treated a soldier unfairly, has allowed a soldier to be hired, has offered a soldier to a powerful man in a court, or has taken from a soldier a presentation given by the king, such a captain or inspector shall be killed.  
+
+§ 35  
+𒋳𒈠 𒀀𒉿𒈝 𒀖𒁉𒄭𒀀 𒅇 𒇇𒇻𒄭𒀀 𒊭 𒊬𒊒𒌝 𒀀𒈾 𒂇𒍑 𒀉𒁲𒉡 𒄿𒈾 𒂵𒋾 𒂇𒍑 𒅖𒋫𒄠 𒄿𒈾 KASPI𒋗 𒄿𒋼𒂖𒇷  
+šum-ma a-wi-lum LID.GUD.ZUN/ÁB.GUD(𒄞!BI).ḪI.A ù U8.UDU.ḪI.A(ṢÊNÊ) ša šar-ru-um a-na AGA.ÚS id-di-nu i-na qá-ti AGA.ÚS iš-ta-am i-na KUG.BABBAR-šu i-te-el-li  
+If a man has purchased from a rēdûm cattle or flocks that the king gave to the rēdûm, he will forfeit his silver.  
+
+EḲLU𒌝 𒄑𒊬 𒅇 BÎTUM 𒊭 𒂇𒍑 BÂ’IRIM 𒅇 𒈾𒅆 𒁉𒅋𒁴 𒀀𒈾 𒆬𒌓 𒌑𒌌 𒄿𒈾𒀜𒁲𒅔  
+
+
+
+𓇳 𓄟 𓋴 𓋴 remorse & mercy @ Hammurabi  
+
+§ 36  
+𒀀𒊮𒌝 𒄑𒊬 𒅇 𒂍 𒊭 𒂇𒍑 𒋗𒄩 𒅇 𒈾𒅆 𒁉𒀧𒁴 𒀀𒈾 𒆬𒌓 𒌑𒌌 𒄿𒈾-𒀜𒁲𒅔  
+A.ŠÀ-um giš.KIRI6 ù É ša AGA.ÚS ŠU.ḪA ù na.ši bi-il-tim a-na KUG.BIR₂ ú-ul i-na-ad-di-in  
+eqlum kirûm ù bītum ša rēdîm bāʾerim ū nāši biltim ana kaspim ul innaddin.  
+A field, orchard, or house of a rēdûm, bāʾerum or tenant will not be sold for silver.  
+
+
+§ 37  
+𒋳𒈠 𒀀𒉿𒈝 𒀀𒊮 𒄑𒊬 𒅇 𒂍 𒊭 𒂇𒍑 𒋗𒄩 𒅇 𒈾𒅆 𒄘 𒅖𒋫𒄠  
+𒁾𒉺 𒋗 𒄴𒄭𒅁𒁉  
+𒅇 𒄿𒈾 𒆬𒌓 𒋗 𒄿𒋼𒂖𒇷  
+𒀀𒊮 𒄑𒊬 𒅇 𒂍 𒀀𒈾 𒁁𒉌 𒋗 𒄿𒋫𒅈  
+
+šumma a-wi-lum A.ŠÀ giš.KIRI6 ù É ša AGA.ÚS ŠU.ḪA ù na.ši GUN iš-ta-am  
+DUB-pa šu iḫ-ḫe-ep-pé  
+ù i-na KUG.BIR₂ šu i-te-el-li  
+A.ŠÀ giš.KIRI6 ù É a-na be-lí šu i-ta-ar  
+
+šumma awīlum eqlam kiriam ū bītam ša rēdîm bāʾerim ū nāši biltim ištām, ṭuppašu iḫḫeppe ù ina kaspīšu ītelli; eqlum kirûm ū bītum ana bēlīšu itâr.  
+
+If a man has purchased a field, orchard, or house of a rēdûm, bāʾerum or tenant,  
+his tablet will be broken  
+and he will also forfeit his silver;  
+the field, orchard, or house will return to its owner.  
+
+
+§ 38  
+𒂇𒍑 𒋗𒄩 𒅇 𒈾𒅆 𒁉𒌦  
+𒄿𒈾 𒀀𒊮 𒄑𒊬 𒅇 𒂍 𒊭 𒀧𒆠 𒋗  
+𒀀𒈾 𒀸𒊭𒋾𒋗 𒅇 𒌉𒊩𒋗 𒌑𒌌 𒄿𒊭𒁁𒁕𒅈  
+𒅇 𒀀𒈾 𒄿𒀧𒋾𒋗 𒌑𒌌 𒄿𒈾-𒀜𒁲𒅔  
+
+AGA.ÚS ŠU.ḪA ù na.ši biltim  
+i-na eḳlim kirêm ù E2 ša il-ki šu  
+a-na aš-ša-ti šu ù DUMUti šu u2-ul i-ša-bad-da-ar  
+ù a-na i-il-ti šu u2-ul i-na-ad-di-in  
+
+
+A soldier, trapper or official tenant shall not donate  
+a field, orchard or house which is his official property,  
+to his wife or to his daughter  
+nor shall he exchange it for any debt.  
+
+rēdûm bāʾirum ù nāši biltim ina eqlim kirîm ù bītim ša ilkišu ana aššatišu ù mārtišu ul išaṭṭar ù ana eʾiltišu ul inaddin  
+
+
+§ 39  
+𒄿𒈾 𒀀𒊮 𒄑𒊬 𒅇 𒂍 𒊭 𒄿𒊭𒄠𒈬 𒈠 𒄿𒊏𒀸 𒋗𒌑  
+𒀀𒈾 𒀸𒊭𒋾𒋗 𒅇 𒌉𒊩 𒋗 𒄿𒊭𒀜𒁯  
+𒅇 𒀀𒈾 𒂊𒄭𒉈𒋾𒋗 𒄿𒈾-𒀜𒁲𒅔  
+
+i-na eḳlim kirêm u E2 ša i-ša-am-mu.ma i-ra-aš-šu-u2  
+a-na aš-ša-ti šu ù DUMUti šu i-ša-ad-dar  
+ù a-na e-ḫi-bil-ti šu i-na-ad-di-in  
+
+ù ana eʾiltišu inaddin  
+
+Any field, orchard or house which he may purchase and possess  
+he may donate to his wife or daughter  
+or give it in exchange for debt.  
+
+ina eqlim, kirîm ù bītim ša išammuma iraššû ana aššatišu ù mārtišu išaṭṭar  
+
+
+§ 40  
+𒆵 𒁮𒃼 𒅇 𒀧𒄣 𒀀𒄷𒌑𒌝 𒀀𒊮 𒋗 𒄑𒊬𒋗 𒅇 𒂍𒍪 𒀀𒈾 𒆬𒌓 𒄿𒈾-𒀜𒁲𒅔  
+𒊭𒀀𒀀𒈠𒉡𒌝 𒄿𒇷𒅅 𒀀𒊮 𒄑𒊬 𒅇 𒂍 𒊭 𒄿𒊭𒄠𒈬 𒄿𒀧𒆷𒀝  
+
+aššatum tamkarum ù il-kum a-ḫu-u2-um eḳil šu kirâ šu ù bî-zu ana kaspim i-na-ad-di-in ša-a-a-ma-nu-um i-li-ik eḳlim kirêm ù E2 ša i-ša-am-mu i-il-la-ak  
+
+nadītum tamkārum ù ilkum aḫûm eqelšu kirāšu ù bīssu ana kaspim inaddin. šāyyimānum ilik eqlim kirîm ù bītim ša išammu illak  
+
+A temple-woman, a merchant and a tenant with special duties may exchange their field, their orchard or their house for silver. The purchaser shall perform the duties for the field, orchard or house which he buys.  
+
+
+§ 41  
+𒋳𒈠 𒀀𒉿𒈝 𒀀𒊮 𒄑𒊬 𒅇 𒂍  
+𒊭 𒂇𒍑 𒋗𒄩 𒅇 𒈾𒅆 𒁉𒌦 𒌑𒁉𒄴  
+𒅇 𒉌𒅁𒆷𒁴 𒀉𒁲𒅔 𒂇𒍑 𒋗𒄩 𒅇 𒈾𒅆 𒁉𒌦 𒀀𒈾 𒀀𒊮 𒋗 𒄑𒊬𒋗 𒅇 𒂍𒋗 𒄿𒋫𒅈  
+𒅇 𒉌𒅁𒆷𒁴 𒊭 𒅔𒈾𒀜𒉡𒋳 𒄿𒋰𒁀𒀠  
+
+šum-ma a-wi-lum eḳlam kirâm ù bîtam ša  
+AGA.ÚS bâ’irim ù na.ši biltim u2-bi-iḫ  
+ù ni-ip-la-tim id-di-in,  
+AGA.ÚS ŠU.ḪA ù na.ši biltim  
+a-na eḳli šu kirê šu ù bîti šu i-ta-ar  
+ù ni-ip-la-tim ša in-na-ad-nu.šum i-tab-ba-al  
+
+If a man has taken … a field, orchard or house  
+of a soldier, a trapper or an official tenant … in exchange  
+and has paid compensation,  
+the soldier, trapper or official tenant  
+shall go back to his field, orchard or house  
+and shall keep the compensation that was paid to him.  
+
+šumma awīlum eqlam kirâm ù bītam ša rēdîm bāʾirim ù nāši biltim upīḫ ù niplātim iddin, rēdûm bāʾirum ù nāši biltim ana eqlišu kirîšu ù bītišu itâr ù niplātim ša innadnušum itabbal.  
+
+
+§ 42  
+𒋳𒈠 𒀀𒉿𒈝 𒀀𒊮 𒀀𒈾 𒅕𒉘𒋗𒁴 𒌑𒊺𒍣 𒈠  
+𒄿𒈾 𒀀𒊮 𒊺 𒆷 𒍑𒋰𒅆  
+𒄿𒈾 𒀀𒊮 𒅆𒅁𒊑𒅎 𒆷 𒂊𒁉𒅆𒅎 𒌑𒅗𒀭𒉡𒋗  
+𒈠 𒊺 𒆠𒈠 𒄿𒋼 𒋗 𒀀𒈾 𒁁𒂖 𒀀𒊮 𒄿𒈾-𒀜𒁲𒅔  
+
+šum-ma a-wi-lum A.ŠÀ a-na er-re-šu-tim ú-še-ṣi-ma;  
+i-na A.ŠÀ ŠE la uš-tab.ši  
+i-na A.ŠÀ ši-ip-ri-im la e-pé.ši-im ú-ka-an-nu-šu  
+ma ŠE ki.ma i-te šu a-na be-el A.ŠÀ i-na-ad-di-in  
+
+If a man rented a field for cultivation  
+but has not produced any grain in the field,  
+he will be convicted of not working the field  
+and corresponding to his neighbors will give the owner of the field grain.  
+
+šumma awīlum eqlam ana errēšūtim ušēṣī.ma  
+ina eqlim âm lā uštabši,  
+ina eqlim šiprim lā epēšim ukannūšū.ma  
+âm kīma itêšu ana bēl eqlim inaddin.  
+
+
+
+§ 43  
+𒋳𒈠 𒀀𒊮𒄠 𒆷 𒄿𒊑𒅖𒈠 𒀉𒋫𒁲  
+𒊺 𒆠𒈠 𒄿𒋼𒋗 𒀀𒈾 𒁁𒂖 𒀀𒊮 𒄿𒈾-𒀜𒁲𒅔  
+𒅇 𒀀𒊮 𒊭 𒀉𒁺𒌑 𒈠𒀀𒀀𒊑 𒄿𒈠𒄴𒄩𒊍 𒄿𒊭𒀝𒅗𒀝 𒈠  
+𒀀𒈾 𒁁𒂖 𒀀𒊮 𒌑𒋫𒅈  
+
+šum-ma eḳla-am la i-ri-iš.ma it-ta-di  
+šeʾam ki.ma i-te šu a-na be-el eḳlim i-na-ad-di-in  
+ù eḳlam ša id-du-uˡ ma-a-a-ri i-ma-aḫ-ḫa-aṣ i-ša-ak-ka-ak.ma  
+a-na be-el eḳlim u2-ta-ar  
+
+šumma eqlam la īrišma ittadi, šeʾam kīma itēšu ana bēl eqlim inaddin[;] ù eqlam ša iddû mayyārī imaḫḫaṣ išakkakma ana bēl eqlim utâr.  
+
+If he has abandoned the field without having cultivated it (at all),  
+he shall pay the same amount of grain to the owner of the field as his neighbour;  
+moreover he shall break up the field that he has abandoned with mattocks and harrow it  
+and return it to the owner of the field.  
+
+
+§ 44  
+𒋳𒈠 𒀀𒉿𒈝 𒀀𒊮 𒆠𒆗 𒀀𒈾 𒈬𒐈𒄰 𒀀𒈾 𒋼𒅁𒋾𒁴 𒌑𒊺𒍣𒈠  
+𒀀𒄴 𒋗 𒀉𒁲𒈠 𒀀𒊮 𒆷 𒅁𒋼𒋼  
+𒄿𒈾 𒉘𒁍𒁴 𒊭𒀜𒁴 𒀀𒊮 𒈠𒀀𒀀𒊑 𒄿𒈠𒄴𒄩𒊍 𒄿𒈥𒊏𒅈 𒅇 𒄿𒊭𒀝𒅗𒀝𒈠  
+𒀀𒈾 𒁁𒂖 𒀀𒊮 𒌑𒋫𒅈  
+𒅇 𒀀𒈾 𒌋𒂷𒂊 𒌋 𒊺𒄥 𒄿𒈠𒀜𒁕𒀜  
+
+šum-ma a-wi-lum A.ŠÀ kankallim(KI.KAL) a-na MU.3.KAM a-na te-ep-ti-tim ú-še-ṣi.ma  
+a-aḫ šu id-di.ma A.ŠÀ la ip-te-te  
+i-na re-bu-tim ša-at-tim A.ŠÀ ma-a-a-ri i-ma-aḫ-ḫa-aṣ i-mar-ra-ar ù i-ša-ak-ka-ak.ma  
+a-na be-el A.ŠÀ ú-ta-ar  
+ù [ana] būrim(BÙRiku.E) 10 ŠE.GUR i-ma-a[d-d]a-ad  
+
+šumma awīlum eqel kankallim ana šalāš šanātim ana teptītim ušēṣī.ma  
+aḫšu iddī.ma eqlam lā iptete,  
+ina rebūtim šattim eqlam mayyarī imaḫḫaṣ imarrar ù išakkak.ma  
+ana bēl eqlim utār; ù ana būrim eš(e)ret kur âm ima[dd]ad.  
+
+If a man rented an unworked field for three years for cultivation,  
+but was negligent and has not opened the field,  
+in the fourth year he will plow, hoe, and harrow the field  
+and return (it) to the owner of the field;  
+he will also measure out ten kor of grain per būrum.  
+
+
+§ 45  
+𒋳𒈠 𒀀𒉿𒈝 𒀀𒊮 𒋗 𒀀𒈾 𒄘 𒀀𒈾 𒅕𒉘𒅆𒅎 𒀉𒁲𒅔𒈠 𒅇 𒄘 𒀀𒊮 𒋗 𒅎𒋫𒄩𒅈 𒉿𒅈𒅗 𒀀𒊮 𒀭𒅎 𒅕𒋫𒄭𒄑 𒅇𒇻 𒁉𒅁𒁍𒈝 𒀉𒁀𒀠 𒁉𒋾𒅅𒌈 𒊭 𒅕𒉘𒅆𒅎𒈠  
+
+šum-ma a-wi-lum A.ŠÀ šu a-na GUN a-na er-re.ši-im id-di-in.ma ù GUN A.ŠÀ šu im-ta-ḫa-ar wa-ar-ka A.ŠÀ d'IŠKUR ir-ta-ḫi-iṣ ù-lu bi-ib-bu-lum it-ba-al bi-ti-iq-tum ša er-re.ši-im-ma  
+
+šumma awīlum eqelšu ana biltim ana errēšim iddim.ma  
+ù bilat eqlīšu imtaḫar, warka eqlam Adad irtaḫiṣ ū lū bibbulum itbal, bitiqtum ša errēšim-ma.  
+
+If a man gave his field to a tenant farmer for rent  
+and has also received the rent for his field, (and) afterwards Adad has inundated the field or else a flood has carried (it) off, the loss is the tenant farmer’s only.  
+
+
+§ 46  
+𒋳𒈠 𒁉𒌦 𒀀𒊮 𒋗 𒆷 𒅎𒋫𒄯 𒅇𒇻 𒀀𒈾 𒈪𒅖𒆷𒉌 𒅇𒇻 𒀀𒈾 𒊭𒇻𒍑 𒀀𒊮 𒀉𒁲𒅔 𒊺 𒊭 𒄿𒈾 𒀀𒊮 𒅁𒁀𒀸𒋗𒌑 𒅕𒊑𒋳 𒅇 𒁁𒂖 𒀀𒊮 𒀀𒈾 𒀊𒅆𒋼𒅎 𒄿𒍪𒊺𒄷𒍪  
+
+šum-ma bilat eḳli šu la im-ta-ḫar ù-lu a-na mi-iš-la-ni ù-lu a-na ša-lu-uš eḳlam id-di-in šeʾam ša i-na eḳlim ib-ba-aš-šu-u2 ir-ri.šum ù be-el eḳlim a-na ap-ši-te-im i-zu-uz-zu  
+
+šumma bilat eqlišu la imtaḫar,  
+ù-lu ana mišlāni ù-lu ana šaluš eqlam iddin,  
+šeʾam ša ina eqlim ibbaššû errēšum ù bēl eqlim ana apšītêm izuzzū.  
+
+If the tenant has not received any rent for his field,  
+or has rented only a half or a third of the field,  
+the cultivator and the owner of the field shall share by agreement whatever grain is produced from the field.  
+
+
+§ 47  
+𒋳𒈠 𒅕𒉘𒋳 𒀸𒋳 𒄿𒈾 𒊭𒀜𒁴 𒈤𒊑𒁴 𒈠𒈾𒄩𒋾 𒋗 𒆷 𒀧𒆪𒌑  
+𒀀𒊮 𒂊𒊑 𒊭𒄠 𒅅𒋫𒁉  
+𒁁𒂖 𒀀𒊮 𒌑𒌌 𒌑𒌒𒉺𒊍  
+𒅕𒉘𒋢𒈠 𒀀𒊮 𒋗 𒄿𒅕𒊑𒅖𒈠 𒄿𒈾 𒂙(𒂘) 𒆠𒈠 𒊑𒅅𒊓𒋾𒋗 𒊺 𒄿𒇷𒄀  
+
+šum-ma er-re.šum aš.šum i-na ša-at-tim maḫ-ri-tim ma-na-ḫa-ti šu la il-qú-ú (𒇻sic)  
+A.ŠÀ e-RI ša-am iq-ta-bi  
+be-el A.ŠÀ ú-ul ú-up-pa-as er-re-su.ma A.ŠÀ šu i-ir-ri-iš.ma i-na ebūrim(BURU14)  
+ki.ma ri-ik-sa-ti šu ŠE i-le-qé  
+
+If a tenant farmer, because in the previous year he did not recover his expenses,  
+has said I/he would plow the field (again),  
+the owner of the field will not object;  
+that very tenant farmer of his may plow his field,  
+and he will receive grain at the harvest according to his contract(s).  
+
+šumma errēšum aššum ina šattim maḫrītim mānaḫātīšu lā ilqû eqlam erēšam iqtabi (or, "eqlam errišam" iqtabi), bēl eqlim ul uppas; errēssū.ma eqelšu irriš.ma ina ebūrim kīma riksātīšu âm ileqqe.  
+
+§ 48  
+𒋳𒈠 𒀀𒉿𒈝 𒄷𒁍𒌌𒈝 𒂊𒇷𒋗 𒄿𒁀𒀸𒅆𒈠 𒀀𒊮 𒋗 𒀭 𒅎 𒅕𒋫𒄭𒄑 𒅇𒇻𒌑 𒁉𒅁𒁍𒈝 𒀉𒁀𒀠 𒅇𒇻𒌑 𒄿𒈾 𒆷 𒈨𒂊 𒊺 𒄿𒈾 𒀀𒊮 𒆷 𒀉𒋰𒅆 𒄿𒈾 𒊭𒀜𒁴 𒋗𒀀𒋾 𒊺 𒀀𒈾 𒁁𒂖 𒄷𒁍𒌌𒇷 𒌑𒌌 𒌑𒋫𒅈 𒁾𒉺𒋗 𒌑𒊏𒀜𒁕𒀊 𒅇 𒍣𒅁𒌓 𒊭 𒊭𒀜𒁴 𒋗𒀀𒋾 𒌑𒌌 𒄿𒈾-𒀜𒁲𒅔  
+
+šum-ma a-wi-lum ḫu-bu2-ul-lum e-li šu i-ba-aš-ši.ma eḳil šu ilu Adad ir-ta-ḫi-iṣ ù-lu-u2 bi-ib-bu-lum it-ba-al ù-lu-u2 i-na la me-e šeʾum i-na eḳlim la it-tab.ši i-na ša-at-tim šu-a-ti šeʾam a-na be-el ḫu-bu2-ul-[li] u2-ul u2-ta-ar dup-pa šu u2-ra-ad-da-ab ù ṣi-ib-tam ša ša-at-tim šu-a-ti u2-ul i-na-ad-di-in  
+
+šumma awīlum ḫubullum elišu ibaššīma eqelšu Adad irtaḫiṣ ù-lu bibbulum itbal ù-lu ina la mê šeʾum ina eqlim la ittabši ina šattim šuāti šeʾam ana bēl ḫubullišu ul utâr. ṭuppašu uraṭṭab ù ṣibtam ša šattim šuāti ul inaddin.  
+
+If a man has incurred a debt and The Storm has eroded away his field, or a flood has overwhelmed it, or if grain has not been produced from the field because of a lack of water, he need not repay grain to his creditor for that year. He shall moisten the tablet and pay no installment for that year.  
+
+
+§ 49  
+𒋳𒈠 𒀀𒉿𒈝 𒆬𒌓 𒀉𒋾 𒁮𒃼 𒀧𒄀 𒈠  
+𒀀𒊮 𒅁𒊺𒁴 𒊭 𒊺 𒅇𒇻 𒊺𒄑𒉌 𒀀𒈾 𒁮𒃼 𒀉𒁲𒅔  
+𒀀𒊮 𒂊𒊑𒅖 𒈠 𒊺 𒅇𒇻𒌑 𒊺𒄑𒉌 𒊭 𒅁𒁀𒀸𒋗𒌑 𒂊𒋛𒅁 𒋫𒁀𒀠 𒅅𒁉𒋳  
+𒋳𒈠 𒅕𒉘𒋳 𒄿𒈾 𒀀𒊮 𒊺 𒅇𒇻 𒊺𒄑𒉌 𒍑𒋰𒅆  
+𒄿𒈾 𒂙(𒂘) 𒊺 𒅇 𒊺𒄑𒉌 𒊭 𒄿𒈾 𒀀𒊮 𒅁𒁀𒀸𒋗𒌑 𒁁𒂖 𒀀𒊮 𒈠 𒄿𒇷𒄀  
+𒈠 𒊺 𒊭 𒆬𒌓𒋗  
+𒅇 𒍣𒁀𒍪 𒊭 𒀉𒋾 𒁮𒃼 𒀧𒆪𒌑  
+𒅇 𒈠𒈾𒄩𒀜 𒂊𒉘𒅆𒅎  
+𒀀𒈾 𒁮𒃼 𒄿𒈾-𒀜𒁲𒅔  
+
+šum-ma a-wi-lum KUG.BIR₂ ʷit-ti DAM.GÀR ˢil-qé.ma  
+A.ŠÀ ep-še-tim ša ŠE ù-lu ŠE.IS2.mu5 a-na DAM.GÀR id-di-in  
+A.ŠÀ e-ri-iš ma ŠE ù-lu-ú še-is₂-mu₅ ša ib-ba-aš šu-ú e-si-ip ta-ba-al  
+iq-bi.šum  
+šum-ma er-re.šum i-na A.ŠÀ ŠE ù-lu še-is₂-mu₅ uš-tab.ši  
+i-na ebūrim (BURU14) ŠE ù še-is₂-mu₅ ša i-na A.ŠÀ ib-ba-aš-šu-ú  
+be-el A.ŠÀ ma i-le-qé  
+ma ŠE ša KUG.BIR₂ šu  
+ù ṣi-ba.sú ša ʷit-ti DAM.GÀR il-qú-ú  
+ù ma-na-ḫa-at e-re.ši-im  
+a-na DAM.GÀR i-na-ad-di-in  
+
+If a man received silver from a merchant  
+and gave the merchant a field prepared for barley or for sesame,  
+“cultivate the field and collect and take for yourself the barley or sesame that grows,” he said  
+if a cultivator produced barley or sesame in the field,  
+at harvest time the barley or sesame that grow in the field  
+will be received by the owner of the field  
+and then the barley (worth the amount) of his silver  
+and its interest that he received from the merchant,  
+as well as the maintenance amounts of the cultivating,  
+he will give the merchant  
+
+šumma awīlum kaspam itti tamkārim ilqē.ma eqel epšētim ša êm ū lū ša šamaššammī ana tamkārim iddin, “eqlam eriš.ma âm ū lū šamaššammī ša ibbaššû esip, tabal,” iqbīšum,  
+šumma errēšum ina eqlim âm ū lū šamaššammī uštabši, ina ebūrim âm ū šamaššammī ša ina eqlim ibbaššû bēl eqlim.ma ileqqē.ma âm ša kaspīšu ù ṣibassu ša itti tamkārim ilqû ù mānaḫāt erēšim ana tamkārim inaddin.  
+
+
+§ 50  
+𒋳𒈠 𒀀𒊮 𒅕𒊭𒄠 𒅇𒇻𒌑 𒀀𒊮 𒊺𒄑𒉌 𒅕𒊭𒄠 𒀉𒁲𒅔  
+𒊺 𒅇𒇻𒌑 𒊺𒄑𒉌 𒊭 𒄿𒈾 𒀀𒊮 𒅁𒁀𒀸 𒋗𒌑 𒁁𒂖 𒀀𒊮 𒈠 𒄿𒇷𒆠𒈠  
+𒆬𒌓 𒅇 𒍣𒁀𒅗 𒀀𒈾 𒁮𒃼 𒌑𒋫𒅈  
+
+šum-ma eḳlam ir-ša-am ù-lu-u2 eḳil še-is2-mu5 ir-ša-am id-di-in  
+šeʾam ù še-is2-mu5 ša i-na eḳlim ib-ba-aš šu-u2 be-el eḳli.ma i-li-ḳi.ma  
+kug-bir2 ù ṣi-ba-zu a-na dam-gar3 u2-ta-ar  
+
+šumma eqel eršam ù-lu eqel šamaššammī eršam iddin,  
+šeʾam ù-lu šamaššammī ša ina eqlim ibbaššû bēl eqlimma ileqqēma  
+kaspam ù ṣibassu ana tamkārim utâr.  
+
+If he has given him a field already set (with grain) or a field already set with sesame, it is the owner of the field who should collect whatever grain may be produced from the field  
+and repay the merchant the silver and the interest.  
+
+
+§ 51  
+𒋳𒈠 𒆬𒌓 𒀀𒈾 𒌅𒌨𒊑𒅎 𒆷 𒄿𒋗 𒊺𒄑𒉌 𒀀𒈾 𒈠𒄭𒊏𒋾𒋗𒉡 𒊭 𒆬𒌓𒋗 𒅇 𒍣𒅁𒋾𒋗 𒊭 𒀉𒋾 𒁮𒃼 𒀧𒆪𒌋 𒀀𒈾 𒅗 𒍣𒅎𒁕𒀜 𒊬𒊑𒅎 𒀀𒈾 𒁮𒃼 𒄿𒈾-𒀜𒁲𒅔  
+sar  
+šum-ma kug-bir2 a-na tu-ur-ri-im la i šu še-is2-mu5 a-na ma-ḫi-ra-ti.šu-nu ša kug.bir2 šu ù ṣi-ib-ti šu ša ʷit-ti dam-gar3 il-ku-u a-na pî ṣi-im-da-at šar-ri-im a-na dam-gar3 i-na-ad-di-in  
+
+šumma kaspam ana turrim la išu šamaššammī ana maḫīrātišunu ša kaspišu ù ṣibtišu ša itti tamkārim ilqû ana pī ṣimdat šarrim ana tamkārim inaddin.  
+
+If he does not have the silver for the repayment he shall give the merchant sesame at their current prices for the silver which he received from the merchant and the interest on it, in accordance with the decision of the king.  
+
+
+§ 52  
+𒋳𒈠  𒅕𒉘𒋳  𒄿𒈾 𒀀𒊮 𒊺𒄠 𒅇𒇻 𒊺𒄑𒉌   𒆷 𒍑𒋰𒅆   𒊑𒅅𒊓𒋾𒋗   𒌑𒌌 𒄿𒅔𒉌  
+šum-ma er-re.šum i-na A.ŠÀ ŠE-am ù-lu še-is₂-mu₅ la uš-tab.ši ri-ik-sa-ti šu ú-ul [i]-in-ni  
+
+šumma errēšum ina eqlim âm ū lū šamaššammī lā uštabši, riksātīšu ⁿul ᶴinni  
+
+If a tenant farmer has not produced barley or sesame in a field, he will not alter his contracts.  
+
+
+§ 53  
+𒋳𒈠 𒀀𒉿𒈝 𒀀𒈾 𒋼𒀀 𒀀𒊮 𒋗 𒁺𒌦𒉡𒉏 𒀀𒄴 𒋗 𒀉𒁲𒈠 𒋼𒀀 𒀀𒊮 𒋗 𒆷 𒌑𒆗𒉌𒅔𒈠 𒄿𒈾 𒋼𒀀 𒋗 𒁉𒌈 𒀉𒋼𒅁𒋼 𒅇 𒀀𒃼 𒈨𒂊 𒍑𒋫𒉋 𒀀𒉿𒈝 𒊭 𒄿𒈾 𒋼𒀀 𒋗 𒁉𒌈 𒅁𒁉𒌅𒌑 𒂠 𒊭 𒌑𒄬𒇷𒆪 𒄿𒊑𒀀𒀊  
+
+šum-m[a a-w]i-lum a-n[a KAR A.ŠÀ] šu du-u[n-nu-n]im a-aḫ šu i[d-di-m]a KAR [A.ŠÀ-šu] la ú-da[n-ni-in-ma] i-na KA[R-šu] pí-tum it-t[e-ep-te] ⸢ù⸣ A.GÀR me-e uš-ta-bíl a-wi-lum ša i-na KAR šu pí-tum ip-pé-tu-ú ŠE ša ú-ḫal-li-qú i-ri-a-ab  
+
+šumm[a aw]īlum an[a kār eqlī]šu du[nnun]im aḫšu i[ddī-m]a kār [eqlīšu] lā ud[annim-ma] ina kā[rīšu] pītum itt[epte] ù ugāram mê uštābil, awīlum ša ina kārīšu pītum ippetû âm ša uḫalliqu irīab.  
+
+If a man neglected to fortify the embankment of his field and did not fortify his embankment, so that an opening has been made in his embankment and has brought water onto the land, the man in whose embankment the opening was made will replace the grain he destroyed.  
+
+
+§ 54  
+𒋳𒈠 𒂠 𒊑𒀀𒁀𒄠 𒆷 𒄿𒇷𒄿 𒋗𒀀𒋾 𒅇 𒁉𒊭 𒋗 𒀀𒈾 𒆬𒌓 𒄿𒈾-𒀜𒁲𒉡𒈠 𒌉 𒀀𒃼𒎌 𒊭 𒂠𒋗𒉡 𒈬𒌑 𒌒𒇻 𒄿𒅗𒊻𒅗  
+
+
+šum-ma ŠE ri-a-ba-am la i-le-i šu-a-ti ù bi.ša šu a-na KUG.BIR₂ i-na-ad-di-nu.ma DUMU.A.GÀR.MEŠ ša ŠE.šu-nu mu-ú ub-lu i-zu-uz-zu  
+
+šumma âm riābam lā ileʾʾi šuāti ù bišâšu ana kaspim inaddinū.ma mārū ugārim ša êšunu mû ublū izuzzū.  
+
+If he is not able to replace the grain, he and his property will be sold and the “sons of the land” whose grain the water carried away will divide (the amount).  
+
+
+§ 55  
+𒋳𒈠 𒀀𒉿𒈝 𒀀𒋰𒉺 𒋗 𒀀𒈾 𒅆𒆠𒁴 𒅁𒋼 𒀀𒄴 𒋗 𒀉𒁲𒈠 𒀀𒊮 𒄿𒋼 𒋗 𒈨𒂊 𒍑𒋫𒉋 𒂠 𒆠𒈠 𒄿𒋼 𒋗 𒄿𒈠𒀜𒁕𒀜  
+
+šum-ma a-wi-lum a-tap-pa šu a-na ši-qí-tim ip-te a-aḫ šu id-di.ma A.ŠÀ i-te šu me-e uš-ta-bíl ŠE ki.ma i-te šu i-ma-ad-da-ad  
+
+šumma awīlum atappašu ana šiqītim ipte aḫšu iddī.ma eqel itêšu mê uštābil, âm kīma itêšu imaddad.  
+
+If a man opened his off-take for irrigation, (but) was negligent and flooded his neighbor’s field with water (lit., caused his neighbor’s field to carry water, or, sent water onto ...), he will measure out grain in accord with his neighbor(s).  
+
+
+§ 56  
+𒋳𒈠 𒀀𒉿𒈝 𒈨𒂊 𒅁𒋼𒈠 𒅁𒂠𒁴 𒊭 𒀀𒊮 𒄿𒋼 𒋗 𒈨𒂊 𒍑𒋫𒉋 𒀀𒈾 𒌋𒂷𒂊 𒌋 𒂠𒄥 𒄿𒈠𒀜𒁕𒀜  
+
+šum-ma a-wi-lum me-e ip-te.ma ep-še-tim ša A.ŠÀ i-te šu me-e uš-ta-bíl ana BÙRiku.E 10 ŠE.GUR i-ma-ad-da-ad  
+
+šumma awīlum mê iptē.ma epšētim ša eqel itêšu mê uštābil, ana būrim eš(e)ret kur âm imaddad.  
+
+If a man released (opened) water and flooded the work (opustum) of his neighbor’s field with water, he will measure out ten kor of grain per būrum.  
+
+
+§ 57  
+𒋳𒈠 𒉺𒁳 𒀀𒈾 𒊭𒄠𒈪 𒇇𒇻𒄭𒀀 𒋗𒆪𒅆 𒀉𒋾 𒁁𒂖 𒀀𒊮 𒆷 𒅎𒋫𒃼𒈠 𒁀𒈝 𒁁𒂖 𒀀𒊮 𒀀𒊮 𒇇𒇻𒄭𒀀 𒍑𒋫𒆠𒀧 𒁁𒂖 𒀀𒊮 𒀀𒊮 𒋗 𒄿𒄑𒍣𒀉 𒉺𒁳 𒊭 𒄿𒈾 𒁀𒈝 𒁁𒂖 𒀀𒊮 𒇇𒇻𒄭𒀀 𒌑𒊭𒆠𒇻 𒂊𒇷𒉡𒌝𒈠 𒀀𒈾 𒌋𒂷𒂊  𒌋𒌋 𒂠𒄥 𒀀𒈾 𒁁𒂖 𒀀𒊮 𒄿𒈾 𒀜𒁲𒅔  
+
+
+šum-ma SIPAD a-na ša-am-mi U8.UDU.ḪI.A šu-ku-lim ʷit-ti be-el A.ŠÀ la im-ta-gàr.ma ba-lum be-el A.ŠÀ A.ŠÀ U8.UDU.ḪI.A uš-ta-ki-il be-el A.ŠÀ A.ŠÀ šu i-iṣ-ṣi-id SIPAD ša i-na ba-lum be-el A.ŠÀ U8.UDU.ḪI.A ú-ša-ki-lu e-le-nu-um.ma ana būrim (BÙRiku.E) 20 ŠE.GUR a-na be-el A.ŠÀ i-na-ad-di-in  
+
+šumma rēʾûm ana šammī ṣēnī šūkulim ʷitti bēl eqlim lā imtagar.ma balum bēl eqlim eqlam ṣēnī uštākil, bēl eqlim eqelšu iṣṣid, rēʾûm ša ina balum bēl eqlim ṣēnī ušākilu elēnum.ma ana būrim ešrā kur âm ana bēl eqlim inaddin.  
+
+If a shepherd did not come to an agreement with the owner of a field to feed a flock herbage, but has fed the flock on the field without the field owner’s consent, the field owner will harvest his field (and) the shepherd who fed the flock without the field owner’s consent will give the field owner twenty kor of grain per būr in addition.  
+
+
+§ 58  
+𒋳𒈠 𒅖𒌅 𒇇𒇻𒄭𒀀 𒄿𒈾 𒀀𒃼 𒄿𒋼𒇷𒀀𒉏  
+𒅗𒀭𒉡 𒂵𒈠𒅈𒁴 𒄿𒈾 𒆍𒃲 𒀉𒋫𒄴𒆷𒇻  
+𒉺𒇻 𒇇𒇻𒄭𒀀 𒀀𒈾 𒀀𒊮 𒀉𒁲  
+𒈠 𒀀𒊮 𒇇𒇻𒄭𒀀 𒍑𒋫𒆠𒀧  
+𒉺𒇻 𒀀𒊮 𒌑𒊭𒆠𒇻 𒄿𒈾-𒅕𒅈  
+𒈠 𒄿𒈾 𒂙(𒂙) 𒀀𒈾 𒌋𒂷𒂊(𒌋𒂷𒂊) 𒐕 𒂠𒄥 𒀀𒈾 𒁁𒂖 𒀀𒊮 𒄿𒈠𒀜𒁕𒀜  
+
+šum-ma iš-tu U8.UDU.ḪI.A i-na A.GÀR i-te-li-a-nim  
+ka-an-nu ga-ma-ar-tim i-na ABUL it-ta-aʾ-la-lu  
+SIPA U8.UDU.ḪI.A a-na A.ŠÀ id-di  
+ma A.ŠÀ U8.UDU.ḪI.A uš-ta-ki-il  
+SIPA A.ŠÀ ú-ša-ki-lu i-na-ṣa-ar  
+ma i-na ebūrim(BURU14) ana būrim (BÙRiku.E) 60 ŠE.GUR  
+a-na be-el A.ŠÀ i-ma-ad-da-ad  
+
+If, after a flock has come up from a meadow,  
+the “termination pennants”? have been hung from the city gate,  
+the shepherd let the flock go to a field (i.e. 'put/gave it'),  
+and allowed the flock to use the field,  
+the shepherd will look after the field he allowed to be used  
+and at harvest time sixty kor of grain per būrum  
+will be measured out to the owner of the field.  
+
+šumma ištu šēnū ina ugārim īteliānim kannū gamartim ina abullim ittaḫlalū rēʾûm ṣēnī ana eqlim iddī.ma eqlam ṣēnī uštākil, rēʾûm eqel ušākilu inaṣṣar.ma ina ebūrim ana būrim šūši kur âm ana bēl eqlim imaddad.  
+
+§ 59 Grammar!  
+𒋳𒈠 𒀀𒉿𒈝 𒁀𒈝 𒁁𒂖 𒄑𒊬  
+𒄿𒈾 𒄑𒊬 𒀀𒉿𒅆 𒄿𒅕𒄠 𒅅𒆠𒅖  
+𒈦 𒈠𒈾 𒆬𒌓 𒄿𒊭𒃲  
+
+šum-ma a-wi-lum ba-lum be-el giš.KIRI6  
+i-na giš.KIRI6 a-wi-lim i-ṣa-am ik-ki-is  
+MAŠ MA.NA KUG.BIR₂ i-ša-qal  
+
+If a man, without the permission of the owner of the orchard,  
+cuts down a tree in a man’s orchard  
+he will pay out one-half mina of silver.  
+
+šumma awīlum balum bēl kirîm ina kiri awīlim iṣam ikkis mišil manā kaspam išaqqal.  
+
+§ 60  
+𒋳𒈠 𒀀𒉿𒈝 𒀀𒊮 𒀀𒈾 𒄑𒊬 𒍝𒂵𒁉𒅎 𒀀𒈾 𒉡𒄑𒊬 𒀉𒁲𒅔  
+𒉡𒄑𒊬 𒄑𒊬 𒄑𒆪𒌒  
+𒐘 𒈬𒐘𒄰 𒄑𒊬 𒌑𒊏𒀊𒁀  
+𒄿𒈾 𒄩𒈬𒍑𒁴 𒊭𒀜𒁴 𒁁𒂖 𒄑𒊬 𒅇 𒉡𒄑𒊬 𒈪𒀉𒄩𒊑𒅖 𒄿𒅗𒅗  
+𒁁𒂖 𒄑𒊬 𒄩𒆷 𒋗 𒄿𒈾𒍝𒀝 𒈠 𒄿𒇷𒄀  
+
+šum-ma a-wi-lum A.ŠÀ a-na giš.KIRI6 za-qá-pí-im a-na NU.giš.KIRI6 id-di-in  
+NU.giš.KIRI6 giš.KIRI6 iz-qú-up  
+4 MU.4.KAM KIRI6 ú-ra-ab-ba (PUN!)  
+i-na ḫa-mu-uš-tim ša-at-tim be-el giš.KIRI6 ù NU.giš.KIRI6 mi-it-ḫa-ri-iš i-zu-zu  
+be-el giš.KIRI6 ḪA.LA šu i-na-sà-aq ma i-le-qé  
+
+If a man gave a field to a gardener to plant an orchard,  
+(and) the gardener planted the orchard,  
+he will tend the orchard for four years;  
+in the fifth year the owner of the orchard and the gardener will share equally;  
+the owner of the field will have first choice of his share (lit., will choose and take his share).  
+
+šumma awīlum eqlam ana kirîm zaqāpim ana nukaribbim iddin,  
+nukaribbum kiriam izqup  
+4 šanātim kiriam urabba,  
+ina ḫamuštim šattim bēl kirîm ù nukaribbum mitḫāriš izuzzū  
+bēl kirîm zītta šu inassaq.ma ileqqe.  
+
+
+
+§ 61  
+𒋳𒈠 𒉡𒄑𒊬 𒀀𒊮 𒄿𒈾 𒍝𒂵𒁉𒅎 𒆷 𒅅𒄯  
+𒈠 𒉌𒁲𒌓 𒄿𒍥𒅁 𒉌𒁲𒌓 𒀀𒈾 𒇷𒅁𒁉 𒄩𒆷 𒋗 𒄿𒊭𒅗𒉡𒋳  
+
+šum-ma NU.giš.KIRI6 A.ŠÀ i-na za-qá-pí-im la ig-mur  
+ma ni-di-tam i-zi-ib ni-di-tam a-na li-ib-bi ḪA.LA šu i-ša-ka-nu-šum  
+
+šumma nukaribbum eqlam ina zaqāpim lā igmur.ma nidītam īzib nidītam ana libbi zīttīšu išakkanūšum.  
+
+If a gardener did not finish planting a field  
+and left an uncultivated plot,  
+the uncultivated plot will be placed toward his share.  
+
+
+§ 62  
+𒋳𒈠 𒀀𒊮 𒊭 𒅔𒈾𒀜𒉡 𒋳 𒀀𒈾 𒄑𒊬 𒆷 𒄑𒆪𒌒  
+𒋳𒈠 𒀊𒉆 𒄘 𒀀𒊮 𒊭 𒊭𒈾𒁴 𒊭 𒅔𒈾𒁺𒌑  
+𒉡𒄑𒊬 𒀀𒈾 𒁁𒂖 𒀀𒊮 𒆠𒈠 𒄿𒋼 𒋗 𒄿𒈠𒀜𒁕𒀜  
+𒅇 𒀀𒊮 𒅆𒅁𒊏𒄠 𒄿𒅁𒁉𒌍𒈠 𒀀𒈾 𒁁𒂖 𒀀𒊮 𒌑𒋫𒀀𒅈  
+
+šum-ma A.ŠÀ ša in-na-ad-nu.šum a-na giš.KIRI6 la iz-qú-up  
+šum-ma AB.SÍN GUN A.ŠÀ ša ša-na-tim ša in-na-du-ú NU.giš.KIRI6  
+a-na be-el A.ŠÀ ki.ma i-te šu i-ma-ad-da-ad  
+ù A.ŠÀ ši-ip-ra-am i-ip-pé-eš.ma a-na be-el A.ŠÀ ú-ta-a-ar  
+
+If he did not plant a field that was given to him as an orchard,  
+if (it was) a cultivated field,  
+the gardener will measure out to the owner of the field  
+produce of the field for the years that it was left fallow  
+according to his neighbors;  
+further, he will work and return the field to the field’s owner.  
+
+šumma eqlam ša innadnūšum ana kirîm lā izqup,  
+šumma abšinnum, bilat eqlim ša šanātim ša innadû nukaribbum ana bēl eqlim kīma itêšu imaddad;  
+ù eqlam šipram ippeš.ma ana bēl eqlim utār.  
+
+
+§ 63  
+𒋳𒈠 𒀀𒊮 𒆠𒆗 𒀀𒊮 𒅆𒅁𒊏𒄠 𒄿𒅁𒁉𒌍  
+𒈠 𒀀𒈾 𒁁𒂖 𒀀𒊮 𒌋𒋫𒀀𒅈  
+𒅇 𒌋 𒃷𒂊 𒌋 𒊺𒄥 𒊭 𒊭𒀜𒁴 𒅖𒋾𒀀𒀜 𒄿𒈠𒀜𒁕𒀜  
+𒃶𒂒  
+šum-ma eḳlam KI.KAL eḳlam ši-ip-ra-am i-ib-bi-eš  
+ma eḳlu(=a-na) be-el eḳlim u2-ta-a-ar  
+ù X GAN2.E X ŠE.GUR ša ša-at-tim iš-ti-a-at i-ma-ad-da-ad  
+
+šumma kankallum eqlam šipram ippešma, ana bēl eqlim utâr. ù ana 1 burum 10 kur šeʾam ša šattim ištiat imaddad.  
+
+If it had been an abandoned field  
+he shall still do the work on the field  
+before returning it to the owner of the field,  
+but calculate 70 bushels for 16 acres for each year.  
+
+
+§ 64  
+𒋳𒈠 𒀀𒉿𒈝 𒄑𒊬 𒋗 𒀀𒈾 𒉡𒄑𒊬 𒀀𒈾 𒊒𒆪𒁉𒅎 𒀉𒁲𒅔  
+𒉡𒄑𒊬 𒀀𒁲 𒄑𒊬 𒅕𒀊𒌅  
+𒄿𒈾 𒁉𒆷𒀜 𒄑𒊬 𒅆𒀉𒋾𒅔 𒀀𒈾 𒁁𒂖 𒄑𒊬 𒄿𒈾-𒀜𒁲𒅔  
+𒊭𒇻𒍑𒌓 𒋗𒌑 𒄿𒇷𒄀  
+
+šum-ma a-wi-lum giš.KIRI6 šu a-na NU.giš.KIRI6 a-na ru-ku-bi-im id-di-in  
+NU.giš.KIRI6 a-di giš.KIRI6 ṣa-ab-tu  
+i-na bi-la-at giš.KIRI6 ši-it-ti-in a-na be-el giš.KIRI6 i-na-ad-di-in  
+ša-lu-uš-tam šu-ú i-le-qé  
+
+šumma awīlum kirī šu ana nukaribbim ana rukkubim iddin  
+nukaribbum adi kiriam ṣabtu  
+ina bilat kirîm šittīn ana bēl kirîm inaddin;  
+šaluštam šū ileqqe.  
+
+If a man gave his orchard to a gardener for pollination,  
+the gardener, as long as he holds the orchard,  
+will give two thirds of the yield of the orchard to the owner of the orchard,  
+(while) he himself will receive one third.  
+
+
+§ 65  
+𒋳𒈠 𒉡𒄑𒊬 𒄑𒊬 𒆷 𒌑𒊏𒀝𒆠𒅁  
+𒈠 𒁉𒀧𒌓 𒌝𒋫𒁲  
+𒉡𒄑𒊬 𒁉𒆷𒀜 𒄑𒊬 𒀀𒈾 𒄿𒋼 𒋗 𒄿𒈠𒀜𒁕𒀜  
+
+šum-ma NU.kirûm kirâm la u2-ra-ak-ki-ib  
+ma bi-il-tam um-ta-di  
+NU.kirûm bi-la-at kirêm a-na i-te šu [i-ma-ad-da-ad]  
+
+If the gardener did not pollinate the orchard  
+and produced a lower yield,  
+the gardener shall calculate the same rent as his neighbours for the orchard.  
+
+šumma nukaribbum kirâm la urakkibma biltam umtaṭṭi, nukaribbum bilat kirîm ana itēšu [imaddad...].  
+
+
+§ 66  
+𒋳𒈠 𒀀𒉿𒈝 𒆬𒌓 𒀉𒋾 𒁮𒃼 𒀧𒄀𒈠  
+𒁮𒃼 𒋗 𒄿𒋛𒅕𒋗𒈠 𒈪𒅎𒈠 𒊭 𒈾𒁕𒉏 𒆷 𒄿𒁀𒀸𒅆 𒋳  
+𒄑𒊬 𒋗 𒅖𒌅 𒋻𒆠𒅁𒁴 𒀀𒈾 𒁮𒃼 𒀉𒁲𒅔𒈠  
+𒅗𒈝 𒈠𒆷 𒄿𒈾 𒄑𒊬 𒅁𒁀𒀸𒋗𒌑 𒀀𒈾 𒆬𒌓 𒅗 𒋫𒁀𒀠  
+𒅅𒁉𒋳 𒁮𒃼 𒋗𒌑 𒌑𒌌 𒅎𒈠𒃼  
+𒅗𒈝 𒊭 𒄿𒈾 𒄑𒊬 𒅁𒁀𒀸𒋗𒌑 𒁁𒂖 𒄑𒊬 𒈠 𒄿𒇷𒄀𒈠  
+𒆬𒌓 𒅇 𒈧𒍪 𒊭 𒅗 𒁾𒁉 𒋗 𒁮𒃼 𒄿𒅁𒉺𒀠𒈠  
+𒅗𒈝 𒉿𒀜𒊒𒁴 𒊭 𒄿𒈾 𒄑𒊬 𒅁𒁀𒀸𒋗𒌑 𒁁𒂖 𒄑𒊬 𒈠 𒄿𒇷𒅅𒄀  
+
+šum-ma a-wi-lum KUG.BIR₂ ʷit-ti DAM.GÀR il-qé.ma  
+DAM.GÀR šu i-si-ir-šu.ma mi-im.ma ša na-da-nim la i-ba-aš-ši.šum  
+giš.KIRI6 šu iš-tu tar-ki-ib-tim a-na DAM.GÀR id-di-in.ma  
+ZÚ.LUM ma-la i-na giš.KIRI6 ib-ba-aš-šu-ú a-na KUG.BIR₂-ka ta-ba-al  
+iq-bi.šum DAM.GÀR šu-ú ú-ul im-ma-gàrᵉᵉ  
+ZÚ.LUM ša i-na giš.KIRI6 ib-ba-aš-šu-ú be-el giš.KIRI6.ma i-le-qé ma  
+KUG.BIR₂ ù MÁŠ.sú ša pī(KA) DUB-pí šu DAM.GÀR i-ip-pa-al.ma  
+ZÚ.LUM wa-at-ru-tim ša i-na giš.KIRI6 ib-ba-aš-šu-ú be-el giš.KIRI6.ma i-l[e-eq-qé]  
+
+If a man received silver from a merchant  
+and his merchant preṣsed him but there was nothing for him to give  
+(so that) he gave the merchant his orchard after pollination and said to him,  
+“take however many dates grow in the orchard as your silver,”  
+that merchant will not agree;  
+it is the orchard owner who will get the dates that grow in the orchard,  
+and then he will pay the merchant the silver and its interest according to his document, and the orchard owner himself will receive the excess dates that grow in the orchard.  
+
+
+šumma awīlum kaspam itti tamkārim ilqē.ma  
+tamkāršu īsiršū.ma mimma ša nadānim lā ibaššīšum,  
+kirīšu ištu tarkibtim ana tamkārim iddim.ma  
+“suluppī mala ina kirîm ibbaššû ana kaspīka tabal,” iqbīšum, tamkārum šū ul immaggar; suluppī ša ina kirîm ibbaššû bēl kirîm.ma ileqqē.ma kaspam ù ṣibassu ša pī ṭuppīšu tamkāram ippal.ma suluppī watrūtim ša ina kirîm ibbaššû bēl kirîm.ma il[eqqe].  
+
+
+§ 67  
+Artifact destroyed  
+§ 68  
+Artifact destroyed  
+§ 69  
+Artifact destroyed  
+§ 70  
+Artifact destroyed  
+§ 71  
+Artifact destroyed  
+§ 72  
+Artifact destroyed  
+§ 73  
+Artifact destroyed  
+§ 74  
+Artifact destroyed  
+§ 75  
+
+Cuneiform unavailable  
+𒋳𒈠 𒀀𒉿𒈝 𒊺𒄠 𒅇 𒆬𒌓𒄠 𒀉𒋾 𒁮𒃼 𒀧𒄀𒂊𒈠  
+𒊺𒄠 𒅇 𒆬𒌓𒄠 𒀀𒈾 𒌅𒌨𒊑𒅎 𒆷 𒄿𒋗𒌑 𒁉𒊭𒄠𒈠  
+𒄿𒋗 𒈪𒅎𒈠 𒊭 𒄿𒈾 𒂵𒋾 𒋗 𒄿𒁀𒀸𒋗𒌑  
+𒈠𒄯 𒅆𒁉 𒆠𒈠 𒌒𒁀𒇻 𒀀𒈾 𒁮𒃼 𒋗 𒄿𒈾 𒀜𒁲𒅔  
+𒁮𒃼 𒌑𒌌 𒌑𒉺𒊍 𒄿𒈠𒄩𒅈  
+
+šum-ma a-wi-lum ŠE-am ù KUG.BIR₂-am ʷit-ti DAM.GÀR il-qé-e.ma  
+ŠE-am ù KUG.BIR₂-am a-na tu-ur-ri-im la i-šu-ú bi-ša-am.ma  
+i šu mi-im.ma ša i-na qá-ti šu i-ba-aš-šu-ú  
+ma-ḫar ši-bi ki.ma ub-ba-lu a-na DAM.GÀR šu i-na-ad-di-in;  
+DAM.GÀR ú-ul ú-pa-as; i-ma-ḫa-ar  
+
+If a man received grain or silver from a merchant  
+and does not have grain or silver to return, (but) does have property,  
+whatever there is in his possession he will give to his merchant,  
+before witnesses when(ever) he brings (it);  
+the merchant will not object; he will accept (it).  
+
+šumma awīlum âm ù kaspam itti tamk[ārim i]lqē.ma âm ù kaspam ana turrim lā īšu bīšam.ma īšu, mimma ša ina qātīšu ibaššû maḫar šībī kīma ubbalu ana tamkārīšu inaddin; tamkārum ul uppas; imaḫḫar.  
+
+§ 76  
+Artifact destroyed  
+§ 77  
+Artifact destroyed  
+§ 78  
+Artifact destroyed  
+§ 79  
+Artifact destroyed  
+§ 80  
+Artifact destroyed  
+§ 81  
+Artifact destroyed  
+§ 82  
+Artifact destroyed  
+§ 83  
+Artifact destroyed  
+§ 84  
+Artifact destroyed  
+§ 85  
+Artifact destroyed  
+§ 86  
+Artifact destroyed  
+§ 87  
+Artifact destroyed  
+§ 88  
+Artifact destroyed  
+§ 89  
+Artifact destroyed  
+§ 90  
+Artifact destroyed  
+§ 91  
+Artifact destroyed  
+§ 92  
+Artifact destroyed  
+§ 93  
+Artifact destroyed  
+§ 94  
+Artifact destroyed  
+§ 95  
+Artifact destroyed  
+§ 96  
+Artifact destroyed  
+§ 97  
+Artifact destroyed  
+§ 98  
+Artifact destroyed  
+§ 99  
+Artifact destroyed  
+§ 100  
+
+Cuneiform unavailable  
+
+|………………………|  
+ṣi-ba-a-at kaspim ma-la il-ḳu-u i-sa-ad-dar.ma ûmi šu i-ma-an-nu-u2.ma tamkari šu i-ip-pa-al {šumma tamkārum ana šamallém kaspam ana |nadānim ù maḫārim| iddinma ana ḫarrānim iṭrussu šamallûm ina ḫarrānim |…| šumma ašar illiku |nēmelam| itamar, ṣibāt kaspim mala ilqû isaddarma ūmīšu imannūma tamkāršu ippal}  
+
+šumma tamkārum ana šamallêm kaspam ana [nadānim ù maḫārim] iddinma ana ḫarrānim iṭrussu, šamallûm ina ḫarrānim [...]  
+šumma ašar illiku [nēmelam] ītamar ṣibāt kaspim mala ilqû isaddarma ūmīšu imannūma tamkāršu ippal.  
+
+If a merchant has sent an agent on a journey to give or to receive silver, but on the journey the agent...  
+if where he went he should have made a profit, he shall work out the interest for the amount of silver he took and count the number of days, and shall recompense the merchant.  
+
+
+§ 101  
+
+šum-ma a-šar (šamallûm, from §100) il-li-ku ne-me-lam la i-ta-mar KUG.BIR₂ il-qú-ú uš-ta-ša-na.ma šamallûm(ŠAMAN2.LÁ) a-na DAM.GÀR i-na-ad-di-in.  
+
+šumma ašar illiku nēmelam lā ītamar, kasap ilqû uštašannā.ma šamallûm ana tamkārim inaddin.  
+
+If he did not make a profit wherever he went, the agent will give twice the silver he received to the merchant.  
+
+
+§ 102  
+𒋳𒈠 𒁮𒃼 𒀀𒈾 𒌋𒃶𒇲 𒆬𒌓 𒀀𒈾 𒋫𒀜𒈪𒅅𒁴 𒀉𒋫𒁲𒅔  
+𒈠 𒀀𒊬 𒀧𒇷𒆪 𒁉𒋾𒅅𒌓 𒄿𒋫𒈥 𒂵𒂵𒀜 𒆬𒌓 𒀀𒈾 𒁮𒃼 𒌑𒋫𒅈  
+
+šum-ma DAM.GÀR a-na ŠAMAN2.LÁ KUG.BIR₂ a-na ta-ad-mi-iq-tim it-ta-di-in  
+ma a-šar il-li-ku bi-ti-iq-tam i-ta-mar qá-qá-ad KUG.BIR₂ a-na DAM.GÀR ú-ta-ar  
+
+šumma tamkārum ana šamallêm kaspam ana tadmiqtim ittadim.ma  
+ašar illiku bitiqtam ītamar,  
+qaqqad kaspim ana tamkārim utār.  
+
+If a merchant gave silver to an agent as an advance,  
+but he has suffered (seen) a loss wherever he went,  
+he will return the principal of the silver to the merchant.  
+
+
+§ 103  
+𒋳𒈠 𒄯𒊏𒉆 𒄿𒈾 𒀀𒆷𒆠 𒋗 𒈾𒀝𒊒𒌝 𒈪𒅎𒈠 𒊭 𒈾𒋗𒌑 𒍑𒋫𒀜𒁲 𒋗 𒌋𒃶 𒇲 𒉌𒅖 𒄿𒅆 𒄿𒍝𒋼𒀀𒈠 𒌑𒋫𒀸𒊬  
+
+šum-ma ḫar-ra-nam i-na ʷa-la-ki šu na-ak-ru-um mi-im.ma ša na-šu-ú uš-ta-ad-di šu  
+ŠAMAN2.LÁ ni-iš i-lim i-za-kar.ma ú-ta-aš-šar  
+
+šumma ḫarrānam ina alākīšu nakrum mimma ša našû uštaddīšu,  
+šamallûm nīš ilim izakkar.ma ūtaššar.  
+
+If while traveling his route an enemy made him give up what he had,  
+the agent will swear by the life of the god and be released.  
+
+
+§ 104 G+  
+𒋳𒈠 𒁮𒃼 𒀀𒈾 𒌋𒃶𒇲 𒊺 𒋠 𒉌𒄑 𒅇 𒈪𒅎𒈠 𒁉𒊭𒄠 𒀀𒈾 𒉺𒊭𒊑𒅎 𒀉𒁲𒅔  
+𒌋𒃶𒇲 𒆬𒌓 𒄿𒊓𒀜𒁯𒈠 𒀀𒈾 𒁮𒃼 𒌑𒋫𒅈  
+𒌋𒃶𒇲 𒅗𒉌𒅅 𒆬𒌓 𒊭 𒀀𒈾 𒁮𒃼 𒄿𒈾-𒀜𒁲𒉡 𒄿𒇷𒄀  
+
+šum-ma DAM.GÀR a-na ŠAMAN2.LÁ ŠE ŠÍG Ì.GIŠ ù mi-im.ma bi-ša-am a-na pa-ša-ri-im id-di-in  
+ŠAMAN2.LÁ KUG.BIR₂ i-sa-ad-dar.ma a-na DAM.GÀR ú-ta-ar  
+ŠAMAN2.LÁ ka-ni-ik KUG.BIR₂ ša a-na DAM.GÀR i-na-ad-di-nu i-le-qé  
+
+šumma tamkārum ana šamallêm âm šīpātim šamnam ū mimma bīšam ana pašārim iddin,  
+šamallûm kaspam isaddar.ma ana tamkārim utār; šamallûm kanīk kaspim ša ana tamkārim inaddinu ileqqe.  
+
+If a merchant gave a trading agent barley, wool, oil, or any property to sell,  
+the trading agent will regularly return silver (or: will record and return silver) to the merchant; the trading agent will receive a sealed document of the silver that he gives the merchant.  
+
+
+§ 105  
+𒋳𒈠 𒌋𒃶𒇲 𒄿𒋼𒄀𒈠 𒅗𒉌𒅅 𒆬𒌓 𒊭 𒀀𒈾 𒁮𒃼 𒀉𒁲𒉡 𒆷 𒀧𒋼𒄀 𒆬𒌓 𒆷 𒅗𒉌𒆠𒅎 𒀀𒈾 𒉌𒅅𒅗𒊍𒍣𒅎 𒌑𒌌 𒅖𒊭𒀝𒅗𒀭  
+
+šum-ma ŠAMAN2.LÁ i-te-gi.ma ka-ni-ik KUG.BIR₂ ša a-na DAM.GÀR id-di-nu la il-te-qé KUG.BIR₂ la ka-ni-ki-im a-na ni-ik-ka-as-sí-im ú-ul iš-ša-ak-ka-an  
+
+šumma šamallûm ītegī.ma kanīk kaspim ša ana tamkārim iddinu lā ilteqe, kasap lā kanīkim ana nikkassim ul iššakkan.  
+
+If an agent has been careless and has not received a receipt for silver he gave to a merchant, the silver without a receipt will not be put on an account.  
+
+
+§ 106  
+
+𒋳𒈠 𒌋𒃶𒇲 𒆬𒌓 𒀉𒋾 𒁮𒃼 𒀧𒄀𒈠  𒁮𒃼 𒋗 𒀉𒋫𒆠𒅕  
+𒁮𒃼 𒋗𒌑 𒄿𒈾 𒈠𒄯 𒄿𒅆 𒅇 𒅆𒁉 𒄿𒈾 𒆬𒌓 𒇷𒄀𒅎 𒌋𒃶𒇲 𒌑𒅗𒀭𒈠  
+𒌋𒃶𒇲 𒆬𒌓 𒈠𒆷 𒀧𒆪𒌑 𒀀𒁺 𒐈𒋗 𒀀𒈾 𒁮𒃼 𒄿𒈾 𒀜𒁲𒅔  
+
+šum-ma ŠAMAN2.LÁ KUG.BIR₂ ʷit-ti DAM.GÀR il-qé.ma , DAM.GÀR šu ᵃit-ta-ki-ir  
+DAM.GÀR šu-ú i-na 𓄂 ma-ḫar ʰᵃi-lim ù ši-bi i-na KUG.BIR₂ le-qé-em, ŠAMAN2.LÁ ú-ka-an.ma  
+ŠAMAN2.LÁ KUG.BIR₂ ma-la il-qú-ú adi(A.RÁ) 3 šu a-na DAM.GÀR i-na-ad-di-in  
+
+šumma šamallûm kaspam itti tamkārim ilqē.ma tamkāršu ittakir, tamkārum šū ina maḫar ilim ù šībī ina kaspim leqêm šamallâm ukām.ma šamallûm kaspam mala ilqû adi 3 šu ana tamkārim inaddin.  
+
+If a trading agent took silver from a merchant, but has disputed (it) with his merchant,  
+said merchant will, before god and witnesses, convict the agent of taking the silver,  
+and then the trading agent will give the merchant up to three times however much silver he took.  
+
+
+§ 107  
+𒋳𒈠 𒁮𒃼 𒌋𒃶𒇲 𒄿𒆠𒅁𒈠  
+𒌋𒃶𒇲 𒈪𒅎𒈠 𒊭 𒁮𒃼 𒀉𒁲𒉡 𒋳 𒀀𒈾 𒁮𒃼 𒋗 𒌓𒋼𒅕  
+𒁮𒃼 𒈪𒅎𒈠 𒊭 𒌋𒃶𒇲 𒀉𒁲𒉡 𒋳 𒀉𒋫𒆠𒅕 𒋗  
+𒌋𒃶𒇲 𒋗𒌑 𒄿𒈾 𒈠𒄯 𒄿𒅆 𒅇 𒅆𒁉 𒁮𒃼 𒌋𒅗𒀭𒈠  
+𒁮𒃼 𒀸𒋳 𒌋𒃶𒇲 𒋗 𒅅𒆠𒊒  
+𒈪𒅎𒈠 𒊭 𒀧𒆪𒌋 𒀀𒁺 6 𒋗 𒀀𒈾 𒌋𒃶𒇲 𒄿𒈾 𒀜𒁲𒅔  
+
+šum-ma DAM.GÀR ŠAMAN2.LÁ i-ḳi-ip.ma  
+ŠAMAN2.LÁ mi-im.ma ša DAM.GÀR id-di-nu.šum a-na DAM.GÀR šu ʳut-te-irⁿ  
+DAM.GÀR mi-im.ma ša ŠAMAN2.LÁ id-di-nu.šum it-ta-ki-ir šu  
+ŠAMAN2.LÁ šu-u2 i-na ma-ḫar i-lim ù ši-bi DAM.GÀR u2-ka-an.ma  
+DAM.GÀR aš.šum ŠAMAN2.LÁ šu ik-ki-ru  
+mi-im.ma ša il-ḳu-u a-du VI šu a-na ŠAMAN2.LÁ i-na-ad-di-in  
+
+If a merchant has entrusted silver to an agent  
+and the agent has repaid him all that he gave him,  
+but the merchant disagrees with him about what the agent had given him,  
+yet that salesman can prove in the presence of god with witnesses that the merchant is wrong,  
+because he has disagreed with the agent  
+the merchant shall give the agent six times the value of whatever he had taken  
+
+šumma tamkārum kaspam šamallâm iqīpma* šamallûm mimma ša tamkārum iddinušum ana tamkārišu uttēr, tamkārum mimmā ša šamallûm iddinušum ittakiršu šamallûm šû ina maḫar ilim ù šībī tamkāram ukânma, tamkārum, aššum šamallâšu ikkiru, mimma ša ilqû adi 6 šu ana šamallîm inaddin.  
+
+§ 108  
+𒋳𒈠 𒊩𒄑𒁷𒈾 𒀀𒈾 𒋆 𒁉 𒊺 𒆷 𒅎𒋫𒄯  
+𒄿𒈾 𒅔𒌓 𒊏𒁉𒁴 𒆬𒌓 𒅎𒋫𒄯  
+𒅇 𒆠𒇴 𒁉 𒀀𒈾 𒆠𒇴 𒊺 𒌝𒋫𒁲  
+𒊩𒄑𒁷𒈾 𒋗𒀀𒋾 𒌋𒅗𒀭𒉡 𒅆  
+𒈠 𒀀𒈾 𒈨𒂊 𒄿𒈾 𒀜𒁺𒌑𒅆  
+
+šum-ma ŠAL.GEŠ.TIN.NA a-na šîm BI šeʾam la im-ta-ḫar  
+i-na abnim? ra-bi-tim kaspam im-ta-ḫar  
+ù KI.LAM BI a-na KI.LAM šeʾam um-ta-di  
+ŠAL.GEŠ.TIN.NA šu-a-ti u2-ka-an-nu-ši  
+ma a-na me-e i-na¬[ad]-du-u2-ši  
+
+
+If instead of grain a brewer has accepted for the price of drink  
+silver weighed with a large weight-stone,  
+thus making the price of the drink less than the price of the grain,  
+they shall prove that brewer guilty  
+and throw her into the water.  
+
+šumma sābītum ana šīm BI šeʾam la imtaḫar, ina abnim rabītim kaspam imtaḫar ù maḫīr BI ana maḫīr še umtaṭṭi, sābītam šuāti ukannūšima ana mê inaddûši..  
+
+
+§ 109  
+𒋳𒈠 𒊩𒁷𒈾 𒍝𒅈𒊒𒌈 𒄿𒈾 𒂍𒊭 𒀉𒅗𒍪  
+𒈠 𒍝𒅈𒊒𒁴 𒋗𒉡𒋾 𒆷 𒄑𒅕𒀊𒌓𒈠 𒀀𒈾 𒂍𒃲 𒆷 𒅕𒌤𒀀𒄠  
+𒊩𒁷𒈾 𒅆𒄿 𒀉𒁕𒀝  
+
+šum-ma MÍ.KURUN.NA sà-ar-ru-tum i-na É.ša ID-ka-sú  
+ma sà-ar-ru-tim šu-nu-ti la iṣ-ṣa-ab-tam.ma a-na É.GAL la ir-de-a-am  
+MÍ.KURUN.NA ši-i id-da-ak.  
+
+šumma sābītum sarrūtum ina bītīša ittarkasū.ma sarrūtim šunūti lā iṣṣabtam.ma ana ekallim lā irdeam, sābītum šī iddâk.  
+
+If in an innkeeper’s establishment criminals have conspired  
+and she has not arrested and conducted those criminals to the palace,  
+that innkeeper will be executed.  
+
+
+§ 110  
+𒋳𒈠 𒆵 𒎏𒀭 𒊭 𒄿𒈾 𒋛𒄀𒀀 𒆷 𒉿𒀸𒁀𒀜  
+𒂍 𒄑𒁷𒈾 𒅁𒋼𒋼  
+𒅇𒇻 𒀀𒈾 𒁉 𒀀𒈾 𒂍 𒄑𒁷𒈾 𒄿𒋼𒊒𒌒  
+𒀀𒉿𒀧𒌓 𒋗𒀀𒋾 𒄿𒃲𒇻𒌑𒅆  
+
+šum-ma aššatum NIN.AN ša i-na MAL.GEⁿA la wa-aš-ba-at  
+bît GEŠ.TIN.NA ip-te-te  
+ù-lu a-na BI a-na bît GEŠ.TIN.NA i-te-ru-ub  
+a-wi-il-tam šu-a-ti i-ḳal-lu-u2-ši  
+
+šumma nadītum ugbabtum ša ina gagîm la wašbat  
+bīt sībim iptete  
+ù-lu ana BI ana bīt sībim īterub,  
+awīltam šuāti iqallûši.  
+
+If a temple-woman, a priestess who has not been living in the communal house ,  
+opens a drinking house  
+or enters a drinking house for a drink,  
+they shall burn such a woman.  
+
+
+§ 111  
+𒋳𒈠 𒊩𒄑𒁷𒈾 𒑰 𒁉 𒌑𒊓𒅗𒉌 𒀀𒈾 𒁲𒅁𒁴 𒀉𒁲𒅔  
+𒄿𒈾 𒂘 𒑔 𒊺 𒄿𒇷𒆠  
+
+šum-ma ŠAL.GEŠ.TIN.NA 1 BI U2.SA.KA.NI a-na di-ib-tim id-di-in  
+i-na ebûrim 5-ḲA! še i-li-ḳi  
+
+If a brewer gives one keg of beer on trust,  
+at harvest she shall receive five measures of grain.  
+
+šumma sābītum ištēn pīḫam ana qīptim iddin, ina ebūrim 5 sūt šeʾam ileqqe.  
+
+§ 112  
+𒋳𒈠 𒀀𒉿𒈝 𒄿𒈾 𒄯𒊏𒉏 𒉿𒅆𒅁  
+𒈠 𒆬𒌓 𒆬𒄀 𒎎 𒅇 𒁉𒅖 𒂵𒋾 𒋗 𒀀𒈾 𒀀𒉿𒅆 𒀉𒁲𒅔  
+𒈠 𒀀𒈾 𒅆𒁍𒌌𒁴 𒌑𒊭𒉋 𒋗  
+𒀀𒉿𒈝 𒋗𒌑 𒈪𒅎𒈠 𒊭 𒋗𒁍𒇻 𒀀𒊬 𒋗𒁍𒇻 𒆷 𒀉𒁲𒅔𒈠 𒀉𒁀𒀠 𒁁𒂖 𒅆𒁍𒌌𒁴 𒀀𒉿𒇴 𒋗𒀀𒋾 𒄿𒈾 𒈪𒅎𒈠 𒊭 𒋗𒁍𒇻𒈠 𒆷 𒀉𒁲𒉡 𒌑𒅗𒀭𒉡 𒋗𒈠 𒀀𒉿𒈝 𒋗𒌑 𒀀𒁺 𒄿𒋗 𒈪𒅎𒈠 𒊭 𒅔𒈾𒀜𒉡𒋳 𒀀𒈾 𒁁𒂖 𒅆𒁍𒌌𒁴 𒄿𒈾-𒀜𒁲𒅔  
+
+šum-ma a-wi-lum i-na ḫar-ra-nim wa-ši-ib  
+ma KUG.BIR₂ KUG.SIG17 NA4 ù bi-iš qá-ti šu a-na a-wi-lim id-di-in  
+ma a-na ši-bu2-ul-tim ú-ša-bíl šu  
+a-wi-lum šu-ú mi-im.ma ša šu-bu-lu a-šar šu-bu-lu la id-⸢di⸣-in  
+ma it-ba-al  
+be-el ši-bu2-ul-tim  
+a-wi-lam šu-a-ti i-na mi-im.ma ša šu-bu-lu.ma la id-di-nu ú-ka-an-nu-šu.ma  
+a-wi-lum šu-ú A.RÁ 5 šu mi-im.ma ša in-na-ad-nu.šum  
+a-na be-el ši-bu2-ul-tim i-na-ad-di-in  
+
+If a man was living in transit (?)  
+and gave a man silver, gold, (precious) stone(s), or small possessions,  
+and had him deliver (them) on consignment,  
+(and) that man did not give something that was to be dispatched where it was to be dispatched,  
+but kept it himself (carried it away),  
+the owner of the consignment will convict that man  
+concerning anything that was to be dispatched but that he did not give,  
+and then that man will give up to five times of anything that was given to him  
+to the owner of the consignment (will give).  
+
+šumma awīlum ina ḫarrānim wašim.ma kaspam ḫurāṣam abnam ū bīš qātīšu ana awīlim iddim.ma ana šībultim ušābilšu awīlum šū mimma ša šūbulu ašar šūbulu lā iddim.ma itbal, bēl šībultim awīlam šuāti ina mimma ša šūbulū.ma lā iddinu ukāššū.ma awīlum šū adi ḫamšīšu mimma ša innadnūšum ana bēl šībultim inaddin  
+
+
+
+§ 113  
+𒋳𒈠 𒀀𒉿𒈝 𒂊𒇷 𒀀𒉿𒅆 𒊺 𒅇 𒆬𒌓 𒄿𒋗  
+𒈠 𒄿𒈾 𒁀𒈝 𒁁𒂖 𒊺  
+𒄿𒈾 𒈾𒀸𒉺𒆠𒅎 𒅇𒇻 𒄿𒈾 𒈠𒀸𒅗𒉏 𒊺 𒀧𒋼𒄀  
+𒀀𒉿𒇴 𒋗𒀀𒋾 𒄿𒈾 𒁀𒈝 𒁁𒂖 𒊺 𒄿𒈾 𒈾𒀸𒉺𒆠𒅎  
+𒅇𒇻 𒄿𒈾 𒆠𒌓 𒄿𒈾 𒊺 𒇷𒄀𒅎 𒌑𒅗𒀭𒉡𒋗  
+𒈠 𒊺 𒈠𒆷 𒀧𒆪𒌑 𒌑𒋫𒅈  
+𒅇 𒄿𒈾 𒈪𒅎𒈠 𒋳 𒋗𒈠 𒆷𒀉𒁲𒉡 𒄿𒋼𒂖𒇷  
+
+šum-ma a-wi-lum e-li a-wi-lim ŠE ù KUG.BIR₂ i-šu.ma  
+i-na ba-lum be-el ŠE  
+i-na na-aš-pa-ki-im ù-lu i-na ma-aš-ka-nim ŠE il-te-qé  
+a-wi-lam šu-a-ti i-na ba-lum be-el ŠE  
+i-na na-aš-pa-ki-im ù-lu i-na KISLAḪ  
+i-na ŠE le-qé-em ú-ka-an-nu-šu  
+ma ŠE ma-la il-qú-ú ú-ta-ar  
+ù i-na mi-im.ma šum šu ma-la id-di-nu i-te-el-li  
+
+If a man was owed grain or silver by a man and,  
+without the consent of the owner of the grain,  
+has taken grain from a granary or from a threshing-floor  
+that man (will be convicted of taking the grain)  
+without the consent of the owner of the grain,  
+from the granary or from the threshing-floor  
+(will be convicted of taking the grain)  
+and will return however much grain he took;  
+moreover he will forfeit whatever amount he had given.  
+
+šumma awīlum eli awīlim âm ū kaspam īšū.ma ina balum bēl êm ina našpakim ū lū ina maškanim âm ilteqe, awīlam šuāti ina balum bēl êm ina našpakim ū lū ina maškanim ina êm leqêm ukannūšū.ma âm mala ilqû utār; ù ina mimma šumšu mala iddinu ītelli.  
+
+
+
+§ 114  
+𒋳𒈠 𒀀𒉿𒈝 𒂊𒇷 𒀀𒉿𒅆 𒊺 𒅇 𒆬𒌓 𒆷 𒄿𒋗𒈠  
+𒉌𒁍𒍪 𒀉𒋼𒁉  
+𒀀𒈾 𒉌𒁍𒁴 𒅖𒋾𒀀𒀜 𒑚 𒈠𒈾 𒆬𒌓 𒄿𒊭𒃲  
+
+šum-ma a-wi-lum e-li a-wi-lim ŠE ù KUG.BIR₂ la i-šu.ma  
+ni-pu.sú it-te-pé  
+a-na ni-pu-tim iš-ti-a-at ⅓ MA.NA KUG.BIR₂ i-ša-qal  
+
+šumma awīlum eli awīlim âm ù kaspam lā īšū-ma; nipûssu ittepe,  
+ana nipûtim ištiat šalšat manā kaspam išaqqal.  
+
+If a man was not owed grain or silver by a man,  
+but has distrained a pledge of his (Pfand eingezogen),  
+he will weigh out one-third mina of silver for each pledge.  
+
+“distrained a pledge” ≈ Pfand eingezogen”.  
+
+§ 115  
+𒋳𒈠 𒀀𒉿𒈝 𒂊𒇷 𒀀𒉿𒅆 𒊺 𒅇 𒆬𒌓 𒄿𒋗  
+𒈠  𒉌𒁍𒍪 𒅁𒁉𒈠  
+𒉌𒁍𒌈 𒄿𒈾 𒂍 𒉈𒁉𒊭 𒄿𒈾 𒅆𒈠𒋾𒊭 𒅎𒌅𒌓  
+𒁲𒉡𒌝 𒋗𒌑 𒊒𒄖𒌝𒈠𒄠 𒌑𒌌 𒄿𒋗  
+
+šum-ma a-wi-lum e-li a-wi-lim ŠE ù KUG.BIR₂ i-šu-ma  
+ni-pu.sú ip-pé  
+ma ni-pu-tum i-na É ne-pí.ša i-na ši-ma-ti.ša im-tu-ut  
+di-nu-um šu-ú ru-gu-um-ma-am ú-ul i-šu  
+
+If a man was owed grain or silver by a man  
+and distrained a pledge of his  
+and the pledge has died of natural causes in her/his distrainer’s house,  
+that case has no claim.  
+
+šumma awīlum eli awīlim âm ù kaspam īšū  
+ma nipûssu ippē.ma  
+nipûtum ina bīt nēpīša ina šīmātīša imtūt, dīnum šū rugummâm ul īšu.  
+
+
+§ 116 nephew?  
+𒋳𒈠 𒉌𒁍𒌈 𒄿𒈾 𒂍 𒉈𒁉 𒊭 𒄿𒈾 𒈠𒄩𒍣𒅎 𒅇𒇻 𒄿𒈾 𒍑𒋗𒅆𒅎 𒅎𒌅𒌓  
+𒁁𒂖 𒉌𒁍𒁴 𒁮𒃼 𒋗 𒌑𒅗𒀭𒈠  
+𒋳𒈠 𒌉 𒀀𒉿𒅆 𒌉 𒋗 𒄿𒁺𒊌𒆪  
+𒋳𒈠 𒀴 𒀀𒉿𒅆 𒑚 𒈠𒈾 𒆬𒌓 𒄿𒊭𒃲  
+𒅇 𒄿𒈾 𒈪𒅎𒈠 𒋳 𒋗 𒈠𒆷 𒀉𒁲𒉡 𒄿𒋼𒂖𒇷  
+
+šum-ma ni-pu-tum i-na É ne-pí.ša i-na ma-ḫa-ṣí-im ù-lu i-na uš-šu.ši-im im-tu-ut  
+be-el ni-pu-tim DAM.GÀR šu ú-ka-an.ma  
+šum-ma DUMU a-wi-lim   DUMU šu i-du-uk-ku  
+šum-ma ÌR a-wi-lim   ⅓ MA.NA KUG.BIR₂ i-ša-qal  
+ù i-na mi-im.ma šum šu ma-la id-di-nu i-te-el-li  
+
+If a pledge(?) has died(!) in her/his distrainer’s house through beating or through mistreatment,  
+the owner of the pledge will convict his merchant,  
+and if it was an awīlum’s offspring, they will execute his offspring,  
+if it was an awīlum’s slave, he will weigh out one third mina of silver;  
+and he will also forfeit whatever he had given.  
+
+šumma nipûtum ina bīt nēpīša ina maḫāṣim ū lū ina uššušim imtūt,  
+bēl nipûtim tamkāršu ukām.ma šumma mār awīlim māršu idukkū, šumma warad awīlim šalušti manā kaspam išaqqal; ù ina mimma šumšu mala iddinu ītelli.  
+
+§ 117  
+𒋳𒈠 𒀀𒉿𒇴 𒂊𒄭𒀧𒌈 𒄑𒁀𒍪  
+𒈠 𒁮𒍪 𒌉 𒋗 𒅇 𒌉𒊩 𒍪 𒀀𒈾 𒆬𒌓 𒀉𒁲𒅔  
+𒅇𒇻 𒀀𒈾 𒆠𒅖𒊭𒀀𒁴 𒀉𒋫𒀭𒁲𒅔  
+𒈬𒐈𒄰 𒂍 𒊭𒀀𒀀𒈠𒉌 𒋗𒉡 𒅇 𒅗𒅆𒅆 𒋗𒉡 𒄿𒅁𒁉 𒋗  
+𒄿𒈾 𒊑𒁍𒁴 𒊭𒀜𒁴 𒀭𒁺𒊏𒅈 𒋗𒉡 𒅖 𒊭𒀝𒅗𒀭  
+
+
+šum-ma a-wi-lam e-ḪI-il-tum iṣ-ba-sú  
+ma DAM.sú DUMU šu ù DUMU.MUNUS.sú a-na KUG.BIR₂ id-di-in  
+ù-lu a-na ki-iš-ša-a-tim it-ta-an-di-in  
+MU.3.KAM É ša-a-a-ma-ni šu-nu ù ka-ši.ši šu-nu ᵒi-ip-pé šu  
+i-na re-bu-tim ša-at-tim an-du-ra-ar.šu-nu iš-ša-ak-ka-an  
+
+If financial difficulty has seized a man  
+and he sold his wife, his son, and his daughter,  
+or he has been sold into debt servitude,  
+for three years they will work in the house of their buyer or debt-exactor ;  
+in the fourth year their freedom will be established.  
+
+šumma awīlam eʾiltum iṣbassū.ma aššassu mār(ā)šu ù mārassu ana kaspim iddin ū lū ana kiššātim ittandin, šalāš šanātim bīt šayyāmānīšunu ū kāšišīšunu ippešū; ina rebūtim šattim andurāršunu iššakkan.  
+
+
+
+§ 118  
+𒋳𒈠 𒀴 𒅇𒇻 𒊩𒆳 𒀀𒈾 𒆠𒅖𒊭𒁴 𒀉𒋫𒀭𒁲𒅔 𒁮𒃼 𒌑𒊺𒋼𒅅 𒀀𒈾 𒆬𒌓 𒄿𒈾-𒀜𒁷 𒌑𒌌 𒅁𒁀𒃼  
+
+šum-ma ÌR ù-lu GEME2 a-na ki-iš-ša-tim it-ta-an-di-in, DAM.GÀR ú-še-te-eq a-na KUG.BIR₂ i-na-ad-din ú-ul ib-ba-qar  
+
+šumma wardum ū lū amtum ana kiššātim ittandin, tamkārum ušetteq, ana kaspim inaddin; ul ibbaqqar.  
+
+If a male or female slave was sold for debt servitude, a merchant may take (him/her) along (or, may let the period elapse) and sell (him/her); it will not be contested.  
+
+
+§ 119  
+𒋳𒈠 𒀀𒉿𒇴 𒂊𒄭𒀧𒌈 𒄑𒁀𒍪𒈠  
+𒊩𒆳 𒍪 𒊭 𒌉𒎌 𒌌𒁺 𒋳 𒀀𒈾 𒆬𒌓 𒀉𒋫𒁷  
+𒆬𒌓 𒁮𒃼 𒅖𒆪𒇻 𒁁𒂖 𒊩𒆳 𒄿𒊭𒃲  
+𒈠 𒊩𒆳 𒍪 𒄿𒉺𒁯  
+
+šum-ma a-wi-lam e-ʾì-il-tum iṣ-ba-sú.ma  
+GEME2.sú ša DUMU.MEŠ ul-du.šum a-na KUG.BIR₂ it-ta-din  
+KUG.BIR₂ DAM.GÀR iš-qú-lu  
+be-el GEME2      i-ša-qal  
+ma GEME2-s[ú]    i-pa-ṭár  
+
+šumma awīlam eʾiltum iṣbassū.ma  
+amassu ša mārī uldūšum ana kaspim ittadin, kasap tamkārum išqulu bēl amtim išaqqal.ma amass[u] ipaṭṭar.  
+
+If a financial liability “seized” a man  
+[and] he has sold his slave who bore him children,  
+the silver the merchant paid  
+may be paid by the owner of the slave  
+to redeem his slave.  
+
+
+§ 120  
+𒋳𒈠 𒀀𒉿𒈝 𒊺 𒋗 𒀀𒈾 𒈾𒀸𒉺𒆪𒁴 𒄿𒈾 𒂍 𒀀𒉿𒅆(𒈝) 𒅖𒁍𒊌  
+𒈠 𒄿𒈾 𒂵𒊑𒁴 𒄿𒅁𒁍𒌑𒌝 𒀉𒋰𒅆  
+𒅇𒇻 𒁁𒂖 𒂍 𒈾𒀸𒉺𒄰 𒅁𒋼𒈠 𒊺 𒀧𒄀  
+𒅇𒇻 𒊺 𒊭𒄿 𒈾 𒂍 𒋗 𒅖𒊭𒀊𒆪 𒀀𒈾 𒂵𒄠𒊑𒅎 𒀉𒋫𒆠𒅕  
+𒁁𒂖 𒊺 𒈠𒄯 𒄿𒅆 𒊺 𒋗 𒌑𒁀𒅈 𒈠  
+𒁁𒂖 𒂍 𒊺 𒊭 𒀧𒆪𒌑 𒍑𒋫𒊭𒈾𒈠 𒀀𒈾 𒁁𒂖 𒊺 𒄿𒈾-𒀜𒁲𒅔  
+
+šum-ma a-wi-lum ŠE šu a-na na-aš-pa-ku-tim i-na É a-wi-lim(LUM) iš-pu-uk  
+ma i-na qá-ri-tim i-ib-bu-ú-um it-tab.ši  
+ù-lu be-el É na-aš-pa-kam ip-te.ma ŠE il-qé  
+ù-lu ŠE ša i-na É šu iš-ša-ap-ku a-na ga-am-ri-im it-ta-ki-ir  
+be-el ŠE ma-ḫar i-lim ŠE šu ú-ba-ar.ma  
+be-el É ŠE ša il-qú-ú uš-ta-ša-na.ma  
+a-na be-el ŠE i-na-ad-di-in  
+
+If a man stored his grain as silage in a(nother) man’s establishment  
+and a deficit occurred in the storeroom,  
+(and) either the owner of the establishment opened the granary and took the grain  
+or he denied completely that the grain had been stored in his establishment,  
+the owner of the grain will certify his grain before the god,  
+and the owner of the establishment will give twice the grain he received  
+to the owner of the grain (will give)  
+
+šumma awīlum âšu ana našpakūtim ina bīt awīlim išpuk.ma  
+ina qarītim ibbûm ittabši  
+ū lū bēl bītim našpakam iptē.ma âm ilqe ū lū âm ša ina bītīšu iššapku ana gamrim ittakir, bēl êm maḫar ilim âšu ubār.ma bēl bītim âm ša ilqû uštašannā.ma ana bēl êm inaddin.  
+
+§ 121 Grammar 𒀉 ≈ as?  
+𒋳𒈠 𒀀𒉿𒈝 𒄿𒈾 𒂍 𒀀𒉿𒅆 𒊺 𒅖𒁍𒊌  
+𒄿𒈾 𒊭𒈾𒀜 𒀀𒈾 𒑰 𒊺𒄥𒂊 𒄿𒋡𒊺 𒀉 𒈾𒀸𒉺𒆠𒅎 𒄿𒈾-𒀜𒁲𒅔  
+
+šum-ma a-wi-lum i-na É a-wi-lim ŠE iš-pu-uk i-na ša-na-at a-na 1 ŠE.GUR.E ḫamšat qa âm (5 SILA3 ŠE) Á na-aš-pa-ki-im i-na-ad-di-in  
+
+šumma awīlum ina bīt awīlim âm išpuk ina šanat ana ištēn kur êm ḫamšat qa âm idī našpakim inaddin.  
+
+If a man stored grain at a man’s estate, he will give five qûm of grain as the (rental) cost of the granary per year for each kor of grain.  
+
+
+§ 122  
+𒋳𒈠 𒀀𒉿𒈝 𒀀𒈾 𒀀𒉿𒅆 𒆬𒌓 𒆬𒄀 𒅇 𒈪𒅎𒈠 𒋳 𒋗 𒀀𒈾 𒈠𒅕𒊒𒁴 𒄿𒈾 𒀜𒁲𒅔  
+𒈪𒅎𒈠 𒈠𒆷 𒄿𒈾-𒀜𒁲𒉡 𒅆𒁉 𒌑𒃲𒇴 𒊑𒅅𒊓𒁴 𒄿𒊭𒀝𒅗𒀭 𒈠  
+𒀀𒈾 𒈠𒅕𒊒𒁴 𒄿𒈾-𒀜𒁲𒅔  
+
+šum-ma a-wi-lum a-na a-wi-lim KUG.BIR₂ KUG.SIG17 ù mi-im.ma šum šu a-na ma-ṣa-ru-tim i-na-ad-di-in  
+mi-im.ma ma-la i-na-ad-di-nu ši-bi ú-kál-lam ri-ik-sa-tim i-ša-ak-ka-an.ma  
+a-na ma-ṣa-ru-tim i-na-ad-di-in  
+
+šumma awīlum ana awīlim kaspam ḫurāṣam ū mimma šumšu ana maṣṣarūtim inaddin, mimma mala inaddinu šībī ukallam riksātim išakkam.ma ana maṣṣarūtim inaddin.  
+
+If a man wishes to give silver, gold, or anything to a man for safekeeping,  
+he will show whatever he would give to witnesses, make out contracts,  
+and then he may give (it) for safekeeping.  
+
+
+§ 123  
+𒋳𒈠 𒁀𒈝 𒅆𒁉 𒅇 𒊑𒅅𒊓𒁴 𒀀𒈾 𒈠𒅕𒊒𒁴 𒀉𒁲𒅔𒈠  
+𒀀𒊬 𒀉𒁲𒉡 𒀉𒋫𒀝𒊒 𒋗 𒁲𒉡𒌝  
+𒋗𒌑 𒊒𒄖𒌝𒈠𒄠 𒌑𒌌 𒄿𒋗  
+
+šum-ma ba-lum ši-bi ù ri-ik-sa-tim a-na ma-ṣa-ru-tim id-di-in.ma  
+a-šar id-di-nu it-ta-ak-ru šu di-nu-um  
+šu-u2 ru-gu-um-ma-am u2-ul i-šu  
+
+šumma balum šībī ù riksātim ana maṣṣarūtim iddinma ašar iddinu ittakrūšu, dīnum šû rugummâm ul išu.  
+
+If he has given anything into custody without witnesses or agreements and they disagree with him at the place where he gave it, there is no cause for complaint in such circumstances.  
+
+
+§ 124  
+𒋳𒈠 𒀀𒉿𒈝 𒀀𒈾 𒀀𒉿𒅆 𒆬𒌓 𒆬𒄀 𒅇 𒈪𒅎𒈠 𒋳𒋗 𒈠𒄯 𒅆𒁉 𒀀𒈾 𒈠𒅕𒊒𒁴 𒀉𒁲𒅔𒈠  
+𒀉𒋫𒆠𒅕 𒋗  
+𒀀𒉿𒇴 𒋗𒀀𒋾 𒌑𒅗𒀭𒉡 𒋗𒈠  
+𒈪𒅎𒈠 𒊭 𒅅𒆠𒊒 𒍑𒋫𒊭𒈾𒈠 𒄿𒈾-𒀜𒁲𒅔  
+
+šum-ma a-wi-lum a-na a-wi-lim KUG.BIR₂ KUG.SIG17 ù mi-im.ma šum šu ma-ḫar ši-bi a-na ma-ṣa-ru-tim id-di-in.ma it-ta-ki-ir šu  
+a-wi-lam šu-a-ti ú-ka-an-nu šu.ma  
+mi-im.ma ša ik-ki-ru uš-ta-ša-na.ma i-na-ad-di-in  
+
+šumma awīlum ana awīlim kaspam ḫurāṣam ū mimma šumšu maḫar šībī ana maṣṣarūtim iddim.ma ittakiršu, awīlam šuāti ukannūšū.ma mimma ša ikkiru uštašannā.ma inaddin.  
+
+If a man gave a man silver, gold, or anything for safekeeping before witnesses  
+but then he has denied it,  
+that man will be convicted  
+and will give twice whatever he denied.  
+
+
+§ 125  
+𒋳𒈠 𒀀𒉿𒈝 𒈪𒅎𒈠 𒋗 𒀀𒈾 𒈠𒅕𒊒𒁴 𒀉𒁲𒅔𒈠   𒀀𒊬 𒀉𒁲𒉡  
+𒅇𒇻 𒄿𒈾 𒁉𒀧𒅆𒅎 𒅇𒇻 𒄿𒈾 𒈾𒁀𒀠𒅗𒀜𒁴  
+𒈪𒅎𒈬 𒋗 𒀉𒋾 𒈪𒅎𒈨𒂊 𒁁𒂖 𒂍 𒄴𒋫𒇷𒅅  
+𒁁𒂖 𒂍 𒊭 𒄿𒄖𒈠  
+𒈪𒅎𒈠 𒊭 𒀀𒈾 𒈠𒅕𒊒𒁴 𒀉𒁲𒉡 𒋳𒈠 𒌑𒄬𒇷𒆪 𒌑𒊭𒇴𒈠 𒀀𒈾 𒁁𒂖 𒃻𒂵 𒄿𒊑𒀀𒀊  
+𒁁𒂖 𒂍 𒈪𒅎𒈠 𒋗 𒄬𒂵𒄠 𒅖𒋼𒉈𒄿𒈠 𒀉𒋾 𒊬𒊏𒂵𒉌 𒋗 𒄿𒇷𒄀  
+
+šum-ma a-wi-lum mi-im.ma šu a-na ma-ṣa-ru-tim id-di-in.ma a-šar id-di-nu  
+ù-lu i-na pí-il.ši-im ù-lu i-na na-ba-al-ka-at-tim  
+mi-im-mu šu ʷit-ti mi-im-me-e be-el É iḫ-ta-li-iq  
+be-el É ša i-gu.ma  
+mi-im.ma ša a-na ma-ṣa-ru-tim id-di-nu-šum-ma ú-ḫal-li-qú ú-ša-lam.ma a-na be-el šá.ga i-ri-a-ab  
+be-el É mi-im.ma šu ḫal-qá-am iš-te-ne-i.ma  
+[it]-ti šar-ra-⸢qá⸣-ni šu i-le-qé  
+
+If a man gave his property for safekeeping, and where he gave (it),  
+either through a break-in or through a burglary,  
+his property along with the property of the owner of the house has gone missing,  
+the owner of the house is the one who (-ma; §29.2) was negligent;  
+he will make good and restore to the owner of the goods whatever (the other man) gave him for safekeeping and he lost;  
+the owner of the house will look for his stolen property  
+and get (it) from his thief.  
+
+šumma awīlum mimmâšu ana maṣṣarūtim iddim.ma ašar iddinu ū lū ina pilšim ū lū ina nabalkattim mimmûšu itti mimmê bēl bītim iḫtaliq, bēl bītim ša īgû-ma; mimma ša ana maṣṣarūtim iddinūšum-ma uḫalliqu ušallam.ma ana bēl makkūrim irīab; bēl bītim mimmâšu ḫalqam išteneʾʾī.ma [it]ti šarrāqānīšu ileqqe.  
+
+§ 126  
+𒋳𒈠 𒀀𒉿𒈝 𒈪𒅎𒈬 𒋗 𒆷 𒄩𒇷𒅅𒈠  
+𒈪𒅎𒈨𒂊 𒄩𒇷𒅅 𒅅𒋫𒁉   𒁀𒀊𒋫 𒋗 𒌑𒋼𒅁𒁉𒅕  
+𒆠𒈠 𒈪𒅎𒈬 𒋗 𒆷 𒄬𒆪 𒁀𒀊𒋫 𒋗 𒄿𒈾 𒈠𒄯 𒄿𒅆 𒌑𒁀𒅈𒋗𒈠 𒈪𒅎𒈠 𒊭 𒅕𒄖𒈬 𒍑𒋫𒊭𒈾𒈠 𒀀𒈾 𒁀𒀊𒋾 𒋗 𒄿𒈾-𒀜𒁲𒅔  
+
+šum-ma a-wi-lum mi-im-mu šu la ḫa-li-[iq].ma  
+mi-im-me-e ḫa-li-iq iq-ta-bi ba-ab-ta šu ú-te-eb-bi-ir  
+ki.ma mi-im-mu šu la ḫal-qú ba-ab-ta šu i-na ma-ḫar i-lim ú-ba-ar-šu.ma  
+mi-im.ma ša ir-gu-mu uš-ta-ša-na.ma a-na ba-ab-ti šu i-na-ad-di-in  
+
+šumma awīlum mimmûšu lā ḫali[q].ma  
+“mimmê ḫaliq” iqtabi, bābtašu ūtebbir,  
+kīma mimmûšu lā ḫalqu bābtašu ina maḫar ilim ubāršū.ma  
+mimma ša irgumu uštašannā.ma ana bābtīšu inaddin.  
+
+If a man whose property was not missing  
+has said, “my property is missing,” and has accused his district,  
+his district will establish before the god that his property is not missing,  
+and he will give his district twice whatever he had contested.  
+
+
+§ 127  
+𒋳𒈠 𒀀𒉿𒈝 𒂊𒇷 𒎏𒀭 𒅇 𒀸𒊭𒀜 𒀀𒉿𒅆 𒌑𒁀𒉆 𒌑𒊭𒀜𒊑𒄑𒈠 𒆷 𒊌𒋾𒅔  
+𒀀𒉿𒇴 𒋗𒀀𒋾 𒈠𒄯 𒁕𒀀𒀀𒉌𒄿 𒈾𒀜𒁺𒌑 𒋗  
+𒅇 𒈬𒌓𒋫𒍪 𒌑𒃲𒆷𒁍  
+
+šum-ma a-wi-lum e-li NIN.DINGIR ù aš-ša-at a-wi-lim ú-ba-nam ú-ša-at-ri-iṣ.ma la uk-ti-in a-wi-lam šu-a-ti ma-ḫar da-a-a-ni i-na-AD-DU-ú šu  
+ù mu-ut-ta.sú ú-gal-la-bu  
+
+šumma awīlum eli entim ū aššat awīlim ubānam ušatriṣ.ma lā uktīn,  
+awīlam šuāti maḫar dayyānī inaṭṭûšu; ù muttassu ugallabū.  
+
+If a man pointed a finger at an entum-priestess or a man’s wife and has not convicted (her), that man will be beaten in the presence of the judges; and half his hair(??) will be shaved.  
+
+
+§ 128  
+𒋳𒈠 𒀀𒉿𒈝 𒀸𒊭𒌓 𒄿𒄷𒊻𒈠 𒊑𒅅𒊓𒋾 𒊭 𒆷 𒅖𒆪𒌦  
+𒊩 𒅆𒄿 𒌑𒌌 𒀸𒊭𒀜  
+
+šum-ma a-wi-lum aš-ša-tam i-ḫu-uz.ma ri-ik-sa-ti ša la iš-ku-un  
+MUNUS ši-i ú-ul aš-ša-at  
+
+šumma awīlum aššatam īḫuz.ma riksātīša lā iškun sinništum šī ul aššat.  
+
+If a man married a woman but did not conclude her contracts, that woman is not a wife.  
+
+
+§ 129  
+𒋳𒈠 𒀸𒊭𒀜 𒀀𒉿𒅆 𒀉𒋾 𒍥𒅗𒊑𒅎 𒊭𒉌𒅎 𒄿𒈾 𒄿𒌅𒅆 𒀉𒋫𒊍𒁁  
+𒄿𒅗𒍪 𒋗𒉡𒋾 𒈠 𒀀𒈾 𒈨𒂊 𒄿𒈾-𒀜𒁺𒌑 𒋗𒉡𒋾  
+𒋳𒈠 𒁁𒂖 𒀸𒊭𒁴 𒀸𒊭 𒍪 𒌑𒁀𒆷𒀜  
+𒅇 𒊬𒊒𒌝 𒀴 𒍪 𒌑𒁀𒆷𒀜  
+
+šum-ma aš-ša-at a-wi-lim ʷit-ti zi-ka-ri-im ša-ni-im i-na i-tu-lim it-ta-aṣ-bat  
+i-ka.sú šu-nu-ti ma a-na me-e i-na-ad-du-ú šu-nu-ti  
+šum-ma be-el aš-ša-tim aš-ša.sú ú-ba-la-aṭ  
+ù šar-ru-um ÌR.sú ú-ba-la-aṭ  
+
+šumma aššat awīlim itti zikarim šanîm ina itūlim ittaṣbat,  
+ikassû šunūtī.ma ana mê inaddû šunūti;  
+šumma bēl aššatim aššassu uballaṭ ù šarrum warassu uballaṭ.  
+
+If an awīlum’s wife has been caught lying with another man,  
+they will be bound and they will be thrown into the water;  
+if the wife’s lord wishes to spare his wife, the king may also spare his servant.  
+
+
+§ 130  
+𒋳𒈠 𒀀𒉿𒈝 𒀸𒊭𒀜 𒀀𒉿𒅆 𒊭 𒍥𒅗𒊏𒄠 𒆷 𒄿𒁺𒌑𒈠  
+𒄿𒈾 𒂍 𒀀𒁉 𒊭 𒉿𒀸𒁀𒀜 𒌑𒆏𒉈 𒅆𒈠 𒄿𒈾 𒋢𒉌𒊭 𒀉𒋫𒋾𒀧 𒈠 𒄑𒅕𒀊𒌅 𒋗  
+𒀀𒉿𒈝 𒋗𒌑 𒀉𒁕𒀝 𒊩 𒅆𒄿 𒌑𒋫𒀸𒊬  
+
+šum-ma a-wi-lum aš-ša-at a-wi-lim ša zi-ka-ra-am la i-du-ú.ma (2)  
+i-na É a-bi.ša wa-aš-ba-at  
+ú-kab-bil-ši.ma i-na su-ni.ša it-ta-ti-il.ma iṣ-ṣa-ab-tu šu (1)  
+a-wi-lum šu-ú id-da-ak  
+MUNUS ši-i ú-ta-aš-šar  
+
+šumma awīlum aššat awīlim ša zikaram lā īdû.ma ina bīt abīša wašbat ukabbilšī.ma ina sunīša ittatīl.ma iṣṣabtūšu, awīlum šū iddâk; sinništum šī ūtaššar.  
+
+If an awīlum immobilized and had intercourse with an awīlum’s wife who had not known a man (1,2)  
+and who was living in her father’s house,  
+and he has been caught, (1,2)  
+that awīlum will be executed;  
+that woman will be released.  
+
+
+§ 131  
+𒋳𒈠 𒀸𒊭𒀜 𒀀𒉿𒅆 𒈬𒍝 𒌑𒌒𒁉𒅕𒅆 𒈠  
+𒀉𒋾 𒍥𒅗𒊑𒅎 𒊭𒉌𒅎 𒄿𒈾 𒌑𒌅𒅆 𒆷 𒄑𒅕𒁉𒀉  
+𒉌𒅖 𒄿𒅆 𒄿𒍝𒋼𒀀 𒈠 𒀀𒈾 𒂍 𒊭 𒄿𒋫𒅈  
+
+šum-ma aš-ša-at a-wi-lim mu-sà ú-ub-bi-ir-ši.ma  
+ʷit-ti zi-ka-ri-im ša-ni-im i-na ú-tu-lim la iṣ-ṣa-bi-it  
+ni-iš i-lim i-za-kar ma a-na É ša i-ta-ar  
+
+šumma aššat awīlim mussa ubbiršī.ma itti zikarim šanîm ina utūlim lā iṣṣabit, nīš ilim izakkar ana bītīša itâr.  
+
+If a man’s wife was accused by her husband  
+but was not caught lying with another man,  
+she will take an oath and return to her house.  
+
+
+§ 132  
+𒋳𒈠 𒀸𒊭𒀜 𒀀𒉿𒅆 𒀸𒋳 𒍥𒅗𒊑𒅎 𒊭𒉌𒅎 𒌑𒁀𒉡𒌝 𒂊𒇷𒊭 𒀉𒋫𒊑𒄑𒈠  
+𒀉𒋾 𒍥𒅗𒊑𒅎 𒊭𒉌𒅎 𒄿𒈾 𒌑𒌅𒅆 𒆷 𒀉𒋫𒊍𒁀𒀜  
+𒀀𒈾 𒈬𒋾𒊭 𒀭𒀀𒇉 𒄿𒊭𒀠𒇷  
+
+šum-ma aš-ša-at a-wi-lim aš.šum zi-ka-ri-im ša-ni-im ú-ba-nu-um e-li.ša it-ta-ri-iṣ.ma ʷit-ti zi-ka-ri-im ša-ni-im i-na ú-tu-lim la it-ta-aṣ-ba-at  
+a-na mu-ti.ša dÍD i-ša-al-li  
+
+šumma aššat awīlim aššum zikarim šanîm ubānum elīša ittariṣ.ma itti zikarim šanîm ina utūlim lā ittaṣbat ana mutīša Id išalli.  
+
+If a finger has been pointed at an awīlum’s wife on account of another man  
+but she has not been caught lying with another man,  
+she will dive into the River for her husband. (^Hexenprobe)  
+
+
+§ 133  
+
+ṣur 𒋩?  
+
+𒋳𒈠 𒀀𒉿𒈝 𒅖𒊭𒇷𒀧𒈠 𒄿𒈾 𒂍 𒋗 𒊭 𒀀𒅗𒅆 𒄿𒁀𒀸𒅆  
+𒀸𒊭𒍪 𒂍 𒍪 𒄿𒅕𒀊𒁀𒀜 𒅇 𒉺𒃼𒊭 𒄿𒈾 𒊍𒅕𒅈  
+𒀀𒈾 𒂍 𒊭𒉌𒅎 𒌑𒌌 𒄿𒅕𒊒𒌒  
+
+𒋳𒈠 𒊩 𒅆𒄿 𒉺𒃼𒊭 𒆷 𒄑𒋩? 𒈠 𒀀𒈾 𒂍 𒊭𒉌𒅎 𒄿𒋼𒊒𒌒  
+𒊩 𒋗𒀀𒋾 𒌑𒅗𒀭𒉡 𒅆𒈠 𒀀𒈾 𒈨𒂊 𒄿𒈾-𒀜𒁺𒌑𒅆  
+
+[a] šum-ma a-wi-lum iš-ša-li-il.ma i-na É šu ša a-ka-lim [i]-ba-aš.ši [aš]-ša.sú [É.sú i]-ṣa-[ab-ba-a]t [ù pa-gàr-š]a [i-na-aṣ-ṣa-a]r [a-na É ša-ni-i]m [ú-ul i-ir-r]u-ub  
+[b] š[um-m]a MUNUS ši-i [pa]-gàr.ša la iṣ-ṣur ma  a-na É ša-ni-im i-te-ru-ub  
+MUNUS šu-a-ti ú-ka-an-nu ši.ma a-na me-e i-na-ad-du-ú-ši  
+
+[a] šumma awīlum iššalil.ma ina bītīšu ša akālim [i]bašši  
+[aš]šassu [bīssu i]ṣa[bba]t [u pagarš]a [inaṣṣa]r  
+[ana bīt(im) šanî]m [ul irr]ub.  
+[b] š[umm]a sinništum šī [pa]garša lā iṣṣur.ma ana bīt(im) šanîm īterub sinništam šuāti ukannūšī.ma ana mê inaddûši.  
+
+[a] If a man has been carried off (as booty), but there is something to eat in his house, his wife will take over his house, and protect herself; she will not enter another house/the house of another man.  
+[b] If that woman has not protected herself, but has entered another house/the house of another man, that woman will be convicted and thrown into the water.  
+
+
+§ 134  
+𒋳𒈠 𒀀𒉿𒈝 𒅖𒊭𒇷𒀧 𒈠  
+𒄿𒈾 𒂍 𒋗 𒊭 𒀀𒅗𒇷𒅎 𒆷 𒄿𒁀𒀸𒅆  
+𒀸𒊭𒍪 𒀀𒈾 𒂍 𒊭𒉌𒅎 𒄿𒅕𒊒𒌒  
+𒊩 𒅆𒄿 𒅈𒉆 𒌑𒌌 𒄿𒋗  
+
+šum-ma a-wi-lum iš-ša-li-il ma  
+i-na É šu ša a-ka-li-im la i-ba-aš.ši  
+aš-ša.sú a-na É ša-ni-im i-ir-ru-ub  
+MUNUS ši-i ar-nam ú-ul i-šu  
+
+šumma awīlum iššalil.ma  
+ina bītīšu ša akālim lā ibašši,  
+aššassu ana bīt šanîm irrub;  
+sinništum šī arnam ul īšu.  
+
+If a man was taken captive  
+and there is not enough to eat in his house,  
+his wife may enter another’s house;  
+that woman will have no guilt.  
+
+
+§ 135  
+𒋳𒈠 𒀀𒉿𒈝 𒅖𒊭𒇷𒀧𒈠 𒄿𒈾 𒂍 𒋗 𒊭 𒀀𒅗𒇷𒅎 𒆷 𒄿𒁀𒀸𒅆  
+𒀀𒈾 𒉺𒉌 𒋗 𒀸𒊭𒍪 𒀀𒈾 𒂍 𒊭𒉌𒅎 𒄿𒋼𒊒𒌒 𒈠  
+𒌉𒎌 𒀉𒋫𒆷𒀜  
+𒄿𒈾 𒉿𒅈𒅗 𒈬𒍝 𒀉𒌅𒊏𒄠 𒈠 𒌷 𒋗 𒅅𒋫𒀸𒁮  
+𒊩 𒅆𒄿 𒀀𒈾 𒄩𒉿𒊑 𒊭 𒄿𒋫𒅈  
+𒌉𒎌 𒉿𒅈𒆠 𒀀𒁉 𒋗𒉡 𒄿𒀧𒆷𒆪  
+
+šum-ma a-wi-lum iš-ša-li-il.ma i-na É šu ša a-ka-li-im la i-ba-aš.ši  
+a-na pa-ni šu aš-ša.sú a-na É ša-ni-im i-te-ru-ub.ma  DUMU.MEŠ it-ta-la-ad  
+i-na wa-ar-ka mu-sà it-tu-ra-am.ma URU šu ik-ta-áš-dam (?)  
+MUNUS ši-i a-na ḫa-wi-ri.ša i-ta-ar  
+DUMU.MEŠ wa-ar-ki a-bi šu-nu i-il-la-ku  
+
+šumma awīlum iššalil.ma ina bītīšu ša akālim lā ibašši,  
+ana pānīšu aššassu ana bīt šanîm īterum.ma mārī ittalad,  
+ina warka mussa ittūram.ma āl(ā)šu iktašdam,  
+sinništum šī ana ḫāwirīša itâr;  
+mārū warki abīšunu illakū.  
+
+If a man was taken captive and there is not enough to eat in his house,  
+(and) therefore (or, before his return) his wife has entered another’s house and has born children,  
+(and) later her husband has returned and reached his town,  
+that woman will return to her first husband;  
+the children will follow their father.  
+
+
+§ 136  
+𒋳𒈠 𒀀𒉿𒈝 𒌷 𒋗 𒀉𒁲 𒈠 𒀉𒋫𒁉𒀉  
+𒉿𒅈𒆠 𒋗 𒀸𒊭 𒍪 𒀀𒈾 𒂍 𒊭𒉌𒅎 𒄿𒋼𒊒𒌒  
+𒋳𒈠 𒀀𒉿𒈝 𒋗𒌑 𒀉𒌅𒊏𒄠𒈠 𒀸𒊭𒍪 𒄑𒅕𒁀𒀜  
+𒀸𒋳 𒌷 𒋗 𒄿𒍣𒊒 𒈠 𒅔𒈾𒁉𒌅  
+𒀸𒊭𒀜 𒈬𒈾𒀊𒁴 𒀀𒈾 𒈬𒋾 𒊭 𒌑𒌌 𒄿𒋫𒅈  
+
+šum-ma a-wi-lum URU šu id-di.ma it-ta-bi-it  
+wa-ar-ki šu aš-ša.sú a-na É ša-ni-im i-te-ru-ub  
+šum-ma a-wi-lum šu-ú it-tu-ra-am.ma aš-ša.sú iṣ-ṣa-ba-at  
+aš.šum URU šu i-ze-ru ma in-na-bi-tu  
+aš-ša-at mu-na-ab-tim a-na mu-ti.ša ú-ul i-ta-ar  
+
+šumma awīlum ᵛāl(ā) šu iddī.ma itta(ʾ)bit,  
+warkīšu aššassu ana bīt šanîm īterub,  
+šumma awīlum šū ittūram.ma aššassu iṣṣabat,  
+aššum āl(ā)šu izērū.ma innābitu,  
+aššat munnabtim ana mutīša ul itâr.  
+
+If a man abandoned his town and has fled,  
+(and) after his departure his wife has entered another’s house,  
+if that man has returned and seized his wife,  
+because he despised his town and fled,  
+the fugitive’s wife will not return to her husband.  
+
+
+§ 137  
+𒋳𒈠 𒀀𒉿𒈝 𒀀𒈾 𒊩𒋗𒄄𒁴 𒊭 𒌉𒎌 𒌌𒁺 𒋳  
+𒅇𒇻 𒆵(𒊩𒈨) 𒊭 𒌉𒎌 𒌑𒊬𒋗 𒋗  
+𒂊𒍢𒁉𒅎 𒉺𒉌 𒋗 𒅖𒋫𒅗𒀭  
+𒀀𒈾 𒊩 𒋗𒀀𒋾 𒊺𒊑𒅅𒋫𒊭 𒌑𒋫𒅈𒊒𒅆𒅎  
+𒅇 𒈬𒌓𒋫𒀜 𒀀𒊮 𒄑𒊬 𒅇 𒁉𒅆𒅎 𒄿𒈾 𒀜𒁲𒉡 𒅆𒅎 𒈠 𒌉𒎌 𒊭 𒌑𒊏𒀊𒁀  
+𒅖𒌅 𒌉𒎌 𒊭 𒌫𒋫𒀊𒁍𒌑 𒄿𒈾 𒈪𒅎𒈠 𒊭 𒀀𒈾 𒌉𒎌 𒊭 𒅔𒈾𒀜𒉡 𒍢𒀉𒌓 𒆠𒈠 𒀊𒅆  
+𒅖𒋼𒂗 𒄿𒈾-𒀜𒁲𒉡 𒅆𒅎𒈠 𒈬𒌅 𒇷𒅁𒁉 𒊭 𒄿𒄴𒄩𒊍𒍣  
+
+šum-ma a-wi-lum a-na mí.šu-gi4-tim ša DUMU.MEŠ ul-du šum  
+ù-lu LUKUR ša DUMU.MEŠ ú-šar-šu šu  
+e-zé-bi-im pa-ni šu iš-ta-ka-an  ?  
+a-na MUNUS šu-a-ti še-ri-ik-ta.ša ú-ta-ar-ru.ši-im  
+ù mu-ut-ta-at A.ŠÀ giš.KIRI6 ù bi.ši-im i-na.ad-di-nu ši-im.ma  
+DUMU.MEŠ.ša ú-ra-ab-ba  
+iš-tu DUMU.MEŠ.ša úr-ta-ab-bu-ú i-na mi-im.ma ša a-na DUMU.MEŠ.ša in-na-ad-nu zí-it-tam ki.ma ap-lim  
+iš-te-en i-na-ad-di-nu.ši-im.ma mu-tu li-ib-bi.ša i-iḫ-ḫa-as-sí  
+
+If a man has decided to divorce a junior wife who bore him children  
+or a nadītum who provided him with children,  
+that woman’s dowry will be returned to her;  
+further half of the field, orchard, and property will be given to her  
+(so that she may) raise her children;  
+after she has raised her children she will be given a share like (that of) an individual heir from whatever was given to her children,  
+and then the man of her heart may marry her.  
+
+šumma awīlum ana šugītim ša mārī uldūšum  
+ū lū nadītim ša mārī ušaršûšu ezēbim pānīšu ištakan,  
+ana sinništim šuāti šeriktaša utarrūšim;  
+ù muttat eqlim kirîm ù bīšim inaddinūšim.ma mārīša urabba;  
+ištu mārīša urtabbû ina mimma ša ana mārīša innadnu zīttam kīma aplim  
+ištēn inaddinūšim.ma mutu libbīša iḫḫassi.  
+
+
+§ 138  
+𒋳𒈠 𒀀𒉿𒈝 𒄭𒅕𒋫 𒋗 𒊭 𒌉𒎌 𒆷 𒌌𒁺 𒋳 𒄿𒄑𒍥𒅁  
+𒆬𒌓 𒈠𒆷 𒌁𒄩𒋾𒊭 𒄿𒈾-𒀜𒁲𒅖 𒅆 𒅎  
+𒅇 𒊺𒊑𒅅𒌓 𒊭 𒅖𒌅 𒂍 𒀀𒁉 𒊭 𒌒𒇴 𒌑𒊭𒇴 𒅆𒅎  
+𒈠 𒄿𒄑𒍥𒅁 𒅆  
+
+šum-ma a-wi-lum ḫi-ir-ta šu ša DUMU.MEŠ la ul-du.šum i-iz-zi-ib  
+KUG.BIR₂ ma-la ter-ḫa-ti.ša i-na-ad-di-iš.ši-im  
+ù še-ri-ik-tam ša iš-tu É a-bi.ša ub-lam ú-ša-lam ši-im  
+ma i-iz-zi-ib ši  
+
+šumma awīlum ḫīrtašu ša mārī lā uldūšum izzib,  
+kaspam mala terḫatīša inaddiššim  
+ù šeriktam ša ištu bīt abīša ublam ušallamšim  
+ma izzibši.  
+
+If a man wishes to divorce his wife who has not born him children,  
+he will give her as much silver as her bride-price,  
+and also repay to her the dowry that she brought from her father’s house,  
+and then he may divorce her.  
+
+
+§ 139  
+𒋳𒈠 𒌁𒄩𒌈 𒆷 𒄿𒁀𒀸𒅆  
+𒁹 𒈠𒈾 𒆬𒌓 𒀀𒈾 𒌑𒅗𒌒𒁉𒅎 𒄿𒈾-𒀜𒁲 𒅖𒅆𒅎  
+
+šum-ma tir-ḫa-tum la i-ba-aš.ši I ma-na kaspim a-na u2-zu-ub-bi-im i-na-ad-di iš.ši-im  
+
+šumma terḫatum la ibašši, 1 mana kaspam ana uzubbêm inaddiššim  
+
+If there is no bride-price, he shall give one mana of silver as a divorce claim.  
+
+
+§ 140  
+
+𒋳𒈠 𒈦𒂗𒆕 𒑚 𒈠𒈾 𒆬𒌓 𒄿𒈾-𒀜𒁲 𒅖𒅆𒅎  
+
+šum-ma MAŠ.EN.KAK ⅓ ma-na kaspim i-na-ad-di-iš.ši-im  
+
+šumma muškēnum ⅓ mana kaspam inaddiššim  
+
+If he is a workman, he shall give a third of a mana of silver.  
+
+
+§ 141  
+𒋳𒈠 𒀸𒊭𒀜 𒀀𒉿𒅆 𒊭 𒄿𒈾 𒂍 𒀀𒉿𒅆 𒉿𒀸𒁀𒀜 𒀀𒈾 𒉿𒍢𒅎 𒉺𒉌 𒊭 𒅖𒋫𒅗𒀭 𒈠 𒍣𒆠𒀧𒌓 𒄿𒍝𒀝𒆠𒀧 𒂍𒍝 𒌑𒍝𒀊𒉺𒄴 𒈬𒍝 𒌑𒊭𒄠 ? 𒌑𒅗𒀭𒉡 𒅆𒈠  
+𒋳𒈠 𒈬𒍝 𒂊𒍢𒅁𒊭 𒅅𒋫𒁉 𒄿𒄑𒍥𒅁 𒅆  
+𒄩𒊏𒀭 𒊭 𒌑𒅗𒌒𒁍 𒊭 𒈪𒅎𒈠 𒌑𒌌 𒅔𒈾𒀜𒁲 𒅖𒅆𒅎  
+𒋳𒈠 𒈬𒍝 𒆷 𒂊 𒍢𒅁𒊭 𒅅𒋫𒁉  
+𒈬𒍝 𒊩 𒊭𒉌𒌓 𒄿𒄴𒄩𒊍  
+𒊩 𒅆𒄿 𒆠𒈠 𒊩𒆳 𒄿𒈾 𒂍 𒈬𒋾 𒊭 𒍑𒊭𒀊  
+
+šum-ma aš-ša-at a-wi-lim ša i-na É a-wi-lim wa-aš-ba-at a-na wa-ṣe-em pa-ni.ša iš-ta-ka-an.ma sí-ki-il-tam i-sà-ak-ki-il É-sà ú-sà-ap-pa-aḫ mu-sà ú-ša-am-ṭa ú-ka-an-nu-ši.ma (?)  
+šum-ma mu-sà e-zé-eb ša iq-ta-bi, i-iz-zi-ib ši  
+ha-ra-an.ša ú-zu-ub-bu.ša mi-im.ma ú-ul in-na-ad-di iš.ši-im  
+šum-ma mu-sà la e-zé-eb.ša iq-ta-bi  
+mu-sà MUNUS ša-ni-tam i-iḫ-ḫa-az  
+MUNUS ši-i ki.ma GEME2 i-na É mu-ti.ša uš-ša-ab  
+
+
+If a man’s wife who was living in the man’s house has decided to leave  
+and has been acquiring property illegally,  
+squandering her own house, (and) belittling her husband,  
+she will be convicted and,  
+if her husband has ordered her divorce, he may divorce her;  
+her travel provisions, her divorce payment, nothing will be given to her;  
+if her husband has not ordered her divorce,  
+her husband may (nevertheless) marry another woman;  
+the aforesaid woman will dwell in her husband’s house as a slave.  
+
+šumma aššat awīlim ša ina bīt awīlim wašbat ana waṣêm pānīša ištakam.ma sikiltam isakkil bīssa usappaḫ mussa ušamṭa, ukannūšī-ma, šumma mussa ezēbša iqtabi, izzibši; ḫarrāšša uzubbûša mimma ul innaddiššim; šumma mussa lā ezēbša iqtabi, mussa sinništam šanītam iḫḫaz; sinništum šī kīma amtim ina bīt mutīša uššab.  
+
+§ 142  
+𒋳𒈠 𒊩 𒈬𒍝 𒄿𒍣𒅕 𒈠  
+𒌑𒌌 𒋫𒄴𒄩𒍝𒀭𒉌 𒅅𒋫𒁉  
+𒉿𒅈𒅗 𒍝 𒄿𒈾 𒁀𒀊𒋾 𒊭 𒅁𒉺𒅈𒊏𒀾 𒈠  
+𒋳𒈠 𒈾𒊍𒊏𒀜 𒈠 𒄭𒋾𒌓 𒆷 𒄿𒋗  
+𒅇 𒈬𒊷 𒉿𒍣 𒈠 𒈠𒂵𒀠 𒌑𒊭𒄠𒋫𒅆  
+𒊩 𒅆𒄿 𒅈𒉆 𒌑𒌌 𒄿𒋗  
+𒊺𒊑𒅅𒋫 𒊭 𒄿𒇷𒄀 𒈠 𒀀𒈾 𒂍 𒀀𒁉 𒊭 𒀉𒋫𒀠𒆷𒀝  
+
+šum-ma MUNUS mu-sà i-ze-er.ma  
+ú-ul ta-aḫ-ḫa-za-an-ni iq-ta-bi  
+wa-ar-ka.sà i-na ba-ab-ti.ša ip-pa-ar-ra-ás ma  
+šum-ma na-aṣ-ra-at ma ḫi-ṭi-tam la i-šu  
+ù mu-sa6 wa-ṣí.ma ma-ga-al ú-ša-am-ṭa ši  
+MUNUS ši-i ar-nam ú-ul ʰi-šu  
+še-ri-ik-ta.ša i-le-qé.ma a-na É a-bi.ša it-ta-al-la-ak  
+
+If a woman detested her husband  
+and has said, “you will not have me,”  
+her circumstances will be investigated in her district,  
+and if she has been vigilant and has no fault,  
+but her husband goes out and treats her very badly,  
+that woman has no offense;  
+she may take her dowry and go off to her father’s house.  
+
+šumma sinništum mussa izēr.ma “ul taḫḫazannī” iqtabi,  
+warkassa ina bābtīša ipparras.ma  
+šumma naṣrat.ma ḫiṭītam lā īšu  
+ù mussa waṣī.ma magal ušamṭāši, sinništum šī arnam ul īšu;  
+šeriktaša ileqqē.ma ana bīt abīša ittallak.  
+
+
+§ 143  
+𒋳𒈠 𒆷 𒈾𒊍𒊏𒀜 𒈠 𒉿𒍣𒀀𒀜 𒁉𒍝 𒌑𒍝𒀊𒉺𒄴 𒈬𒍝 𒌑𒊭𒄠𒋫  
+𒊩 𒋗𒀀𒋾 𒀀𒈾 𒈨𒂊 𒄿𒈾 𒀜𒁺𒌑 𒅆  
+
+šum-ma la na-aṣ-ra-at.ma wa-ṣí-a-at bi-sà ú-sà-ap-pa-aḫ mu-sà ú-ša-am-ṭa MUNUS šu-a-ti a-na me-e i-na-ad-du-ú-ši  
+
+šumma lā naṣrat.ma waṣiat bīssa usappaḫ mussa ušamṭa, sinništam šuāti ana mê inaddûši.  
+
+If she has not been vigilant and goes out, squanders her estate, (and) treats her husband badly, that woman will be cast into the water.  
+
+
+§ 144  
+𒋳𒈠 𒀀𒉿𒈝 𒊩𒈨 𒄿𒄷𒊻 𒈠  
+𒊩𒈨 𒅆𒄿 𒊩𒆳 𒀀𒈾 𒈬𒋾 𒊭 𒀉𒁲𒅔 𒈠 𒌉𒎌 𒍑𒋰 𒅆  
+𒀀𒉿𒈝 𒋗𒌑 𒀀𒈾 𒊩𒋗𒄄𒁴 𒀀𒄩𒍥𒅎 𒉺𒉌 𒋗 𒅖𒋫𒅗𒀭  
+𒀀𒉿𒇴 𒋗𒀀𒋾 𒌑𒌌 𒄿𒈠𒀝𒂵𒊒 𒋗  
+𒊩𒋗𒄄𒌓 𒌑𒌌 𒄿𒄴𒄩𒊍  
+
+šum-ma a-wi-lum LUKUR i-ḫu-uz.ma  
+LUKUR ši-i GEME2 a-na mu-ti.ša id-di-in ma DUMU.MEŠ uš-tab.ši  
+a-wi-lum šu-ú a-na mí.šu-gi4-tim a-ḫa-zi-im pa-ni šu iš-ta-ka-an  
+a-wi-lam šu-a-ti ú-ul i-ma-ag-ga-ru šu  
+mí.šu-gi4-tam ú-ul i-iḫ-ḫa-az  
+
+šumma awīlum nadītam īḫuz.ma nadītum šī amtam ana mutīša iddim.ma mārī uštabši awīlum šū ana šugītim aḫāzim pānīšu ištakan, awīlam šuāti ul imaggarūšu; šugītam ul iḫḫaz.  
+
+If a man married a nadītum  
+and that nadītum gave her husband a slave and has (thereby) produced children,  
+(but) that man has decided to marry a junior wife,  
+that man will not be permitted;  
+he will not marry a junior wife.  
+
+
+§ 145  
+𒋳𒈠 𒀀𒉿𒈝 𒊩𒈨 𒄿𒄷𒊻 𒈠 𒌉𒎌 𒆷 𒌑𒊬𒅆𒋗 𒈠 𒀀𒈾 𒊩𒋗𒄄𒁴 𒀀𒄩𒍥𒅎 𒉺𒉌 𒋗 𒅖𒋫𒅗𒀭 𒀀𒉿𒈝 𒋗𒌑 𒊩𒋗𒄄𒌓 𒄿𒄴𒄩𒊍 𒀀𒈾 𒂍 𒋗𒌑𒊺𒅕𒊑𒅁𒅆 𒊩𒋗𒄄𒌈 𒅆𒄿 𒀉𒋾 𒊩𒈨 𒌑𒌌 𒍑𒋫𒈠𒄴𒄩𒅈  
+
+šum-ma a-wi-lum LUKUR i-ḫu-uz.ma DUMU.MEŠ la ú-šar-ši-šu  
+ma a-na mí.šu-gi4-tim a-ḫa-zi-im pa-ni šu iš-ta-ka-an  
+a-wi-lum šu-ú mí.šu-gi4-tam i-iḫ-ḫa-az a-na É šu ú-še-er-re-eb.ši  
+mí.šu-gi4-tum ši-i ʷit-ti LUKUR ú-ul uš-ta-ma-aḫ-ḫa-ar  
+
+šumma awīlum nadītam īḫuz.ma mārī lā ušaršīšū.ma ana šugītim aḫāzim pānīšu ištakan, awīlum šū šugītam iḫḫaz; ana bītīšu ušerrebši; šugītum šī itti nadītim ul uštamaḫḫar.  
+
+If a man married a nadītum but she did not help him acquire children  
+and he has decided to marry a šugītum,  
+said man may marry a šugītum;  
+he may bring her into his house;  
+said šugītum will not compare herself with the nadītum.  
+
+
+§ 146  
+𒋳𒈠 𒀀𒉿𒈝 𒊩𒈨 𒄿𒄷𒊻 𒈠 𒊩𒆳 𒀀𒈾 𒈬𒋾 𒊭 𒀉𒁲𒅔 𒈠 𒌉𒎌 𒀉𒋫𒆷𒀜  
+𒉿𒅈𒅗𒉡𒌝 𒊩𒆳 𒅆𒄿 𒀉𒋾 𒁁𒂖𒋾 𒊭 𒍑𒋫𒌓𒄭𒅕  
+𒀸𒋳 𒌉𒎌 𒌌𒁺 𒁁𒇷𒍝 𒀀𒈾 𒆬𒌓 𒌑𒌌 𒄿𒈾-𒀜𒁲 𒅖𒅆  
+𒀊𒁍𒌓𒌓 𒄿𒊭𒀝𒅗𒀭 𒅆 𒈠 𒀉𒋾 𒊩𒆳𒄭𒀀 𒄿𒈠𒀭𒉡 𒅆  
+
+
+šum-ma a-wi-lum LUKUR i-ḫu-uz.ma GEME2 a-na mu-ti.ša id-di-in.ma DUMU.MEŠ it-ta-la-ad  
+wa-ar-ka-nu-um GEME2 ši-i ʷit-ti be-el-ti.ša uš-ta-tam-ḫi-ir  
+aš.šum DUMU.MEŠ ul-du be-le-sà a-na KUG.BIR₂ ú-ul i-na-ad-di-iš.ši  
+ab-bu-ut-tam i-ša-ak-ka-an-ši.ma ʷit-ti GEME2.ḪI.A i-ma-an-nu-ši  
+
+šumma awīlum nadītam īḫuz.ma amtam ana mutīša iddim.ma mārī ittalad,  
+warkānum amtum šī itti bēltīša uštatamḫir,  
+aššum mārī uldu bēlessa ana kaspim ul inaddišši;  
+abbuttam išakkaššī.ma itti amātim imannūši.  
+
+If a man married a nadītum and she gave her husband a slave and she has born children, (and) later on said slave has compared herself with her mistress,  
+her mistress will not sell her, since she bore children;  
+she will give her a slave’s hairstyle and include her with (the rest of) the slaves.  
+
+
+§ 147  
+𒋳𒈠 𒌉𒎌 𒆷 𒌑𒇷𒀉  𒁁𒇷 𒍝 𒀀𒈾 𒆬𒌓 𒄿𒈾 𒀜𒁲 𒅖𒅆  
+
+šum-ma DUMU.MEŠ la ú-li-id be-le-sà a-na KUG.BIR₂ i-na-ad-di-iš-ši  
+
+šumma mārī lā ulid, bēlessa ana kaspim inaddišši.  
+
+If she has not born children, her mistress may sell her.  
+
+
+§ 148  
+𒋳𒈠 𒀀𒉿𒈝 𒀸𒊭𒌓 𒄿𒄷𒊻 𒈠 𒆷𒄴𒁍𒌝 𒄑𒅕𒁀𒊍𒍣  
+𒀀𒈾 𒊭𒉌𒁴 𒀀𒄩𒍥𒅎 𒉺𒉌 𒋗 𒅖𒋫𒅗𒀭  
+𒄿𒄴𒄩𒊍 𒀸𒊭𒍪 𒊭 𒆷𒄴𒁍𒌝 𒄑𒁀𒌅 𒌑𒌌 𒄿𒄑𒍥𒅁 𒅆  
+𒄿𒈾 𒂍 𒄿𒁍 𒋗 𒍑𒊭𒄠 𒈠 𒀀𒁲 𒁀𒀠𒋫𒀜 𒀉𒋫𒈾𒀸𒅆 𒅆  
+
+šum-ma a-wi-lum aš-ša-tam i-ḫu-uz.ma la-aᵓ-bu-um iṣ-ṣa-ba-as-sí  
+a-na ša-ni-tim a-ḫa-zi-im pa-ni šu iš-ta-ka-an   i-iḫ-ḫa-az  
+aš-ša.sú ša la-aᵓ-bu-um iṣ-ba-tu ú-ul i-iz-zi-ib.ši  
+i-na É i-pu šu uš-ša-am.ma  
+a-di ba-al-ṭa-at it-ta-na-aš-ši-ši  
+
+šumma awīlum aššatam īḫuz.ma laᵓbum iṣṣabassi ana šanītim aḫāzim pānīšu ištakan, iḫḫaz; aššassu ša laᵓbum iṣbatu ul izzibši; ina bīt īpušu uššam.ma adi balṭat ittanaššīši.  
+
+If a man married a woman and a skin disease has afflicted her,  
+(and) he has decided to marry another woman,  
+he may marry;  
+he may not divorce his wife whom the disease afflicted;  
+she may live in the household he made  
+and he will support her as long as she lives.  
+
+
+§ 149  
+𒋳𒈠 𒊩 𒅆𒄿 𒄿𒈾 𒂍 𒈬𒋾 𒊭 𒉿𒊭𒁀𒄠 𒆷 𒅎𒋫𒃼  
+𒊺𒊑𒅅𒋫𒊭 𒊭 𒅖𒌅 𒂍 𒀀𒁉 𒊭 𒌒𒇴 𒌑𒊭𒇴 𒋆  
+𒈠 𒀉𒋫𒀠𒆷𒀝  
+
+šumma MUNUS ši-i i-na É mu-ti.ša wa-ša-ba-am la im-ta-gàr  
+še-ri-ik-ta.ša ša iš-tu É a-bi.ša ub-lam ú-[š]a-lam.šim  
+ma it-ta-al-la-ak  
+
+šumma sinništum šī ina bīt mutīša wašābam lā imtagar, šeriktaša ša ištu bīt abīša ublam u[š]allamšim.ma ittallak.  
+
+If that woman has not consented to live in her husband’s house,  
+he will restore to her the dowry that she brought from her father’s house,  
+and she may go off.  
+
+
+§ 150  
+𒋳𒈠 𒀀𒉿𒈝 𒀀𒈾 𒀸𒊭𒋾 𒋗 𒀀𒊮 𒄑𒊬 𒂍 𒅇 𒁉𒊭𒄠 𒅖𒊒𒊌 𒋆  
+𒆪𒉡𒊌𒄰 𒄿𒍥𒅁 𒅆𒅎  
+𒉿𒅈𒆠 𒈬𒋾 𒊭 𒌉𒎌 𒊭 𒌑𒌌 𒄿𒁀𒂵𒊒 𒅆  
+𒌝𒈬𒌝 𒉿𒅈𒅗 𒍝 𒀀𒈾 𒌉𒊭 𒊭 𒄿𒊏𒄠𒈬 𒄿𒈾-𒀜𒁲𒅔  
+𒀀𒈾 𒀀𒄭𒅎 𒌑𒌌 𒄿𒈾-𒀜𒁲𒅔  
+
+šum-ma a-wi-lum a-na aš-ša-ti šu A.ŠÀ giš.KIRI6 É ù bi-ša-am iš-ru-uk.šim  
+ku-nu-uk-kam i-zi-ib.ši-im  
+wa-ar-ki mu-ti.ša DUMU.MEŠ.ša ú-ul i-ba-qá-ru.ši  
+um-mu-um wa-ar-ka-sà a-na DUMU.ša ša i-ra-am-mu i-na-ad-di-in  
+a-na a-ḫi-im ú-ul i-na-ad-di-in  
+
+šumma awīlum ana aššatīšu eqlam kiriam bītam ū bīšam išrukšim, kunukkam īzibšim, warki mutīša mārūša ul ibaqqarūši; ummum warkassa ana mārīša ša irammu inaddin;  
+ana aḫîm ul inaddin.  
+
+If a man bestowed a field, orchard, house, or property on his wife,  
+(and) made out a sealed document for her,  
+after (the death of) her husband her sons will not bring suit against her;  
+the mother may give her inheritance to her child whom she loves;  
+she will not give (it) to an outsider(brother).  
+
+
+§ 151  
+𒋳𒈠 𒊩 𒊭 𒄿𒈾 𒂍 𒀀𒉿𒅆 𒉿𒀸𒁀𒀜  
+𒀸𒋳 𒁁𒂖 𒄷𒆜𒌌𒅆 𒊭 𒈬𒋾 𒊭 𒆷 𒅕𒁀𒋾 𒊭  
+𒈬𒍝 𒌫𒋫𒀝𒆠𒅖 𒁾𒉺𒄠 𒍑𒋼𒍥𒅁  
+𒋳𒈠 𒀀𒉿𒈝 𒋗𒌑 𒆷𒈠 𒊩 𒋗𒀀𒋾 𒄿𒄴𒄩𒅗 𒄷𒆜𒌌𒈝 𒂊𒇷 𒋗 𒄿𒁀𒀸 𒅆  
+𒁁𒂖 𒄷𒆜𒌌𒇷 𒋗 𒀸𒊭 𒍪 𒌑𒌌 𒄿𒅕𒁀𒌅  
+𒅇 𒋳𒈠 𒊩 𒅆𒄿 𒆷𒈠 𒀀𒈾 𒂍 𒀀𒉿𒅆 𒄿𒅕𒊒𒁍 𒄷𒆜𒌌𒈝 𒂊𒇷 𒊭 𒄿𒁀𒀸 𒅆  
+𒁁𒂖 𒄷𒆜𒌌𒇷 𒊭 𒈬𒍝 𒌑𒌌 𒄿𒅕𒁀𒌅  
+
+šum-ma MUNUS ša i-na É a-wi-lim wa-aš-ba-at  
+aš.šum be-el.ḫu-bu2-ul-lim ša mu-ti.ša la ṣa-ba-ti.ša  
+mu-sà úr-ta-ak-ki-is DUB-pa-am uš-te-zi-ib  
+šum-ma a-wi-lum šu-ú la.ma MUNUS šu-a-ti i-iḫ-ḫa-zu ḫu-bu2-ul-lum e-li šu i-ba-aš.ši  
+be-el.ḫu-bu2-ul-li šu aš-ša.sú ú-ul i-ṣa-ba-tu ù  
+šum-ma MUNUS ši-i la.ma a-na É a-wi-lim i-ir-ru-bu  
+ḫu-bu2-ul-lum e-li.ša i-ba-aš.ši be-el ḫu-bu2-ul-li.ša mu-sà ú-ul i-ṣa-ba-tu  
+
+If a woman living in a man’s house  
+has contracted (with) her husband to make out a tablet  
+so that a creditor of her husband may not seize her,  
+if that man owed a debt before he married that woman,  
+his creditors will not seize his wife;  
+and if that woman owes a debt before she enters the man’s house,  
+her creditors will not seize her husband.  
+
+šumma sinništum ša ina bīt awīlim wašbat aššum bēl ḫubullim ša mutīša lā ṣabātīša muṣa urtakkis ṭuppam uštēzib, šumma awīlum šū lāma sinništam šuāti iḫḫazu ḫubullum elīšu ibašši, bēl ḫubullīšu aššassu ul iṣabbatū; ù šumma sinništum šī lāma ana bīt awīlim irrubu ḫubullum elīša ibašši, bēl ḫubullīša mussa ul iṣabbatū.  
+
+§ 152  
+𒋳𒈠 𒅖𒌅 𒊩 𒅆𒄿 𒀀𒈾 𒂍 𒀀𒉿𒅆 𒄿𒊒𒁍  
+𒂊𒇷 𒋗𒉡 𒄷𒆜𒌌𒈝 𒀉𒋰 𒅆  
+𒆠𒆷𒆷 𒋗𒉡 𒁮𒃼 𒄿𒅁𒉺𒇻  
+
+šum-ma iš-tu MUNUS ši-i a-na É a-wi-lim i-ru-bu  
+e-li šu-nu ḫu-bu2-ul-lum it-tab.ši  
+ki-la-la.šu-nu DAM.GÀR i-ip-pa-lu  
+
+šumma ištu sinništum šī ana bīt awīlim īrubu elīšunu ḫubullum ittabši  
+kilallāšunu tamkāram ippalū.  
+
+If just after that woman entered the man’s house  
+they have incurred a debt (a debt has come about against them),  
+the two of them will pay the merchant.  
+
+
+§ 153  
+𒋳𒈠 𒀸𒊭𒀜 𒀀𒉿𒅆 𒀸𒋳 𒍥𒅗𒊑𒅎 𒊭𒉌𒅎 𒈬𒍝 𒍑𒁲𒅅  
+𒊩 𒋗𒀀𒋾 𒄿𒈾 𒂵𒅆 𒅆𒅎 𒄿𒊭𒀝𒅗𒉡 𒅆  
+
+šum-ma aš-ša-at a-wi-lim aš.šum zi-ka-ri-im ša-ni-im mu-sà uš-di-ik  
+MUNUS šu-a-ti i-na ga-ši.ši-im i-ša-ak-ka-nu-ši  
+
+šumma aššat awīlim aššum zikarim šanîm mussa ušdīk,  
+sinništam šuāti ina gašīšim išakkanūši.  
+
+If a man’s wife had her husband killed because of another man,  
+that woman will be impaled.  
+
+
+§ 154  
+𒋳𒈠 𒀀𒉿𒈝 𒌉𒊩 𒍪 𒀧𒋫𒈠𒀜  
+𒀀𒉿𒇴 𒋗𒀀𒋾 𒌷 𒌑𒊺𒄑𒍪𒌑 𒋗  
+
+šum-ma a-wi-lum DUMU.MUNUS.sú il-ta-ma-ad  
+a-wi-lam šu-a-ti URU ú-še-eṣ-ṣú-ú-šu  
+
+šumma awīlum māraṣu iltamad, awīlam šuāti ālam ušeṣṣûšu.  
+
+If a man has known his daughter, that man will be made to leave the city.  
+
+
+§ 155  
+𒋳𒈠 𒀀𒉿𒈝 𒀀𒈾 𒌉 𒋗 𒂍𒄄𒀀 𒄿𒄭𒅕  
+𒈠 𒌉 𒋗 𒀧𒈠𒍣 𒋗𒌑 𒉿𒅈𒅗𒉡𒌝  
+𒈠 𒄿𒈾 𒍪𒉌 𒊭 𒀉𒋫𒋾𒀧  
+𒈠 𒄑𒅕𒀊𒌅 𒋗  
+𒀀𒉿𒇴 𒋗𒀀𒋾 𒄿𒅗𒍪 𒋗  
+𒈠 𒀀𒈾 𒈨𒂊 𒄿𒈾-𒀜𒁺𒌑𒋗(𒅆)  
+
+šum-ma a-wi-lum a-na DUMU šu É.GI4.A i-ḫi-ir.ma  
+DUMU šu il-ma-sí šu-ú  
+wa-ar-ka-nu-um.ma i-na sú-ni.ša it-ta-ti-il.ma iṣ-ṣa-ab-tu šu  
+a-wi-lam šu-a-ti i-ka.sú šu  
+ma a-na me-e i-na-ad-du-ú-šu(!ŠI)  
+
+šumma awīlum ana mārīšu kallatam iḫīr.ma māršu ilmassi šū warkānum.ma ina sūnīša ittatīl.ma iṣṣabtūšu, awīlam šuāti ikassûšū.ma ana mê inaddûšu.  
+
+If a man chose a bride for his son and the son has known her,  
+(and) he himself has later had intercourse with her and has been caught,  
+that man will be bound and thrown into the water.  
+
+
+§ 156  
+𒋳𒈠 𒀀𒉿𒈝 𒀀𒈾 𒌉 𒋗 𒂍𒄄𒀀 𒄿𒄭𒅕  
+𒈠 𒌉𒋗 𒆷 𒀧𒈠𒍣𒈠  
+𒋗𒌑 𒄿𒈾 𒍪𒉌 𒊭 𒀉𒋫𒋾𒀧  
+𒈦 𒈠𒈾 𒆬𒌓 𒄿𒊭𒃲 𒅆𒅎 𒈠  
+𒅇 𒈪𒅎𒈠 𒊭 𒅖𒌅 𒂍 𒀀𒁉 𒊭 𒌒𒇴 𒌑𒊭𒇴 𒅆𒅎𒈠  
+𒈬𒌅 𒇷𒅁𒁉 𒊭 𒄿𒄴𒄩𒊍 𒍣  
+
+šum-ma a-wi-lum a-na DUMU šu É.GI4.A i-ḫi-ir.ma  
+DUMU šu la il-ma-sí.ma  
+šu-ú i-na sú-ni.ša it-ta-ti-il  
+½ MA.NA KUG.BIR₂ i-ša-qal.ši-im.ma  
+ù mi-im.ma ša iš-tu É a-bi.ša ub-lam ú-ša-lam.ši-im.ma  
+mu-tu li-ib-bi.ša i-iḫ-ḫa-as-sí  
+
+If a man has chosen a bride for his son  
+and his son has not known her,  
+(and) he himself has had intercourse with her,  
+he will weigh out for her half a mina of silver;  
+and also whatever she brought from her father’s estate he will restore to her and the husband she wishes may marry her.  
+
+šumma awīlum ana mārīšu kallatam iḫīr.ma māršu lā ilmassī.ma šū ina sūnīša ittatīl, mišil manā kaspam išaqqalšim.ma ù mimma ša ištu bīt abīša ublam ušallamšim.ma mutu libbīša iḫḫassi.  
+
+§ 157  
+𒋳𒈠 𒀀𒉿𒈝 𒉿𒅈𒆠 𒀀𒁉 𒋗 𒄿𒈾 𒍪𒌦 𒌝𒈪 𒋗 𒀉𒋫𒋾𒀧  
+𒆠𒆷𒇷 𒋗𒉡 𒄿𒃲𒇻𒌑 𒋗𒉡𒋾  
+
+šum-ma a-wi-lum wa-ar-ki a-bi šu i-na sú-un um-mi šu it-ta-ti-il  
+ki-la-li.šu-nu i-qal-lu-ú šu-nu-ti  
+
+šumma awīlum warki abīšu ina sūn ummīšu ittatīl, kilallīšunu iqallûšunūti.  
+
+If a man has had intercourse with his mother after the death of his father,  
+they will both be burned.  
+
+
+§ 158  
+𒋳𒈠 𒀀𒉿𒈝 𒉿𒅈𒆠 𒀀𒁉 𒋗  
+𒄿𒈾 𒅗𒌦 𒊏𒁉𒋾 𒋗 𒊭 𒌉𒎌 𒉿𒀠𒁕𒀜 𒀉𒋫𒊍𒁀𒀜 𒀀𒉿𒈝 𒋗𒌑 𒄿𒈾 𒂍 𒀀𒁀 𒅔𒈾𒊍𒍝𒄴  
+
+šum-ma a-wi-lum wa-ar-ki a-bi šu  
+i-na zu-un ra-bi-ti šu ša DUMUê wa-al-da-at it-ta-aṣ-ba-at  
+a-wi-lum šu-u2 i-na bît a-ba in-na-az-za-aḫ  
+
+šumma awīlum warki abišu  
+ina sūn rabītišu ša mārī waldat ittaṣbat,  
+awīlum šû ina bīt abim innassaḫ  
+
+If a man, after the death of his father,  
+is caught copulating with his principal wife who has born sons,  
+that man shall be disinherited by(of,in) his father's household.  
+
+
+§ 159  
+𒋳𒈠 𒀀𒉿𒈝 𒊭 𒀀𒈾 𒂍 𒂊𒈪 𒋗 𒁉𒅁𒇴 𒌑𒊭𒁉𒇻 𒌁𒄩𒌓 𒀉𒁲𒉡  
+𒀀𒈾 𒊩 𒊭𒉌𒁴 𒌒𒋫𒀠𒇷𒅖 𒈠 𒀀𒈾 𒂊𒈪 𒋗 𒌉𒊩𒅗 𒌑𒌌 𒀀𒄩𒊍 𒅅𒋫𒁉 𒀀𒁉 𒌉𒊩 𒈪𒅎 𒈠 𒊭 𒅁𒁀𒀊𒇻 𒋳 𒄿𒋰𒁀𒀠  
+
+šum-ma a-wi-lum ša a-na É e-mi šu bi-ib-lam ú-ša-bi-lu ter-ḫa-tam id-di-nu  
+a-na MUNUS ša-ni-tim up-ta-al-li-is.ma  
+a-na e-mi šu DUMU.MUNUS-ka ú-ul a-ḫa-az iq-ta-bi a-bi DUMU.MUNUS mi-im.ma ša ib-ba-ab-lu.šum i-tab-ba-al  
+
+šumma awīlum ša ana bīt emīšu biblam ušābilu terḫatam iddinu ana sinništim šanītim uptallis.ma ana emīšu “māratka ul aḫḫaz” iqtabi,  
+abi mārtim mimma ša ibbablūšum itabbal.  
+
+If a man who had dispatched a marriage-gift to his father-in-law’s estate  
+and given the bride-price has become attracted to another woman  
+and said to his father-in-law “I will not marry your daughter,”  
+the daughter’s father will keep for himself whatever was brought to him.  
+
+
+§ 160  
+𒋳𒈠 𒀀𒉿𒈝 𒀀𒈾 𒂍 𒂊𒈪𒅎 𒁉𒅁𒇴 𒌑𒊭𒁉𒀧   𒌁𒄩𒌓 𒀉𒁲𒅔  
+𒈠 𒀀𒁉 𒌉𒊩 𒌉𒊩𒄿 𒌑𒌌 𒀀𒈾 𒀜𒁲𒅅𒄣 𒅅𒋫𒁉 𒈪𒅎𒈠 𒈠𒆷 𒅁𒁀𒀊𒇻 𒋳 𒍑𒋫𒊭𒀭𒈾𒈠 𒌑𒋫𒅈  
+
+šum-ma a-wi-lum a-na É e-mi-im bi-ib-lam ú-ša-bi-il    ter-ḫa-tam id-di-in  
+ma a-bi DUMU.MUNUS DUMU.MUNUS-i ú-ul a-na-ad-di-ik-kum iq-ta-bi  
+mi-im.ma ma-la ib-ba-ab-lu šum uš-ta-ša-an-na.ma ú-ta-ar  
+
+šumma awīlum ana bīt emim biblam ušābil, terḫatam iddimma, abi mārtim “mārtī ul anaddikkum” iqtabi, mimma mala ibbablūšum uštašannā.ma utār.  
+
+If a man sent a marriage-gift to his father-in-law’s house, gave a bride-price,  
+but the father of the daughter has said “I will not give you my daughter,” he will return twice what was brought to him.  
+
+
+§ 161 Grammar 𒈠 = ø ≠ &  
+𒋳𒈠 𒀀𒉿𒈝 𒀀𒈾 𒂍 𒂊𒈪 𒋗 𒁉𒅁𒇴 𒌑𒊭𒉋   𒌁𒄩𒌓 𒀉𒁲𒅔  
+𒈠 𒄿𒁉𒅕 𒋗 𒊌𒋻𒊑 𒍪  
+𒂊𒈬 𒋗 𒀀𒈾 𒁁𒂖 𒀸𒊭𒁴 𒌉𒊩𒄿 𒌑𒌌 𒋫𒄴𒄩𒊍 𒅅𒋫𒁉  
+𒈪𒅎𒈠 𒈠𒆷 𒅁𒁀𒀊𒇻 𒋳 𒍑𒋫𒊭𒀭𒈾𒈠 𒌑𒋫𒅈  
+𒅇 𒀸𒊭 𒍪 𒄿𒁉𒅕 𒋗 𒌑𒌌 𒄿𒄴𒄩𒊍  
+
+šum-ma a-wi-lum a-na É e-mi šu bi-ib-lam ú-ša-bíl ter-ḫa-tam id-di-in  
+ma i-bi-ir šu uk-tar-ri sú  
+e-mu šu a-na be-el aš-ša-tim DUMU.MUNUS-i ú-ul ta-aḫ-ḫa-az iq-ta-bi  
+mi-im.ma ma-la ib-ba-ab-lu.šum uš-ta-ša-an-na.ma ú-ta-ar  
+ù aš-ša.sú i-bi-ir šu ú-ul i-iḫ-ḫa-az  
+
+šumma awīlum ana bīt emīšu biblam ušābil, terḫatam iddim-ma, ibiršu uktarrissu, emūšu ana bēl aššatim “mārtī ul taḫḫaz” iqtabi, mimma mala ibbablūšum uštašannā.ma utār; ù aššassu ibiršu ul iḫḫaz.  
+
+If a man sent a marriage-gift to his father-in-law’s house, gave a bride-price, and then his colleague has slandered him  
+(and) his father-in-law has said to the wife’s lord “you will not marry my daughter,”  
+he will return twice what was brought to him;  
+and his colleague will not marry his wife.  
+
+
+§ 162  
+𒋳𒈠 𒀀𒉿𒈝 𒀸𒊭𒌓 𒄿𒄷𒊻   𒌉𒎌 𒌑𒇷 𒍮  
+𒈠 𒊩 𒅆𒄿 𒀀𒈾 𒅆𒅎𒁴 𒀉𒋫𒆷𒀝 𒀀𒈾 𒊺𒊑𒅅𒋾 𒊭 𒀀𒁍 𒊭 𒌑𒌌 𒄿𒊏𒀝𒄖𒌝 𒊺𒊑𒅅𒋫𒊭 𒊭 𒌉𒎌 𒊭𒈠  
+
+šum-ma a-wi-lum aš-ša-tam i-ḫu-uz DUMU.MEŠ ú-li-súm  
+ma MUNUS ši-i a-na ši-im-tim it-ta-la-ak  
+a-na še-ri-ik-ti.ša a-bu.ša ú-ul i-ra-ag-gu-um  
+še-ri-ik-ta.ša ša DUMU.MEŠ ša-ma  
+
+šumma awīlum aššatam īḫuz, mārī ulissum.ma sinništum šī ana šīmtim ittalak, ana šeriktīša abūša ul iraggum; šeriktaša ša mārīšā-ma.  
+
+If a man married a wife, she bore him children,  
+and then that woman has passed on,  
+her father will not lay claim to her dowry;  
+her dowry belongs to her children alone.  
+
+
+§ 163  
+𒋳𒈠 𒀀𒉿𒈝 𒀸𒊭𒌓 𒄿𒄷𒊻 𒈠 𒌉𒎌 𒆷 𒌑𒊬 𒅆 𒋗  
+𒊩 𒅆𒄿 𒀀𒈾 𒅆𒅎𒁴 𒀉𒋫𒆷𒀝  
+𒋳𒈠 𒌁𒄩𒌓 𒊭 𒀀𒉿𒈝 𒋗𒌑 𒀀𒈾 𒂍 𒂊𒈪 𒋗 𒌒𒇻 𒂊𒈬 𒋗 𒌓𒋼𒅕𒋳 𒀀𒈾 𒊺𒊑𒅅𒋾  
+𒊩 𒋗𒀀𒋾 𒈬𒍝 𒌑𒌌 𒄿𒊏𒀝𒄖𒌝  
+𒊺𒊑𒅅𒋫𒊭 𒊭 𒂍 𒀀𒁉 𒊭𒈠  
+
+šum-ma a-wi-lum aš-ša-tam i-ḫu-uz.ma DUMU.MEŠ la ú-šar.ši šu  
+MUNUS ši-i a-na ši-im-tim it-ta-la-ak  
+šum-ma ter-ḫa-tam ša a-wi-lum šu-ú a-na É e-mi šu ub-lu e-mu šu ut-te-er.šum  
+a-na še-ri-ik-ti MUNUS šu-a-ti mu-sà ú-ul i-ra-ag-gu-um  
+še-ri-ik-ta.ša ša É a-bi ša-ma  
+
+šumma awīlum aššatam īḫuz.ma mārī lā ušaršīšu, sinništum šī ana šīmtim ittalak, šumma terḫatam ša awīlum šū ana bīt emīšu ublu emūšu uttēršum, ana šerikti sinništim šuāti mussa ul iraggum; šeriktaša ša bīt abīšā-ma.  
+
+If a man married a wife but she did not cause him to get children,  
+(and) that woman has passed on,  
+if his father-in-law has returned to him the bride-price that that man brought to his father-in-law’s house,  
+her husband will not lay claim to the dowry of that woman;  
+her dowry belongs to her father’s house [alone].  
+
+
+§ 164  
+𒋳𒈠 𒂊𒈬 𒋗 𒌁𒄩𒌓 𒆷 𒌓𒋼𒅕 𒋳  
+𒄿𒈾 𒊺𒊑𒅅𒋾 𒊭 𒈠𒆷 𒌁𒄩𒋾 𒊭 𒄿𒄯𒊏𒊍  
+𒈠 𒊺𒊑𒅅𒋫 𒊭 𒀀𒈾 𒂍 𒀀𒋫(=𒁉) 𒊭 𒌑𒋫𒅈  
+
+šum-ma e-mu šu tir-ḫa-tam la ut-te-ir.šum  
+ᵛi-na še-ri-iḳ-ti.ša ma-la tir-ḫa-ti.ša i-ḫar-ra-aṣ  
+ma še-ri-iḳ-ta.ša a-na bît ᵛa-ta(=bi).ša u2-ta-ar  
+
+šumma emušu terḫatam la uttēršum,  
+ina šeriktiša mala terḫatiša iḫarraṣma  
+šeriktaša ana bīt abiša utâr.  
+
+If his father-in-law has not returned the bride-price,  
+he shall subtract from the dowry the amount of the bride-price.  
+He shall return her dowry to her father's house.  
+
+
+§ 165  
+𒋳𒈠 𒀀𒉿𒈝 𒀀𒈾 𒌉𒍑 𒋗 𒊭 𒄿𒅔 𒋗 𒈤𒊒 𒀀𒊮 𒄑𒊬 𒅇 𒂍 𒅖𒊒𒊌  
+𒆪𒉡𒄰 𒅖𒌉 𒋳  
+𒉿𒅈𒅗 𒀀𒁍𒌝 𒀀𒈾 𒅆𒅎𒁴 𒀉𒋫𒀠𒆪  
+𒄿𒉡𒈠 𒄴𒄷 𒄿𒅗𒊻𒅗 𒆠𒅖𒋾  
+𒀀𒁍𒌝 𒀉𒁲𒉡 𒋳 𒄿𒇷𒄀  
+𒈠 𒂊𒇷𒉡𒌝𒈠 𒄿𒈾 𒃻𒂵 𒂍 𒀀𒁀 𒈪𒀉𒄩𒊑𒅖 𒄿𒅗𒊻𒅗  
+
+šum-ma a-wi-lum a-na IBILA šu ša i-in šu maḫ-ru A.ŠÀ giš.KIRI6 ù É iš-ru-uk  
+ku-nu-kam iš-ṭur.šum  
+wa-ar-ka a-bu-um a-na ši-im-tim it-ta-al-ku  
+i-nu.ma aḫ-ḫu i-zu-uz-zu qí-iš-ti  
+a-bu-um id-di-nu.šum i-le-qé  
+ma e-le-nu-um.ma i-na šá.ga É A.BA mi-it-ḫa-ri-iš i-zu-uz-zu  
+
+If a man gave to his heir who pleased him a field, an orchard, or a house  
+and wrote out a sealed document for him,  
+after the father has gone to his fate,  
+when the brothers take shares,  
+he will take the bequest his father gave him  
+and in addition they will divide the property of the father’s estate equally.  
+
+šumma awīlum ana aplīšu ša īššu maḫru eqlam kiriam ū bītam išruk  
+kunukkam išṭuršum,  
+warka abum ana šīmtim ittalku  
+inūma aḫḫū izuzzū qīšti  
+abum iddinūšum ileqqē.ma  
+elēnum.ma ina makkūr bīt abim mitḫāriš izuzzū.  
+
+§ 166  
+𒋳𒈠 𒀀𒉿𒈝 𒀀𒈾 𒌉𒎌 𒊭 𒅕𒋗𒌑 𒀸𒊭𒁴 𒄿𒄷𒊻  
+𒀀𒈾 𒌉 𒋗 𒍢𒄴𒊑𒅎 𒀸𒊭𒌓 𒆷 𒄿𒄷𒊻  
+𒉿𒅈𒅗 𒀀𒁍𒌝 𒀀𒈾 𒅆𒅎𒁴 𒀉𒋫𒀠𒆪  
+𒄿𒉡𒈠 𒄴𒄷 𒄿𒅗𒊻𒅗 𒄿𒈾 𒃻𒂵 𒂍 𒀀𒁀 𒀀𒈾 𒀀𒄭 𒋗𒉡 𒍢𒄴𒊑𒅎 𒊭 𒀸𒊭𒌓 𒆷 𒄴𒅗 𒂊𒇷𒀀𒀜 𒍥𒀉𒋾 𒋗 𒆬𒌓 𒌁𒄩𒁴 𒄿𒊭𒀝𒅗𒉡 𒋳𒈠 𒀸𒊭𒌓 𒌑𒊭𒄴𒄩𒅗𒋗  
+
+šum-ma a-wi-lum a-na DUMU.MEŠ ša ir-šu-ú aš-ša-tim i-ḫu-uz  
+a-na DUMU šu ṣe-eḫ-ri-im aš-ša-tam la i-ḫu-uz  
+wa-ar-ka a-bu-um a-na ši-im-tim it-ta-al-ku  
+i-nu.ma aḫ-ḫu i-zu-uz-zu i-na šá.ga É A.BA a-na a-ḫi.šu-nu ṣe-eḫ-ri-im ša aš-ša-tam la aḫ-zu e-li-a-at zi-it-ti šu KUG.BIR₂ ter-ḫa-tim i-ša-ak-ka-nu-šum-ma aš-ša-tam ú-ša-aḫ-ḫa-zu-šu  
+
+šumma awīlum ana mārī ša iršû aššātim īḫuz ana mārīšu ṣeḫrim aššatam lā īḫuz warka abum ana šīmtim ittalku inūma aḫḫū izuzzū ina makkūr bīt abim ana aḫīšunu ṣeḫrim ša aššatam lā aḫzu eliāt zīttīšu kasap terḫatim išakkanūšum-ma aššatam ušaḫḫazūšu  
+
+If a man got wives for the sons he had  
+(but) did not get a wife for his youngest son,  
+after the father has gone to his fate,  
+when the brothers take shares,  
+they will set up out of the father’s property bride-price silver as an additional sum to his share for their young brother who does not have a wife,  
+and obtain a wife for him.  
+
+
+§ 167  
+𒋳𒈠 𒀀𒉿𒈝 𒀸𒊭𒌓𒄿 𒄷𒊻 𒈠 𒌉𒎌 𒌑𒇷 𒍮  
+𒊩 𒅆𒄿 𒀀𒈾 𒅆𒅎𒁴 𒀉𒋫𒆷𒀝  
+𒉿𒅈𒆠 𒊭 𒊩 𒊭𒉌𒌓 𒄿𒋫𒄩𒊍  
+𒈠 𒌉𒎌 𒀉𒋫𒆷𒀜  
+𒉿𒅈𒅗 𒉡𒌝 𒀀𒁍𒌝 𒀀𒈾 𒅆𒅎𒁴 𒀉𒋫𒀠𒆪  
+𒌉𒎌 𒀀𒈾 𒌝𒈠𒁴 𒌑𒌌 𒄿𒅗𒊻𒅗  
+𒊺𒊑𒅅𒋾 𒌝𒈠𒋾 𒋗𒉡 𒄿𒇷𒆪  
+𒈠 𒃻𒂵 𒂍 𒀀𒁀 𒈪𒀉𒄩𒊑𒅖 𒄿𒅗𒊻𒅗  
+
+šum-ma a-wi-lum aš-ša-tam i-ḫu-uz.ma DUMU.MEŠ ú-li-súm  
+MUNUS ši-i a-na ši-im-tim it-ta-la-ak  
+wa-ar-ki.ša MUNUS ša-ni-tam i-ta-ḫa-az  
+ma DUMU.MEŠ it-ta-la-ad  
+wa-ar-ka«-nu-um» a-bu-um a-na ši-im-tim it-ta-al-ku  
+DUMU.MEŠ ᵛa-na um-ma-tim ú-ul i-zu-uz-zu  
+še-ri-ik-ti um-ma-tiʳ šu-nu i-le-qú  
+ma šá.ga É A.BA mi-it-ḫa-ri-iš i-zu-uz-zu  
+
+
+If a man married a wife and she bore him children,  
+(and) that woman has passed on,  
+and after her (death) he has married another woman  
+and she has born children,  
+after the father has passed on  
+the children will not share according to the mothers;  
+they will receive their mothers’ dowry,  
+but they will share the property of the father’s estate equally𓏇.  
+
+šumma awīlum aššatam īḫuz.ma mārī ulissum, sinništum šī ana šīmtim ittalak, warkīša sinništam šanītam ītaḫaz.ma mārī ittalad, warka abum ana šīmtim ittalku, mārū ana ummātim ul izuzzū; šerikti ummātīšunu ileqqû.ma makkūr bīt abim mitḫāriš izuzzū.  
+
+§ 168  
+𒋳𒈠 𒀀𒉿𒈝 𒀀𒈾 𒌉 𒋗 𒈾𒊓𒄭𒅎 𒉺𒉆 𒅖𒋫𒅗𒀭  
+𒀀𒈾 𒁕𒀀𒀀𒉌 𒌉𒄿 𒀀𒈾𒍝𒄴 𒅅𒋫𒁉  
+𒁕𒀀𒀀𒉡 𒉿𒅈𒅗 𒍪 𒄿𒌓𒊏𒋢  
+𒈠 𒋳𒈠 𒌉 𒅈𒉆 𒆏𒌓 𒊭 𒄿𒈾 𒀊𒇻𒁴 𒈾𒊓𒄭𒅎 𒆷 𒌒𒇴  
+𒀀𒁍𒌝 𒌉 𒋗 𒄿𒈾 𒀊𒇻𒁴 𒌑𒌌 𒄿𒈾-𒍝𒄴  
+
+šum-ma a-wi-lum a-na DUMU šu na-sa-ḫi-im pa-nam iš-ta-ka-an  
+a-na da-a-a-ni DUMU-i a-na-sà-aḫ iq-ta-bi  
+da-a-a-nu wa-ar-ka.sú i-pár-ra-su  
+ma šum-ma DUMU ar-nam kab-tam ša i-na ap-lu-tim na-sa-ḫi-im la ub-lam  
+a-bu-um DUMU šu i-na ap-lu-tim ú-ul i-na¬sà-aḫ  
+
+
+If a man has decided to disinherit his son,  
+has said to the judges, “I will disinherit my son,”  
+the judges will investigate his circumstances  
+and if the son has not committed (brought) a crime serious enough for disinheriting,  
+the father will not disinherit his son.  
+
+šumma awīlum ana mārīšu nasāhim pānam ištakan, ana dayyānī “mārī anassaḫ” iqtabi, dayyānū warkassu iparrasū.ma šumma mārum arnam kabtam ša ina aplūtim nasāḫim lā ublam, abum mār(ā)šu ina aplūtim ul inassaḫ.  
+
+§ 169  
+𒋳𒈠 𒅈𒉆 𒆏𒌓 𒊭 𒄿𒈾 𒀊𒇻𒁴 𒈾𒊓𒄭𒅎 𒀀𒈾 𒀀𒁉 𒋗 𒀉𒁀𒇴  
+𒀀𒈾 𒅖𒋾𒅖 𒋗 𒉺𒉌 𒋗 𒌒𒁀𒇻  
+𒋳𒈠 𒅈𒉆 𒆏𒌓 𒀀𒁲 𒅆𒉌 𒋗 𒀉𒁀𒇴 𒀀𒁍𒌝 𒌉𒎌 𒋗 𒄿𒈾 𒀊𒇻𒁴 𒄿𒈾-𒍝𒄴  
+
+šum-ma ar-nam kab-tam ša i-na ab-lu-tim na-sa-ḫi-im a-na a-bi šu  
+it-ba-lam a-na iš-ti-iš šu pa-ni šu ub-ba-lu  
+šum-ma ar-nam kab-tam a-di ši-ni šu it-ba-lam a-bu-um DUMUi šu i-na ab-lu-tim i-na¬za-aḫ  
+
+šumma arnam kabtam ša ina aplūtim nasāḫim ana abišu itbalam ana ištiššu panīšu ubbalū. šumma arnam kabtam adi šinīšu itbalam abum mārašu ina aplūtim inassaḫ.  
+
+// If he has committed a serious offence (enough) to be disinherited against his father  
+If he has committed an offence against his father serious enough to be disinherited,  
+on the first occasion they will turn a blind eye.  
+If he has committed an offence for a second time the father shall disinherit his son.  
+
+
+§ 170  
+𒋳𒈠 𒀀𒉿𒈝 𒄭𒅕𒋫 𒋗 𒌉𒎌 𒌑𒇷 𒍮 𒅇 𒊩𒆳 𒍪 𒌉𒎌 𒌑𒇷 𒍮  
+𒀀𒁍𒌝 𒄿𒈾 𒆜𒌌𒋾 𒋗 𒀀𒈾 𒌉𒎌 𒊭 𒊩𒆳 𒌌𒁺 𒋳  
+𒌉𒎌𒌑𒀀 𒅅𒋫𒁉  
+𒀉𒋾 𒌉𒎌 𒄭𒅕𒁴 𒅎𒋫𒉡 𒋗𒉡𒋾 𒉿𒅈𒅗 𒀀𒁍𒌝  
+𒀀𒈾 𒅆𒅎𒁴 𒀉𒋫𒀠𒆪  
+𒄿𒈾 𒃻𒂵 𒂍 𒀀𒁀 𒌉𒎌 𒄭𒅕𒁴 𒅇 𒌉𒎌 𒊩𒆳 𒈪𒀉𒄩𒊑𒅖 𒄿𒅗𒊻𒅗  
+𒌉 𒍑𒌉 𒄭𒅕𒁴 𒄿𒈾 𒍥𒀉𒁴 𒄿𒈾-𒍝𒀝𒈠 𒄿𒇷𒄀  
+
+šum-ma a-wi-lum ḫi-ir-ta šu DUMU.MEŠ ú-li-súm ù GEME2.sú DUMU.MEŠ ú-li-súm  
+a-bu-um i-na bu2-ul-ṭì šu a-na DUMU.MEŠ ša GEME2 ul-du.šum DUMU.MEŠ-ú-a iq-ta-bi  
+ʷit-ti DUMU.MEŠ ḫi-ir-tim im-ta-nu-šu-nu-ti wa-ar-ka a-bu-um a-na ši-im-tim it-ta-al-ku i-na šá.ga É A.BA DUMU.MEŠ ḫi-ir-tim ù DUMU.MEŠ GEME2 mi-it-ḫa-ri-iš i-zu-uz-zu IBILA DUMU ḫi-ir-tim i-na zi-it-tim i-na¬sà-aq.ma i-le-qé  
+
+If a man’s wife bore him children and his slave bore him children,  
+(and) the father during his life said to the children that the slave bore him, “my children,”  
+he has included them with the children of the wife; after the father has passed on, the children of the wife and the children of the slave will share in the property of the paternal estate equally; the chief heir of the wife will take first choice of the inheritance.  
+
+šumma awīlum ḫīrtašu mārī ulissum ù amassu mārī ulissum,  
+abum ina bulṭīšu ana mārī ša amtum uldūšum “mārūya” iqtabi,  
+itti mārī ḫīrtim imtanūšunūti;  
+warka abum ana šīmtim ittalku ina makkūr bīt abim mārū ḫīrtim ù mārū amtim mitḫāriš izuzzū;  
+aplum mār(i) ḫīrtim ina zīttim inassaq.ma ileqqe.  
+
+§ 171  
+𒅇 𒋳𒈠 𒀀𒁍𒌝 𒄿𒈾 𒆜𒌌𒋾 𒋗 𒀀𒈾 𒌉𒎌 𒊭 𒊩𒆳 𒌌𒁺 𒋳  
+𒌉𒎌𒌑𒀀 𒆷 𒅅𒋫𒁉 𒉿𒅈𒅗 𒀀𒁍𒌝 𒀀𒈾 𒅆𒅎𒁴 𒀉𒋫𒀠𒆪  
+𒄿𒈾 𒃻𒂵 𒂍 𒀀𒁀 𒌉𒎌 𒊩𒆳 𒀉𒋾 𒌉𒎌 𒄭𒅕𒁴 𒌑𒌌 𒄿𒅗𒊻𒅗  
+𒀭𒁺𒊏𒅈 𒊩𒆳 𒅇 𒌉𒎌 𒊭 𒅖𒊭(𒋫)𒀝𒅗𒀭  
+𒌉𒎌 𒄭𒅕𒁴 𒀀𒈾 𒌉𒎌 𒊩𒆳 𒀀𒈾𒉿𒅈𒁺𒁴 𒌑𒌌 𒄿𒊏𒀝𒄖𒈬  
+𒄭𒅕𒌈 𒊺𒊑𒅅𒋫 𒊭 𒅇 𒉡𒁺𒈾𒄠 𒊭 𒈬𒍝 𒀉𒁲𒉡 𒅆𒅎 𒄿𒈾 𒁾𒁉𒅎 𒅖𒌆𒊒 𒅆𒅎 𒄿𒇷𒄀  
+𒈠 𒄿𒈾 𒋗𒁀𒀜 𒈬𒋾 𒊭 𒍑𒊭𒀊 𒀀𒁲 𒁀𒀠𒋫𒀜 𒄿𒅅𒅗𒀠 𒀀𒈾 𒆬𒌓 𒌑𒌌𒄿𒈾𒀜𒁲𒅔 𒉿𒅈𒅗𒍝 𒊭 𒌉𒎌 𒊭𒈠  
+
+ù šum-ma a-bu-um i-na bu2-ul-ṭì šu a-na DUMU.MEŠ ša GEME2 ul-du.šum  
+DUMU.MEŠ-ú-a la iq-ta-bi wa-ar-ka a-bu-um a-na ši-im-tim it-ta-al-ku  
+i-na šá.ga É A.BA DUMU.MEŠ GEME2 ʷit-ti DUMU.MEŠ ḫi-ir-tim ú-ul i-zu-uz-zu  
+an-du-ra-ar GEME2 ù DUMU.MEŠ.ša iš-ša!(TA)-ak-ka-an  
+DUMU.MEŠ ḫi-ir-tim a-na DUMU.MEŠ GEME2 a-na wa-ar-du-tim ú-ul i-ra-ag-gu-mu  
+ḫi-ir-tum še-ri-ik-ta.ša ù nu-du-na-am ša mu-sà id-di-nu.ši-im i-na DUB-pí-im iš-ṭú-ru.ši-im i-le-qé.ma  
+i-na šu-ba-at mu-ti.ša uš-ša-ab a-di ba-al-ṭa-at i-ik-ka-al  
+a-na KUG.BIR₂ ú-ul i-na-ad-di-in  
+wa-ar-ka-sà ša DUMU.MEŠ-ša-ma  
+
+But if the father during his life did not say to the children that the slave bore him, “my children,” after the father has passed on,  
+in the property of the paternal estate the children of the slave will not share with the children of the wife  
+the freedom of the slave and her children will be established;  
+the children of the wife may not claim the children of the slave for slavery;  
+the wife will take her dowry and the wedding gift that her husband gave her  
+(and) registered in a document for her,  
+and live in her husband’s residence; she may use (it) as long as she is alive,  
+(but) may not sell (it);  
+her inheritance is her children’s only.  
+
+u šumma abum ina bulṭīšu ana mārī ša amtum uldūšum “mārūya” lā iqtabi, warka abum ana šīmtim ittalku ina makkūr bīt abim mārū amtim itti mārī ḫīrtim ul izuzzū; andurār amtim ù mārīša iššakkan; mārū ḫīrtim ana mārī amtim ana wardūtim ul iraggumū; ḫīrtum šeriktaša ù nudunnâm ša mussa iddinūšim ina ṭuppim išṭurūšim ileqqē.ma ina šubat mutīša uššab; adi balṭat ikkal; ana kaspim ul inaddin; warkassa ša mārīšā-ma.  
+
+
+
+§ 172  
+𒋳𒈠 𒈬𒍝 𒉡𒁺𒌦𒈾𒄠 𒆷 𒀉𒁲𒅖 𒅆𒅎 𒊺𒊑𒅅𒋫 𒊭 𒌋𒊭𒆷𒈬 𒅆𒅎  
+𒈠 𒄿𒈾 𒊭𒂵 𒂍 𒈬𒋾 𒊭 𒍣𒀉𒌓  
+𒆠𒈠 𒌉𒍑 𒅖𒋼𒂗 𒄿𒇷𒆠  
+𒋳𒈠 𒌉𒎌 𒊭 𒀸𒋳 𒄿𒈾 𒂍 𒋗𒍥𒅎 𒌋𒍝𒄴𒄩𒈬 𒅆  
+𒁕𒀀𒀀𒉡 𒉿𒅈𒅗𒍝 𒄿𒁖𒊏𒋢  
+𒈠 𒌉𒎌 𒅈𒉆 𒄿𒅎𒈪𒁺  
+𒊩 𒅆𒄿 𒄿𒈾 𒂍 𒈬𒋾 𒊭 𒌑𒌌 𒊻𒍥  
+𒋳𒈠 𒊩 𒅆𒄿 𒀀𒈾 𒉿𒍣𒅎 𒉺𒉌 𒊭 𒅖𒋫𒅗𒀭  
+𒉡𒁺𒌦𒈾𒄠 𒊭 𒈬𒍝 𒀉𒁲𒉡 𒅆𒅎 𒀀𒈾 𒌉𒎌 𒊭 𒄿𒄑𒍥𒅁  
+𒊺𒊑𒅅𒌓 𒊭 𒂍 𒀀𒁉 𒊭 𒄿𒇷𒆠  
+𒈠 𒈬𒌓 𒇷𒅁𒁉 𒊭 𒄿𒄴𒄩𒊍𒍥  
+
+šum-ma mu-za nu-du-un-na-am la id-di-iš.ši-im  
+še-ri-iḳ-ta.ša u2-ša-la-mu.ši-im  
+ma i-na ŠA.GA bît mu-ti.ša ṣi-it-tam ki.ma DUMU-gá (ap-lu ablim) iš-te-en i-li-ḳi  
+šum-ma DUMUê ša aš.šum i-na E2 šu-zi-im u2-za-aḫ-ḫa-mu.ši  
+da-a-a-nu wa-ar-ka-za i-par-ra-su  
+ma DUMUê ar-nam i-im-mi-du  
+MUNUS ši-i i-na bît mu-ti.ša u2-ul uz-zi  
+šum-ma MUNUS ši-i a-na wa-ṣi-im pa-ni.ša iš-ta-ka-an  
+nu-du-un-na-am ša mu-za id-di-nu.ši-im a-na DUMUê.ša i-iz-zi-ib  
+še-ri-iḳ-tam ša bît a-bi.ša i-li-ḳi  
+ma mu-ut li-ib-bi.ša i-iḫ-ḫa-az-zi  
+
+If her husband did not give her a wedding gift,  
+they shall restore to her a dowry  
+and she shall take the same share as a single heir from the property in the house of her husband.  
+If her sons begin to pester her to make her leave the house,  
+the judges shall make the decisions about her affairs  
+and the sons shall bear the blame.  
+That woman does not have to leave her husband's house.  
+If that woman has made the decision to leave,  
+she shall leave the gift her husband gave her for her sons.  
+She shall take the dowry from her father's house. She shall choose a husband she likes.  
+
+šumma mussa nudunnâm la iddiššim, šeriktaša ušallamūšimma ina makkūr bīt mutiša zittam kīma aplim ištēn ileqqe. šumma mārūša aššum ina bītim šūṣîm usaḫḫamūši, dayyānū warkassa iparrasūma mārī arnam immidū. sinništum šî ina bīt mutiša ul uṣṣi šumma sinništum šî ana waṣêm panīša ištakan nudunnâm ša mussa iddinušim ana mārīša izzib. šeriktam ša bīt abiša ileqqēma. mut libbiša iḫḫassi.  
+
+
+
+§ 173  
+𒋳𒈠 𒊩 𒅆𒄿 𒀀𒊬 𒄿𒊒𒁍 𒀀𒈾 𒈬𒋾 𒊭 𒉿𒅈𒆠𒅎 𒌉𒎌 𒀉𒋫𒆷𒀜  
+𒉿𒅈𒅗 𒊩 𒅆𒄿 𒅎𒌅𒌓  
+𒊺𒊑𒅅𒋫 𒊭 𒌉𒎌 𒈤𒊒𒌈 𒅇 𒉿𒅈𒆪𒌈 𒄿𒅗𒊻𒅗  
+
+šum-ma MUNUS ši-i a-šar i-ru-bu a-na mu-ti.ša wa-ar-ki-im DUMU.MEŠ it-ta-la-ad  
+wa-ar-ka MUNUS ši-i im-tu-ut  
+še-ri-ik-ta.ša DUMU.MEŠ maḫ-ru-tum ù wa-ar-ku-tum i-zu-uz-zu  
+
+šumma sinništum šī ašar īrubu ana mutīša warkîm mārī ittalad, warka sinništum šī imtūt šeriktaša mārū maḫrûtum ù warkûtum izuzzū.  
+
+If that woman, wherever she entered, has born children to her later husband,  
+after that woman has died,  
+her earlier and later children will share her dowry.  
+
+
+§ 174  
+𒋳𒈠 𒀀𒈾 𒈬𒋾 𒊭 𒉿𒅈𒆠𒅎 𒌉𒎌 𒆷 𒀉𒋫𒆷𒀜  
+𒊺𒊑𒅅𒋫 𒊭 𒌉𒎌 𒄩𒉿𒊑𒊭𒈠 𒄿𒇷𒆪𒌑  
+
+šum-ma a-na mu-ti.ša wa-ar-ki-im DUMU.MEŠ la it-ta-la-ad  
+še-ri-ik-ta.ša DUMU.MEŠ ḫa-wi-ri-ša.ma i-le-qú-ú  
+
+šumma ana mutīša warkîm mārī lā ittalad, šeriktaša mārū ḫāwirīšā.ma ileqqû.  
+
+If she has not born children to her later husband,  
+(only) the children of her first husband will get her dowry.  
+
+
+§ 175  
+𒋳𒈠 𒇻 𒀴 𒂍𒃲 𒅇𒇻 𒀴 𒈦𒂗𒆕 𒌉𒊩 𒀀𒉿𒅆 𒄿𒄷𒊻  
+𒈠 𒌉𒎌 𒀉𒋫𒆷𒀜 𒁁𒂖 𒀴 𒀀𒈾 𒌉𒎌 𒌉𒊩 𒀀𒉿𒅆 𒀀𒈾 𒉿𒅈𒁺𒁴 𒌑𒌌 𒄿𒊏𒀝𒄖𒌝  
+
+šum-ma lu ÌR É.GAL ù-lu ÌR MAŠ.EN.GAG DUMU.MUNUS a-wi-lim i-ḫu-uz  
+ma DUMU.MEŠ it-ta-la-ad  
+be-el ÌR a-na DUMU.MEŠ DUMU.MUNUS a-wi-lim a-na wa-ar-du-tim ú-ul i-ra-ag-gu-um  
+
+šumma lū warad ekallim ū lū warad muškēnim mārat awīlim īḫuz.ma mārī ittalad bēl wardim ana mārī mārat awīlim ana wardūtim ul iraggum.  
+
+If a palace slave or a muškēnum’s slave married an awīlum’s daughter  
+and she has borne children,  
+the slave’s owner will not lay claim to the children of the awīlum’s daughter for slavery.  
+
+
+§ 176  
+𒅇 𒋳𒈠 𒀴 𒂍𒃲 𒅇𒇻 𒀴 𒈦𒂗𒆕 𒌉𒊩 𒀀𒉿𒅆 𒄿𒄷𒊻  
+𒈠 𒄿𒉡𒈠 𒄿𒄷𒅗 𒅆 𒂵𒁺𒌝 𒊺𒊑𒅅𒁴 𒊭 𒂍 𒀀𒁉 𒊭 𒀀𒈾 𒂍 𒀴 𒂍𒃲 𒅇𒇻 𒀴 𒈦𒂗𒆕 𒄿𒊒𒌒  
+𒈠 𒅖𒌅 𒅔𒉈𒅎𒁺 𒂍 𒄿𒁍 𒋗 𒁉𒊭𒄠 𒅕𒋗𒌑 𒉿𒅈𒅗𒉡𒌝  
+𒈠 𒇻 𒀴 𒂍𒃲 𒅇𒇻 𒀴 𒈦𒂗𒆕 𒀀𒈾 𒅆𒅎𒁴 𒀉𒋫𒆷𒀝 𒌉𒊩 𒀀𒉿𒅆 𒊺𒊑𒅅𒋫 𒊭 𒄿𒇷𒄀  
+𒅇 𒈪𒅎𒈠 𒊭 𒈬𒍝 𒅇 𒅆𒄿 𒅖𒌅 𒅔𒉈𒅎𒁺 𒅕𒋗𒌑 𒀀𒈾 𒅆𒉌 𒋗 𒄿𒅗𒊻𒅗  
+𒈠 𒈪𒅖𒇴 𒁁𒂖 𒀴 𒄿𒇷𒄀 𒈪𒅖𒇴 𒌉𒊩 𒀀𒉿𒅆 𒀀𒈾 𒌉𒎌 𒊭 𒄿𒇷𒄀  
+
+ù šum-ma ÌR É.GAL ù-lu ÌR MAŠ.EN.GAG DUMU.MUNUS a-wi-lim i-ḫu-uz.ma  
+i-nu.ma i-ḫu-zu.ši qá-du-um še-ri-ik-tim ša É a-bi.ša a-na É ÌR É.GAL ù-lu ÌR MAŠ.EN.GAG i-ru-ub.ma  
+iš-tu in-ne-em-du É i-pu šu bi-ša-am ir-šu-ú  
+wa-ar-ka-nu-um.ma lu ÌR É.GAL ù-lu ÌR MAŠ.EN.GAG a-na ši-im-tim it-ta-la-ak  
+DUMU.MUNUS a-wi-lim še-ri-ik-ta.ša i-le-qé  
+ù mi-im.ma ša mu-sà ù ši-i iš-tu in-ne-em-du ir-šu-ú a-na ši-ni šu i-zu-uz-zu  
+ma mi-iš-lam be-el ÌR i-le-qé mi-iš-lam DUMU.MUNUS a-wi-lim a-na DUMU.MEŠ.ša i-le-qé  
+
+And if a palace slave or a muškēnum’s slave married a daughter of an awīlum  
+and when he married her with a dowry she entered the house of the palace slave or muškēnum’s slave  
+[dowry] (lit., of) from her father’s estate and afterward, after they were joined, made a home, (and) acquired property, ?  
+the palace slave or the muškēnum’s slave passed on,  
+the awīlum’s daughter will receive her dowry;  
+further, whatever her husband and she acquired after they were joined will be divided in two,  
+and the slave’s owner will receive half (and) the awīlum’s daughter will receive half for her children.  
+
+u šumma warad ekallim ū lū warad muškēnim mārat awīlim īḫuz.ma inūma īḫuzūši qadum šeriktim ša bīt abīša ana bīt warad ekallim ū lū warad muškēnim īrum.ma ištu innemdū bītam īpušū bīšam iršû warkānum.ma lū warad ekallim ū lū warad muškēnim ana šīmtim ittalak mārat awīlim šeriktaša ileqqe; ù mimma ša mussa ù šī ištu innemdū iršû ana šinīšu izuzzū.ma mišlam bēl wardim ileqqe mišlam mārat awīlim ana mārīša ileqqe.  
+
+
+
+§ 177  
+𒋳𒈠 𒉡𒈬𒋢 𒊭 𒌉𒎌 𒊭 𒍢𒄴𒄭𒊒 𒀀𒈾 𒂍 𒊭𒉌𒅎 𒂊𒊑𒁉𒅎 𒉺𒉌 𒊭 𒅖𒋫𒅗𒀭  
+𒁀𒈝 𒁕𒀀𒀀𒉌 𒌑𒌌 𒄿𒅕𒊒𒌒  
+𒄿𒉡𒈠 𒀀𒈾 𒂍 𒊭𒉌𒅎 𒄿𒅕𒊒𒁍  
+𒁕𒀀𒀀𒉡 𒉿𒅈𒅗𒀜 𒂍 𒈬𒋾 𒊭 𒉺𒉌𒅎 𒄿𒌓𒊏𒋢  
+𒈠 𒂍 𒊭 𒈬𒋾 𒊭 𒉺𒉌𒅎 𒀀𒈾 𒈬𒋾 𒊭 𒉿𒅈𒆠𒅎 𒅇 𒊩 𒋗𒀀𒋾 𒄿𒉺𒀝𒆠𒁺  
+𒈠 𒁾𒉺𒄠 𒌑𒊺𒄑𒍣𒁍 𒋗𒉡𒋾  
+𒂍 𒄿𒈾-𒅕𒊒 𒅇 𒍢𒄴𒄭𒊒𒁴 𒌑𒊏𒀊𒁍𒌑  
+𒌑𒉌𒀀𒁴 𒀀𒈾 𒆬𒌓 𒌑𒌌 𒄿𒈾-𒀜𒁲𒉡  
+𒊭𒀀𒀀𒈠𒉡𒌝 𒊭 𒌑𒉡𒌓 𒌉𒎌 𒉡𒈬𒋢 𒄿𒊭𒄠𒈬 𒄿𒈾 𒆬𒌓 𒋗 𒄿𒋼𒂖𒇷  
+𒃻𒂵 𒀀𒈾 𒁁𒉌 𒋗 𒄿𒋫𒅈  
+
+šum-ma NU.MU.SU ša DUMU.MEŠ.ša ṣe-eḫ-ḫe-ru a-na É ša-ni-im e-re-bi-im pa-ni.ša iš-ta-ka-an  
+ba-lum da-a-a-ni ú-ul i-ir-ru-ub  
+i-nu.ma a-na É ša-ni-im i-ir-ru-bu  
+da-a-a-nu wa-ar-ka-at É mu-ti.ša pa-ni-im i-pár-ra-su  
+ma É ša mu-ti.ša pa-ni-im a-na mu-ti.ša wa-ar-ki-im ù MUNUS šu-a-ti i-pa-aq-qí-du  
+ma DUB-pa-am ú-še-ez-ze-bu-šu-nu-ti  
+É i-na¬ṣa-ru ù ṣe-eḫ-ḫe-ru-tim ú-ra-ab-bu-ú  
+ú-ni-a-tim a-na KUG.BIR₂ ú-ul i-na-ad-di-nu  
+ša-a-a-ma-nu-um ša ú-nu-ut DUMU.MEŠ NU.MU.SU i-ša-am-mu i-na KUG.BIR₂ šu i-te-el-li  
+šá.ga a-na be-lí šu i-ta-ar  
+
+If a widow whose children are very young has decided to enter the house of another man,  
+without the (consent of the) judges she will not enter;  
+when she enters the house of another man,  
+the judges will investigate the circumstances of her previous husband’s estate,  
+and assign the estate of her previous husband to her future husband and that woman,  
+and have them make out a document;  
+they will look after the estate and raise the young children;  
+they will not sell the furnishings;  
+the buyer who buys the furnishings of the widow’s children will forfeit his silver;  
+the property will return to its owner.  
+
+šumma almattum ša mārūša ṣeḫḫerū ana bīt(im) šanîm erēbim pānīša ištakan, balum dayyānī ul irrub; inūma ana bīt(im) šanîm irrubu, dayyānū warkat bīt mutīša pānîm iparrasū.ma bītam ša mutīša pānîm ana mutīša warkîm ù sinništim šuāti ipaqqidū.ma ṭuppam ušezzebūšunūti; bītam inaṣṣarū ù ṣeḫḫerūtim urabbû; uniātim ana kaspim ul inaddinū; šayyāmānum ša unūt mārī almattim išammu ina kaspīšu ītelli; makkūrum ana bēlīšu itâr.  
+
+
+
+§ 178 a  
+𒋳𒈠 𒎏𒀭 𒊩 𒅇𒇻 𒊩 𒍥𒅅𒊒𒌝 𒊭 𒀀𒁍 𒊭 𒊺𒊑𒅅𒌓 𒅖𒊒𒆪 𒅆𒅎  
+𒁾𒉺𒄠 𒅖𒌅𒊒 𒅆𒅎  
+𒄿𒈾 𒁾𒉿𒅎 𒊭 𒅖𒌅𒊒 𒅆𒅎 𒉿𒅈𒅗𒍝 𒂊𒈠 𒂊𒇷 𒊭 𒋫𒁍 𒈾𒁕𒉆 𒆷 𒅖𒌉𒅆 𒅎𒈠 𒈠𒆷 𒇷𒅁𒁉 𒊭 𒆷 𒌋𒊭𒄠𒍥 𒅆  
+𒉿𒅈𒅗 𒀀𒁍𒌝 𒀀𒈾 𒅆𒅎𒁴 𒀉𒋫𒀠𒆪  
+𒀀𒊮 𒊭 𒅇 𒄑𒊬 𒊭 𒄴𒄷 𒊭 𒄿𒇷𒆪  
+𒈠 𒆠𒈠 𒂊𒈬𒊌 𒍥𒀉𒋾 𒊭  
+𒊺𒁀 𒉌𒁀 𒅇 𒆥𒁀 𒄿𒈾-𒀜𒁲𒉡 𒋆𒈠 𒇷𒅁𒁀 𒊭 𒌑𒁕𒀊𒁍  
+
+šum-ma NIN.AN ŠAL ù-lu MUNUS zi-ik-ruᵗum ša a-bu.ša še-ri-iḳ-tam iš-ru-ḳu.ši-im  
+dup-pa-am iš-tu-ru.ši-im  
+i-na dup-pi-im ša iš-tu-ru.ši-im wa-ar-ka-za e.ma e-li.ša ṭa-bu na-da-nam la iš-tur.ši-im.ma  
+ma-la li-ib-bi.ša la u2-ša-am-zi.ši  
+wa-ar-ka a-bu-um a-na ši-im-tim it-ta-al-ku  
+eḳil.ša ù kirâ.ša aḫ-ḫu.ša i-li-ḳu  
+ma ki.ma e-mu-uḳ zi-it-ti.ša  
+ŠE.BA NI.BA ù ŠIG.BA i-na-ad-di-nu šim-ma li-ib-ba.ša u2-ṭa-ab-bu  
+
+If the father of a priestess or a temple-woman (devotee?) has presented her with a dowry  
+and written out a document for her  
+but has not written on that document that she may dispose of her property in the way she thinks best (HARD!!)  
+or that he has empowered her to do what she likes,  
+after the father has passed to his destiny  
+her brothers shall take the field or the orchard  
+and according to the size of her share  
+by giving her food, oil and garments make her comfortable  
+
+§ 178 b  
+𒋳𒈠 𒄴𒄷 𒊭 𒆠𒈠 𒂊𒈬𒊌 𒍥𒀉𒋾 𒊭  
+𒊺𒁀 𒉌𒁀 𒅇 𒆥𒁀 𒆷 𒀉𒋫𒀜𒉡 𒅆𒅎𒈠  
+𒇷𒅁𒁀 𒊭 𒆷 𒌓𒋾𒅁𒁍  
+𒀀𒊮 𒊭 𒅇 𒄑𒊬 𒊭 𒀀𒈾 𒅕𒊑 𒅆𒅎 𒊭 𒂊𒇷 𒊭 𒋫𒁍 𒄿𒈾 𒀜𒁲𒅔  
+𒈠 𒅕𒊑𒍝 𒀉𒋫𒈾𒀸𒅆 𒅆  
+𒀀𒊮 𒄑𒊬 𒅇 𒈪𒅎𒈠 𒊭 𒀀𒁍 𒊭 𒀉𒁲𒉡 𒅆𒅎 𒀀𒁲 𒁀𒀠𒋫𒀜 𒄿𒆗 𒀀𒈾 𒆬𒌓 𒌑𒌌 𒄿𒈾 𒀜𒁲𒅔 𒊭𒉌𒀀𒄠 𒌑𒌌 𒌋𒌒𒉺𒀠 𒀊𒇻𒍝 𒊭 𒄴𒄭𒊭𒈠  
+
+šum-ma aḫ-ḫu.ša ki.ma e-mu-uḳ zi-it-ti.ša  
+ŠE.BA NI.BA ù ŠIG.BA la it-ta-ad-nu.ši-im.ma  
+li-ib-ba.ša la uṭ-ṭi-ib-bu  
+eḳil.ša ù kirâ.ša a-na ir-ri.ši-im ša e-li.ša ṭa-bu i-na-ad-di-in.ma  
+ir-ri-za it-ta-na-aš-ši.ši  
+eḳlam kirâm ù mi-im.ma ša a-bu.ša id-di-nu.ši-im  
+a-di ba-al-ṭa-at i-kal  
+a-na kaspim u2-ul i-na-ad-di-in  
+ša-ni-a-am u2-ul u2-up-pa-al  
+ab-lu-za ša aḫ-ḫi-ša-ma  
+
+If her brothers, according to the size of her share,  
+by giving her food, oil and clothing  
+have not made her comfortable  
+she shall give her field or her orchard to a farmer she favours  
+and he shall do the cultivation,  
+and he shall support her.  
+She shall enjoy the field, the orchard or anything else her father has given her  
+as long as she lives.  
+She shall not sell it for silver  
+or become responsible to anyone else.  
+Her inheritance belongs to her brothers.  
+
+šumma ugbabtum nadītum ù-lu sekretum ša abuša šeriktam išrukušim ṭuppam išṭurušim ina ṭuppim ša išṭurušim warkassa ēma eliša ṭabu nadānam la išṭuršimma mala libbiša la ušamṣīši warka abum ana šīmtim ittalku eqelša ù kirāša aḫḫūša ileqqûma kīma emūq zittiša ipram piššatam ù-lubūšam inaddinūšimma libbaša uṭabbū. šumma aḫḫūša kīma emūq zittiša ipram piššatam ù-lubūšam la ittadnūšimma libbaša la uṭṭibbū, eqelša ù kirāša ana errēšim ša eliša ṭābu inaddinma errēssa ittanaššīši eqlam kirâm ù mimma ša abuša iddinušim adi balṭat ikkal. ana kaspim ul inaddin. šaniam ul uppal. aplūssa ša aḫḫīšama.  
+
+
+
+§ 179  
+𒋳𒈠 𒎏𒀭 𒊩𒈨 𒅇𒇻 𒊩𒍥𒅅𒊒𒌝 𒊭 𒀀𒁍 𒊭 𒊺𒊑𒅅𒌓 𒅖𒊒𒆪 𒅆𒅎 𒆪𒉡𒄰 𒅖𒌆𒊒 𒅆𒅎 𒄿𒈾 𒁾𒁉𒅎 𒊭 𒅖𒌆𒊒 𒅆𒅎 𒉿𒅈𒅗𒍝 𒂊𒈠 𒂊𒇷 𒊭 𒁕𒁍 𒈾𒁕𒉆 𒅖𒌉𒅆 𒅎𒈠 𒈠𒆷 𒇷𒅁𒁉 𒊭 𒍑𒌓𒍣 𒅆  
+𒉿𒅈𒅗 𒀀𒁍𒌝 𒀀𒈾 𒅆𒅎𒁴 𒀉𒋫𒀠𒆪  
+𒉿𒅈𒅗𒍝 𒂊𒈠 𒂊𒇷 𒊭 𒁕𒁍 𒄿𒈾-𒀜𒁲𒅔  
+𒄴𒄷 𒊭 𒌑𒌌 𒄿𒁀𒀝𒂵𒊒 𒅆  
+
+
+šum-ma NIN.DINGIR LUKUR ù-lu sekretum (mí.ZI.IK.RU.UM) ša a-bu.ša še-ri-ik-tam iš-ru-ku.ši-im  
+ku-nu-kam iš-ṭú-ru.ši-im  
+i-na DUB-pí-im ša iš-ṭú-ru.ši-im  
+wa-ar-ka-sà e.ma e-li.ša ṭa-bu  
+na-da-nam iš-ṭur.ši-im.ma ma-la li-ib-bi.ša uš-tam-ṣí.ši  
+wa-ar-ka a-bu-um a-na ši-im-tim it-ta-al-ku  
+wa-ar-ka-sà e.ma e-li.ša ṭa-bu i-na-ad-di-in  
+aḫ-ḫu.ša ú-ul i-ba-aq-qá-ru.ši  
+
+šumma entum nadītum ū lū sekretum ša abūša šeriktam išrukūšim kunukkam išṭurūšim ina ṭuppim ša išṭurūšim warkassa ēma elīša ṭābu nadānam išṭuršim.ma mala libbīša uštamṣīši, warka abum ana šīmtim ittalku warkassa ēma elīša ṭābu inaddin; aḫḫūša ul ibaqqarūši.  
+
+If an entum, nadītum, or sekretum whose father gave her a dowry  
+and wrote (it on) a tablet for her,  
+(and) in the tablet that he wrote for her he wrote for her  
+to give her inheritance wherever was pleasing to her,  
+and gave her full discretion, (?)  
+after the father has passed on,  
+she may give her inheritance wherever it is pleasing to her;  
+her brothers will not sue her.  
+
+
+§ 180  
+𒋳𒈠 𒀀𒁍𒌝 𒀀𒈾 𒌉𒊩 𒋗 𒊩𒈨 𒂍𒄄𒀀 𒅇𒇻 𒊩.𒍥𒅅𒊒𒌝 𒊺𒊑𒅅𒌓 𒆷 𒅖𒊌 𒅆𒅎  
+𒉿𒅈𒅗 𒀀𒁍𒌝 𒀀𒈾 𒅆𒅎𒁴 𒀉𒋫𒀠𒆪  
+𒄿𒈾 𒃻𒂵 𒂍 𒀀𒁀 𒍢𒀉𒌓 𒆠𒈠 𒀊𒅆 𒅖𒋼𒂗 𒄿𒍝𒊍  
+𒈠 𒀀𒁲 𒁀𒀠𒁕𒀜 𒄿𒅅𒅗𒀠  
+𒉿𒅈𒅗𒍝𒊭𒄴𒄭𒊭𒈠  
+
+šum-ma a-bu-um a-na DUMU.MUNUS šu LUKUR É.GI4.A ù-lu sekretim (mí ZI.IK.RU.UM) še-ri-ik-tam la iš-uk.ši-im  
+wa-ar-ka a-bu-um a-na ši-im-tim it-ta-al-ku  
+i-na šá.ga É A.BA zí-it-tam  
+ki.ma ap-lim iš-te-en i-za-az.ma  
+a-di ba-al-ṭa-at i-ik-ka-al  
+wa-ar-ka-sà ša aḫ-ḫi.ša-ma  
+
+If a father did not give (as) a dowry to his daughter, a nadītum, a bride, or a sekretum,  
+after the father has passed on,  
+in the property of the paternal estate  
+she will share like an individual heir  
+and use (it) as long as she is alive;  
+her inheritance belongs to her brothers only.  
+
+šumma abum ana mārtīšu nadītim kallatim ū lū sekretim šeriktam lā išrukšim, warka abum ana šīmtim ittalku ina makkūr bīt abim zīttam kīma aplim ištēn izâz.ma  
+adi balṭat ikkal; warkassa ša aḫḫīšā-ma.  
+
+
+
+§ 181  
+𒋳𒈠 𒀀𒁍𒌝 𒊩𒈨 𒉡𒍼 𒅇𒇻 𒉡𒁖 𒀀𒈾 𒀭 𒅖𒅆  
+𒈠 𒊺𒊑𒅅𒌓 𒆷 𒅖𒊒𒊌 𒅆𒅎  
+𒉿𒅈𒅗 𒀀𒁍𒌝 𒀀𒈾 𒅆𒅎𒁴 𒀉𒋫𒀠𒆪  
+𒄿𒈾 𒊭𒂵 𒂍 𒀀𒁀  
+𒅆𒁹𒁹𒁹𒃲 𒌉𒍑 𒊭 𒄿𒍝𒊍  
+𒈠 𒀀𒁲 𒁀𒀠𒁕𒀜 𒄿𒅅𒅗𒀠  
+𒉿𒅈𒅗 𒍝 𒊭𒄴𒄭 𒊭𒈠  
+
+šum-ma a-bu-um LUKUR(šal) ḳadištam (NU.GIG) ù-lu NU.PAR a-na AN iš-ši.ma  
+še-ri-iḳ-tam la iš-ru-uḳ.ši-im  
+wa-ar-ka a-bu-um a-na ši-im-tim it-ta-al-ku  
+i-na ŠA.GA bît a-ba  
+IGI.III.GAL dumu.uš.ša i-za-az.ma  
+a-di ba-al-ṭa-at i-ik-ka-al wa-ar-ka-za ša aḫ-ḫi-ša-ma  
+
+If the father has offered to the god a temple-woman, a holy-woman or a nun  
+but has not given her a dowry,  
+after the father has passed to his destiny  
+from the wealth of her father's house  
+she shall have one-third of an heir's share  
+and she shall enjoy it as long as she lives.  
+Her affairs belong to her brothers.  
+
+šumma abum nadītam qadištam ù-lu kulmašitam ana ilim iššīma šeriktam la išrukšim warka abum ana šīmtim ittalku, ina makkūr bīt abim šalušti aplūtiša izâzma adi balṭat ikkal. warkassa ša aḫḫīšama.  
+
+
+
+§ 182  
+𒋳𒈠 𒀀𒁍𒌝 𒀀𒈾 𒌉𒊩 𒋗 𒊩𒈨 𒀭𒀫𒌓 𒊭 (𒂍)𒆍𒀭𒊏𒆠 𒊺𒊑𒅅𒌓 𒆷 𒅖𒊒𒊌 𒅆𒅎  
+𒆪𒉡𒄰 𒆷 𒅖𒌉 𒅆𒅎  
+𒉿𒅈𒅗 𒀀𒁍𒌝 𒀀𒈾 𒅆𒅎𒁴 𒀉𒋫𒀠𒆪  
+𒄿𒈾 𒃻𒂵 𒂍 𒀀𒁀 𒅆𒐈𒅅 𒌉𒍑 𒊭 𒀉𒋾 𒄴𒄭 𒊭 𒄿𒍝𒊍  
+𒈠 𒀧𒄰 𒌑𒌌 𒄿𒀧𒆷𒀝 𒊩𒈨 𒀭𒀫𒌓  
+𒉿𒅈𒅗𒍝 𒂊𒈠 𒂊𒇷𒊭 𒁕𒁍 𒄿𒈾-𒀜𒁲𒅔  
+
+šum-ma a-bu-um a-na DUMU.MUNUS šu LUKUR dAMAR.UTU ša KÁ!(É).DINGIR.RA ki še-ri-ik-tam la iš-ru-uk.ši-im  
+ku-nu-kam la iš-ṭur.ši-im  
+wa-ar-ka a-bu-um a-na ši-im-tim it-ta-al-ku  
+i-na šá.ga É A.BA IGI.3.GÁL IBILA.ša ʷit-ti aḫ-ḫi.ša i-za-az.ma  
+il-kam ú-ul i-il-la-ak  
+LUKUR d-AMAR.UTU wa-ar-ka-sà e.ma e-li.ša ṭa-bu i-na-ad-di-in  
+
+šumma abum ana mārtīšu nadīt Marduk ša Bābilim šeriktam lā išrukšim kunukkam lā išṭuršim, warka abum ana šīmtim ittalku ina makkūr bīt abim šalušti aplūtīša itti aḫḫīša izâz.ma ilkam ul illak; nadīt Marduk warkassa ēma elīša ṭābu inaddin.  
+
+If a father did not give a dowry to his daughter, a nadītum of Marduk of Babylon  
+and record (it) in a document for her,  
+after the father has passed on,  
+she receives as her share of the property of the paternal estate her one-third inheritance along with her brothers,  
+but she will perform no ilkum service;  
+a nadītum of Marduk may give her inheritance wherever it is pleasing to her.  
+
+
+§ 183  
+𒋳𒈠 𒀀𒁍𒌝 𒀀𒈾 𒌉𒊩 𒋗 𒋗𒄄𒁴 𒊺𒊑𒅅𒌓 𒅖𒊒𒊌 𒅆𒅎  
+𒀀𒈾 𒈬𒁴 𒀉𒁲𒅖 𒅆  
+𒆪𒉡𒊌 𒄰𒅖𒌉 𒅆𒅎  
+𒉿𒅈𒅗 𒀀𒁍𒌝 𒀀𒈾 𒅆𒅎𒁴 𒀉𒋫𒀠𒆪  
+𒄿𒈾 𒃻𒂵 𒂍 𒀀𒁀 𒌑𒌌 𒄿𒍝𒊍  
+
+šum-ma a-bu-um a-na DUMU.MUNUS šu šu-gi4-tim še-ri-ik-tam iš-ru-uk.ši-im  
+a-na mu-tim id-di-iš.ši  
+ku-nu-uk-kam iš-ṭur.ši-im  
+wa-ar-ka a-bu-um a-na ši-im-tim it-ta-al-ku  
+i-na šá.ga É A.BA ú-ul i-za-az  
+
+If a father presented a junior wife as a dowry to his daughter,  
+gave her to a husband,  
+(and) inscribed a sealed document for her,  
+after the father has passed on,  
+she will not share in the property of the father’s estate.  
+
+šumma abum ana mārtīšu šugītim šeriktam išrukšim ana mutim iddišši kunukkam išṭuršim, warka abum ana šīmtim ittalku ina makkūr bīt abim ul izâz.  
+
+§ 184  
+𒋳𒈠 𒀀𒉿𒈝 𒀀𒈾 𒌉𒊩 𒋗 𒋗𒄄𒁴 𒊺𒊑𒅅𒌓 𒆷 𒅖𒊒𒊌 𒋆  
+𒀀𒈾 𒈬𒁴 𒆷 𒀉𒁲𒅖 𒅆  
+𒉿𒅈𒅗 𒀀𒁍𒌝 𒀀𒈾 𒅆𒅎𒁴 𒀉𒋫𒀠𒆪  
+𒄴𒄷 𒊭 𒆠𒈠 𒂊𒈬𒊌 𒂍 𒀀𒁀 𒊺𒊑𒅅𒌓 𒄿𒊬𒊏𒆪 𒅆𒅎𒈠  
+𒀀𒈾 𒈬𒁴 𒄿𒈾-𒀜𒁲𒉡 𒅆  
+
+šum-ma a-wi-lum a-na DUMU.MUNUS šu šu-gi4-tim še-ri-ik-tam la iš-ru-uk.šim  
+a-na mu-tim la id-di-iš.ši wa-ar-ka a-bu-um a-na ši-im-tim it-ta-al-ku aḫ-ḫu.ša ki.ma e-mu-uq É A.BA še-ri-ik-tam i-šar-ra-ku.ši-im.ma a-na mu-tim i-na-ad-di-nu-ši  
+
+šumma awīlum ana mārtīšu šugītim šeriktam lā išrukšim ana mutim lā iddišši, warka abum ana šīmtim ittalku aḫḫūša kīma emūq bīt abim šeriktam išarrakūšim.ma ana mutim inaddinūši.  
+
+If a man did not give a dowry to his daughter, a junior wife, and did not give her to a husband, after the father has passed on, her brothers will give her a dowry corresponding to the value of the paternal estate, and give her to a husband.  
+
+
+§ 185  
+𒋳𒈠 𒀀𒉿𒈝 𒍢𒄴𒊏𒄠 𒄿𒈾 𒈨𒂊.𒋗 𒀀𒈾 𒈠𒊒𒁴 𒀧𒄀  
+𒈠 𒌫𒋫𒀊𒁉 𒋗  
+𒋻𒁉𒌈 𒅆𒄿 𒌑𒌌 𒅁𒁀𒀝𒃼  
+
+šum-ma a-wi-lum ṣe-eḫ-ra-am i-na me-e.šu a-na ma-ru-tim il-qé  
+ma úr-ta-ab-bi šu  
+tar-bi-tum ši-i ú-ul ib-ba-aq-qar  
+
+If a man adopted a baby at birth  
+and has raised it,  
+said offspring will not be (re-)claimed.  
+
+šumma awīlum ṣeḫram ina mêšu ana mārūtim ilqē.ma urtabbīšu, tarbītum šī ul ibbaqqar.  
+
+§ 186  
+𒋳𒈠 𒀀𒉿𒈝 𒍢𒄴𒊏𒄠 𒀀𒈾 𒈠𒊒𒁴 𒀧𒄀  
+𒄿𒉡𒈠 𒀧𒆪𒌑 𒋗 𒀀𒁀 𒋗 𒅇 𒌝𒈠 𒋗 𒄿𒄭𒀀𒀜  
+𒋻𒁉𒌈 𒅆𒄿 𒀀𒈾 𒂍 𒀀𒁉 𒋗 𒄿𒋫𒅈  
+
+šum-ma a-wi-lum ṣe-eḫ-ra-am a-na ma-ru-tim il-qé  
+i-nu.ma il-qú-ú šu a-ba šu ù um.ma šu i-ḫi-a-aṭ  
+tar-bi-tum ši-i a-na É a-bi šu i-ta-ar  
+
+If a man adopted a baby  
+but after he has adopted it it looks for its (biological) father and mother,  
+that offspring may return to its (biological) family.  
+
+šumma awīlum ṣeḫram ana mārūtim ilqe,  
+inūma ilqûšu abāšu ù ummašu iḫīaṭ,  
+tarbītum šī ana bīt abīšu itâr.  
+
+
+
+§ 187  
+𒌉 𒄊𒅆𒂵 𒈬𒍝𒊍 𒂍𒃲 𒅇 𒌉 𒊩𒍥𒅅𒊒𒌝 𒌑𒌌 𒅁𒁀𒀝𒃼  
+
+DUMU gerseqqêm(GÌR.SÌ.GA) mu-za-az É.GAL ù DUMU mí.ZI.IK.RU.UM ú-ul ib-ba-aq-qar  
+
+mār gerseqqêm muzzaz ekallim ū mār sekretim ul ibbaqqar.  
+
+The child of a domestic, a palace attendant, or the child of a sekretum will not be (re-)claimed.  
+
+
+§ 188  
+𒋳𒈠 𒌉 𒌝𒈪𒀀 𒌉 𒀀𒈾 𒋻𒁉𒁴𒀧𒄀  
+𒈠 𒅆𒁉𒅕 𒂵𒋾 𒋗 𒍑𒋫𒄭 𒍪  
+𒌑𒌌 𒅁𒁀𒃼  
+
+šum-ma DUMU UM.MI.A DUMU a-na tar-bi-tim il-qé  
+ma ši-pí-ir qáⁿti šu uš-ta-ḫi.sú   𓋴 𓃀 𓇼 𓏤 𓆰 𓈖 𓏏 𓎨 𓏛 𓏥 !  
+ú-ul ib-ba-qar  
+
+šumma mār ummiānim māram ana tarbītim ilqē.ma šipir qātīšu uštāḫissu, ul ibbaqqar.  
+
+If a member of a guild adopted a son to raise  
+and has taught him his craft,  
+he will not be contested.  
+
+
+§ 189  
+𒋳𒈠 𒅆𒁉𒅕 𒂵𒋾 𒋗 𒆷 𒍑𒋫𒄭 𒍪  
+𒋻𒁉𒌈 𒅆𒄿 𒀀𒈾 𒂍 𒀀𒁉 𒋗 𒄿𒋫𒅈  
+
+šum-ma ši-pí-ir qá-ti šu la uš-ta-ḫi.sú  
+tar-bi-tum ši-i a-na É a-bi šu i-ta-ar  
+
+šumma šipir qātīšu lā uštāḫissu, tarbītum šī ana bīt abīšu itâr.  
+
+If he has not taught him his craft,  
+said adopted child will/may return to his paternal estate.  
+
+
+§ 190  
+𒋳𒈠 𒀀𒉿𒈝 𒍢𒄴𒊏𒄠 𒊭 𒀀𒈾 𒈠𒊒𒋾 𒋗𒀧𒆪𒋗  
+𒈠 𒌑𒊏𒀊𒁍 𒋗 𒀉𒋾 𒌉𒎌 𒋗 𒆷 𒅎𒋫𒉡 𒋗  
+𒋻𒁉𒌈 𒅆𒄿 𒀀𒈾 𒂍 𒀀𒁉 𒋗 𒄿𒋫𒅈  
+
+šum-ma a-wi-lum ṣe-eḫ-ra-am ša a-na ma-ru-ti šu il-qú-šu ma ú-ra-ab-bu šu ʷit-ti DUMU.MEŠ šu la im-ta-nu šu  
+tar-bi-tum ši-i a-na É a-bi šu i-ta-ar  
+
+If a man did not (…)include a youngster whom he had adopted and raised among his children  
+that adopted child (may) return to his father’s house.  
+
+šumma awīlum ṣeḫram ša ana mārūtīšu ilqûšū.ma urabbûšu itti mārīšu lā imtanūšu, tarbītum šī ana bīt abīšu itâr.  
+
+
+
+§ 191  
+𒋳𒈠 𒀀𒉿𒈝 𒍢𒄴𒊏𒄠 𒊭 𒀀𒈾 𒈠𒊒𒋾 𒋗𒀧𒆪𒋗 𒈠 𒌑𒊏𒀊𒁍𒌑 𒋗  
+𒂍𒍪(𒁀 ) 𒄿𒁍𒍑  
+𒉿𒅈𒅗 𒌉𒎌 𒅕𒋫𒅆  
+𒈠 𒀀𒈾 𒋻𒁉𒁴 𒈾𒊓𒄭𒅎 𒉺𒉆 𒅖𒋫𒅗𒀭  
+𒌉 𒋗𒌑 𒊑𒆪 𒍪 𒌑𒌌 𒀉𒋫𒀠𒆷𒀝  
+𒀀𒁍𒌝 𒈬𒊏𒁉 𒋗 𒄿𒈾 𒃻𒂵 𒋗 𒅆𒐈𒅅 𒌉𒍑 𒋗 𒄿𒈾-𒀜𒁲𒅖 𒋳𒈠 𒀉𒋫𒆷𒀝 𒄿𒈾 𒀀𒊮 𒄑𒊬 𒅇 𒂍 𒌑𒌌 𒄿𒈾-𒀜𒁲𒅖𒋳  
+
+šum-ma a-wi-lum ṣe-eḫ-ra-am ša a-na ma-ru-ti šu il-qú-šu.ma ú-ra-ab-bu-ú šu É-sú(! BA) i-pu-uš  
+wa-ar-ka DUMU.MEŠ ir-ta-ši  
+ma a-na tar-bi-tim na-sa-ḫi-im pa-nam iš-ta-ka-an  
+DUMU šu-ú ri-qú.sú ú-ul it-ta-al-la-ak  
+a-bu-um mu-ra-bi šu i-na šá.ga šu IGI.3.GÁL IBILA šu i-na-ad-di-iš-šum-ma it-ta-la-ak  
+i-na A.ŠÀ giš.KIRI6 ù É ú-ul i-na-ad-di-iš-šum  
+
+If a man set up his household with a boy whom he adopted and raised,  
+and afterwards has acquired sons  
+and decided to remove the foster child,  
+that child will not go off empty-handed;  
+the father who raised him will give him out of his property a third of his inheritance  
+and then he will go away;  
+he will not give him any of the field, orchard, or house.  
+
+šumma awīlum ṣeḫram ša ana mārūtīšu ilqûšū.ma urabbûšu bīssu īpuš warka mārī irtašī.ma ana tarbītim nasāḫim pānam ištakan, mārum šū rīqūssu ul ittallak; abum murabbīšu ina makkūrīšu šalušti aplūtīšu inaddiššum-ma ittallak; ina eqlim kirîm ù bītim ul inaddiššum.  
+
+
+
+§ 192  
+𒋳𒈠 𒌉 𒄊𒅆𒂵 𒅇𒇻 𒌉 𒊩𒍥𒅅𒊒𒌝  
+𒀀𒈾 𒀀𒁉𒅎 𒈬𒊏𒁉 𒋗 𒅇 𒌝𒈪𒅎 𒈬𒊏𒁉𒋾 𒋗  
+𒌑𒌌 𒀀𒁉 𒀜𒋫 𒌑𒌌 𒌝𒈪 𒀜𒋾 𒅅𒋫𒁉  
+𒅴 𒋗 𒄿𒈾-𒀝𒆠𒋢  
+
+šum-ma DUMU GÌR.SÌ.GA ù-lu DUMU sekretim (mí.ZI.IK.RU.UM)  
+a-na a-bi-im mu-ra-bi šu ù um-mi-im mu-ra-bi-ti šu  
+ú-ul a-bi at-ta ú-ul um-mi at-ti iq-ta-bi  
+EME šu i-na-ak-ki-su  
+
+
+If a domestic’s son or a sekretum’s son  
+has said to the father who raised him or the mother who raised him,  
+“you are not my father; you are not my mother,”  
+his tongue will be cut off.  
+
+šumma mār gerseqqêm ū lū mār sekretim  
+ana abim murabbīšu ū ummim murabbītīšu  
+“ul abī atta; ul ummī atti” iqtabi,  
+lišāššu inakkisū.  
+
+§ 193  
+𒋳𒈠 𒌉 𒄊𒅆𒂵 𒅇𒇻 𒌉 𒊩𒍥𒅅𒊒𒌝  
+𒂍 𒀀𒁉 𒋗 𒌑𒉿𒀉𒁲  
+𒈠 𒀀𒁀𒄠 𒈬𒊏𒁉 𒋗 𒅇 𒌝𒈠𒄠 𒈬𒊏𒁉 𒍪 𒄿𒍢𒅕  
+𒈠 𒀀𒈾 𒂍 𒀀𒁉 𒋗𒀉𒋫𒆷𒀝 𒄿𒅔 𒋗 𒄿𒈾-𒍝𒄷  
+
+šum-ma DUMU gerseqqêm(GÌR.SÌ.GA) ù-lu DUMU sekretim(mí.ZI.IK.RU.UM)  
+É a-bi šu ú-we-ed-di  
+ma a-ba-am mu-ra-bi šu ù um-ma-am mu-ra-bi.sú ʰi-zé-er  
+ma a-na É a-bi šu it-ta-la-ak  
+iᵞin šu i-na¬sà-ḫu  
+
+šumma mār gerseqqêm ū lū mār sekretim  
+bīt abīšu uweddī  
+ma abam murabbīšu ù ummam murabbīssu izēr.ma  
+ana bīt abīšu ittalak,  
+īššu inassaḫū.  
+
+If an attendant’s son or a sekretum’s son, having recognized his family and hated the father who raised him and the mother who raised him, has gone to his family, his eye will be pulled out.  
+
+
+§ 194  
+𒋳𒈠 𒀀𒉿𒈝 𒌉 𒋗 𒀀𒈾 𒈬𒊺𒉌𒅅𒁴 𒀉𒁲𒅔  
+𒈠 𒌉 𒋗𒌑 𒄿𒈾 𒂵𒀜 𒈬𒊺𒉌𒅅𒁴 𒅎𒌅𒌓  
+𒈬𒊺𒉌𒅅𒌈 𒁀𒈝 𒀀𒁉 𒋗 𒅇 𒌝𒈪 𒋗 𒌉 𒊭𒉌𒀀𒄠  
+𒈠 𒅕𒋫𒅗𒀾 𒌑𒅗𒀭𒉡 𒅆 𒈠 𒀸𒋳 𒁀𒈝 𒀀𒁉 𒋗 𒅇 𒌝𒈪 𒋗 𒌉 𒊭𒉌𒀀𒄠 𒅕𒆪𒋢  
+𒁛 𒊭 𒄿𒈾-𒀝𒆠 𒋢  
+
+šum-ma a-wi-lum DUMU šu a-na mu-še-ni-iq-tim id-di-in  
+ma DUMU šu-ú i-n[a] qá-at mu-še-ni-iq-tim im-tu-ut  
+mu-še-ni-iq-tum ba-lum a-bi šu ù um-mi šu DUMU ša-ni-a-am.ma ir-ta-ka-ás  
+ú-ka-an-nu-ši, ma aš.šum ba-lum a-bi-[š]u ù um-mi-š[u] DUMU ša-ni-a-am ir-ku-[s]u  
+tulâ(UBUR).ša i-na-ak-ki-su  
+
+If a man gave his child to a wet-nurse  
+and that child has died in the care of the wetnurse,  
+(and) the wet-nurse has, without the knowledge of its father or mother, attached/contracted another child  
+she will be convicted and, because she attached/contracted another child without the knowledge of its father or mother,  
+her breast will be cut off.  
+
+šumma awīlum mār(ā)šu ana mušēniqtim iddim  
+ma mārum šū in[a] qāt mušēniqtim imtūt mušēniqtum balum abīšu ù ummīšu māram šaniam.ma irtakas, ukannūšī.ma aššum balum abī[š]u ù ummīš[u] māram šaniam irku[s]u, tulâša inakkisū.  
+
+
+
+§ 195  
+𒋳𒈠 𒌉 𒀀𒁀 𒋗 𒅎𒋫𒄩𒊍 𒈩𒇲 𒋗 𒄿𒈾-𒀝𒆠𒋢  
+
+šum-ma DUMU a-ba šu im-ta-ḫa-aṣ ritta (KIŠIB.LÁ) šu i-na-ak-ki-su  
+
+šumma mārum abāšu imtaḫaṣ rittašu inakkisū.  
+
+If a son has struck his father, his hand will be cut off.  
+
+
+§ 196 "eye for an eye"  
+𒋳𒈠 𒀀𒉿𒈝 𒄿𒅔 𒌉 𒀀𒉿𒅆 𒄴𒋰𒁉𒀉  
+𒄿𒅔 𒋗 𒌑𒄩𒀊𒉺𒁺  
+
+šum-ma a-wiʳlum iʸin DUMU a-wiʳlim úḫˢtap-pí-id iʸin šu úʳḫa-ap-pa-du  
+
+šumma awīlum īn mār awīlim uḫtappid, īššu uḫappadū.  
+
+If a man has blinded the eye of a member of the awīlum class, his eye will be blinded.  
+
+
+§ 197  
+𒋳𒈠 𒄊𒉻𒁺 𒀀𒉿𒅆 𒅖𒋼𒁉𒅕 𒄊𒉻𒁺 𒋗 𒄿𒊺𒅁𒁉𒊒  
+
+šum-ma GÌR.PAD.DU a-wi-lim iš-te-bé-er GÌR.PAD.DU šu i-še-eb-bé-ru  
+
+šumma eṣemti awīlim išteber, eṣemtašu išebberū.  
+
+If he has broken a man’s bone, his bone will be broken.  
+
+
+§ 198  
+𒋳𒈠 𒄿𒅔 𒈦𒂗𒆕𒄴𒋰𒁉𒀉𒅇𒇻𒄊𒉻𒁺𒈦𒂗𒆕𒅖𒋼𒁉𒅕𒑰𒈠𒈾𒆬𒌓𒄿𒊭𒃲  
+
+šum-ma iʸin MAŠ.EN.GAG úḫ-tap-pí-id ù-lu GÌR.PAD.DU MAŠ.EN.GAG iš-te-bé-er 1 MA.NA KUG.BIR₂ i-ša-qal  
+
+šumma īn muškēnim uḫtappid ū lū eṣemti muškēnim išteber, ištēn manā kaspam išaqqal.  
+
+If he has blinded a muškēnum’s eye or has broken a muškēnum’s bone, he will weigh out one mina of silver.  
+
+
+§ 199  
+𒋳𒈠 𒄿𒅔 𒀴𒀀𒉿𒅆𒄴𒋰𒁉𒀉 𒅇𒇻 𒄊𒉻𒁺 𒀴 𒀀𒉿𒅆 𒅖𒋼𒁉𒅕  
+𒈪𒀧 𒉛 𒋗 𒄿𒊭𒃲  
+
+šum-ma iʸin ÌR a-wi-lim úḫ-tap-pí-id ù-lu GÌR.PAD.DU ÌR a-wi-lim iš-te-bé-er  
+mi-ši-il ŠÁM šu i-ša-qal  
+
+šumma īn warad awīlim uḫtappid ū lū eṣemti warad awīlim išteber, mišil šīmīšu išaqqal.  
+
+If he has blinded the eye of a man’s slave or has broken the bone of a man’s slave,  
+he will weigh out half his value.  
+
+
+§ 200 "tooth for a tooth"  
+𒋳𒈠 𒀀𒉿𒈝 𒅆𒅔𒉌 𒀀𒉿𒅆 𒈨𒄴𒊑 𒋗 𒀉𒋫𒁲 𒅆𒅔𒈾 𒋗 𒄿𒈾-𒀜𒁺𒌑  
+
+šum-ma a-wi-lum ši-in-ni a-wi-lim me-eḫ-ri šu it-ta-di ši-in-na šu i-na-ad-du-ú  
+
+šumma awīlum šinni awīlim meḫrīšu ittadi, šinnašu inaddû.  
+
+If a man has knocked out the tooth of a man of his own rank, his tooth will be knocked out.  
+
+
+§ 201  
+𒋳𒈠 𒅆𒅔𒉌(𒆕) 𒈦𒂗𒆕 𒀉𒋫𒁲 𒑚 𒈠𒈾 𒆬𒌓 𒄿𒊭𒃲  
+
+šum-ma ši-in-ni(!GAG) MAŠ.EN.GAG it-ta-di ŠUŠANA MA.NA KUG.BIR₂ i-ša-qal  
+
+šumma šinni muškēnim ittadi šalušti manā kaspam išaqqal.  
+
+If he has knocked out the tooth of a muškēnum, he will pay out one-third mina of silver.  
+
+
+§ 202 ??  
+𒋳𒈠 𒀀𒉿𒈝 𒇷𒂊𒀉 𒀀𒉿𒅆 𒊭 𒂊𒇷 𒋗 𒊏𒁍𒌑 𒅎𒋫𒄩𒊍  
+𒄿𒈾 𒁍𒄴𒊑𒅎 𒄿𒈾 𒋢𒉮 𒄞 𒐕 𒋗𒅆 𒅎𒈤𒄩𒊍  
+
+šum-ma a-wi-lum le-e-et a-wi-lim ša e-li šu ra-bu-ú im-ta-ḫa-aṣ i-na pu-úḫ-ri-im i-na qinnāz(kušUSAN3) GUD 1 šu.ši im-maḫ-ḫa-aṣ  
+
+šumma awīlum lēt awīlim ša elīšu rabû imtaḫaṣ, ina puḫrim ina qinnāz alpim (ištēn) šūši immaḫḫaṣ.  
+
+If a man has struck the cheek of a man who is of higher rank than he, he will be struck with an ox whip sixty times in the assembly(pack).  
+
+
+§ 203  
+
+šum-ma DUMU a-wi-lim li-e-it DUMU a-wi-lim ša ki.ma šu-a-ti im-ta-ḫa-as 𒁹 ma-na kaspim i-ša-kal  
+
+šumma mār awīlim lēt mār awīlim ša kīma šuāti imtaḫaṣ 1 mana kaspam išaqqal.  
+
+If one man has struck the cheek of another such man of similar status, he shall pay one mana of silver.  
+
+
+§ 204  
+𒋳𒈠 𒈦𒂗𒆕 𒇷𒂊𒀉 𒈦𒂗𒆕 𒅎𒋫𒄩𒊍 𒌋 𒂅 𒆬𒌓 𒄿𒊭𒃲  
+
+šum-ma MAŠ.EN.GAG le-e-et MAŠ.EN.GAG im-ta-ḫa-aṣ 10 GÍN KUG.BIR₂ i-ša-qal  
+
+šumma muškēnum lēt muškēnim imtaḫas eš(e)ret šiqil kaspam išaqqal.  
+
+If a muškēnum has struck the cheek of a muškēnum, he will pay out 10 shekels of silver.  
+
+
+§ 205  
+𒋳𒈠 𒀴 𒀀𒉿𒅆 𒇷𒂊𒀉 𒌉 𒀀𒉿𒅆 𒅎𒋫𒄩𒊍  𒌑𒅗𒌦 𒋗 𒄿𒈾-𒀝𒆠𒋢  
+
+šum-ma ÌR a-wi-lim le-e-et DUMU a-wi-lim im-ta-ḫa-aṣ ᵛú-zu-un šu i-na-ak-ki-su  
+
+šumma warad awīlim lēt mār awīlim imtaḫaṣ uzuššu inakkisū.  
+
+If a man’s slave has struck the cheek/side of a member of the awīlum class, his ear will be cut off.  
+
+
+§ 206  
+𒋳𒈠 𒀀𒉿𒈝 𒀀𒉿𒇴 𒄿𒈾 𒊑𒅖𒁀𒁴 𒅎𒋫𒄩𒊍  
+𒈠 𒍣𒅎𒈠𒄠 𒅖𒋫𒅗𒀭 𒋗  
+𒀀𒉿𒈝 𒋗𒌑 𒄿𒈾 𒄿𒁺𒌑 𒆷 𒄠𒄩𒍪 𒄿𒌓  
+𒈠 𒅇 𒀀𒅗 𒄿𒅁𒉺𒀠  
+
+šum-ma a-wi-lum a-wi-lam i-na ri-is-ba-tim im-ta-ḫa-aṣ  
+ma sí-im-ma-am iš-ta-ka-an šu  
+a-wi-lum šu-ú i-na i-du-ú la am-ḫa-ṣú i-tam ??  
+ma ù A.ZU i-ip-pa-al  
+
+If a man has struck a man during a quarrel  
+and inflicted a wound on him,  
+said man will swear “I did not knowingly strike”; ??  
+he will also pay the physician.  
+
+šumma awīlum awīlam ina risbātim imtaḫaṣ.ma simmam ištakaššu, awīlum šū “ina īdû lā amḫaṣu” itamma; ù asâm ippal.  
+
+§ 207  
+𒋳𒈠 𒄿𒈾 𒈠𒄩𒍣 𒋗 𒅎𒌅𒌓  
+𒄿𒌓𒈠  
+𒈠 𒋳𒈠 𒌉 𒀀𒉿𒅆  
+𒈦 𒈠𒈾 𒆬𒌓 𒄿𒊭𒃲  
+
+šum-ma i-na ma-ḫa-ṣí šu im-tu-ut  
+i-tam-ma  
+ma šum-ma DUMU a-wi-lim  
+½ MA.NA KUG.BIR₂ i-ša-qal  
+
+šumma ina maḫāṣīšu imtūt, itammā.ma šumma mār awīlim, mišil manā kaspam išaqqal.  
+
+If in striking him he has killed him,  
+he will take an oath,  
+and if (it was) a member of the awīlum class,  
+he will weigh out one-half mina of silver.  
+
+
+§ 208  
+𒋳𒈠 𒌉 𒈦𒂗𒆕 𒑚 𒈠𒈾 𒆬𒌓 𒄿𒊭𒃲  
+
+šum-ma DUMU MAŠ.EN.GAG ⅓ MA.NA KUG.BIR₂ i-ša-qal  
+
+šumma mār muškēnim, šalšat manā kaspam išaqqal.  
+
+if a member of the muškēnum class, he will weigh out one-third mina of silver.  
+
+
+§ 209  
+𒋳𒈠 𒀀𒉿𒈝 𒌉𒊩 𒀀𒉿𒅆 𒅎𒄩𒊍  
+𒈠 𒊭 𒇷𒅁𒁉 𒊭 𒍑𒋫𒁲 𒅆  
+𒌋 𒂅 𒆬𒌓 𒀀𒈾 𒊭 𒇷𒅁𒁉 𒊭 𒄿𒊭𒃲  
+
+šum-ma a-wi-lum DUMU.MUNUS a-wi-lim im-ḫa-aṣ  
+ma ša li-ib-bi.ša uš-ta-di.ši  
+10 GÍN KUG.BIR₂ a-na ša li-ib-bi.ša i-ša-qal  
+
+If a man struck a man’s daughter  
+and has caused her to have a miscarriage,  
+he will weigh out ten shekels of silver for her foetus [sic].  
+
+šumma awīlum mārat awīlim imḫaṣ.ma ša libbīša uštaddīši, ešret šiqil kaspam ana ša libbīša išaqqal.  
+
+§ 210 :(  
+𒋳𒈠 𒊩 𒅆𒄿 𒅎𒌅𒌓  
+𒌉𒊩 𒍪 𒄿𒁺𒊌𒆪  
+
+šum-ma MUNUS ši-i im-tu-ut DUMU.MUNUS.sú i-du-uk-ku  
+
+šumma sinništum šī imtūt, mārassu idukkū.  
+
+If that woman has died, his daughter will be executed.  
+
+
+§ 211  
+𒋳𒈠 𒌉𒊩 𒈦𒂗𒆕 𒄿𒈾 𒈠𒄩𒍣𒅎 𒊭 𒇷𒅁𒁉 𒊭 𒍑𒋫𒀜𒁲 𒅆 𒄿 𒂅 𒆬𒌓 𒄿𒊭𒃲  
+
+šum-ma DUMU.MUNUS MAŠ.EN.GAG i-na ma-ḫa-ṣí-im ša li-ib-bi.ša uš-ta-ad-di.ši 5 GÍN KUG.BIR₂ i-ša-qal  
+
+šumma mārat muškēnim ina maḫāṣim ša libbīša uštaddīši, ḫamšat šiqil kaspam išaqqal.  
+
+If he has caused the daughter of a commoner to have a miscarriage through striking (her), he will weight out five shekels of silver.  
+
+
+§ 212  
+𒋳𒈠 𒊩 𒅆 𒅎𒌅𒌓 𒈦 𒈠𒈾 𒆬𒌓 𒄿𒊭𒆗  
+
+šum-ma MUNUS ši im-tu-ut ½ ma-na kaspim i-ša-ḳal  
+
+šumma sinništum šî imtūt, l/2 mana kaspam išaqqal.  
+
+If that woman has died, he shall pay half a mana of silver.  
+
+
+§ 213  
+𒋳𒈠 𒊩𒆳 𒀀𒉿𒅆 𒅎𒄩𒊍  
+𒈠 𒊭 𒇷𒅁𒁉 𒊭 𒍑𒋫𒀜𒁲 𒅆  
+𒁹𒁹 𒂅 𒆬𒌓 𒄿𒊭𒆗  
+
+šum-ma amat a-wi-lim im-ḫa-aṣ.ma ša li-ib-bi.ša uš-ta-ad-di.ši II šiḳil kaspim i-ša-ḳal  
+
+šumma amat awīlim imḫaṣma ša libbiša uštaddīši, 2 šiqil kaspam išaqqal.  
+
+If he has struck a man's slave-girl and made her lose her unborn child, he shall pay two shekels of silver.  
+
+
+§ 214  
+𒋳𒈠 𒊩𒆳 𒅆𒄿 𒅎𒌅𒌓 𒑚 𒈠𒈾 𒆬𒌓 𒄿𒊭𒆗  
+
+šum-ma amtum ši-i im-tu-ut ⅓ ma-na kaspim i-ša-ḳal  
+
+šumma amtum šî imtūt, ⅓ mana kaspam išaqqal.  
+
+If that slave-girl has died, he shall pay a third of a mana of silver.  
+
+
+§ 215  
+𒋳𒈠 𒀀𒅗 𒀀𒉿𒇴 𒍣𒅎𒈠𒄠 𒆏𒌓 𒄿𒈾 𒄈𒉌 𒌓𒊕𒁇 𒄿𒁍𒍑  
+𒈠 𒀀𒉿𒇴 𒌒𒋫𒀠𒇷𒀉  
+𒅇𒇻 𒈾𒆏𒋾 𒀀𒉿𒅆 𒄿𒈾 𒄈𒉌 𒌓𒊕𒁇 𒅁𒋼  
+𒈠 𒄿𒅔 𒀀𒉿𒅆 𒌒𒋫𒀠𒇷𒀉  
+𒌋 𒂅 𒆬𒌓 𒄿𒇷𒄀  
+
+šum-ma A.ZU a-wi-lam sí-im-ma-am kab-tam i-na GÍR.NI ZABAR i-pu-uš.ma a-wi-lam ub-ta-al-li-iṭ  
+ù-lu na-kap-ti a-wi-lim i-na GÍR.NI ZABAR ᵒip-te  
+ma iʸin a-wi-lim ub-ta-al-li-iṭ  
+10 GÍN KUG.BIR₂ i-le-qé  
+
+If a physician treated a man for a serious wound with a bronze lancet,  
+and has saved the man,  
+or else opened a man’s temple with a bronze lancet,  
+and has saved the man’s eye,  
+he will receive ten shekels of silver.  
+
+šumma asûm awīlam simmam kabtam ina karzil siparrim īpuš.ma awīlam ubtalliṭ ū lū nakkapti awīlim ina karzil siparrim iptē.ma īn awīlim ubtalliṭ, eš(e)ret šiqil kaspam ileqqe.  
+
+
+
+§ 216  
+𒋳𒈠 𒌉 𒈦𒂗𒆕 𒄿 𒂅 𒆬𒌓 𒄿𒇷𒄀  
+
+šum-ma DUMU MAŠ.EN.GAG 5 GÍN KUG.BIR₂ i-le-qé  
+
+šumma mār muškēnim, ḫamšat šiqil kaspam ileqqe.  
+
+If (it is) a member of the muškēnum class, he will receive five shekels of silver.  
+
+
+§ 217  
+𒋳𒈠 𒀴 𒀀𒉿𒅆 𒁁𒂖 𒀴 𒀀𒈾 𒀀𒅗 𒈫 𒂅 𒆬𒌓 𒄿𒈾-𒀜𒁲𒅔  
+
+šum-ma ÌR a-wi-lim be-el ÌR a-na A.ZU 2 GÍN KUG.BIR₂ i-na-ad-di-in  
+
+šumma warad awīlim, bēl wardim ana asîm šinā šiqil kaspam inaddin.  
+
+If (it is) a man’s slave, the slave’s owner will give the physician two shekels of silver.  
+
+
+§ 218  
+𒋳𒈠 𒀀𒅗 𒀀𒉿𒇴 𒍣𒅎𒈠𒄠 𒆏𒌓 𒄿𒈾 𒄈𒉌 𒌓𒊕𒁇 𒄿𒁍𒍑  
+𒈠 𒀀𒉿𒇴 𒍑𒋫𒈪𒀉  
+𒅇𒇻 𒈾𒆏(𒀉)𒋾 𒀀𒉿𒅆 𒄿𒈾 𒄈𒉌 𒌓𒊕𒁇 𒅁𒋼  
+𒈠 𒄿𒅔 𒀀𒉿𒅆 𒄴𒋰𒁉𒀉  
+𒈩 𒋗 𒄿𒈾-𒆠𒋢  
+
+šum-ma A.ZU a-wi-lam sí-im-ma-am kab-tam i-na GÍR.NI ZABAR i-pu-uš  
+ma a-wi-lam uš-ta-mi-it  
+ù-lu na-kap!(ID)-ti a-wi-lim i-na GÍR.NI ZABAR ip-te  
+ma i-in a-wi-lim úḫ-tap-pí-id  
+ritta(KIŠIB) šu i-na-ki-su  
+
+If a physician treated a serious wound with a bronze lancet  
+and has killed the man,  
+or has opened a man’s temple with a bronze lancet  
+and blinded the man,  
+his hand will be cut off.  
+
+šumma asûm simmam kabtam ina karzil siparrim īpuš.ma awīlam uštamīt ū lū nakkapti awīlim ina karzil siparrim iptē.ma īn awīlim uḫtappid rittašu inakkisū.  
+
+
+
+§ 219  
+𒋳𒈠 𒀀𒅗 𒍣𒈠𒄠 𒆏𒌓 𒀴 𒈦𒂗𒆕 𒄿𒈾 𒄈𒉌 𒌓𒊕𒁇 𒄿𒁍𒍑  
+𒈠 𒍑𒋫𒈪𒀉 𒀴 𒆠𒈠 𒀴 𒄿𒊑𒀊  
+
+šum-ma A.ZU sí-ma-am kab-tam ÌR MAŠ.EN.GAG i-na GÍR.NI ZABAR i-pu-uš  
+ma uš-ta-mi-it  
+ÌR ki.ma ÌR i-ri-ab  
+
+If a physician treated a slave or a commoner for a serious wound with a bronze lancet  
+and killed (him),  
+he will repay slave for slave.  
+
+šumma asûm simmam kabtam wardam muškēnam ina karzil siparrim īpuš.ma uštamīt, wardam kīma wardim irīab.  
+
+
+
+§ 220  
+𒋳𒈠 𒈾𒆏𒋫 𒋗 𒄿𒈾 𒄈𒉌 𒌓𒊕𒁇 𒅁𒋼  
+𒈠 𒄿𒅔 𒋗 𒄴𒋰𒀉(𒁕)  
+𒆬𒌓 𒈪𒀧 𒉛 𒋗 𒄿𒊭𒃲  
+
+šum-ma na-kap-ta šu i-na GÍR.NI ZABAR ip-te  
+ma i-in šu úḫ-tap--id!(DA)  
+KUG.BIR₂ mi-ši-il ŠÁM šu i-ša-qal  
+
+If he opened his temple with a bronze lancet  
+and has blinded him,  
+he will pay out half his value. (?)  
+
+šumma nakkaptašu ina karzil siparrim iptē.ma īššu uḫtappid, kaspam mišil šīmīšu išaqqal.  
+
+§ 221  
+𒋳𒈠 𒀀𒅗 𒄊𒉻𒁺 𒀀𒉿𒅆 𒊺𒁉𒅕𒌓 𒍑𒋫𒇷𒅎  
+𒅇𒇻 𒊺𒅕?𒉆 𒈥𒅕𒄠 𒌒𒋫𒀠𒇷𒀉  
+𒁁𒂖 𒍣𒅎𒈪𒅎 𒀀𒈾 𒀀𒅗 𒄿 𒂅 𒆬𒌓 𒄿𒈾-𒀜𒁲𒅔  
+
+šum-ma A.ZU GÌR.PAD.DU a-wi-lim še-bé-er-tam uš-ta-li-im  
+ù-lu še-er-ʾa4-nam mar-ṣa-am ʰub-ta-al-li-iṭ  
+be-el si20(ṢI)-im-mi-im a-na A.ZU 5 GÍN KUG.BIR₂ i-na-ad-di-in  
+
+šumma asûm eṣemti awīlim šebertam uštallim ū lū šerʾānam marṣam ubtalliṭ, bēl simmim ana asîm ḫamšat šiqil kaspam inaddin.  
+
+If a physician has repaired a man’s broken bone  
+or has healed a sore tendon,  
+the patient (lit., “owner of the wound”) will give the physician five shekels of silver.  
+
+
+§ 222  
+𒋳𒈠 𒌉 𒈦𒂗𒆕 𒁹𒁹𒁹 𒂅 𒆬𒌓 𒄿𒈾-𒀜𒁲𒅔  
+
+šum-ma DUMU MAŠ.EN.KAK III šiḳil kaspim i-na-ad-di-in  
+
+šumma mār muškēnim, 3 šiqil kaspam inaddin.  
+
+If it was a working man's son he shall pay three shekels of silver.  
+
+
+§ 223  
+𒋳𒈠 𒀴 𒀀𒉿𒅆 𒁁𒂖 𒀴 𒀀𒈾 𒀀𒅗 𒁹𒁹 𒂅 𒆬𒌓 𒄿𒈾-𒀜𒁲𒅔  
+
+šum-ma IR3 a-wi-lim be-el IR3 a-na A.ZU II šiḳil kaspim i-na-ad-di-in  
+
+šumma warad awīlim, bēl wardim ana asîm 2 šiqil kaspam inaddin.  
+
+If it was a man's slave, the slave's owner shall pay the doctor two shekels of silver.  
+
+
+§ 224  
+𒋳𒈠 𒀀𒅗 𒄞 𒅇𒇻 𒀲  
+𒇻 𒄞 𒅇𒇻 𒀲 𒀋𒅎𒈠𒄠 𒆏𒌓 𒄿𒁍𒍑  
+𒈠 𒌒𒋫𒀠𒇷𒀉 𒁁𒂖 𒄞 𒅇𒇻 𒀲 𒅆𒐋𒅅 𒆬𒌓 𒀀𒈾 𒀀𒅗 𒀉 𒋗 𒄿𒈾-𒀜𒁲𒅔  
+
+šum-ma A.ZU GUD ù-lu ANŠE  
+lu GUD ù-lu ANŠE si20?-im-ma-am kab-tam i-pu-uš  
+ma ub-ta-al-li-iṭ  
+be-el GUD ù-lu ANŠE IGI.6.GÁL KUG.BIR₂ a-na A.ZU Á šu i-na-ad-di-in  
+
+šumma asi alpim ū lū imērim lū alpam ū lū imēram simmam kabtam īpuš.ma ubtalliṭ, bēl alpim ū lū imērim šuduš/šeššat kaspam ana asîm idīšu inaddin.  
+
+If an ox or donkey physician  
+treated either an ox or a donkey for a serious wound  
+and has healed (it),  
+the owner of the ox or donkey will give the physician one-sixth (shekel) silver as his wages.  
+
+
+§ 225  
+𒋳𒈠 𒄞 𒅇𒇻 𒀲 𒍣𒅎𒈠𒄠 𒆏𒌓 𒄿𒁍𒍑  
+𒈠 𒍑𒋫𒈪𒀉 𒅆𒐘(𒄿)𒅅 𒉛 𒋗 𒀀𒈾 𒁁𒂖 𒄞 𒅇𒇻 𒀲 𒄿𒈾-𒀜𒁲𒅔  
+
+šum-ma GUD ù-lu ANŠE sí-im-ma-am kab-tam i-pu-uš.ma uš-ta-mi-it IGI.4(? 5?).GÁL ŠÁM šu a-na be-el GUD ù-lu ANŠE i-na-ad-di-in  
+
+šumma alpam ū lū imēram simmam kabtam īpuš.ma uštamīt, rebiat? (ḫamšat?) šīmīšu ana bēl alpim ū lū imērim inaddin.  
+
+If he treated either an ox or a donkey for a serious wound and has killed (it), he will give the owner of the ox or donkey one-fourth? (-fifth?) of its value.  
+
+
+§ 226 G--  
+𒋳𒈠 𒋗𒄿 𒁀𒈝 𒁁𒂖 𒀴 𒀊𒁍𒋾 𒀴 𒆷 𒊺𒂊𒅎 𒌑𒃲𒇷𒅁  
+𒈩𒇲 𒋗𒄿 𒋗𒀀𒋾 𒄿𒈾-𒀝𒆠𒋢  
+
+šum-ma ŠU.I ba-lum be-el ÌR   ab-bu-ti ÌR la še-e-em   ú-gal-li-ib  
+ritti(KIŠIB.LÁ) gallābim(ŠU.I) šu-a-ti i-na-ak-ki-su  
+
+šumma gallābum balum bēl wardim abbutti wardim lā šêm ugallib, ritti gallābim šuāti inakkisū.  
+
+If a barber shaved the hair of a slave that was not his without the slave-owner’s permission, that barber’s hand will be cut off.  
+
+
+§ 227 PUNS?  
+𒋳𒈠 𒀀𒉿𒈝 𒋗𒄿 𒄿𒁕𒊍  
+𒈠 𒀊𒁍𒋾 𒀴 𒆷 𒊺𒂊𒅎 𒊌𒁕𒀠𒇷𒅁  
+𒀀𒉿𒇴 𒋗𒀀𒋾 𒄿𒁺𒊌𒆪𒋗  
+𒈠 𒄿𒈾 𒆍 𒋗 𒄿𒄩𒀠𒆷𒇻 𒋗  
+𒋗𒄿 𒄿𒈾 𒄿𒁺𒌑 𒆷 𒌑𒃲𒇷𒁍 𒄿𒌓𒈠  
+𒈠 𒌑𒋫𒀸𒊬  
+
+šum-ma a-wi-lum ŠU.I ᵛi-da-aṣ  
+ma ab-bu-ti ÌR la še-e-em ug-da-al-li-ib  
+a-wi-lam šu-a-ti i-du-uk-ku-šu  
+ma i-na KÁᵗ šu i-ḫa-al-la-lu šu (𒋗𒄿 pun!)  
+ŠU.I i-na ᵛi-du-ú la ú-gal-li-bu i-tam-ma  
+ma ú-ta-aš-šar  
+
+šumma awīlum gallābam idâṣ.ma abbutti wardim lā šêm ugdallib, awīlam šuāti idukkūšū.ma ina bābīšu iḫallalūšu; gallābum “ina īdû lā ugallibu” itammā.ma ūtaššar.  
+
+If a man deceived a barber  
+and he has shaved the hair-style of a slave that is not his,  
+that man will be killed •abducted  
+and hung on his gate;  
+the barber will swear “I did not knowingly shave”  
+and be released.  
+
+
+§ 228  
+𒋳𒈠 𒁶 𒂍 𒀀𒈾 𒀀𒉿𒅆 𒄿𒁍𒍑 𒈠 𒌑𒊭𒀝𒇷𒀧 𒋳  
+𒀀𒈾 𒑰 𒊬 𒂍 𒈫 𒂅 𒆬𒌓 𒀀𒈾 𒆠𒅖𒋾 𒋗 𒄿𒈾 𒀜𒁲𒅖 𒋳  
+
+šum-ma ŠITIM É a-na a-wi-lim i-pu-uš ma ú-ša-ak-li-il.šum  
+a-na 1 mūšar(SAR) É 2 GÍN KUG.BIR₂ a-na qí-iš-ti šu i-na-ad-di-iš-šum  
+
+šumma itinnum bītam ana awīlim īpuš.ma ušaklilšum,  
+ana ištēn mūšar bītim šinā šiqil kaspam ana qīštīšu inaddiššum.  
+
+If a house builder built a house for a man and finished it,  
+he will give as his fee two shekels of silver for each mūšarum of the house.  
+
+
+§ 229  
+𒋳𒈠 𒁶 𒀀𒈾 𒀀𒉿𒅆 𒂍 𒄿𒁍𒍑  
+𒈠 𒅆𒁉𒅕 𒋗 𒆷 𒌑𒆗𒉌𒅔  
+𒈠 𒂍 𒄿𒁍 𒋗 𒅎𒆪(𒇻)𒌓  
+𒈠 𒁁𒂖 𒂍 𒍑𒋫 𒈪𒀉  
+𒁶 𒋗𒌑 𒀉𒁕𒀝  
+
+šum-ma ŠITIM a-na a-wi-lim É i-pu-uš  
+ma ši-pí-ir šu la ú-dan-ni-in  
+ma É i-pu šu im-qú!(LU)-ut  
+ma be-el É uš-ta-mi-it  
+ŠITIM šu-ú id-da-ak  
+
+If a house builder built a house for a man  
+but did not secure/fortify his work  
+so that the house he built collapsed  
+and caused the death of the house owner,  
+that house builder will be executed.  
+
+šumma itinnum ana awīlim bītam īpuš.ma šipiršu lā udannim.ma bīt īpušu imqut.ma bēl bītim uštamīt, itinnum šū iddâk.  
+
+
+§ 230  
+𒋳𒈠 𒌉 𒁁𒂖 𒂍 𒍑𒋫𒈪𒀉 𒌉 𒁶 𒋗𒀀𒋾 𒄿𒁺𒊌𒆪  
+
+šum-ma DUMU be-el E2 uš-ta-mi-it DUMU bânîm šu-a-ti i-du-uk-ku  
+
+šumma mār bēl bītim uštamīt, mār itinnim šuāti idukkū.  
+
+If it has caused the death of the son of the owner of the house, they shall kill that builder's son.  
+
+
+§ 231  
+𒋳𒈠 𒀴 𒁁𒂖 𒂍 𒍑𒋫𒈪𒀉 𒀴 𒆠𒈠 𒀴 𒀀𒈾 𒁁𒂖 𒂍 𒄿𒈾-𒀜𒁲𒅔  
+
+šum-ma ÌR be-el E2 uš-ta-mi-it ÌR ki.ma ÌR a-na be-el E2 i-na-ad-di-in  
+
+šumma warad bēl bītim uštamīt, wardam kīma wardim ana bēl bītim inaddin.  
+
+If it has caused the death of a slave of the owner of the house, he shall give a slave for the slave to the owner of the house.  
+
+
+§ 232  
+𒋳𒈠 𒊭𒂵 𒄴𒋫𒀠𒇷𒅅  
+𒈪𒅎𒈠 𒊭 𒌋𒄬𒇷𒆪 𒄿𒊑𒀊  
+𒅇 𒀸𒋳 𒂍 𒄿𒁍 𒋗 𒆷 𒌋𒆗𒉌𒉡 𒈠 𒅎𒆪𒌅  
+𒄿𒈾 𒊭𒂵 𒊏𒈠𒉌 𒋗 𒂍 𒅎𒆪𒌅 𒄿𒅁𒁉𒌍  
+
+šum-ma ŠA.GA uḫ-ta-al-li-iḳ  
+mi-im.ma ša u2-ḫal-li-ḳu i-ri-ab  
+ù aš.šum bîtam i-bu šu la u2-dan-ni-nu.ma im-ku-tu  
+i-na ŠA.GA ra-ma-ni šu bîtam im-ku-tu i-ib-bi-eš  
+
+šumma makkūram uḫtalliq mimma ša uḫalliqu iriab. u, aššum bīt īpušu la udanninuma imqutu, ina makkūr ramanišu bīt imqutu ippeš.  
+
+If he has destroyed possessions,  
+he shall make recompense for whatever he destroyed.  
+Moreover, since the house he had built collapsed because he had not made it strong enough,  
+he shall rebuild the house which collapsed from his own resources.  
+
+
+§ 233  
+𒋳𒈠 𒁶 𒂍 𒀀𒈾 𒀀𒉿𒅆 𒄿𒁍𒍑  
+𒈠 𒅆𒁉𒅕 𒋗 𒆷 𒍑𒋼𒄑𒁉  
+𒈠 𒂍𒋞 𒅅𒌅𒌒  
+𒁶 𒋗𒌑 𒄿𒈾 𒆬𒌓 𒊏𒈠𒉌 𒋗 𒂍𒋞 𒋗𒀀𒋾 𒌑𒆗𒈾𒀭  
+
+šum-ma ŠITIM É a-na a-wi-lim i-pu-uš  
+ma ši-pí-ir šu la uš-te-eṣ-bi  
+ma É.GAR8 iq-tu-up  
+ŠITIM šu-ú i-na KUG.BIR₂ ra-ma-ni šu É.GAR8 šu-a-ti ú-dan-na-an  
+
+If a house builder built a house for a man  
+but did not do his work properly  
+so that the wall buckled,  
+said house-builder with his own silver will reinforce that wall .  
+
+šumma itinnum bītam ana awīlim īpuš.ma šipiršu lā ušteṣbī.ma igārum iqtūp, itinnum šū ina kasap ramānīšu igāram šuāti udannan.  
+
+§ 234  
+𒋳𒈠 𒈣𒁶𒁶 𒄑𒈣 𒐕 𒄥 𒀀𒈾 𒀀𒉿𒅆 𒅁𒄭  
+𒁹𒁹 𒂅 𒆬𒌓 𒀀𒈾 𒆠𒅖𒋾 𒋗 𒄿𒈾-𒀜𒁲𒅖 𒋳  
+
+šum-ma MA₂-GIM-GIM iz-MA₂ 60 GUR a-na a-wi-lim ip-ḫi  
+II šiḳil kaspim a-na ḳi-iš-ti šu i-na-ad-di-iš-šum  
+
+If a boat-builder has caulked a boat of 60 kur capacity for a man,  
+he shall give him two shekel of silver as his fee.  
+
+šumma malāḫum elep 60 kur ana awīlim ipḫe,  
+2 šiqil kaspam ana qīštišu inaddiššum.  
+
+
+§ 235  
+𒋳𒈠 𒈣𒁶𒁶 𒄑𒈣 𒀀𒈾 𒀀𒉿𒅆 𒅁𒄭  
+𒈠 𒅆𒁉𒅕 𒋗 𒆷 𒌑𒋺𒆠𒀧  
+𒈠 𒄿𒈾 𒊭𒀜𒁴𒈠 𒋗𒀀𒋾 𒄑𒈣 𒅆𒄿 𒄑𒍝𒁖  
+𒄭𒁲𒌓 𒅕𒋫 𒅆  
+𒈣𒁶𒁶 𒄑𒈣 𒋗𒀀𒋾 𒄿𒈾-𒃼  
+𒈠 𒄿 𒈾 𒊭𒂵 𒊏𒈠𒉌 𒋗 𒌑𒆗𒈾𒀭  
+𒈠 𒄑𒈣 𒆗𒈾𒌓 𒀀𒈾 𒁁𒂖 𒄑𒈣 𒄿𒈾-𒀜𒁲𒅔  
+
+šum-ma MA₂-GIM-GIM iz-MA₂ a-na a-wi-lim ip-ḫi  
+ma ši-bi-ir šu la u2-tak-ki-il  
+ma i-na ša-at-tim.ma šu-a-ti iz-MA₂ ši-i iz-za-par  
+ḫi-di-tam ir-ta ši  
+MA₂-GIM-GIM iz-MA₂ šu-a-ti i-na-ḳar  
+ma i-na ŠA.GA ra-ma-ni šu u2-dan-na-an  
+ma iz-MA₂ dan-na-tam a-na be-el iz-MA₂ i-na-ad-di-in  
+
+If a boat-builder has caulked a boat for a man  
+but has not done it properly  
+and in the same year the boat begins to leak  
+and shows a defect,  
+the boat-builder shall repair that boat  
+and reinforce it at his own expense,  
+and give the reinforced boat to the owner of the boat.  
+
+šumma malāḫum eleppam ana awīlim ipḫēma šipiršu la utakkilma ina šattimma šuāti eleppum šî iṣṣabar, ḫiṭītam irtaši. malāḫum eleppam šuāti inaqqarma ina makkūr ramanišu udannanma eleppam dannatam ana bēl eleppim inaddin.  
+
+
+
+§ 236  
+𒋳𒈠 𒀀𒉿𒈝 𒄑𒈣 𒋗 𒀀𒈾 𒈣𒁶𒁶 𒀀𒈾 𒅅𒊑𒅎 𒀉𒁲𒅔  
+𒈠 𒈣𒁶𒁶 𒄿𒄀𒈠 𒄑𒈣 𒌓𒋼𒁉 𒅇𒇻 𒄴𒋫𒀠𒇷𒅅  
+𒈣𒁶𒁶 𒄑𒈣 𒀀𒈾 𒁁𒂖 𒄑𒈣 𒄿𒊑𒀀𒀊  
+
+šum-ma a-wi-lum iz-MA₂ šu a-na MA₂-GIM-GIM a-na ig-ri-im id-di-in  
+ma MA₂-GIM-GIM i-gi ma iz-MA₂ ut-te-bi  
+ù-lu uḫ-ta-al-li-iḳ  
+MA₂-GIM-GIM iz-MA₂ a-na be-el iz-MA₂ i-ri-a-ab  
+
+If a man has given his boat to a boatman for hire  
+and the boatman is careless and sinks the boat  
+or loses it altogether,  
+the boatman shall repay the owner of the boat with another boat.  
+
+šumma awīlum eleppašu ana malāḫim ana igrim iddinma malāḫum īgīma eleppam uṭṭebbi ù-lu uḫtalliq, malāḫum eleppam ana bēl eleppim iriab.  
+
+
+
+§ 237  
+𒋳𒈠 𒀀𒉿𒈝 𒈣𒁶𒁶 𒅇 𒄑𒈣 𒄿𒄥  
+𒈠 𒊺 𒋠 𒉌 𒄑𒅗𒈝 𒅇 𒈪𒅎𒈠 𒋳 𒋗 𒊭 𒍣𒉏 𒄿𒍣𒂗 𒅆  
+𒈣𒁶𒁶 𒋗𒌑 𒄿𒄀  
+ 𒈠  
+𒄑𒈣 𒌓𒋼𒅁𒁉 𒅇 𒊭 𒇷𒅁𒁉 𒊭 𒄴𒋫𒀠𒇷𒅅  
+𒈣𒁶𒁶 𒄑𒈣 𒊭 𒌑𒋼𒅁𒁍  
+𒌑𒅇 𒈪𒅎𒈠 𒊭 𒄿𒈾 𒇷𒅁𒁉 𒊭 𒌑𒄬𒇷𒆪 𒄿𒊑𒀀𒀊  
+
+šum-ma a-wi-lum MA₂-GIM-GIM ù iz-MA₂ i-gur  
+ma še SÍG NI suluppam ù mi-im.ma šum šu ša ṣi-nim i-ṣi-en.ši MA₂-GIM-GIM šu-u2 i-gi.ma iz-MA₂ ut-te-ib-bi ù ša li-ib-bi.ša uḫ-ta-al-li-iḳ MA₂-GIM-GIM iz-MA₂ ša u2-te-ib-bu-u ù mi-im.ma ša i-na li-ib-bi.ša u2-ḫal-li-ḳu i-ri-a-ab  
+
+If a man has hired a boatman or a boat  
+and has stowed it with grain, wool, oil, dates or some other cargo,  
+but that boatman has been careless  
+and has sunk the boat  
+and completely lost what was in it,  
+the boatman shall make repayment for the boat that he sank  
+and for whatever was in it that he lost.  
+
+šumma awīlum malāḫam ù eleppam īgurma šeʾam šipātim šamnam suluppī ù mimma šumšu ša ṣênim iṣēnši malāḫum šû īgīma eleppam uṭṭebbi ù ša libbiša uḫtalliq, malāḫum eleppam ša uṭebbû ù mimma ša ina libbiša uḫalliqu iriab.  
+
+
+
+§ 238  
+𒋳𒈠 𒈣𒁺𒁺 𒄑𒈣 𒀀𒉿𒅆 𒌑𒋼𒅁𒁉  
+𒈠 𒍑𒋼𒇷𒀀𒀸 𒅆  
+𒆬𒌓 𒈪𒅆𒀧 𒉛 𒊭 𒄿𒈾-𒀜𒁲𒅔  
+
+šum-ma malāḫum(MÁ.LAḪ5) giš.MÁ a-wi-lim ú-ṭe4-eb-bi  
+ma uš-te-li-a-aš.ši  
+KUG.BIR₂ mi-ši-il ŠÁM.ša i-na-ad-di-in  
+
+šumma malāḫum elep awīlim uṭebbī.ma uštēliašši, kaspam/kasap mišil šīmīša inaddin.  
+
+If a sailor sank a man’s boat,  
+but has refloated it (lit., has brought it up),  
+he will give half its value in silver.  
+
+
+§ 239  
+𒋳𒈠 𒀀𒉿𒈝 𒈣𒁶𒁶 𒄿𒄥 𒐋 𒊺 𒄥 𒄿𒈾 𒊭𒈾𒀜 𒄿𒈾-𒀜𒁲𒅖 𒋳  
+
+šum-ma a-wi-|lum| MA₂-GIM-GIM |i-gur| 6 |ŠE.GUR| i-na ša-na|-at| i-na-ad-|di|-iš-|šum|  
+
+šumma awīlum malāḫam [īgur], 6 [kur šeʾam] ina šanat inaddiššum.  
+
+If a man has hired a boatman he shall pay him six kur of grain a year.  
+
+
+§ 240  
+𒋳𒈠 𒄑𒈣 𒊭 𒈠𒄭𒅕𒁴  
+𒄑𒈣 𒊭 𒈬𒊌𒄀𒂖𒁉𒁴 𒅎𒄩𒊍  
+𒈠 𒌓𒋼𒅁𒁉 𒁁𒂖 𒄑𒈣 𒊭 𒄑𒈣 𒋗 𒋼𒁉𒀀𒀜 𒈪𒅎𒈠 𒊭 𒄿𒈾 𒄑𒈣 𒋗 𒄬𒆪 𒄿𒈾 𒈠𒄯 𒄿𒅆 𒌑𒁀𒅈𒈠 𒊭 𒈠𒄭𒅕𒁴 𒊭 𒄑𒈣 𒊭 𒈬𒊌𒄀𒂖𒁉𒁴 𒌑𒋼𒅁𒁍𒌑  
+𒄑𒈣 𒋗 𒅇 𒈪𒅎𒈠 𒋗 𒄬𒂵𒄠 𒄿𒊑𒀀𒀊 𒋳  
+
+šum-ma giš.MÁ ša ma-ḫi-ir-tim giš.MÁ ša mu-uq-qé-el-pí-tim im-ḫa-aṣ.ma uṭ-ṭe4-eb-bi  
+
+be-el giš.MÁ ša giš.MÁ šu ṭe4-bi-a-at mi-im.ma ša i-na giš.MÁ šu ḫal-qú i-na ma-ḫar i-lim ú-ba-ar.ma ša ma-ḫi-ir-tim ša giš.MÁ ša mu-uq-qé-el-pí-tim ú-ṭe4-eb-bu-ú giš.MÁ šu ù mi-im.ma šu ḫal-qá-am i-ri-a-ab-šum  
+
+If the boat of an upstream skipper struck  
+and has sunk the boat of a downstream skipper,  
+the owner of the boat whose boat is sunk will establish before god whatever was lost in his boat  
+and the upstream skipper who sank the boat of the downstream skipper will repay him his boat and his lost property.  
+
+šumma [elep] ša māḫirtim elep ša muqqelpītim imḫaṣ.ma uṭṭebbi, bēl eleppim ša eleppašu ṭebiat mimma ša ina eleppīšu ḫalqu ina maḫar ilim ubār.ma ša māḫirtim ša elep ša muqqelpītim uṭebbû eleppašu ù mimmâšu ḫalqam irīabšum.  
+
+
+
+§ 241  
+𒋳𒈠 𒀀𒉿𒈝 𒄞 𒀀𒈾 𒉌𒁍𒁴 𒀉𒋼𒁉  
+𒑚 𒈠𒈾 𒆬𒌓 𒄿𒊭𒆗  
+
+šum-ma a-wi-lum alpam a-na ni-bu-tim it-te-bi ⅓ ma-na kaspim i-ša-ḳal  
+
+šumma awīlum alpam ana nipûtim ittepe ⅓ mana kaspam išaqqal.  
+
+If a man has taken an ox as security, he shall pay a third of a mana of silver.  
+
+
+§ 242  
+𒋳𒈠 𒀀𒉿𒈝 𒀀𒈾 𒈬 𒁹 𒄿𒄥  
+𒀉 𒄞𒁕𒌨𒊏 𒐘 𒊺𒄥  
+𒀉 𒄞𒌓𒀖𒊕 𒁹𒁹𒁹 𒊺𒄥  
+𒀀𒈾 𒁁𒇷 𒋗 𒄿𒈾-𒀜𒁲𒅔  
+
+šum-ma a-wi-lum a-na šattim I i-gur  
+ID GUD.DA.UR.RA 4 ŠE.GUR  
+ID GUD.UD.LID.SAG III ŠE.GUR  
+a-na be-li šu i-na-ad-di-in  
+
+(242/3) šumma awīlum alpam ana šattim ištiat īgur, idī alpim ša warka 4 kur seʾam,† idī alpim ša qabla 3 kur šeʾam, ana bēlišu inaddin. [† Footnote n. 346: "L242 was thought to end here, but it is better to run on the text and treat L243 together with it."]  
+
+If a man has hired an ox for one year,  
+he shall pay for a rear-ox of four kur of grain,  
+and the charges for a lead-ox three kur of grain  
+to its owner the charges  
+
+§ 243  
+Artifact destroyed  
+
+
+§ 244  
+𒋳𒈠 𒀀𒉿𒈝 𒄞 𒌉𒄊 𒄿𒄥  
+𒈠 𒄿𒈾 𒍣𒊑𒅎 𒌨𒈤 𒀉𒁺𒊌 𒋗  
+𒀀𒈾 𒁁𒇷 𒋗𒈠  
+
+šum-ma a-wi-lum alpam imêram i-gur  
+ma i-na ṣi-ri-im UR.MAH id-du-uk šu  
+a-na be-li šu-ma  
+
+šumma awīlum alpam imēram īgurma ina ṣērim nēšum iddūkšu, ana bēlišuma.  
+
+If a man has hired an ox or a donkey  
+and a lion has killed it in the open country,  
+it is the owner's responsibility.  
+
+
+§ 245 poetic?  
+𒋳𒈠 𒀀𒉿𒈝 𒄞 𒄿𒄥  
+𒈠 𒄿𒈾 𒈨𒄖𒁴 𒅇𒇻 𒄿𒈾 𒈠𒄩𒍣𒅎 𒍑𒋫𒈪𒀉  
+𒄞 𒆠𒈠 𒄞 𒀀𒈾 𒁁𒂖 𒄞 𒄿𒊑𒀀𒀊  
+
+šum-ma a-wi-lum GUD i-gur  
+ma i-na me-gu-tim ù-lu i-na ma-ḫa-ṣí-im uš-ta-mi-it  
+GUD ki.ma GUD a-na be-el GUD i-ri-a-ab  
+
+If a man rented an ox  
+and through negligence or through hitting (it) caused its death,  
+he will pay back ox for ox to the owner of the ox.  
+
+šumma awīlum alpam īgurma ina mēgûtim ū lū ina maḫāṣim uštamīt, alpam kīma alpim ana bēl alpim irīab.  
+
+
+
+§ 246  
+𒋳𒈠 𒀀𒉿𒈝 𒄞 𒄿𒄥  
+𒈠 𒄊 𒋗 𒅖𒋼𒁉𒅕  
+𒅇𒇻 𒆷𒁉𒀀𒀭 𒋗 𒀉𒋫𒆠𒅖  
+𒄞 𒆠𒈠 𒄞 𒀀𒈾 𒁁𒂖 𒄞 𒄿𒊑𒀀𒀊  
+
+šum-ma a-wi-lum GUD i-gur  
+ma šēp(GÌR) šu iš-te-bé-er  
+ù-lu la-bi-a-an šu it-ta-ki-is  
+GUD ki.ma GUD a-na be-el GUD i-ri-a-ab  
+
+If a man rented an ox  
+and has broken its foot  
+or has cut its neck tendon,  
+he will repay ox for ox to the owner of the ox.  
+
+šumma awīlum alpam īgur.ma šēpšu išteber ū lū labiāššu ittakis, alpam kīma alpim ana bēl alpim irīab.  
+
+
+
+§ 247  
+𒋳𒈠 𒀀𒉿𒈝 𒄞 𒄿𒄥  
+𒈠 𒅆 𒋗 𒄴𒋰𒀉  
+𒆬𒌓 𒈪𒅆𒀧 𒉛 𒋗 𒀀𒈾 𒁁𒂖 𒄞 𒄿𒈾-𒀜𒁲𒅔  
+
+šum-ma a-wi-lum GUD i-gur  
+ma IGI šu úḫ-tap--id  
+KUG.BIR₂ mi-ši-il ŠÁM šu a-na be-el GUD i-na-ad-di-in  
+
+If a man hired an ox  
+and has blinded its eye,  
+he will give the owner of the ox silver (equal to) half its value.  
+
+šumma awīlum alpam īgur.ma īššu uḫtappid kaspam mišil šīmīšu ana bēl alpim inaddin.  
+
+
+§ 248 RARE SIGNS  
+
+šum-ma a-wi-lum alpam i-gur.ma ḳar-ni šu iš-bi-ir zibba-zu it-ta-ki-is ù-lu šêr pasutti šu it-ta-sa-ak kaspi IGI.4.GAL šîmi šu i-na-ad-di-in  
+
+šumma awīlum alpam īgurma qaranšu išbir zibbassu ittakis ù-lu šašallašu ittasak, kaspam 1/4(?) sīmišu inaddin.  
+
+If a man has hired an ox and broken its horn, or cut off its tail, or torn its flesh, he shall pay a quarter of its value in silver.  
+
+
+§ 249  
+𒋳𒈠 𒀀𒉿𒈝 𒄞 𒄿𒄥  
+𒈠 𒄿𒈝 𒅎𒄩𒍪 𒈠 𒅎𒌅𒌓  
+𒀀𒉿𒈝 𒊭 𒄞 𒄿𒄖𒊒 𒉌𒅖 𒄿𒅆 𒄿𒍝𒋼𒀀 𒈠 𒌑𒋫𒀸𒊬  
+
+šum-ma a-wi-lum GUD i-gur  
+ma i-lum im-ḫa.sú ma im-tu-ut  
+a-wi-lum ša GUD i-gu-ru ni-iš i-lim i-za-kar.ma ú-ta-aš-šar  
+
+If a man rented an ox,  
+and a god struck it and it has died,  
+the man who rented the ox will swear by a god and be released.  
+
+šumma awīlum alpam īgur  
+ma ilum imḫassū ma imtūt,  
+awīlum ša alpam īguru nīš ilim izakkar.ma ūtaššar.  
+
+
+
+§ 250  
+𒋳𒈠 𒄞 (𒋢) 𒍪𒂵𒄠 𒄿𒈾 𒀀𒆷𒆠 𒋗 𒀀𒉿𒇴 𒅅𒆠𒅁 𒈠 𒍑𒋫 𒈪𒀉  
+𒁲𒉡𒌝 𒋗𒌑 𒊒𒄖𒌝𒈠𒄠𒌑 𒌌 𒄿𒋗  
+
+šum-ma GUD sú(? su?)-qá-am i-na a-la-ki šu a-wi-lam ik-ki-ip.ma uš-ta-mi-it  
+di-nu-um šu-ú ru-gu-um-ma-am ú-ul i-šu  
+
+If an ox, while walking along the street, gored a man and has killed him,  
+such a case has no grounds for legal action.  
+
+šumma alpum sūqam ina alākīšu awīlam ikkip.ma uštamīt, dīnum šū rugummâm ul īšu  
+
+
+
+§ 251  
+𒋳𒈠 𒄞 𒀀𒉿𒅆 𒈾𒀝𒅗𒁉  
+𒈠 𒆠𒈠 𒈾𒀝𒅗𒁍𒌑 𒁀𒀊𒋫 𒋗 𒌑𒊺𒁲 𒋳  
+𒈠 𒃼𒉌 𒋗 𒆷 𒌑𒊬𒊑𒅎  
+𒄞 𒆷 𒌑𒊓𒀭𒉌𒅅  
+𒈠 𒄞 𒋗𒌑 𒌉 𒀀𒉿𒅆 𒅅𒆠𒅁 𒈠 𒍑𒋫𒈪𒀉  
+𒈦 𒈠𒈾 𒆬𒌓 𒄿𒈾-𒀜𒁲𒅔  
+
+šum-ma GUD a-wi-lim na-ak-ka-pí  
+ma ki.ma na-ak-ka-pu-ú ba-ab-ta šu ú-še-di šum  
+ma qar-ni šu la ú-šar-ri-im  
+GUD la ú-sa-an-ni-iq  
+ma GUD šu-ú DUMU a-wi-lim i[k-k]i-ip ma u[š-ta]-mi-it  
+½ [MA].NA KUG.BIR₂ i-[na]-ad-di-in  
+
+If a man’s ox was prone to goring  
+and his neighborhood had made known to him that it was prone to goring,  
+yet he had not trimmed its horns,  
+(and) did not control the ox so that said ox gored  
+and has caused the death of a member of the awīlum class,  
+he will give half a mina of silver.  
+
+šumma alap awīlim nakkāp[ī-ma] kīma nakkāpû bābtašu ušēdīšumma qarnīšu lā ušarrim alpam lā usanniq.ma alpum šū mār awīlim i[kk]ip.ma u[šta]mīt mišil [ma]nā kaspam i[n]addin.  
+
+
+
+§ 252  
+𒋳𒈠 𒀴 𒀀𒉿𒅆 𒑚 𒈠𒈾 𒆬𒌓 𒄿𒈾-𒀜𒁲𒅔  
+
+|šum-ma| warad a-wi-lim ⅓ ma-na kaspim i-na-ad-di-in  
+
+šumma warad awīlim, ⅓ mana kaspam inaddin.  
+
+If it was a man's slave he shall give a third of a mana of silver.  
+
+
+§ 253  
+𒋳𒈠 𒀀𒉿𒈝 𒀀𒉿𒇴 𒀀𒈾 𒉺𒉌 𒀀𒊮 𒋗 𒌑𒅗𒊻𒍥𒅎 𒄿𒄥  
+𒈠 𒀠𒆕𒀀𒄠 𒄿𒆠𒅁 𒋗  
+𒀖𒄞𒄭𒀀 𒅁𒆠 𒍮  
+𒀀𒈾 𒀀𒊮 𒂊𒊑 𒅆𒅎 𒌑𒊏𒀝𒆠 𒍪  
+𒋳𒈠 𒀀𒉿𒈝 𒋗𒌑 𒊺𒆰 𒅇𒇻 𒊮𒃲 𒅖𒊑𒅅  
+𒈠 𒄿𒈾 𒂵𒋾 𒋗 𒀉𒋫𒊍𒁀𒀜  
+𒈩𒇲 𒋗 𒄿𒈾-𒀝𒆠𒋢  
+
+šum-ma a-wi-lum a-wi-lam a-na pa-ni A.ŠÀ šu ú-zu-uz-zi-im i-gur  
+ma aldâm(AL.DÙ.A-am) [i]-qí-ip šu  
+[ÁB].GUD.ḪI.A ip-qí súm  
+[a-na] A.ŠÀ e-re.ši-im ú-ra-ak-ki.sú  
+[šu]m.ma a-wi-lum šu-ú ŠE.NUMUN ù-lu ukullâm(ŠÀ.GAL) iš-ri-iq  
+ma i-na qá-ti šu it-ta-aṣ-ba-at  
+ritta (KIŠIB.LÂ šu i-na-ak-ki-su  
+
+If a man hired a man to oversee his field  
+and entrusted him with a store of barley  
+(or) provided him with cattle  
+(or) contracted with him to cultivate the field,  
+if that man stole seed or fodder  
+and it has been caught in his possession,  
+his hand will be cut off.  
+
+šumma awīlum awīlam ana pānī eqlīšu uzuzzim īgur.ma aldâm [i]qīpšu [l]iātim ipqissum [ana] eqlim erēšim urakkissu, [šu]mma awīlum šū zēram ū lū ukullâm išriq.ma ina qātīšu ittaṣbat, rittašu inakkisū.  
+
+
+
+§ 254  
+𒋳𒈠 𒀀𒉿𒈝 𒀠𒆕𒀀𒄠 𒀧𒄀 𒈠 𒀖𒄞𒄭𒀀 𒌑𒋼𒂗𒉌(𒆕)𒅖𒋫𒀸𒈾  
+𒊺 𒊭 𒅎𒄷(𒊑)𒊒 𒄿𒊑𒀊  
+
+šum-ma (a-wi-lum, from §253) aldâm(AL.DÙ.A-am) il-qé.ma ÁB.GUD.ḪI.A ú-te-en-ni!(GAG)-iš ta-áš-na ŠE ša im-ḫu!(RI)-ru i-ri-ab  
+
+šumma aldâm ilqē.ma liātim ūtenniš, ta[š]na âm ša imḫuru irīab.  
+
+If he took a store of barley and so weakened the cattle, he will replace the grain he got doubly.  
+
+
+§ 255  
+𒋳𒈠 𒀖𒄞𒄭𒀀 𒀀𒉿𒅆 𒀀𒈾 𒅅𒊑𒅎 𒀉𒋫𒁲𒅔  
+𒅇𒇻 𒊺𒆰 𒅖𒊑𒅅  
+𒈠 𒄿𒈾 𒀀𒊮 𒆷 𒍑𒋰𒅆  
+𒀀𒉿𒇴 𒋗𒀀𒋾 𒌑𒅗𒀭𒉡 𒋗  
+𒈠 𒄿𒈾 𒂙(𒂙) 𒀀𒈾 𒌋𒂷𒂊 𒐕 𒊺 𒄥 𒄿𒈠𒀜𒁕𒀜  
+
+šum-ma ÁB.GUD.ḪI.A a-wi-lim a-na ig-ri-im it-ta-di-in  
+ù-lu ŠE.NUMUN iš-ri-iq  
+ma i-na A.ŠÀ la uš-tab.ši  
+a-wi-lam šu-a-ti ú-ka-an-nu-šu  
+ma i-na ebūrim (BURU14) ana būrim (BÙRiku.E) 60 ŠE.GUR i-ma-ad-da-ad  
+
+If he gave the man’s cattle for hire  
+or stole the seed  
+and has not produced (anything) in the field,  
+that man will be convicted  
+and at the harvest he will measure out sixty kor of grain per būr.  
+
+šumma liāt awīlim ana igrim ittadin ū lū zēram išriq.ma ina eqlim lā uštabši, awīlam šuāti ukannūšū.ma ina ebūrim ana būrim šūši kur âm imaddad.  
+
+
+
+§ 256  
+𒋳𒈠 𒁉𒄩 𒍪 𒀀𒉺𒇴 𒆷 𒄿𒇷𒄿  
+𒄿𒈾 𒀀𒊮 𒋗𒀀𒋾 𒄿𒈾 𒀖𒄞𒄭𒀀 𒅎𒋫𒈾𒀸𒊭𒊒𒋗  
+
+šum-ma pí-ḫa.sú a-pa-lam la i-le-i  
+i-na A.ŠÀ šu-a-ti i-na ÁB.GUD.ḪI.A im-ta-na-aš-ša-ru-šu  
+
+If he is unable to meet his obligation,  
+he will be dragged back and forth in that field by cattle.  
+
+šumma pīḫassu apālam lā ileʾʾi, ina eqlim šuāti ina liātim imtanaššarūšu.  
+
+
+
+§ 257  
+𒋳𒈠 𒀀𒉿𒈝 𒀝 𒋗 𒄿𒄥   𒐍 𒊺𒄥 𒄿𒈾 𒈬 𒑰 𒄰 𒄿𒈾-𒀜𒁲𒅖 𒋳  
+
+šum-ma a-wi-lum AK ŠU i-gur 8 ŠE.GUR i-na šattim 1 kam i-na-ad-di-iš-šum  
+
+If a man hires a farmer, he shall give him eight kur of grain for one year.  
+
+šumma awīlum ikkaram īgur, 8 kur šeʾam ina šattim ištiat inaddiššum.  
+
+
+
+§ 258  
+𒋳𒈠 𒀀𒉿𒈝 𒊮𒄞 𒄿𒄥    𒐋 𒊺𒄥  𒄿𒈾 𒈬 𒑰 𒄰 𒄿𒈾-𒀜𒁲𒅖 𒋳  
+
+šum-ma a-wi-lum ŠÀ.GUD i-gur 6 ŠE.GUR i-na šattim 1 kam i-na-ad-di-iš-šum  
+
+šumma awīlum kullizam īgur, 6 kur šeʾam ina šattim ištiat* inaddiššum.  
+
+If a man has hired a cowman, he shall give him six kur of grain for one year.  
+
+
+§ 259  
+𒋳𒈠 𒀀𒉿𒈝 𒄑𒀳 𒄿𒈾 𒀀𒊮 𒅖𒊑𒅅  
+𒐊 𒂅 𒆬𒌓 𒀀𒈾 𒁁𒂖 𒄑𒀳 𒄿𒈾-𒀜𒁲𒅔  
+
+šum-ma a-wi-lum GIŠ.APIN i-na ugarim iš-ri-iḳ V šiḳil kaspim a-na be-el GIŠ.APIN i-na-ad-di-in  
+
+šumma awīlum epinnam ina ugārim išriq, 5 šiqil kaspam ana bēl epinnim inaddin.  
+
+If a man has stolen a plough from the fields, he shall give five shekels of silver to the owner of the plough.  
+
+
+§ 260  
+𒋳𒈠 𒄑𒀳 𒌇𒆥 𒅇𒇻 𒄑𒃶𒌨 𒅖𒋫𒊑𒅅  
+𒁹𒁹𒁹 𒂅 𒆬𒌓 𒄿𒈾-𒀜𒁲𒅔  
+
+šum-ma GIŠ.APIN.TUK.KIN ù-lu GIŠ.GAN.UR iš-ta-ri-iḳ III šiḳil kaspim i-na-ad-di-in  
+
+šumma ḫarbam ù-lu maškakātim ištariq, 3 šiqil kaspam inaddin.  
+
+If he has stolen a harrow or a scuffle, he shall give three shekels of silver.  
+
+
+§ 261  
+𒋳𒈠 𒀀𒉿𒈝 𒈾𒃰 𒀀𒈾 𒀖𒄞𒄭𒀀 𒅇 𒇇𒇻𒄭𒀀 𒊑𒅎 𒄿𒄥  
+𒐍 𒊺 𒄥 𒄿𒈾 𒈬𒑰𒄰 𒄿𒈾-𒀜𒁲𒅖 𒋳  
+
+šum-ma a-wi-lum NA.GADA a-na ÁB.GUD.ḪI.A ù U8.UDU.ḪI.A re-em i-gur  
+8 ŠE.GUR i-na MU.1.KAM i-na-ad-di-iš-šum  
+
+šumma awīlum nāqidam ana liātim ū ṣēnī rêm/reʾêm īgur, samānat kur âm ina išteat šattim inaddiššum.  
+
+If a man hired a shepherd to tend cattle or flocks,  
+he will give him eight kor of grain per year.  
+
+
+§ 262  
+
+šum-ma a-wi-lum alpam ù-lu immeram a-na . . . . . . . . . . . . . . . .  
+
+[mostly broken] šumma awīlum alpam ù-lu immeram ana [nāqidim...  
+
+If a man ... an ox or a sheep ...  
+
+
+§ 263  
+𒋳𒈠 𒄞 𒅇𒇻 𒅎𒄞 𒊭 𒅔𒈾𒀜𒉡 𒋳 𒄴𒋫𒀠𒇷𒅅  
+𒄞 𒆠𒈠 𒄞 𒅎𒄞 𒆠𒈠 𒅎𒄞 𒀀𒈾 𒁁𒇷 𒋗𒉡 𒄿𒊑𒀀𒀊  
+
+šum-ma |alpam| ù-lu immeram ša in-na-ad-nu.šum uḫ-ta-al-li-iḳ  
+alpam ki.ma [alpim] immeram ki.ma |immerim| a-na be-li-|šu-nu| i-ri-a-|ab|  
+
+[badly broken] šumma [alpam] ù-lu [immeram] ša innadnušum uḫtalliq alpam kīma [alpim] immeram kīma [immerim] ana bēlišu iriab.  
+
+If he loses [the cattle or the sheep] which have been given him,  
+he shall make a repayment to their owner of an ox [for an ox] and a sheep [for a sheep].  
+
+
+§ 264 ???  
+𒋳𒈠 𒉺𒁳 𒊭 𒀖𒄞𒄭𒀀 𒅇𒇻 𒅅/𒆥? 𒀀𒈾 𒊑𒅎 𒅔𒈾𒀜𒉡 𒋳  
+𒀉 𒋗 𒈪𒅎𒈠? 𒄯𒊏𒁴 𒈠𒄭𒅕 𒇷𒅁𒁀 𒋗  
+𒁕𒀊 𒀖𒄘𒄭𒀀 𒊻𒍝𒄴𒄭𒅕 ? 𒊻𒍝𒄴𒄭𒅕 𒋫𒇷𒀉𒌓 𒌝𒋫𒁲  
+𒀀𒈾 𒅗 𒊑𒅅𒊓𒋾 𒋗  
+𒋫𒇷𒀉𒌓 𒅇 𒁉𒀧𒌓 𒄿𒈾𒀜𒁲𒅔  
+
+šum-ma SIPAD ša LID.GUD.|ZUN| ù-lu ṣênê a-na ri-im in-na-ad-nu.šum  
+ID šu mimma(?) ḫar(?)-ra-tim ma-ḫi-ir li-ib-ba šu  
+ṭa-ab LID.GUN.ZUN |uz|-za-aḫ-ḫi-ir ṣênê uz-za-aḫ-ḫi-ir ta-li-id-tam um-ta-di  
+a-na pî ri-ik-sa-ti šu  
+ta-li-id-tam ù bi-il-tam i-na-ad-di-in  
+
+If a shepherd who has been given cattle and sheep to feed  
+has received everything to make him satisfied,  
+but he has diminished the herd and the flock and there are less births,  
+according to the words of the agreement  
+he shall give some young animals or some produce  
+
+šumma [rēʾûm] ša liātum ù-lu ṣēnum ana reʾîm innadnušum idīšu gamrātim maḫir libbašu ṭāb liātim uṣṣaḫḫir ṣēnam uṣṣaḫḫir tālittam umtaṭṭi, ana pī riksātišu tālittam ù biltam inaddin.  
+
+
+
+§ 265  
+𒋳𒈠 𒉺𒁳 𒊭 𒀖𒄞𒄭𒀀 𒅇𒇻 𒇇𒇻𒄭𒀀 𒀀𒈾 𒊑𒅎 𒅔𒈾𒀜𒉡 𒋳 𒌑𒊓𒅈𒊑𒅕  
+𒈠 𒅆𒅎𒌓 𒌓𒋫𒀝𒆠𒅕 𒅇 𒀀𒈾 𒆬𒌓 𒀉𒋫𒁲𒅔 𒌑𒅗𒀭𒉡 𒋗𒈠  
+𒀀𒁺 𒌋 𒋗 𒊭 𒅖𒊑𒆪  
+𒀖𒄞𒄭𒀀 𒅇 𒇇𒇻𒄭𒀀 𒀀𒈾 𒁁𒉌 𒋗𒉡 𒄿𒊑𒀀𒀊  
+
+šum-ma SIPAD ša ÁB.GUD.ḪI.A ù-lu U8.UDU.ḪI.A a-na re-em in-na-ad-nu.šum ú-sa-ar-ri-ir  
+ma ši-im-tam ut-ta-ak-ki-ir ù a-na KUG.BIR₂ it-ta-di-in ú-ka-an-nu-šu.ma A.RÁ 10 šu ša iš-ri-qú ÁB.GUD.ḪI.A ù U8.UDU.ḪI.A a-na be-lí.šu-nu i-ri-a-ab  
+
+šumma rēʾûm ša liātum ū lū ṣēnum ana reʾêm/rêm innadnūšum usarrir.ma šimtam uttakkir ù ana kaspim ittadin, ukannūšū.ma adi ešrīšu ša išriqu liātim ū ṣēnam ana bēlīšunu iriāb.  
+
+If a shepherd who was given cattle or flocks to tend made false claims and changed the brand (or, falsely changed the brand), and also sold (them), he will be convicted and will repay to their owner up to ten times what he stole in cattle and flocks.  
+
+
+§ 266  
+𒋳𒈠 𒄿𒈾 𒉣𒁀 𒇷𒁉𒀉 𒄿𒅆 𒀉𒋰𒅆  
+𒅇𒇻 𒌨𒈤 𒀉𒁺𒊌  
+𒉺𒁳 𒈠𒄯 𒀭 𒌑𒌒𒁀𒄠  
+𒈠 𒈪𒆠𒀉𒋾 𒉣𒁀 𒁁𒂖 𒉣𒁀 𒄿𒈤𒄯 𒋗  
+
+šum-ma i-na tarbaṣim li-bi-it i-lim it-tab.ši  
+ù-lu UR.MAH id-du-uk  
+?brêʾum ma-ḫar ilim u2-ub-ba-am  
+ma mi-ki-it-ti tarbaṣim be-el tarbaṣim i-maḫ-ḫar-šu  
+
+If there has been an act of god in a sheepfold  
+or a lion has made a kill,  
+the shepherd shall absolve himself in the presence of the god,  
+and the owner of the sheepfold shall accept from him the damage in the sheepfold.  
+
+šumma ina tarbaṣim lipit ilim* ittabši ù-lu nēšum iddûk, rēʾûm maḫar ilim ubbamma miqitti tarbaṣim bēl tarbaṣim imaḫḫaršu.  
+
+
+
+§ 267  
+𒋳𒈠 𒉺𒁳 𒄿𒄖(𒊩𒆳) 𒈠 𒄿𒈾 𒉣𒁀 𒁉𒍝𒌓 𒍑𒋰𒅆  
+𒉺𒁳 𒄭𒋾𒀉 𒁉𒍝𒁴 𒊭 𒄿𒈾 𒉣𒁀 𒌑𒊭𒀊𒋗𒌑 𒀖𒄞𒄭𒀀 𒅇 𒇇𒇻𒄭𒀀 𒌑𒊭𒇴𒈠 𒀀𒈾 𒁁𒉌 𒋗𒉡 𒄿𒈾𒀜𒁲𒅔  
+
+šum-ma SIPAD i-gu!(GEME2).ma i-na tarbaṣim(TÙR) pí-sà-tam uš-tab.ši  
+SIPAD ḫi-ṭi-it pí-sà-tim ša i-na tarbaṣim(TÙR) ú-ša-ab-šu-ú ÁB.GUD.ḪI.A ù U8.UDU.ḪI.A ú-ša-lam.ma a-na be-lí.šu-nu i-na-ad-di-in  
+
+If a shepherd was negligent and has caused lameness? in a stable,  
+the shepherd will make good  
+and give to their owner the damage of the lameness? he caused in the stable (in) cattle and flocks.  
+
+šumma rēʾûm īgū.ma ina tarbaṣim pissātam uštabši, reʾûm ḫiṭīt pissātim ša ina tarbaṣim ušabšû liātim ù ṣēnī ušallam.ma ana bēlīšunu inaddin.  
+
+
+
+§ 268  
+
+𒋳𒈠 𒀀𒉿𒈝 𒄞 𒀀𒈾 𒁲𒀀 𒅆𒅎 𒄿𒄥 𒑐 𒊺 𒀉𒋗  
+
+šum-ma a-wi-lum GUD a-na di-a.ši-im i-gur 2:BÁN ŠE Á-šu  
+
+šumma awīlum alpam ana diāšim īgur šittā sât ûm idūšu.  
+
+If a man hired an ox for threshing, its hire is two seahs of barley.  
+
+
+§ 269  
+𒋳𒈠 𒀲 𒀀𒈾 𒁲𒀀𒅆𒅎 𒄿𒄥 𒊺 𒀉𒋗  
+
+šum-ma ANŠE a-na di-a.ši-im i-gur 1:BÁN ŠE Á-šu  
+
+šumma imēram ana diāšim īgur išteat sât ûm idūšu.  
+
+If he hired a donkey for threshing, its hire is one seah of barley.  
+
+
+§ 270  
+𒋳𒈠 𒈧 𒀀𒈾 𒁲𒀀𒅆𒅎 𒄿𒄥 𒁹 𒋡 𒊺 𒀉𒋗  
+
+šum-ma lalâm a-na di-a.ši-im i-gur I ḲA še ID-šu  
+
+šumma urīṣam ana diāšim īgur 1 qa šeʾum idūšu.  
+
+If he has hired a goat to do the threshing the charge for it is one qa of grain.  
+
+
+§ 271  
+𒋳𒈠 𒀀𒉿𒈝 𒀖𒄞𒄭𒀀 𒄑𒈥𒁍𒁕 𒅇 𒈬𒌫𒋼𒁲 𒊭 𒄿𒄥  
+𒄿𒈾 𒌓𒑰𒄰 𒑗 𒊺 𒄿𒈾𒀜𒁲𒅔  
+šum-ma a-wi-lum ÁB.GUD.ḪI.A giš.MAR.GÍD.DA ù mu-úr-te-di.ša i-gur  
+i-na UD.1.KAM 3 (“PI”; or, NIEŠ) ŠE i-na-ad-di-in  
+
+šumma awīlum liātim ereqqam ù murteddīša īgur, ina ištēn ūmim šalāšat pān (or, šalāš parsikat) âm inaddin.  
+
+If a man rented cattle, a wagon, and its driver,  
+he will give three pānum/parsiktum (180 liters) of grain per day.  
+
+
+§ 272  
+𒋳𒈠 𒀀𒉿𒈝 𒄑𒈥𒁍𒁕 𒈠 𒀀𒈾 𒊏𒈠𒉌 𒊭 𒄿𒄥 𒄿𒈾 𒄭 𒑰 𒄰 𒐺𒀸 𒋡 𒊺 𒄿𒈾𒀜𒁲𒅔  
+
+šum-ma a-wi-lum ṣumba.ma a-na ra-ma-ni.ša i-gur i-na ûmi 1 kam 4 ḲA še i-na-ad-di-in  
+
+šumma awīlum ereqqamma ana ramaniša īgur ina ūmim ištēn 4 sūt šeʾam inaddin.  
+
+If a man has hired a cart on its own, he shall pay four sa of grain for one day.  
+
+
+§ 273  
+𒋳𒈠 𒀀𒉿𒈝 𒇽𒂠𒂷 𒄿𒄥  
+𒅖𒌅 𒊑𒌍 𒊭𒀜𒁴 𒀀𒁲 𒄩𒄠 𒅆𒅎 𒌚𒅎         𒐋 𒊺 𒆬𒌓 𒄿𒈾 𒌓𒑰𒄰 𒄿𒈾𒀜𒁲𒅔  
+𒅖𒌅 𒅆 𒅆𒅎 𒌚𒅎 𒀀𒁲 𒋫𒀝𒋾𒀉(𒁕) 𒊭𒀜𒁴 𒐊 𒊺 𒆬𒌓 𒄿𒈾 𒌓𒑰𒄰 𒄿𒈾𒀜𒁲𒅔  
+
+šum-ma a-wi-lum lú agram(ḪUN.GÁ) i-gur  
+iš-tu re-eš ša-at-tim a-di ḫa-am.ši-im ITI-im 6 uṭṭet(ŠE) KUG.BIR₂ i-na UD.1.KAM i-na-ad-di-in  
+iš-tu še20.ši-im ITI-im a-di ta-aq-ti-it(DA) ša-at-tim 5 uṭṭet(ŠE) KUG.BIR₂ i-na UD.1.KAM i-na-ad-di-in  
+
+If a man hired a hireling,  
+from the beginning of the year until the fifth month  
+he will give six grains of silver for one day;  
+from the sixth month until the end of the year  
+he will give five grains of silver for one day.  
+
+šumma awīlum agram īgur ištu rēš šattim adi ḫamšim warḫim šediš? uṭṭet kaspam ina ištēn ūmim inaddin ištu šeššim warḫim adi taqtīt šattim ḫamiš uṭṭet kaspam ina ištēn ūmim inaddin.  
+
+§ 274  
+
+šum-ma a-wi-lum DUMU ummânim i-ig-ga-ar ID amêlu . . . . . V ŠE kaspim ID amêluGAB.A V ŠE kaspim [ID] amêluKAD [VŠE] kaspim [ID] amêluGUL . . . . [ŠE] kaspim [ID] amêluGA(?) . . . [ŠE] kaspim ID . . . . tu(?) . . . [ŠE] kaspim [ID] . . . nangarim IV ŠE kaspim ID SA IV ŠE kaspim ID AT.KIT . . . ŠE kaspim ID amêlubânîm . . . [ŠE] kaspim i-na [ûmi] 1 kam [i-na-ad-di]-in  
+
+[badly broken] šumma awīlum mār ummānim iggar,  
+idī [ ] ... 5 uṭṭet kaspam  
+idī kāmidim ... 5 uṭṭet kaspam  
+[idī] ša kitîm ... [uṭṭet] kaspam  
+[idī] purkullim ... [uṭṭet] kaspam  
+[idī] sasinnim ... [uṭṭet] kaspam  
+[idī] nappāhim ... [uṭṭet] kaspam  
+idī naggārim ... 4(?) uṭṭet kaspam  
+idī aškāpim ... [ ] uṭṭet kaspam  
+idī atkuppim ... [ ] uṭṭet kaspam  
+[idī] itinnim ... [...uṭṭet] kaspam  
+[ina ūnim] ištēn [inaddin]  
+
+[mostly broken] If a man intends to hire someone who is a craftsman, the fee for one day is:  
+or ... five grains of silver;  
+or a textile worker ... five grains of silver;  
+or a linen-weaver ... silver;  
+or a seal cutter ... silver;  
+or a maker of bows ... silver;  
+or a smith ... silver;  
+or a carpenter ... four (?) grains of silver;  
+or a leather-worker ... grains of silver;  
+or a basket-maker ... grains of silver;  
+or a builder ... silver.  
+
+
+§ 275  
+𒋳𒈠 𒀀𒉿𒈝 𒄑𒈣 𒄿𒄥  
+𒄿𒈾 𒄭 𒑰 𒄰 𒁹𒁹𒁹 𒊺 𒆬𒌓 𒀉 𒊭  
+
+[šum-ma] a-wi-lum [iz-MA₂] i-gur i-na ûmi 1 kam III ŠE kaspim ID-ša  
+
+[slightly broken] [šumma] awīlum [...] īgur, ina ūmim ištēn 3 uṭṭet kaspum idūša  
+
+[broken] [If a man] has hired [a boat] the charge for it is three grains of silver for one day.  
+
+
+§ 276  
+𒋳𒈠 𒈠𒄭𒅕𒌓 𒄿𒄥  
+𒈫𒈦 𒊺 𒆬𒌓 𒀉 𒊭 𒄿𒈾 𒄭 𒑰 𒄰 𒄿𒈾𒀜𒁲𒅔  
+
+šum-ma ma-ḫi-ir-tam i-gur  
+2 ½ ŠE kaspim ID.ša i-na ûmi 1 kam i-na-ad-di-in  
+
+If a man has hired a rowing boat,  
+he shall pay a charge of two and a half grains of silver for it for one day.  
+
+šumma māḫirtam īgur, 2½ uṭṭet kaspam idīša ina ūmim ištēn inaddin  
+
+
+
+§ 277  
+𒋳𒈠 𒀀𒉿𒈝 𒄑𒈣𒐕𒄥 𒄿𒄥 𒄿𒈾 𒌓 𒑰 𒄰  𒅆 𒐋 𒅅 𒆬𒌓 𒀉 𒊭 𒄿𒈾𒀜𒁲𒅔  
+
+šum-ma a-wi-lum giš.MÁ.60.GUR i-gur i-na UD.1.KAM IGI.6.GÁL KUG.BIR₂ Á.ša i-na-ad-di-in  
+
+šumma awīlum elep šūš kurrī īgur ina ištēn ūmim šuduš/šeššat kaspam idīša inaddin.  
+
+If a man hired a sixty-kur boat, for one day he will give one-sixth (shekel) of silver (as) its hire.  
+
+
+§ 278  
+𒋳𒈠 𒀀𒉿𒈝 𒀴 𒊩𒆳 𒄿𒊭𒄠  
+𒈠 𒌗 𒋗 𒆷 𒅎𒆷 𒈠  
+𒁉𒂗𒉌 𒂊𒇷 𒋗 𒅎𒋫𒆪𒌓  
+𒀀𒈾 𒈾𒁲𒈾𒉌 𒋗 𒌑𒋫𒅈  
+𒈠 𒊭𒀀𒀀𒈠𒉡𒌝 𒆬𒌓 𒅖𒆪𒇻 𒄿𒇷𒄀  
+
+šum-ma a-wi-lum ÌR GEME2 i-ša-am  
+ma ITU šu la im-la.ma  
+bé-en-ni e-li šu im-ta-qú-ut  
+a-na na-di-na-ni šu ú-ta-ar.ma  
+ša-a-a-ma-nu-um KUG.BIR₂ iš-qú-lu i-le-qé  
+
+If a man bought a male (or) female slave  
+and while he has not (yet) completed one (lit., his) month (of service)  
+epilepsy has befallen him,  
+he may return him to his seller;  
+the buyer in question will receive the silver he paid out.  
+
+šumma awīlum wardam amtam išām.ma waraḫšu lā imlā.ma bennī elīšu imtaqut ana nādinānīšu utār.ma šayyāmānum kasap išqulu ileqqe.  
+
+
+
+§ 279  
+𒋳𒈠𒀀 𒉿𒈝 𒀴 𒊩𒆳 𒄿𒊭𒄠  
+𒈠 𒁀𒀝𒊑 𒅕𒋫 𒅆  
+𒈾𒁲𒈾𒀭 𒋗 𒁀𒀝𒊑 𒄿𒅁𒉺𒀠  
+
+šum-ma a-wi-lum ÌR GEME2 i-ša-am  
+ma ba-aq-ri ir-ta.ši  
+na-di-na-an šu ba-aq-ri i-ip-pa-al.  
+
+If a man bought a male (or) female slave  
+and (s)he has incurred legal claims,  
+his seller will pay the claims.  
+
+šumma awīlum wardam amtam išām.ma baqrī irtaši nādināššu baqrī ippal.  
+
+
+§ 280  
+𒋳𒈠 𒀀𒉿𒈝 𒄿𒈾 𒈠𒀜 𒉡𒆪𒌫𒁴 𒀴 𒊩𒆳 𒊭 𒀀𒉿𒅆 𒅖𒋫𒄠  
+𒄿𒉡𒈠 𒄿𒈾 𒇷𒅁𒁍 𒌦 𒀉𒋫𒀠𒄰  
+𒈠 𒁁𒂖 𒀴 𒅇𒇻 𒊩𒆳 𒇻 𒀴𒍪 𒅇𒇻 𒊩𒆳𒍪 𒌑𒋼𒀉𒁲  
+𒋳𒈠 𒀴 𒅇𒇻 𒊩𒆳 𒋗𒉡 𒌉𒎌 𒈠𒁴  
+𒁀𒈝 𒆬𒌓 𒈠 𒀭𒁺𒊏𒅈 𒋗𒉡 𒅖𒊭𒀝𒅗𒀭  
+
+šum-ma a-wi-lum i-na ma-at nu-ku-úr-tim ÌR GEME2 ša a-wi-lim iš-ta-am  
+ʷi-nu.ma i-na li-ib-bu KALAM ʷit-ta-al-kam  
+ma be-el ÌR ù-lu GEME2 lu ÌR.sú ù-lu GEME2.sú ᵛú-te-ed-di  
+šum-ma ÌR ù-lu GEME2 šu-nu DUMU.MEŠ ma-tim  
+ba-lum KUG.BIR₂.ma an-du-ra-ar šu-nu iš-ša-ak-ka-an  
+
+If a man has bought a man’s male or female slave in a foreign country,  
+(and) when he has come into the (heart of the) country,  
+the owner of the male or female slave has recognized his male or female slave,  
+if those male or female slave(s) are natives of the country,  
+without any silver their freedom will be established .  
+
+šumma awīlum ina māt nukurtim wardam amtam ša awīlim ištām, inūma ina libbu mātim ittalkam«-ma» bēl wardim ū lū amtim lū warassu ū lū amassu ūteddi, šumma wardum ū lū amtum šunu mārū mātim balum kaspim.ma andurāršunu iššakkan.  
+
+
+
+§ 281  
+𒋳𒈠 𒌉 𒈠𒁴 𒊭𒉌𒁴 𒊭𒀀𒀀𒈠𒉡  
+𒈠 𒄿𒈾 𒈠𒄯 𒄿𒅆 𒆬𒌓 𒅖𒆪𒇻 𒄿𒂵𒀊𒁉  
+𒈠 𒁁𒂖 𒀴 𒅇𒇻 𒊩𒆳 𒆬𒌓 𒅖𒆪𒇻 𒀀𒈾 𒁮𒃼 𒄿𒈾𒀜𒁲𒅔  
+𒈠 𒇽 𒀴𒅗 𒇽 𒂼𒅗 𒄿𒉺𒀝  
+
+šum-ma DUMU ma-tim ša-ni-tim ša-a-a-ma-nu.ma  
+i-na ma-ḫar i-lim kaspam iš-ḳu-lu i-ga-ab-bi  
+ma be-el wardim ù-lu amtim kaspam iš-ḳu-lu a-na dam-gar3 i-na-ad-di-in  
+ma lu2 ÌR-zu lu2 ama-zu i-pa-aḳ  
+
+If they are citizens of a different² land  
+in the presence of the god the purchaser shall state the amount of silver he paid  
+and the owner of the slave or the maid shall pay the silver  
+and redeem his slave or his slavegirl.  
+
+šumma mārū mātim šanītim, šāyyimānumma(!) ina maḫar ilim kasap išqulu iqabbīma, bēl wardim ù-lu amtim kasap išqulu ana tamkārim inaddinma, lu warassu lu amassu ipaṭṭar  
+
+
+
+§ 282  
+𒋳𒈠 𒀴 𒀀𒈾 𒁁𒉌 𒋗  
+𒌑𒌌 𒁁𒉌 𒀜𒋫 𒅅𒋫𒁉  
+𒆠𒈠 𒀴𒍪 𒌑𒅗𒀭 𒋗𒈠  
+𒁁𒂖 𒋗 𒌑𒅗𒌦 𒋗 𒄿𒈾𒀝𒆠𒅖  
+
+šum-ma ÌR a-na be-lí šu  
+ú-ul be-lí at-ta iq-ta-bi  
+ki.ma ÌR.sú ú-ka-an-šu.ma  
+be-el šu ú-zu-un šu i-na-ak-ki-is  
+
+If a slave has said to his owner,  
+“you are not my owner,”  
+when he proves/convicts that he is his slave,  
+his owner may cut off his ear.  
+
+šumma wardum ana bēlīšu “ul ēbēlī atta” iqtabi, kīma warassu ukāššū.ma bēlšu uzuššu inakkis.  
+
+
+

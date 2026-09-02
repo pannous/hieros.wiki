@@ -2,7 +2,7 @@
 
 𓏠 𓈖 𓃒  ≈ 󱁕 𔒁 𔑾 miⁿ  
 
-𒀲𒎌 anše.mes ≈ 𒈧𒀲 mas.anše "animals"
+𒀲𒎌 anše.mes ≈ 𒈧𒀲 mas.anše "animals"  
 
 
 𓉧 mansion 𒤋 MEN 𒤌 MEN 𒃞 MEN 𒤍 MES mesa 𒤎 MIR 𒤏 MIR Mayor  
@@ -38,7 +38,7 @@
 𒈨𒁲𒇻 	me-de-lu  
 𒈨𒁲𒇻 	bar, bolt  
 
-# [[manner]]
+# [[manner]]  
 
 𒁍𒉡 	bu-nu | appearance, face | φαινό in phenomena φαινόμενον phenomenon  
 

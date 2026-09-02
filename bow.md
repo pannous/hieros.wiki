@@ -4,7 +4,7 @@
 𓋋 two bows tied horizontally  
 𓋌 two bows tied vertically  
 
-𒁀 BA 𒛄 bow [[part]]
+𒁀 BA 𒛄 bow [[part]]  
 
 "bow" phoiᵗ ⲫⲓϯ bieg @ 𐌱𐌰𐌲𐌼𐍃 tir @ [[tree]] [[𒌁]]  
 
@@ -17,7 +17,7 @@
 
 𒄃 GIB चाप cāpaʷ "bow"  
 
-𓌔 𓏏 𓏤 𓆱  <> 𒋡𒀸𒌅 ḳa-ašᵃtu qešet קֶשֶׁת "bow"
+𓌔 𓏏 𓏤 𓆱  ⇔ 𒋡𒀸𒌅 ḳa-ašᵃtu qešet קֶשֶׁת "bow"  
 
 [[𒉼]] PAN	in tilPanu 𒌀𒉺𒉡 til-pa-nu “bow” < ⲫⲓϯ phoi™ 𓌔 𓏏 𓏤 𓆱  
 𓌔 𓏏 𓏤 𓆱  τόξον Tocharian  
@@ -41,10 +41,10 @@
 𒄃 GEⁿᵍ 弓 gōng "bow" କୋଦଣ୍ଡ kodôṇḍô  
 𒄃 GE чӏорбутӏ čʼorbutʼ •curve "bow"  
 
-𒊩 ≈ 󲋼 bow камон kamon कमान kamān کَمان kamān 弓 yumiⁿ 
-𒊩 ≈ 󲋼 bow нум num ᠨᠤᠮᠤ numu
-𒊩 ≈ 󲋼 bow విల్లు villu <>  𒂖 elle fille 𒄑𒉼 
-𒊩 ≈ 󲋼 bow 弓 гун gun 궁 gyne ?
+𒊩 ≈ 󲋼 bow камон kamon कमान kamān کَمان kamān 弓 yumiⁿ  
+𒊩 ≈ 󲋼 bow нум num ᠨᠤᠮᠤ numu  
+𒊩 ≈ 󲋼 bow విల్లు villu ⇔  𒂖 elle fille 𒄑𒉼  
+𒊩 ≈ 󲋼 bow 弓 гун gun 궁 gyne ?  
 
 𒋡𒄠𒌉 qa-am-ban qamban कमान kamān kevan  
 𒋡𒄠𒌉	qa-am-ban	弓 keng @ bowm@Baum < 𐌱𐌰𐌲𐌼 Bauğm Bogen ☑  qumerang 弓 ken keng gōng "bow"  
@@ -69,5 +69,5 @@ Rasputin: debauchee Wüstling (de) m, Verführer (de) m,  Lüstling (de) m
 
 ⲕⲁⲗⲁⲛⲕⲁϩ ↔ ⲕⲁⲗ 	 elbow ⇔ Knie-Kehle Keil  
 
-𓎛 𒂟 ухӑ uh̬ăᵐ arcuᵐ
-𓎛 𒂟 erem "army" 𒌯 erim7 erin9 𒞎 ERIM 𒞏 ERIM1 𒞐 ERIM2 󵀘𐇚 󲄲 󲋼 󲋾 𒉼 𓌔 𓌓 𓌒 𓂚 𓐮 𓌕 𓀎  󳒌 󳒍 󳒎 
+𓎛 𒂟 ухӑ uh̬ăᵐ arcuᵐ  
+𓎛 𒂟 erem "army" 𒌯 erim7 erin9 𒞎 ERIM 𒞏 ERIM1 𒞐 ERIM2 󵀘𐇚 󲄲 󲋼 󲋾 𒉼 𓌔 𓌓 𓌒 𓂚 𓐮 𓌕 𓀎  󳒌 󳒍 󳒎  

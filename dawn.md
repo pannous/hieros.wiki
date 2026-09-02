@@ -1,4 +1,4 @@
-[[𓈍]]  𴄊 󴂩 vs 𓇶 𓏏 𓈏 𓆼 Morgentau 𒭿
+[[𓈍]]  𴄊 󴂩 vs 𓇶 𓏏 𓈏 𓆼 Morgentau 𒭿  
 
 𓆓 𓇳 𓈖 = 旦 dàn dawn Tan@Turk  
 
@@ -19,7 +19,7 @@
 但 dàn denn, yet  
 坦 tǎn √down  
 
-𒌓 𒉌𒇷 ud zal-le ṣal.le √solar breaking dawn
+𒌓 𒉌𒇷 ud zal-le ṣal.le √solar breaking dawn  
 
 𓏏 𓋁 𓏮 | sunrise | day dawn  
 𓏏 𓋁 𓏮 | sunrise | طوغمه doğma طوغ doğ- “to be born” + مه -ma 𒌉 DUMU ≈ doğmak Tag  

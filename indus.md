@@ -26,34 +26,34 @@ https://exceptnull.github.io/indus-character-map/
               | ⲣⲁⲙⲓ  
                                              | मत्स्य mátsya  
                               |  
-                                                   | 𓅱 𓄿 𓅩
-                                                | 卩󵅪󵃟󵌦欠 󵄠󵁜󵅭󵀢印 󵜍卯巴 𓀂 𓀁
+                                                   | 𓅱 𓄿 𓅩  
+                                                | 卩󵅪󵃟󵌦欠 󵄠󵁜󵅭󵀢印 󵜍卯巴 𓀂 𓀁  
        | 虫 ≈ 中  
-                          | 𓆣  𒚞 𒀖  <> 虫 黾 󵕔
-                                                     | 𛹢 𛹜 𛹟  𜑂 𜑁 𜎛𜏌 𜏍 𜂓 𜂋  grab @ crab 𒄈𒋰 𓆫󵑵𓋿𑁣
+                          | 𓆣  𒚞 𒀖  ⇔ 虫 黾 󵕔  
+                                                     | 𛹢 𛹜 𛹟  𜑂 𜑁 𜎛𜏌 𜏍 𜂓 𜂋  grab @ crab 𒄈𒋰 𓆫󵑵𓋿𑁣  
                       | Gaw 𐙪 𐋁 ⴴ K 𜐳 𜐵 𜐶 𜐲 𜐻 𜐼 𜐽 Cow Taur  Taur  
-                          | L legs  𜎎 mo𛷂𛸃𛸄𛸅𛸆𛸇𛸉𛸊
-                            |  𐘙 RE 𐀩 re 𐩢 ḥe yad
-                           | 𐀮 se 𒋗 ŠU 手 shǒu 𐘞 SA 
+                          | L legs  𜎎 mo𛷂𛸃𛸄𛸅𛸆𛸇𛸉𛸊  
+                            |  𐘙 RE 𐀩 re 𐩢 ḥe yad  
+                           | 𐀮 se 𒋗 ŠU 手 shǒu 𐘞 SA  
        
-                      | 𒃲 𒟞 𒟟 𒃮 gab
-              | 𒆏 gab 
-                        | 𜑊𜑎	NI 𓏠
+                      | 𒃲 𒟞 𒟟 𒃮 gab  
+              | 𒆏 gab  
+                        | 𜑊𜑎	NI 𓏠  
         | 𒉺 pnr?  
       | 𓌉 𓎘 𓎗  ph bh v w u o  
      | man 𜏠 𜏥 zir 𐀼 za 𐘍 ZA ?  ⇔  
      | 木 mù amur 𒀀   mantha mace "sticks"  
         |  𓆰 𐤔 ש 𐤑  𓆷 #sA swamp 𓇏 #sxt scot 𓇐 𓇉  
                |  
-         | 𓂓 ≈ 𓆣 𓐍 𓊪 𓂋 𓂋 ☑ 
-                                                       | phyt  𜐙𜌽 #li leaf
-                                    | 󴢓 𒩿 𓇺 𒪙 󴃰 ≠ 𒚞 𒀖
-                    | 𒀀 a oᵇ eau 2. don 3. 𒀀 mû ≈ मेंह mẽh 𓈗 
+         | 𓂓 ≈ 𓆣 𓐍 𓊪 𓂋 𓂋 ☑  
+                                                       | phyt  𜐙𜌽 #li leaf  
+                                    | 󴢓 𒩿 𓇺 𒪙 󴃰 ≠ 𒚞 𒀖  
+                    | 𒀀 a oᵇ eau 2. don 3. 𒀀 mû ≈ मेंह mẽh 𓈗  
                            |  oct ⇨ d   don  
-    |  ration 𒟯 𒟰 𒟱 gar
-     | pod  𒢔 𒯌    𒆥 KINᵈ Kante 𒅅 
-       | 𜏞 ru 𓇶 right (hand?)
-                 | 󵌩 𜏡  𜏞  𜏥 za 󵌩 zhǐ
+    |  ration 𒟯 𒟰 𒟱 gar  
+     | pod  𒢔 𒯌    𒆥 KINᵈ Kante 𒅅  
+       | 𜏞 ru 𓇶 right (hand?)  
+                 | 󵌩 𜏡  𜏞  𜏥 za 󵌩 zhǐ  
            | 𜐰 sa < tir 𒋾 𐠯 ti 𐙢 𐃉 𐃋 𐘹 𓌕 𒌀 𒋾  󲄳 󲇶 󲄴 󲀕 󲀖 󲆗 󲉦 󲈂 󲈃 󲄵 󲀗 󲀘 󲍷 󲉍 󲀙 󲇼 󲄶 󲄷 󲄸 󲏦 | 𐘠 TI 𔖪	 𔖩  
          | 𜐐 𐀴 𐀠   𐛘 𐛙 𐛚 𐛛 𐛜  
                            |  𔔂 𐂪 𐀁 𐃂 𜐙 𐇩 𔒂 sú ceras horn  
@@ -65,41 +65,41 @@ https://exceptnull.github.io/indus-character-map/
                   
                                           
                | 𒈨  𒤈  𒤉 𛾳𛾴𛾵𛾶  man  人 亻󵃺󵃑  彳󵃓 勹 󵅔  
-                 |  𜐣 𜐤 𜐥 𜐦 𜐧 𜐨  𛷨 𛷩𛷪𛷮𛷯𛷰 W:B:P
-                        | 
-       | 𜎗𜎩 š p 𓋴 𓃀 𓇼 𓏤 𒀭
+                 |  𜐣 𜐤 𜐥 𜐦 𜐧 𜐨  𛷨 𛷩𛷪𛷮𛷯𛷰 W:B:P  
+                        |  
+       | 𜎗𜎩 š p 𓋴 𓃀 𓇼 𓏤 𒀭  
                            |󵒎行  
             
                                                 
     
              | p  
-                    | 𓉐 p b 𛸧 mansion 𒊩 𒂍 𒆍 𒂷
+                    | 𓉐 p b 𛸧 mansion 𒊩 𒂍 𒆍 𒂷  
                                        | 𒫩𛽒  
-           | p ph bh 𜒓 𜒙 v w ? 𛽤 𒫧𛽵 𒍏  𛶅𛽶 𛽴 
+           | p ph bh 𜒓 𜒙 v w ? 𛽤 𒫧𛽵 𒍏  𛶅𛽶 𛽴  
               | 𜑰 𜑷 𜑶 H Ḫ Š S zh 𐘯 NU nau  
-              | Š SW C 4 𓇏 / 𓊁 𒝿 𒞀 𒞁 𒞂 𒞃 𒞄 [[𒊓]] [[𒂍]] 
+              | Š SW C 4 𓇏 / 𓊁 𒝿 𒞀 𒞁 𒞂 𒞃 𒞄 [[𒊓]] [[𒂍]]  
                
                             
                          | 𒊩 𒦡 𒦢 ⩥ ⌲ 𐅙 𜒷  
-                                          | 𜃜 𜅙 𜅳 𒭳𒜿𒜹 𜂼 󴨀 𒭶 𒭷 𒤒 󴨀 󴨘 𓏋 
+                                          | 𜃜 𜅙 𜅳 𒭳𒜿𒜹 𜂼 󴨀 𒭶 𒭷 𒤒 󴨀 󴨘 𓏋  
                                               | 𓂓   kur kar ka 𜑸 𜑳 ko 𓎡 cup 𒑙 gab 𒆏  
                                  | toe? ⲧⲉⲛϩ 𓆓 𓈖 𓎛 𓆃 ḏnḥ  
-       |
-            | 𓏲
-         | 𐀀 
-                 | 𜋾 𜊩 𜎆
+       |  
+            | 𓏲  
+         | 𐀀  
+                 | 𜋾 𜊩 𜎆  
            | 𒆸 𒄭 𒡒 𛿺  
-            
-         | 𒬕 𒞕 𛾰𛾢 𜒩 𜒫 
-                    | sar seed 󳶲  𒄯
-                             | 𜎼 hel 𜑯 hera 𜏵 ri 
+             
+         | 𒬕 𒞕 𛾰𛾢 𜒩 𜒫  
+                    | sar seed 󳶲  𒄯  
+                             | 𜎼 hel 𜑯 hera 𜏵 ri  
             | 𜑤 kar/rad  
-                        | 𜐺 K 𜑤 𓊖 𜐩	<> 𜏌
+                        | 𜐺 K 𜑤 𓊖 𜐩	⇔ 𜏌  
                                | 𜑳  UR KUR TUR SAR  
               
                               
                                                    
-                                       
+                                         
 
 
  = ·  
@@ -2009,11 +2009,11 @@ There is a very limited set of ligatures,
 only a few abstract signs are heavily altered, indicating a very limited set of abstract phonemes among:  
 About 100 clear clusters ± some more or less identifications! => syllabary ?  
 
-# Transcriptive / Notational
+# Transcriptive / Notational  
 We follow Steve [[Bontas]] arguments that Harappan is likely a mixture of transcriptive and notational writing.  
 As a contrieved example: "04/03/2022 rec. from M. Vahia Rs. 8000 for 4 oz. silver tokens"  
 
-# Fields
+# Fields  
 Transcriptive and notational elements can be grouped into patterned 'fields':  
 P Field preamble 𜰦𜠋 𜱉𜡞  DEVA(ti) 𒀭 𓇼 𓇽 #dwa  
 M Field middle metrics   𜯲𜯽𜦽  𜙊𜙗𜙕𜙡𜙭𜙊𜝪𜙊𜠜 𜬙𜡡  
@@ -2024,19 +2024,19 @@ T Field terminal 𜭒 𜣖 IS
 
 Trying to do analysis befor dissecting these 'fields' can yield unhelpful statistics.  
 
-# Patterned vs Complex:
+# Patterned vs Complex:  
 Patterned: Are resolvable into several canonical sign fields,  
 Complex: Are not resolvable into repetitive sign fields; signs are distributed far more randomly.  
 
-## Metrics M Field
+## Metrics M Field  
 
-### 7 ‘weights’
+### 7 ‘weights’  
 𜙊 𜙗 𜙕 𜙡 𜙭 𜙊𜝪 𜙊𜠜  2ˣ ?  
 
-### O Subfield
+### O Subfield  
 𜯲 𜯽 𜦽  
 
-### meter
+### meter  
 𜬙 𜡡 ma-tra  
 
 𜫭 𜬜 𜫱 𜫵 𜮥 𜫭𜠜 𜫭𜡡 …  
@@ -2044,7 +2044,7 @@ Complex: Are not resolvable into repetitive sign fields; signs are distributed f
 
 in terminal position (grammatical marker?)  
 
-### 𜙊 numerics
+### 𜙊 numerics  
 𜙊𜡡  
 𜙊𜡩  
 𜙊𜠰  
@@ -2052,7 +2052,7 @@ in terminal position (grammatical marker?)
 𜙊 𜜢 peysḱ ≈ peso ≈ psi ψ :  
 𜜢 ≈ 𜜷 pala “staff/weight”  
 
-# allographs
+# allographs  
 𜝀 ≈ 𜜢 ≈ 𜜷 ≈ 𜜮 … clear allographs according to Parpola etc :  
 • Continuum 𜜢 𜜣 𜜤 𜜥 𜜦 𜜧 𜜨 𜜩 𜜪 𜜫 𜜬 𜜭 𜜮 𜜯 𜜰 𜜱 𜜲 𜜳 𜜴 𜜵 𜜶 𜜷 𜜸 𜜹 𜜺 𜜻 𜜼 𜜽 𜜾 𜜿 𜝀 𜜘 𜜙 𜜚 𜜛 𜜜 𜜝 𜜞 𜜟 𜜠 𜜡  
 • They appear in identical frequent contexts 𜭒𜜢𜪕 ≈ 𜭒𜜮𜪕  / 𜯾 𜯿 𜰀 / 𜮝 𜭒 …  
@@ -2078,9 +2078,9 @@ Notably signs of this frequent sequence 𜕠𜯾𜤻 can appear in this special 
 𜰸 𓊖 𜰴 𒆠 IDENTICAL continuum 𜯫 𜯬 𜯭 𜯮 𜯯 likely allographs 𜰨 ≈ 𜱈 ≈ 𜱉 also 𜨪 !  
 𜡞 𜨪 𜢓 ≈ 𜡞 𜰨 ≈ 𜡞 𜱈 at start of texts ending with 𜭒𜜢𜪕 (with fish+count in middle)  
 
-# Gunu
+# Gunu  
 
-# internal [[gunu]] as in [[Proto-Sumerian]]
+# internal [[gunu]] as in [[Proto-Sumerian]]  
 𜥉 𜥒  
 𜟔 𜟚  
 𜟙 𜟡  
@@ -2095,7 +2095,7 @@ Notably signs of this frequent sequence 𜕠𜯾𜤻 can appear in this special 
 𜛍 𜛗 see external gunu  
 𜫭 ≈ 𜬜 ≈ 𜬬 ? itself ligature modifier(s)  
 
-# mirror reflections
+# mirror reflections  
 𜦽 𜧟  
 𜧀 𜧢  
 𜣎  𜗡 𜗪 𜣕  
@@ -2105,13 +2105,13 @@ similar but distinct usage
 𜢅 in 𜭒 𜢅 and 𜠋 𜢅  
 𜢓 only in 𜣖 𜡃 𜢓 / 𜮝 𜡃 𜢓 / 𜭒 𜡃 𜢓  
 
-# Ligatures
+# Ligatures  
 
 Most ligatures seem to SUPPORT the signs instead of deriving variants!!  
 
 The only rare ligatures seem to be:  
 
-# external [[gunu]]
+# external [[gunu]]  
 𜛍 𜛗  
 𜖮 𜗕 𜗖 ⇔ 𜗋  
 𜞈 ≈ 𔖻 ≈ 𜎂•𜎂 ≈ 𜑾𜑽  in   𜤼 𜤯 𜤱 𜤻  
@@ -2129,7 +2129,7 @@ The only rare ligatures seem to be:
 𜢿 𜣂 pfote ?  rare gammafication  𜪣 𜪦 𓋴 Γ !?  
 𜣧 𜤄  -''- ?  𜐙 li  
 
-# leave and dots
+# leave and dots  
 𜢧 𜢫 𓈘 𓈐  
 𜢪 𜢮 𜎋 𜎌  
 𜢳 𜢹 𜎋 𜎌  
@@ -2146,7 +2146,7 @@ The only rare ligatures seem to be:
 𜘹 𜘻  
 
 
-# Examples of the well recognizable 𜎂•𜎂 nau 𜎂𜎂•𜎂𜎂 meander ligatures:
+# Examples of the well recognizable 𜎂•𜎂 nau 𜎂𜎂•𜎂𜎂 meander ligatures:  
 𜪜  𜪕 •boat / kahn   𓊪/口  
 𜪜  𜪕 •path / course 𓊪/口  
 𜝁  𜜤 •nau 𐊵 N @ Carian 𓈖  
@@ -2165,7 +2165,7 @@ The only rare ligatures seem to be:
 
 Cypriotic series: 𒾫 	𒾬 	𒾭 	𒾮 	𒾯 𒾪  
 
-# 𓈖 nam ⇔ numbers 𒉆 !?
+# 𓈖 nam ⇔ numbers 𒉆 !?  
 𜎂•𜎂 nau  𜎂𜎂•𜎂𜎂 meander, because 8 : 𓋴 𓏠 𓈖 samana 𜎒•𜎎 !?!  
 𜡼 𜡽 𜡾  
 𜢥 𜢦  
@@ -2187,7 +2187,7 @@ Cypriotic series: 𒾫 	𒾬 	𒾭 	𒾮 	𒾯 𒾪
 𜰦 kar pops up occasionally but may be a concrete ligature  
 𜰦 𜗃 𜮠 𜮢 𜮧 𜰫 ≈ 𜰽 𜗃 •car •course 𜮠 𜮢 carpe grab kaʳ 𓂓 𜮧 ? vs 𜮥  
 
-# many different ligatures
+# many different ligatures  
 𜯱 𜯲 𜯶 𜰎 𜰖 𜰛 𜰟  
 𜝣 𜯰 𜤻 𜯱 𜜢 𜯶 𜜷 𜯶  
 
@@ -2204,7 +2204,7 @@ Cypriotic series: 𒾫 	𒾬 	𒾭 	𒾮 	𒾯 𒾪
 𜫭 ≈ 𜫫 difference unlikely  
 𜪕 𜪇 𜪜 𓊪  
 
-# inside outwards :
+# inside outwards :  
 𜰴 outwards 𜯫 𜯬 𜯭 𜯮 𜯯 𜒩 Ezen  
 𜰴 outwards 𜱒 ⇔ court > 𜱋 hut  
 𜜷 𜱠 𜱔  
@@ -2272,7 +2272,7 @@ Animals:
 𜧟 𒁍 pack "clean" ⇔ Pakistan  پاک pak, “pure, holy”  
 
 
-# plants
+# plants  
 
 𜞣 grains 𓂋 𓇠 𓌽 𓌾 𓌿 𓍀  
 
@@ -2289,7 +2289,7 @@ Animals:
 𜤸 ≈ 𜤯 ≈ 𜤻 hoe with 𜜢 grass/wheet/hand below  ( 𜝀 ≈ 𜜢 ≈ 𜜷 ≈ 𜜮 ≈  ⇔ 𜗕 ) ⇔ 𜝅 𜝆  
 𜜢 ≈ 𜠢 𜠣 𜠤 𜠥 𜠦 𜠧 𜠨 3/4/5 ?  
 
-# Abstract signs
+# Abstract signs  
 𜪣 𜪦 𓋴 Γ !?  
 𜎂 𜎂 నది nadi river explains nier/nadi = four vs ni = 2  
 𜎃 𜎄 𜎅 𜎆 𜎇 𜎈 𜎉 𜎊 പുഴ /puɻa/ ആറ് arɨ̆ hoḷe river <<<  
@@ -2297,9 +2297,9 @@ Animals:
 𜯜 𜯝 𜯞 𜯟 𜯠 𜯡 𜯢 𜯣 ⇔ 𜐳 ?  
 𜘭 𜘮 𜘯 𜘰 𜎇 !?  
 
-# Other:
+# Other:  
 
-# numbers
+# numbers  
 We don't have number tablets yet, so higher numbers could be any base  
 𓎆 𜠹 𜠺 𜠻 𜠼  egyptian tens? ( decimals also Elamite )  
 𜡂 𜡃 𜡄 𜡅 𜡆 𜡍 𜡎 𜡏 𜡐 𜡑 𜡒 𜡓 𜡔 …  
@@ -2331,7 +2331,7 @@ We don't have number tablets yet, so higher numbers could be any base
 𜣄  
 𜣻 horn clearly  
 
-# strange series
+# strange series  
 𜣖 𜣘 𜣢 𜣧 𜣨 𜣩 𜣲 𜣻 could be at least 5 different clusters  
 𜥉 𜥗 𜥞 𜥟 𜥠 𜥢 𜥸 𜥼 𜥉 strange boomerang continuum  
 𜨌 𜨍 𜨎 𜨠 𜨟 | 𜨆 𜨥 𜨭 𜨓 𜨑 𜨐 𜨖 𜨌 𜨠 𜨘 𜨙  strange continuum  
@@ -2352,7 +2352,7 @@ We don't have number tablets yet, so higher numbers could be any base
 
 𜕇 𜮷 𜮽 𜮺 𜮻 𜮼 𜕌 𜕙 𜕐 𜕝 𜐧 𜖮 𜖁 𜕺 𐀪 <<< atomized  
 
-# MAN
+# MAN  
 𜖮  
 𜖰 male 𜗌 female ? 𓏠 feminine ? 𜑊 𜑎 [[nu]] 𒉡 女 𒊩 牛 niú  
 𜗕 𜗖 𜗗 men / mun 𒊩 ? minions minors ?  
@@ -2363,7 +2363,7 @@ We don't have number tablets yet, so higher numbers could be any base
 𜗙  ⇔ 𓀘 𓀙 𓀚 𓀛 𓀜 𓀝 𓀗  
 representatives: 𜜛 𜜙 𜜢 𜜿 𜜧 𜜹 𜜻 𜝀 𜝁 𜝂 𜝅 𜝆 𜝇 : 𜝢 𜝣 𜝐 𜝗 𜝛 𜝟 𜝯 𜝬 𜝴 𜝮 𜝸 𜞝 𜞢  
 
-# Blocks
+# Blocks  
 𜕀 𜕁 𜕂 𜕃 𜕄 𜕅 𜕆 𜕇 𜕈 𜕉 𜕊 𜕋 𜕌 𜕍 𜕎 𜕏 𜕐 𜕑 𜕒 𜕓 𜕔 𜕕 𜕖 𜕗 𜕘 𜕙 𜕚 𜕛 𜕜 𜕝  
 𜕞 𜕟 𜕠 𜕡 𜕢 𜕣 𜕤 𜕥 𜕦 𜕧 𜕨 𜕩 𜕪 𜕫 𜕬 𜕭 𜕮 𜕯 𜕰 𜕱 𜕲 𜕳 𜕴 𜕵 𜕶 𜕷 𜕸   𜕹  
 𜕺 𜕻 𜕼 𜕽 𜕾 𜕿 𜖀 𜖁  
@@ -2424,7 +2424,7 @@ representatives: 𜜛 𜜙 𜜢 𜜿 𜜧 𜜹 𜜻 𜝀 𜝁 𜝂 𜝅 𜝆 �
 𜟸  
 𜟹 𜟺 𜟻 𜟼 𜟽 𜟾 𜟿 𜠀  
 𜠁 𜠂 𜠃 𜠄 𜠅 𜠆 𜠇  
-# numbers
+# numbers  
 𜠈 𜠉 𜠊 𜠋 𜠌 𜠍 𜠎 𜠏 𜠐 𜠑 𜠒 𜠓 𜠔 𜠕 𜠖 𜠗 𜠘 𜠙 𜠚 𜠛 𜠜 𜠝 𜠞 𜠟 𜠠 𜠡 𜠢 𜠣 𜠤 𜠥 𜠦 𜠧 𜠨 𜠩 𜠪 𜠫 𜠬 𜠭 𜠮 𜠯 𜠰 𜠱 𜠲 𜠳 𜠴 𜠵 𜠶 𜠷 𜠸  
 𜠹 𜠺 𜠻 𜠼 𜠽 𜠾 𜠿 𜡀 𜡁 𜡇 𜡈 𜡉 𜡊 𜡋 𜡌 𜡍 𜡎 𜡏 𜡐 𜡑 𜡒 𜡓 𜡔 𜡕 𜡖 𜡗 𜡘 𜡙 𜡚 𜡛 𜡜 𜡝 𜡞 𜡟 𜡠 𜡡 𜡢 𜡣 𜡤 𜡥 𜡦 𜡧 𜡨 𜡩 𜡪 𜡫 𜡬 𜡭  
 𜡅 𜡆 | 𐘇  
@@ -2451,25 +2451,25 @@ representatives: 𜜛 𜜙 𜜢 𜜿 𜜧 𜜹 𜜻 𜝀 𜝁 𜝂 𜝅 𜝆 �
 𜣪 𜣫 𜣬 𜣭 𜣮 𜣯 𜣰 𜣱 𜣲 𜣳 𜣴 𜣵 𜣶 𜣷 𜣸 𜣹 𜣺 𜣻 𜣼 𜣽 𜣾 𜣿 𜤀 𜤁 𜤂 𜤃 | 𔒂 𒋛 𜒚  𔔂 𐂪 𐀁 𐃂 𜐐 𐛘 𐛙 𐛚 𐛛 𐛜 𜐙  
 𜤄 𜤅 𜤆 𜤇 𜤈 𜤉 			|  󲅬 󲀡 𐘐  𐜠 𐙈 𐜣 𐘀𐙈 𐁄 DWOⁿ  
 𜤊 𜤋 𜤌 𜤍 𜤎 𜤏   | 󴤓 󴤔 𓉺 󴤗 󴤘 󴤙 󴤚 󴕭 󴥢 󴥣 󴥤 󴥥 󴤕 󴤖 𜒔 𓉺 𜑙 𜑜 𜑚 pu₂ py po 𐃒	 DIPTE  𓉥 󴊆 󴊇 𓊁 palace  
-𜤐 𜤑 𜤒 𜤓 𜤔 𜤕 𜤖 𜤗 𜤘 𜤙 𜤚  | 𜌴𜄱𜄲𜄳𜄴𜄵𜄶𜄷𜄸𜄹𜄺𜄻𜄼𜄽𜄾𜄿𜅀𜅁
+𜤐 𜤑 𜤒 𜤓 𜤔 𜤕 𜤖 𜤗 𜤘 𜤙 𜤚  | 𜌴𜄱𜄲𜄳𜄴𜄵𜄶𜄷𜄸𜄹𜄺𜄻𜄼𜄽𜄾𜄿𜅀𜅁  
 𜤛 𜤜 𜤝 𜤞 𜤟 𜤠 𜤡 𜤢 𜤣 𜤤 𜤥 𜤦 𜤧 | 𜓐 𓈉 #ḫst 𔔉 #castrum  
-𜤨 𜤩 𜤪 𜤫 𜤬 𜤭 𜤮 | 󲅈 󲅉 𐝐 𐝆 𐤋 𐝃 𓋴 𓍈 𓍇  lamed / gamma @ 𜓟𜏔 la/ma
-𜤽 𜤾 𜤿 𜥀 𜥁 𜥂 𜥃 | Z 𑀑 'O'  𒾙 po 𐠟 pe 𒿲 pe <> [[𒀀]]
+𜤨 𜤩 𜤪 𜤫 𜤬 𜤭 𜤮 | 󲅈 󲅉 𐝐 𐝆 𐤋 𐝃 𓋴 𓍈 𓍇  lamed / gamma @ 𜓟𜏔 la/ma  
+𜤽 𜤾 𜤿 𜥀 𜥁 𜥂 𜥃 | Z 𑀑 'O'  𒾙 po 𐠟 pe 𒿲 pe ⇔ [[𒀀]]  
 𜥄 𜥅 𜥆 𜥇 𜥈  | 𐦊 𓈖  
-𜤯 𜤰 𜤱 𜤲 𜤳 𜤴 𜤵 𜤶 𜤷 𜤸 𜤹 𜤺 𜤻 𜤼 | 𓌹 𓂝 𒁕 𒀳 𓍁   
+𜤯 𜤰 𜤱 𜤲 𜤳 𜤴 𜤵 𜤶 𜤷 𜤸 𜤹 𜤺 𜤻 𜤼 | 𓌹 𓂝 𒁕 𒀳 𓍁  
 𜥉 𜥊 𜥋 𜥌 𜥍 𜥎 𜥏 𜥐 𜥑 𜥒 𜥓 𜥔 𜥕 𜥖 | 𐘠 TI 𜒋 𜒍 𜒎 𜒏 𜒌 𜒐  
-𜥗 𜥘 𜥙 𜥚 𜥛 𜥜 𜥝 𜥞 𜥟 𜥠 | 𓐪 𓇪 𓏜 𓇩 𓊵 𓏛 𓏝 𒈨  𒤈  𒤉 𛾳𛾴𛾵𛾶
-𜥛                                     ?
-𜦑 𜦒 𜦓 𜦔 𜦕 𜦖 𜦗 𜦘 𜦙 𜦚 𜦛 𜦜 𜦝 𜦞 𜦟 𜦠 𜦡 𜦢 𜦣 𜦤 𜦥 𜦦 𜦧 𜦨 𜦩 𜦪 | 𜓡 𐘫 PU 𐀢 pu  𜎎 moᵛ 
+𜥗 𜥘 𜥙 𜥚 𜥛 𜥜 𜥝 𜥞 𜥟 𜥠 | 𓐪 𓇪 𓏜 𓇩 𓊵 𓏛 𓏝 𒈨  𒤈  𒤉 𛾳𛾴𛾵𛾶  
+𜥛                                     ?  
+𜦑 𜦒 𜦓 𜦔 𜦕 𜦖 𜦗 𜦘 𜦙 𜦚 𜦛 𜦜 𜦝 𜦞 𜦟 𜦠 𜦡 𜦢 𜦣 𜦤 𜦥 𜦦 𜦧 𜦨 𜦩 𜦪 | 𜓡 𐘫 PU 𐀢 pu  𜎎 moᵛ  
 𜦫 𜦬  
 𜦯𜦰𜦱𜦲 𜦮 𜦳 𜦭 | 𛹢 𛹜 𛹟  𜑂 𜑁 𜎛  𛹛𛹝𛹞𛹠𛹡𛹣𛹤𛹥  𐚌 𐙪 𐋁 𐋄 𐀋 𔕊 𔕋 𔕌 𔕍 𔕎  
 𜦴 𜦵 𜦶 𜦷 𜦸  | 𜐳 𜐲 𜐵 𜐶 K  
-𜦾 𜧟  ≈ 𜦮 | 𛹢
-𜦹 𜦺 𜦻 𜦼 𜦽 𜦾 𜦿 𜧀 ≈ 𜦮 
-𜧁 𜧂 𜧃 𜧄 𜧅 𜧆 ≈ 𜦮 
-𜧇 𜧈 𜧉 𜧊 𜧋 𜧌 𜧍 𜧎 𜧏  ≈ 𜦳 
+𜦾 𜧟  ≈ 𜦮 | 𛹢  
+𜦹 𜦺 𜦻 𜦼 𜦽 𜦾 𜦿 𜧀 ≈ 𜦮  
+𜧁 𜧂 𜧃 𜧄 𜧅 𜧆 ≈ 𜦮  
+𜧇 𜧈 𜧉 𜧊 𜧋 𜧌 𜧍 𜧎 𜧏  ≈ 𜦳  
 𜧐  
-𜧑 𜧒 𜧓 𜧔 𜧕 𜧖 𜧗 𜧘 𜧙 𜧚 𜧛 𜧜 𜧝 𜧞
+𜧑 𜧒 𜧓 𜧔 𜧕 𜧖 𜧗 𜧘 𜧙 𜧚 𜧛 𜧜 𜧝 𜧞  
 𜧟 𜧠 𜧡 𜧢  
 𜧣 𜧤 𜧥 𜧦 𜧧 𜧨 𜧩 𜧪 𜧫 𜧬 𜧭 𜧮 𜧯 𜧰 𜧱 𜧲 𜧳 |  
 𜧴 𜧵 𜧶 𜧷 𜧸 𜧹 𜧺 𜧻 𜧼 𜧽 𜧾 𜧿 𜨀 𜨁 𜨂 𜨃 𜨄 𜨅  
@@ -2533,7 +2533,7 @@ representatives: 𜜛 𜜙 𜜢 𜜿 𜜧 𜜹 𜜻 𜝀 𜝁 𜝂 𜝅 𜝆 �
 
 𜬬 𜬳 𜬹 𜭇 𜭈 𜭋 𜭌 hand & hoof ?  
 
-# very important sign 𜭒 seems to be somewhat abstract between an open 𓎡 ≠ 𓎸 caraffe and 𓂓 !
+# very important sign 𜭒 seems to be somewhat abstract between an open 𓎡 ≠ 𓎸 caraffe and 𓂓 !  
 𜭡 𜭒 𜮗 𜮝 , both forms explicitly mixed in 𜮆 ! Excessive mix: 𜮃 𜮄 𜮅  
 𜭒 1. ka 2. pot wie pfote? 𜛺 𜛾 𜦮 beetle/Käfer doesn't help  
 𜮇 ⇔ leaves 𜠄 𜠅 𜠆 𜠇  

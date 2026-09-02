@@ -6,7 +6,7 @@
 [[𐘱]] @ Mars 𐀀𐀩𐘱 	ᵐa-re-ja Mars	αρεία	Άρης	divine epithet  
 𓅓 𓂋 mayor მმართველი mmartveli  
 
-𓂝 𓈖 𓁹 | eyeⁿ | عيون ayn עין ʿáyin עינא 眼 yǎn  oο oMICROn ≠ ω 
+𓂝 𓈖 𓁹 | eyeⁿ | عيون ayn עין ʿáyin עינא 眼 yǎn  oο oMICROn ≠ ω  
 
 𓁹 𓂋 𓄿 mira ⇔  
 𓌻 𓂋 𓏏 𓏮 𓁹 𓁹 | eyes | μάτια mátia mirati [[2]] [[moyer]] !  
@@ -42,11 +42,11 @@
 
 𒀀𒋫𒈥 a-ta-mar video.[[moyr]] I have seen √[[mir]]  
 
-𓍄 𓏛 𓏏 𓏥 | miracles, marvels | bjꜣt | Arm. հdelaysšazkʿ hraškʿ "miracle"; Lat. mīrāculum; 
-𓍄 𓏛 𓏏 𓏥 | miracles, marvels | bjꜣt | Skt. चमत्कार camatkāra;θαῦμα thaûma 
+𓍄 𓏛 𓏏 𓏥 | miracles, marvels | bjꜣt | Arm. հdelaysšazkʿ hraškʿ "miracle"; Lat. mīrāculum;  
+𓍄 𓏛 𓏏 𓏥 | miracles, marvels | bjꜣt | Skt. चमत्कार camatkāra;θαῦμα thaûma  
 
-𒆷𒉡𒅕 la naẓir  nulla-seer
-𒆷𒉡𒅕 disregard
+𒆷𒉡𒅕 la naẓir  nulla-seer  
+𒆷𒉡𒅕 disregard  
 
-𒀀𒂇 a-mir emir
-𒀀𒂇 emissar, envoy!
+𒀀𒂇 a-mir emir  
+𒀀𒂇 emissar, envoy!  

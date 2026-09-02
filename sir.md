@@ -12,9 +12,9 @@
 
 𒀭𒌋𒌋 𒀭𒉽 Azur Mazda see Mars ≈ 𜑰𜎐𜎅 Šimut 𒀭♂ •Sir Martʰ  
 
-[[𓇓]] shar < zar < Zeuger < 𓊃 𓇋 𓀀 #zikarīm "begetter"
+[[𓇓]] shar < zar < Zeuger < 𓊃 𓇋 𓀀 #zikarīm "begetter"  
 
-𒁍 SÍR
+𒁍 SÍR  
 
 𓊃 𓇋 𓀀 Sir [[man]]  ⇔ senior зæронд zærond [[old]] [[gero]]nt  
 
@@ -22,17 +22,17 @@
 𓊃 𓇋 𓀀 #zikarīm 𒍥𒅗𒊑𒅎 zi-ka-ri-im 𓋴 𓇋 𓎛 𓃶  
 𓊃 𓇋 𓀀 •husband زوج zōj শওহর śoōhor গিৰি giri ϩⲁⲓ ϩⲉⲓ  
 𓊃 𓇋 𓀀 •husband σύζυγος sýzygos !  
-𓊃 𓇋 𓏲 𓀀 𓏥  主人 zhǔrén masters 𓁷 𓂋 / 𓌂 / 𓎟 𓀀 
+𓊃 𓇋 𓏲 𓀀 𓏥  主人 zhǔrén masters 𓁷 𓂋 / 𓌂 / 𓎟 𓀀  
 
-𒂟
-𒂟𒎌 𒌇𒆷𒋾 zabi tug-la-ti "fighting men"  [[zir]] •Serben
+𒂟  
+𒂟𒎌 𒌇𒆷𒋾 zabi tug-la-ti "fighting men"  [[zir]] •Serben  
 
 𓋴 𓂋 𓃱    | giraffe  | 𒁍 SÍR √groß high Hohes Tier  
 𓋴 𓂋 𓀔 𓀀 | nobleman, magistrate | граф Graf ≈ Giraffe  
 𓋴 𓂋 𓀔 𓀀 | nobleman, magistrate | सरदार sardar signore [[Syrer]] ™  
 𓋴 𓇋 𓎛 𓃶  | noble | šarīf شريف  ⇔ [[sheep]]  
 
-𒊊 𓃭  ŠAKKAN₂  Saxon "High priest" in 𒊊𒀴 ˢÌRʷARAD servant steward 𓊃 𓇋 𓀀 sakkanakuᵐ 𓋴 𓂋 𓀔 𓀀 senator
+𒊊 𓃭  ŠAKKAN₂  Saxon "High priest" in 𒊊𒀴 ˢÌRʷARAD servant steward 𓊃 𓇋 𓀀 sakkanakuᵐ 𓋴 𓂋 𓀔 𓀀 senator  
 
 𒀀𒊺𒅕 a-še-ir overseer 𓁹 𓊨 Osiris  
 
@@ -69,10 +69,10 @@
 𓊃 𓏤  sir: man (𓊃 [common](common)er > human )  
 
 
-# 𓅭𓇳
+# 𓅭𓇳  
 𒇽𒋗𒌓𒊕 | ˢEunuch | ⲥⲓⲟⲩⲣ siour סָרִיס sarís 𒌓 / ☼ / 𓅭𓇳 sir zar !? (  𒋗𒌓 cheiro/sū́ra/सूर )  
 
-# sir syrer
+# sir syrer  
 𓋴 𓇋 𓎛 𓃶 < 𒃻𒄣𒋾 šá-qu-ti šáquti "high"  
 𓋴 𓇋 𓎛 𓃶 | exalted | 𒍢𒊏𒀀𒋾 ṣi-ra-a-ti  
 
@@ -129,13 +129,13 @@
 𓊃 𓅨 𓂋 𓀁 | drink | #zwr ≈ sir 𓀁 je/yo :  
 𓋴 𓅨 𓂋 𓇋 𓀁 | drink | #svrj  
 
-𓋴 𓂝 𓎛 𓋘 | rank, dignity (of Royalty) | saha [[sir]] [[noble]]
+𓋴 𓂝 𓎛 𓋘 | rank, dignity (of Royalty) | saha [[sir]] [[noble]]  
 
-𓊃 | man, person | s | PIE *suH-* "self" > Lat. suus; ἑ he "him"; Skt. स्व sva "self"; self 
-𓊃 𓂋 𓏲 | officials |  Ar. سَيِّد sayyid "lord, sir"; שַׂר sar "prince"; Akk. šarru "king" 
+𓊃 | man, person | s | PIE *suH-* "self" > Lat. suus; ἑ he "him"; Skt. स्व sva "self"; self  
+𓊃 𓂋 𓏲 | officials |  Ar. سَيِّد sayyid "lord, sir"; שַׂר sar "prince"; Akk. šarru "king"  
 
-𓀬 amansir <> 𓀸 @ 𓃱  man-à-sir 𓏠 𓈖 𓃒 𓀸 ⲙⲁⲛⲉⲥⲱⲟⲩ manager
+𓀬 amansir ⇔ 𓀸 @ 𓃱  man-à-sir 𓏠 𓈖 𓃒 𓀸 ⲙⲁⲛⲉⲥⲱⲟⲩ manager  
 
-𓎛 𓁷 𓂋 𓈐 | (adj.) distant | შორეული šoreuli < shair sir < √dura  -''-  +++
+𓎛 𓁷 𓂋 𓈐 | (adj.) distant | შორეული šoreuli < shair sir < √dura  -''-  +++  
 
-𒋗𒉾 šuʳpeš 𒋗𒉾 manu-peš [[sir]]-peš fisherman
+𒋗𒉾 šuʳpeš 𒋗𒉾 manu-peš [[sir]]-peš fisherman  

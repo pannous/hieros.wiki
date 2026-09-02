@@ -1,8 +1,8 @@
-# [[𓏞]] 𓏟 scribe [[scrape]] [[script]] ⲍⲣⲁⲫⲏ ⲕⲣⲁⲫⲏ graph
+# [[𓏞]] 𓏟 scribe [[scrape]] [[script]] ⲍⲣⲁⲫⲏ ⲕⲣⲁⲫⲏ graph  
 
-𒊬 ŠAR šakar šahar •SCAR scribe!  सब्ज़ sabz 𒍨 zib2 IE *sker-* ‘cut’ sek- 𒍨 zig zeug- zeig-
+𒊬 ŠAR šakar šahar •SCAR scribe!  सब्ज़ sabz 𒍨 zib2 IE *sker-* ‘cut’ sek- 𒍨 zig zeug- zeig-  
 
-scribe < [[drive]] < treib [ضرب](https://en.wiktionary.org/wiki/%D8%B6%D8%B1%D8%A8)
+scribe < [[drive]] < treib [ضرب](https://en.wiktionary.org/wiki/%D8%B6%D8%B1%D8%A8)  
 
 graph > فرح harf "letter" < ح ر ف ḥ-r-f  חָרַף ḥarap “to scrape, sharpen"  
 
@@ -10,8 +10,8 @@ graph > فرح harf "letter" < ح ر ف ḥ-r-f  חָרַף ḥarap “to scrape
 
 𓋇 𓏏 𓁐 | (divinity) Seshat (goddess) | •Scrwty [[scrit]] script  
 
-# [[ϧ]] 𓐍 ˢcr
-ⲥⲁⲓ ↔ ⲥϧⲁⲓ 	 to write: SCHREI.ben sⲤϦⲀⲒ
+# [[ϧ]] 𓐍 ˢcr  
+ⲥⲁⲓ ↔ ⲥϧⲁⲓ 	 to write: SCHREI.ben sⲤϦⲀⲒ  
 
 𒈬 𒊬𒊏	mu-sar-ra	im-scarra	inscription	musara #musarû  
 𒈬𒊬𒌑  mu.sar-ú   im-scrúve inscribed 𒅆𒋛𒀀 šcriṭir  
@@ -56,23 +56,23 @@ recorded on this inscribed object
 𓋴 𓐍 𓂋 𓏜 | conduct, plan, counsel, determination, governance| [[scrape]] ⇔ [[bring]]  
 𓋴 𓐍 𓊪 𓂻 | conduct, bring | [[ship]] [[port]]  
 
-𓋴 𓈙 | scribe, write | #sš | שָׁרַשׁ šāraš "to inscribe"; Ar. سَطَرَ saṭara "to write a line"; Akk. šaṭāru "to write" 
+𓋴 𓈙 | scribe, write | #sš | שָׁרַשׁ šāraš "to inscribe"; Ar. سَطَرَ saṭara "to write a line"; Akk. šaṭāru "to write"  
 
-# sec-
-𒍨 ZIQ 𒍠 ZAG <> 𓄡 𓄡 𓂝 𓀁 | scar | <>
-𒍨 ZIQ 𒍠 ZAG 𒍮 «Zeugnis» sign, mark, token, colour, paint •šrib @ zebra 𒍦 𒌍   𒍨 ZIK sᵖiq "speak, zeig"
+# sec-  
+𒍨 ZIQ 𒍠 ZAG ⇔ 𓄡 𓄡 𓂝 𓀁 | scar | ⇔  
+𒍨 ZIQ 𒍠 ZAG 𒍮 «Zeugnis» sign, mark, token, colour, paint •šrib @ zebra 𒍦 𒌍   𒍨 ZIK sᵖiq "speak, zeig"  
 
-𒀾 𒄙 𒑑 AS. (e)scri(va) [[scribe]] "write"  𒄙 •CR 
+𒀾 𒄙 𒑑 AS. (e)scri(va) [[scribe]] "write"  𒄙 •CR  
 
 
-𒈬𒊬𒌑 MU.SARᶥᵛú im-scrúv inscribe
-𒈬𒊬𒂊 MU.SARᶥᵛe im-scrúve inscription
+𒈬𒊬𒌑 MU.SARᶥᵛú im-scrúv inscribe  
+𒈬𒊬𒂊 MU.SARᶥᵛe im-scrúve inscription  
 
-𒅆𒋛𒀀 šiᵍdir scribed signature?
+𒅆𒋛𒀀 šiᵍdir scribed signature?  
 
-𒌍𒆠 esh-kiᵛ inscribed
+𒌍𒆠 esh-kiᵛ inscribed  
 
-𒅆𒆍𒋾 si₃kit-ti ≈ sculpture
-𒅆𒆍𒋫 si-kit-ta ≈ sculpture
+𒅆𒆍𒋾 si₃kit-ti ≈ sculpture  
+𒅆𒆍𒋫 si-kit-ta ≈ sculpture  
 
-זֵכֶר zēkher  𒍨𒊒  zik-ru  name @ scribe
+זֵכֶר zēkher  𒍨𒊒  zik-ru  name @ scribe  

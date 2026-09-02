@@ -4,7 +4,7 @@
 [[𓄛]] Tier 𓂧𓂋𓄛  θήρ 𐌳𐌹𐌿𐍃 tsir@Bantu  
 [[𓄜]] tail  [𓄛](𓄛) 𒌋𒌋𒌆𒇻   man-tul-lu vs  
 [[𓅂]] tyw® طير ṭīr 𒋻𒊒 tar-ru < πTier ptero [[𓆃]] [🐦 bird](bird) madár  
-𒄷 iṣṣūru 
+𒄷 iṣṣūru  
 [[𓃒]] Taur ⇔ 𓌻 𓂋 𓂺 𓃓 | fighting bull | 𒀫 amar  
 [[𓌻]] TAUR ⇔ tear [[tie]] 𓌻 𓂋 𓍢 𓂡  amarrar "bind"  
 [[𓆞]] #xa® чӏара	çʼərə  
@@ -19,7 +19,7 @@
 
 𒁰 ⇔ 𒄊 ⇔ 𒊊 󳧖 𓃬 𓃮  
 
-𒀲 𒎌 anše.mes ≈ 𒈧𒀲 mas.anše "animals"
+𒀲 𒎌 anše.mes ≈ 𒈧𒀲 mas.anše "animals"  
 
 𜧖 𜧗 𜧘 𜧙 𜧚 𜧛 𜧜 𜧝 𜧞 𜧞 tail @ [[taur]]  
 
@@ -104,7 +104,7 @@ tɕiau चिड़िया ciṛiyā 鳥類 ちょうるい, chōrui թռչո�
 𓂝 𓆑 𓄿 𓂡 | devour, tear off | devour ∼ tear  
 
 Große (Rabi) Raubtiere distinguishable through ablaut:  
-# Raub => leap Laub lauf
+# Raub => leap Laub lauf  
 Fox lape  
 Wolf lupus  
 Lion Labi Raub__  
@@ -114,7 +114,7 @@ Rabe
 Tier = цæрæгой cærægoj сирд sird @ Ossetian < Skythian  
 
 
-# BAD
+# BAD  
 𓈋 𓏴 𓅪 txar ∼ star(ling) 𓅂 @ Bas  
 
 𒋢𒇻𒇻 	su-lu-lu Saal, shelter +++  
@@ -157,28 +157,28 @@ animals of the steppe (Sahara)
 𒈧𒆕	maš₂da₃	mašda	𓄟 𓋴 𓁒 𓃴	 gazelle calf ⇔  
 𒈧𒁰	maš₂tarah	mašdara	young wild goat?  
 
-𒋚 •derr "pork"  𓂧 𓂋 𓄛 @Tehran [[Iran]] vs Tauran 𓃓 Turan
+𒋚 •derr "pork"  𓂧 𓂋 𓄛 @Tehran [[Iran]] vs Tauran 𓃓 Turan  
 
-𒉣𒇬;𒂍𒉣𒇬	tur₃;e₂ tur₃ 	tur 𓃓	animal stall < stier ≈ store	es'tur	#tarbaşu תָּא taʳ  <> آخور âxur staple !
+𒉣𒇬;𒂍𒉣𒇬	tur₃;e₂ tur₃ 	tur 𓃓	animal stall < stier ≈ store	es'tur	#tarbaşu תָּא taʳ  ⇔ آخور âxur staple !  
 𒂍𒉣𒇬 e₂ tur₃ ≈ étable < tabir 𓏏 𓊪 𓇋 𓅱 𓃒 | ox |  Tapir > ταῦρος > távros > Taur > 𒋗𒌑𒊒 šūru cowr < capri:cattle  
 
-𓄜 bétail livestock
-<>
-𒋫𒇷𒀉𒌓 ta-li-id-tam
-𒋫𒇷𒀉𒌓 talīd.tam 𓄜™
-𒋫𒇷𒀉𒌓 young animals <<
+𓄜 bétail livestock  
+⇔  
+𒋫𒇷𒀉𒌓 ta-li-id-tam  
+𒋫𒇷𒀉𒌓 talīd.tam 𓄜™  
+𒋫𒇷𒀉𒌓 young animals <<  
 
 
-𒌋𒈠𒈬 	u¹ma-muˡ <> mammal / animal
-𒌋𒈠𒈬 	(coll.) beasts, animal
-<>
-𒉆𒈦𒌅 	ᵃnam-maš-tu ᵃnamaštuᵐ
-𒉆𒈦𒌅 	animals™, moving things ☑
+𒌋𒈠𒈬 	u¹ma-muˡ ⇔ mammal / animal  
+𒌋𒈠𒈬 	(coll.) beasts, animal  
+⇔  
+𒉆𒈦𒌅 	ᵃnam-maš-tu ᵃnamaštuᵐ  
+𒉆𒈦𒌅 	animals™, moving things ☑  
 
 
-𓆏 Kröte  𓂋 𓅱 𓂧 𓆏 ᶜrud
-𓆏 Kröte 𒢷 𒆵 KʳUŠU₂ creature
+𓆏 Kröte  𓂋 𓅱 𓂧 𓆏 ᶜrud  
+𓆏 Kröte 𒢷 𒆵 KʳUŠU₂ creature  
 
 
-𒀭𒈾𒀀𒋾 anᵐna-a-ti
-𒀭𒈾𒀀𒋾 animals, things
+𒀭𒈾𒀀𒋾 anᵐna-a-ti  
+𒀭𒈾𒀀𒋾 animals, things  

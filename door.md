@@ -1,4 +1,4 @@
-Tor תרעא tar‘ā դուռ duṙ  দুৱাৰ duar ဒွာရ dwara דשא dasha θύρα thúra
+Tor תרעא tar‘ā դուռ duṙ  দুৱাৰ duar ဒွာရ dwara דשא dasha θύρα thúra  
 [[𓉿]] door < Tür < 𐎘𐎙𐎗 ṯġr > שַׁעַר shá'ar Scharnier @ shack  
 [[𓉻]] dart, dort, door! dolmen 大門 대문 daemun だいもん daimon  
 [[𓉐]] portor partier parterre [[𓇾]] Pforte воро́та voróta  
@@ -9,8 +9,8 @@ Tor תרעא tar‘ā դուռ duṙ  দুৱাৰ duar ဒွာရ dwara ד
 [[𓈋]] דירה dirá דיור diyúr "dwelling"  
 [[𓇽]] •doort [[duat]] 𓋴 𓇼 𓃀 𓉐 𓇽 seven gates of the Duat  
 [[𓈎]] 𓄿 𓂋 𓏏 | door-bolt | √Tür!arret 𓈎 TAR ∼ QAR 𓏘 guard  
-[[𒅅]] 𒡟 𒡞 𒃷 𒟮 
-[[𒋀]] 𛶈𛶉𛶊𛶋𛶌 𐃎
+[[𒅅]] 𒡟 𒡞 𒃷 𒟮  
+[[𒋀]] 𛶈𛶉𛶊𛶋𛶌 𐃎  
 [[𒂍]] ᴴÉ ∼ [[𒂊]] Eˡ hall hole < 口 Kuhle  
 [[𒂍]] ᴴÉᵏ 𒅅 ᴴIG arc [[𓉿]]  
 [[𓉔]] hu-el; hi-el; el; e-el; e-ul; ú-el “door, gate”  
@@ -21,11 +21,11 @@ Tor תרעא tar‘ā դուռ duṙ  দুৱাৰ duar ဒွာရ dwara ד
 [[𒂊]] in 𒂊𒂖  
 [[𒂍]] in 𒂍𒂖  
 [[𒌑]] in 𒌑𒂖  
-[[𒁱]] 𒜒 𒜉 𒜌 𒜍 𒜎 𒜏 𒜐 𒜑 "blood" ≈ house, family?
-󴇚 󴇛 󴇜 󴇙 󴇝 󴇞 󴊆 󴊇 󴊈 󴊉 󴫇 󴊊 󴊃 𓊁 𒞀 𒞁 𒞂 𒞃 𒞄 :
-[[𒊓]] [[𒂍]] [[𒆍]] [[𒁖]] [[𒂊]] 𒂍 𒒩 𒒪 𒂓 𒂎 𒂏 𒂐 𒂑 𒂒 [[𒂡]] [[𒆟]] "house" of ...
+[[𒁱]] 𒜒 𒜉 𒜌 𒜍 𒜎 𒜏 𒜐 𒜑 "blood" ≈ house, family?  
+󴇚 󴇛 󴇜 󴇙 󴇝 󴇞 󴊆 󴊇 󴊈 󴊉 󴫇 󴊊 󴊃 𓊁 𒞀 𒞁 𒞂 𒞃 𒞄 :  
+[[𒊓]] [[𒂍]] [[𒆍]] [[𒁖]] [[𒂊]] 𒂍 𒒩 𒒪 𒂓 𒂎 𒂏 𒂐 𒂑 𒂒 [[𒂡]] [[𒆟]] "house" of ...  
 
-𒊑 di₅ dalᵉ Diele 𒊑𒌅 	dalᵉtu דֶּלֶת delet 	"door™"
+𒊑 di₅ dalᵉ Diele 𒊑𒌅 	dalᵉtu דֶּלֶת delet 	"door™"  
 
 𓂋 𓅱 𓂧 𓌗 𓉐 | tomb-shaft |  
 
@@ -49,7 +49,7 @@ Tor תרעא tar‘ā դուռ duṙ  দুৱাৰ duar ဒွာရ dwara ד
 
 ὀροφή f (orophḗ), ), )  
 
-# door ≈ Dach
+# door ≈ Dach  
 ጣራ ṭara ≈ Dach [[roof]]  
 𒋫𒊏𒀭 ta-ra-an ≈ Dach  
 ጣራ ṭara > teulada ⇔ [[Teil]]  
@@ -64,12 +64,12 @@ Coptic: ⲣⲟ (ro), ⲥⲃⲉ (sbe)
 𓂝 𓂋 𓂋 𓅱 𓏏 guard > gate  
 𓅱 𓂸 𓏏 𓉐 path    gateway  
 
-𓋴 𓃀 𓇼 𓄿 𓉐 | door | [separation](separate)
+𓋴 𓃀 𓇼 𓄿 𓉐 | door | [separation](separate)  
 𓋴 𓃀 𓇼 𓄿 𓉐 | door | ⲥⲃⲉ çêber spare Sparung ишек işek пчъэ pĉɛ  
 𓋴 𓃀 𓇼 𓄿 𓉐 | door | Späh Spicker sparta Spalt spartier portal?  
 
-# Tor ≈ Teil <> port ≈ part
-𓇋 𓃀 𓃙 𓉐 | refuge, shelter | υπόθαλψη ypóthalpsi Abteil 
+# Tor ≈ Teil ⇔ port ≈ part  
+𓇋 𓃀 𓃙 𓉐 | refuge, shelter | υπόθαλψη ypóthalpsi Abteil  
 
 [[𓉿]] DOOR > уйкэ Proto-Tungusic *ura-* уркэ urkə [[𓉻]] arc  
 
@@ -122,7 +122,7 @@ Oromo: baibala
 𐌳𐌰𐌿𐍂𐌰𐍅𐌰𐍂𐌳𐌰 	 dørawerda	Tür-wärter +++	 porter,gatekeeper  
 𐌳𐌰𐌿𐍂𐍉𐌽𐍃 	 daurōns 	Twor 2-doors !!!	 double gate  
 
-斗 (鬥)	dǒu duel <>  [[door]] 鬥 ≈ 門 [[2]]
+斗 (鬥)	dǒu duel ⇔  [[door]] 鬥 ≈ 門 [[2]]  
 
 𒀀𒇧𒇻 	a-bul-lu (sic!) a'por™  
 𒀀𒇧𒇻 	gate  

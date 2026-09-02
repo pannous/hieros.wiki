@@ -2,12 +2,12 @@
 [[𓋟]] #nbw noble "gold"  
 [[𓋞]] ἄριστος aristocrate 𒃲𒍪 erištiₓ	𒂊𒊑𒅖𒋾 e-ri-iš-ti 𒂊𒊑𒅖𒌈 #eršu "wise"  
 [[𓅉]] bik-nbw Horus name  
-[[𓃶]] šarīf 𓋴 𓇋 𓎛 𓃶 noble 𓋴 𓍊 𓐍 ennoble
-[[𓋩]] in 𓊃 𓂝 𓎛 𓋩 𓏛 = 
-[[𓀭]] in 𓊃 𓂝 𓎛 𓀭 = 
-[[𓀽]] in 𓊃 𓂝 𓎛 𓃶 𓀽
-[[𓀾]] in 𓊃 𓂝 𓎛 𓀾
-[[𓀙]] [[Sir]] 𓋴 𓂋 𓀙 Graf 𓋴 𓂋 𓃱
+[[𓃶]] šarīf 𓋴 𓇋 𓎛 𓃶 noble 𓋴 𓍊 𓐍 ennoble  
+[[𓋩]] in 𓊃 𓂝 𓎛 𓋩 𓏛 =  
+[[𓀭]] in 𓊃 𓂝 𓎛 𓀭 =  
+[[𓀽]] in 𓊃 𓂝 𓎛 𓃶 𓀽  
+[[𓀾]] in 𓊃 𓂝 𓎛 𓀾  
+[[𓀙]] [[Sir]] 𓋴 𓂋 𓀙 Graf 𓋴 𓂋 𓃱  
 
 𒈾 NAᵇᵃˡ “noble”	mahra	mahra	maha		#mahrû "foremost"  
 𒉌 NIᵇᵃˡ in 𒉌 zal² 𒉌𒍝𒀠 zal 𓋴 𓇋 𓎛 𓃶  šľachtic  "noble"  
@@ -29,9 +29,9 @@
 𓋴 𓇋 𓎛 𓃶  soy noble => soylu 𒇽 nobleman   [[al]] ـلی ـلو -lı, -li, -lu, -lü from Turkic -lig [[ler]]  
 
 
-𒆗;𒊷;𒅆;𒆂;𒅊	sag₈;sag₉;sag₁₀;šeg₁₀;sag₁₂	sag	good, sweet, beautiful; goodness, good (thing)	
+𒆗;𒊷;𒅆;𒆂;𒅊	sag₈;sag₉;sag₁₀;šeg₁₀;sag₁₂	sag	good, sweet, beautiful; goodness, good (thing)  
 
-𓊃 𓈙 𓆸 sweet swag sehr-gut sehr-schön 𓁹 𓁺 𓁻 𓁼 𓂀 Zeuge
+𓊃 𓈙 𓆸 sweet swag sehr-gut sehr-schön 𓁹 𓁺 𓁻 𓁼 𓂀 Zeuge  
 
 𓃶 велмо́жа velmóža [[𒈧]] máš 𒈦 MAŠ ⇔ 𓄟 ⇔ ♂ ☿ ♀  
 
@@ -42,7 +42,7 @@
 𒋼𒄱𒃻𒊕𒂠 			MUL₂-ar₂-ša₂-SAG-ḪUN 		α Arietis  
 𒋼𒅆𒃻𒊕𒂠 			MUL₂-IGI-ša₂-SAG-ḪUN 		β Arietis  𓃶 Aries 	♈  
 
-# Aries ante Taurus
+# Aries ante Taurus  
 𒀭𒋫𒅅	an-ta-ĝal₂ antaĝal	נאצל ᵃnéétsal notable noble (𒀭𒋫 ἀνώτερος anṓteros)  
 
 𒍀	ušum	ušum	< unsum > unum  "first and foremost"  
@@ -50,4 +50,4 @@
 
 𓂋 𓏏 𓊪 𓂝 𓏏 | (fem.) noble, heir | •pharit > وريث warīth varis @ Turk vir  
 
-𓋴 𓂝 𓎛 𓋘 | rank, dignity (of Royalty) | saha [[sir]] [[noble]]
+𓋴 𓂝 𓎛 𓋘 | rank, dignity (of Royalty) | saha [[sir]] [[noble]]  

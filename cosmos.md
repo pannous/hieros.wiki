@@ -1,4 +1,4 @@
-# cosmos
+# cosmos  
 
 𓇯 Air  
 𓊃 «zement» timen  𒁴 𒈨𒂗  tim-me-en™ tim-mi-in #timin •timber zimmer təməl θεμέλῐος "foundation"  
@@ -8,7 +8,7 @@
 
 𒆧 𒆳 kiš-mat kišmat cosmos  
 
-𒍨 ≈ 𒉒·𒌍  ≈ 𒀲 ≈ 𒉒 ·𒁹𒐀  ḫaš₂ ≈ kiššati ≈ 𒀔 
+𒍨 ≈ 𒉒·𒌍  ≈ 𒀲 ≈ 𒉒 ·𒁹𒐀  ḫaš₂ ≈ kiššati ≈ 𒀔  
 
 𒆠𒊹 kišar ≈ 𒆧𒆠 ≈ 𒆧𒆳 [[cosmos]]  
 𒆠𒊹 ki-šar₂ horizon, everywhere, the whole earth, totality  
@@ -200,7 +200,7 @@ Uruk-period worldview: water enables agriculture and animal husbandry, thus feed
 
 𒀭𒁹𒀭 [[street]] visually [[milky way]] 𒋻 callaˣ ≈ galaxis  @ [[cosmos]] ?  
 
-# other possible galactic identifications
+# other possible galactic identifications  
 
 𒌶 URIN orion? (hunter) ⇔ 𒌨𒉏  
 

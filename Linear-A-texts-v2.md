@@ -1,12 +1,12 @@
-# Linear-A-texts
+# Linear-A-texts  
 
-Complete GORILA-derived Linear A Explorer transcription. Numerals, fractions,
-separators, logograms, uncertainty markers, and physical line layout are preserved.
-Source: https://github.com/mwenge/lineara.xyz/blob/master/LinearAInscriptions.js
-Source revision: 083cb0cdbcd908ec2a1e6399a656e01ff3549256
-Convention: 𐝫 = source lacuna/damage marker; | = physical line ending; || = missing physical line(s).
+Complete GORILA-derived Linear A Explorer transcription. Numerals, fractions,  
+separators, logograms, uncertainty markers, and physical line layout are preserved.  
+Source: https://github.com/mwenge/lineara.xyz/blob/master/LinearAInscriptions.js  
+Source revision: 083cb0cdbcd908ec2a1e6399a656e01ff3549256  
+Convention: 𐝫 = source lacuna/damage marker; | = physical line ending; || = missing physical line(s).  
 
-https://phis.me/sigla/document/ARKH%201a/
+https://phis.me/sigla/document/ARKH%201a/  
 ARKH 1a   𐝫 𐘳𐘢 𐄁 𐘌 𐝫 𐘸 | 𐝫 𐄁 𐘇𐘴 𐝫 || 𐘇𐘲𐘻𐙈 𐝫 | 𐘗 𐄈 𐝆 𐘇𐘂 𐝫 | 𐘻𐘸𐘞𐘗 𐝫  
 𐝫 ta-pi  •qa 𐝫 ki | 𐝫  a-ra 𐝫 || a-su-mi-•dwo 𐝫 | ne 2 ½ a-pa 𐝫 | mi-ki-sa-ne 𐝫  
 
@@ -1385,7 +1385,7 @@ KH Wa 1019   𐝃
 ¼  
 
 KH Wa 1020   𐝫 𐄁  
-𐝫   
+𐝫  
 
 KH Wc 2001   𐘵   𐘵 ² ⁰ ⁰ ¹  
 AB61   AB61 ² ⁰ ⁰ ¹  
@@ -1688,7 +1688,7 @@ KN Wc 30   𐝫 𐘱𐘴
 𐝫 ja-ra  
 
 KN Za 17   𐝫 𐘱𐘿 𐄁  
-𐝫 ja-qe   
+𐝫 ja-qe  
 
 KN Za 18   𐝫 𐄁 𐝫 𐘱 𐄁 𐝫 𐄁 𐝫 𐘱 𐄁 𐘱𐘮 𐝫 𐄁 𐝫  
 𐝫  𐝫 ja  𐝫  𐝫 ja  ja-wa 𐝫  𐝫  
@@ -1697,7 +1697,7 @@ KN Zb 4   𐝫 𐘶 𐄁 𐘱𐘤 𐄁 𐘤 𐝫
 𐝫 AB65  ja-si  si 𐝫  
 
 KN Zb 5   𐘇𐘹𐘭𐘤𐘠 𐄁  
-a-tu-ri-si-ti   
+a-tu-ri-si-ti  
 
 KN Zb 20   𐝫 𐘅𐘇𐘰  
 𐝫 na-a-•no  
@@ -1712,7 +1712,7 @@ KN Zb 40   𐘇𐘂𐘸 | 𐘉𐘅𐘇
 a-pa-ki | u-na-a  
 
 KN Zc 6   𐘟𐘠𐘭 | 𐘇𐘆𐘀𐘸𐘠𐘂𐙂 𐄁 𐘝𐘱𐘯 𐄁 | 𐘶 𐙂 𐘅 𐘂 𐙂 𐘯 𐘉 𐝫 𐘚 𐙀 𐄁  
-•pe-ti-ri | a-di-da-ki-ti-pa-ku  ni-ja-nu  | AB65 ku na pa ku nu u 𐝫 i •zu   
+•pe-ti-ri | a-di-da-ki-ti-pa-ku  ni-ja-nu  | AB65 ku na pa ku nu u 𐝫 i •zu  
 
 KN Zc 7   𐘇𐘾𐘯𐘍𐘠 𐄁 𐘬𐘴𐘙 𐄁 𐘇𐙀𐘴 𐄁 | 𐘱𐘞𐘴𐘇𐘅𐘗 𐄁 𐘣𐘢 𐝫 𐄁 𐝫  
 a-ka-nu-za-ti  duʳ-ra-re  a-•zu-ra  | ja-sa-ra-a-na-ne  wi-pi 𐝫  𐝫  
@@ -1730,7 +1730,7 @@ KY Zg 1   𐛴
 A581  
 
 MA 1a   𐄂𐘚𐘬𐘣 𐄁 𐘨 𐄁 𐘿𐘦𐘻𐘯 𐄁  
-*903-i-duʳ-wi  AB47  qe-de-mi-nu   
+*903-i-duʳ-wi  AB47  qe-de-mi-nu  
 
 MA 1b   𐘇𐙁 𐄁 𐘨 𐄁 𐘿𐘦𐘻𐘯  
 a-ma  AB47  qe-de-mi-nu  
@@ -1958,7 +1958,7 @@ PH Wc 46   𐙴𐘡   ≈   𐘠
 *328-e   ≈   ti  
 
 PS Za 2   𐝫 𐘙𐘚𐘥 | 𐘳𐘅𐘚𐙕𐘠 𐄁 𐝫 𐄌 𐝫 𐘱𐘠 𐄁 𐘱𐘞𐘞 𐝢 𐘋 𐄁  
-𐝫 re-i-ke | ta-na-i-A301-ti  𐝫 6 𐝫 ja-ti  ja-sa-sa 𐝢 me   
+𐝫 re-i-ke | ta-na-i-A301-ti  𐝫 6 𐝫 ja-ti  ja-sa-sa 𐝢 me  
 
 PYR 1   𐘠𐙁𐘘𐘣𐘃 | 𐝦𐙍 𐄘  
 ti-ma-ru-wi-te | *806-vin 90  
@@ -1997,7 +1997,7 @@ ZA 5b   𐘛𐘯𐙁𐘙 𐄑 | 𐘤𐘢𐘸 𐄇 𐝆 𐙁 𐘾 | 𐘚 𐘳 �
 *28B-nu-ma-re 20 | si-pi-ki 1 ½ ma ka | i ta 3  
 
 ZA 6a   𐙙𐘮𐘅 𐙑 𐄐𐄏 𐘟 𐘶 | 𐘃 𐘻 𐝫 𐄙𐄗 | 𐘚𐘈 𐝫 𐙋 | 𐄐𐄋 𐝫 𐙋 𐄐 | 𐘚 𐝫 𐄈 | 𐝫 𐘜𐘽 𐛭 𐝫 | 𐝫 𐄑 𐝫 𐙋 𐝫 | 𐝫 𐄑𐄋 𐙘 𐝫 | 𐝫 𐄑 𐘚𐘈 | 𐝫 𐄁  
-A305-wa-na AB171 19 𐘟 AB65 | te mi 𐝫 180 | i-se 𐝫 OLIVE | 15 𐝫 OLIVE 10 | i 𐝫 2 | 𐝫 pu₂-ra₂ qa·pa 𐝫 | 𐝫 20 𐝫 OLIVE 𐝫 | 𐝫 25 •zo₂ 𐝫 | 𐝫 20 i-se | 𐝫   
+A305-wa-na AB171 19 𐘟 AB65 | te mi 𐝫 180 | i-se 𐝫 OLIVE | 15 𐝫 OLIVE 10 | i 𐝫 2 | 𐝫 pu₂-ra₂ qa·pa 𐝫 | 𐝫 20 𐝫 OLIVE 𐝫 | 𐝫 25 •zo₂ 𐝫 | 𐝫 20 i-se | 𐝫  
 
 ZA 6b   𐘚𐙂𐘶𐘠𐘛 𐛭 𐄔 𐝃 | 𐛿 𐄓 𐜁 𐄐 𐙢𐘷 | 𐛭 𐄓 𐝫 𐄑 || 𐘂𐘍 𐝫 | 𐝫 𐘚𐙁 𐝫  
 i-ku-ju-ti-*28B qa·pa 50 ¼ | vin+ra 40 vin+ka 10 A312-ta₂ | qa·pa 40 𐝫 20 || pa-za 𐝫 | 𐝫 i-ma 𐝫  
@@ -2120,7 +2120,7 @@ APZa 1   𐘱𐘳𐘚𐙕𐘉𐘱 𐄁 𐝫
 ja-ta-i-*301-u-ja  𐝫  
 
 APZa 2   𐝫 𐘅𐘤 𐄁 𐘚𐘢𐘅𐙁 𐝫 𐄁 𐝫 𐘚𐙂𐘰𐘅𐘹𐘅𐘃 𐝫 | 𐝫 𐘢𐘻𐘅𐘃 𐄁 𐘚𐘅𐘱𐘙𐘳 𐝫 𐄁 𐝫 𐘌 𐄁  
-𐝫 na-si  i-pi-na-ma 𐝫  𐝫 i-ku-pa₃-na-tu-na-te 𐝫 | 𐝫 pi-mi-na-te  i-na-ja-re-ta 𐝫  𐝫 •qa   
+𐝫 na-si  i-pi-na-ma 𐝫  𐝫 i-ku-pa₃-na-tu-na-te 𐝫 | 𐝫 pi-mi-na-te  i-na-ja-re-ta 𐝫  𐝫 •qa  
 
 ARGZg 1   𐘮   ≈   𐙍𐘻  
 AB54/TELA   ≈   vin-mi  
@@ -2129,7 +2129,7 @@ ARKHZc 8   𐙚𐘳𐘧
 *306-ta-je  
 
 ARKHZf 9   𐘱𐘸𐘤𐘸𐘯 𐄁 𐘻𐘀𐙁𐘽 𐄁  
-ja-ki-si-ki-nu  mi-da-ma-ra₂   
+ja-ki-si-ki-nu  mi-da-ma-ra₂  
 
 ARMZg 1   𐜈  
 A606  
@@ -4529,7 +4529,7 @@ IOZa 5   𐝫 𐘚𐘱𐘙𐘆𐘱 𐄁 𐘚𐘱𐘂 𐝫
 𐝫 i-ja-re-di-ja  i-ja-pa 𐝫  
 
 IOZa 6   𐘳𐘅𐘚𐙕𐘉𐘠𐘯 𐄁 𐘚𐘅𐘳𐘚𐙀𐘆𐘤𐘾 𐄁 𐘱𐘞𐘞𐘴𐘋 𐄁  
-ta-na-i-*301-u-ti-nu  i-na-ta-i-zu-di-si-ka  ja-sa-sa-ra-me   
+ta-na-i-*301-u-ti-nu  i-na-ta-i-zu-di-si-ka  ja-sa-sa-ra-me  
 
 IOZa 7   𐘇𐘳𐘚𐙕𐘮𐘱 𐄁 𐘱𐘠𐙭 𐝫  
 a-ta-i-A301-wa-ja  ja-ti-*321 𐝫  
@@ -4562,13 +4562,13 @@ IOZb 10   𐝫 𐘇𐘞𐘞𐘴𐘋
 𐝫 a-sa-sa-ra-me  
 
 KAMZb 1   𐘯𐘁 𐄁 𐝫 𐄁  
-nu-ro  𐝫   
+nu-ro  𐝫  
 
 KANZa 1   𐘇 𐝫 𐄁 𐝫 𐘚 || 𐝫  
 a 𐝫  𐝫 i || 𐝫  
 
 KAZf 1   𐘹𐘯 𐄁  
-tu-nu   
+tu-nu  
 
 KE 6   [no transcription]  
 [no transcription]  
@@ -4976,7 +4976,7 @@ PORZf 2   𐘹𐘢𐘳
 tu-pi-ta  
 
 POZc 1   𐘭𐘿𐘠𐘇𐘞𐘞𐘴𐙱 𐄁  
-ri-qe-ti-a-sa-sa-ra-*325   
+ri-qe-ti-a-sa-sa-ra-*325  
 
 PRZa 1   𐘳𐘅 𐘲 𐘃 𐝫 𐘥 | 𐘈𐘄𐘚𐘱 | 𐘇𐘞𐘞𐝢𐘋  
 ta-na su te 𐝫 ke | se-to-i-ja | a-sa-sa-*802-me  
@@ -5168,4 +5168,4 @@ ZO 1   𐚩 𐄚𐄐𐄍
 *409-vs 217  
 
 ZOZa 1   [no transcription]  
-[no transcription]
+[no transcription]  

@@ -1,4 +1,4 @@
-[[zar]] => [[shar]] ⇔ [[sir]]  𒈗 
+[[zar]] => [[shar]] ⇔ [[sir]]  𒈗  
 
 [[𓇓]] shar < zar < zār za-ar 𒍝 𒅈  Zeuger 𓊃 𓇋 𓀀 #zikarīm 𒋝𒊒 zík-ru "begetter" ⇔ 𒍨  
 

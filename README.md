@@ -78,4 +78,4 @@ The most important sign of early urbanizers was probably
 3.court[𓊖](𓊖)city  
 4.quarter[𓊖](𓊖)  𓆑𓂧𓅱:ЧⲦⲞⲞⲨ:four see [numbers](Numbers) and [cosmos](cosmos)  
 
-[Cuneiform signs](https://files.pannous.com/cuneiform/)
+[Cuneiform signs](https://files.pannous.com/cuneiform/)  

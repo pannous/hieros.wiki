@@ -1,14 +1,14 @@
-# Elamite < proto-elamite
+# Elamite < proto-elamite  
 
-[Download Linear-Elamite Font](http://files.pannous.com/Linear-Elamite.ttf) 
+[Download Linear-Elamite Font](http://files.pannous.com/Linear-Elamite.ttf)  
 
-[[Elamite-Corpus]] based on  [Corpus](https://hatamti-elam.uliege.be/docs) 
+[[Elamite-Corpus]] based on  [Corpus](https://hatamti-elam.uliege.be/docs)  
 
 The closest living relative of Elamite may be [[Brahui]]  
 
-⚠️ 💡 The extend of Elamite scripts reached to the Caucasus at Caspian sea site Sofalin and to Baluchistan/Jiroft in Yahya [[Iran]] !
+⚠️ 💡 The extend of Elamite scripts reached to the Caucasus at Caspian sea site Sofalin and to Baluchistan/Jiroft in Yahya [[Iran]] !  
 
-𒇽𒂊𒆷𒈬𒌑 [LÚ] e-la-mu-ú [Leute] Elamites ≈ Arianites 
+𒇽𒂊𒆷𒈬𒌑 [LÚ] e-la-mu-ú [Leute] Elamites ≈ Arianites  
 
 see [[Elam]] [[Susa]] 𜎒𜑰𜎂 Sušina @ [[Iran]]  
 see Medes  
@@ -28,11 +28,11 @@ Both used Sexagesimal counting except for Animals and Slaves which were counted 
 
 𒆳𒊩 ≈ 𒢯𛸧 чура čura were near identical signs for workeslaves (𒊩 missed the 𒁹 in Susa)  
 𒋡 KA 𓂓  was combined with 𒊩 and 𒆳 in Susa and had a similar form (and meaning) in Uruk  
-𒇻 𒈧 𒈦 had a similar 𒈦 sign for shee goats, 𒇻 with horns appears in both (Susa round without 𒈦)  𜊄 ≈ 𒪠
+𒇻 𒈧 𒈦 had a similar 𒈦 sign for shee goats, 𒇻 with horns appears in both (Susa round without 𒈦)  𜊄 ≈ 𒪠  
 Vessels looked similar and were both combined with 𒆳 and 𒆜 KASKAL 𜎲 𜎳 𜎴 cheese/fruits?  
 𓌸 ploughs [[𒀳]] looked slightly similar to 𓍁, as did arrows 𒋾 (naturally)  
 𒀭 signified a low-status human in early Susa! Maybe as (¬high)servant, or as ethnic contrast to Uruk? (vs 𒈾!)  
-𒀭 Diñir Diener, low-status human in early Susa! 
+𒀭 Diñir Diener, low-status human in early Susa!  
 
 High status humans in Susa are tentative, abstract and have no equivalent in Uruk, one is combined with an animal, one looks a bit like 𔒴 another like 𐘃𓈙 in a box  
 
@@ -40,7 +40,7 @@ Bisexagesimal numbering of grain products was similar
 
 Unfortunately these common number tablets are almost absent from egypt, so that details of the common anchestries divergence are lost. Egypt adopts token tags  
 
-# Linear-Elamite Unicode range 0x1C380 …
+# Linear-Elamite Unicode range 0x1C380 …  
 (vs private range 0XE000 for research conflicting with Indus ) (preliminary, use representatives!)  
 𜎀 𜓾 𜎁 𜎂 𜎃 𜔄 𜎄 𜎅 𜎆 𜎇 𜎈 𜎉 𜎊 𜒝 𜎋 𜎌 𜎍 𜎎 𜎏 𜎐 𜎑 𜎒 𜎓 𜎔 𜎕 𜎖 𜎢 𜎣 𜎗 𜎘 𜎙 𜎚 𜎛 𜎜 𜎝 𜎞 𜎟 𜎠 𜎡  𜎤 𜎥 𜎦 𜎧 𜎨 𜎩 𜎪 𜎫 𜎬 𜎭 𜎮 𜎯 𜎰 𜎱 𜓻 𜎸  𜎲 𜎳 𜎴 𜔆 𜎶 𜎷 𜓫 𜓬 𜎽 𜎾 𜎿 𜏀 𜏁 𜓵 𜎼 𜓏 𜔅 𜏂 𜏃 𜏄 𜏅 𜏆 𜏇 𜏈 𜓰 𜏉  𜏌 𜏍 𜏎 𜏏 𜏐 𜏑 𜏒 𜏓 𜏔 𜓛 𜓜 𜓝 𜓞 𜓟 𜏕 𜏖 𜏗 𜏘 𜏙 𜏚 𜏛 𜏜 𜏝 𜏞 𜏟 𜏠 𜏡 𜏢 𜏣 𜏤 𜏥 𜏦 𜏧 𜏨 𜏩 𜏪 𜏫 𜏬 𜏭 𜏮 𜏯 𜏰 𜏱 𜏲 𜏳 𜏴 𜏵 𜏶 𜏷 𜏹 𜏺 𜏸 𜏻 𜏼 𜏽 𜏾 𜏿 𜓽 𜐀 𜐁 𜐂 𜐃 𜐄 𜐅 𜐆 𜓱 𜐇 𜐈 𜐉 𜓼 𜐊 𜐋 𜒧 𜒣 𜒨 𜐍 𜐌 𜐎 𜐏 𜐐 𜐑 𜐒 𜐓 𜐔 𜐕 𜐖 𜐗 𜐘 𜐙 𜐚 𜐛 𜐜 𜐝 𜐞 𜐟 𜐠 𜐡 𜐢 𜐣 𜐤 𜐥 𜐦 𜐨 𜐧 𜎺 𜎻 𜎵 𜎹 𜒵 𜐩 𜐪 𜐫 𜐬 𜐭 𜐮 𜐯 𜐰 𜐱 𜐲 𜐳 𜐴 𜐵 𜐶 𜐷 𜔁 𜒔 𜒕 𜒖 𜒗 𜐸 𜐹 𜐺 𜐻 𜐼 𜐽 𜐾 𜐿 𜑀 𜑁 𜑂 𜑃 𜑄 𜑅 𜑆 𜑇 𜑈 𜑉 𜑊 𜑋 𜑌 𜑍 𜑎 𜑏 𜑐 𜑑 𜑒 𜑓 𜑔 𜑕 𜑖 𜑗 𜑘 𜑙 𜑚 𜑛 𜑜 𜑝 𜑞 𜑟 𜑠 𜑡 𜑢 𜑣 𜑤 𜑥 𜑦 𜑧 𜑨 𜑩 𜑪 𜑫 𜑬 𜑭 𜑮 𜑯 𜑰 𜑱 𜑲 𜑳 𜑴 𜑵 𜑶 𜑷 𜑸 𜑹 𜑺 𜑻 𜑼 𜑽 𜑾 𜑿 𜒀 𜒁 𜒂 𜒃 𜒄 𜒅 𜒆 𜒇 𜒈 𜒉 𜏊 𜏋 𜒊 𜓠 𜒋 𜒌 𜒍 𜒎 𜒏 𜒐 𜒑 𜒦 𜒒 𜒓 𜒙 𜒳  𜒘 𜒚 𜒛 𜒜 𜒞 𜒟 𜒠 𜒡 𜒢 𜓲 𜓄 𜓅 𜓂 𜓃 𜓆 𜓇 𜒪 𜒥 𜓈 𜓉 𜓊 𜓋 𜓌 𜓍 𜒤 𜒩 𜒫 𜒬 𜒭 𜒮 𜒯 𜒰 𜒱 𜒲 𜒴 𜒶 𜒷 𜒸 𜒹 𜒺 𜒻 𜒼 𜒽 𜒾 𜒿 𜓀 𜓁 𜓎  𜓐 𜓑 𜓒 𜓓 𜓔 𜓕 𜓖 𜓗 𜓘 𜓙 𜓚 𜓡 𜓢 𜓣 𜓤  extra: 𜓥 𜓦  𜓧 𜓨  𜓩  𜓭 𜓳 𜓴  𜓶 𜓷 𜓸 𜓹 𜓺 𜔀 𜔂 𜔃 𜔇  
 Currently ≈ 385 signs, up from 358  
@@ -49,7 +49,7 @@ Currently ≈ 385 signs, up from 358
 
 DOCUMENT ≈ dozen·khamsa 12·5 ≈ 𓎆 𓋴 𓏠 𓈖 ?  
 
-# Linear-Elamite Syllabary
+# Linear-Elamite Syllabary  
 in ancient IAOUEH ≈ YHWH form as shown on "Syllabary Fragment"  (tab size 4)  
 
 ---- | --- | --- | --- | --- | --- | -----  
@@ -62,85 +62,85 @@ Sᵟ 	 | 𜐰	 | 𜒚	 | 𜎏	 | 𜏼	 | 𜐐	 | 𜑭𜑩𜑪
 Šʰ 	 | 𜑰	 | 𜎊	 | 𜓗	 | 𜓘	 | 𜑷𜑶 | 𜎗  𜑐!  
 Ḫˢ	 | 𜑯	 | 𜎽	 | 𜏇	 | 𜎼	 | 𜎺	 | 𜑐  𜎽 ha 𜐾 𜎾 hal!  
 Kᵍ 	 | 𜏌	 | 𜐩	 | 𜑳	 | 𜐺	 | 𜑤	 | 𜐳 𜐲 𜐵 𜐶 Kappa :  
-Pᴮ	 | 𜎯	 | 𜑾 𜑿	 | 𜑹	 | 𜒔	 | 𜎩	 | 𜐻 𜎮 𜐣 pi₁/•ᵠi:=wi 𜐧  𜑿𜑾 ≈ ♓︎
+Pᴮ	 | 𜎯	 | 𜑾 𜑿	 | 𜑹	 | 𜒔	 | 𜎩	 | 𜐻 𜎮 𜐣 pi₁/•ᵠi:=wi 𜐧  𜑿𜑾 ≈ ♓︎  
 M 	 | 𜓚	 | 𜏠	 | 𜎎	 | 𜎷	 | 𜎥	 | 𜏩 𜏔 𜏐 𜏚  
 N 	 | 𜑊𜑎	 | 𜎂	 | 𜎝	 | 𜎜	 | 𜐪	 | 𜒉 𜒇   𜑽  
 L 	 | 𜐙	 | 𜎇	 | 𜏻	 | 𜏿	 | 𜎫	 | 𜓟  
 R 	 | 𜒋	 | 𜏊	 | 𜎢	 | 𜏞	 | 𜏵	 | 𜏳  
 Zᶜ 	 | 𜑅?	 | 𜏥	 | 𜎄	 | 𜑇	 | 𜐇𜐎 | 𜒣  
 
-# Elamite Cuneiform correspondences
-5·12  | 𝑰 		 | A   	 | ʷO 	 | U   	 | EЯ  	 | 𜎇 ø ʿ  𒌋=•≈𒀸 ! 
-------- | ----------- | ---------- | ----------- | ----------- |------------ | -----------------------8
-ᴴVʷ 	 | 𜐂 𒐊	 | 𒄭𜎼	 | 𜎌𒀀𜎃 	 | 𜎆𒌋 	 	 | 𜑁 𒄿 	 | 𜎁• 𜎈  𐦣     ι ɹ    𜐂𒦄𒦃𒀖 𒀸
-Wᵇ 	 | 𜐧𒉿	 | 𜐟𒉼	 | 𜒓𒀊	 | 𜒙𒅁	 | 𜏡𒌒	 | 𜎆𜥂  𒂠 𜒓 𒌈 
-Tᴰ 	 | 𜏧𒌓   	 | 𜏂 𒋼	 | 𜏏𒎗	 | 𜏝 𒁲	 | 𜑠𒁕	 | 𜎅 𒌚 𒆹 𒋫  𒆬 CU 𒀜 
-ᵀSᶻ 	 | 𜐰𐎇𒋙𒅆  	 | 𜒚𒂠 	 | 𜎏𒌍𒊓 	 | 𜏼𒄮𒋛 	 | 𜐐𒋧 	 | 𒊹𜑭𜑩𜑪𜐐   𜒚 𒀸 𒍗 𒋾 𜐐 𒋥 𒋤 𒑅 𒍣  𒊻 𒍝 
-Sᶜʰ 	 | 𜑰𒋛𒁺	 | 𜎊𒐈𒀾𒁹 	 | 𜓗𒊮 	 | 𜓘𒅆	 | 𜑷𒄑𒄷	 | 𜎗𜎘𜎙𜎚𐘥 𓇼 ˢKE PE  𜎊 𒌍 𒐑 𒊺 𒐋 𒐄 𒐁 𒀝 𒅖  𒍑  𒬍 𒬎 𒬏 𒬐
-Ḫˢ    	 | 𜑯𒀪𒄴	 | 𜎽𒄩!	 | 𜏇𒀪	 | 𜎼𒄭	 | 𜎺𒆳𒄯	 | 𜑐  𜎽 ha 𜎾 hal! 𒄯 𒃶 𒌔
-Kᵍ 	 | 𜏌𒋻𒆪 	 | 𜐩𒆳	 | 𜑳𒅗	 | 𜐺𒆍	 | 𜑤𒆠	 | 𜐳 𜐲 𜐵 𜐶 𒉌𒌓 𒄩 𒀝 𒆯 𒄀 𒂵 𒆭 𒅅 𒊌  Kappa :    
-Pᴮ    	 | 𜎯𒁉 	 |  𜑾𒁀𜑿	 | 𜑹𒁀 	 | 𜒔𒇥𓊪𒉺	 | 𜎩𒁍 	 | 𜎮𒉽  𜐻  𜐣𒉿 pi:=wi𜐧   𒄫 𒉿 𒌒 𜎯 𒅁 𒀊 𒁉 𒑗 𒅗
-M     	 | 𜓚𒈠 	 | 𜏠𒂷	 | 𜎎𒈬	 | 𜎷𒈣	 | 𒈨𜎥𜎦	 | 𜏐≈𒑰𒌓 𜏔≈𒑰𒇉 𜏩≈𒑰𒌆  𜏚 𒅎  𒊬 𒌝 𒀞 𜎷≈𒄠 𒊩 𒈪 𒎌  𒁽     𒑰𒅗
-N     	 | 𜑊𒉈𒂗	 | 𜎂𒉌𒉡	 | 𜎝𒉌 	 | 𜎜𒃻 𒀭	 | 𜐪𒈾𒀭	 | 𜑽     𜒉𜒇      𒈿 𒊊 𒉎 𒇷 𒌦 𜑊
+# Elamite Cuneiform correspondences  
+5·12  | 𝑰 		 | A   	 | ʷO 	 | U   	 | EЯ  	 | 𜎇 ø ʿ  𒌋=•≈𒀸 !  
+------- | ----------- | ---------- | ----------- | ----------- |------------ | -----------------------8  
+ᴴVʷ 	 | 𜐂 𒐊	 | 𒄭𜎼	 | 𜎌𒀀𜎃 	 | 𜎆𒌋 	 	 | 𜑁 𒄿 	 | 𜎁• 𜎈  𐦣     ι ɹ    𜐂𒦄𒦃𒀖 𒀸  
+Wᵇ 	 | 𜐧𒉿	 | 𜐟𒉼	 | 𜒓𒀊	 | 𜒙𒅁	 | 𜏡𒌒	 | 𜎆𜥂  𒂠 𜒓 𒌈  
+Tᴰ 	 | 𜏧𒌓   	 | 𜏂 𒋼	 | 𜏏𒎗	 | 𜏝 𒁲	 | 𜑠𒁕	 | 𜎅 𒌚 𒆹 𒋫  𒆬 CU 𒀜  
+ᵀSᶻ 	 | 𜐰𐎇𒋙𒅆  	 | 𜒚𒂠 	 | 𜎏𒌍𒊓 	 | 𜏼𒄮𒋛 	 | 𜐐𒋧 	 | 𒊹𜑭𜑩𜑪𜐐   𜒚 𒀸 𒍗 𒋾 𜐐 𒋥 𒋤 𒑅 𒍣  𒊻 𒍝  
+Sᶜʰ 	 | 𜑰𒋛𒁺	 | 𜎊𒐈𒀾𒁹 	 | 𜓗𒊮 	 | 𜓘𒅆	 | 𜑷𒄑𒄷	 | 𜎗𜎘𜎙𜎚𐘥 𓇼 ˢKE PE  𜎊 𒌍 𒐑 𒊺 𒐋 𒐄 𒐁 𒀝 𒅖  𒍑  𒬍 𒬎 𒬏 𒬐  
+Ḫˢ    	 | 𜑯𒀪𒄴	 | 𜎽𒄩!	 | 𜏇𒀪	 | 𜎼𒄭	 | 𜎺𒆳𒄯	 | 𜑐  𜎽 ha 𜎾 hal! 𒄯 𒃶 𒌔  
+Kᵍ 	 | 𜏌𒋻𒆪 	 | 𜐩𒆳	 | 𜑳𒅗	 | 𜐺𒆍	 | 𜑤𒆠	 | 𜐳 𜐲 𜐵 𜐶 𒉌𒌓 𒄩 𒀝 𒆯 𒄀 𒂵 𒆭 𒅅 𒊌  Kappa :  
+Pᴮ    	 | 𜎯𒁉 	 |  𜑾𒁀𜑿	 | 𜑹𒁀 	 | 𜒔𒇥𓊪𒉺	 | 𜎩𒁍 	 | 𜎮𒉽  𜐻  𜐣𒉿 pi:=wi𜐧   𒄫 𒉿 𒌒 𜎯 𒅁 𒀊 𒁉 𒑗 𒅗  
+M     	 | 𜓚𒈠 	 | 𜏠𒂷	 | 𜎎𒈬	 | 𜎷𒈣	 | 𒈨𜎥𜎦	 | 𜏐≈𒑰𒌓 𜏔≈𒑰𒇉 𜏩≈𒑰𒌆  𜏚 𒅎  𒊬 𒌝 𒀞 𜎷≈𒄠 𒊩 𒈪 𒎌  𒁽     𒑰𒅗  
+N     	 | 𜑊𒉈𒂗	 | 𜎂𒉌𒉡	 | 𜎝𒉌 	 | 𜎜𒃻 𒀭	 | 𜐪𒈾𒀭	 | 𜑽     𜒉𜒇      𒈿 𒊊 𒉎 𒇷 𒌦 𜑊  
 L     	 | 𜐙𒆷	 | 𜎇𒇲𒇺	 | 𜏻?	 | 𜏿 𒉌	 | 𜎫𒇻𒈖	 | 𜓟?  𜏿  𒇽 𒀠 𒀧 𜎫 𒂖 𒅍 𒌌 𒄾 𒇷  
-R     	 | 𜒋𒊒	 | 𜏊𒊏𒌓	 | 𜎢𜎣 𒊑	 | 𜏞𒄯	 | 𜏵	𒌷 	 | 𜏳 𒡨𒌴𒅕 𒌫   𒄱  𒄯    … 𒁺 𒆸 𒌨 𒌶 𒅂  𒅈 𒀴 𒀵 𒅈 
-Zᶜ 	 | 𜑅𒍠	 | 𜏥𒍮	 | 𜎄 𒈫 𒍝 𒄑	 | 𜑇𒍥	 | 𜐇𒍮 	 | 𜒣      <> 𜐲 𜐵 𜐶 𒉌𒌓 CA 𜐎 𒅗  𒍢 𜏥 𒍮 𒁁 𒍫    𒍣 𒊍 𒉈 𒍩  𒊺𒄷   
+R     	 | 𜒋𒊒	 | 𜏊𒊏𒌓	 | 𜎢𜎣 𒊑	 | 𜏞𒄯	 | 𜏵	𒌷 	 | 𜏳 𒡨𒌴𒅕 𒌫   𒄱  𒄯    … 𒁺 𒆸 𒌨 𒌶 𒅂  𒅈 𒀴 𒀵 𒅈  
+Zᶜ 	 | 𜑅𒍠	 | 𜏥𒍮	 | 𜎄 𒈫 𒍝 𒄑	 | 𜑇𒍥	 | 𜐇𒍮 	 | 𜒣      ⇔ 𜐲 𜐵 𜐶 𒉌𒌓 CA 𜐎 𒅗  𒍢 𜏥 𒍮 𒁁 𒍫    𒍣 𒊍 𒉈 𒍩  𒊺𒄷  
 
 
-𜎽 𒄩 𜏐 𜏠 𜏤 𜐫  𜑂 𓆛 𓆜 𓆝 𓆞 𓆟    ?
-𜎏𒌍 <> 𜎎 𒐑·𒀸 ≈ 𒈬 ☑
+𜎽 𒄩 𜏐 𜏠 𜏤 𜐫  𜑂 𓆛 𓆜 𓆝 𓆞 𓆟    ?  
+𜎏𒌍 ⇔ 𜎎 𒐑·𒀸 ≈ 𒈬 ☑  
 
-Brahmi Denavarangi overlap candiates
-k 	kh 	g 	gh 	ṅ 	ṇ 	n 	ñ 	m 	r 	l 	y
-𑀓  	𑀔  	𑀕  	𑀖  	𑀗  	𑀡  	𑀦  	𑀜  	𑀫  	𑀭  	𑀮  	𑀬
-𜓘 	? 	𜐐 	𜑳 	𜑎 	𜎂 	𜎜 	𜒉 	𜏠 	𜎇 	𜏾 	𔗯
+Brahmi Denavarangi overlap candiates  
+k 	kh 	g 	gh 	ṅ 	ṇ 	n 	ñ 	m 	r 	l 	y  
+𑀓  	𑀔  	𑀕  	𑀖  	𑀗  	𑀡  	𑀦  	𑀜  	𑀫  	𑀭  	𑀮  	𑀬  
+𜓘 	? 	𜐐 	𜑳 	𜑎 	𜎂 	𜎜 	𜒉 	𜏠 	𜎇 	𜏾 	𔗯  
 
-c 	ch 	j 	jh 	t 	th 	ṭ 	ṭh 	ḍh 	dh 	d 	ḍ 	p 	ph 	b 	bh 	v 	ś 	ṣ 	s 	h
-𑀘  	𑀙  	𑀚  	𑀛  	𑀢  	𑀣  	𑀝  	𑀞  	𑀠  	𑀥  	𑀤  	𑀟  	𑀧  	𑀨  	𑀩  	𑀪  	𑀯  	𑀰  	𑀱  	𑀲  	𑀳
-𜒣 	𜒘  	? 	𜑷 	? 	𜏧 	𜏂 	𜑪 	𜑩 	D 	? 	𜑠 	𜑾 	b 	𜒔 	π  	𜎼 	𜎊  	ſ  	ſ  	? 		
+c 	ch 	j 	jh 	t 	th 	ṭ 	ṭh 	ḍh 	dh 	d 	ḍ 	p 	ph 	b 	bh 	v 	ś 	ṣ 	s 	h  
+𑀘  	𑀙  	𑀚  	𑀛  	𑀢  	𑀣  	𑀝  	𑀞  	𑀠  	𑀥  	𑀤  	𑀟  	𑀧  	𑀨  	𑀩  	𑀪  	𑀯  	𑀰  	𑀱  	𑀲  	𑀳  
+𜒣 	𜒘  	? 	𜑷 	? 	𜏧 	𜏂 	𜑪 	𜑩 	D 	? 	𜑠 	𜑾 	b 	𜒔 	π  	𜎼 	𜎊  	ſ  	ſ  	?  
 
 
-For Desset's AEIOU order see https://hatamti-elam.uliege.be/browse
+For Desset's AEIOU order see https://hatamti-elam.uliege.be/browse  
 
-12×(5+1) = 72 compare [[Voynich]] 4×18=72 Astrolabes  72 x 5° = 360°
-72 “names” or “spirits” rooted in Jewish and Hermetic numerology: 72 angels, 72 demons (Goetia), 72 divine names, each associated with a 5° arc. 36 × 10° [[decan]]s 18 × 20 (4×5) double/semi "scores"
+12×(5+1) = 72 compare [[Voynich]] 4×18=72 Astrolabes  72 x 5° = 360°  
+72 “names” or “spirits” rooted in Jewish and Hermetic numerology: 72 angels, 72 demons (Goetia), 72 divine names, each associated with a 5° arc. 36 × 10° [[decan]]s 18 × 20 (4×5) double/semi "scores"  
 
-12×(5+1) = 60+12 compare 5×(12+1) = 60 ±5 [[Linear-B]] and (1+16)×5 = 100 ±5  [[Anatolian]]
+12×(5+1) = 60+12 compare 5×(12+1) = 60 ±5 [[Linear-B]] and (1+16)×5 = 100 ±5  [[Anatolian]]  
 
 This table is still partially tentative and forced into our limited knowledge and cultural phonetic prejudice, that is: some reconstructed sounds are best approximations to our own system, while possibly fundamentally different. Fortunately chinese like tɕʰ… clusters seem to be absent.  
 
 Elamite (alpha-)syllabary in modern form  
 •	ø    | A	   | E I₂	   | I	   | O Ů U₁  | U U₂    |  ?  
 -------- | ----- | ------- | ------- | ------- | ------- | ------  
-ø 	𜎀 	 | 𜎼	ᵛa | 𜑁	ᵛe | 𜐅𜐂𜐆	ᵛi | 𜎌	ᵛo | 𜎆 	ᵛu |   
+ø 	𜎀 	 | 𜎼	ᵛa | 𜑁	ᵛe | 𜐅𜐂𜐆	ᵛi | 𜎌	ᵛo | 𜎆 	ᵛu |  
 b 	𜐻𜎮	 | 𜑾	ba | 𜎩	be | 𜎯	bi | 𜑹	bo | 𜒔	bu | 𜐣 by/wy  
-c 	𜒣	 | 𜏥	ca | 𜐇	ce | 𜐎	ci | 𜎄 	c2 | 𜑇	cu |   
-d 	𜎅	 | 𜏂	da | 𜑠	de | 𜏧𜏨	di | 𜏏	do | 𜏝	du |   
+c 	𜒣	 | 𜏥	ca | 𜐇	ce | 𜐎	ci | 𜎄 	c2 | 𜑇	cu |  
+d 	𜎅	 | 𜏂	da | 𜑠	de | 𜏧𜏨	di | 𜏏	do | 𜏝	du |  
 ḫ 	𜎳𜑐	 | 𜎽	ḫa | 𜎺	ḫe | 𜑯	ḫi | 𜏇	ḫo | 𜐾	ḫu | 𜎾 hal  
-k 	𜐳𜐲𜐶	 | 𜐩	ka | 𜑤	ke | 𜏌	ki | 𜐺	ko | 𜑳	kū |   
-l 	𜓟	 | 𜎇	la | 𜎫	le | 𜐙	li | 𜏻		lø | 𜏿	 	lu |   
-m 	𜏔𜏐	 | 𜏠	ma | 𜎥𜎦	me | 𜓚	mi | 𜎎𜎐	mo | 𜎷ƒ	mu |   
-n 	𜒉𜒇	 | 𜎂	na | 𜐪	ne | 𜑊𜑎	ni | 𜎝	no | 𜎜	nu |   
+k 	𜐳𜐲𜐶	 | 𜐩	ka | 𜑤	ke | 𜏌	ki | 𜐺	ko | 𜑳	kū |  
+l 	𜓟	 | 𜎇	la | 𜎫	le | 𜐙	li | 𜏻		lø | 𜏿	 	lu |  
+m 	𜏔𜏐	 | 𜏠	ma | 𜎥𜎦	me | 𜓚	mi | 𜎎𜎐	mo | 𜎷ƒ	mu |  
+n 	𜒉𜒇	 | 𜎂	na | 𜐪	ne | 𜑊𜑎	ni | 𜎝	no | 𜎜	nu |  
 p 	𜎮𜐻	 | 𜑾𜑿	pa | 𜎩	pe | 𜎯	pi | 𜑹	po | 𜒔𜒜	pu | 𜐣 py  
-r 	𜏳	 | 𜏊	ra | 𜒋𜒐	re | 𜏵		ri | 𜎢	ro | 𜏞	ru |   
-s 	𜑭	 | 𜒚	sa | 𜑶	se | 𜐰	si | 𜎒	so | 𜏼	𜏃 	su |   
+r 	𜏳	 | 𜏊	ra | 𜒋𜒐	re | 𜏵		ri | 𜎢	ro | 𜏞	ru |  
+s 	𜑭	 | 𜒚	sa | 𜑶	se | 𜐰	si | 𜎒	so | 𜏼	𜏃 	su |  
 š 	𜎗	 | 𜎊 	ša | 𜑷	še | 𜑰	šr | 𜓘	šo | 𜓗	šu | 𜑐 iš/ich  
-t 	𜎅	 | 𜏂	ta | 𜑟𜑠𜑞	te | 𜏧	ti | 𜏏	to | 𜏝	tu |   
-vᵠ 	𜎁 	 | 𜎼	va | 𜑁	ve | 𜐅 	vi | 𜎌	vo | 𜒓? 	vu |   
-w 	𜎆	 | 𜐟	wa | 𜏡	we | 𜐣	wi | 𜏡	wo | 𜒙• 	wu |   
-z 	𜒣	 | 𜏥	za | 𜐇	ze | 𜐎𜐌	ci | 𜎄 	zo | 𜑇	zu |   
+t 	𜎅	 | 𜏂	ta | 𜑟𜑠𜑞	te | 𜏧	ti | 𜏏	to | 𜏝	tu |  
+vᵠ 	𜎁 	 | 𜎼	va | 𜑁	ve | 𜐅 	vi | 𜎌	vo | 𜒓? 	vu |  
+w 	𜎆	 | 𜐟	wa | 𜏡	we | 𜐣	wi | 𜏡	wo | 𜒙• 	wu |  
+z 	𜒣	 | 𜏥	za | 𜐇	ze | 𜐎𜐌	ci | 𜎄 	zo | 𜑇	zu |  
 
 𜏻 lø≈loi/löi special!? ⇔ law oil œil 𓁹 ?  
 
 
-# Old values:
+# Old values:  
 𜎆 is 𒍝 ZA in Early Dynastic I Period  
 𜎅 me man 𒌋𒌋𒌋 many moons 𒎌 MES (vs 𜎅 t3!)  
-𜎅 me [[ma]] as inanimate noun terminal symbol ma/tion ma/ter 𓈓 𓏛 𓏥 't.m > [[ism]] ?
+𜎅 me [[ma]] as inanimate noun terminal symbol ma/tion ma/ter 𓈓 𓏛 𓏥 't.m > [[ism]] ?  
 𜎅 me … what happened to it, didn't Desset himself use and promote it recently?  
 𜎅 halmenik-Shushenri 𜎾𜎅𜑽𜐳 𜎏𜑷𜑊𜏴  
-𜏂𜐲𜐩𜎅 ta-k-ka-me ta-k-ki-me "life"
-𜐌 ≈  [[𓋭]] ≈ [[𓊃]] in  𜐌𜏐𜎅 zemt "lord" 𓊃 𓇋 𓀀 •zemate 主 •zhǔmator <> मालिक [[malik]]  ម្ចាស់ mchah
+𜏂𜐲𜐩𜎅 ta-k-ka-me ta-k-ki-me "life"  
+𜐌 ≈  [[𓋭]] ≈ [[𓊃]] in  𜐌𜏐𜎅 zemt "lord" 𓊃 𓇋 𓀀 •zemate 主 •zhǔmator ⇔ मालिक [[malik]]  ម្ចាស់ mchah  
 
 
 𜑽 𜒀 𜑾 ni like anatolian 𔗐 niᶜ like Indus nau part  
@@ -154,26 +154,26 @@ z 	𜒣	 | 𜏥	za | 𜐇	ze | 𜐎𜐌	ci | 𜎄 	zo | 𜑇	zu |
 𜏝 𜓝  
 𜎺 in 𜏙 𜏚 𜏛 𜏜  
 
-# [[Proto-Cuneiform]] correspondences
+# [[Proto-Cuneiform]] correspondences  
 𜓕≈𜒶≈𜎺≈𜎻≈𒆳 in  
 𓊌+𜒶= GEŠTIN Gestein stone! 𒃾	 𒃿	GEŠTIN×KUR  
 
 
-# Missing
+# Missing  
 
 𜏞 "proper" variants missing 𜏠 𜏡 𜏢 𜏣 OK, just uncommon representative of known cluster  
 𜓚 with stroke ≈ 𜐛𜒷 variant missing in font 𒈮  
 𜓟 ≈ 𜏪 ≈ __ Lamda 𜏔 la'medina  
-𜓟𜁚 𜁙 missing 𜁌 ≈ 𜏰 𜓛 𜓜 𜓝 
+𜓟𜁚 𜁙 missing 𜁌 ≈ 𜏰 𜓛 𜓜 𜓝  
 𜎑 ≈ 𜎎 missig / unprecise?  
 🝱̂ ≈ 𜒳 ≈ 𜌿 ≈ 𜒦 𜒑 𜒒 𜒌 𜒐 𜒍 𜒎   continuum  
 
-# Added
+# Added  
 (not part of unicode, only private in [[font]])  
 𜔇 ≈ 𜒚 ≈ 𔒂 sar = horn (missing precise glyph!)  
 𜔆 ≈ 𜓚 ≈ 𜎷 ≈ 𜐛 ≈ 𜓻 / 𜒲  MU₂ mi mask masken skin # found  
 
-# reflecting mirror ( often not represented in font!)
+# reflecting mirror ( often not represented in font!)  
 𜑽 𜑾  
 𜒣 𜒨  
 𜐌 𜐍  
@@ -199,32 +199,32 @@ z 	𜒣	 | 𜏥	za | 𜐇	ze | 𜐎𜐌	ci | 𜎄 	zo | 𜑇	zu |
 𜏆 𜑂  
 𜒋 𜓕  
 
-# rotations
+# rotations  
 𜏂 𜏃   𜀌 𜀈  
 𜏟 𜏸 𜁪  
-𜐻 𜐾  𒟘 𒟙 
-𜐼 𜐿  𛹧𜄮  𛹨𜄯 
-𜐽 𜑀  𛹦𜄭 
-𜏞 𜏢   
+𜐻 𜐾  𒟘 𒟙  
+𜐼 𜐿  𛹧𜄮  𛹨𜄯  
+𜐽 𜑀  𛹦𜄭  
+𜏞 𜏢  
 𜑃 𜎗 𜎘 𜎙  
-𜑽 𜒀 𜑾 𜑿    ≈ 󴢓 > 𒩿 >𜌺> >>𜑿  󴃰𓇺󴢓  𒌓 ≈ 𒌗
-𜐣 𜐤 𜐥 𜐦 𜐧 𜐨  𛷨𛷩𛷪𛷫𛷬𛷭𛷮𛷯𛷰                 
+𜑽 𜒀 𜑾 𜑿    ≈ 󴢓 > 𒩿 >𜌺> >>𜑿  󴃰𓇺󴢓  𒌓 ≈ 𒌗  
+𜐣 𜐤 𜐥 𜐦 𜐧 𜐨  𛷨𛷩𛷪𛷫𛷬𛷭𛷮𛷯𛷰                   
 𜑞 𜑝 𜑟 𜑠 𜑡 𜑢 𜑣  
 𜐗 𜐔  
 𜐂 𜐃 𜐄 𜐅 𜒟 𜐆 𜐇 𜐈 𜐉 𜐊 𜐋 𜐌 𜐍 𜐎  
-𜑊 𜑋 𜑌 𜑍 𜑎  𛿩 𛶺	
+𜑊 𜑋 𜑌 𜑍 𜑎  𛿩 𛶺  
 
-# Duplication
+# Duplication  
 𜎼 𜏧 𜓃 𜏫 𜓅 𜐐 𜐏 𜐼 𜐲 𜐻 𜐶 𜑀 𜐽 𜔁 𜎭 𜔀 𜎼 𜓴  
 
 
-# DOT ligature most obvious:
+# DOT ligature most obvious:  
 𛴆𛴄𛴅𛴀  
 𜒪 𜒥 𜓂 𜓃 𜓄 𜓅 𜓆 𜓇 𜓈 𜓉 𜓊 𜓋 𜓌 𜓍  
-𜒡 𜒢 𜐬 𜐪 𜐻 𜐼 𜐷 𜐻 𜐾 𜐿 𜑁 𜑂 𜒍 𜒎 𜑯 𜑫 𜏦 𜏤 𜏍 𜏌 𜎫 𜎬 𜑿 𜑽 𜑦 𜑤 𜓲  𜒑 𜒦
+𜒡 𜒢 𜐬 𜐪 𜐻 𜐼 𜐷 𜐻 𜐾 𜐿 𜑁 𜑂 𜒍 𜒎 𜑯 𜑫 𜏦 𜏤 𜏍 𜏌 𜎫 𜎬 𜑿 𜑽 𜑦 𜑤 𜓲  𜒑 𜒦  
 𜎁 𜎇 𜎆 𜎅 𜎈 𜎉 𜎉 𜒝  
 𜎆 𜑀 𜐿 𜐾 𜐽 𜐼 𜐻  
-𜎅 𜒥 𜑩 𜑪 𜑮 𜑭 𜏾 𜏿 𜆄  𜏠 𜏡 𜎒 𜎐 𜎖 𜎔 𜎕 𜓻  𜎼𜓰  𛿻𜀫𜀱
+𜎅 𜒥 𜑩 𜑪 𜑮 𜑭 𜏾 𜏿 𜆄  𜏠 𜏡 𜎒 𜎐 𜎖 𜎔 𜎕 𜓻  𜎼𜓰  𛿻𜀫𜀱  
 𜎞 𜎟 𜎠 𜎼 𜏕 𜓃 𜒰  
 𜑃 𜎗 𜎘 𜎙  
 𜓇 ≠ 𜒥 𜑬 𜑩 𜑪 𜑫 𜑮 𜑭  
@@ -233,22 +233,22 @@ z 	𜒣	 | 𜏥	za | 𜐇	ze | 𜐎𜐌	ci | 𜎄 	zo | 𜑇	zu |
 𜏰:𜒃  
 𜑶 𜑷 𜑰 𜑵  
 
-• ≈ 𒌋  in 𜎅 ≈ 𒎌 ≈ 𒎌  𜎅 ≈ 𓈓 ≈ 𓏛 𓏥 ?
-𜎅 ≈ 𛵀 ≈ 𜋊 in 𜅴𜆄  𜏾𜏿 𛿻𜀫 𜎼𜓰 
+• ≈ 𒌋  in 𜎅 ≈ 𒎌 ≈ 𒎌  𜎅 ≈ 𓈓 ≈ 𓏛 𓏥 ?  
+𜎅 ≈ 𛵀 ≈ 𜋊 in 𜅴𜆄  𜏾𜏿 𛿻𜀫 𜎼𜓰  
 
-# 一 i
-𜑶 se se 𜑰 𓊌 𓈙 𒠠 𒠦 𒬍 𒬎 𒬏 𒬐 𒄑 IS
-𜑷 še she/shv ?
-𜑰 sky 𴄂 𓇯
+# 一 i  
+𜑶 se se 𜑰 𓊌 𓈙 𒠠 𒠦 𒬍 𒬎 𒬏 𒬐 𒄑 IS  
+𜑷 še she/shv ?  
+𜑰 sky 𴄂 𓇯  
 𜑰 𜑵 shi/šir/šin?  within [same document](https://hatamti-elam.uliege.be/elamiteli/doc_detail/11)  𒀸 iⁿ / iʳ ?  
-𜑰 𜑵 shī 尸 ㄕ 户 戸 戶 尺 chǐ
+𜑰 𜑵 shī 尸 ㄕ 户 戸 戶 尺 chǐ  
 
-# s ⇨ š gunu forms ?
-𜏃 su 𜓗 šu šü ?
+# s ⇨ š gunu forms ?  
+𜏃 su 𜓗 šu šü ?  
 𜑶	se 𜑷	še 𜑰	šir  
 
-# cross
-𜎠:𜏕	 𜎝 𜎜 𔒴 nu 𜒰
+# cross  
+𜎠:𜏕	 𜎝 𜎜 𔒴 nu 𜒰  
 𜎮 ≠ 𜎜 𜎝 𜎞 𜎟 𜎠 𜎭 𜓎 seem to be similar:  
 𜎼 𜏏 𜓗 𜏕 𜏑 𜓘 𜏭  
 𜓎 𜑃 𜎗 𜎘 𜎙 𜔀 𜎫  
@@ -261,10 +261,10 @@ z 	𜒣	 | 𜏥	za | 𜐇	ze | 𜐎𜐌	ci | 𜎄 	zo | 𜑇	zu |
 
 sometimes donts mark connection with the border 𜎡 vs 𜒯 but sometimes not 𜏏 𜓗 𜏕.  
 
-# multicross mashes
+# multicross mashes  
 𜔀 𜎤 𜎥 𜎦 𜎧 𜎨 𜎩 𜎪 vs 𜎗 𜎘 𜎙  
 
-# mesh gunu
+# mesh gunu  
 In [[Proto-Cuneiform]] and in Elamite gunu was often [realized as a mesh](httpwww.unicode.oL2020193-proto-cuneiform.pdf) similar to  
 𒆜 KASKAL  
 𜎤 𜎦 𜎧 in 𜓵 𜎱 𜎲 𜎳 𜎴 𜎯 𜎰 𜓻  
@@ -279,35 +279,35 @@ In [[Proto-Cuneiform]] and in Elamite gunu was often [realized as a mesh](httpww
 𜓚 𜎶 𜎷  
 𜑝 𜑞 𜑟 𜑠 𜑡 𜑢 𜑣  
 𜓌 𜓍 𜎊  
-𜇳𜇴  𜎫𜇵
-𛻛𛻙
-𛻘𛻢 
-𛻘𛻰
-𛻭𛻧𛻮
-𛺄𛺳
-𛺅𛺕
-𛵷𛵺𛵽
-𛶃𛶅
-𛶎𛶦
-𛼓𛽑𛼴
-𛷶𛷽𛷻𜍚
-𛸃𛸄
-𛽹𛾘
-𛾚𛾟𜍐
-𛾢𛾮
-𛾵𛾶
-𛿺𜀒
-𜀓𜀘
-𜄄𜃽
-𜁆𜁍𜁎𜁚
-𜅓𜅎
-𜅘𜅜
-𜈌𜈍
-𜈎𜈏
-𜈒𜈓
-𛼌𛼎 ?
-𜅴𜆓𜆗𜆇𜆄𜆎 ?
-𜆛𜆜
+𜇳𜇴  𜎫𜇵  
+𛻛𛻙  
+𛻘𛻢  
+𛻘𛻰  
+𛻭𛻧𛻮  
+𛺄𛺳  
+𛺅𛺕  
+𛵷𛵺𛵽  
+𛶃𛶅  
+𛶎𛶦  
+𛼓𛽑𛼴  
+𛷶𛷽𛷻𜍚  
+𛸃𛸄  
+𛽹𛾘  
+𛾚𛾟𜍐  
+𛾢𛾮  
+𛾵𛾶  
+𛿺𜀒  
+𜀓𜀘  
+𜄄𜃽  
+𜁆𜁍𜁎𜁚  
+𜅓𜅎  
+𜅘𜅜  
+𜈌𜈍  
+𜈎𜈏  
+𜈒𜈓  
+𛼌𛼎 ?  
+𜅴𜆓𜆗𜆇𜆄𜆎 ?  
+𜆛𜆜  
 
 
 different strokes and dots may have different significance.  
@@ -324,18 +324,18 @@ Simplification of the gunu variants 𜐕 𜐔, 𜑤 𜑥 may suggest a 𒉺 P co
 
 
 
-# other ligatures
+# other ligatures  
 𜒢 in  𜏝 𜓝 𜒁  
 𜐈  in 𜒂 𜒅 𜒉 (some scripts)  𜑣? in 𜏩 𜏪  
-𜏊 in 𜏋 𜒊 𜓠 
+𜏊 in 𜏋 𜒊 𜓠  
 
 … confusion see reflections above  
 
-# indentified cluster confusion continuum
-𜐂 [allographs](https://hatamti-elam.uliege.be/sign/10)
-I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI?  𒉌 Ì 𛻛 𛸗 𒉌 NI resolved: 𜒂 𜒅 in
-𜐈 𜐇 𜐌 𜐎 ZE 𒉌 ZAL 𒌇 𜐍 𜒨 Z 𜒣  𒐊 𒍝 Y:Z 𒄿 𒍝 Y:Z  𐎡:𐏀 I:Z   
-𜓿 𜐈 in 𜒂 𜒅 𜒉 𜒇 𜒄 𜒇 𜒆 𒅔 /in/ <>  𜒈 𜒃 𜒁 <>𜏊 𜏋 𜒊 𜓠  
+# indentified cluster confusion continuum  
+𜐂 [allographs](https://hatamti-elam.uliege.be/sign/10)  
+I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI?  𒉌 Ì 𛻛 𛸗 𒉌 NI resolved: 𜒂 𜒅 in  
+𜐈 𜐇 𜐌 𜐎 ZE 𒉌 ZAL 𒌇 𜐍 𜒨 Z 𜒣  𒐊 𒍝 Y:Z 𒄿 𒍝 Y:Z  𐎡:𐏀 I:Z  
+𜓿 𜐈 in 𜒂 𜒅 𜒉 𜒇 𜒄 𜒇 𜒆 𒅔 /in/ ⇔  𜒈 𜒃 𜒁 ⇔𜏊 𜏋 𜒊 𜓠  
 𜏹 𜏺  
 W:B:P 𜐛 𜐜 𜐝 𜐞 𜐟 𜐠 𜐡 𜐢 𜐣 𜐤 𜐥 𜐦 𜐧 𜐨  
 W? 𜓐 𜐝 𜐛 𜓚 𜑐 𜒇 woman female feminine  
@@ -345,7 +345,7 @@ H 𜎴 𜎳 𜎲 𜎯 P
 𜏁 𜎽 𜏏 𜏑 𜏒 𜏓 𜏔 𜏐  
 𜏗 𜏘 𜎡 𜒯 𜒰 𜒮 𜐺 𜎧 𜑅 𜑆 𜑇 𜑈 𜓌 𜓍 𜏫 𜒲 𜒱  
 𜒳 ≈ 🝱̂ 𜒦 𜒑 𜒒 𜒌 𜒐 𜒍 𜒎  
-𜒔 𜓒 𜑜 𜑙 𜑚 𜒜 𜒳 𜑔 𜑑 𜑒 𜑓 𜑔 𜑕 𜑖 𜑗 𜑘 𜑙 𜑚 𜑜   
+𜒔 𜓒 𜑜 𜑙 𜑚 𜒜 𜒳 𜑔 𜑑 𜑒 𜑓 𜑔 𜑕 𜑖 𜑗 𜑘 𜑙 𜑚 𜑜  
 𜎺 𜐩 𜒵? ≠ 𜐫 ? 𜐪 = 𜐬 clearly distinguishable  
 𜎺  𜏝=𜏛 tu  
 𜐩 𜐫 ka 𜎺 𜎻 ≈ 𓂓 ka 𜎵 in Harappa Ϫ ϫ  
@@ -369,28 +369,28 @@ U₂ is renamed U
 I₂ is used for E when no proper E known  
 
 
-# Ligatures, connections and Variants
+# Ligatures, connections and Variants  
 subtleties do matter, so be very careful with premature "identification" of characters  
 Signs that look similar can be different and signs that look different on first sight can be homophones.  
 
 ??? What matters, what doesn't in clusters ???  
-# dots MAYBE don't matter in
+# dots MAYBE don't matter in  
 𜐪 = 𜐬 identified by whom? Desset?  
 
-# dots do matter in
+# dots do matter in  
 𜎒 ≠ 𜎐  
 
 
-# strokes matter in
+# strokes matter in  
 𜐾 hu₂ ≠ 𜑁 ʰE  
 𜐻 ≠ 𜐲 = 𜐳 ≠ 𜐼? peculiar confusion?  
 
-# orientation matters in
+# orientation matters in  
 
 𜐲 𜐳 𜐴 𜐵 𜐶 𜐷 𜐸 𜐹 𜐺 𜐻 𜐼 𜐽  
 𜐻 𜐽 ≠ 𜐾 𜐿 𜑀 𜑁 𜑂 𜑃  
 
-# ligatures
+# ligatures  
 
 Geometric Elamite part of Linear Elamite!  
 
@@ -398,19 +398,19 @@ Geometric Elamite part of Linear Elamite!
 L 𜎇 ⇔ 𐝁 lo 𐘁 ro 𜎢 R 𜎈 𜎇 la 𜎢 ro 𒊑 RI ⇔ 𔖱 𔖲 𔖭  
 𜎇 ≠ 𐩤 𐡒 𐤒 𐘺 Q qoph 𜏌 ki  
 
-# R ⇔ N ?
+# R ⇔ N ?  
 𜎠 𜎜 𔒴 nu 𐙋 •NU 𜎢 ru 𜒋 𜒏 𜒉 R … N  
 𜏕 𔕳 𔔭 𔐊  
 
-# two twist:
+# two twist:  
 𜏻 le lentil  
 𜎹 ligature 𜎆 𜎵  
 
-# Hook and rays significance unknown
+# Hook and rays significance unknown  
 𜎠 𜎜 ⇔ 𜏠  
 
 
-# Interesting other signs:
+# Interesting other signs:  
 𜒘 geo sank 𓋹  
 𜒓 lighthouse?  
 𜒒 𓊀 𓉐 house? gate?  
@@ -429,19 +429,19 @@ L 𜎇 ⇔ 𐝁 lo 𐘁 ro 𜎢 R 𜎈 𜎇 la 𜎢 ro 𒊑 RI ⇔ 𔖱 𔖲 �
 
 
 
-# A E I O U
+# A E I O U  
 𜐅  I 𜐂 𜐃 𜐅 Il 𓎟 all 𒀭 AN Inri Herr Lord 𒀭 𓎟 Al < 𓎡 𜐄 Keil?  
-𜎼  O ᵛA 𐩰 fe 𜎼 < 𓊪 p 𜎼 •φa 𜏠𜏡 φe in [[father]] 𒇥 PÚ 
+𜎼  O ᵛA 𐩰 fe 𜎼 < 𓊪 p 𜎼 •φa 𜏠𜏡 φe in [[father]] 𒇥 PÚ  
 𜎼  O ᵛA •HA ech Har ḪI  | [[𒄭]] ḪAR [[𒄯]] < [[Kur]] 𐀃 o  𜎼 < 𓊪 in Vater < Pater 𜎼 ≈ α  
 𜎌  Oᵇ eau 𜎔 𜎕 𜎖 𜎋 𜎍 𐘽 𐀸 we wo 𜏡 "I" 𓈘 𓈐 𔕑 via 𔓩 wi 𔓱 water way weg 𐘵 O ob vs hebb  
 𜎆 	I Ü vow via Я R rue bi(2)  
 𜑁	E  𐠁 E	𐠂 I	𐠀 A	 𜑁 •he 𜐾 hu₂ half  
 𜑁 𜑂 𜑀 one cluster according to Desset ⇔ 𜑀 •HE ⇔ 𜐾 HU  
 
-# indentified cluste confusio continuum
+# indentified cluste confusio continuum  
 I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 𜒣  
 
-# Ḫ  	𜑯	𜎺	𜏇	𜐾	𜑀	𜑐
+# Ḫ  	𜑯	𜎺	𜏇	𜐾	𜑀	𜑐  
 𜑯 hi 𜑫 he Helio halo < Solar 𜑭 ☼  
 𜑯 hi 𜑫 he heptá ἑπτά < Sept 7  
 𜑫 hi 𒄭 ḪI 𒄭𒆪𒌒𒋫𒀪 ḫikuptaḫ Egypt  
@@ -462,105 +462,105 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 
 # K Q 	𜏌	𜐩	𜑳	𜐺	𜑤	𜐳  
 # city special  
-𜑳 kū 𜑳𜎅 kūt "guard" ḥāṭa 𓉗 Hut 𜑳𜎅𜑔 kūt.ḫ I guarded 𒆸 
+𜑳 kū 𜑳𜎅 kūt "guard" ḥāṭa 𓉗 Hut 𜑳𜎅𜑔 kūt.ḫ I guarded 𒆸  
 𜐺 gu gug2 @ [[Proto-Cuneiform]] 国 국 guk  
-𜏌 𜏍 𜂓 𜂋  𜏎𜁑  <>  𜂍 𜂎 𜂏 𜂐 𜂑 𜂒  𜂓 𜂔 𜂕  𜂗 𜂘 𜂙 𜂌 𜂚 𜂛 𜂖 
+𜏌 𜏍 𜂓 𜂋  𜏎𜁑  ⇔  𜂍 𜂎 𜂏 𜂐 𜂑 𜂒  𜂓 𜂔 𜂕  𜂗 𜂘 𜂙 𜂌 𜂚 𜂛 𜂖  
 𜏌 𜏍 𜏎 ki 𜂔 𜂍 ≈ 𒆠 ki (ek 1)  𓊖  
-𜏌 𜏍 𜂓 𜂋 grab @ crab   𒄈𒋰 𓆫 󵑵= 𓋿 𑁣  󲏯 󲏰  scorpion
+𜏌 𜏍 𜂓 𜂋 grab @ crab   𒄈𒋰 𓆫 󵑵= 𓋿 𑁣  󲏯 󲏰  scorpion  
 𜏌 ki 𐘺 𐩤 𐡒 𐤒 Q qoph 𓁷 capital 𒅗 ka  
 𜏌 ki 𜏵 𜏶 𜏷 𜏸 𜏹 𜏺 𒅆 IGI Auge eye  
-𜐩 ka 4 quart 𓊖 gar 𒆳 KUR  ǧar ≈ šar [[3]]
+𜐩 ka 4 quart 𓊖 gar 𒆳 KUR  ǧar ≈ šar [[3]]  
 𜐩 ≈ 𜐫 in  
 𜎺 ḫa 𒆳 KUR [[𒄯]] Ḫar Ḫur UR  
 𜓘 šo 𜓗 šu šar شهر šahr < sahar 𓊖 e.g. shahr-e sukhteh  
 𜓘 šo 𜓗 šu [[𒊮]] ŠÀ ∼ [[𒁲]] SA2 šar SAR 𒊬 < car < [[Kar]] [[KUR]] 𓊖 𐊨 𐘾 𐀏 𔕆 𔕇 𔕈 𐙝 𐙟 𒆠 KI®  
 𜓘 šo 𜓗 šu šar 𒄭 ŠAR₂ ⇔ ŠARA 𓇳 [[sun]] 𒊹	 ŠAR₂ 360 1 year = 1 sun  
 𜓘 šo 𜓗 šu šar vs •thur 𜏧 𜏂 𜏏 𜏝 𜏨 𓈇 town [[𒁲]] DI!  
-𜏊 ra URᵃ 𓊖 𜏋 𜓠 𜓠 𜒊 𒌷 𒌨 urban vs nagar
+𜏊 ra URᵃ 𓊖 𜏋 𜓠 𜓠 𜒊 𒌷 𒌨 urban vs nagar  
 𜐪 ne Nagar 𜐬 𜐫 𒐼 ⇔ 𜐩 Gar 𒆳  
-𜐪 ne nān, ninda  𜐬 𜐪 𓎲 ≈ 𓎟 ≈ 𒟯 𒟱 𒟰  𒃻 in early form 
-𜐪 ≈ 𒃻 ≈ 𜐊 𜓱 𜒞 𜒟 𜐂 𜐃 𜐄 𜐅 𜐆 𜐇 𜐈 𜐉 / 𜒧 𓏏  in early form 
+𜐪 ne nān, ninda  𜐬 𜐪 𓎲 ≈ 𓎟 ≈ 𒟯 𒟱 𒟰  𒃻 in early form  
+𜐪 ≈ 𒃻 ≈ 𜐊 𜓱 𜒞 𜒟 𜐂 𜐃 𜐄 𜐅 𜐆 𜐇 𜐈 𜐉 / 𜒧 𓏏  in early form  
 𜒇 Nagar? 𓈖𓊖 𜒇 𜓠 𜒄 𜒊 𜒆 𜒅 𜒉 𜒂 𜒃 𜒁 𜒈 ⇔ 𜐪  
 𜏔 medina 𜓜 𜏙 𜏚 𜏛 𜏜 𜓞 𜓛 ⇔ 𜒅 N continuum with many forms  
 𜏠 medin marina 𓈗  
-𜏠 ma 𑀫 m @ Brahmi ≈ 𐙁 ma 𒣨  ≈ 𒡑 𒈠 𒈢
-𜏠 -ma - 𒈠 verb gerund suffix 𒇷𒅎 flame 𒇷𒅎𒈠 flaming/burn ≈ 𒄷 𓅓 
-𜏠 mul 𒀯𒀖𒀖 mul 𒌌 mul₄ 𒋼	 mul₂  𒄮 mul₃ vs star 𜏤 𜏥 zara
+𜏠 ma 𑀫 m @ Brahmi ≈ 𐙁 ma 𒣨  ≈ 𒡑 𒈠 𒈢  
+𜏠 -ma - 𒈠 verb gerund suffix 𒇷𒅎 flame 𒇷𒅎𒈠 flaming/burn ≈ 𒄷 𓅓  
+𜏠 mul 𒀯𒀖𒀖 mul 𒌌 mul₄ 𒋼	 mul₂  𒄮 mul₃ vs star 𜏤 𜏥 zara  
 𜓟 La'medaⁿ λ Λ 𜓟 Lahore Lore 𜓡 val-ūru URU Ravāwar "river" लव Lava  
 𜎫 Le'medaⁿ 𒇻 LU'MAS 𒈦 ly lu lund land 𜏿 limit?  
 𜏏 𜏑 𜏒 𜏓 𜏕 𜏝 𜏐 𜓝 ?  
 𜒩 𜒫 see Bau 𜑣 ≈ 𜎰 ≠ 𜑠 BAD @Proto-Cuneiform > [[𒂦]] bàd baut  
-𜏘 𜏗 𜏖 𒆸
-𜑱 𜑳 ku ko koje 𓎡 kelle kuhle quell  𓈟 𓈞 vs 𜓚 𜎷 miⁿ 
+𜏘 𜏗 𜏖 𒆸  
+𜑱 𜑳 ku ko koje 𓎡 kelle kuhle quell  𓈟 𓈞 vs 𜓚 𜎷 miⁿ  
 𜑱 𜑳 ku court 𒂷 𒃣 گھر горт 𐌲𐌰𐍂𐌳 gort घर गृह gare chamber casa > 𓉔 house home yard  
 𜑱 𜑳 ku ≈ 𓉔 𒋛 < 𒆪𒊭𒊒 	ku-ša-ru shelter [[𒂡]] < casa 𒋛 < [[𒆟]] KEŠDA [[𓊨]]  
 𜐺 口 kou [[KUR]] karo court square ⇔ Korb  
-𜑤𜉍 capre sheep 𜉚 𜑨 𜑦 𜑥 𜑤𜉍 keя <> 𒇻𜈽 𜓘𜀓 / 𜏏𜀞  see [[gender]]
+𜑤𜉍 capre sheep 𜉚 𜑨 𜑦 𜑥 𜑤𜉍 keя ⇔ 𒇻𜈽 𜓘𜀓 / 𜏏𜀞  see [[gender]]  
 𜑤 𓐍 kreis gray circle 𓊖 [kur](kur) 𜑤 𜑦 @west 𜑥 𜑨 @east 𜑧?  
-𜐳 𜐼 क c q k •car •cow see [[gender]]
-𜐲 𜐵 𜐶 𜐷 "k" @west
+𜐳 𜐼 क c q k •car •cow see [[gender]]  
+𜐲 𜐵 𜐶 𜐷 "k" @west  
 𜐳 west 𜐴 𜒕 [k](https://hatamti-elam.uliege.be/sign/11) @east 𜒖 𜒗 𜐸 𜐹 𐊽 K₂ 𜏌 continuum vs 𜒔 𜒕 𜒖 𜒗 𜐸 𜐹 P peculiar  
- 
-# W V ⇔ B P
-𜎆 𒌋 𓇋 f 𓆑 vij vipe ver 𜎆 ⇔ R 𜎢 𜎣  
-𜏡 Warka 𓊖 Uruk 𒌷 𒌨 UR   𒌷𒀕 = 𒌷𒀔 ≈ 𒀔𒆠
-𜏡 ≈ 𜎼 in 
-𜎼 ᵛA in 𜎼𜎅𜏧 ᵛAtta 𐌰𐍄𐍄𐌰 [[father]] (𜎼 VA < PA 𓊪)  
-𜐟 𜐛 𜐜 𜐝 𜐞 𜐠 𜐡 𜐢 [wanax](king) [[wall]] 𓊆 𓉨 𓉧 𓊅 𒂦 or 𓈍 crown ?
-𜐟 ≈ [[𒑱]] [[𒉿]] WA,WE,WI < [[𒉼]]  
-𜑿 B ≈ 𜑽 𐤐 P 𜈻 𜒀 󴃰 󴃱 󴃯 𒌓 pa 𒦎  𒖶𜈻 pot/bowl ≈ 𛴀𛴓 𒕐𒕫 in portion 𜎯
-𜑾 𜑼 𜑹 “bow” @ Indus (single + double with man!)  
-𜑹 bo 𜑽𜑾 ba 𔓁 bè 
-𜎯 bi pithos 𒁉 BI beer bottle beaker base 𓊪 𓊃 vase 𓈟 𓏊 𓏡 𓎿 𓎰 𓏋
 
-# P  𜎯  𜑾 	𜑹	𜒔	𜎩	𜐻  𜐧 𜎮
-𜎮 p 𒉽 pap 𒦅 𒦆 𒦇  𛵍 pap 𒀀𒉽 a pipe!  𛵉 plus pan vs 𛵈 nus / mas 
-𜐻 p₂ Φ phι 𔗬 wi φ ψ Ψ 𐘚   𜑁 phe ᵠe ᵛe
-𜐻 #p 𜎮 𒉽 pap 𜄭 𜄮 𜄯 𛹦 𛹧 𜒢 𜐼 𜐻 ≈ 𜎆≈ 𒉺 PA 𐦔 SA₂  <> 𓋴 𓃀 𓇼 𜎩𛷇 separate 
-𜐣 pi   ! 𜐣 𜐤 𜐥 𜐦 𜐧 𜐨 pi feather 𒁁𒋻 πτερ  𒉿 P WE 𒑱 W 𜓒 •piek 𓆃 wing 𜐧 #w 
-𜐧 p. 𜕝 person ligature in Indus πτερ ≈ father ? 
-𜎯 pi pithos πίθος 𜎰 po pot 𓃀 𓇋 𓏏 pug 𔕯 pu 𜎰 po 𔕷 pa 𔕹 pa 
-𜎯 𒉺𒉡 pa-nu panu  a basket, a measure of capacity, earlier, first  ܦܢܐ panā “vessel”
+# W V ⇔ B P  
+𜎆 𒌋 𓇋 f 𓆑 vij vipe ver 𜎆 ⇔ R 𜎢 𜎣  
+𜏡 Warka 𓊖 Uruk 𒌷 𒌨 UR   𒌷𒀕 = 𒌷𒀔 ≈ 𒀔𒆠  
+𜏡 ≈ 𜎼 in  
+𜎼 ᵛA in 𜎼𜎅𜏧 ᵛAtta 𐌰𐍄𐍄𐌰 [[father]] (𜎼 VA < PA 𓊪)  
+𜐟 𜐛 𜐜 𜐝 𜐞 𜐠 𜐡 𜐢 [wanax](king) [[wall]] 𓊆 𓉨 𓉧 𓊅 𒂦 or 𓈍 crown ?  
+𜐟 ≈ [[𒑱]] [[𒉿]] WA,WE,WI < [[𒉼]]  
+𜑿 B ≈ 𜑽 𐤐 P 𜈻 𜒀 󴃰 󴃱 󴃯 𒌓 pa 𒦎  𒖶𜈻 pot/bowl ≈ 𛴀𛴓 𒕐𒕫 in portion 𜎯  
+𜑾 𜑼 𜑹 “bow” @ Indus (single + double with man!)  
+𜑹 bo 𜑽𜑾 ba 𔓁 bè  
+𜎯 bi pithos 𒁉 BI beer bottle beaker base 𓊪 𓊃 vase 𓈟 𓏊 𓏡 𓎿 𓎰 𓏋  
+
+# P  𜎯  𜑾 	𜑹	𜒔	𜎩	𜐻  𜐧 𜎮  
+𜎮 p 𒉽 pap 𒦅 𒦆 𒦇  𛵍 pap 𒀀𒉽 a pipe!  𛵉 plus pan vs 𛵈 nus / mas  
+𜐻 p₂ Φ phι 𔗬 wi φ ψ Ψ 𐘚   𜑁 phe ᵠe ᵛe  
+𜐻 #p 𜎮 𒉽 pap 𜄭 𜄮 𜄯 𛹦 𛹧 𜒢 𜐼 𜐻 ≈ 𜎆≈ 𒉺 PA 𐦔 SA₂  ⇔ 𓋴 𓃀 𓇼 𜎩𛷇 separate  
+𜐣 pi   ! 𜐣 𜐤 𜐥 𜐦 𜐧 𜐨 pi feather 𒁁𒋻 πτερ  𒉿 P WE 𒑱 W 𜓒 •piek 𓆃 wing 𜐧 #w  
+𜐧 p. 𜕝 person ligature in Indus πτερ ≈ father ?  
+𜎯 pi pithos πίθος 𜎰 po pot 𓃀 𓇋 𓏏 pug 𔕯 pu 𜎰 po 𔕷 pa 𔕹 pa  
+𜎯 𒉺𒉡 pa-nu panu  a basket, a measure of capacity, earlier, first  ܦܢܐ panā “vessel”  
 𜎯 𜎰 𜎱 𜓻 𜑣 identified! vs  𜑣 ⇔ 𜓕 𜎱 pelt? 𜏩 𜑣 ≠ 𜑠	 P ≠ H 𜎴 𜎳 𜎲 𜎯 P  
 𜑾 P 𜑽 𐤐 ף פ pa ba 𜑹 𜑺 𜑻 𜑼 ? 𜑽 𜑾 𜑿 𓊪𐤐𓊪 𔗬 wa 𓍢 𓊪𓏲  
-𜑾  𜑿 𜑽 𒩿 󴢓 󴃰 󴃱 󴃯 𒌓 pa par para per peš₁₂ pir pirig₂ piriŋ₂ 𒦎 𒇥 PU2 𜑽 𜒀 𜑾 𜑿 
-𜑾  𓆳 𓆶 berś bersh বছর bôchor "year" 𒌓 BIR₂ bab₂, babar, babbar, bar₆, baraₓ, ber₂, beš₁₂
-𜑽 P. [[half]]-perimeter 𜑽 3 => 𜑿 3⅛ => [[π]] ⇔ r  𐩧 𓎫
-𜑹 𜑺 𜑻 pu ⇔ 𜑼 bow 
+𜑾  𜑿 𜑽 𒩿 󴢓 󴃰 󴃱 󴃯 𒌓 pa par para per peš₁₂ pir pirig₂ piriŋ₂ 𒦎 𒇥 PU2 𜑽 𜒀 𜑾 𜑿  
+𜑾  𓆳 𓆶 berś bersh বছর bôchor "year" 𒌓 BIR₂ bab₂, babar, babbar, bar₆, baraₓ, ber₂, beš₁₂  
+𜑽 P. [[half]]-perimeter 𜑽 3 => 𜑿 3⅛ => [[π]] ⇔ r  𐩧 𓎫  
+𜑹 𜑺 𜑻 pu ⇔ 𜑼 bow  
 𜑹 part 𔗬 wa 𜑹 ⇔ B bump button  vs 𔓷 heil  
-𜐻 <> 𒉺 part / pair ⇔  
-𜒔 ≈ 𜑜 ≈ 𒇥 𓊪  𒉺
-𜒔 𓉺 𜑙 𜑜 𜑚 𜓒 pu₂ po py pillar pipe [[𓉥]] 𓊁 palace portion <> 𛻋𛺴𛺵𛺶 king(dom) 𔔂 𔔆 𔔉 𔔈 𓊕 
+𜐻 ⇔ 𒉺 part / pair ⇔  
+𜒔 ≈ 𜑜 ≈ 𒇥 𓊪  𒉺  
+𜒔 𓉺 𜑙 𜑜 𜑚 𜓒 pu₂ po py pillar pipe [[𓉥]] 𓊁 palace portion ⇔ 𛻋𛺴𛺵𛺶 king(dom) 𔔂 𔔆 𔔉 𔔈 𓊕  
 𜒔 𜒕 𜒖 𜒗 𜐸 𜐹 [[peculiar]] : 𜐳 𜐴 𜒕 𜒖 𜒗 𜐸 𜐹 𐊽 K₂ 𜏌 continuum !  
 𜑜 ≈ 𔑈 pi in Luwian cursive  
 𜎮 pap [[𒉽]]  
 𜎩 pe be 𓇽 ball pap [[𒉽]] 𓋴 𓃀 𓇼 𓏤 ϣⲟⲡ šop  
 𜎮 𜐻 𜎩 [[𒉺]] pair  
 
-# building special (careful!)
+# building special (careful!)  
 𜑵 𜑴 ≠ 𜑱 𜑳 𜑸 ≠ 𜑷 𜑰 ≈ 𜑶 𜑲 ?  
 𜑏 𐘮 WA 𐀷 wa wohn 𔔒 walls port 𐀉 du  
 𜑴 •part  
-𜑵 𜑲 •portal 𓉐 𓊪 𜑶 π •home 𝈤 M @ [[Halaham]]
+𜑵 𜑲 •portal 𓉐 𓊪 𜑶 π •home 𝈤 M @ [[Halaham]]  
 𜑰 ši 𜑷 še 𜑶 Saal > 𓉔 hall  
 𜑰 çi 𜑷 çe 𜑶 •ça < casa  
 𜑱 𜑳 ku court kou 口 𒂷 𒃣 گھر горт 𐌲𐌰𐍂𐌳 gort घर गृह gare chamber casa > 𓉔 house home yard  
 𜑱 𜑳 ku ≈ 𓉔 𒋛 < 𒆪𒊭𒊒 	ku-ša-ru shelter [[𒂡]] < casa 𒋛 < [[𒆟]] KEŠDA [[𓊨]]  
 𒯆 𜑊 𜑋 𜑌 𜑍 𜑎 𜑏 naós ναός 𓏠𓈖 monumen nit (stones)  ≈ 𒃲 in some Proto-Elamite forms  
-𒮿𛿧𛿨𛿩𛿪𛿫𛿬𛿭𛿮𛿯𛿰𛿱𛿲𛿳𛿴𛿵𛿶𛿷𛿸𛿹 𜑐 ?
+𒮿𛿧𛿨𛿩𛿪𛿫𛿬𛿭𛿮𛿯𛿰𛿱𛿲𛿳𛿴𛿵𛿶𛿷𛿸𛿹 𜑐 ?  
 
 
-# M 	𜓚	𜏠	𜎎	𜎷	𜎥	𜏔
+# M 	𜓚	𜏠	𜎎	𜎷	𜎥	𜏔  
 𜓚 MI •might 𒈮 MUG MUQ  
 𜓚 MIⁿ MU₂ 𜒷 𒊩 MUN 𓈟 𓈞 inn 𜑌 (feminine)  
 𜓚 with stroke ≈ 𜐛𜒷 variant missing in font  
 𜎷 ≈ 𜓚 ≈ 𜐛 ≈ 𜓻 MU₂ mask masken skin (missing precise glyph!)  
 𜎤 me @west mesh 𜎤 𜎦 = 𜎥 𜎨 me ≈ 𜎧 ?  
-𜎦 me ≈ 𓆎 km in 𜎦𜑊𜐶 ᵏMenik [[malik]] König “king”  ( 𜎦 ≈ 𓋊 Menes 𓋉 Khmin 𓃝 Khmun χίμαιρα ) 
-𜎦 ᵏMenik 𜎦𜑊𜐶 •manlik  𒈬𒊌𒋾 mu-uk-ti "Master, king" man[[lugal]]
+𜎦 me ≈ 𓆎 km in 𜎦𜑊𜐶 ᵏMenik [[malik]] König “king”  ( 𜎦 ≈ 𓋊 Menes 𓋉 Khmin 𓃝 Khmun χίμαιρα )  
+𜎦 ᵏMenik 𜎦𜑊𜐶 •manlik  𒈬𒊌𒋾 mu-uk-ti "Master, king" man[[lugal]]  
 𜎥 me @east 𒈦 MAS 𓏶 𜎥 me 𒀯 MUL [[menge]]  
-𜎥 ≈ 𒀯 MUL •mur 𒈥𒁺  mar-du mardu ♂ "star(s)" 
-𜏠 ma ♂mardu "star" Mars?
+𜎥 ≈ 𒀯 MUL •mur 𒈥𒁺  mar-du mardu ♂ "star(s)"  
+𜏠 ma ♂mardu "star" Mars?  
 𜏠 ma ≈ 𒈾 na Napf in 𓏠 𓈖 𓏴 𓏌 𓏋 ≈ 𜏠 𜑊 𜎮 ma-ni-p 𒈠𒉌𒄿𒉿 ma-ni-i “manis” a cultic object of bronze  
 𜏠 medin marina 𓈗  
 𜏔 medina 𜓜 𜏙 𜏚 𜏛 𜏜 𜓞 𜓛 ⇔ 𜓟 La'medaⁿ ⇔ 𜒅 Nagar  
@@ -569,15 +569,15 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 𜎎 mo ⧚ 󴃁 maym  @ Sinaitic see [[Byblos]]  
 𜏔 mesh mašu 𒈦𒋗 [[basket]] 𓄟 𓋴 𓋴 𓋳 𓄛  
 𜎅 me OLD READING man 𒌋𒌋𒌋 many moons 𒎌 MES (vs 𜎅 t³ 𓏛 𓏥  )  
-𜎌  Oᵇ eau 𜎔 𜎕 𜎖 𜎋 𜎍 𐘽 𐀸 we wo 𜏡 "I" "me" 𓀀 ⲙⲙⲓⲛ ⲙⲙⲓⲛⲉ
+𜎌  Oᵇ eau 𜎔 𜎕 𜎖 𜎋 𜎍 𐘽 𐀸 we wo 𜏡 "I" "me" 𓀀 ⲙⲙⲓⲛ ⲙⲙⲓⲛⲉ  
 
-# N 	𜑊𜑎	𜎂	𜎝	𜎜	𜐪	𜒉𜒇
-𜎂 𜎃 𜔄 na ( neu new : zahn 𜎄 ! )  𔐤  𔕶 ná  𔖿 nu₂ 9
+# N 	𜑊𜑎	𜎂	𜎝	𜎜	𜐪	𜒉𜒇  
+𜎂 𜎃 𜔄 na ( neu new : zahn 𜎄 ! )  𔐤  𔕶 ná  𔖿 nu₂ 9  
 𜎂 二 ni 𐦊 𓈖 nau proven by indus (𜙖 𜎂𒈾𜎂 two sides of river surrounding fish vs 𜎌 !) 𓂜 𒉡 𐊾  carian letter ND  
 𜎂 𐘅 NA 𐘗 NE  
 𜎠 𜎜 𔒴 nu 𐀛 ni 𐘝 NI νικύλεον [[𐀛]] @ Aegean ⇔ 𔕳 •nephew •nation 𔐊 •nous ⇔ 𔕞 𔕱 mace ⇔ 𔔭  
 𜎜 ≈ 𔒴 ≈ 𐊵 N @ Carian ≠ ψ Ψ [[9]]  
-𜎜 𜌗 𜒰
+𜎜 𜌗 𜒰  
 𜑊 𜑋 𜑌 ni @ west ≈ 𜑍 𜑎 ni @ east  
 𜑊 𜑌 ∼ 𓏠 𓈖 ni # numbers  
 𜑊 𜑋 𜑌 𜑍 𜑎 ni naós ⇔ 𐀝 nu 𐘯 NU  
@@ -592,42 +592,42 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 
 𔖿 nu₂ ⇔  
 
-# L	𜐙	𜎇	?	𜏿	𜎫	𜓟
-𜎇 l la lane line lone 1  𜎇 la ⇔ 𐝁 lo 𐘁 ro row
+# L	𜐙	𜎇	?	𜏿	𜎫	𜓟  
+𜎇 l la lane line lone 1  𜎇 la ⇔ 𐝁 lo 𐘁 ro row  
 𜎫 li lines le'medaⁿ ⌘ 𒇻 LU'MAS 𒈦 ly lu lund land 𜏿 limit?  
 𜏻 le lentil li₃ Linse 𓎫 ∼ 𜏵 𜏳 R  
-𜏿 lü •liter 𜏻 le Leermaß 𜆄 
-𜏿 lu lund Länder 𓇾 land ⇔ 𜏻 le
-𜌽 𜌾 𜐘 𜐙 𜐖 𜐔 𜐕 𜐗 #li leaf  lib  ♡ ...
-𜐔 li 𛺋 𜐔 𜐕 𜐖 𜐗 𜐘 𜐙 leaves@Harappa Linden, Länder 𜓐𜐘  ligature in Harappa => [[𓈉]] 
+𜏿 lü •liter 𜏻 le Leermaß 𜆄  
+𜏿 lu lund Länder 𓇾 land ⇔ 𜏻 le  
+𜌽 𜌾 𜐘 𜐙 𜐖 𜐔 𜐕 𜐗 #li leaf  lib  ♡ ...  
+𜐔 li 𛺋 𜐔 𜐕 𜐖 𜐗 𜐘 𜐙 leaves@Harappa Linden, Länder 𜓐𜐘  ligature in Harappa => [[𓈉]]  
 𜓟 L λ Λ 𜓟 lamda la'medaⁿ la'medina 𜏔  
 𜓟 𔘄 𐋎 𐊣 Λ λ deLa™ de Latum ⇔ deltam 𐊣 𔘰 @ Carian  
 𜓟 ≈ 𜏯 𜏰 𜏱 𜏲 << ?  
 
-# R	𜒋	𜏊	𜎢	𜏞	𜏵	𜏳
+# R	𜒋	𜏊	𜎢	𜏞	𜏵	𜏳  
 𓂋 ∼ 𓎫 ≈ 𜏳 𜏴 𜏶 𜏷 𜏵 𓇳 ir  
 𜏵 𜏳 日 rì 𓇳  
 𜏵 𜏳 𓎫 𓂋 ∼ 𓁹 iris 𓁹 iri ראה ra'á  
-𜏵𜅸	𜏳𜆓  𜏊𜀗  may just be shorthands for 𜐀𜅵 𜐁𜆻𜅹𜆝  [[rad]]
-𜒋 ri rise <> 𛸬 right ◿  ❯
-𜒋 𜒌 𜒍 𜒎 𜒐 ⇔ 𜔃 𐠤 re ≈ 𜓕𛸬 𓄚 𜂉 𓃔 rind 𓂋 𓈖 𓇋 𓇋 𓃒 "calf"  𓆶 (rare) ⇔ 𜔃 𐠤 re  牛 󵋷 🐄
-𜒋 𛸒  ri renᵠ 𓂋 𓈖 𓊪 𓅱 𓆶 𓏝 "young"  𓃶 ≈𜂉 ≈ 𓋹𓈖𓐍 @ 𓃶 *sreŋ 生 կյանք ≠ krank 
-𜒋 ri 𒊒 RU 𔗅 𜂁𜂂𜂃𜂄𜂅𜂆𜂇𜂈𜂉  <> 𜀽 <> 𒌓𜌺𜌹𜌻 ra 𓇶 𓇳 <> 𜌮
+𜏵𜅸	𜏳𜆓  𜏊𜀗  may just be shorthands for 𜐀𜅵 𜐁𜆻𜅹𜆝  [[rad]]  
+𜒋 ri rise ⇔ 𛸬 right ◿  ❯  
+𜒋 𜒌 𜒍 𜒎 𜒐 ⇔ 𜔃 𐠤 re ≈ 𜓕𛸬 𓄚 𜂉 𓃔 rind 𓂋 𓈖 𓇋 𓇋 𓃒 "calf"  𓆶 (rare) ⇔ 𜔃 𐠤 re  牛 󵋷 🐄  
+𜒋 𛸒  ri renᵠ 𓂋 𓈖 𓊪 𓅱 𓆶 𓏝 "young"  𓃶 ≈𜂉 ≈ 𓋹𓈖𓐍 @ 𓃶 *sreŋ 生 կյանք ≠ krank  
+𜒋 ri 𒊒 RU 𔗅 𜂁𜂂𜂃𜂄𜂅𜂆𜂇𜂈𜂉  ⇔ 𜀽 ⇔ 𒌓𜌺𜌹𜌻 ra 𓇶 𓇳 ⇔ 𜌮  
 𜒋 ≈ 𜏞 ⇔ 𜎢  
-𜏞 ru 𓇶 𒄯   right (hand?)
+𜏞 ru 𓇶 𒄯   right (hand?)  
 𜏞 𓄟 Ramses  𓄟 𓋴 𓇳  
 𜎢 𜎣 ru 𜎣@west  
 𜎢 𜎣 ρρρ pϱσ pros ∼ plus + [[ρ]] 𐘁 𐝁 RO 𐘁 ur 𐀫 ᵖro pro  
 𜎢 𜎣 ⇔ 𜎆 𒌋 𓇋 𓆑 f ver  
 𜎢 𜎣 𐀳 te® ⇔ [[ter]]… three [[3]]  
-𜏊 rad 𒋥·⨀  ≈ 𐃏 ?
-𜏊 in 𜏋 𜒊 𜓠  𒀪𒄴𒄯   𒊏 ?
+𜏊 rad 𒋥·⨀  ≈ 𐃏 ?  
+𜏊 in 𜏋 𜒊 𜓠  𒀪𒄴𒄯   𒊏 ?  
 𜏊 ra 𒄯 ʳḪAR erë (hear, sense)  
 𜏊 ra 𒄯 ur₅ 𒄴 AḪ 𒀪  
-𜏊 ra 𓊖 URᵃ 𜏋 𜓠 𜓠 𜒊 𒌷 𒌨 URU 𒌷   urban vs nagar
+𜏊 ra 𓊖 URᵃ 𜏋 𜓠 𜓠 𜒊 𒌷 𒌨 URU 𒌷   urban vs nagar  
 𜏊 ra 𓇳 vs 𜏃 sarah  
 
-# S	𜐰	𜒚	𜎒	𜏼	  𜑭
+# S	𜐰	𜒚	𜎒	𜏼	  𜑭  
 𜐰 𜒑 si 𔖢 su super 𜒦? spear spitze 𓋴 𓊪 𓂧 𓏏 𓇮 “spitz” 𓏙 ⇔ zu 𜐈 𜒨 𜐮 𜐯 𜐰  
 𜐰𜎼𜑐 siah ich sah "I saw"  
 𜒚 sa ≈ 𔒂 sar = horn ⇔ 𓇮 𜐰  
@@ -636,27 +636,27 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 𜎒 Susa 𜎒𜑰𜎂 Sušina shining Susanna 𓇶  
 𜎒 su old reading šu 𜎏 𜎐 𜎑 𜎒 ≠ 𜎎 , now 𜎐 𜎑 ma!  
 𜏼 𜏃 su₂ 𒄮 sur₃ 𜓗 𜓘 šu 𓇳 šure 𓇷 סהרא sahrā 𒌗 𒌓 𒄭 𒌓 semi ⵙ sol 𜏄 𜏇 Hˢ @ [[Byblos]]  
-𜑭 𜑮 s @east solar sun 𓇳 𓇶 shine strahl 𜎗 ša 𜎇 laʳ  / 𜎗 ša 𜎅 meˢ šamaš / 𜎅 #t UTU
+𜑭 𜑮 s @east solar sun 𓇳 𓇶 shine strahl 𜎗 ša 𜎇 laʳ  / 𜎗 ša 𜎅 meˢ šamaš / 𜎅 #t UTU  
 𜑩 𜑪 s @west sarah 𓇳 𔗑 ru 𜏊	RA  
 
 
-# Š Ç C ST TH
-𜑰 ši 𓈙 𓊌 𓋷 #sia 识 shír 𓐠 
+# Š Ç C ST TH  
+𜑰 ši 𓈙 𓊌 𓋷 #sia 识 shír 𓐠  
 𜑶 še 𐨭 SHA @ Kharoshthi  
-𜑶 šaʳ ≈ chair ...
-𜑶 šaʳ < Saal ה ḥaṣir 𐤇 ה 𓉔 "courtyard, mat" Ⲏⲟⲩ <> ku 𜑳 𒢥 𒆪 𜐺 ≠ 𜒔 𓉐
+𜑶 šaʳ ≈ chair ...  
+𜑶 šaʳ < Saal ה ḥaṣir 𐤇 ה 𓉔 "courtyard, mat" Ⲏⲟⲩ ⇔ ku 𜑳 𒢥 𒆪 𜐺 ≠ 𜒔 𓉐  
 𜑷 šeя 𒁹 + 𒀸 + 𒁹 = 3  
-𜓘 šo 𜓗 šu sheep 𓋴 𓇋 𓎛 𓃶  šarīf شريف "noble" 𓈙 𓆑 𓏏 𓄆 σέβας 𓋴 𓃜 𓃛 ⲉⲥⲱⲟⲩ
+𜓘 šo 𜓗 šu sheep 𓋴 𓇋 𓎛 𓃶  šarīf شريف "noble" 𓈙 𓆑 𓏏 𓄆 σέβας 𓋴 𓃜 𓃛 ⲉⲥⲱⲟⲩ  
 𜓘 šo 𜓗 šu šar شهر šahr < sahar 𓊖 e.g. shahr-e sukhteh  
 𜓘 šo 𜓗 šu [[𒊮]] ŠÀ ∼ [[𒁲]] šar [[𒊬]] < car < [[Kar]] [[KUR]] 𓊖 𐊨 𐘾 𐀏 𔕆 𔕇 𔕈 𐙝 𐙟 𒆠 KI®  
 𜓘 šo 𜓗 šu šar vs •thur 𜏧 𜏂 𜏏 𜏝 𜏨 𓈇 town [[𒁲]] DI!  
 𜓘 šo 𜓗 šu ša vs  •stadt  
 𜓘 šu 𜓗 𜏼 𜏃 su₂ 𒄮 sur₃ 𓇳 šure 𓇷 סהרא sahrā 𒌗 𒌓 𒄭 𒌓 semi ⵙ sol 𜏄 𜏇 Hˢ @ [[Byblos]]  
-𜎗 š. šab 𓋴 𓃀 𓇼 star 𜎗 𜎘 ⇔ 𜎙 𜎚 star stern 𒀭 𓇼 𓇽 
-𜎗 š. strahl austral 𜎗 •ċa ≈ 𐘥 ke 
-𜎗 #š 𒐈 šalāšat circ [[3]] third <> ש 𐤔 sh 
+𜎗 š. šab 𓋴 𓃀 𓇼 star 𜎗 𜎘 ⇔ 𜎙 𜎚 star stern 𒀭 𓇼 𓇽  
+𜎗 š. strahl austral 𜎗 •ċa ≈ 𐘥 ke  
+𜎗 #š 𒐈 šalāšat circ [[3]] third ⇔ ש 𐤔 sh  
 𜎊 šaˡ 𒐈 šalāšat  ሦስት circ [[3]] third  
-𜎊 šaˡ 𓈗 sea θάλασσα thálassa 𜎇 la [[3]] <> salty sole ocean
+𜎊 šaˡ 𓈗 sea θάλασσα thálassa 𜎇 la [[3]] ⇔ salty sole ocean  
 𜎊 šaⁿ 三 san 3  𜎊 circ [[3]] third vs 𜎄 zwo  
 𜎊 šaˡ Saale (river)  
 𜎊 ša ≈ SA 𒊓  
@@ -664,14 +664,14 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 𜎒 su 𓈗 sea 𒮫 󵀲 水 shui  ≠ seat 𔕐 sit ≈ 𔓳 𔓴 𔓵 :  
 𜎒 sea 𜎏 SS ⇔ 𜎎 mar 𜎐 𓈗  
 
-# D := T
+# D := T  
 𜏧𜏂𜏏𜏝𜏨 [[demi]] δ≈σ semi  𜎾𜎅𜏂𜏔𜎅𜏧 ה Tamʿti ⇔ 𒋁 •Šamaša Σ [[sun]] 𜏧 𓇳 ⇔ [[𒌉]] ?  
-𜏂𜏨 ≈ 𓏙 vs c,z 𜐂 𜐃 𜐄 𜐅 𜐆 𜐇 𜐈 𜐉 𜐊 𜐋 𜐌 𜐍 𜐎 𜐏 𜐐 𜐑 𜐒 𜐓 𜐔 𜐕 𜐖 𜐗 𜐘 𜐙 𜐚 𓈋 dual 2
+𜏂𜏨 ≈ 𓏙 vs c,z 𜐂 𜐃 𜐄 𜐅 𜐆 𜐇 𜐈 𜐉 𜐊 𜐋 𜐌 𜐍 𜐎 𜐏 𜐐 𜐑 𜐒 𜐓 𜐔 𜐕 𜐖 𜐗 𜐘 𜐙 𜐚 𓈋 dual 2  
 
-# T
+# T  
 𜏧𜏂𜏏𜏝𜏨 [[𓊕]] 𓈇 tawi twi [[2]] Teil tell town TUR vs [[KUR]] vs ma mount  
 𜏧 ti ≈ 𒆠 ki in 𒉏𒈠𒆠 ≈ 𜎽𜏂𜓝𜏧 Hatamti ⇔ [[𓊖]]  
-𜑀 •[[taur]]
+𜑀 •[[taur]]  
 𜎅 t³ 𓏛 𓏥 terminal tri vs old reading 𜎅 me man 𒌋𒌋𒌋 many moons 𒎌 MES  
 𜑝 𜑞 𜑟 𜑠 TE… ?? ⇔ ??  
 𒋁 ŠEŠ2 Susa ⇔ Semi  
@@ -681,18 +681,18 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 𜏝 tu 𒄰 TU₇ ζω •ƫu Topf zop [soup](sirup)  
 
 
-# CZ	𜏥	𜎄	𜑇	𜐈	𜒣
+# CZ	𜏥	𜎄	𜑇	𜐈	𜒣  
 𜎄 zo zwo [[2]] zwei two 𐎕 Zain 𐎇 CETA 𒈫 Sade [[𒍝]] ZA 2 Zahnreihen  
 
 𜐎 zi 𔕠 zi₂ 𜐍 zir 𓊃𓇋𓀀 sir !!  
 𜐈 𜐇𜐎 ze, ce c Δ δ d 𜒧 𓏏 ts !  
-𜒣 𜒨 zahn 
-𜐌 𜐍 zǎb зъб царг carg цулоз zack 𒆕 kak
+𜒣 𜒨 zahn  
+𜐌 𜐍 zǎb зъб царг carg цулоз zack 𒆕 kak  
 
-𜐂 Iⁿ  𒀭 
-𜐂 ᶜIⁿ  𒐊  𒄿 𒅀 ya
-𜐂 I < VE 𒌋 •and/of < 
-𜐂 𓎡 C < K 𜐅 [[que]]
+𜐂 Iⁿ  𒀭  
+𜐂 ᶜIⁿ  𒐊  𒄿 𒅀 ya  
+𜐂 I < VE 𒌋 •and/of <  
+𜐂 𓎡 C < K 𜐅 [[que]]  
 𜐂 𓎡 C ≈ Z  
 𜐂 𓎡 𜐇 𜐅 C < T in ration 𓎡 raš-cion 𒊕 + 𜐅 in Proto-Cuneiform  
 𜐂 𜐅 𜐂 𜐃 𜐄 𜐅 𜐆  
@@ -705,12 +705,12 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 
 𐎕 zum  ⇔ 𒌉 dumu  
 
-# CONFUSION zones
+# CONFUSION zones  
 all city glyps with different phonetic values  
 𜒋 𜒏 𜒉 𜒈 R ⇔ N ⇔ S confusion zone, maybe via nran intermediates or endings …  
-𜐂 𜐃 𜐄 𜐅 𜐆 I® ≠ 𜐇 𜐈 𜐉 𜐊 𜐋 𜐌 𜐍 𜐎 ZI®  •Zeus [[𒀭]] ≈ IL
+𜐂 𜐃 𜐄 𜐅 𜐆 I® ≠ 𜐇 𜐈 𜐉 𜐊 𜐋 𜐌 𜐍 𜐎 ZI®  •Zeus [[𒀭]] ≈ IL  
 
-# Grammar
+# Grammar  
 
 Animate noun pronouns -suffixes  
 
@@ -731,22 +731,22 @@ u sunki-k hatamti-k ...		"ich, der König von Elam, ..."
 𜑐 iš / ish / isch / ich < ego Icke Ecken 𜑐  
 
 
-# Possessiv pronouns
-1a. u₃-me von-mir ( LE u≠u₂ )  𒅇
+# Possessiv pronouns  
+1a. u₃-me von-mir ( LE u≠u₂ )  𒅇  
 1b. u₃-pi of-I  
 1c. -i-pi-na ∼ ip-na ∼ upo o von I  
 2. nun nu-un ni-von  
 3. -r  𓆑 •ver for er  
 
-# Ich ego ( Elamite )
+# Ich ego ( Elamite )  
 𒅇 U3 [[ego]] ich in :  
 
-# we ∼ me ( Elamite )
+# we ∼ me ( Elamite )  
 𒅇𒉿 u₃-pi of-I ⇔ upon-I  
 𒅇𒈨 u₃-me of-me ( 𒅇 ego )  
 
 
-# Inanimate 3rd noun suffixes
+# Inanimate 3rd noun suffixes  
 -Ø  
 -me ([sunki-me] “kingdom, kingship”)  
 -n ([siya-n] “temple,” [muru-n] “earth”)  
@@ -767,7 +767,7 @@ Die enklitische Partike markiert das Ende von Phrasen und Sätzen, satzeinleiten
 
 Alle Substantive werden im Elamischen zunächst in zwei Hauptklassen (grammatische Geschlechter) eingeteilt, nämlich der Personenklasse (PK) oder Sachklasse (SK).  
 
-# [[ma]] marker
+# [[ma]] marker  
 -me like akkadian -um and greek (…) [[ma]] aroma asthma coma comma enigma drama glaucoma lemma schema plasma trauma…  
 
 Der Marke- hat eine abstrahierende Funktion, wie die folgenden Beispiele zeigen:  
@@ -785,18 +785,18 @@ Durch Reduplikation der Anlautsilbe können bei manchen Verben pluralisches Subj
 Beispiele von Verben mit Stammesmodifikation  
 
 Stamm  
-Einfach	  Modifiziert	  Bedeutung   	compare
-li			 lili			geben 		leave,let
-ˢta			 ˢtatta			stellen  	steht
-hapu		 hahpu			hören  		hör@harp
-hutta		 huhta			machen  	tu/do ≠ hood
-kazza		 kaki			schmieden 	kohó "forge, cook" 𒆬 KU₃ горн gorn
-kuši		 kukši			erbauen  	<> ⲭⲁⲥ
-kela		 kekla			befehlen    𜑸 ko ≈ 𓂓 ka 𓌃𓎗𓐥𓆷 order <> ⲥⲉⲗⲥⲓⲗ orderly
-kuti		 kukti			tragen  	court
-peli		 pepli			gründen  	𜒔 𓉺 𜑙 𓎨 𜑜 𜑚 𜓒 pilon, people, palace 𓇤
-pera		 pepra			lesen  	 	paper
-turu		 tutri			sagen  		tell, tutor
+Einfach	  Modifiziert	  Bedeutung   	compare  
+li			 lili			geben 		leave,let  
+ˢta			 ˢtatta			stellen  	steht  
+hapu		 hahpu			hören  		hör@harp  
+hutta		 huhta			machen  	tu/do ≠ hood  
+kazza		 kaki			schmieden 	kohó "forge, cook" 𒆬 KU₃ горн gorn  
+kuši		 kukši			erbauen  	⇔ ⲭⲁⲥ  
+kela		 kekla			befehlen    𜑸 ko ≈ 𓂓 ka 𓌃𓎗𓐥𓆷 order ⇔ ⲥⲉⲗⲥⲓⲗ orderly  
+kuti		 kukti			tragen  	court  
+peli		 pepli			gründen  	𜒔 𓉺 𜑙 𓎨 𜑜 𜑚 𜓒 pilon, people, palace 𓇤  
+pera		 pepra			lesen  	 	paper  
+turu		 tutri			sagen  		tell, tutor  
 tallu		 tatallu		schreiben 	tell 𒋰 tabelle  
 
 
@@ -809,7 +809,7 @@ tallu		 tatallu		schreiben 	tell 𒋰 tabelle
 
 
 
-# Cuneiform Correspondences
+# Cuneiform Correspondences  
 
 Before Elamite and Cuneiform diverged they had a very close semantic and pictographic correspondences.  
 
@@ -826,7 +826,7 @@ Oftentimes an indirect connection can be established, despite graphic and phonet
 Many signs have clear Egyptian counterparts without (used) cuneiform antagonists  𜏵 𜏳 𓎫  
 
 
-# NUMBER representation UNKNOWN in Linear Elamite, all non-cuneiform variants conjectures!
+# NUMBER representation UNKNOWN in Linear Elamite, all non-cuneiform variants conjectures!  
 1. 𜏌 ≈ 𒆠  •𜏌𜏳 ≈ 𒆠𒅕			 ki∼ek  
 2. 𜎎 ≈ 𒈥 •𜏠𜏳 ≈ 𒈠𒅕  𒈥𒊏	 ma∼man 𒌋𒌋 ∼ min 𒈫 andro  
 3. 𜒨𜎅 ≈ 𜎊 ∼ 𒍢𒋾 cirt  
@@ -834,88 +834,88 @@ Many signs have clear Egyptian counterparts without (used) cuneiform antagonists
 5. 𜒔 ≠ 𒌅𒆪 tuku?  
 
 
-𜎝 no 𜎜 nu 𒉽 ≈ 𒀸·𒀹 ≈ 𒉡 ≠ 𐎙 kein [[𓂜]]
-𜎂 na 𐘯 NU 𐀝 nu 𔕶 no 𔕱 ke/ge 𔕞 kein
+𜎝 no 𜎜 nu 𒉽 ≈ 𒀸·𒀹 ≈ 𒉡 ≠ 𐎙 kein [[𓂜]]  
+𜎂 na 𐘯 NU 𐀝 nu 𔕶 no 𔕱 ke/ge 𔕞 kein  
 𜎂 na 𓂜 no 0 null 𒅔𒈾 inna ≠ 1 einer (1 inauguration)  
 𜎇 la nulla 0:1 𜎢 erst  
-𜎇 l la lane line lone 1 𜎇 la ⇔ 𐝁 lo 𐘁 ro row #1 erst
+𜎇 l la lane line lone 1 𜎇 la ⇔ 𐝁 lo 𐘁 ro row #1 erst  
 𜎆 vu < bi  1:2 𜎢 er 二  
 𜎆 two ≈ 𐩻 thaw  
 𜎅 di < t3  2:3  di:dri  
-𜎅 ti •tri
+𜎅 ti •tri  
 𜎂 ni 二	 2:4  men 2:4  
 𜎂 ni 4 Nile നാൽ- n̪aːl- ⇔ 𔖻 mi 𒇹  
-𜎄 zo zwo20 vs zero 𔕶
-𜎒 san 三 𓈗 ocean vs 𜎎 mo [[mar]] 𒈝 NUM
-𜐺 ku quart [[4]]
-𔗜 kü ≈ 𒆠 ki <> 𜏌 ki ≈
-𜏏 𜏧 𜏂 𜏝 t… tetra [[4]]
-𜏏 tar 𒊮 šàʳ 田儿 tiár  𒀀𒊮 šàʳ #eqlu acre, field ☑
+𜎄 zo zwo20 vs zero 𔕶  
+𜎒 san 三 𓈗 ocean vs 𜎎 mo [[mar]] 𒈝 NUM  
+𜐺 ku quart [[4]]  
+𔗜 kü ≈ 𒆠 ki ⇔ 𜏌 ki ≈  
+𜏏 𜏧 𜏂 𜏝 t… tetra [[4]]  
+𜏏 tar 𒊮 šàʳ 田儿 tiár  𒀀𒊮 šàʳ #eqlu acre, field ☑  
 𜐂 𜐅 𜐃 zi cinq "5" based on correspondence to 𒐊 𒍝 I:Z 𜐅 𜐇 in Elamite 𒄿 𒍝 I:Z  𜐍 𜐃  
-𜎗 šʰ six 𜎊	sa 2×3 𜎏 sea? 𜑐?  𜎗𜎩 š.pe ≈ 𓋴𓃀𓇼𓏤  𜑯?
-𜒚	 saᵇ seven? 𜑯?
-𜑐 šᵐᵃ ≈ 𒐍 ≈ 𓏠 in 𓋴 𓏠 𓈖 "eight" 𜑯?
-𜑤 kilo <> 𒊹 ŠAR₂ 3600 ?
+𜎗 šʰ six 𜎊	sa 2×3 𜎏 sea? 𜑐?  𜎗𜎩 š.pe ≈ 𓋴𓃀𓇼𓏤  𜑯?  
+𜒚	 saᵇ seven? 𜑯?  
+𜑐 šᵐᵃ ≈ 𒐍 ≈ 𓏠 in 𓋴 𓏠 𓈖 "eight" 𜑯?  
+𜑤 kilo ⇔ 𒊹 ŠAR₂ 3600 ?  
 
 
-# Similarity
-Francois Desset: "Elamite and Cuneiform are as similar as Latin and Chinese"
-This is NOT the case! They are clearly related, once you remember that cuneiform was turned [[90°]].
+# Similarity  
+Francois Desset: "Elamite and Cuneiform are as similar as Latin and Chinese"  
+This is NOT the case! They are clearly related, once you remember that cuneiform was turned [[90°]].  
 
-𜎫 le 𒇻 lu 𜓟 𓇸 𓇷 
-𜒋 ri ≈ 𒊒 RU [[90°]] rotated 𜒍 𜒎 ri₂ •rü 
-𜎢 ro ≈ 𓈐 rod/road [[90°]] see there
+𜎫 le 𒇻 lu 𜓟 𓇸 𓇷  
+𜒋 ri ≈ 𒊒 RU [[90°]] rotated 𜒍 𜒎 ri₂ •rü  
+𜎢 ro ≈ 𓈐 rod/road [[90°]] see there  
 𜎣 rü 𒊑 ri∼re [[90°]] 2*3* complement representation 𜎢 note 𒌋 in 𒊑 corresponding to dots 𜎆 •  
 𜏵	re ≈ 𓎫 ∼ 𜏳 𜏴 𜏶 𜏷 𜏵 𜏊 ≈ 𓂋 r  
-𜏿 lu ≈ 𓎫 ∼ lund lentil land Länder 𓇾 𐀳 
-𜏞 ru ≈ 𓇶 ray? ≈ 𓇳 re ≈ 𜏊 ra <> 日 rì ? see 𜎽 
-𜏊 ra ≈ ? arse 𒊩 𓂋 ⲣⲱ⳼ 𐀬 ru рот ?
-𜏊 ra ≈ 𒌷 ri? see 𓊖 urban series:
-𜐩 ka ≈ 𒆳 kar/kur <> 𒉽 KUR₂ 
-𜑤 ke ≈ 𒆠 ki ≈ 𓐍 kh 𐘾 ka 𐀏 KA 𑁣 𔕆 •KAR 𔕈 KA 𔕇 𐀤 𐘿 QE 𐊨 керла 
+𜏿 lu ≈ 𓎫 ∼ lund lentil land Länder 𓇾 𐀳  
+𜏞 ru ≈ 𓇶 ray? ≈ 𓇳 re ≈ 𜏊 ra ⇔ 日 rì ? see 𜎽  
+𜏊 ra ≈ ? arse 𒊩 𓂋 ⲣⲱ⳼ 𐀬 ru рот ?  
+𜏊 ra ≈ 𒌷 ri? see 𓊖 urban series:  
+𜐩 ka ≈ 𒆳 kar/kur ⇔ 𒉽 KUR₂  
+𜑤 ke ≈ 𒆠 ki ≈ 𓐍 kh 𐘾 ka 𐀏 KA 𑁣 𔕆 •KAR 𔕈 KA 𔕇 𐀤 𐘿 QE 𐊨 керла  
 𔗜 kü ≈ 𒆠 ki ≈ 𜰴 𜰸 𓊖 𒆠 IDENTICAL continuum in [[Indus]] Valley Harappan script !!!  
-𜐺 ku ≈ 𒆠 ki ≈ □ karo quader (square)
-𜎽	𜏇 𜎼	 𜑯 𜎽 ha 𜎾 hal Ḫ see 𓐍 kh/k series above <  𜎺 •ḫa ≈ 𜐩 ka [[𒄭]] Hel < Sol :
-𜑩 𜑪 𜑭 sa see 𒄭 ŠAR₂ [[sun]] series <> 𜏥 zara 𓇶
-𜓗 šu 𜓘 šo 𒊮 šà 
-𜏏 𜏧 𜏂 𜏝 t… tetra [[4]] <> [[𒌓]] utu
-𜐐 sᵟ ð 𓏙 ď 
-𜐰 sa 𒑖 Sade :
+𜐺 ku ≈ 𒆠 ki ≈ □ karo quader (square)  
+𜎽	𜏇 𜎼	 𜑯 𜎽 ha 𜎾 hal Ḫ see 𓐍 kh/k series above <  𜎺 •ḫa ≈ 𜐩 ka [[𒄭]] Hel < Sol :  
+𜑩 𜑪 𜑭 sa see 𒄭 ŠAR₂ [[sun]] series ⇔ 𜏥 zara 𓇶  
+𜓗 šu 𜓘 šo 𒊮 šà  
+𜏏 𜏧 𜏂 𜏝 t… tetra [[4]] ⇔ [[𒌓]] utu  
+𜐐 sᵟ ð 𓏙 ď  
+𜐰 sa 𒑖 Sade :  
 𜎄	zo ≈ 𒈫 za 𒐖 𒁹𒁹 𒑖 𓊃 zy [[2]] zwo 𜎄	zo ≈ 𒋰 ca 𓍿 two  𒈫 ≠ 𐎕 𒍝 ZA 𐎕 Zain zwei [[2]]  
-𜒚	sa ≈ 𓄑 sar 𔒂 sú® •çurᵒⁿ ˢ[[horn]] <> 𐎕 Sade Zain [[Zahn]]
-𜐪 ne •nagar see 𜐩 𒆳 [[kar]] 𓏓 𓊖 𜰸 𜰴 𒆠
-𜎝 no 𜎜 nu 𒉽 ≈ 𒀸·𒀹 ≈ 𒉡 ≠ 𐎙 kein [[𓂜]]
-𜎮 pap 𒉽 𐀞 𒉺 pa 𜐻 	
-𜎥 me 𒈦 maš 𒀯 mul "more/mehr/multi"
-𜓚 MIⁿ 𒊩 MUN 𜒷 𓈟 𓈞 inn 𜑌 (feminine) [[ambi]] ?
-𜎷 MU₂ 𒄠 am, a mountain goat 𒄞⋅𒆳  𓏠 𓈖 𓃒 <> 𒄠 𒄞 ≈ 𒃿 𒃾 [[ambi]] [[bull]]?
-𜏔 ≈ 𒅎 see 𜏩 𜏐 𜏚 medina in 
-𜐇 ≈ 𒋼 in 
-𜏩 ≈ 𒅎 ≈ 
-𜎅 = 𒋾 [[90°]] in 𜐇𜏩𜎅 ᵗze-m-t = 𒋼𒅎𒋾 temti  letter for letter [[90°]] ! (𜐇≈𒋼 𜏩≈𒅎 𜎅≈𒋾)
-𜎅 ≈ 𒋾 TIʳ 𐠯 ti ≈ 󲀕 󲀖 󲀗 𜎅 tîr 𓌕 •arrow  𐘠 TI  𔖪	 za 𔖩 	zi 𐘎 ZO 𐀿 zo 𐀵 to 𐘄 TO taur 𐀳 te 
-𜎆 vu ≈ 𒌋 vu
-𜎇 la 𐝁 lo 𐘁 ro row
+𜒚	sa ≈ 𓄑 sar 𔒂 sú® •çurᵒⁿ ˢ[[horn]] ⇔ 𐎕 Sade Zain [[Zahn]]  
+𜐪 ne •nagar see 𜐩 𒆳 [[kar]] 𓏓 𓊖 𜰸 𜰴 𒆠  
+𜎝 no 𜎜 nu 𒉽 ≈ 𒀸·𒀹 ≈ 𒉡 ≠ 𐎙 kein [[𓂜]]  
+𜎮 pap 𒉽 𐀞 𒉺 pa 𜐻  
+𜎥 me 𒈦 maš 𒀯 mul "more/mehr/multi"  
+𜓚 MIⁿ 𒊩 MUN 𜒷 𓈟 𓈞 inn 𜑌 (feminine) [[ambi]] ?  
+𜎷 MU₂ 𒄠 am, a mountain goat 𒄞⋅𒆳  𓏠 𓈖 𓃒 ⇔ 𒄠 𒄞 ≈ 𒃿 𒃾 [[ambi]] [[bull]]?  
+𜏔 ≈ 𒅎 see 𜏩 𜏐 𜏚 medina in  
+𜐇 ≈ 𒋼 in  
+𜏩 ≈ 𒅎 ≈  
+𜎅 = 𒋾 [[90°]] in 𜐇𜏩𜎅 ᵗze-m-t = 𒋼𒅎𒋾 temti  letter for letter [[90°]] ! (𜐇≈𒋼 𜏩≈𒅎 𜎅≈𒋾)  
+𜎅 ≈ 𒋾 TIʳ 𐠯 ti ≈ 󲀕 󲀖 󲀗 𜎅 tîr 𓌕 •arrow  𐘠 TI  𔖪	 za 𔖩 	zi 𐘎 ZO 𐀿 zo 𐀵 to 𐘄 TO taur 𐀳 te  
+𜎆 vu ≈ 𒌋 vu  
+𜎇 la 𐝁 lo 𐘁 ro row  
 𜎇 la 𒇲 LAL  
-𜎇 l 𓇩 l in 𓇋 𓇩 𓋴 false <> 𓍑 𓄿 𓇋 𓇋 𓏏 𓅪  𓏥 fault faut faux [[𓇌]] λ⇦y    
-𜎇 l 𓏛 -al 𓏛 𓏥 [[noun]] [[prefix]] [[suffix]] [[article]] ? <> 𜎅 [[ter]] [[𓏛]] 
+𜎇 l 𓇩 l in 𓇋 𓇩 𓋴 false ⇔ 𓍑 𓄿 𓇋 𓇋 𓏏 𓅪  𓏥 fault faut faux [[𓇌]] λ⇦y  
+𜎇 l 𓏛 -al 𓏛 𓏥 [[noun]] [[prefix]] [[suffix]] [[article]] ? ⇔ 𜎅 [[ter]] [[𓏛]]  
 
-## orthographic predictions based on cuneiform:
-zunki sunki "sun-king" 𓅭𓇳 
-𒋢𒄒  	su-kip
-𒋢𒄊 	su-gìr
-𒋢𒌦𒄊 	 su-un-gìr
+## orthographic predictions based on cuneiform:  
+zunki sunki "sun-king" 𓅭𓇳  
+𒋢𒄒  	su-kip  
+𒋢𒄊 	su-gìr  
+𒋢𒌦𒄊 	 su-un-gìr  
 𒋢𒌦𒆠𒅕 	 su-un-ki-ir  𜏼𜒇𜏌𜏳 sunkir  
-𒋢𒌦𒆠𒅁 	 su-un-ki-ip
-𒋢𒌦𒆠𒄒 	 su-un-ki-kip "sun keeper"
+𒋢𒌦𒆠𒅁 	 su-un-ki-ip  
+𒋢𒌦𒆠𒄒 	 su-un-ki-kip "sun keeper"  
 𜏃𜒉𜏌 sunki •cungi king  
 𜎄𜒉𜏌  zunki •cungi king  
-𜑇𜒉𜏌𜏳  zunkir  <>
+𜑇𜒉𜏌𜏳  zunkir  ⇔  
 
-𜐇𜏩𜎅 ze-m-t ≈ 𒋼𒅎𒋾  letter for letter [[90°]] ! (𜐇≈𒋼 𜏩≈𒅎 𜎅≈𒋾)
+𜐇𜏩𜎅 ze-m-t ≈ 𒋼𒅎𒋾  letter for letter [[90°]] ! (𜐇≈𒋼 𜏩≈𒅎 𜎅≈𒋾)  
 
-𒋛𒅎𒀉 	 |  master, king  |  si-im-it  |  Semit? summit?
-𒋼𒅎𒋾 	 |  master, king  |  te-im-ti  |  •ðimpti:
+𒋛𒅎𒀉 	 |  master, king  |  si-im-it  |  Semit? summit?  
+𒋼𒅎𒋾 	 |  master, king  |  te-im-ti  |  •ðimpti:  
 𒋼𒅁𒋾  	 |  master, king  |  te-ip-ti  |  tempti@Luwian/Elam 𒄬𒆷𒁶𒋾 ḫalla-tam₆-ti [[top]] tête  
 
 
@@ -926,13 +926,13 @@ Unlike in Aegean Linear-B / A scripts R/L are distinguished.
 
 du-ni-h ∼= tu-ni-h I donated  
 
-Some orthographic variations hint at some distinctions between b/p d/t g/k but in general these are NOT distinguished! 
+Some orthographic variations hint at some distinctions between b/p d/t g/k but in general these are NOT distinguished!  
 
 Unless realized via doubling pp, t, kk, hh, šš, ll, rr, mm, nn	un und Halbvoka are tentative  
 
 ḫ => h => ø in Neo Elamite  
 
-# best matches
+# best matches  
 See "all matches" for complete analysis and explanation  
 
 𒃰 GAN ubiquitous in Proto-Cuneiform and Proto-Elamite as ligature vessel is not identified yet.  
@@ -949,17 +949,17 @@ See [[anatolian]] for open versus closed forms.
 
 I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 𜒣 𜓥 𒐊 𒍝 Y:Z 𒅀 𒄿 𒍝 Y:I:Z  
 
-# All matches
+# All matches  
 
 𒌋 𜎆 , and • dot ligature (  pw? )  
 𒌋 𜒣 𜒨 Z ?  
 
 #ø  
 
-# H
+# H  
 𒄭 hi 𜎼 ʰa  
 𒄭 hi 𜎼 𜏇 hu half 𔓷 haˡ halb ⵀ hb ھب ⵁ h @ Tifinagh  
-𒄩 ha 𜐾 hu 𒍝𒌋𒌋 za 2 𐎇 𒈫 𜒣 𒌋 = • 
+𒄩 ha 𜐾 hu 𒍝𒌋𒌋 za 2 𐎇 𒈫 𜒣 𒌋 = •  
 𒄩 ha 𜏇 ho + 2 𒌋 𜎆  
 𒄩 ha 𜎺 he 3·𜒣 𜐻 𜐾 𜐼 𜐿 𜐽 𜑀  
 𒄷 hu 𜐾  
@@ -990,7 +990,7 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 𒂊 e ? 𜑁 𜑂 𜎆 ? 𐘡 e special orthography  
 
 𜓧𜓧  
-# P B W
+# P B W  
 𒉿 pe 𜐣 𒌋𒌋 ≈ 𜒣𜒣	𜐧 ≈ 𜐛 ≈ 𒈨 me  
 𒁀 ba vs 𜐻 p vs 𜑹 po  
 𒁀 ba 𜎯 ba bopot  
@@ -1006,7 +1006,7 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 𒉺 pair 𜎮 𜐻  
 𒉺 pa 𜎣 •pro>ro  
 
-# K G
+# K G  
 𒅆 IGI Auge eye 𜏌 KI 𜏵 𜏶 𜏷 𜏸 𜏹 𜏺 𓁹 𒅆 ŠI 𜓘 šo 𜓗 šu 𜏼 su  
 𒆠 kiʳ 𜏌 KI  
 𒆠 kiʳ 𜑤 𓐍 𓊖 Quadratur des Kreises  
@@ -1016,14 +1016,14 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 𒋡 ka4 𜑸 ko  
 𒄑 is 𜑸 𜑶 𜑷 𜑰 ŠI ŠE  
 𒄑 ic 𜑸 𜑶 𜑷 𜑰 ÇI ÇE  
-𓂓 ka 𜑸 ko
+𓂓 ka 𜑸 ko  
 
 
 𒀝 ak 𜐩 ka 𜑁 𓄿 ?  
 𒅅 ik 𜐳 k 𒌋𒌋 ≈ 𜒣𜒣  
 𒄀 ge ∼ gi 	𜐩 𜐳 ?  
 
-# M
+# M  
 𒈨 me 𜎂 na ?  
 𒈨 me 𜐧 ≈ 𜐛 @ 𜓚 𜎷  
 
@@ -1041,7 +1041,7 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 𒈦 mas 𜎥 me 𒀯 MUL  
 𒈦 mas 𜎜 noˢ 𜎝 nuˢ  
 
-# N
+# N  
 𒀭 an 𜎝	no 𜎜 nu  abstract (anno)  
 𒂗 en 𜑊 𜑎 ni  
 𒌦 un  
@@ -1052,24 +1052,24 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 𒅔 in 𜒇 nagar	 𒊺 ∼ 𜐧 ≈ 𜐛 @ 𜓚 𜎷 ?  
 𒌦 un unmatched  
 
-# T
-𒋾 ti 𜎅 t vs [[ma]] 
+# T  
+𒋾 ti 𜎅 t vs [[ma]]  
 𒆪 da 𜏃 da 𜏂 tae :  
 𒋼 te 𜏂 ta 𜏧 𜏨 ti 𜏏 𜏝 tu  
 𒌓 ut ≈ 𜏧 ≈ 𓇳 ra  
 𒌅 tu 𒌈 tu4 𒁺 du 𒀜 at  ??  
 
-# 𒁹 dash 𒌇 𒆕 DU δu zu su
+# 𒁹 dash 𒌇 𒆕 DU δu zu su  
 𒌇 𒆕 𓏙  𓏚  𔖢 su 𜏼 su₂ 𜏃 𜐰 𜒑 𜒦 𜓔 𜓓  
 𒌇 𒆕 𓏙  𓏚  𜑠 𜏂 𜏨 𜏧 𜏏	 𜏝 tu  
 𒌇 𒆕 𜒣 𜐌 𜐎 𜐇 z zi ze  
 
-# Z
+# Z  
 z series is often realized with cuneiforms !  
 𒌇 𒆕 𜒣 𜐌 zi ze zahn:  
 𜎄 𐎕 𐎇 𒍝 ZA  
 𒍝 ZA 𜓥 𜐇 𜐎 𜒣  
-𜐌 ≈  [[𓋭]] ≈ [[𓊃]] in  𜐌𜏐𜎅 zemt "compt, lord" 𓊃 𓇋 𓀀 •zemate
+𜐌 ≈  [[𓋭]] ≈ [[𓊃]] in  𜐌𜏐𜎅 zemt "compt, lord" 𓊃 𓇋 𓀀 •zemate  
 
 #Z  
 𒋢 ṣú 𜑇 zu Zug (wind) 𒆤 saḫ storm  
@@ -1093,7 +1093,7 @@ z series is often realized with cuneiforms !
 𒊺 še 𜎊 ša 𜎒 su 𜒚 sa  
 𒀾 aš 𜎊 ša  
 
-# L
+# L  
 𒇻 lu 𜎫 le  
 𒇷 le ∼ li 𜐙 :  
 𒇷 LI •Linden "juniper" li 𜐘 𜐙 𜐕 𜐔 𜐖 𜐗 𜒤 林 lin.den10 𒊺  
@@ -1101,7 +1101,7 @@ z series is often realized with cuneiforms !
 𒌌 ul 𜓟 ( because 𒄠 = 𒄞⋅𒆳 ≈ 𜏰⋅𜎺 = 𜏜 )  
 
 𒆷 la 𜎇	𜏿 𜏻	left line linse?? bad match and missing cuneiform!  
-# R ⇔
+# R ⇔  
 𒊏 ra 𜒋 right  
 𒊒 ru 𜒋 round vs 𜏵	𜏳  𓎫  𒅆 𒅊  
 𒅕 ir 𜎣 𜎢 row 2⋅3  
@@ -1109,26 +1109,26 @@ z series is often realized with cuneiforms !
 𒌨 ur ≈ 𒌷 URU ≈ 𜏊 in 𜏋 𜓠 𓊖  
 𒌨 ur ≈ 𒌷 URU ≈ 𜏞 𓊖 𓇾 ter ? ^^  
 
-# #Cuneiform-Syllabary
+# #Cuneiform-Syllabary  
 H/A 	𒅀 ya 𒄩 ha 𒀀 a 𒂊 e H 	𒄭 hi 𒄿 i 	𒄷 hu 𒌋 u, 𒌑 ú A 	𒄴 ah  
-b/p 𒉺 pa  𒁀 ba 𒁁 be 	𒉿 pe ∼ pi 	𒁍 pu 𒀊 ap 	𒅁 ip (𒌈 íp) 	𒌒 up
-g/k 𒋡 ka4 	𒆠 ke ∼ ki 𒄀 ge ∼ gi 	𒆪 ku 𒀝 ak 	𒅅 ik 	𒊌 uk
-d/t 𒆪 da 𒋼 te 	𒋾 ti 	𒌅 tu, 𒌈 tu4 𒁺 du 𒀜 at 	  	𒌓 ut
+b/p 𒉺 pa  𒁀 ba 𒁁 be 	𒉿 pe ∼ pi 	𒁍 pu 𒀊 ap 	𒅁 ip (𒌈 íp) 	𒌒 up  
+g/k 𒋡 ka4 	𒆠 ke ∼ ki 𒄀 ge ∼ gi 	𒆪 ku 𒀝 ak 	𒅅 ik 	𒊌 uk  
+d/t 𒆪 da 𒋼 te 	𒋾 ti 	𒌅 tu, 𒌈 tu4 𒁺 du 𒀜 at 	  	𒌓 ut  
 l 	𒆷 la 	𒇷 le ∼ li 	𒇻 lu 			𒌌 ul  
 m 	𒈠 ma 	𒈨 me 	𒈪 mi 	𒈬 mu 		𒄠 am 		𒌝 um  
 n 	𒈾 na 	𒉌 ne ∼ ni 	𒉡 nu 		𒀭 an 	𒂗 en 	𒅔 in 	𒌦 un  
 r 	𒊏 ra 	𒊑 re ∼ ri 	𒊒 ru 			𒅕 ir 	𒌨 ur  
 š 	𒐼 šá 𒊮 šà 	𒊺 še 	𒅆 ši 	𒋗 šu 𒀾 aš 	𒆜 iš ∼ uš  z 𒊓 sa 𒍝 ca 𒋛 se 𒍢 ce ∼ ci 	𒋢 su 𒊍 ac 	𒄑 ic  
 
-# ambi
-𜏐 m/p in 𜐌𜏐𜎅 zemt "compt, lord" 𓊃 𓇋 𓀀 •zemᵖate 𜐌𜏐𜎅 מָרָא sym'mārā™
-Gobryas Γοβρύας 𐎥𐎢𐎲𐎽𐎢𐎺 g-u-b-ru-u-v Elamite: Kambarma! Governor of Gutia ≈ Khoz
+# ambi  
+𜏐 m/p in 𜐌𜏐𜎅 zemt "compt, lord" 𓊃 𓇋 𓀀 •zemᵖate 𜐌𜏐𜎅 מָרָא sym'mārā™  
+Gobryas Γοβρύας 𐎥𐎢𐎲𐎽𐎢𐎺 g-u-b-ru-u-v Elamite: Kambarma! Governor of Gutia ≈ Khoz  
 
 For [#cuneiform-correspondences] see above  
 
 # Attested signs  
-## Unicode private block 0XE000
-⚠️ conflicts with other use of private use area, e.g. [[Indus]] ! Use Other block
+## Unicode private block 0XE000  
+⚠️ conflicts with other use of private use area, e.g. [[Indus]] ! Use Other block  
 There are 357 distinctive signs attested in the extant sources:  
       
      
@@ -1139,10 +1139,10 @@ There are 357 distinctive signs attested in the extant sources:
 
 [Dictionary](httpgithub.cpannohierblmastdicElamite.tsv)  
 
-# Text Specimens
+# Text Specimens  
       
 
-# Linear A correspondences
+# Linear A correspondences  
 
 U+1060x 	𐘁 	𐘂 	𐘃 	𐘄 		𐘅 		𐘆 	𐘇 	𐘈 	𐘉 	𐘊 	𐘋 	𐘌 	𐘍 	𐘎 	𐙫  
 U+1061x 	𐘐 	𐘑 	𐘒 	𐘓 	𐘔 	𐘕 	𐘖 	𐘗 	𐘘 	𐘙 	𐘚 	𐘛 	𐘜 	𐘝 	𐘞 	𐘟  
@@ -1178,7 +1178,7 @@ U+1076x 	𐝠 	𐝡 	𐝢 	𐝣 	𐝤 	𐝥 	𐝦 	𐝧
 𐚸  
 𐘆  
 
-󲇞 󲀺 󲀚 󲃊 󲃎 󲅬 󲀡 󲇧 󲉲 󲆓 󲈊 󲁃 󲄝 󲄤 󲄥 󲇘 󲆊 󲋃 󲏀 󲀿 󲁀 󲉓 󲁁 󲄛 
+󲇞 󲀺 󲀚 󲃊 󲃎 󲅬 󲀡 󲇧 󲉲 󲆓 󲈊 󲁃 󲄝 󲄤 󲄥 󲇘 󲆊 󲋃 󲏀 󲀿 󲁀 󲉓 󲁁 󲄛  
 
 Linear-A :  
 A- 𐘇 A  𐘡 E  𐘚 I  𐘵 O	𐘉 U  
@@ -1196,7 +1196,7 @@ W- 𐘮 WA 𐘽•WR 𐘣 WI _ W WU
 Z- 𐘍 ZA 𐘼 Z ZI 𐘎 ZO ZU  
 
 [[Anatolian]]  
-𔖱 𔖲	 |  	  A | ÄR	 E | I	ÜR | U	 O  |   IA    |   
+𔖱 𔖲	 |  	  A | ÄR	 E | I	ÜR | U	 O  |   IA    |  
 ---- | ------ | ------ | ------- | -------- | ------- | --------------------  
 V	 | 𔗷	  A | 𔗸	ar | 𔐓 	ᵛÁ | 𔓯 	I   | 𔓰 	ᵛIʳ | 𔓱 iaᵗ 𔕐𔕑 ᵛIA 𔑻 ᵛU  𔖚 o 𔗘 𔖻 𔖷 •vir 𔖶 4 𓅩  
 B	 | 𔑺	 bø | 𔗬	be | 𔓀	bé | 𔓁 	bè  | 𔐃 	be₄ | 𔓱 •bh 𔓩 way 𔔻 Be₈  𔑛 πta₆ baut  
@@ -1205,8 +1205,8 @@ K	 | 𔗧	 ka | 𔐾	ká | 𔗳 	ki | 𔔓 	kī₄ | 𔗜 	ku  | 𔖂 COR 𔖫ǧ
 L	 | 𔓊	 la | 𔗲	lá | 𔗽	la | 𔔹 	li₁ | 𔗲 	liá | 𔒗 lì 𔒖 LIₓ 𔕦 lta₄  
 M	 | 𔒅𔒄 ma | 𔘅	má | 𔗘𔖻	mi | 𔑿	mu  | 𔖶 	mi  | 𔗷 𔗸 𐀖 mi 𔖮 MINUS 𔑾𔒁  
 N	 | 𔐤	 na | 𔑝	ná | 𔗐 	ni | 𔓵 	ni₂ | 𔐽 	ni₃ | 𔒴 nu 𔖿 nu₂ 9 𔕶 ná NEG₂  𔕵 NEG₃  
-P	 | 𔕹	 pa | 𔕯	pu | 𔑈 	pi | 𔑉 	pi  | 𔓐 	paⁿ |   
-Q	 | 𔕰	 qi | 𔖪	cz | 𔕱 	cu | 𔘰 	quʳ | 	    |   
+P	 | 𔕹	 pa | 𔕯	pu | 𔑈 	pi | 𔑉 	pi  | 𔓐 	paⁿ |  
+Q	 | 𔕰	 qi | 𔖪	cz | 𔕱 	cu | 𔘰 	quʳ | 	    |  
 R	 | 𔖱𔖲	 ra | 𔖭	er | 𔗳 	ri | 𔗑 	ru  | 𔑵 	rú  |  𔑳𔑴  
 S	 | 𔗔	 sa | 𔗦	sá | 𔑷 	sà | 𔗆 	sa₄ | 𔕮 	sa₅ | 𔔀 sa₆ 𔕣 sa₇ 𔖮 -s ˢ ᵒˢ 𔖫augment  
 Ś	 | 𔓉	 si | 𔗾	sí | 𔖎? 	śi | 𔖢 	δʳ  | 𔒂 	sú  | çu 𔗵 zúⁿ  
@@ -1233,32 +1233,32 @@ W	 | 𔗬	 wi | 𔓁	wì | 𔓀 	wí | 𔐃 	wi₄ | 𔓱𔕑	via | 𔓩 wi 𔔻
 𔓯 𔓱 𔓰  I 𜐅  
 𔓁	wì 𔓀 wí ≈ 𜐟	 WA kinda  
 𔖪 za 𔖩 zi 𜒣 z 𜐇 ZE 𜐎 "arrows"  
-𔗆 sa₄ 𜑭 sø  𜓘	šo 𜓗 šu 
-𔗆 sa₄ •thai 𜏧 ti 𜏏	to 𜏝 tu 
+𔗆 sa₄ 𜑭 sø  𜓘	šo 𜓗 šu  
+𔗆 sa₄ •thai 𜏧 ti 𜏏	to 𜏝 tu  
 
 Elamite  
 	| ø	 | A	   | E	   | I	   | O 	   | U  
 ------ | ----- | ------ | ------- | ------- | ------- | -  
-ø 	| 𜎀 	 | 𜎼	 a | 𜑁	 e | 𜐅 	 i | 𜎌	 o | 𜎆 	 u |   
+ø 	| 𜎀 	 | 𜎼	 a | 𜑁	 e | 𜐅 	 i | 𜎌	 o | 𜎆 	 u |  
 b 	| 𜐻𜎮	 | 𜑾	ba | 𜎩	be | 𜎯	bi | 𜑹	bo | 𜒔	bu |  by 𜐣  
-c 	| 𜒣	 | 𜏥	ca | 𜐇	ce | 𜐎	ci | 𜎄 	c2 | 𜑇	cu |   
-d 	| 𜎅	 | 𜏂	da | 𜑠	de | 𜏧𜏨	di | 𜏏	do | 𜏝	du |   
-ḫ 	| 𜎳𜑐	 | 𜎾	ḫa | 𜎺	ḫe | 𜑯	ḫi | 𜏇	ḫo | 𜐾	ḫu |   
-k 	| 𜐳	 | 𜐩	ka | 𜑤	ke | 𜏌	ki | 𜑳	kū | 𜐺	ku |   
-l 	| 𜓟	 | 𜎇	la | 𜎫	le | 𜐙	li | 𜏻		lo | 𜏿	 	lu |   
-m 	| 𜏔	 | 𜏠	ma | 𜎥	me | 𜓚	mi | 𜎎	mo | 𜎷ƒ	mu |   
-n 	| 𜒉	 | 𜎂	na | 𜐪	ne | 𜑊𜑎	ni | 𜎝	no | 𜎜	nu |   𜒇
+c 	| 𜒣	 | 𜏥	ca | 𜐇	ce | 𜐎	ci | 𜎄 	c2 | 𜑇	cu |  
+d 	| 𜎅	 | 𜏂	da | 𜑠	de | 𜏧𜏨	di | 𜏏	do | 𜏝	du |  
+ḫ 	| 𜎳𜑐	 | 𜎾	ḫa | 𜎺	ḫe | 𜑯	ḫi | 𜏇	ḫo | 𜐾	ḫu |  
+k 	| 𜐳	 | 𜐩	ka | 𜑤	ke | 𜏌	ki | 𜑳	kū | 𜐺	ku |  
+l 	| 𜓟	 | 𜎇	la | 𜎫	le | 𜐙	li | 𜏻		lo | 𜏿	 	lu |  
+m 	| 𜏔	 | 𜏠	ma | 𜎥	me | 𜓚	mi | 𜎎	mo | 𜎷ƒ	mu |  
+n 	| 𜒉	 | 𜎂	na | 𜐪	ne | 𜑊𜑎	ni | 𜎝	no | 𜎜	nu |   𜒇  
 p 	| 𜐻𜎮	 | 𜑾	pa | 𜎩	pe | 𜎯	pi | 𜑹	po | 𜒔	pu | py 𜐣  
-r 	| 𜏳	 | 𜏊	ra | 𜏵		re | 𜒋	ri | 𜎢	ro | 𜏞	ru |   
-s 	| 𜑭	 | 𜒚	sa | 𜑶	se | 𜐰	si | 𜎒	so | 𜏼	 	su |   
-š 	| 𜎗	 | 𜎊 	ša | 𜑷	še | 𜑰	ši | 𜓘	šo | 𜓗	šu |   
-t 	| 𜎅	 | 𜏂	ta | 𜑠	te | 𜏧𜏨	ti | 𜏏	to | 𜏝	tu |   
-v 	| 𜎁 	 | 𜎼	va | 𜑁	ve | 𜐅 	vi | 𜎌	vo | 𜎆 	vu |   
-w 	| 𜎆	 | 𜐟	wa | 𜎆		we | 𜎆		vi | 𜏡	wo | 𜎆	 	wu |   
-z 	| 𜒣	 | 𜏥	za | 𜐇	ze | 𜐎	ci | 𜎄 	zo | 𜑇	zu |   
+r 	| 𜏳	 | 𜏊	ra | 𜏵		re | 𜒋	ri | 𜎢	ro | 𜏞	ru |  
+s 	| 𜑭	 | 𜒚	sa | 𜑶	se | 𜐰	si | 𜎒	so | 𜏼	 	su |  
+š 	| 𜎗	 | 𜎊 	ša | 𜑷	še | 𜑰	ši | 𜓘	šo | 𜓗	šu |  
+t 	| 𜎅	 | 𜏂	ta | 𜑠	te | 𜏧𜏨	ti | 𜏏	to | 𜏝	tu |  
+v 	| 𜎁 	 | 𜎼	va | 𜑁	ve | 𜐅 	vi | 𜎌	vo | 𜎆 	vu |  
+w 	| 𜎆	 | 𜐟	wa | 𜎆		we | 𜎆		vi | 𜏡	wo | 𜎆	 	wu |  
+z 	| 𜒣	 | 𜏥	za | 𜐇	ze | 𜐎	ci | 𜎄 	zo | 𜑇	zu |  
 
 
-# Linear-Elamite Syllabary
+# Linear-Elamite Syllabary  
 x	 | I	 | A	 | Oů	 | U	 | EЯ  | 𜎇 ø ʿ  
 ------- | ---- | ---- | ---- | ---- | ---- | -----  
 Vʷ 	 | 𜐅	 | 𜎼	 | 𜎌	 | 𜎆	 | 𜑁	 | 𜎆  
@@ -1302,15 +1302,15 @@ The value me for is additionally confirmed by the fact that both the cuneiform E
 𐦊 ≈ 𓋞 ♒︎ [[Nabu]] 𒀭𒀝  
 𐦊 nauti 𐊾 ND carian letter  
 
-# CORPUS & Vocabulary
+# CORPUS & Vocabulary  
 
 
-# Bilingual
+# Bilingual  
 Akkadian - Elamite script ( https://www.academia.edu/99256495/ Iranian?)  
 ![](https://upload.wikimedia.org/wikipedia/commons/c/c7/Bilingual_Linear_Elamite_Akkadian_inscription_of_king_Kutik-Inshushinak_Table_of_the_Lion_Louvre_Museum_Sb_17.jpg)  
 
 𜏃𜑐𜑞𜏳 𜐂𜒇𜎏𜑰𜎂𜐳𜏌𜏳  		suhter in-sušinak.kir  
-𜑹𜎄𜏳 𜎏𜑰𜎂𜐳 𜐌𜏐𜎅 𜐂 			puzur sušina.k zemt i 
+𜑹𜎄𜏳 𜎏𜑰𜎂𜐳 𜐌𜏐𜎅 𜐂 			puzur sušina.k zemt i  
 𜎽𜎅𜑿𜐳 𜎏𜑷𜑊𜏳  					ḫatpak sušeni.r  
 𜑶𜐻𜐳 𜐾𜏳𜎅 𜎽𜏂𜏚𜏧𜏳  		šepk ḫurt hatamti.r  
 𜑰𜑰𜐳 𜑰𜒉𜐣𜑩𜑐𜎼𜐳 		šiši.k šinpishhuk  
@@ -1326,7 +1326,7 @@ Governor of Susa, Regent of the land of Elam, Son of Shimbishhuk
 𜐾𜏳𜎅 ḫurt "land"  
 𜑰𜑰𜐳 šiši.k "son of"  
 
-# Step 12
+# Step 12  
 𜐾𜑙𜎗𜎊𜒇 𜎇𜎆𜏻𜏵	hupuššan lawløri  
 𜎆𜏿𜎢𜎗(𜐕) wu₂lurošli (𜐙)  
 
@@ -1339,11 +1339,11 @@ Governor of Susa, Regent of the land of Elam, Son of Shimbishhuk
 𜏼𜑐𜑞𜏳 suhter "cabinet" Schaup≈schååp≈shop≈skåp≈шкаф škaf spižka ئىشكاپ ishkap اشکاف eškâf  
 𜏼𜑐𜑞𜏳 suhter "cabinet" szekrény skříň Schrank  
 𜏼𜑐𜑞𜏳 suhter "cabinet" shelf cupboard closet locker ⇔ კარადა ḳarada  
-𓐍 𓏏 𓅓 𓋩 𓉐  |  chest, storehouse, fort  |   
+𓐍 𓏏 𓅓 𓋩 𓉐  |  chest, storehouse, fort  |  
 
 𜎩𜓟𜏧𜐩𜏻𜏔 Peltikalim™ Baal Theo-Kaloim {theonym}   (𜓟 exact form missing)  
 
-𜑳 󲀺 𓂓 ka <> 𐙂 KU
+𜑳 󲀺 𓂓 ka ⇔ 𐙂 KU  
 𜑳𜑰𜐳 kušik constructed, created, begotten  
 𜑳𜎅𜑔 kuth guard , I guarded  
 𜑳 kū 𜑳𜎅 kūt "guard" ḥāṭa 𓉗 Hut 𜑳𜎅𜑔 kūt.ḫ I guarded  
@@ -1352,7 +1352,7 @@ Governor of Susa, Regent of the land of Elam, Son of Shimbishhuk
 
 
 
-# Step 11
+# Step 11  
 𜐩 ≈ 𜐫 ≠ 𜐪 in  
 𜎼𜐲𜐩𜏊 𜎩𜎅𜒇𜏊 akkara petnra "whoever rebels"  
 𜎼𜐵𜐫𜏊 𜏝𜐻 𜐅𜎧𜏠 𜓻𜎗 𜏧𜒇𜏊 akkara tup₂ imema piš tinra "whoever donates a dedication on the inscription of his [Sušinak]"  
@@ -1367,14 +1367,14 @@ Governor of Susa, Regent of the land of Elam, Son of Shimbishhuk
 𜐩𜒣𜏥𜐲𜎂 kazzakna •may he be struck? (?)  
 𜐇𜏩𜎅 𜎼𜒇𜏦𜏵 zemt anzari King of Anshan  
 
-# may …
+# may …  
 𜎩𜎅 𜎇𜎽𜐲𜎂    pet lahakna "rebellion﹖ be supressed﹖"  
 𜏊𜑭 𜎽𜓟𜏠𜐲𜎂 ras halmakna "opponent﹖ disappear"  
 𜎊𜏊 𜎩𜏧𜏳 𜏌𜑾𜐲𜎂 šara petir kipakna "enemy be subdued﹖"  
 
 𜑿𜎅𜏊 𜐅𜏳 𜏊𜐻𜑿𜎗 patra ir rap₂paš "he enslaved (the city) under him" [ Insušinak enslaved Huposan ]  
 
-# secondary translation
+# secondary translation  
 𜎩𜎅 𜎇𜎽𜐲𜎂    pet lahakna  
 𜏊𜑭 𜎽𜓟𜏠𜐲𜎂 ras halmakna  
 𜎊𜏊 𜎩𜏧𜏳 𜏌𜑾𜐲𜎂 šara petir kipakna  
@@ -1385,7 +1385,7 @@ Governor of Susa, Regent of the land of Elam, Son of Shimbishhuk
 
 𜑿𜎅𜏊 𜐅𜏳 𜏊𜐻𜑿𜎗 patra ir rap₂paš  
 
-# Step 10
+# Step 10  
 
 𜒔 ≈ 𜒜 𜒳 𜑔 𜑑 𜑒 𜑓 𜑔 𜑕 𜑖 𜑗 𜑘 𜑙 𜑚 𜑜  
 𜒔 ≈ 𜒜 form missing Desset step 10  
@@ -1400,7 +1400,7 @@ may mani of bronze be used by my priests﹖
 𜑤𜒐𜒔𜎮 ki₂ripu₂p (𜑤𜒋𜎂)  𜒔≈𜒜 form missing Desset step 10  
 𜏇𜎅𜏂𜐲𜎂 huttakna  
 
-# Step 9
+# Step 9  
 
 𜏌𜎅𜏧𜒇  𜐇𜏔𜓚  𜎜𜒇 𜑤𜒋𜎂    𜑯𜎳𜐙𜎂  
 kittin zemmi nun ki₂rina hih₂-li/na  
@@ -1447,7 +1447,7 @@ external duplication ≈ internal?
 𜐧 wi 𜐢 wa pair vs φi φa << pi pa 𜐣 pi₁ (sic)  
 𜐧 𜐢 𜐟 φi φa phaínō φαίνω "shine" vs crown!  
 
-# overcrowded rows
+# overcrowded rows  
 While the I,I₂ and U,U₂ columns in Desset's schema can easily by split into I,E,U,O some fields are still overcrowded, unless they are variants:  
 𜎳 vs 𜑐  
 𜐻 vs 𜎮  
@@ -1465,14 +1465,14 @@ While the I,I₂ and U,U₂ columns in Desset's schema can easily by split into 
 
 𜎢𜎣 𒊑 𐋅 Carian letter II  
 
-# Egyptian correspondences
+# Egyptian correspondences  
 𜑊  
 𜒔 𓉺 𜑙 𓎨 𜑜 𜑚 𜓒 pu₂ po py pillar pipe beduin 𓌔 bow flute 𓎨 both sides •bhnt [[𓉥]] 𓊁 palace  
 𜑐 𓎨  
 
 
-# Numbers
-see above (todo: merge)
+# Numbers  
+see above (todo: merge)  
 Numbers in Elamite are unknown. Candidates: 𜓂 𜓃 𜓄 𜓅 𜓆 𜓇 𜓈 𜓉 𜓊 𜓋 𜓌 𜓍  
 The Syllabary itself uses very Mesopotamian numbers though: 5 vowels * 12 consonants = 60 syllables the proven basis of Proto-Elamite number tablets. Speculation: The external 5 'heavenly' vowels and 12 alphabetic signs may correspond to the 5 planets and 12 months/zodiacs/gods. Sun and Moon dont fit in this schema exept for the extra 'zero' whole. 0≈ø≈𓇳  
 
@@ -1496,7 +1496,7 @@ Counting sheep UDU. IDIM .MES 𒇻𒅂𒎌  Widder = "planets" ( Akkadian bibbu 
 
 The best evidence for early Mesopotamian constellations and star names still remains with texts dated to the 2nd-millennium BCE (circa 1800 BCE). There is no evidence of any established system of any of astral omens or astronomy in the Sumerian sources. There are no cuneiform texts from the 3rd-millennium BCE containing records of astronomical observations. However, the eminent assyriologist Hermann Hunger ("The Cultic Calendars of the Ancient Near East." in The Journal of the American Oriental Society, October-December, 1996) states: "While there is no doubt that the sky was observed in Sumerian times for the purpose of omens and probably also in connection with cultic actions, this is not astronomy, which involves measuring and computing." Systematic astronomical observations are not indicated as being part of Sumerian tradition. Their cosmology contains mythic elements. The extent to which Sumerian myths related to astronomical objects i.e., planets, remains uncertain.  
 
-# Moon God
+# Moon God  
 
 𓎟 ≈ 𓋞 ≈ Nabu / 𒈾𒀊𒅕 napir "god" 𒀭 in Elamite!  
 𓎟 ≈ 𓇹 @ 𜎂𜎯𜒋    𒈾 𒎕    napir "moon" / "god"  𒀭𒌗  𓇺  
@@ -1517,7 +1517,7 @@ The best evidence for early Mesopotamian constellations and star names still rem
 𒉿𒂖 pi-el piel "year" 𒊩+ mun+si ≈ 𒋜 su₄ sun + moon  
 𒁁𒌌		bel; ; be-ul Baal  
 
-# Nahunte The Shining (Sun)
+# Nahunte The Shining (Sun)  
 𒈾𒄷𒋼 na-hu-te ⇔ ANᵃʰUTU 𒀭𒌓  
 𒈾𒄴𒄷𒌦𒋼 na-ˢh-hu-un-te  √𒄷𒌦 shine ≈ [[sun]]  
 𒈾𒄭𒋾	; ; na-hi-ti	𒀭𒌓 AN.UTU √𒄷𒌦 shine! ⇔  
@@ -1535,7 +1535,7 @@ cuneiform series 𒄰 ⇔ ?
 
 𜎽𜐪𜐲 𜎯𜐪𜏌𜏵𜐲 hanek pinekirik "beloved of Pinekir" = [[Venus]]  
 
-𜎂𜎯 Napi nabu Neptun association through double water 𜎂𜎯  ⇔ 𓏌 𓏌 𓏌 𓇯 𓀭  |  primaeval waters, Nun (god)  |   
+𜎂𜎯 Napi nabu Neptun association through double water 𜎂𜎯  ⇔ 𓏌 𓏌 𓏌 𓇯 𓀭  |  primaeval waters, Nun (god)  |  
 
 𜐙𜑾𜏳 𜎂𜎯𜒋𜎊𜏌 Lipar Napi-riša.ki  
 𜎫𜐩𜏡 𜒋𜎗𜎊𜏵 likawe rišshaki "great Likawe" ⇔ Lugal  
@@ -1575,7 +1575,7 @@ cuneiform series 𒄰 ⇔ ?
 𜎽𜒔-   hapaⁿ ⇔ 𒉿 ᵛuznu אֹזֶן  ᵠózen  
 
 𒈬𒌉 mu-tur	 Mutter "female" 𒈬𒄴𒋾𒅕𒊑;𒈬𒄴𒋾𒁁; mu-h-ti-ir-ri; mu-h-ti-be;  
-𒀜𒁕 𒀜𒋫 ᵛAtda ᵛAtta "father  𜎼𜎅𜏧 ᵛAtta 𐌰𐍄𐍄𐌰
+𒀜𒁕 𒀜𒋫 ᵛAtda ᵛAtta "father  𜎼𜎅𜏧 ᵛAtta 𐌰𐍄𐍄𐌰  
 
 𜎼𜎅𜏧 ᵛAtta father (𜎼 VA < PA 𓊪) 𐌰𐍄𐍄𐌰  
 𜐇𜏩𜎅 zemt Lord ⇔ 𓊃 𓀀 𓏤 sir  
@@ -1607,7 +1607,7 @@ cuneiform series 𒄰 ⇔ ?
 𜑹𜎄𜏳 𜎏𜑰𜎂𜐳 Puzur Sušinak, famous first identified king in 9 inscriptions, as 𜎏𜎗𜎂𜐳 in 4  
 𜑰𜒇𜐣𜑯𜎗𜎼𜐳 Shi-in-pi–hi–ish-hu-k Shinpihišhuk Father of Puzur-I.  
 𜎂𜎯𜏳𜒋𜎊 Napirriša "Great God" 𒈾𒀊𒅕 napir (god)  
-𜎂𜎯𜒋𜎊  Napiriša "Great God"  𒀭𒀝 Nabu.Riese (god) <> Groß 
+𜎂𜎯𜒋𜎊  Napiriša "Great God"  𒀭𒀝 Nabu.Riese (god) ⇔ Groß  
 
 𜑰𜓟𜎽𜎽 Šilhaha  
 
@@ -1644,22 +1644,22 @@ ma-ni-i-pi  sa-hi-i-pi  hu-ur2-tu3   ki2-ri-pi   up   hu-ut-ta-ak-na
 𜏠 𜑊 𜎮 ma-ni-p 𒈠𒉌𒄿𒉿 ma-ni-i “manis” a cultic object of bronze  
 manis ≈ 𓏠 𓈖 𓏴 𓏌  |     ( 𜏠 ma ≈ 𒈾 na )  
 manis ≈ 𓏠 𓈖 𓏴 𓏌  |  jar  |  𜏠 𜑊 𜎮  
-manis ≈ 𓏠 𓈖 𓇋 𓏋  |  jar, measure of capacity  |   
-manis ≈ 𓏠 𓈖 𓇋 𓏴 𓏌  |  jar, measure of capacity  |   
-manis ≈ 𓏠 𓈖 𓈎 𓏏 𓏋  |  jar ?  |   
-manis ≈ 𓏠 𓈖 𓎂 𓎿  |  jar (for liquids)  |   
+manis ≈ 𓏠 𓈖 𓇋 𓏋  |  jar, measure of capacity  |  
+manis ≈ 𓏠 𓈖 𓇋 𓏴 𓏌  |  jar, measure of capacity  |  
+manis ≈ 𓏠 𓈖 𓈎 𓏏 𓏋  |  jar ?  |  
+manis ≈ 𓏠 𓈖 𓎂 𓎿  |  jar (for liquids)  |  
 manis ≈ 𓏠 𓈖 𓈙 𓍷  |  cartouche ?  
 manis ≈ 𓏠 𓈖 𓏌 𓅂  |  monuments ?  
 manis ≈ 𓏠 𓈖 𓐍 𓏏 𓋳 armament ?  ⇔ 𓏠 𓈖 𓏛  |  be firm  
 9.660 	copper, bronze 	𒂊𒊑𒉌;𒊓𒄴;𒊓𒄭𒄿;𒋛𒄭𒆕	e-ri-ni; sa-h; sa-hi-i; si-hi-kak  
 
-kapniškir "treasurer" => still used as Kamnaskires in Elymais Kingdom 147 BC – 222 AD !!!
+kapniškir "treasurer" => still used as Kamnaskires in Elymais Kingdom 147 BC – 222 AD !!!  
 
-# Khuz
-Arabic sources as late as the 10th century AD reference an 
-"incomprehensible" language in Elam dubbed Khūzī @ Khuzestan خوزستان > Susiana chuzian≈chuzistan?
+# Khuz  
+Arabic sources as late as the 10th century AD reference an  
+"incomprehensible" language in Elam dubbed Khūzī @ Khuzestan خوزستان > Susiana chuzian≈chuzistan?  
 
-𜑹𜎄 ≈ 𒎙 in 𜑹𜎄𜏳 puzur₃
+𜑹𜎄 ≈ 𒎙 in 𜑹𜎄𜏳 puzur₃  
 [[𒎙]] [[puzur]]₃ [[man]]/[[shar]] king ⇔ 𒌋𒌋 Ba'al "god" (𐏎), "king" (𐏋) (late orthography)  
 
 
@@ -2000,7 +2000,7 @@ Arabic sources as late as the 10th century AD reference an
 0x1c4ce 𜓎   LE335  
 0x1c4cf 𜓏   LE336  
 0x1c4d0 𜓐   LE337  
-0x1c4d1 𜓑   LE338   𒜝 𒜛 𒜜  𜒋 𜒌 𜒍 𜒎 ?
+0x1c4d1 𜓑   LE338   𒜝 𒜛 𒜜  𜒋 𜒌 𜒍 𜒎 ?  
 0x1c4d2 𜓒   LE339  
 0x1c4d3 𜓓   LE340  
 0x1c4d4 𜓔   LE341  
@@ -2022,36 +2022,36 @@ Arabic sources as late as the 10th century AD reference an
 0x1c4e4 𜓤   LE357  
 0x1c4e5 𜓥   LE358  
 
-𒌓 ᴴUD 𒈾𒄷𒋼 na-hu-te nahute 	𒀭𒌓  𒉆𒌓  𒉈𒌓  𓇑𒌓  𓇑☼  "Sun" @ [[Elamite]] 𒀭 => 𒈾 Nahunte
+𒌓 ᴴUD 𒈾𒄷𒋼 na-hu-te nahute 	𒀭𒌓  𒉆𒌓  𒉈𒌓  𓇑𒌓  𓇑☼  "Sun" @ [[Elamite]] 𒀭 => 𒈾 Nahunte  
 
-𒇻 ≈ 𜎫  <> 𜓟 𜏔 𐤩 𒾚 lama 𑂩 rama ≈ Ⲅ gamma 𜏔 мӏара "hook" 𜓣
+𒇻 ≈ 𜎫  ⇔ 𜓟 𜏔 𐤩 𒾚 lama 𑂩 rama ≈ Ⲅ gamma 𜏔 мӏара "hook" 𜓣  
 
 𜓐 𓈉 ≈ 𜤛 𜤜 𜤝 𜤞 𜤟 𜤠 𜤡 𜤢 𜤣 𜤤 𜤥 𜤦 𜤧 |  #ḫst 𔔉 #castrum  
 𜓡 ≈ 𜦑 𜦒 𜦓 𜦔 𜦕 𜦖 𜦗 𜦘 𜦙 𜦚 𜦛 𜦜 𜦝 𜦞 𜦟 𜦠 𜦡 𜦢 𜦣 𜦤 𜦥 𜦦 𜦧 𜦨 𜦩 𜦪 |   𐘫 PU 𐀢 pu  
-𜎎 ≈ 𜦑 𜦒 𜦓 𜦔 𜦕 𜦖 moᵛ move vs 𓈗 mare
+𜎎 ≈ 𜦑 𜦒 𜦓 𜦔 𜦕 𜦖 moᵛ move vs 𓈗 mare  
 
-[[proto-elamite]] origins already abstract so they don't explain much
+[[proto-elamite]] origins already abstract so they don't explain much  
 ---- | --- | --- | --- | --- | --- | -----  
 5·12  | 𝑰 	   	| A 	  	| ʷO		 | U		 | EЯ   | 𜎇 øˡ ʿ  
 ------- | ------- | -------- | ------- | -------- | ------- | -----  
-Vʷ 	 | 𜐂𛺊 	 | 𜎼𛿺	 | 𜎌𛷺	 | 𜎆𜊩	 	 | 𜑁𛹜	 | 𜎁𛴺  𜎈𛴽 
-Wᵠ 	 | 𜐧𛷰	 | 𜐟𛷎	 | 𜒓𛽤	 | 𜒙𛽤	 | 𜏡𜁳	 | 𜎆𜊩𜋾 
+Vʷ 	 | 𜐂𛺊 	 | 𜎼𛿺	 | 𜎌𛷺	 | 𜎆𜊩	 	 | 𜑁𛹜	 | 𜎁𛴺  𜎈𛴽  
+Wᵠ 	 | 𜐧𛷰	 | 𜐟𛷎	 | 𜒓𛽤	 | 𜒙𛽤	 | 𜏡𜁳	 | 𜎆𜊩𜋾  
 Tᴰ 	 | 𜏧𜀑𛿿 	 | 𜏂𜀌	 | 𜏏𜀞	 | 𜏝𜀎𜀞 	 | 𜑠𛷂	 | 𜎅𛵀  
-Sᵟ 	 | 𜐰𛽹	 | 𜒚𛽆	 | 𜎏𛸃	 | 𜏼𜀌	 | 𜐐𛺌	 | 𜑭𜑩𜑪𜉌
+Sᵟ 	 | 𜐰𛽹	 | 𜒚𛽆	 | 𜎏𛸃	 | 𜏼𜀌	 | 𜐐𛺌	 | 𜑭𜑩𜑪𜉌  
 Šʰ 	 | 𜑰𛶅	 | 𜎊𛸄	 | 𜓗𜀞	 | 𜓘𜀓	 | 𜑷𜑶𛶃  	 | 𜎗𛷉  𜑐𛿹?  
-Ḫˢ 	 | 𜑯𜉡	 | 𜎽𜀴	 | 𜏇𜀖	 | 𜎼𛿺	 | 𜎺𜋒	 | 𜑐𛿹?   𜐾𛹧𜄭 𜎾𛹾𜇯𜇬𛹑ƒ
+Ḫˢ 	 | 𜑯𜉡	 | 𜎽𜀴	 | 𜏇𜀖	 | 𜎼𛿺	 | 𜎺𜋒	 | 𜑐𛿹?   𜐾𛹧𜄭 𜎾𛹾𜇯𜇬𛹑ƒ  
 Kᵍ 	 | 𜏌𜂓	 | 𜐩𜍏	 | 𜑳𛵷	 | 𜐺𛽑	 | 𜑤𜉍	 | 𜐳𜐲𜐵  𛹨𜄮 𒋡 𒧫 𒧊 𛸔𛸕 Kappa:  
-Pᴮ 	 | 𜎯𜄍	 |𜑾𜑿𛸐𜌺 	 | 𜑹𜉇	 | 𜒔𜄱	 | 𜎩𛷇	 | 𜐻𛹧𜄭  𜐣𛷯 𜎮𛵄 
+Pᴮ 	 | 𜎯𜄍	 |𜑾𜑿𛸐𜌺 	 | 𜑹𜉇	 | 𜒔𜄱	 | 𜎩𛷇	 | 𜐻𛹧𜄭  𜐣𛷯 𜎮𛵄  
 M 	 | 𜓚𛻭	 | 𜏠𜁲	 | 𜎎𛸇	 | 𜎷𛻧	 | 𜎥𛵏𛵋 	 | 𜏐𜁆 𜏔𜁎  𜏚𜏩  
-N	 | 𜑊𜑎𛿩𛶺	| 𜎂𛴾	 	 | 𜎝𜈒	 | 𜎜𜈓	 | 𜐪𛸩	 | 𜒉 𜒇   𜑽   𜀻𜀮ƒ
-L	 | 𜐙𜌽	 | 𜎇𛵅 	 | 𜏻𜆛𜆒 	 | 𜏿𜆄	 | 𜎫𜇵	 | 𜓟𜁚 𜁙 𜁌	
-R	 | 𜒋𜂉	 | 𜏊𜀗	 | 𜎢𜊯	 | 𜏞𜁵𜀶?	 | 𜏵𜅸	 | 𜏳𜆓  𜐀𜐁 𜅵 𜆻𜆝 𜅹
+N	 | 𜑊𜑎𛿩𛶺	| 𜎂𛴾	 	 | 𜎝𜈒	 | 𜎜𜈓	 | 𜐪𛸩	 | 𜒉 𜒇   𜑽   𜀻𜀮ƒ  
+L	 | 𜐙𜌽	 | 𜎇𛵅 	 | 𜏻𜆛𜆒 	 | 𜏿𜆄	 | 𜎫𜇵	 | 𜓟𜁚 𜁙 𜁌  
+R	 | 𜒋𜂉	 | 𜏊𜀗	 | 𜎢𜊯	 | 𜏞𜁵𜀶?	 | 𜏵𜅸	 | 𜏳𜆓  𜐀𜐁 𜅵 𜆻𜆝 𜅹  
 Zᶜ 	 | 𜑅𛵮 	 | 𜏥𜁺	 | 𜎄𛵓	 | 𜑇𛽑	 | 𜐇𜐎𛻛𛸛 | 𜒣𛺄  
 
-Linear-B aligned (vowels changed!)
-P 	𜐻 PA 	𛸐•PE 	𜒕	PI 	𜑾	PO	𛷇	PU
-P-	𐘂 PA 	𐙠 •PE	𐘢	PI 	𐘊	PO	𐘫	PU
-N-	 𜎂  NA 	𜑍 NE  	𜎜 NI 	𜐪•NY 	𜈓 NU  𜎜 •NÆ
+Linear-B aligned (vowels changed!)  
+P 	𜐻 PA 	𛸐•PE 	𜒕	PI 	𜑾	PO	𛷇	PU  
+P-	𐘂 PA 	𐙠 •PE	𐘢	PI 	𐘊	PO	𐘫	PU  
+N-	 𜎂  NA 	𜑍 NE  	𜎜 NI 	𜐪•NY 	𜈓 NU  𜎜 •NÆ  
 N-	 𐘅 NA 	𐘗 NE 	𐘝 NI 	𐘩•NY 	𐘯 NU  𐀚 𐙊•NÆ  
 k- 	𜑤 ka 	𜐩 ke 	𜏇 ki 		𜌓 ko 	𒧫 ku  
 k- 	𐀏 ka 	𐀐 ke 	𐀑 ki 		𐀒 ko! 	𐀓 ku  
@@ -2065,5 +2065,5 @@ s- 	𜐰 sa  ƒƒƒ  		 so 𜑵 su
 s- 	𐀭 sa 𐀮 se 𐀯 si 𐀰 so 𐀱 su  
 a- 	𜎋 ʰa 		𛺊 ʰe 	𜑁 ʰi 	𜎼 ʰo 	𜎈 ʰu  
 a- 	𐀀 ʰa 		𐀁 ʰe 		𐀂 ʰi 	𐀃 ʰo		𐀄 ʰu  
-other series useless
-IAOUEH ≈ YHWH Jacob יַעֲקֹב yaʿăqōḇ "he'll heel"
+other series useless  
+IAOUEH ≈ YHWH Jacob יַעֲקֹב yaʿăqōḇ "he'll heel"  

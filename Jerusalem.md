@@ -1,7 +1,7 @@
 "Hierosolyma" in Latin  
 "Rušalim/Urusalim" on ancient Egyptian tablets (19th/1330BC) probably meaning "City of Shalem" Ūrsālim (أْوْرْسَـالِـم)  
 
-𒌨𒊓𒇷𒅎𒈬 Jerusalem 𒌨 Jeru ≈ 𒌷 ᶜURU 𓊖
+𒌨𒊓𒇷𒅎𒈬 Jerusalem 𒌨 Jeru ≈ 𒌷 ᶜURU 𓊖  
 
 Hiero = Old/holy/temple < [Kur](𓊖)/Uru  
 Salem = Salomon/peace/[secure](https://en.wikipedia.org/wiki/%C5%A0-L-M)/healthy/whole/well/Shalim:  
@@ -66,5 +66,5 @@ Despite modern sanitation and knowledge, even today at least a fifth of the worl
 
 𓇋 𓋴 𓂋 𓆭 𓆱 | tamarisk | Esche@Israel?  
 𒅖𒊏 𒅋 iš-ra-il Israel "wrestles with God", "prevails with God" "God rules"  
-𐎊𐎌𐎗𐎛𐎍 yšrỉl  <> Yassir @ Jerusalem 
-𓇋𓇋 𓊃 𓏮 𓂋 𓇋 𓂝 𓄿 𓂋 𓌙  𓏤 𓀀 𓁐 Israelites
+𐎊𐎌𐎗𐎛𐎍 yšrỉl  ⇔ Yassir @ Jerusalem  
+𓇋𓇋 𓊃 𓏮 𓂋 𓇋 𓂝 𓄿 𓂋 𓌙  𓏤 𓀀 𓁐 Israelites  

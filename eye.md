@@ -1,32 +1,32 @@
 𓁹 𓁺 𓁻 𓁼 𓁿 𓂀 𓂁 𓂂 𓂃 𓂄 𓂆 𓂇 𓂅 vs 󴑂  
 󲀅 󲏓 󲃧 󲍘 󲊚 󲈟 󲀇 󲈓 󲃦 𐙀 𐁙 !  
-𒧉󵑒󺍒 
+𒧉󵑒󺍒  
 
-𓂝 𓈖 𓁹 | eyeⁿ | عيون ayn עין ʿáyin עינא 眼 yǎn  oο omicron ≠ ω 
+𓂝 𓈖 𓁹 | eyeⁿ | عيون ayn עין ʿáyin עינא 眼 yǎn  oο omicron ≠ ω  
 
-[[𓁹]] ojú @ Yoruba, Niger <> ẹyin [[𓆇]]
+[[𓁹]] ojú @ Yoruba, Niger ⇔ ẹyin [[𓆇]]  
 [[𓁹]] aja- (to make) [Hittite aia-]  
 [[𓁹]] ⲙⲟⲛⲕ ⲙⲁⲛⲕ- [[make]]  
-[[𓁹]] mii @ Barunggam
+[[𓁹]] mii @ Barunggam  
 [[𓁿]] 𓋴 𓂋 𓅓 𓁿 ϭⲓⲣⲓⲙⲓ "weep" scream ⇔ cry la'crima Träne  
-[[𓁺]] 𓃀 𓂧 𓏏 / 𓃀 𓄫 both / beide Barbary ibex
-[[𓁺]] ⲃⲁⲗ balls  𒄿𒉈 i-bil eye(ball), face, front (Emesal)
-[[𓁻]]  𓍿 𓂋 𓅓 𓁻 | wink | grimace 
-[[𓁼]]  𓊪 𓏏 𓁼 вот vidět pozoro 𓊪 𓏏 𓂋 𓇋 𓁻 photor ‘see’  video
+[[𓁺]] 𓃀 𓂧 𓏏 / 𓃀 𓄫 both / beide Barbary ibex  
+[[𓁺]] ⲃⲁⲗ balls  𒄿𒉈 i-bil eye(ball), face, front (Emesal)  
+[[𓁻]]  𓍿 𓂋 𓅓 𓁻 | wink | grimace  
+[[𓁼]]  𓊪 𓏏 𓁼 вот vidět pozoro 𓊪 𓏏 𓂋 𓇋 𓁻 photor ‘see’  video  
 [[𓁹]] 𓁺 𓁻 𓁼 𓂋 ≈ 𓎫 𜏳 𜏴 𜏵 𜏶 𜏷 re/ri/ir in Elamite ≠ 𜏿 𔐙  
 [[𓂂]] [[𓂋]] iris  
 [[𓏗]]𓏗 iris [[eye]]r/n  
 [[𒅆]] IGI / 𒅆 ŠI 𒅊 si12 çım see 𜏌 𜏵 𜏶 𜏷 𜏸 𜏹 𜏺 ki  
 [[𒅇]] auch 𔗜 ku 𒆠 ki que “and” [[𒌋]]  
-[[𒅈]] 𒅆 𒊑
+[[𒅈]] 𒅆 𒊑  
 [[𒋾]] TI  tawi- tāwīs [[2]]eye [[dual]]@Luwian  
 [[𐀊]] (i)ja(n) yǎn 𒐊 𒅔 i.in eyen ain ghazal عَايَنَʿāyana "see" gaze  
 [[目]] mù mir 目眼 mùyǎn mùygēn 艮  
-😢 wEinen 😭 balling ⲃⲁⲗ
+😢 wEinen 😭 balling ⲃⲁⲗ  
 
 𒉭 pelû ≈ balls ≈ 𓁹𓁹 ⲃⲁⲗ 𓃀 𓂋 𓂂 𓂂 | eyes | Blicker bright voiérs?  
 𒅆𒁺	PALIL	ⲃⲁⲗ @ coptic  
-𓃀 𓅡 𓄿 𓎼 𓁹 | bꜣg | sight | OHG blicken "to look"; Gk. βλέπω blépō "to see"; PIE *bʰleg* "to shine, look"; ON blika
+𓃀 𓅡 𓄿 𓎼 𓁹 | bꜣg | sight | OHG blicken "to look"; Gk. βλέπω blépō "to see"; PIE *bʰleg* "to shine, look"; ON blika  
 
 
 𓇌 eye ⇔  
@@ -73,40 +73,40 @@ kuck PIE √kʷeḱ- “to see, look” چشم čáćšma eye / sight  चाक
 
 Vega eye of Eagle(≈Swan) polar star 12000 BC!  
 
-𒅆 	IGI
-𒅇 	IGI DIB
-𒅈 	IGI RI
-𒀅 	A·IGI
-𒀐 	AB·IGI GUNU
-𒁌 	BI·IGI GUNU
-𒂫 	EZEN·IGI GUNU
-𒂺 	GA2·A+IGI
-𒃖 	GA2·IGI GUNU
-𒄋 	GIR3·A+IGI
-𒄍 	GIR3·IGI
-𒄎 	GIR3·LU+IGI
-𒄚 	GU2·KAK·IGI GUNU
-𒅉 	IGI OVER IGI SHIR OVER SHIR UD OVER UD
-𒅊 	IGI GUNU
-𒅭 	KA·IGI
-𒆖 	KAK·IGI GUNU
-𒇋 	LAGAB·IGI GUNU
-𒉲 	NUNUZ AB2·IGI GUNU
-𒋌 	SHIM·IGI
-𒋍 	SHIM·IGI GUNU
-𒍂 	URU·IGI
-𒎖 	SAG·IGI GUNU
-𒒊 	DIM·IGI
-𒒙 	DUG·IGI GUNU
-𒒯 	EZEN SHESHIG·IGI GUNU
-𒒸 	GA2·DUG·IGI GUNU
-𒓌 	GU2·IGI GUNU
-𒓳 	LAK-449·IGI
-𒔐 	LAK-648·IGI
-𒔑 	LAK-648·IGI GUNU
+𒅆 	IGI  
+𒅇 	IGI DIB  
+𒅈 	IGI RI  
+𒀅 	A·IGI  
+𒀐 	AB·IGI GUNU  
+𒁌 	BI·IGI GUNU  
+𒂫 	EZEN·IGI GUNU  
+𒂺 	GA2·A+IGI  
+𒃖 	GA2·IGI GUNU  
+𒄋 	GIR3·A+IGI  
+𒄍 	GIR3·IGI  
+𒄎 	GIR3·LU+IGI  
+𒄚 	GU2·KAK·IGI GUNU  
+𒅉 	IGI OVER IGI SHIR OVER SHIR UD OVER UD  
+𒅊 	IGI GUNU  
+𒅭 	KA·IGI  
+𒆖 	KAK·IGI GUNU  
+𒇋 	LAGAB·IGI GUNU  
+𒉲 	NUNUZ AB2·IGI GUNU  
+𒋌 	SHIM·IGI  
+𒋍 	SHIM·IGI GUNU  
+𒍂 	URU·IGI  
+𒎖 	SAG·IGI GUNU  
+𒒊 	DIM·IGI  
+𒒙 	DUG·IGI GUNU  
+𒒯 	EZEN SHESHIG·IGI GUNU  
+𒒸 	GA2·DUG·IGI GUNU  
+𒓌 	GU2·IGI GUNU  
+𒓳 	LAK-449·IGI  
+𒔐 	LAK-648·IGI  
+𒔑 	LAK-648·IGI GUNU  
 
-𒁲 𒄭 𒋰  𒜔  𒜕 di?
+𒁲 𒄭 𒋰  𒜔  𒜕 di?  
 
 
-𒄿𒉈 i-bi2 eye, face, front (Emesal)
-𒄿𒉈 i-bi2 frequent auxiliary in lament_of_ur.con "for, before, over from, off to" ? (Emesal)
+𒄿𒉈 i-bi2 eye, face, front (Emesal)  
+𒄿𒉈 i-bi2 frequent auxiliary in lament_of_ur.con "for, before, over from, off to" ? (Emesal)  

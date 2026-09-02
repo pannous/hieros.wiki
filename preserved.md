@@ -87,17 +87,17 @@ word | meaning | preserved variants
 𓈖 𓊪 𓅮 𓄿 𓅱 𓏥 𓏲 | umbilical cord | 𐭭𐭠𐭯𐭪 nāfag नाभि nā́bhi Nabel𓏲 PIE: h₃nobh-ilos  
 𓃀 𓅮 𓄿 𓂋 𓏤 𓎡 𓄿 𓍘 𓇋 | lake | bairkati Arabic 'Birket' !! بركة vs البحيرة  
 𓐍 𓋴 𓍙 𓆑 | opponent | خَصْم ḵaṣm ⇔ chasm +++  
-𓊃 𓂓 | plow, till | skꜣ | Ar. سَكَّ sakka "to plow/strike"; Lat. sulcus "furrow"; PIE *selk-* "to pull, draw"; sulky 
-𓋴 𓂝 𓄿 | make great, magnify | #sꜥꜣ | Ar. سَعَى saʿā "to strive (for greatness)"; שָׂגָא śāgā "to grow, be great" 
-𓏏 𓍯 𓄿 𓀁 | claim | ṯꜣ | Arab. دَعْوَى daʕwā "claim, lawsuit"; दावा dāvā "claim"; Turk. dava
-𓐎 𓏏 𓈉 | oasis | #wt •woatis waters ⲟⲩⲁϩⲉ ouahe واحة wāḥa "oasis" 
+𓊃 𓂓 | plow, till | skꜣ | Ar. سَكَّ sakka "to plow/strike"; Lat. sulcus "furrow"; PIE *selk-* "to pull, draw"; sulky  
+𓋴 𓂝 𓄿 | make great, magnify | #sꜥꜣ | Ar. سَعَى saʿā "to strive (for greatness)"; שָׂגָא śāgā "to grow, be great"  
+𓏏 𓍯 𓄿 𓀁 | claim | ṯꜣ | Arab. دَعْوَى daʕwā "claim, lawsuit"; दावा dāvā "claim"; Turk. dava  
+𓐎 𓏏 𓈉 | oasis | #wt •woatis waters ⲟⲩⲁϩⲉ ouahe واحة wāḥa "oasis"  
 
 Akkadian being a Semitic language, the correspondences are countless:  
 𒁕𒁍 | da-buʳ | the Bear | דבא debā  
 𒂊𒋛𒇻 |	e-se-lu | أَشَلَّ ʾašalla | paralyze  
 𒅕𒁍 	ir-bu | locust | אַרְבֶּה arbé  
 𒅕𒁀 	er-ba | 𓊖 40 | ኣርባዓ ʾarbaʿa ארבעין arb‘īn  אַרְבָּעִים arba'ím  
-𒄑 𒆪 ʕES'KUʳ  عسكري ʕaskari аскер asker "soldier" ☑
+𒄑 𒆪 ʕES'KUʳ  عسكري ʕaskari аскер asker "soldier" ☑  
 
 …  
 
@@ -114,7 +114,7 @@ preserved proper nouns:
 
 also see wanderwort  
 
-# Many Sumerian and Akkadian words found their way into Semitic branches almost unchanged:
+# Many Sumerian and Akkadian words found their way into Semitic branches almost unchanged:  
 𒄑𒃶𒈾 bukānu בוכנה būḵānā "pestle"  
 𒌑𒌋𒌋𒁺	šam-man-du šamandar شَمَنْدَر  𒌑𒄢𒁯 u₂ sumun-dar 𒌑𒇰𒊬𒊬 sumundar "beetroot"  
 𒆠𒋢𒇻𒂠𒃻	KI.SU.LU.EŠ₂.GAR	kisu'luešgar جيش gēš لشکر laśkar ლაშქარი laškari leşker "army"  
@@ -127,70 +127,70 @@ also see wanderwort
 𒄑𒃶𒈾 bukānu בוכנה būḵānā "pestle"  
 𒐊𒈾𒀝𒆠𒋢 inakisuʳ اِنْكَسَرَ inkásar (cut off) ⇔ Kaiser Schnitt  
 
-[[Hebrew]] Transliteration 			Meaning
-אַתָּה 	ʾattā 		𒀜𒋫 	at-ta 	thou (m.)
-בַּיִת 		bayit 	𒁉 𒄿 𒌅 	bi-i-tu 	house
-בָּנָה 		bānā 	𒁀𒉡𒌋 	ba-nu-u 	to build
-בַּעַל 		baʿal 	𒁁𒂊𒇻 	be-e-lu 	lord
-בֶּרֶךְ 		berekh 	𒄵𒆪 		birᵉku 	knee
-בָּרָק 		bārāq 	𒄵𒆪 		birᵃqu 	lightning
-גָּמָל 		gāmāl 	𒃵𒈠𒇻 	gam-ma-lu 	camel
-דִּין 		dīn 		𒁲𒄿𒉡 	di-i-nu 	judgment
-דֶּלֶת 		delet 	𒊑𒌅 	dal-tu 	door
-זֵכֶר 		zēkher 	𒍨𒊒 	zik-ru 	name
-זֶרַע 		zeraʿ 	𒍣𒊒 	ze-ru 	seed
-חָבֵר 		ḥāvēr 	𒅁𒊒 	ib-ru 	friend
-חָם 		ḥām 	𒂊𒈬 	e-mu 	father-in-law
-חָדָה 		ḥādā 	𒄩𒁕𒀀 	ḫa-da-a 	to rejoice
-חָתָן 		ḥātān 	𒄩𒋫𒉡 	ḫa-ta-nu 	son-in-law
-טוֹב 		ṭōv 		𒁕𒀀𒁍 	ṭa-a-bu 	good
-יָד	 		yād 		𒄿𒁺 	ʸi-du 	hand, side
-יוֹם 		yōm 		𒌋𒈬 	u-mu 	day
-יָמִין 		yāmīn 	𒅎𒉡 	im-nu 	right hand
-יָשָׁר 		yāšār 	𒄿𒊭𒊒 	i-ša-ru 	righteous
-כּוֹכָב 	kōkhāv 	𒆕𒅗𒁍 	kak-ka-bu 	star
-כֶּלֶב 		kelev 	𒆗𒁍 	kal-bu 	dog
-לֵבָב 		lēvāv 	𒈜𒁍 	lib-bu 	heart
-לָבַשׁ 		lāvaš 	𒆷𒁀𒋗 	la-ba-šu 	to clothe
-לָמַד 		lāmad 	𒆷𒈠𒁺 	la-ma-du 	to learn
-לָקַח 		lāqaḥ 	𒆷𒋡𒄷 	la-qa-ḫu 	to take
-לָשׁוֹן 		lāšōn 	𒇷𒊭𒉡 	li-ša-nu 	tongue
-מָחַץ 		māḥaṣ 		ma-ḫa-ṣu 𒈠𒄩𒍮 		smite 
-מֶלֶךְ 		melekh 		mal-ku 𒂷𒆪 		prince 
-נָהָר 		nāhār 		na-a-ru 𒈾𒀀𒊒 		river 
-נֶפֶשׁ 		nepheš 		na-piš-tu 𒈾𒆠𒀀𒌅 		life 
-נֶשֶׁר 		nešer 		na-aš-ru 𒈾𒀸𒊒 		eagle 
-סָחַף 		sāḥaph 		to sa-ḫa-pu 𒊓𒄩𒁍 		overwhelm 
-עָזַב 		ʿāzabh 		to e-zi-bu 𒂊𒍣𒁍 		leave 
-עָטַר 		ʿāṭar 		 	e-ṭi-ru 𒂊𒋾𒊒 		protect 
-עַיִן 		ʿayin 		i-nu 𒄿𒉡 		eye 
-עָלָה 		ʿālā 		 	e-lu-u 𒂊𒇻𒌋 		high 
-עָפָר 		ʿāphār 		e-pi-ru 𒂊𒉿𒊒 		dust 
-עֵץ 		ʿēṣ 			i-ṣu 𒄿𒍮 		wood 
-עַקְרָב 	ʿaqrābh 		ak-ra-bu 𒀝𒊏𒁍 		scorpion 
-עֹרֵב 		ʿōrēbh 		a-ri-bu 𒀀𒊑𒁍 		raven 
-עֶרֶשׂ 		ʿereś 		ir-šu 𒅕𒋗 		couch 
-פָּתַח 	pāthaḥ 		to pi-tu-u 𒉿𒌅𒌋 		open 
-צֶלֶם 		ṣelem 		ṣa-al-mu 𒅕𒀠𒈬 		image 
-קוֹל 		qōl 			cry / ḫu-u-lu 𒄷𒌋𒇻 		voice 
-קֵן 		qēn 			ḳin-nu ?𒉡 		nest 
-קָנֶה 		qāneh 		ḳa-nu-u 𒋡𒉡𒌋 		reed 
-קֶרֶן 		qeren 		ḳar-nu 𒃼𒉡 		horn 
-קֶשֶׁת 	qešet 		ḳa-aš-tu 𒋡 𒀸 𒌅 		bow 
-רֹאשׁ 		rōš 			ri-e-šu 𒊑𒂊𒋗 		head 
-רָכַב 		rākhav 		to ra-ka-bu 𒊏𒅗𒁍 		ride 
-שֵׁם 		šēm 			šu-mu 𒋗𒈬 		name 
+[[Hebrew]] Transliteration 			Meaning  
+אַתָּה 	ʾattā 		𒀜𒋫 	at-ta 	thou (m.)  
+בַּיִת 		bayit 	𒁉 𒄿 𒌅 	bi-i-tu 	house  
+בָּנָה 		bānā 	𒁀𒉡𒌋 	ba-nu-u 	to build  
+בַּעַל 		baʿal 	𒁁𒂊𒇻 	be-e-lu 	lord  
+בֶּרֶךְ 		berekh 	𒄵𒆪 		birᵉku 	knee  
+בָּרָק 		bārāq 	𒄵𒆪 		birᵃqu 	lightning  
+גָּמָל 		gāmāl 	𒃵𒈠𒇻 	gam-ma-lu 	camel  
+דִּין 		dīn 		𒁲𒄿𒉡 	di-i-nu 	judgment  
+דֶּלֶת 		delet 	𒊑𒌅 	dal-tu 	door  
+זֵכֶר 		zēkher 	𒍨𒊒 	zik-ru 	name  
+זֶרַע 		zeraʿ 	𒍣𒊒 	ze-ru 	seed  
+חָבֵר 		ḥāvēr 	𒅁𒊒 	ib-ru 	friend  
+חָם 		ḥām 	𒂊𒈬 	e-mu 	father-in-law  
+חָדָה 		ḥādā 	𒄩𒁕𒀀 	ḫa-da-a 	to rejoice  
+חָתָן 		ḥātān 	𒄩𒋫𒉡 	ḫa-ta-nu 	son-in-law  
+טוֹב 		ṭōv 		𒁕𒀀𒁍 	ṭa-a-bu 	good  
+יָד	 		yād 		𒄿𒁺 	ʸi-du 	hand, side  
+יוֹם 		yōm 		𒌋𒈬 	u-mu 	day  
+יָמִין 		yāmīn 	𒅎𒉡 	im-nu 	right hand  
+יָשָׁר 		yāšār 	𒄿𒊭𒊒 	i-ša-ru 	righteous  
+כּוֹכָב 	kōkhāv 	𒆕𒅗𒁍 	kak-ka-bu 	star  
+כֶּלֶב 		kelev 	𒆗𒁍 	kal-bu 	dog  
+לֵבָב 		lēvāv 	𒈜𒁍 	lib-bu 	heart  
+לָבַשׁ 		lāvaš 	𒆷𒁀𒋗 	la-ba-šu 	to clothe  
+לָמַד 		lāmad 	𒆷𒈠𒁺 	la-ma-du 	to learn  
+לָקַח 		lāqaḥ 	𒆷𒋡𒄷 	la-qa-ḫu 	to take  
+לָשׁוֹן 		lāšōn 	𒇷𒊭𒉡 	li-ša-nu 	tongue  
+מָחַץ 		māḥaṣ 		ma-ḫa-ṣu 𒈠𒄩𒍮 		smite  
+מֶלֶךְ 		melekh 		mal-ku 𒂷𒆪 		prince  
+נָהָר 		nāhār 		na-a-ru 𒈾𒀀𒊒 		river  
+נֶפֶשׁ 		nepheš 		na-piš-tu 𒈾𒆠𒀀𒌅 		life  
+נֶשֶׁר 		nešer 		na-aš-ru 𒈾𒀸𒊒 		eagle  
+סָחַף 		sāḥaph 		to sa-ḫa-pu 𒊓𒄩𒁍 		overwhelm  
+עָזַב 		ʿāzabh 		to e-zi-bu 𒂊𒍣𒁍 		leave  
+עָטַר 		ʿāṭar 		 	e-ṭi-ru 𒂊𒋾𒊒 		protect  
+עַיִן 		ʿayin 		i-nu 𒄿𒉡 		eye  
+עָלָה 		ʿālā 		 	e-lu-u 𒂊𒇻𒌋 		high  
+עָפָר 		ʿāphār 		e-pi-ru 𒂊𒉿𒊒 		dust  
+עֵץ 		ʿēṣ 			i-ṣu 𒄿𒍮 		wood  
+עַקְרָב 	ʿaqrābh 		ak-ra-bu 𒀝𒊏𒁍 		scorpion  
+עֹרֵב 		ʿōrēbh 		a-ri-bu 𒀀𒊑𒁍 		raven  
+עֶרֶשׂ 		ʿereś 		ir-šu 𒅕𒋗 		couch  
+פָּתַח 	pāthaḥ 		to pi-tu-u 𒉿𒌅𒌋 		open  
+צֶלֶם 		ṣelem 		ṣa-al-mu 𒅕𒀠𒈬 		image  
+קוֹל 		qōl 			cry / ḫu-u-lu 𒄷𒌋𒇻 		voice  
+קֵן 		qēn 			ḳin-nu ?𒉡 		nest  
+קָנֶה 		qāneh 		ḳa-nu-u 𒋡𒉡𒌋 		reed  
+קֶרֶן 		qeren 		ḳar-nu 𒃼𒉡 		horn  
+קֶשֶׁת 	qešet 		ḳa-aš-tu 𒋡 𒀸 𒌅 		bow  
+רֹאשׁ 		rōš 			ri-e-šu 𒊑𒂊𒋗 		head  
+רָכַב 		rākhav 		to ra-ka-bu 𒊏𒅗𒁍 		ride  
+שֵׁם 		šēm 			šu-mu 𒋗𒈬 		name  
 
 
-# Egyptian words in Hebrew
+# Egyptian words in Hebrew  
 𓎛 𓃀 𓋴 𓋳 •hrbs > halbis yalbis להלביש lehalbish يلبس "clothe"  
-𓎛 𓈖 𓇋 𓇋 𓏏 𓄢 | spear | חֲנִית khanít κοντάριον kontárion 
+𓎛 𓈖 𓇋 𓇋 𓏏 𓄢 | spear | חֲנִית khanít κοντάριον kontárion  
 𓅓 𓂠 𓈗 | waters | מים maim  
 𓋴 𓐪 𓂧 𓀀 | sail | שייט shiyét שַׁיָּט shayat שיט shait'  
 𓈙 𓈖 𓆓 𓏏 | Nile acacia tree | šanṭu سَنْط sanṭ •shindta > שטא שִׁטָּה shittah acacia < tasent @ Berber  
 𓋴 𓍑 𓏏 𓅱 𓋩 ≈ 𓂭 𓅱 𓏏 𓍶 | signet, seal | #ḏbꜥwt “signet” טַבַּעַת tabá'at  
 
-# Egyptian locations
+# Egyptian locations  
 Many Egyptian locations have their names derived from ancient names:  
 دمنهور Damanhour  𓂧 𓏇 𓇋 𓇋 𓊖 𓏌 𓅄 domain horu "House/City/Settlement of Horus" ⲡϯⲙⲓⲛ̀ϩⲱⲣ תמנחור Temenkhūr  
 ابو صير Abu Sir 𓉐 𓏤 𓊨 𓁹 𓀭 Abode Osiris'  
