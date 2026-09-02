@@ -1,7 +1,7 @@
 # Ashur Assur ⇔ [[Shar]] & 𒀭𒅖𒋻 iš-tar Ishtar
 
 𒀭 ≈ 𒐀𒁹  
-𒀭𒊹 ≈ 𒐀𒁹𒎗 Aššur  
+𒀭𒊹 ≈ 𒐀𒁹𒎗 Aššur 𒎗
 𒀭𒊹 ≈ 𒐀𒐼 Aššur ⇔  𒃻 šá 𒀸𒐼 ≈ 𒋩 𒉻 šar Ašur 𒀭𒊹 Aštar 𓇼 [[Ishtar]]  
 𒀭𒊹 ≈ 𒀸𒋩 Assur  
 

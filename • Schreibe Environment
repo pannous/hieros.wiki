@@ -1,0 +1,6 @@
+• Schreibe Environment 
+		state = kapital (frei,investiert:#aktien) und kurs 
+		aktionen kauf verkauf (ändert kapital)
+
+OHNE DL
+• Schreibe manuelle policy, welche in Environment versucht gewinn zu maximieren
