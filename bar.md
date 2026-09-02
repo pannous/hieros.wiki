@@ -2,7 +2,7 @@
 [[𒁁]] bad, badr /bař/  
 [[𒑙]] 𒆯 𒀊 in 𒀊𒁕 first  
 [[𒉈]]	bar₇	burn, fire 
-
+[[𒈦]]
 [[bara]]  
 
 [[bear]] √baryo weight < •barght ⇔ embark [[port]] *weǵʰ-* “to move; pull; draw; drive”  
