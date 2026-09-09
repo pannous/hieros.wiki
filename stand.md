@@ -170,3 +170,5 @@ Stunde vs dhoura:
 
 𒆪𒅇𒉈 tuš-u3-de3 tušude (to)sit
 𒁺𒁍𒉈 du-bu-de3 dubude (to)stand  in where can I stand? 
+
+𓂧 𓃹 𓈖 𓏌 𓏲 𓂻 | to get up | 

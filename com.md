@@ -350,3 +350,5 @@ sinna, súnmọ́ra [[syn]] "near" 	nso, nítòsí @ Niger
 𒌌 MUL₄DU₇ 𒀭 𒀮 𒀯  ∗ ⋆ * × ⋅ "multiply, accumulate"  
 
 𒃶 KÁM ḪE₂  in 𒃶𒂗𒂵𒈬𒌦𒁕𒇲 hang / bind together [[and]] [[com]]  
+
+𒀭 AᴹN in 𒉛 = 𒊺𒀀𒀭 š.a.aᵐn ≈ šam₂ sam₂  "sum, price" <> zusammen

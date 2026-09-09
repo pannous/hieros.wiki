@@ -1,5 +1,7 @@
 [𓉗](𓉗)  
 
+𓈍 𓏭 𓏏	ḫꜥy.t Hütte hut house
+
 hut < Kate cottage  
 
 ح و ط ḥ-w-ṭ ḥāṭa Hut [[guard]]  

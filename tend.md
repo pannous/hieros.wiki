@@ -38,3 +38,5 @@ hold, lead ⇔ ziehen 𐍄𐌹𐌿𐌷𐌰𐌽 [[tie]] ⇔ set ⇔ [[take]] trag
 
 𒋫𒈠𒄷 	ta-ma-ḫu  
 𒋫𒈠𒄷 	to grasp  
+
+𓂧 𓃹 𓈖 𓍇 𓏌 𓏲 𓎛 𓍢 | Tensioner of the Surveying cord | 

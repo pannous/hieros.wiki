@@ -30,3 +30,7 @@ left < rück ?
 zuo 𓀝 	do		man striking, with left arm hanging behind back  
 
  kushoto @ Swahili  
+
+
+𓂋 𓇋 𓏏 𓃹 𓅓 𓌾	right side
+𓂋 𓇋 𓏏 𓇐 𓎛 𓌾	left side

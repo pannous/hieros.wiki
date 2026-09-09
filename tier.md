@@ -3,9 +3,10 @@
 [[𓄜]] ≈ 𒌉 TUR Tochter in 𒍖𒌉 [[duck]]  
 [[𓄛]] Tier 𓂧𓂋𓄛  θήρ 𐌳𐌹𐌿𐍃 tsir@Bantu  
 [[𓄜]] tail  [𓄛](𓄛) 𒌋𒌋𒌆𒇻   man-tul-lu vs  
+[[𓄛]] Tier ≈ [[Taur]] 𓄛 𓄿 𓏦 bull
+[[𓃒]] Taur ⇔ 𓌻 𓂋 𓂺 𓃓 | fighting bull | 𒀫 amar  
 [[𓅂]] tyw® طير ṭīr 𒋻𒊒 tar-ru < πTier ptero [[𓆃]] [🐦 bird](bird) madár  
 𒄷 iṣṣūru  
-[[𓃒]] Taur ⇔ 𓌻 𓂋 𓂺 𓃓 | fighting bull | 𒀫 amar  
 [[𓌻]] TAUR ⇔ tear [[tie]] 𓌻 𓂋 𓍢 𓂡  amarrar "bind"  
 [[𓆞]] #xa® чӏара	çʼərə  
 [[☽]] 𐌕𐌉𐌖𐌓 tiur տարի tari [[𒋫]] [[taur]]ᵒⁿ [[𓄋]] ⲧⲁⲡ > corn > horn  
@@ -104,7 +105,7 @@ tɕiau चिड़िया ciṛiyā 鳥類 ちょうるい, chōrui թռչո�
 𓂝 𓆑 𓄿 𓂡 | devour, tear off | devour ∼ tear  
 
 Große (Rabi) Raubtiere distinguishable through ablaut:  
-# Raub => leap Laub lauf  
+# Raub => leap Laub lauf
 Fox lape  
 Wolf lupus  
 Lion Labi Raub__  
@@ -114,7 +115,7 @@ Rabe
 Tier = цæрæгой cærægoj сирд sird @ Ossetian < Skythian  
 
 
-# BAD  
+# BAD
 𓈋 𓏴 𓅪 txar ∼ star(ling) 𓅂 @ Bas  
 
 𒋢𒇻𒇻 	su-lu-lu Saal, shelter +++  
@@ -182,3 +183,5 @@ animals of the steppe (Sahara)
 
 𒀭𒈾𒀀𒋾 anᵐna-a-ti  
 𒀭𒈾𒀀𒋾 animals, things  
+
+𓄛 𓏥	those who are in <> enTer drinnen

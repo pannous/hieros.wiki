@@ -5,6 +5,9 @@
 𒌌𒌅 ulᶠtu after  
 𒌌𒌅 ulˣtu achter  
 
+𓄿 𓐍 𓏏 afterworld	来世 Jenseits
+
+
 atrás behind @ Portu  ⇔ detrás  
 אָחוֹר acħer behind  
 אחורי acħeri behind  

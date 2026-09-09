@@ -1,9 +1,10 @@
-# deem obdúmat [[DOM]] doom ⇔ [[don]]  
+# deem obdúmat [[DOM]] doom ⇔ [[don]]
 
 𒁮 dam deem "believe" ≈ 𒌓 TAM τῑμάω tīmáō “honour” "to trust; to believe"  
 
 𒁶𒈠 𒁆𒈠 dimma #ţēmu dämmer denk deem  
 
+𓄔 𓅓 𓀁 deeming: examination; judgement; to hear; to listen
 
 𒁲𒉏 di-nim  
 𒁲𒉏 deeming, legal case  

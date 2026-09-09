@@ -1,4 +1,4 @@
-𒡥 IR 𒅕 𓂻 𴃦 𓂽 RE > L > Ⲗ [[λ]]  right & left see regal vs legal  
+𓂻 𒡥 IR 𒅕 𓂻 𴃦 𓂽 RE > L > Ⲗ [[λ]]  right & left see regal vs legal  
 𴃦 ir ≈ ear 𴗂 𓄔 𴗃 𓄕 𓂈  ≈ 𴄳 𓅡
 
 𒌴 ur₄ 𒌨𒊒𒌨	ur-ru-ur roam around 𒄩 ᴿḪA in round <> 𒄬 ʳhal  roll around ≈ 𒆸	kir₃ to grovel <> 𒄄 𒄀	gi₄ giʳ  

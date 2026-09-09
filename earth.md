@@ -11,6 +11,12 @@ The mirrored version of air 𓇯 is earth [󴃙](Gardiner-signs) 0xF40D9 ⇔ �
 
 𒌷 URUˢ [[earth]] 𒌷𒃲 𒀕 𒀍 earth, land; underworld; grave  
 
+𒂊𒉿𒊑 e-pi-riˢ ܥܦܪܐ epra ʿap̄rā everest earth
+
+𒆳 mat mount 𒈣𒁴 ma-tim matim matᵘᵐ "land"   みちﾟゃ mica   माती mātī ܐܕܡܬܐ ʾdmtʾ demeter [[mother]] earth
+
+ארץ erets  أَرْض  ʔarḍ  𐎀𐎗𐎕 ảrṣ [[earth]]ˢ ardhi Erde "land" أرض arḍ "earth"
+
 𒆜𒐋  zikura [[circle]] "earth" #erşetu 𒆳*2* [[6]] vs 𒆠 𓊖  
 
 𒆠𒁴 KI.tim Kurtum > Erden ‘earth’  
@@ -32,7 +38,7 @@ The mirrored version of air 𓇯 is earth [󴃙](Gardiner-signs) 0xF40D9 ⇔ �
 [[𒆠]]𒅁𒊏𒀜 𒅕𒁉𒂊 ki-ib-ra-at er-bé-e-em 𓎟 urbis & orbis > kur पृथिवी pṛthivī [whole](pan) earth  
 
 Mutter Erde : mud mother earth [[cosmos]]  
-
+ܡܕܪܐ meḏrā "earth"
 𓎛 𓄿 𓏏 𓈅 𓏥 earth erd (Zazaki) ⇔ jord [[Geo]]rd γαῖα gaîa [[Kur]]t court ground (h)[[acre]] jørðin [[garden]] γῆ gê  
 𓎛 𓄿 𓏏 𓈅 𓏥 earth धरित्री dharitrī धरा dharā [[terra]] 土壤 tǔrǎng ⇔ [[dreh]] 地 dì  
 
@@ -64,3 +70,6 @@ Permutations may represent different states, variants or branches of a root, e.g
 
 𒅕𒉘𒋳 er-re-šum errēšum  
 𒅕𒉘𒋳 tenant farmer  
+
+𒆳 mat mount 𒈣𒁴 ma-tim matim matᵘᵐ "land"  أَرْض  ᵐᵃʔarḍ [[earth]]
+

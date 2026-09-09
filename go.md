@@ -2,6 +2,8 @@
 [[𓁹]] OKU- [[ge]] 𐌲𐌰  
 [[𓊄]] zieh  
 [[𓎁]] 𐎠𐎡𐎫𐎡𐎹 a-i-t-i-y 𐀂𐀍𐀳 i-jo-te  𒄿𒋾 i-ti iti एति éti 𒄿𒄿𒀀𒀜𒋫 i-ya-at-ta ити iti “goes”  
+[[𓄖]] ≈ 𓏘 ≈𓎡 𓆑 𓄿 𓄖 in  𓄖 𓂋 𓂋	run; runner: 	courier; carrier 𓄖 𓂻 𓁐 go
+
 
 𒁺	ĝen gehn gehen "go" 가  
 

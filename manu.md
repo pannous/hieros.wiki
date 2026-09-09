@@ -9,6 +9,7 @@
 
 𓈖 𓅓 𓂝 | (int.) who ?, what ? | 𒀀𒈾 ana…ma? nam.who? nämlich? mnwo?  vs	 nwer? nur@Basque  
 
+𓂣 manu in 𓌨 𓂋 𓂢 𓃃 𓇼 | Decan | Xry rmn sAH (noun)
 
 𒈨𒀀 𒅗 𒅎𒈨 me-a.zu im-me "Where are you?" jammer
 

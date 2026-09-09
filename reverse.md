@@ -349,3 +349,5 @@ enna  𒎎𒂗  NA.EN   𒉌𒌓𒂗  ennakku
 𒋢𒌒𒁉 su-ub-be2  basiō baiser "bussy, kiss" reverse
 
 𒁖 𒅆 dagsi •daggi > σάγμα segli sarġ седло saddle 𒅆𒁖 si.dagᵃˡ
+
+𒆳 mat  "land" 𓇾 𓈋  𓈉 אֲדָמָה adamá [[reverse]]

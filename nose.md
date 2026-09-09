@@ -2,6 +2,8 @@
 
 𓂊 𓂉  nose ⇔ Venus 𒈹 “face” MUŠ  
 
+𓂉 𓏏 𓏤 	nostril
+
 [[𓂉]] raš Rüssel Riech- aroma @ 𓃟 ⇔ smell sense  
 
 𓈙 𓂋 𓏏 𓂉 𓄹 srout ∼ snout ϣⲁⲛⲧ- šant  

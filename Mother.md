@@ -80,3 +80,5 @@ Braut, Birthe > ᵇIrthe :
 ⲙⲟⲛⲓ  
 
 𒀭𒈠𒈠 "Mama" goddess vs 𒈠 µBA in 𒀭𒍝𒈠𒈠 Zababa !  
+
+𒆳 mat mount 𒈣𒁴 ma-tim matim matᵘᵐ "land"   みちﾟゃ mica  ܐܕܡܬܐ ʾdmtʾ demeter [[mother]] earth

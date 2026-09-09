@@ -11,6 +11,8 @@
 
 𔕡 haₓ  
 
+𓈍 𓏭 𓏏	ḫꜥy.t Hütte hut house
+
 𒀀 HA < Hof < h₂ep < 𓎛 𓃀 𓃀 𓈅 𓈗 in [[house]] 𒀀 e4 𒂍 e₂ 𒂷 ĝa₂ 𒀀 hamû home  
 
 𓉔 habitat ⇔ habit 𓉔 𓊪 𓏛 custom @ casa  

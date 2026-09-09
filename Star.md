@@ -1,6 +1,7 @@
-𒀭 𓇼 𓇻 𓇽 󴁾 󴁿 󴂀 󴂁 󴂂 󴂃 󴂄 󴂅 󴂆 󴂇 󴃯 󴃰 󴃱 󴃲 󴃳 󴃴  𜊈
+𒀭 𓇼 𓇻 𓇽 󴁾 󴁿 󴂀 󴂁 󴂂 󴂃 󴂄 󴂅 󴂆 󴂇 󴃯 󴃰 󴃱 󴃲 󴃳 󴃴  𜊈 𒀯 𒀮 𒀭
 𒌒 𛹱 ⛥ 𒪜 𒣊 ＊ ★ ☆ ✶ ✦ ✧ ✷ ✪ ⭐ **
 
+𓆼 𓋴 𓎰 | stars | Gestirn •koιsιba ≈ •kogäba ≈ kokäb
 𓋴 𓃀 𓇼 𓏤  sb < •ˢgabu < kakkabu ኮከብ kokäb
 𓋴 𓃀 𓇼 𓏤   per aspera ad astra
 [𓅆](𓅆)  

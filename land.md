@@ -24,3 +24,8 @@ There are four words for 'land':
 𓂧 𓈖 𓇋 𓇋 𓏏 𓍼 𓏤 | land-register |  
 
 𒈗 𒆳𒆳𒊏𒁲 lugal kur-kur-ra-ke4  king of all the lands
+
+𒆳 mat mount 𒈣𒁴 ma-tim matim matᵘᵐ "land"  أَرْض  ᵐᵃʔarḍ  ארץ erets  𐎀𐎗𐎕 ảrṣ [[earth]]ˢ ardhi Erde
+𒆳 mat მიწა mic̣a ხმელეთი xmeleti "land"
+𒆳 mat אֲדָמָה adamá 
+𒆳 mat 뭍 mut manta (too far)

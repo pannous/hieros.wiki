@@ -110,3 +110,7 @@ Vega eye of Eagle(≈Swan) polar star 12000 BC!
 
 𒄿𒉈 i-bi2 eye, face, front (Emesal)  
 𒄿𒉈 i-bi2 frequent auxiliary in lament_of_ur.con "for, before, over from, off to" ? (Emesal)  
+
+𓄔 𓅓 𓁹 maskara, (eye) make-up
+
+𓄛 𓍿 𓋔 𓍶 𓍶	blind in both eyes

@@ -3,6 +3,9 @@
 
 [[Amen]]  
 
+𓂋 𓇋 𓏏 𓃹 𓅓 𓌾	right side
+𓂋 𓇋 𓏏 𓇐 𓎛 𓌾	left side
+
 ⲣⲉϥϭⲓ- right-  
 ⲣⲉϥϭ- rider  
 ⲣⲉϥϫⲉ- Rede  
@@ -88,3 +91,8 @@ Benjamin ⇔ Amun
 
 𒌑 𒊌𒌨𒍝𒊒  uʳuk-tas-za-ru 
 𒌑𒊌𒌨𒍝𒊒  erect, set right, set in order
+
+𓂋 𓐍 𓏏 𓂡	to wash (clothes)
+𓂋 𓐍 𓏏 𓏛 𓏥	list; amount
+𓂋 𓐍 𓏭 𓏏	amount; common folk; humankind; subjects (of the king)
+𓂋 𓐍 𓐍 𓇋	well-known; famous <> reckon

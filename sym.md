@@ -34,4 +34,5 @@ Malay: bersama, sama-sama "together"
 𓊃 𓌳 𓈖 | establish, make firm | smn سَمَّنَ sammana "to fatten/firm up" 
 𓋴 𓅓 𓈖 | establish, make firm | #smn | אָמַן ʾāman "to be firm, faithful" > amen; Ar. أَمِنَ ʾamina "to besafe"; Akk. emēnu 
 
+𒀭 AᴹN in 𒉛 = 𒊺𒀀𒀭 š.a.aᵐn ≈ šam₂ sam₂  "sum, price" <> zusammen
 

@@ -5,6 +5,8 @@
 
 Decans on [diagonal star tables](https://aea.physics.mcmaster.ca/index.php/en/database/diagonal-star-tables)  
 
+𓌨 𓂋 𓂢 𓃃 𓇼 | a Decan | Xry rmn sAH (noun)
+
 # 36 [[decan]]s = 3 · 12 [[zodiac]] [[𒀯]]
 36 decans à 10 tens 天 ≈ [[day]]s or  
 10 months à 36 days  
@@ -87,7 +89,7 @@ Decans gave way to a lunar division of 27 or 28 lunar stations, also known as ma
 1 𓁶𓊪𓂝 𓎡𓈖𓅓𓏏 Tepy-à Kenmet “Preceder of Kenmet” (the one before the Cow)  
 2 𓎡𓈖𓅓𓏏 Kenmet “The Cow” (a cow-shaped constellation) gnumata?  
 3 𓌨𓂋 󳺹𓈖 𓎡𓈖𓅓𓏏  Khery-ḥep Kenmet “Under the hind part of the Cow”  
-4 𓄂𓏏𓏤 𓍒𓂝𓏏 Ḥat Ḏȝt (Hat Djat) “Front/Beginning of the Djat” (possibly crane) 𓍑 𓏏 𓊌 𓅭  
+4 𓄂𓏏𓏤 𓍒𓂝𓏏 Ḥat Ḏȝt (Hat Djat) “Front/Beginning of the Djat” (possibly crane) 𓍑 𓂝 𓏏 𓊌 𓅭  
 5 𓄖𓄹𓄹 𓍒𓂝𓏏 Pehuy Ḏȝt (Pəḥwy Djat) “End of the Djat” (rear of the crane) tojë gruda:  
 6 𓍿𓌳𓏏 𓁷𓂋𓏏 Tēmāt Ḥeret (Temat Heret) “Upper Wing” (perhaps the upper wing of the crane)  
 7 𓍿𓌳𓏏 𓌨𓂋𓏏 Tēmāt Ḫeret (Temat Kheret) “Lower Wing” (the lower wing of that bird) 𓆃  

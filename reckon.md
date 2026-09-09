@@ -10,8 +10,13 @@
 
 𓁹 𓂋 ראה ra'á رَأَى raʾā "łook" reckon  
 
+𓂋 𓐍 𓐍 𓇋	well-known; famous 
 
-# Heurekamun  
+𓂝 𓂋 𓈎 𓏲 𓍼	to know; to be wise
+
+𓂝 𓂋 𓈎 𓏲 𓍼 𓇳	last day <> archae
+
+# Heurekamun
 …  the knowledgeable of the herdsman reciting the boat song of water:  
 𓎛 𓍛 𓊃 𓅱 𓊛 𓈗 chanson hamar 𓊛 𓈗 ⇔ [[Haraham]] ⇔ 𓍛 ḥm 𓍛 kómer כֹּמֶר 'priest'  
 

@@ -12,6 +12,8 @@
 
 [[𓊍]] מדרגה  [[ma]]dregá ⇔ [[drag]] [[trag]] track strecke κλίμακα klímaka climb  
 
+𓂝 𓂋 𓈐 𓊎	stairs; steps; stairway <> arch?
+
 𒄑𒅇𒀸𒆪	ĝeš u₃-AŠ.KUˡ	uAŠKUˡ escalièr escalera scale σκάλα skála ⇔ scandō ascend descend  
 𒄑𒅇𒀸𒆪	ĝeš-u₃-AŠ.KUʳ case-askur staircase सीढ़ी sīṛhī as-daraj دَرَج  
 

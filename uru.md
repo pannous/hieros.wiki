@@ -4,6 +4,14 @@
 
 𒪮 •urne 𒔍 ≈ 𒌷 URUⁿ in 𒌺 𒍀
 
+𓊖 UR < Uhr < ὥρα hṓra hour 𒄯  < cour [[kar]] 𒆳𜐩𒆠𔗜 𐘾 𐀏 𑁣 𔕆 𔕈 𔕇 𐀤 𐘿 𐊨 ʘ Ⱆ  🕐 ġēar  giờ  > 𒃼 gir >  Jahr *yóh₁r̥ year ir 𓂻
+🕐 🕑 🕒 🕓 🕔 🕕 🕖 🕗 🕘 🕙 🕚 🕛 🕜 🕝 🕞 🕟 🕠 🕡 🕢 🕣 🕤 🕥 🕦 🕧 🕰   ⏰ ⏲
+
+ڪَلاڪُ kalāku clock cycle
+
+𒌷 UR 𓊨 ≈ 𒋀𒀕𒆠 саат saat ሰአት (säʾät), ሰዓት (säʿat)  سَاعَة (ar) f (sāʕa)
+
+
 [[𒍏]] URUDˢ Erz  
 
 𓏌𓅱  

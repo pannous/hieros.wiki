@@ -5,6 +5,8 @@ MURGU 𒈱𒋞 ⇔ मार्ग mārga (road) [march] δρόμος drómos �
 
 𓅖 𓈙 𓂝 𓂻 | march | maschieren  
 
+𓀎	march ≈ 𓀎 𓂋 𓄫	 myrrh ≈ army
+
 𓈝 𓅓 𓂻 ≈  
 𓈙 𓅓 | go, walk | šm | Skt. चमति camati "to move" ⇔ swim  
 𓊃 𓅓 | go | Lat. sēmita "path"; PIE *sent-* "to head for"; senden "to send"  
@@ -93,3 +95,5 @@ or a commander of the army [will rule/march] over Byblos
 𒌑𒈠𒄭𒅕 ú-ma-ḫi-ir a'maschier "send" (march army)  
 
 𓐍 𓈖 𓌰 𓅓 𓋴 𓁒 𓀀 | friend | con-ⲙⲉⲧϣⲫⲏⲣ मित्रं mitraṁ friend  
+
+𓄔 𓏏 𓏤 𓄻	gait <> [[march]]

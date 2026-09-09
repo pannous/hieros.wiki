@@ -1,6 +1,8 @@
-# guerre  
+# guerre
 
 𒉽 KUR₂ (Kreuz/cross/guerre) ⚔ 𒄈 [GÍR](GER)  
+
+𓌜 𓐍 𓄿 war, fight 战斗
 
 𓋴 𓂋 𓃱 𓀁 𓂚 𓀜 | challenge to battle | guerre ≈ giraffe ≈ anGriff  
 
@@ -78,7 +80,7 @@ akar  ¿   gear "util"
 
 𓄤 𓆑 𓂋 𓀀 𓏥 | young men (of army), recruits | g̃e.vīra vir war man, hero, warrior ⇔ new nvictory  
 
-# guerre & gram  
+# guerre & gram
 𓈍 𓂝 𓏲 𓆱 𓏥 | weapons, arms | 𓂝 𓏲 arms!  
 
 𓈍 𓂝 𓂋 𓂡 | rage | •curiva ≈ zuřivost  
