@@ -151,6 +151,4 @@ beloved servant <> [[heart]]
 𒈪𒄀𒅕 mi-ği-ir mi'ir  𓌸 𓂋  
 𒈪𒄀𒅕 miᵃgi-ir "darling"  <> نازدار ᵐnazdar 𓁹
 
-𒈾𒊏𒄠 ᵐna-ra-am
-
 

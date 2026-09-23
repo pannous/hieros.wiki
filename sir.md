@@ -69,10 +69,10 @@
 𓊃 𓏤  sir: man (𓊃 [common](common)er > human )  
 
 
-# 𓅭𓇳  
+# 𓅭𓇳
 𒇽𒋗𒌓𒊕 | ˢEunuch | ⲥⲓⲟⲩⲣ siour סָרִיס sarís 𒌓 / ☼ / 𓅭𓇳 sir zar !? (  𒋗𒌓 cheiro/sū́ra/सूर )  
 
-# sir syrer  
+# sir syrer
 𓋴 𓇋 𓎛 𓃶 < 𒃻𒄣𒋾 šá-qu-ti šáquti "high"  
 𓋴 𓇋 𓎛 𓃶 | exalted | 𒍢𒊏𒀀𒋾 ṣi-ra-a-ti  
 
@@ -139,3 +139,6 @@
 𓎛 𓁷 𓂋 𓈐 | (adj.) distant | შორეული šoreuli < shair sir < √dura  -''-  +++  
 
 𒋗𒉾 šuʳpeš 𒋗𒉾 manu-peš [[sir]]-peš fisherman  
+
+
+𒐼𒀭𒄖𒌑 sha-an-gu-u2 sanct "saint, priest"   (𒍢𒊒 ṣi-ru  shining, exalted)

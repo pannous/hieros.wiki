@@ -10,6 +10,8 @@
 𓀁 क qui [[que]] ki  
 𓀁 𓏌𓎡𓍢  
 
+𓏌 ≈ 𒈾 in 𒀀𒈾𒆪  mû-na ᶥku / 𒀀𒈾𒆪 a-maᶥku "I am" 
+
 -𜑐 suffix -ich 𔕙 -ḫ [[ego]] I! :  
 -𜎗 suffix -X like Asterix≈/Asterich/!  
 
@@ -79,3 +81,4 @@ Köner "He, king"
 
 𒆠𒀀𒄠 ki-a-am  
 𒆠𒀀𒄠 "even I"  (G!)  
+

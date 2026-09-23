@@ -31,6 +31,7 @@ Fonts: oracle `fonts/oracle_bone_script_F5000.ttf`, seal `fonts/seal-scripts/kai
 | 出 | chū | 󵄿 | 𾆛 | U+F513F | U+3E19B | ✓ | go out, send out; stand; produce |
 | 可 | kě | 󵅿 | 𽷥 | U+F517F | U+3DDE5 | ✓ | may, can, -able; possibly |
 | 子 | zǐ | 󵈒 | 𿮰 | U+F5212 | U+3FBB0 | ✓ | offspring, child; fruit, seed of; first  |
+| 子 | zǐ | 󵉠 | 𿮰 | U+F5260 | U+3FBB0 | ✓ | offspring, child; fruit, seed of; first  |
 | 下 | xià | 󵃖 | 𽀑 | U+F50D6 | U+3D011 | ✓ | under, underneath, below; down; inferior |
 | 用 | yòng | 󵎷 | 𽥯 | U+F53B7 | U+3D96F | ✓ | use, employ, apply, operate; use |
 | 行 | xíng | 󵒎 | 𽖣 | U+F548E | U+3D5A3 | ✓ | go; walk; move, travel; circulate; Kangx |

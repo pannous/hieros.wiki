@@ -23,7 +23,7 @@ Before the rise of the [Brotherhood of Copper Kings](home), the early farmers sp
 
 [[https://en.wikipedia.org/wiki/Timeline_of_historic_inventions]]  
 
-[[Inventions]] of the [[neolithic]] Following [[Paleolithic inventions]] (omitting the [[Mesolithic]])  
+[[Inventions]] of the [[neolithic]] Following [[Paleolithic-inventions]] (omitting the [[Mesolithic]])  
 
 some people ate starchy plants more than 100,000 years ago.  Eating roots, tubers and grains might have initialized the upper paleolithic.  
 humans have more copies of the gene that produces enzymes to digest starch than do any of our primate relatives. “Humans have up to 20 copies, and chimpanzees have 2,” plants were popular among Neanderthals too. humans were cooking and eating carbs almost as soon as they could light fires.  
@@ -64,6 +64,7 @@ polished granite and alabaster jars before pottery
 There was considerable overlap between the development status as even today there are hunter gatherer societies.  
 The following list gives estimates of carbon dating, the true inventions might have pre-occurred centuries or millennia before, especially when forming a continuum with preceding Proto technologies:  
 
+## Boats
 * 800.000 ? Rafts using bamboo, logs or reeds see [[boat]]s  
 * 170 kya cooked starchy rizomes (root tubers) Science 3.1.2020 367/6473/p.87 South Africa!
 * ∼ 12,000 ya ? Dugout canoes require more advanced tools, like axes, adzes and chisels, initially made from flint  
@@ -115,10 +116,10 @@ Also see late [[paleolithic-inventions]]
 * ? Ka: bead shells perforated  Aurignacian
 
 ![tally sticks](https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Flickr_-_Wikimedia_France_-_PRE.2009.0.250.1.jpg/1280px-Flickr_-_Wikimedia_France_-_PRE.2009.0.250.1.jpg)
-
-* ? Ka: continental industies: 
+* ? Ka: continental industies also see late [[paleolithic-inventions]] :
 * 250-50 ka Levallois Africa+Eurasia 
 * 160-40 ka Mousterian Neanderthal Eurasia AND Homo in Africa 
+* ~50 kya a ~6 mm, three-ply piece of string (made by Neanderthals?) at Abri du Maras, France.
 * 43-26 ka Aurignacian Cro-Magnon C1a C1b K2a = Human Eurasia!   
 * 43-26 ka Aurignacian bone or antler points with groves
 * 43-26 ka Aurignacian spear throwers or shaft wrenches
@@ -128,7 +129,7 @@ Also see late [[paleolithic-inventions]]
 * 33-22 ka Gravettian semi-subterranean or rounded dwellings, arranged in small "villages"
 * 33-22 ka Gravettian mobile(!) and complex hunting: 
 * 33-22 ka Gravettian **awls and barbs**
-* 33-22 ka Gravettian strategic hunting valleys
+* 33-22 ka Gravettian strategic hunting valleys => later kites
 * 33-22 ka Gravettian meaty diet 20–30% fish, shellfish, seals on coasts
 * 33-22 ka Gravettian **woven nets**  hares and foxes captured with nets
 * 33-22 ka Gravettian woven textiles, bags, mats OR basketry 27-25 ka likely loom?

@@ -83,6 +83,9 @@ Distinctively human:
 450 kya - 500 kya: Woodworking **construction** in Zambia by Homo heidelbergensis  
 400 kya: **Pigments** in Zambia by Homo heidelbergensis  
 400 kya - 300 kya: **Spears** in Germany likely by Homo Heidelbergensis  
+~300 kya The Schöningen site in Germany preserves exceptionally sophisticated wooden spears
+~250 kya indirect evidence of fiber use: wear/markings on stone tools from France possible traces of hafting with cord.
+~50 kya a ~6 mm, three-ply piece of string (made by Neanderthals?) at Abri du Maras, France.
 
 Middle Paleolithic  
 
