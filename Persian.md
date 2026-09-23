@@ -4,6 +4,8 @@
 
 𒈥𒄩𒅆𒆠 Mar-ḫa-ši Marhasi Waraḫše Parhasi Barhasi Parhasi 𒁀𒊏𒄴𒋧𒆠 pa2-ra-ah-shum2-ki Parahshum  
 
+Middle Persian orthography convention is perverted:  𐭠𐭭𐭡𐭫 = amber not "ʾnbl" /ambar/
+
 A	𐎠	Ar E O ø	𐎠∼ω phair  
 U	𐎢	O U	Ur!	עֵ < Q Kur 𐎓𐎠 𐎓𐎨!  
 I	𐎡	I Y EE 𓇌 	𐎹I Y 𐎡 IN!!!  
