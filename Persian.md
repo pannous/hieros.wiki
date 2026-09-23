@@ -14,7 +14,7 @@ C	𐎨	C/K	𐎣	⇔ Cur 𐎢
 DA	𐎭	D Δ δ z	𐎭δ 𐏁sh 𐏀z DopPel 𐎭 ndh δade 𐎕𐎏	sade  
 DI	𐎮	*aD* *ot* rot drei/di 3/2  
 DU	𐎯	DU *?*	sδu cδu  
-EI	𐎡	EE I	Fei 𓇌 ⇔ 𐎱 𐎛 𐎡bi*2*  
+EI	𐎡	EE I	Fei 𓇌 ⇔ 𐎱 𐎛 𐎡bi*2*  w
 FA	𐎳	F / PH	𓇌 voy 𐎓𐎓 veye  
 GA	𐎥	G	𐎓 auG  
 GU	𐎦	Ghu š X	𐎓 voyG?  
