@@ -35,5 +35,7 @@ from ἐλεέω eleéō, “to have pity, to be merciful” PSM
 
 https://en.wiktionary.org/wiki/all#Translations  
 
-# ma.all  
+# ma.all
 𒂷 mal ≈𒈠 ma ≈ 𒋛 	 𒈠𒀠 ma-al mal malen! "fill, complete" ⇔ paint ∊ pan  
+
+𓊪 pan 󵄽凡 fán all

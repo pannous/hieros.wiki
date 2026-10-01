@@ -3,6 +3,8 @@
 
 𒀯 šun₂ "shine"  
 
+昌	chāng sunlight, shine => schön!
+
 𔗵 sù shine ⇔ 𔗆 sa ☉ sun @ Luwian 𔘷 𔗇 𔗛 𓇶  
 
 φαίνω phaínō piiun  piː-un ∼ piːh-un bái 白 [[white]]  

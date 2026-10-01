@@ -1,6 +1,6 @@
 [[𓇋]] afā  
 [[𓇋]] abzzir, a feather  
-[[𓇋]] feather 𒁁𒋻 pattar [[𓆄]] pter  
+[[𓇋]] feather 𒁁𒋻 pattar [[𓆄]] pter 皮	pí 
 [[𓇋]] πτερόν pterón [[𓆃]] базыр bazyr  
 
 𒉺 ptar 𓇋 f feather π.t: 

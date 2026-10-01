@@ -84,6 +84,7 @@
 𒀯 šun₂ "shine" 🟡  
 __ šér, šír to shine brightly (cf., sír) (Akkadian loan from šaraapu(m) , 'to burn').  
 景	jǐng  
+昌	chāng sunlight, shine => schön!
 
 𒊺𒊑𒅗 še-ri-zu šerizu sahra sun  
 𒊺𒊑𒅗 brilliance  

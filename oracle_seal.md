@@ -99,7 +99,7 @@ Fonts: oracle `fonts/oracle_bone_script_F5000.ttf`, seal `fonts/seal-scripts/kai
 | 量 | liàng | 󵓩 | 𾞪 | U+F54E9 | U+3E7AA | ✓ | measure, quantity, capacity |
 | 再 | zài | 󵄳 | 𽭏 | U+F5133 | U+3DB4F | ✓ | again, twice, re- |
 | 建 | jiàn | 󵉸 | 𽖠 | U+F5278 | U+3D5A0 | ✓ | build, establish, erect, found |
-| 必 | bì | 󵀨 | 𽌭 | U+F5028 | U+3D32D | ✓ | surely, most certainly; must |
+| 必 | bì | 󵀨? | 𽌭 | U+F5028 | U+3D32D | ✓ | surely, most certainly; must |
 | 市 | shì | 󵉣 | 𽼲 | U+F5263 | U+3DF32 | ✓ | market, fair; city, town; trade |
 | 直 | zhí | 󵏢 | 𿖋 | U+F53E2 | U+3F58B | ✓ | straight, erect, vertical |
 | 山 | shān | 󵉒 | 𾩚 | U+F5252 | U+3EA5A | ✓ | mountain, hill, peak |
@@ -142,12 +142,12 @@ Fonts: oracle `fonts/oracle_bone_script_F5000.ttf`, seal `fonts/seal-scripts/kai
 | 九 | jiǔ | 󵃩 | 𿭽 | U+F50E9 | U+3FB7D | ✓ | nine |
 | 企 | qǐ | 󵄃 | 𾙴 | U+F5103 | U+3E674 | ✓ | plan a project; stand on tiptoe |
 | 八 | bā | 󵄨 | 𽌣 | U+F5128 | U+3D323 | ✓ | eight; all around, all sides |
+| 六 | liù | 󵄪 | 𿭻 | U+F512A | U+3FB7B | ✓ | number six |
 | 包 | bāo | 󵀣 | 𾨮 | U+F5023 | U+3EA2E | ✓ | wrap, pack, bundle; package |
 | 委 | wěi | 󵇵 | 𿒴 | U+F51F5 | U+3F4B4 | ✓ | appoint, send, commission |
 | 易 | yì | 󵋛 | 𾮠 | U+F52DB | U+3EBA0 | ✓ | change; easy |
 | 曾 | céng | 󵋫 | 𽌦 | U+F52EB | U+3D326 | ✓ | already; sign of past |
 | 念 | niàn | 󵊚 | 𾸻 | U+F529A | U+3EE3B | ✓ | think of, recall, study |
-| 六 | liù | 󵄪 | 𿭻 | U+F512A | U+3FB7B | ✓ | number six |
 | 引 | yǐn | 󵉽 | 𿗬 | U+F527D | U+3F5EC | ✓ | to pull, draw out, attract; to stretch |
 | 突 | tū | 󵐐 | 𾔩 | U+F5410 | U+3E529 | ✓ | suddenly, abruptly, unexpectedly |
 | 周 | zhōu | 󵆔 | 𽏠 | U+F5194 | U+3D3E0 | ✓ | Zhou dynasty; circumference |

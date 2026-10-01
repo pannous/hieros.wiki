@@ -48,7 +48,7 @@ dj
 𓌸 HOEb אהוב aHab  أحب Heb = hope Hebel הplough …  (? haplóos)  
 𓌸 Hieb L'ieb [𓄣](𓄣) אהוב love [[𒇷]][[𒅁]][[𒁉]] libi 🤍 ⇔ Leib  
 𓌸 mur ⇔ [𓏠](𓏠)mourn ment mind [𓄣](𓄣) mHeart  
-𓌸 mur > naram 𒈾𒊏𒄠 ᵐna-ra-am 
+𓌸 mur > naram 𒈾 𒊏𒄠 ᵐna-ra-am 
 𓌸 mord 𓌸 𓂋 𓂋 𓇋 𓇋 𓏏 𓆊 𓏥 Mörder [[𓏱]]  
 𓌸𓂋𓇫 myrrh wood 𓌸 𓇋 𓇋 𓆱 木 mù  
 𓌸𓂋 mari [[𒄩]] [[𒈨]][[𒊑]][[𒄿]] [[𒊭]] her mari.ša (her married husband)  

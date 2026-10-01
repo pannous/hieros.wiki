@@ -14,3 +14,5 @@
 𓎆 ≈ [[day]]n in 𓂋𓎆𓎆𓎆 = 1/30 = one day  
 
 30 תלתין tlāthīn tlāth.īn / tra.teen reanalysis  
+
+中 ≈ 十 in 󵅻 ≈ 古
