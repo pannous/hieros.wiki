@@ -11,13 +11,13 @@ great < gravitu < 𒆏 𒌅 kab-tu [[capital]] ⇔ [[super]]™  ma.great => mac
 
 𒆸 gur4 𒅗 gur14 𒉌	 gur₁₃ grave, great "thick; big"	#ebû;rabû;kabru  𒃻𒆸 plentiful 𓋴𓂋𓃱  
 
-[Adjectives](Adjectives) via suffix **-dy** gaudy 𒃲𒁲 galdi [[great]](ly) #tizqāru •qāru.tiz  
+[[Adjectives]] via suffix **-dy** gaudy 𒃲𒁲 galdi [[great]](ly) #tizqāru •qāru.tiz  
 
 𒍢 •Ǵ in 𒍢𒊏𒀀𒋾 żi-ra-a-ti great 𓋴 𓂋 𓃱 ǧravit •ğrabit 𓐍 𓊪 𓈙 𓄗 •krapus  
 
-[𓈎](𓈎)𓄿𓅱[𓀠](𓀠)  
-[𓅨](𓅨)  
-𓋴𓂋[𓃱](𓃱)  
+[[𓈎]]𓄿𓅱[[𓀠]]  
+[[𓅨]]  
+𓋴𓂋[[𓃱]]  
 
 𒄊 GÌR™ 𒀴 ᵍÌR mighty 𒀴 ≈ 𒈮 ≈ 𓍊  
 
@@ -50,7 +50,7 @@ great < gravitu < 𒆏 𒌅 kab-tu [[capital]] ⇔ [[super]]™  ma.great => mac
 хераб χerab "old", great of age  
 γηραιός gero кәрі kärı ծեր cer garry карт qart qa-ra@Elamite ⇔  كَبير kabīr  
 Hoch an Jahren : كَبِير اَلسِّنّ kabīr as-sinn  
-𓈖𓐍𓐍 | old | ngũru √kũrũ kulukulu @ Bantu  
+𓈖[[𓐍]] | old | ngũru √kũrũ kulukulu @ Bantu  
 旧 giū gau6  jiou4 ⇔ [[year]]ed  
 
 # great ≈ Kröte ≈ Krösos

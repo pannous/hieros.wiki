@@ -1,4 +1,4 @@
-# Ashur Assur ⇔ [[Shar]] & 𒀭𒅖𒋻 iš-tar Ishtar  
+# Ashur Assur ⇔ [[Shar]] & 𒀭𒅖𒋻 iš-tar Ishtar
 
 𒀭 ≈ 𒐀𒁹  
 𒀭𒊹 ≈ 𒐀𒁹𒎗 Aššur 𒎗  
@@ -12,10 +12,10 @@
 
 𒀸𒋩𒆠 Aššūr “Assur” 𒋩 𒀸𒃻 𒀸𒐼  𒐀𒐼 𒐀𒃻  
 
-# 𓂀  
+# 𓂀
 𐘱𐘞   JA-SA Yasser Yasir 𐘇𐘞𐘞𐘴𐙱 A-SA-SA-RA Ashur 𓂀 Osiris 𓁹 𓊩 because of 𐘱 eye 'secret, bound'  
 
-# Syria Assyria  
+# Syria Assyria
 Subartu Azuḥinum  
 Subaria Assurinum  
 
@@ -58,8 +58,8 @@ Subaria Assurinum
 
 𓇑 𓇓 𓇔 𒐼 𒀸𒐼 𒃻 𒋩 𒉻 šar Ašur [[Ashur]] 𒀸𒃻 aš.šá® 𒃻 GAR  [[𓆰]] [[grass]] 𒊸 SHAR 𒊺 SHE 𒉻 ŠUK  
 
-[𓆼](𓆼) thazar 1000 >  هزار hezâr हज़ार hazār [[taur]]  
-[𓆼](𓆼) thazar > հազար   hazar > azar > [[Ashur]]  𒀭 𒋩 𒀸𒃻 𒀸𒐼  as+ur 𒀸𓃾 << 𒐀𒐼 𒐀𒃻  
+[[𓆼]] thazar 1000 >  هزار hezâr हज़ार hazār [[taur]]  
+[[𓆼]] thazar > հազար   hazar > azar > [[Ashur]]  𒀭 𒋩 𒀸𒃻 𒀸𒐼  as+ur 𒀸𓃾 << 𒐀𒐼 𒐀𒃻  
 
 𒀾𒋗𒊏𒅀 Aššūrāyu Ἀσσυρία Assuría Assyria  
 
@@ -69,8 +69,8 @@ Subaria Assurinum
 [[𓅆]]  Horus ⇔ Ashurᵘˢ  
 [[𓇳]] اَلسَّاعَة Assura Ashur Ašur Aššur Assyr Sarah  
 𓇯 𐌀𐌉𐌈𐌕𐌓𐌀 𓄿 𓊃 𓂋 𓏏 𓇯 aiθtra† ether™ 𓄿 𓊃 𓂋 𓏏 𓇯  Azurit => [[Ashur]] : heaven, sky ⇔ Istra 𓊨 𓏏 [[𓁐]] 𓅆  
-𓇯 air < āēr ἀήρ aḗr ουρανός ouranós ⇔  αὔρᾱ aúrā aurōra ⇔ früh πρωΐ prōḯ [[proto]] [𓊪](𓊪)[𓏏](𓏏)𓇯𓀭  
-𓇯 air, the word for air is often simply written as Air [𓄿](𓄿)  
+𓇯 air < āēr ἀήρ aḗr ουρανός ouranós ⇔  αὔρᾱ aúrā aurōra ⇔ früh πρωΐ prōḯ [[proto]] [[𓊪]][[𓏏]]𓇯𓀭  
+𓇯 air, the word for air is often simply written as Air [[𓄿]]  
 
 𓇯 : 𓄿 𓊃 𓂋 𓏏 𓇯 𐌀𐌉𐌈𐌕𐌓𐌀 aiθtra† ether™  (turned earth:)  
 󴃙 :  𓄿 𓎡 𓂋  Aker (divinity) , the earth, earth-gods | Acker +++++ AGRO agrar  

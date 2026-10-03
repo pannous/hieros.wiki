@@ -1,12 +1,12 @@
 [[𓄫]] ϣⲓⲁⲓ (šiai)  
-[[𓀠]]𓀠 երկար   jɛɾkɑɾ ∼ ϣⲓⲁⲓ [𓅨](𓅨)  
+[[𓀠]]𓀠 երկար   jɛɾkɑɾ ∼ ϣⲓⲁⲓ [[𓅨]]  
 [[𓃡]] dogo @ Hausa ⇔ 𓎝 𓎛 𓏜 [[dura]]  
 [[𒌨]][[𒌆]] TÚG ∼ dog 𓃡 ⇔ 犬 ∼ [[大]] da.ge ∼ дилги dilgi тӱлгӱ tülgü 太丈 tilkü [[𓃥]] tollkühn Tollwut  
 [[大]] dar dheer dagger ⇔ Dach  
 
 [[𒁍]] SÍR™ 𓋴𓂋𓏮𓃱 길이 giri™ "great" long  
 
-# dura  
+# dura
 𒁍𒁕 SÍR.DAʳ #ᵈaraku ⇔ [[dura]]  
 درازا derâzâ দৈর্ঘ্য doirggh délka درێژایی drêjayî dirêjahî dirêjî dirêjatî "long"  
 
@@ -22,7 +22,7 @@
 
 طول tul [[tall]] długość длина́ dliná ⇔ délka [[dura]] delonge  
 
-# [[mega]] [[much]] vs micro  
+# [[mega]] [[much]] vs micro
 μήκος míkos "long"  
 μῆκος mêkos "long"  
 

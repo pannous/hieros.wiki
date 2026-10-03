@@ -17,7 +17,7 @@
 
 𒈠𒌅 ma-tu matu mat  Semitic root for land [[𒆳]] …  
 
-[𓈝](𓈝)𓅓𓏏𓂻 march (der Marsch)  
+[[𓈝]]𓅓𓏏𓂻 march (der Marsch)  
 
 
 𓌻 𓂋 𓇋 𓇋 𓈅 𓏏 𓏤 | bank, shore | √Mare 𓈗 물가 mulga  

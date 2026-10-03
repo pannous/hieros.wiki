@@ -14,7 +14,7 @@
 𓇿 𓏏 𓐮 𓇿 𓈉 | Ethiopia | Αἰθιοπία Aithiopía Αἰθίοψ Aithíops  αἴθω aíthō “I burn” ὤψ ṓps “face” folk etymology  
 
 𓉻 𓂝 𓄿 𓅱 𓏜 | greatly | ⇔ [[𓅜]] 𓐍 𓏛 ἀρχή arkhḗ …archy 𐀀-𐀐-𐀄	a-ke-u (authority, [[power]] [[𓅢]]) κρατία kratía  
-𓉻 𓂝 𓄿 𓏜 | greatness | [𓆈](𓆈)  exa, menga, poly, plenty, much, rich, senior 𓏠 ⲙⲏϣ  
+𓉻 𓂝 𓄿 𓏜 | greatness | [[𓆈]]  exa, menga, poly, plenty, much, rich, senior 𓏠 ⲙⲏϣ  
 𓉻 𓂝 𓄿 𓏜 | greatness |  ἄριστος áristos, “best” ⇔ aristocracy  
 𓉻 𓂝 𓄿 𓄿 | Asiatic | Achaeans , Achaear, airgaier Aegear +++  
 𓉻 𓂝 𓅓 𓌙 𓀏 | Asiatic | asin𓃘 = asian [[Semit]]es  

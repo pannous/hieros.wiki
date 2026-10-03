@@ -1,7 +1,7 @@
 𓄖	#pH back  
 𓄖	#pH finito > ᵠhinter hind end  
 𓄙 re(verse) ر ك س	r-k-s	rücks- reverse +  
-[𓍕](𓍕) 𓄱 backᶥⁿ 𓄰 vagina  
+[[𓍕]] 𓄱 backᶥⁿ 𓄰 vagina  
 [[𓐠]]  [[𓐟]]  букъ  bu͡ʊqʼ back bug : [[bend]]  
 
 𒀀𒂵 bu.ga back "rear" 𒀀𒁀   𒁀 vs 𒊩 !?  

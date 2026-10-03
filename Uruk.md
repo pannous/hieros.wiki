@@ -13,14 +13,14 @@ This picture changed: Already by the Middle Uruk period and continuing into the 
 
 Notably the technological progress of Egypt is more closely linked to [[Elam]] than to Uruk, but it is a close match. Susa and more importantly by a factor of five Anshan and their hinterlands were relatively on eye level with Uruk.  
 
-# [[Ubaid]]  
+# [[Ubaid]]
 
-# [[Eridu]]  
+# [[Eridu]]
 The sacred quarter of Eridu, site of the main monumental structures of the Ubaid period in Lower Mesopotamia, is poorly known for the Uruk period though Uruk Period pottery was found there.  
 
-# Uruk world system  
+# Uruk world system
 
-[𓊖](𓊖) [[𒆠]] enclave quarters  
+[[𓊖]] [[𒆠]] enclave quarters  
 [[𓊕]] town 𐍄𐌿𐌻𐌲𐌹𐌸𐌰 tulgiþa ma[[don]] [[[medina]]  
 [[𓈇]] tawi ظوحي tawahi  
 [[𓊨]] [[𒌷]]  𓊨 𓏏 station  

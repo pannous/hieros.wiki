@@ -1,4 +1,4 @@
-[𓃟](𓃟)  
+[[𓃟]]  
 
 𒂄 𒋚 ŠAH 🐖 🐷 🐽 🜽 ⾗ shǐ "sow"  
 
@@ -21,7 +21,7 @@
 
 𓇓 𓅱 𓏏 𓏮 𓁣 | Seth | •Šwrty / Šwnty  ⇔ swine ⇔ Mercury  
 
-[𓆄](𓆄)[𓅱](𓅱)𓃟 swine ⇔ [[sun]] [[shine]] (rhymes)  
+[[𓆄]][[𓅱]]𓃟 swine ⇔ [[sun]] [[shine]] (rhymes)  
 
 𒈬 MUⁿ mans [[𓂸]] manhood  𓋴𓂸𓏏𓄔 šatti Schwanz (vulgar) ⇔  
 # to sow (seed)

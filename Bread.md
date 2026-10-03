@@ -5,8 +5,8 @@
 𓂋 𓏏 𓎛 𓍕 | blockhouse | rooti sameeye (lit. bread maker)  
 𓂋 𓏏 𓎛 𓏏 𓏮 𓍕 𓀀 | baker | πrot / burot => Brot <= bu.rooti = bread @ Somali  
 
-# dough  
-[𓏏](𓏏)  
+# dough
+[[𓏏]]  
 [[𓏐]]  
 [[𓏑]]  
 [[𓏒]]  
@@ -16,7 +16,7 @@
 𒌑 ≈ 𒋰𒐈𒋰 prado "pasture" 𓇐 𓇏 ☑  
 𒌑 ≈ 𒋰𒐈𒋰 bread  
 
-# wildcard "bread"  
+# wildcard "bread"
 𒀸 aš 𓏏 عيش ʿēš "bread" < հաց hacʿ ⴰⵖⵔⵓⵎ aɣrum  
 𒀸 TA 𓏏 Teig  тамак tamak dough flour bread  
 𒀸 INA ≈ нан نان nan "bread" π.INA pan 𒀸𒀸 aš.INA 𒊺 ; 𒊺𒌁	ašnan; ašnan₂	grain	cereals  

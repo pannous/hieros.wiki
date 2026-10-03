@@ -1,4 +1,4 @@
-[join](join) [and](and) [hyper](hyper) [y](y)psilon  
+[[join]] [[and]] [[hyper]] [[y]]psilon  
 
 𒀜𒁷 ad+din "give" <> add
 

@@ -1413,7 +1413,7 @@ __ ablative does not show number
 𔐣𔖱𔖩𔕷𔗬𔕬 𔐰𔓊𔖩𔓯 his younger brothers  
 
 Adjectives via suffix **-ti** •𐀴 ti 𐘠 TI > 𔓯 I  
-Adjectives via suffix **-y** -[𓇋𓇋](𓇋𓇋) -𓏮  𔓯 I -y {__} -iya fun => funny  -wie -ji -ij -ig -ious -ish 𒍑 uš -US -𐌰𐍃 -id  
+Adjectives via suffix **-y** -[[𓇋𓇋]] -𓏮  𔓯 I -y {__} -iya fun => funny  -wie -ji -ij -ig -ious -ish 𒍑 uš -US -𐌰𐍃 -id  
 Adjectives via suffix **-ia**  [[𓇋𓇋]] -ية faranchia 𔓯 I -y -iya french  
 Adjectives via suffix **-ial** [[𓇋𓇋]] -il(i) -ali genial 𔔹𔓯 𔗲𔓯 𔒗𔓯 ? ⇔  
 Adjectives via suffix **-ful** [[𓇋𓇋]] -ful 𔗷𔗲 𔗷𔔹 woeful 𓅱𓅪𓅨 -voll ⇔ [[faire]] (full paleo value)  

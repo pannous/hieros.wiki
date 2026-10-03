@@ -41,7 +41,7 @@ C	|	𑀝	|	𓍿	|	ṭ	|	𓎀 𐊢 carian D
 ẟ	|	𑀘	|	𓎡	|	c	|	 hieratic ok  
 d	|	𑀠	|	𓆓	|	ḍh	|	𓂞 𓂧 ?  
 Δ	|	𑀕	|	𓎼	|	ɠ	|	  
-E	|	𑀚	|	𓇋	|	j	|	 [ε](ε) [jepsilon](silent)  
+E	|	𑀚	|	𓇋	|	j	|	 [[ε]] [jepsilon](silent)  
 F	|	𑀪	|	𓉐	|	bh	|	Pforte π Pfeiler  
 F	|	𑀊	|	𓆑	|	uu	|	fuvw  
 G	|	𑀖	|	𓐍	|	g	|	 𓎼 ⇔ 𑀳:h  𓎛 𓉔 ?  
@@ -71,7 +71,7 @@ T	|	𑀢𑁄	|	𓏏	|	t	|	𑀢 𑀕 Δ D 𓇮
 v	|	𑀯	|	𓎗	|	v	|	vi VAᵈ	#wD  
 x	|	𑀓	|	𓊖	|	K	|	cross 𑀌 [[𒉽]] 𐀏 KA 𐊨 Q 𑁣 керла 𓐍  
 y	|	𑀛	|	?	|	jh	|	jhpsilon ⇔ 𑀬 y 𓎡?  
-z	|	𑀟	|	𓊨	|	ḍ	|	 st 𑀟𑀺 [𓊍](𓊍) stair 𓊃  
+z	|	𑀟	|	𓊨	|	ḍ	|	 st 𑀟𑀺 [[𓊍]] stair 𓊃  
 
 Strangely there seams to be a second alphabet  
 

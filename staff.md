@@ -1,4 +1,4 @@
-[𓌃](𓌃)  
+[[𓌃]]  
 𓌢 𓏏 𓏤 | flagstaff |  
 𓌃 𓏤 𓆱 | staff, rod | mace  
 𓍘 𓇓 𓅱 𓆱 | staff |  

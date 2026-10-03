@@ -1,4 +1,4 @@
-[𓉶](𓉶)  
+[[𓉶]]  
 𜒔 𓉺 𜑙 𓎨 𜑜 𜑚 𜓒 pu₂  
 
 𒁑 buluĝ ≈ bulun βελόνη belónē "needle"  

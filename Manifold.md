@@ -1,4 +1,4 @@
-[Menge](Menge) [𓏠](𓏠) 𓈖 𓏴 𓏌 ⇔ [Numbers](Numbers)  
+[[Menge]] [[𓏠]] 𓈖 𓏴 𓏌 ⇔ [[Numbers]]  
 
 * Continuum  
 * Cliffs  

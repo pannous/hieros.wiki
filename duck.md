@@ -1,7 +1,7 @@
 𒤤 𒤑 𒛿 𒛽 𒜀 𒛾  DAR drake duck 𒁯  𒄷𒄭
 𓅭 ≠ 𓅬
 𓅿 | (used in offering formula) duck, bird (in general) |  
-[𓅭](𓅭) 󳳐  
+[[𓅭]] 󳳐  
 𓅭 # sa  󳈤 󳘓 󳏤 󳏴  
 𓅭𓇳 son ∼ sun [[𓇳]] 𓅭 шенже šenže  ≈ 𓅬 gen/sen/sin@Persian χήν *źansís* *ǵʰh₂éns* gün=sun
 𓅭𓇳𓏏 sorzu "duck" ≈ soeur "sister, daughter"

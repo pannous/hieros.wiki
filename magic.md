@@ -43,7 +43,7 @@ emeĝarĝarₓ  (|KA×(ME.GAR.GAR.RA)|) Magierer
 𓎛 𓂓 𓏛 𓏪 𓀭 | god of Magic | •Ḫirka ≈ Circe!  
 𓎛 𓂓 𓇋 𓇋 𓏛 𓀭 | magician | Hexer  
 
-[𓎂](𓎂)  
+[[𓎂]]  
 
 
 𒊒𒅆 •spreche 𓂋𓂠 :  𒊒𒅆 … 𒀸 spreche … in ∼ let…be…in, create!  

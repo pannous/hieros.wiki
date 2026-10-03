@@ -40,7 +40,7 @@ END! used at the end of a list to indicate the last item
 
 𓎛𓈖𓂝 ⲛⲉⲙ [[nam]] nimm=mit ↯ ⇔ 𓅓 𓂟 , 𓅓 𓂝 መኑ [[manu]]  
 
-[𓎛](𓎛)[𓈖](𓈖)[𓂝](𓂝) және jäne han ... see жана [CON](CON) megaroot  
+[[𓎛]][[𓈖]][[𓂝]] және jäne han ... see жана [[CON]] megaroot  
 
 It's possible that the familar d/t in and/et comes from a -[[de]] -[[te]] [[tion]] [[𒌅]] tum suffix  
 
@@ -55,26 +55,26 @@ It's possible that the familar d/t in and/et comes from a -[[de]] -[[te]] [[tion
 yeta 也	yě や YA 她 ta 地 de/dì  
 
 
-Words for 'and' are often semantically and (in lists) **phonetically* close** to words for '[with](with)', match, all, also, as well as, equal, yet, end, finish, close, connection, next, together, twin, simmilar.  
+Words for 'and' are often semantically and (in lists) **phonetically* close** to words for '[[with]]', match, all, also, as well as, equal, yet, end, finish, close, connection, next, together, twin, simmilar.  
 
-A E I O U J Y [و](و) אי وە  
-C auch och og hag [con](CON) жана cana ac also च ca  k,q  
-D add އަދި adi + áádóó და da dan denn ⇨ et'too [2](2)  
+A E I O U J Y [[و]] אי وە  
+C auch och og hag [[con]] жана cana ac also च ca  k,q  
+D add އަދި adi + áádóó და da dan denn ⇨ et'too [[2]]  
 E e et 𒀀𒁲 vadi **with** add and 𓎛𓈖𓂝  
-H hen/het/hag/her -𐌿𐌷 -uh 和 hé/hām [𓁷](𓁷) ḥr [𓎛](𓎛)[𓈖](𓈖)[𓂝](𓂝) ḥnꜥ ⇔ और  
+H hen/het/hag/her -𐌿𐌷 -uh 和 hé/hām [[𓁷]] ḥr [[𓎛]][[𓈖]][[𓂝]] ḥnꜥ ⇔ और  
 G ⇨ C  
 I ir y իսկ isk ja yet 就 jiù 𐌾𐌰𐌷 jah және jäne  
 J ⇨ I,Y ja  
 K ⇨ C ⲕⲉ ⲕⲁⲓ ⲕⲉⲧⲓⲍⲉ ⲕⲁⲓⲧⲟⲓ ⲕⲁⲓⲥⲓ ⲕⲱⲥ que ga gar 𒂵 GAʳ que kar "and"  
-N но نو no < noch < (h)und-doch/auch [ante](ante) and [an](an) នឹង nɨng  
-O [و](و) or اور (aur) ⲟⲩⲟϩ  
+N но نو no < noch < (h)und-doch/auch [[ante]] and [[an]] នឹង nɨng  
+O [[و]] or اور (aur) ⲟⲩⲟϩ  
 P /  
 Q ⇨ C  
 R ir اور era और aur ꠀꠞ ar ᎠᎴ ale 然后 ránhòu រួចហើយ ruech haey  
-T て te して shite és et too [2](2) तो to と to ut  
-U [𓍢](𓍢) û un -𐌿𐌷 -uh  
-V [𓍢](𓍢) و væ וְ־ ᡳ fi *FIN*  
-W [𓍢](𓍢) 𐤅 wu wie (auch) 와 wa with 및 mit 𒀀𒁲 vadi **with** add and 𓎛𓈖𓂝  
+T て te して shite és et too [[2]] तो to と to ut  
+U [[𓍢]] û un -𐌿𐌷 -uh  
+V [[𓍢]] و væ וְ־ ᡳ fi *FIN*  
+W [[𓍢]] 𐤅 wu wie (auch) 와 wa with 및 mit 𒀀𒁲 vadi **with** add and 𓎛𓈖𓂝  
 X және jäne  
 Y y や ya 与 yǔ  
 Z zu⇨C  

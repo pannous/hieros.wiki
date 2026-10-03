@@ -1,1 +1,1 @@
-see [west](west)erners  
+see [[west]]erners  

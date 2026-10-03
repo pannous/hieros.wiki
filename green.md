@@ -1,4 +1,4 @@
-[[𓇆]] [𓇅](𓇅)  
+[[𓇆]] [[𓇅]]  
 
 𒄑𒄷𒊓 tree ծառ t͡sɑrᵘⁿ green  
 
@@ -17,8 +17,8 @@
 𓇆||(adj.) green|shreen [[shar]]a sharon... [[yellow]]  
 𓋴 𓋴 𓂋 𓂧 𓇝||© plant (garden)|garden ss:gg [[duplication]] 𒊬šar  
 𓄿 𓐍||grow green| [[agro]]un werden  
-𓇆 = [𓇅](𓇅)[𓆓]]  =   war.dj ∼ vert 𓆓 ver.de  
-𓇆 = [𓇅](𓇅)[𓆓]]  = 𒅊 warqu ∼ vert 𒅊 SIG7, agar, IGI-gunû : grün  
+𓇆 = [[𓇅]][𓆓]]  =   war.dj ∼ vert 𓆓 ver.de  
+𓇆 = [[𓇅]][𓆓]]  = 𒅊 warqu ∼ vert 𒅊 SIG7, agar, IGI-gunû : grün  
 
 𓍯 𓆓 𓇅 𓅱 𓁼 𓈓 | green eye-paint | vert… viridis  
 𓍯 𓆓 𓈋 𓁼 𓈓 | green eye-paint | verdure  

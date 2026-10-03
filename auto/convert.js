@@ -8,7 +8,7 @@ for(file of ls("*.md")){
 	// console.log(html)  
 	html=html0.replace(/\[\[([^\]]+)\|(.+?)\]\]/g,"[$1]($2)")  
 	// html=html.replace(/\[([^\[]+?jpg)/g,"$1") why not?  
-	html=html.replace(/\[\[([^\]]+?)\]\]/g,"[$1]($1)")  
+	html=html.replace(/\[\[([^\]]+?)\]\]/g,"[[$1]]")  
 	html=html.replaceAll("↔","⇔")  
 	// html=html.replaceAll("```","") // todo  
 	html=html.split("\n").join("  \n") // '  ' ~ <br/> !  

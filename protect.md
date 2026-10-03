@@ -1,4 +1,4 @@
-[𓐩](𓐩)  
+[[𓐩]]  
 𓎃 | protection |  
 𓎂 | protection |  
 𓍉 𓎂 | protect, do escort duty |  
@@ -13,14 +13,14 @@
 𓈖 𓉔 𓅪    | escape (death) | √naut ⇔ Not not today ⇔  
 𓅱 𓉔 𓂢    | escape | (𓅱 wn)  
 
-# Not @ [[naut]] 𓈖  
+# Not @ [[naut]] 𓈖
 𓈖 𓆑 𓄿 𓂋 𓇾 𓈇 𓏤 | lost | never-terra?  
 𓈖 𓂋 𓂡 | fear (someone), overawe | √Not ⇔ emergency  
 
-# Not-Rettung  
+# Not-Rettung
 𒈾𒊏𒊒𒋾 na-ra-ru-ti Not-Rettung "aid, help"  ⲛⲉⲙ-ϯⲧⲟⲧ⳼ 	 give hand, help, aid to  
 
-# cover  
+# cover
 𒀭𒁺𒁀	 an-gub-ba	anguba	tutelary deity  
 
 𓐍 𓂤 cover "protect" ⇔ Khufu  

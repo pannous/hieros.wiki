@@ -1,4 +1,4 @@
-[𓊖](𓊖) Nagar = Sahar sacred holy court!  
+[[𓊖]] Nagar = Sahar sacred holy court!  
 
 𜎂𓊖𜎂 ≈ Nagar ligature in [[Indus]]  
 
@@ -29,17 +29,17 @@
 
 [Nagar](https://en.wikipedia.org/wiki/N%C3%BCwa) [[Nature]] [[Mother]] [[Vulture]]/Eagle  
 
-[[Nagar]] 𒀱 𓃶 aN[Kar](kar) ⚓ [𓋹](𓋹)𓈖𓐍 ankaras cross 🕂  
+[[Nagar]] 𒀱 𓃶 aN[[Kar]] ⚓ [[𓋹]]𓈖𓐍 ankaras cross 🕂  
 
 𓈖 [[𓂋]] [[𓄫]] 𓏲 𓄀||ibex|•nagargross αίγαγρος  
 
 
 
-[𓊻](𓊻) KurNugia netherworld necropolis 𒀭𒆠𒁴 anecearth 𓃶𓋹 curse=bury  
-[𓊹](𓊹)𓌨𓂋𓈉 Negro  netherworld khell⇔kill?  
+[[𓊻]] KurNugia netherworld necropolis 𒀭𒆠𒁴 anecearth 𓃶𓋹 curse=bury  
+[[𓊹]]𓌨𓂋𓈉 Negro  netherworld khell⇔kill?  
 𓌨 𒆠 country, lower 𓌨, down below  
-[Nagar](Nagar) Neger ⇔ 𒂗 𒄀 N-GIr = [Sumer](Sumer) Black-Headed people  
-DioNYS ⇔ God/Enlil@[Nippur](Nippur)  
+[[Nagar]] Neger ⇔ 𒂗 𒄀 N-GIr = [[Sumer]] Black-Headed people  
+DioNYS ⇔ God/Enlil@[[Nippur]]  
 
 NAG   𒅘  
 NAGA  [[𒉀]] 1. Grain / NordKorn 2. nager:swim  

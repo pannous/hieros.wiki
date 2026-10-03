@@ -1,6 +1,6 @@
 ### Power
 
-[𓅢](𓅢) [[𓅡]] Pfau 𒆑 ≈ 𒉾  
+[[𓅢]] [[𓅡]] Pfau 𒆑 ≈ 𒉾  
 [[𓅜]] 𓐍 𓏛 ἀρχή arkhḗ …archy (authority, power) Wache  
 [[𓅜]] 𓐍 𓏛 κρατία kratía “power, rule” [[𓄂]]  
 [[𓄈]] boss basileo ⇔ bos [[𓃾]][[𓃒]] bull  
@@ -40,7 +40,7 @@ POLIT POLTER POTENTAT
 𓂝 uru 𒌷 = 𒍑 ardu >  
 𓂢 allu 力 lì (strong)  
 
-𓋴[𓐟](𓐟)𓄿𓇋[[𓋷]]𓀁 sapiens sophie ?  
+𓋴[[𓐟]]𓄿𓇋[[𓋷]]𓀁 sapiens sophie ?  
 
 𐎓𐎕𐎎	vîzm  
 

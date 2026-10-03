@@ -1,4 +1,4 @@
-Most important culture linking [Vinca](Vinca), [Varna](Varna), [Uruk](Uruk), [Susa](Susa) and even the [Oxus](Oxus) civilization.  
+Most important culture linking [[Vinca]], [[Varna]], [[Uruk]], [[Susa]] and even the [[Oxus]] civilization.  
 In between the caucasian hunter gatherers CHG - EHG cline and the CHG - AF (Anatolian farmer) cline. Much mixing after 6500 BC early Volga **ceramic** (northern EHG beyond the steppe/forest border stay pure).  
 CHG or rather [[Hassuna]] / [[Halaf]] / [[Iran]]ian **Farmers* and Breeders** crossed the Caucasus around 6000 BC, forming the [Shulaveri-Shomu_culture](https://en.wikipedia.org/wiki/Shulaveri-Shomu_culture#Background).  
 
@@ -32,7 +32,7 @@ https://en.wikipedia.org/wiki/Maykop_culture
 
 According to genetic studies on ancient DNA published in 2018, the Maikop population came from the south, probably from western Georgia and Abkhazia, and was descended from the Eneolithic farmers who first colonized the north side of the Caucasus. Maykop is therefore the "ideal archaeological candidate for the founders of the Northwest Caucasian language family".  
 
-However it seems to be genetically not very [PIE](PIE)?  
+However it seems to be genetically not very [[PIE]]?  
 
 Majkop verfügen sowohl über eine «paläolithische» Haplogruppe (U8) als auch über «neolithische» Haplogruppen: V (Недолужко u. a. 2014), T2, N1. Bei einem Objekt aus einem Grab bei der Staniza Novosvobodnaja fanden wir auch die Haplogruppe М52. Die gewonnenen Daten sprechen für eine (auf dem Niveau der mitochondrialen DNA) mögliche genetische Gemeinschaft der archäologischen Kulturen von Majkop und Novosvobodnaja.  
 
@@ -57,7 +57,7 @@ What did the Maykop poses that the (Eridu)Sumerians wanted so badly? Metals (cop
 
  Tin bronzes where first exploited in the taurus mountains though, making Syria and Turkey a constant hotspot throughout history. The Kura-Araxas cultures come back into lime light. They attacked northern euphrates cities around 3100BC leading to the collapse of the late Uruk trade network and the demise of Maykop.  
 
-### Burial  
+### Burial
 >>10m high, 100m diameter kurgans  
 Head oriented towards **south* west**: the rising sun  
 

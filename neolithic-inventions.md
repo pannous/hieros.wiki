@@ -1,1 +1,1 @@
-see [inventions](inventions)  
+see [[inventions]]  

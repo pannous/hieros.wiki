@@ -48,7 +48,7 @@ punro pa по পা |Romani
 perna| Latin 󳠖  
 la pierna | Spanish  
 láb | Hungarian  
-𒉽𒄬Pa… | Sumerian  ⇔ [𓏶](𓏶)𒈦+ par 𒄬 demi  
+𒉽𒄬Pa… | Sumerian  ⇔ [[𓏶]]𒈦+ par 𒄬 demi  
 𐎔𐎓𐎐 pʿn | [[Ugaritic]]  
 Bein | German ⇔ Pfote 󳠖  
 [[𒉺]][[𒅁]][[𒇷]] pa…  | Babylonian  
@@ -106,9 +106,9 @@ some prominent examples are:
 [[𓊅]] Burg պուրճ purč պուրջ purǰ бүрҹ / bürc / بۆرج buokšts  
 
 𓎛 𓆰 𓈖 𓏌 𓏲 𓈗 𓈘 	canal	 ➙  канал الق.  
-𓎛 [𓆰](𓆰) 𓈖 canna “cane, reed”, κάννα “reed”, Akkadian [[𒄀]] (qanû, “reed”, Sumerian 𒄀𒈾 (gi.na)  
-𓎛 [𓆰](𓆰) 𓈖 canna “cane, plant” 𒌑 šammu <?> 𒉌 šaman oil  
-𓎛 [𓆰](𓆰) 𓈖 cannabis κάνναβος Hanf hemp 𒋆𒄣𒌦𒈾𒁍 qunnapu ܩܢܦܐ qnpʾ قِنَّب qinnab կանեփ kanepʿ kenevir  
+𓎛 [[𓆰]] 𓈖 canna “cane, reed”, κάννα “reed”, Akkadian [[𒄀]] (qanû, “reed”, Sumerian 𒄀𒈾 (gi.na)  
+𓎛 [[𓆰]] 𓈖 canna “cane, plant” 𒌑 šammu <?> 𒉌 šaman oil  
+𓎛 [[𓆰]] 𓈖 cannabis κάνναβος Hanf hemp 𒋆𒄣𒌦𒈾𒁍 qunnapu ܩܢܦܐ qnpʾ قِنَّب qinnab կանեփ kanepʿ kenevir  
 𓃹 𓈖 𓃀 𓆰 | flower, plant | نَبَات [na](article)bāt ⇔ 𓅘𓎛𓃀𓏏𓆸 bud 𓆹 phyto 𓆰  
 
 𓐍 𓈖 𓂋 𓇋 𓍕 𓅪 |  criminal , prisoner | Gauner գողանալ ɡɔʁɑnɑl ganove  
@@ -151,7 +151,7 @@ Mongolian хот khot “town”
 Turkish kodak “home”  
 
 𓊨 qursi 𒄑[[𒄖]]𒍝 GU.ZA kussī chaise כורסיא kursəyā कुर्सी kursī كرسي καρέκλα karékla **chair**  
-𓎛 𓊨 𓏏 𓆱  cadira / [[kur]][seat](sit) θᾶκος sthâkos [sit](sit)[[al]]  Stuhl стол  
+𓎛 𓊨 𓏏 𓆱  cadira / [[kur]][seat](sit) θᾶκος sthâkos [[sit]][[al]]  Stuhl стол  
 
 [[𒁼]] source : 𓍯𓄿𓃀𓆰 ⲣⲉⲧⲛⲟⲩⲛⲓ : root 𓂋𓂧𓇟𓏤 shoot (of tree) 𓇜 raise ⇔ 𓂸𓏏𓏯 ?  
 
@@ -159,28 +159,28 @@ Turkish kodak “home”
 𒂵𒈬𒉡 kamūnu **[[cumin]]** Hungarian, caraway seeds are called köménymag, keménymag  
 
 
-𓇋 [𓆛](𓆛) 𓈖 𓋴 𓏏 ᵛanisette [anise](https://en.wiktionary.org/wiki/anise#Translations) vs :  
+𓇋 [[𓆛]] 𓈖 𓋴 𓏏 ᵛanisette [anise](https://en.wiktionary.org/wiki/anise#Translations) vs :  
 𓊹 𓌢 𓈖 𓏏 𓂋 𓊸 incense ∼ inSenther 薫香 くんこう kunkō խունկ xunk 香 xiāng ⇔ Ginger 姜 jiāng  
 𓇔 𓌽 [sugar](https://en.wiktionary.org/wiki/sugar#Translations) (su'ger: Süd-Gerste = southern barley/grains)  
 𓇓 𓇗 sesame 𐀭-𐀭-𐀔 sa-sa-ma σησάμη שושמא šūššmā שומשומא šumššumā  
 𒃻𒈦𒌑𒈬 /šamaššammū/ 𒊭𒈦𒌑𒈨 /šamaššammi/ 👍  “oil plant” compound of 𒉌 (/šaman/ “oil” and 𒌑 (/šammu/ “plant”. ⇔ 𓅘 𓎛 𓇳 𓎛 𓏊 𓏥 (sesame) oil  🌣 ☼ Samas=Sun  
-[𓐍](𓐍)𓐍 [kara](𓐍) char-coal-gray/black ⇔  
+[[𓐍]]𓐍 [kara](𓐍) char-coal-gray/black ⇔  
 𓐍 [karon](𓐍) 𓎡𓄿𓅱 gray-green  
 𓎛 𓊨 𓏏 𓆱 Kurseat [[chair]]  
-[𓅬](𓅬) Ganter 𓋴𓏠𓈖𓅭 Gans Ganza Gwaz goose …  
-[𓄛](𓄛)[𓄜](𓄜) deer [der](der) θηρίον/Tier/deer/δέρμα/derma/עוֹר/тиреtire/leather  
+[[𓅬]] Ganter 𓋴𓏠𓈖𓅭 Gans Ganza Gwaz goose …  
+[[𓄛]][[𓄜]] deer [[der]] θηρίον/Tier/deer/δέρμα/derma/עוֹר/тиреtire/leather  
 
 𓇋 𓃀 𓎛 𓄑 𓏤 ivory   𓇋:i 𓃀:bv 𓎛:hair 𓏤:y ibhairy∼ivory  
-𓍋 𓃀 𓅱 𓌟 ivory  𓍋:e… 𓃀:bv 𓅱:wr [𓌟](𓌟):?  
-𓋴 𓃀 𓂧 𓈒 𓏥 [schwarz](schwarz) سَوْدَاء sawdāʾ svartur შავი šavi[de] שחורה \ שְׁחֹרָה sh'khorá سیاه siyâh сьӧд sʹöd  
+𓍋 𓃀 𓅱 𓌟 ivory  𓍋:e… 𓃀:bv 𓅱:wr [[𓌟]]:?  
+𓋴 𓃀 𓂧 𓈒 𓏥 [[schwarz]] سَوْدَاء sawdāʾ svartur შავი šavi[de] שחורה \ שְׁחֹרָה sh'khorá سیاه siyâh сьӧд sʹöd  
 𓋴[[𓐠]]𓄿𓉔𓅱𓏏 serpentine!  
 𓆓 𓈖 𓏏 dent / [zahn](https://en.wiktionary.org/wiki/tooth#Translations) Nager nga.chǐ[n] (tooth)  
 𓎼 𓎛 𓋴 𓃲 gazelle ⇔ gracil = غ ز ل ḡ-z-l  
 𓋴 𓂋 𓏮 𓃱 giraffe ( 𓋴 as soft Γ gamma like in 'gym' 'giro italia' … )  
-[𓃭](𓃭) lion ⲗⲉⲱⲛ Löwen Löwe лъв ⲗⲁⲃⲟ 𒊊 lābu لَيْث layṯ aslan (late) 𓃭𓏤𓇋𓏏𓂢 Levant L'Panther  
+[[𓃭]] lion ⲗⲉⲱⲛ Löwen Löwe лъв ⲗⲁⲃⲟ 𒊊 lābu لَيْث layṯ aslan (late) 𓃭𓏤𓇋𓏏𓂢 Levant L'Panther  
 𓆙 sNake 𓈖 𓇋 𓎡 𓆙 नाग nāga נחש nâħâš nake/nyóka/…@ BANTU!  
 𓆙 Natter 𓈖 𓂝 𓅱 𓆙 Nun@Arab < 蟒 mǎng > могой  งู ŋuu nau*⇔mar@sumer  
-[𓈟](𓈟)[𓏏](𓏏)𓁐 لِيدِي lēdī lady лейди lejdi λαίδη laídi?  
+[[𓈟]][[𓏏]]𓁐 لِيدِي lēdī lady лейди lejdi λαίδη laídi?  
 𓋴 𓐟 𓄿 𓇋 𓂋 𓌗 𓀜 | need|ضرورت zarurat@PERs צורך \ צֹרֶךְ tsórekh ضَرُورَة ḍarūra@AR darben bedürfen tarve@FIN  
 
 𓂧 𓊪 𓏏 𓄓 𓀁 | taste | Duft < daphte > taste +++  
@@ -267,17 +267,17 @@ Suggested measurements:
 
 Wanderworthyness shall be a weighted sum of these sub-heuristics:  
 
-Percentage of main word usage **near* identical** (inter)regionally to one [superroot](superroot)  
-Percentage of main word usage **simmilar** (inter)regionally to one [superroot](superroot)  
-Percentage of main word usage **traceable** (inter)regionally to one [superroot](superroot)  
-Percentage of secondary word usage **near* identical** (inter)regionally to one [superroot](superroot)  
-Percentage of secondary word usage **simmilar** (inter)regionally to one [superroot](superroot)  
-Percentage of secondary word usage **traceable** (inter)regionally to one [superroot](superroot)  
-Percentage of related words **near* identical** (inter)regionally to one [superroot](superroot)  
-Percentage of related words usage **simmilar** (inter)regionally to one [superroot](superroot)  
-Percentage of related words usage **traceable** (inter)regionally to one [superroot](superroot)  
+Percentage of main word usage **near* identical** (inter)regionally to one [[superroot]]  
+Percentage of main word usage **simmilar** (inter)regionally to one [[superroot]]  
+Percentage of main word usage **traceable** (inter)regionally to one [[superroot]]  
+Percentage of secondary word usage **near* identical** (inter)regionally to one [[superroot]]  
+Percentage of secondary word usage **simmilar** (inter)regionally to one [[superroot]]  
+Percentage of secondary word usage **traceable** (inter)regionally to one [[superroot]]  
+Percentage of related words **near* identical** (inter)regionally to one [[superroot]]  
+Percentage of related words usage **simmilar** (inter)regionally to one [[superroot]]  
+Percentage of related words usage **traceable** (inter)regionally to one [[superroot]]  
 
-Because of increased [leeway](leeway) the last categories should be weighted lowly and/or treated carefully.  
+Because of increased [[leeway]] the last categories should be weighted lowly and/or treated carefully.  
 
 pod(leg)⇔boot⇔foot  
 

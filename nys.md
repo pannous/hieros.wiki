@@ -1,1 +1,1 @@
-[Nagar](Nagar) @ [Sumer](Sumer)  
+[[Nagar]] @ [[Sumer]]  

@@ -1,7 +1,7 @@
 [[𓏏]] TA  ubiquitous female ending -ta -tha -ssa -ess  
 [[𓇿]] 𓏝 𓇾 𓊵 𓊔 𓈇  
 [[𔓤]] /takam/ #terra 𓇾 "land" 𒋾𒄿𒀀𒄠𒈪𒅖  /tiᶜyammis/ earth *dʰéǵʰōm. [[𒄿]]  
-[𓁐](𓁐) TA Thea goddess  𓆇 𓁐 -ia 𔑘 thea theia TA 𐀴 ti theï feminine suffix @ Luwian  
+[[𓁐]] TA Thea goddess  𓆇 𓁐 -ia 𔑘 thea theia TA 𐀴 ti theï feminine suffix @ Luwian  
 
 
 

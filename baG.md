@@ -1,4 +1,4 @@
-[[𓎦]] [𓎤](𓎤) [[𓎅]]  Tasche  
+[[𓎦]] [[𓎤]] [[𓎅]]  Tasche  
 
 𓊪 pack 𒁀 box > bag 𓎤 𓎅  
 

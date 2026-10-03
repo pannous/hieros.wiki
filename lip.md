@@ -1,4 +1,4 @@
-[[𓂏]] [𓂎](𓂎) 𓄓  
+[[𓂏]] [[𓂎]] 𓄓  
 
 𓋴 𓊪 𓏏 𓂏 | lip | ⲥⲫⲟⲧⲟⲩ sphotou® √[[separate]]  
 𓋴 𓊪 𓏏 𓂏 | lip | ספתא septhā septho שָׂפָה 𐎌𐎔𐎚 špt ⇔ septic?  

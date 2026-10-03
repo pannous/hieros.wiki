@@ -1,4 +1,4 @@
-F 𓇋 f 𓆑 𴂪 ƒ [𓆑](𓆑) python 𒁁𒋻 pattar feather [𓇋](𓇋)  
+F 𓇋 f 𓆑 𴂪 ƒ [[𓆑]] python 𒁁𒋻 pattar feather [[𓇋]]  
 
 𐎔 PU 𒉺 pa 𐘂 PA 𐀞 pa male  
 
@@ -7,12 +7,12 @@ The letters representing ‘f’ were prone to corruption, and have caused much 
 It was lost in translation in languages which don’t posses the phonological equivalent of f.  
 It is similar to f ∼ v ∼ wh ∼ ph and other variants in other languages, some pronunciations unfamiliar to English.  
 
-Especially [𓆑](𓆑) was also associated with forbidden taboos and temporarily erased from hieroglyph inscriptions.  
+Especially [[𓆑]] was also associated with forbidden taboos and temporarily erased from hieroglyph inscriptions.  
 In demotic times scribes went wild in the character.  
 
-One clear shift in the reading of the [Sanskrit](Sanskrit) Alphabet is the dangling i which was originally just an ordinary fi and its inverse which was a similar fi  
+One clear shift in the reading of the [[Sanskrit]] Alphabet is the dangling i which was originally just an ordinary fi and its inverse which was a similar fi  
 
-ordinary [f](f)i : पि ﬀi  
+ordinary [[f]]i : पि ﬀi  
 
 Both पि And पी should be transcribed as fi and fi, namely fphi and phfi or fi+p and p+fi,  
 similar to the ph in physics or German Pferd.  

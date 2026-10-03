@@ -7,7 +7,7 @@
 [[𓊍]] skip 𒄑𒌉𒂠 #askuppu step  
 [[𓊎]] step stop ŝtuparo stolper стълбище stǎlbište (Stufe) sTreppe trappsteg trap strepīd strophe  
 [[𓊎]] step ступе́ньки stupénʹki прысту́пка prystúpka საფეხური sapexuri тепкич s'tepkiç  
-[[𓊎]] [[step]] see mastaba step pyramid [[𓉵]] [[𓉷]] [𓉴](𓉴) [[𓉶]]  
+[[𓊎]] [[step]] see mastaba step pyramid [[𓉵]] [[𓉷]] [[𓉴]] [[𓉶]]  
 [[𓊎]] #simmiltu 𒋆𒅖𒌅 	sim-mil-ˢtuʳ Schemel Stieg stair(case) staircase  
 
 [[𓊍]] מדרגה  [[ma]]dregá ⇔ [[drag]] [[trag]] track strecke κλίμακα klímaka climb  

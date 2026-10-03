@@ -1,4 +1,4 @@
-[𓂋](𓂋) 𓂋𓂋𓂋 𓇠 𓌽 𓌾 𓌿 𓍀 Gerste  
+[[𓂋]] 𓂋𓂋𓂋 𓇠 𓌽 𓌾 𓌿 𓍀 Gerste  
 [[󲅼]]  𒩨 𒩩 𒩪
 
 𓈎 𓄿 𓅱 𓈒 𓏥  grains
@@ -23,11 +23,11 @@
 𓍲 𓏌 𓏏 𓊘 | granary | •gurnat
 𓍲 𓏌 𓏏 𓊘 | granary |   Indus 𓏒 𒞡 𒞢 𒞣 𒞤 𓎷 EZEN Essen 
 
-[𓈎](𓈎) 𓄿 [𓅱](𓅱) 𓈒 𓏥  
+[[𓈎]] 𓄿 [[𓅱]] 𓈒 𓏥  
 q.air.un.𓈒𓏥 ∼  
 grain  
 
-[𓈎](𓈎) 𓄿 [𓅱](𓅱) 𓈒 𓏥 grains  
+[[𓈎]] 𓄿 [[𓅱]] 𓈒 𓏥 grains  
 𓈎 𓄿 𓇋 𓇋 𓊎  cairn  
 
 𒄦 guru7 grain cairn "grain heap"  
@@ -35,7 +35,7 @@ grain
 𒍼 𒄃 •grain grano grûnë grurë "(gray)wheat"  
 𒍼 /gimg/ •gomg قَمْح qamḥ gheg 𑄉𑄧𑄟𑄴 gam গম gom "(black)wheat" 𓆎 ⇔ 𒈪 MI MEʳ millet emmer  
 
-𓈖 𓊪 [𓂋](𓂋) 𓇋 [𓇡](𓇡)||grain|𓈖𓊪?  
+𓈖 𓊪 [[𓂋]] 𓇋 [[𓇡]]||grain|𓈖𓊪?  
 
 Dagan 𒀭𒁕𒃶 Deo GAN Grain KAN ḫé 𒃶  
 

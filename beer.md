@@ -1,6 +1,6 @@
-# BEER  
+# BEER
 
-[𓏊](𓏊)  
+[[𓏊]]  
 
 𒁉 šikaru 𒅆𒅗𒊑 ši-ka-ri 𒅆𒅗𒊒 	ši-ka-ru ⲥⲕⲟⲣⲕⲉⲣ skorker s'√gär gar  
 

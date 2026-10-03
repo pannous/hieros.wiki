@@ -1,4 +1,4 @@
-[𓐙](𓐙)  
+[[𓐙]]  
 [[𒆤]]  
 [[𒆳]] KUR MAT monte monde medina  
 

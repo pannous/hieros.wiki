@@ -23,9 +23,9 @@
 
 Some letters (of the Egyptian syllabary / proto-alphabet) were so much run down through the ages that they turned from assumed complex sounds into consonants into vowels in their derived alphabets/abjads.  
 
-see [𓎼](𓎼) Gha [q](q) xeno [x](x) nix [𓆱](𓆱) Acht/Ast<brachio Branch,  
-yaw® ∼ yā 丫 丨丷 yibā  支丫 zhiYa zweiGe 枝桠 [dual](Dual) 朵 duǒ [ear](ear)s  
-[𓇌](𓇌) y / ו v / u / 羽 yǔ feather [dual](Dual) yà 亚 业 yè job  
+see [[𓎼]] Gha [[q]] xeno [[x]] nix [[𓆱]] Acht/Ast<brachio Branch,  
+yaw® ∼ yā 丫 丨丷 yibā  支丫 zhiYa zweiGe 枝桠 [[dual]] 朵 duǒ [[ear]]s  
+[[𓇌]] y / ו v / u / 羽 yǔ feather [[dual]] yà 亚 业 yè job  
 
 Ⲯ ⲯ 700 Epsi Ψ, ψ psi vs Ypsilon 𐰱 IC *YPC* Ypsilon psi ь ybsilent  
 
@@ -34,7 +34,7 @@ Prime examples are the modern letters ע 'Ayin and ypsilon for which it is known
 γ ∼ y : γιλέκο giléko > yelek  
 
 
-[υ](υ) ypsilon and [ε](ε) epsilon  
+[[υ]] ypsilon and [[ε]] epsilon  
 y'silence and e'silence (interestingly with 'p')  
 
 𑀚=j [jypsilon](silent) in Brahmi  
@@ -68,7 +68,7 @@ We hereby postulate, that
 
 corroboration:  
 
-The Berber signs ⴸ=Δ V=ⵠ gv/dv [dual](Dual) ⴵ  
+The Berber signs ⴸ=Δ V=ⵠ gv/dv [[dual]] ⴵ  
 The Berber sign [ⵉ](https://en.wikipedia.org/wiki/Tifinagh) = y (Σ silent)  
 
 It is pretty obvious if you look at the form of the characters ε∼Σ and the greek vocabulary:  
@@ -103,9 +103,9 @@ The main difficulty of this theory is that assigning a new value to ε would in 
 The true pronounciation will forever be unknowable, anyone 'proving' how to correctly pronounce even 1000 year old words is a fool, however we can outline plausible arguments of continuation and similarity, hopefully yielding in *somewhat* close approximations, but all too likely way off.  
 
 The same y <∼ j <∼ gj <∼ 'silent s' shift seems to have occured further east of Greek:  
-yetme ∼ sietm [seven](seven)  
-үс ∼ [third](third)  
-икенсе ∼ seconde [2](2)nd  
+yetme ∼ sietm [[seven]]  
+үс ∼ [[third]]  
+икенсе ∼ seconde [[2]]nd  
 yal < solo 1  
 yüz < sent/cent 100  
 yüzmek < swim  (yü < sui)  
@@ -113,7 +113,7 @@ yat < Jacht
 yaz < graph  
 yaş < geros > years  
 yeni < gyn > jeunne  
-yeryüzü < jord < Geo* < [kur](kur)d  
+yeryüzü < jord < Geo* < [[kur]]d  
 yür < gir > journey  
 evet < si'fait  
 
@@ -144,7 +144,7 @@ lets look at the silent component of 'y' (*y*psilon) by modern readings:
 чтꙑре = четꙑре = četyre ∼ quatre = 4  
 
 
-For some reason the numeral '[8](8)' underwent much corruption  
+For some reason the numeral '[[8]]' underwent much corruption  
 ⲥⲧⲁϫⲟⲩⲗ octo-pod acht-nix arachna acht-fuß eckfish  
 eckfish मकड़ mica ⇔ mouse eckbär  
 
@@ -172,7 +172,7 @@ vn
 wow  
 gh⇔f  
 fi पि flieh  
-ji [𓆳](𓆳)  
+ji [[𓆳]]  
 il  
 lr  
 rl  
@@ -181,7 +181,7 @@ br
 bvn 𓃀  
 bht 𓇋  
 
-ב might have had old connotation of 'by' < 'bin/bat' ⇔ 𓇋𓄿𓃀[𓊡](𓊡) pană 羽 > はね hane  
+ב might have had old connotation of 'by' < 'bin/bat' ⇔ 𓇋𓄿𓃀[[𓊡]] pană 羽 > はね hane  
 
 ἕλι[[ξ]] < Seil(ung?) sling Schleife γέλλιον : φραγέλλιον (Flegel flagella) flog  
 

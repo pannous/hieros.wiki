@@ -18,6 +18,6 @@
 𒁲𒁉𒁕 turbota swelling "hump" @ 🐪 •tir-bi-da  
 𒁲𒁉𒁕 donkey  
 
-𒁲 DI ≈ 𒁺 DU ≈ do in 𒁲𒁉𒁕 donkey [𓃘](𓃘) 𔑯𔑰𔑱𔑲 [[𔑰]] te/de donkey tête [[Tier]]  
+𒁲 DI ≈ 𒁺 DU ≈ do in 𒁲𒁉𒁕 donkey [[𓃘]] 𔑯𔑰𔑱𔑲 [[𔑰]] te/de donkey tête [[Tier]]  
 
 🐫 the duality of toe/hump is reflected visually in 𒃵 𒁲 di  

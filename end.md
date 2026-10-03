@@ -1,4 +1,4 @@
-[𓏵](𓏵)  [[𓅱]] [[𓍢]] [[𓏛]] [[Terminus]]  
+[[𓏵]]  [[𓅱]] [[𓍢]] [[𓏛]] [[Terminus]]  
 
 𓄖	#pH back  
 𓄖	𓅱 #pHw finito > ᵠhinter hind end  

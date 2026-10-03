@@ -1,1 +1,1 @@
-[𓈃](𓈃) [[𓈇]] Taui two towns ≠ [[𓊕]] nagar Karnak Karnauti  
+[[𓈃]] [[𓈇]] Taui two towns ≠ [[𓊕]] nagar Karnak Karnauti  

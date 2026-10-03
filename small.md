@@ -14,18 +14,18 @@
 
 𒍼 ⁿgi/tur [[nieder]]  
 
-𓈖 𓆓 𓋴 𓅪 niedjes nichtig [𓂜](𓂜) niedlich niedrig nidari #NDM nizar@P nikkā nicu 𓈖𓐍𓅪 (small) mikra! নিগনি (nigoni): [[mouse]]  
+𓈖 𓆓 𓋴 𓅪 niedjes nichtig [[𓂜]] niedlich niedrig nidari #NDM nizar@P nikkā nicu 𓈖𓐍𓅪 (small) mikra! নিগনি (nigoni): [[mouse]]  
 𓈖𓐍𓅪 mnikra minicule  մուկ muk مشک mušk мы́шка mýška mouse 𓆓𓋴 小鼠 xiǎoshǔ  
 𓅪 musen maisen = titmouse  
 
-𓈖 𓐍 [𓅪](𓅪) micro 鸟 niao3 𓅪 negrid 𓈖𓌰𓅓[𓁌](𓁌) dwarf 'Miniman'  
+𓈖 𓐍 [[𓅪]] micro 鸟 niao3 𓅪 negrid 𓈖𓌰𓅓[[𓁌]] dwarf 'Miniman'  
 
 
 other words for small:  
 𒍼 gi/tur giutur [[cute]]  
-[𓎡](𓎡)𓏏𓏏[𓅪](𓅪) cute, छोटा choṭā, short, کوچک kuchak, culittle ɣuɖɖuː@Brahui  
-[𓎡](𓎡)𓏏𓏏[𓅪](𓅪) kurz, குறு kuru[de] [𓎡](𓎡)𓏏𓏏[𓅪](𓅪), 𒆸 gud8 ⇔ [cut](cut)  
-[𓆼](𓆼)𓄿𓀔𓅪 klein  ( be young, little) < cul.on  
+[[𓎡]]𓏏𓏏[[𓅪]] cute, छोटा choṭā, short, کوچک kuchak, culittle ɣuɖɖuː@Brahui  
+[[𓎡]]𓏏𓏏[[𓅪]] kurz, குறு kuru[de] [[𓎡]]𓏏𓏏[[𓅪]], 𒆸 gud8 ⇔ [[cut]]  
+[[𓆼]]𓄿𓀔𓅪 klein  ( be young, little) < cul.on  
 
 𓆼 𓄿 𓀔 𓅪  klein  
 
@@ -41,11 +41,11 @@ other words for small:
 [[𓇛]] Schote/छोटा choṭā/[[short]]/shao/少/cha/小xiao  
 𓇛 sorry זעורא صَغِير [[ע]] ⇔ sōricī shoaric sōrex ὕραξ (shrew=mouse) shorat short shura 鼠  
 𓇛 صَغِير sagir = asa¬gir  
-𓇛 sargo sugar ⇔ [𓇛](𓇛) Naschen? núkc̷=sweet 𓈖𓐍[𓅪](𓅪)  
+𓇛 sargo sugar ⇔ [[𓇛]] Naschen? núkc̷=sweet 𓈖𓐍[[𓅪]]  
 
-[𓎡](𓎡)𓏏𓏏𓅪 _petit<pott పొట్టి poṭṭi 𓎡ƒ  
+[[𓎡]]𓏏𓏏𓅪 _petit<pott పొట్టి poṭṭi 𓎡ƒ  
 
-𓈖𓐍𓅪 nizar@Persian nikkā@Punjabi nicu@Sicilian => consistent with [PIE](PIE) genes in Egypt  
+𓈖𓐍𓅪 nizar@Persian nikkā@Punjabi nicu@Sicilian => consistent with [[PIE]] genes in Egypt  
 
 
 𒉋	bil₂	sour	(to be)sour	bil	ଆମ୍ବିଳିଆ ambiḷia आंबट āmbaṭ ≈ amber hapu herb ≈ bar ປ້ຽວ piāu reverse  

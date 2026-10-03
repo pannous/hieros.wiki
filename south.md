@@ -1,4 +1,4 @@
-[[𓇔]] [[𓇗]] [𓇘](𓇘)  
+[[𓇔]] [[𓇗]] [[𓇘]]  
 
 south ≈ 𒋝𒋫 sig-ta sigta southern from south-[[de]]  vs 𒉏
 

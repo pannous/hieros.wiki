@@ -1,4 +1,4 @@
-[[𓆓]] [𓆑](𓆑) [[𓆙]] [[𓆚]] [[𓆘]] [[𓋵]]  ϩⲟϥ snoq snake  
+[[𓆓]] [[𓆑]] [[𓆙]] [[𓆚]] [[𓆘]] [[𓋵]]  ϩⲟϥ snoq snake  
 
 𓆑 ϥⲉ® ƒ ph ow áwí @ Sudanic ὄφις óphis Apophis
 

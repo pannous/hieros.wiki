@@ -1,7 +1,7 @@
 # 𓂋 mund > mot
 𒈬𒉌𒅁𒁉 mu-ni-ib-be2 munibe √mun™ "word"
 𒆀 mu13 𒅲 mu7 𒅗 INIM #awātum  كلمة kilma™
-[𓌃](𓌃) #MD מדע MATTER™ mot/word MWD￫WRT mówić  
+[[𓌃]] #MD מדע MATTER™ mot/word MWD￫WRT mówić  
 
 # word
 

@@ -1,6 +1,6 @@
 [[𓄟]]meso  
 [[𓏶]] 𓅓 𓏏  
-[𓏇](𓏇) 𓏏 𓏮 𓏜 **mitte** ⲙⲏϯ!  𓏇 ∼ 𓄡 mațe matsã 𓅓 𓄡 𓏏  𓅱 𓄼 (guts@Aromanian) vs  
+[[𓏇]] 𓏏 𓏮 𓏜 **mitte** ⲙⲏϯ!  𓏇 ∼ 𓄡 mațe matsã 𓅓 𓄡 𓏏  𓅱 𓄼 (guts@Aromanian) vs  
 
 𒈦 MAŠ < MAD [[mid]] in 𒈦 medi mišlu "half"  
 𒈦 MAŠ [[mesh]] < MAD in 𐎎𐎄𐎍 madl 𒈦𒈝 mašlum	basket  
@@ -21,7 +21,7 @@ mənt => met meat mit mutual [[mid]]
 𒊑𒈬𒌅 	ri-mu-tu  𐎎𐎉𐎃 mṭḫ מַתָּנָה mataná 𐌼𐌰𐌹𐌸𐌼𐍃 “gift”  gift, present  
 
 
-# Messe  
+# Messe
 𓅓 𓂝 𓈙 𓂋 𓅱 𓇰 | evening | mꜥšr | Ar. المساء al-masāʾ "evening"; mišlu "half-middle" meso  
 
 

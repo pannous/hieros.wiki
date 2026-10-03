@@ -12,7 +12,7 @@
 ⲙⲉⲧ.ⲛⲁϣⲧ.ⲛⲁϩⲃⲓ 	 f. obstinacy  
 
 𓃀 𓂝 𓈖 𓏏 𓄻 | neck | պարանոց paranocʿ փող pʿoł عُنُق ʕunuq @ Arab nyak @ Hungarian "neck"  
-𓃀 𓂝 𓈖 𓏏 𓄻 | neck | bend⇔knick,genick,neck ⇔ 𓐍𓐍𓄈 gurgel ++ 𓋭𓅿? 𓋧? ⇔ Bund, Bein: +++  
+𓃀 𓂝 𓈖 𓏏 𓄻 | neck | bend⇔knick,genick,neck ⇔ [[𓐍]]𓄈 gurgel ++ 𓋭𓅿? 𓋧? ⇔ Bund, Bein: +++  
 𓃀 𓂝 𓈖 𓏏 𓅿 | neck | Bund/boyun@Turk neck… 𓈖𓅘𓎛𓃀𓄹𓏏 nḥbt 𓅘 𓄉 neck 𓄈	 mac 목 mok    ++++  
 𓃀 𓂝 𓈖 𓏏 𓄻 | neck | bend⇔ Hals-Band, Bund, Bein, boyun: ++  
 𓃀 𓃀 𓏲 𓏮 𓄹 𓄹 | collar-bones | boob/brust-Bein 𓈙𓃀𓃀𓄈𓄹 gullet  bork-ˈa	bár "neck" @ Omotic  
@@ -36,7 +36,7 @@
 𓋭 𓅿 | neck | 𓋭 sama 𓊃 ∼ 𓅿 swan !!  
 𓋭 𓅿 | neck | ճիտ čit ≈ 𓊃 sys  
 𓋭 𓅿 | neck | վիզ viz ≈ 𓊃 z  
-𓋭 𓅿 | neck | 𓃀 𓂝 𓈖 𓏏 𓅿 = 𓋭[𓅿](𓅿)  պարանոց paranocʿ "neck"  
+𓋭 𓅿 | neck | 𓃀 𓂝 𓈖 𓏏 𓅿 = 𓋭[[𓅿]]  պարանոց paranocʿ "neck"  
 
 
 𐀵-𐀨-𐀐	to-ra-ke	thorax > throat  

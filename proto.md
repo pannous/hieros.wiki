@@ -1,4 +1,4 @@
-# [[PRO]] proto πρωτο protho πρῶτος first bereshid בראשית [[1]] by-ratio [[𒊕]]𒆗 “first one”  
+# [[PRO]] proto πρωτο protho πρῶτος first bereshid בראשית [[1]] by-ratio [[𒊕]]𒆗 “first one”
 
 Since [[Proto-Elamite]] and [[Proto-Sumerian]] are very similar, they shall just be labeled "proto"  
 
@@ -12,7 +12,7 @@ Excessive prefix in myriad similar forms and meanings:
 
 𓃀 [[bu]]rat ⲣⲁⲧ ⲫⲁⲧ [[ⲣ]] p/ro  
 
-# pronto  
+# pronto
 𓁶 𓊪 𓏏 proto pronto front ᵖhead | 𓁶 𓏏 𓊪 | tip, top| reversed  
 
 𓊃 𓊪 𓏏 𓊗 𓌐 first  
@@ -30,7 +30,7 @@ Excessive prefix in myriad similar forms and meanings:
 𒌑 ≈ 𒋰𒐈𒋰 •[[proto]] > fret > food  
 𒌑 ≈ 𒋰𒐈𒋰 •[[proto]] > [[pro]] verb!  
 
-# πroot  
+# πroot
 𒌑 ʳúᵈ root / reed 𒊑𒐊𒌅 ri-i-tú rītu "pasture" etc ⇔ π[[raš]]  
 𒌑 ʳúᵈ արոտ arot "pasture" < prat prado [[proto]] prairie ⇔  βοτάνη botánē νομός nomós "pasture" !!  
 
@@ -55,9 +55,9 @@ Excessive prefix in myriad similar forms and meanings:
 
 𓊪 𓅮 proto > bird = 𓊪 𓅮  ⲡϩⲁⲗⲏⲧ p-halēt (flutter Vieh vol-  ⇔  
 
-[𓊪](𓊪)[𓏏](𓏏)𓇯𓀭 Father proto Peter  
+[[𓊪]][[𓏏]]𓇯𓀭 Father proto Peter  
 
-𓇯 air < āēr ἀήρ aḗr ουρανός ouranós ⇔  αὔρᾱ aúrā aurōra ⇔ früh πρωΐ prōḯ [[proto]] [𓊪](𓊪)[𓏏](𓏏)𓇯𓀭  
+𓇯 air < āēr ἀήρ aḗr ουρανός ouranós ⇔  αὔρᾱ aúrā aurōra ⇔ früh πρωΐ prōḯ [[proto]] [[𓊪]][[𓏏]]𓇯𓀭  
 
 𓅓 𓂝 𓎡 𓏏 𓏛 | protection | (𓅓 bird 𓂞 da ) => proto vs guard 𓐍 𓂤 𓏏 𓏛 𓏥  
 
@@ -81,7 +81,7 @@ While 𓅱 as infix or suffix the important component is ᵂR in prefix its Wʳ 
 
 𒑙𒋃 bi-rit be[[side]] [[proto]] [[right]] 𒑙𒋃 bi-ŠID beside  
 
-# peri pre  
+# peri pre
 𓊪 𓄡 𓂋 𓏏 𓄲 𓏛 𓏥 | prescription, remedy |  
 𓊪 𓄡 𓂋 𓏏 𓄶 𓇳 pasharad [[π]]"circle" ⇔ [[9]] new  
 𓊪 𓄡 𓂋 𓏏 𓄲 𓇳 | transitory state (description of life) | peri… proto… apo…  

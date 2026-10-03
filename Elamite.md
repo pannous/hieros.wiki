@@ -19,7 +19,7 @@ Elamite cuneiform appears to have used far fewer signs than its Akkadian prototy
 
 Linear Elamite is now (partly/almost) deciphered by Francois Desset and his team. Their recent [paper](https://www.sci-hub.ru/10.1515/za-2022-0003) lacks some of the great explanations and diagrams of earlier papers, it is highly recommended to read [these](https://www.academia.edu/search?q=desset) as well, and watch a seminar https://www.youtube.com/results?search_query=desset+elamite .  
 
-![susa-egypt.png](susa-egypt.png)  
+![[susa-egypt.png]]  
 Near identical building plans of the early temples and very similar early Egyptian and Sumerian [ceremonies](Hieros-gamos) clearly demonstrate that these are not mere trade-artefacts, but in fact proof of a common anchestry of both higher civilizations. The connection with Susa is even stronger (cultic items, decimal numbers, …).  
 
 Before Elamite and Cuneiform diverged they had very close semantic and pictographic correspondences:  
@@ -496,7 +496,7 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 𜑱 𜑳 ku ≈ 𓉔 𒋛 < 𒆪𒊭𒊒 	ku-ša-ru shelter [[𒂡]] < casa 𒋛 < [[𒆟]] KEŠDA [[𓊨]]  
 𜐺 口 kou [[KUR]] karo court square ⇔ Korb  
 𜑤𜉍 capre sheep 𜉚 𜑨 𜑦 𜑥 𜑤𜉍 keя ⇔ 𒇻𜈽 𜓘𜀓 / 𜏏𜀞  see [[gender]]  
-𜑤 𓐍 kreis gray circle 𓊖 [kur](kur) 𜑤 𜑦 @west 𜑥 𜑨 @east 𜑧?  
+𜑤 𓐍 kreis gray circle 𓊖 [[kur]] 𜑤 𜑦 @west 𜑥 𜑨 @east 𜑧?  
 𜐳 𜐼 क c q k •car •cow see [[gender]]  
 𜐲 𜐵 𜐶 𜐷 "k" @west  
 𜐳 west 𜐴 𜒕 [k](https://hatamti-elam.uliege.be/sign/11) @east 𜒖 𜒗 𜐸 𜐹 𐊽 K₂ 𜏌 continuum vs 𜒔 𜒕 𜒖 𜒗 𜐸 𜐹 P peculiar  

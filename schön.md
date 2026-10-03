@@ -1,4 +1,4 @@
-[𓄤](𓄤) schön=fair  
+[[𓄤]] schön=fair  
 
 𓋴 𓄤 𓆑 𓂋 #snfr schön&fair  
 

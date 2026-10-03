@@ -1,5 +1,5 @@
 𓄔 𓄕 𓂈 󵐽 
-[𓄔](𓄔)  
+[[𓄔]]  
 
 𓇥 𓂋 𓆓 𓄔 | leaf | ear™ #artum @ Akkadian!  وَرَقَة waraqaᵐ 
 

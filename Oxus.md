@@ -9,7 +9,7 @@ Oxus Civilization ∼ Bactria–Margiana Archaeological Complex [BMAC](https://e
 ![](http://2.bp.blogspot.com/-LVB--Jp9Gu8/VH26fw4hhOI/AAAAAAAAFwA/2o603f3ylQ4/s1600/Khurasan.png)  
 
 Upper Amu Darya (Oxus River):  
- Afghanistan, eastern [Turk](Turk)menistan, southern Uzbekistan and western [Taji](Tocharian)kistan  
+ Afghanistan, eastern [[Turk]]menistan, southern Uzbekistan and western [Taji](Tocharian)kistan  
 
 mud brick houses were first occupied c. 7200 BC  
 goats and sheep and grew wheat and barley  
@@ -26,15 +26,15 @@ in prehistoric southern Turkmenistan, rain-fed cultivation of cereals was imposs
 
 Writing: [Anau seal](http://www.sino-platonic.org/complete/spp124_anau_niya_seals.pdf) five markings which are similar to Chinese "small seal" characters  
 ![image](https://user-images.githubusercontent.com/516118/58876149-c3e43f80-86bc-11e9-979d-9fe852972037.png)  
-The only match to the Anau seal is a small jet seal of almost identical shape from Niyä (near modern Minfeng) along the southern Silk Road in Xinjiang, originally thought to be from the Western Han dynasty but now thought to date to 700 BC. The only other known jet-(pitch coal)-seals come from [Maykop](Maykop)!  
+The only match to the Anau seal is a small jet seal of almost identical shape from Niyä (near modern Minfeng) along the southern Silk Road in Xinjiang, originally thought to be from the Western Han dynasty but now thought to date to 700 BC. The only other known jet-(pitch coal)-seals come from [[Maykop]]!  
 
-About 1800 BC, the walled BMAC centres decreased sharply in size. Each oasis developed its own types of pottery and other objects. (break down of 'state') Tazabagyab remains resemble those of the nomads of the [Andronovo](Andronovo) culture. Kurgan cemeteries of the Bishkent type appeared with pottery that mixed elements.  
+About 1800 BC, the walled BMAC centres decreased sharply in size. Each oasis developed its own types of pottery and other objects. (break down of 'state') Tazabagyab remains resemble those of the nomads of the [[Andronovo]] culture. Kurgan cemeteries of the Bishkent type appeared with pottery that mixed elements.  
 
-The relationship between Altyn-Depe and the [Indus](Indus) Valley seems to have been particularly strong.  
+The relationship between Altyn-Depe and the [[Indus]] Valley seems to have been particularly strong.  
 There is evidence of sustained contact between the BMAC and the Eurasian steppes to the north, intensifying c. 2000 BC.  
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Compartmented_Seal_with_Bird-Headed_Man_with_Snakes_LACMA_AC1995.5.6.jpg/440px-Compartmented_Seal_with_Bird-Headed_Man_with_Snakes_LACMA_AC1995.5.6.jpg)  
-[Tyrant](Tyrant)  
+[[Tyrant]]  
 
 Bactria–Margiana material has been found at Susa.  BMAC material is subsequently found further to the south in Iran, Afghanistan, Nepal, India and Pakistan, the subsequent movement of Indo-Iranian-speakers 'after they had adopted the culture of the BMAC'.  
 
@@ -42,6 +42,6 @@ The male specimens belonged to haplogroup E1b1a (1/18), E1b1b (1/18), [G](PIE) (
 
 See Andronovo / Afanasevo  
 
-See [Mergar](Mergar)/Mehrghar for Harappan civilization, [Turk](Turk)/Tocharian at Tarim basin and [China](china)  
+See [[Mergar]]/Mehrghar for Harappan civilization, [[Turk]]/Tocharian at Tarim basin and [[China]]  
 
 Tarim Mummies surprisingly [found](https://www.science.org/content/article/western-china-s-mysterious-mummies-were-local-descendants-ice-age-ancestors) to be Holocene [[ANE]] relics with (near) zero influx of [BMAC](Oxus) or [[Afanasievo]] ancestry!  

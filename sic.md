@@ -1,4 +1,4 @@
-[𓌳](𓌳) sickle 𴄠 
+[[𓌳]] sickle 𴄠 
 
 
 sic erat scriptum, "thus was it written"  
@@ -7,5 +7,5 @@ inserted after a quoted word or passage indicates that the quoted matter has bee
 
 Used to indicate a seeming error which might be a **semantic* shift**:  
 
-e.g. **Ham**s[ter](𓄛) 𓃹𓃺 [sic](sic) ≠ Hammel Hase  
+e.g. **Ham**s[ter](𓄛) 𓃹𓃺 [[sic]] ≠ Hammel Hase  
 

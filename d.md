@@ -1,15 +1,15 @@
 𓂧 𴂽 𓏏 D d δ ḏ ʣ ʒ ϫ ᶞ ᵟ ᵈ  Þ þ ð ḍ
-[𓏏](𓏏) Dell/Tell [dual](Dual) [[󴩟]] 𓂒 𓂑 [[tit]]
-[Δ](δ) deltal   danta teeth  
-[𓏚](𓏚) dorn / thorn [𓇮](𓇮) dent 𓄑 ⇔ 𜒣 z 𜐎 ze 𜐇 [[zahn]]  
-[𓏙](𓏙) Diu / [Ding](Ding)ir / Don™ ⇔ [dual](Dual) [[𓂝]][[𓂢]]  
+[[𓏏]] Dell/Tell [[dual]] [[󴩟]] 𓂒 𓂑 [[tit]]
+[[Δ]] deltal   danta teeth  
+[[𓏚]] dorn / thorn [[𓇮]] dent 𓄑 ⇔ 𜒣 z 𜐎 ze 𜐇 [[zahn]]  
+[[𓏙]] Diu / [[Ding]]ir / Don™ ⇔ [[dual]] [[𓂝]][[𓂢]]  
 [[𓎆]] ten  
 [[𓍑]] #ḏ dz ts zünd  
-[𓂞](𓂞) #ḏ dar dharm [[𒆕]] DU do! 𐀆𐀈𐀕𐀙 δεδομένα !  
-[𓂧](𓂧) δar dast[𓂞](𓂞) Daumen [dual](Dual)  𓂧 yad يَد  
-[𓆓](𓆓) Djungle 𓆔 Dschlange < Q > K  
-[𓈋](𓈋) [Dual](Dual) Tal 𓈌 𓏏 double ⇔ zwei [[2]]  
-[𓉴](𓉴) pyramidon  
+[[𓂞]] #ḏ dar dharm [[𒆕]] DU do! 𐀆𐀈𐀕𐀙 δεδομένα !  
+[[𓂧]] δar dast[[𓂞]] Daumen [[dual]]  𓂧 yad يَد  
+[[𓆓]] Djungle 𓆔 Dschlange < Q > K  
+[[𓈋]] [[Dual]] Tal 𓈌 𓏏 double ⇔ zwei [[2]]  
+[[𓉴]] pyramidon  
 [[𓊽]] Djet  
 [[ϫ]] dj ɗ ɠ dg ϛ δ ds ð dh đ dt  
 [[𒆕]] DU do!  
@@ -24,7 +24,7 @@
 [[𓍑]] [[𓍒]] [[𓍘]] #ḏ #dj  
 𔔂𔔃𔔆𔔇𔔈𔔄𔔅 Anatolian Hieroglyphs  
 
-[Δ](δ) deltal 𒈦𒄘𒃼 dalla2 dala2 ‘thorn, pin, needle’ PIE  *dholg-o-* ‘thorn, pin, needle’ 𒊑  
+[[Δ]] deltal 𒈦𒄘𒃼 dalla2 dala2 ‘thorn, pin, needle’ PIE  *dholg-o-* ‘thorn, pin, needle’ 𒊑  
 
 d- 𐀅 da 𐀆 de 𐀇 di 𐀈 do 𐀉 du  
 t- 𐀲 ta 𐀳 te 𐀴 ti 𐀵 to 𐀶 tu  
@@ -45,8 +45,8 @@ T- 𐘳 TA 𐘃 TE 𐘠 TI 𐘄 TO  𐘹 TU
 
 
 🌙 TAL 달 tal タta 多 duor dyear 月 yuèri 曰yuē 日rì  于 Yú  
-☽ tal tell 𓇹 𓇺 [dual](Dual) 𓈋  
-多 MunDuo 🌗 a[Mount](Menge) [𓇹](𓇹) 𓇺  🌑🌒🌓🌔🌕🌖🌗🌘🌙🌚🌛 🌜[𓇸](𓇸)[𓇷](𓇷)  
+☽ tal tell 𓇹 𓇺 [[dual]] 𓈋  
+多 MunDuo 🌗 a[Mount](Menge) [[𓇹]] 𓇺  🌑🌒🌓🌔🌕🌖🌗🌘🌙🌚🌛 🌜[[𓇸]][[𓇷]]  
 歹 dai = die  
 +D a'Dagger Dolch  🗡 ᛞ Δ Ⲇ	*dagaz* Day  
 𐀅 DA TA ト TO ㅅ tho = but ⺊卜 DI/BI:DIVINE DE¬BÙ 不  

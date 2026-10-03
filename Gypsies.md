@@ -6,18 +6,18 @@ Interestingly Roman(ⲣⲱⲙⲓ) in coptic means human.
 
 As they belong to [indo-european](pie) we can recognise parts of that language:  
 
-present imperative - ker! ⇔ [𓂓](𓂓) kar = work  
+present imperative - ker! ⇔ [[𓂓]] kar = work  
 
-te ker.el -to do ⇔ [𓂓](𓂓) ⇔ kardan karman …  "takecare"  suffix -l 3rd person  
+te ker.el -to do ⇔ [[𓂓]] ⇔ kardan karman …  "takecare"  suffix -l 3rd person  
 te [ha](Hase).l - to eat  
 
 The .el verb marker is also common in the [[Caucasus]]
 
-Being an Indo-Aryan language, their [pronouns](Pronouns) are quite European:  
+Being an Indo-Aryan language, their [[pronouns]] are quite European:  
 
 | person | singular |	plural |  
 |-------|---------|----------------------|  
-1.ps 	|me kerav | 	ʷa[men](men) keras  
+1.ps 	|me kerav | 	ʷa[[men]] keras  
 2.ps 	|tu keres | 	tumen keren  
 3.ps 	|jov kerel| 	jon keren  
 

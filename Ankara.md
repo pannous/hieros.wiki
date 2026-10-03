@@ -10,4 +10,4 @@ Hattic had bronze tech similar to levant ('bony' deer [art](https://i0.wp.com/wi
 It is not known whether the Hurrians and Hattic speakers—the Hattians—were displaced by the speakers of Hittite, were absorbed by them, or just adopted their language. 𓃶  
 ![image](https://user-images.githubusercontent.com/516118/36603566-6f511c24-18bb-11e8-9c8b-4f0e3ed10c6a.png)  
 
-… 1200 AD: 𓋹𓊖 [Ankor Wat](https://en.wikipedia.org/wiki/Ankor_Wat) see [Khmer](Khmer) too remote! But see [kur](kur)  
+… 1200 AD: 𓋹𓊖 [Ankor Wat](https://en.wikipedia.org/wiki/Ankor_Wat) see [[Khmer]] too remote! But see [[kur]]  

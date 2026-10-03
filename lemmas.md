@@ -23,7 +23,7 @@ n%C3%A9%E1%B8%B1us
 
 [h%E2%82%82ep-](https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/h%E2%82%82ep-)  
 
-https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/[h%E2%82%82%C3%A9k%CA%B7eh%E2%82%82](h%E2%82%82%C3%A9k%CA%B7eh%E2%82%82)  
+https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/[[h%E2%82%82%C3%A9k%CA%B7eh%E2%82%82]]  
 
 [d%CA%B0eh%E2%82%81-](https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/)  
 d%CA%B0eh%E2%82%81-  
@@ -93,7 +93,7 @@ b%CA%B0eh%E2%82%81-
 b%CA%B0eh%E2%82%82-  
 [b%CA%B0eh%E2%82%82%C7%B5os](https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/)  
 b%CA%B0eh%E2%82%82%C7%B5os  
-https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/[b%CA%B0eh%E2%82%82%C7%B5%CA%B0%C3%BAs](b%CA%B0eh%E2%82%82%C7%B5%CA%B0%C3%BAs)  
+https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/[[b%CA%B0eh%E2%82%82%C7%B5%CA%B0%C3%BAs]]  
 
 [b%CA%B0eh%E2%82%82g-](https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/)  
 b%CA%B0eh%E2%82%82g-  
@@ -185,9 +185,9 @@ b%CA%B0owd%CA%B0%C3%A9yeti
 b%CA%B0red%CA%B0-  
 [b%CA%B0reg-](https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/b%CA%B0reg-)  
 
-https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/[b%CA%B0r%C3%A9h%E2%82%81wr%CC%A5](b%CA%B0r%C3%A9h%E2%82%81wr%CC%A5)  
+https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/[[b%CA%B0r%C3%A9h%E2%82%81wr%CC%A5]]  
 
-https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/[b%CA%B0r%C3%A9h%E2%82%82t%C4%93r](b%CA%B0r%C3%A9h%E2%82%82t%C4%93r)  
+https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/[[b%CA%B0r%C3%A9h%E2%82%82t%C4%93r]]  
 
 [b%CA%B0reHg-](https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/b%CA%B0reHg-)  
 
@@ -301,11 +301,11 @@ d%C3%A9ywih%E2%82%82
 dh%E2%82%83t%C3%B3s  
 [diwy%C3%B3s](https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/diwy%C3%B3s)  
 
-https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/[dl%CC%A5h%E2%82%81g%CA%B0%C3%B3s](dl%CC%A5h%E2%82%81g%CA%B0%C3%B3s)  
+https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/[[dl%CC%A5h%E2%82%81g%CA%B0%C3%B3s]]  
 
 [dlong%CA%B0os](https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/dlong%CA%B0os)  
 
-https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/[dn%CC%A5%C7%B5%CA%B0w%C3%A9h%E2%82%82s](dn%CC%A5%C7%B5%CA%B0w%C3%A9h%E2%82%82s)  
+https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/[[dn%CC%A5%C7%B5%CA%B0w%C3%A9h%E2%82%82s]]  
 
 [d%E1%B9%93m](https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/d%E1%B9%93m)  
 
@@ -333,13 +333,13 @@ dw%C3%B3h%E2%82%81
 
 [d%CA%B0e](https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/d%CA%B0e)  
 
-https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/[d%CA%B0%C3%A9d%CA%B0eh%E2%82%81ti](d%CA%B0%C3%A9d%CA%B0eh%E2%82%81ti)  
+https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/[[d%CA%B0%C3%A9d%CA%B0eh%E2%82%81ti]]  
 
 [d%CA%B0ed%CA%B0%C3%B3rse](https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/)  
 d%CA%B0ed%CA%B0%C3%B3rse  
 [d%CA%B0ed%CA%B0%C3%B3wg%CA%B0e](https://en.wiktionary.org/wiki/)  
 Reconstruction:Proto-Indo-European/d%CA%B0ed%CA%B0%C3%B3wg%CA%B0e  
-https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/[d%CA%B0%C3%A9%C7%B5%CA%B0%C5%8Dm](d%CA%B0%C3%A9%C7%B5%CA%B0%C5%8Dm)  
+https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/[[d%CA%B0%C3%A9%C7%B5%CA%B0%C5%8Dm]]  
 
 [d%CA%B0eg%CA%B7%CA%B0-](https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/)  
 d%CA%B0eg%CA%B7%CA%B0-  
@@ -391,7 +391,7 @@ d%CA%B0%C7%B5%CA%B0u-
 d%CA%B0%C7%B5%CA%B0yes-  
 [d%CA%B0%C7%B5%CA%B0y%C3%A9si](https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/)  
 d%CA%B0%C7%B5%CA%B0y%C3%A9si  
-https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/[d%CA%B0%C7%B5%CA%B0y%C3%A9steros](d%CA%B0%C7%B5%CA%B0y%C3%A9steros)  
+https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/[[d%CA%B0%C7%B5%CA%B0y%C3%A9steros]]  
 
 [d%CA%B0g%CA%B7%CA%B0ey-](https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/)  
 d%CA%B0g%CA%B7%CA%B0ey-  

@@ -4,7 +4,7 @@
 
 𓌃 𓂧 #MD מדע matter™ מַדָּע madá [[math]] mot/word mwd￫wrt mówić "science, understand(ing)" [[mind]]
 
-⇔ 𓍆 [[measure]] meter [𓌼](𓌼)   metric  
+⇔ 𓍆 [[measure]] meter [[𓌼]]   metric  
 
 𓈗 precision, exactness …? ⇔ [[Math]] measure metric !?  
 

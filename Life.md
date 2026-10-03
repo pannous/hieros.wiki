@@ -4,7 +4,7 @@
 
 [[𒍣]] ziᵒⁿ 𓋹 Zoonk  
 
-[𓋹](𓋹)𐀼𐦞☥♀早单單  
+[[𓋹]]𐀼𐦞☥♀早单單  
 
 𓋹𓈖𓐍 naᵞpištú 𒈾𒄫𒌓 na𓇑vista  [[peculiar]] נֶפֶשׁ néfesh en-psyche na¬fish 🐟 🐠 🐡 𒍖  
 
@@ -40,8 +40,8 @@ As letter TI, ZA
 
 
 
-[𓋹](𓋹) կյանք   kjankʰ >  
-[𓋹](𓋹) Sanka 生 shēng 身  
+[[𓋹]] կյանք   kjankʰ >  
+[[𓋹]] Sanka 生 shēng 身  
 Dianka  
 Bionka 𓋹𓋹  Bios ⲟⲩⲃⲓⲟⲥ  
 Vieanka 𓋹  

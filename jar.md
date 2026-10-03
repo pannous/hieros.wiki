@@ -20,7 +20,7 @@ W23 𓏋
 𓏠 𓈖 𓎂 𓎿 | jar (for liquids) | банка banka 瓶 bin  
 𓏠 𓈖 𓏴 𓏌 | jar, measure of capacity |  
 
-M6 [𓆵](𓆵) Jahr  
+M6 [[𓆵]] Jahr  
 
 ALL of the Following Words mean Jar  
 جَرَة jara جرة gara giara γυάλα gyála glass 𐌺𐌰𐍃 Krug  器 | gear,jar |  

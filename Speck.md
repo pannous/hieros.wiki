@@ -1,4 +1,4 @@
-[𓆌](𓆌) Sobek  
+[[𓆌]] Sobek  
 
 𓌵 [[spect]] ⇔ spy, späh, spick  
 

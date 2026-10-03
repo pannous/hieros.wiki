@@ -1,4 +1,4 @@
-# 𓅾 fear  
+# 𓅾 fear
 
 𓂋 PIE wer "call, be/make wary/aware " in wehr fear PIE per peril  
 𓁹 wer ὁράω see οὖρος watch ὤρα care [[guard]]  
@@ -34,11 +34,11 @@ Very fluent R⇔L peur⇔pale forms:
 𒁍𒈛𒌅 	pu-ruḫ-tu •Flucht < •Furcht  
 𒁍𒈛𒌅 	fear(someness) ⇔ beast 𒁍𒇻 	•puᵏ-ru  
 
-# •GVR  
+# •GVR
 𒅆  ҡурҡыу qurqïw “fear”  
 
 𓋴 𓂋 𓅾 Graus <  
-𓋴 𓂋 𓅾 gorky qorxu ҡурҡыу *kork@Turk ⇔ [[Kerker]] [𓂓](𓂓)[[𓊖]]  
+𓋴 𓂋 𓅾 gorky qorxu ҡурҡыу *kork@Turk ⇔ [[Kerker]] [[𓂓]][[𓊖]]  
 𓋴 𓂋 𓅾 > kuwaya @ Luwian  
 𓋴 𓂋 𓅾 ჴერლʻომ qerlʻom  
 𓋴 𓂋 𓅾 кхера   qērə  
@@ -46,7 +46,7 @@ Very fluent R⇔L peur⇔pale forms:
 
 𓋴 𓂋 𓅾 შიში šiši “Schiss” (vulgar)  (𓂋 𓅾 'os vulgar latin)  
 
-# horror  
+# horror
 
 𒄯 𒁀 𒋗 ḫur-ba-šu | [[horror]] fear  
 𒄯 𒁀 𒋗 ḫur -baʳ -šu | hoar frost  
@@ -54,7 +54,7 @@ Very fluent R⇔L peur⇔pale forms:
 𒄯 𒁀 𒋗 	ˢḫur-ba-šu  | 𓋴 𓂋 𓅾 | fear  
 𒄯 𒁀 𒋗 	ᵍḫur-ba-šu  | 𓋴 𓂋 𓅾 | Graus  
 
-# Terror  
+# Terror
 𓎛 𓁷 𓂋 ḫair-ob-arse | ha.fear / horror / terror / dread  
 
 𐎫𐎼𐎿𐎫𐎡𐎹 (t-r-s-t-i-y /tạrsatiy/)  

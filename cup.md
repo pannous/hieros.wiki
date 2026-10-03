@@ -1,4 +1,4 @@
-[𓎡](𓎡) Letter c / k  κούπα koúpa 𒟯 
+[[𓎡]] Letter c / k  κούπα koúpa 𒟯 
 
 𒠵  𒦘𒟯 cop ≈ cup 𒅥 𒅗· 𒃻 KA·GAR KU2 capacity  𒅤  
 

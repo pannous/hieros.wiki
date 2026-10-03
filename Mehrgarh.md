@@ -15,10 +15,10 @@ The oldest evidence for the drilling of human teeth in vivo was found in Mehrgar
 
 The oldest ceramic figurines in South Asia were found at Mehrgarh. They occur in all phases of the settlement and were prevalent even before pottery appears, like in the Fertile Crescent and Europe.  
 
-It became a central hub for merchandise and [cowry](cowry) shells just after shells faded in importance in Varna.  
+It became a central hub for merchandise and [[cowry]] shells just after shells faded in importance in Varna.  
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/MET_2003_592_2_O.jpg/440px-MET_2003_592_2_O.jpg)  
- compare early [swastika](swastika) plates.  
+ compare early [[swastika]] plates.  
 
 urn burials (4000∼3300 BCE)  
 
@@ -54,7 +54,7 @@ Elam ⇔ [Awan](https://en.wikipedia.org/wiki/Awan_(ancient_city)) 𒀀𒉿𒀭�
 
 early Cast Copper 4000BC  
 
-[Mehrgarh](https://en.wikipedia.org/wiki/Mehrgarh) Mehrgahr Mergahr Mehrgar  <?> [nagar](Nagar) ?  
+[Mehrgarh](https://en.wikipedia.org/wiki/Mehrgarh) Mehrgahr Mergahr Mehrgar  <?> [[nagar]] ?  
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Moyen_Orient_3mil_aC.svg/2880px-Moyen_Orient_3mil_aC.svg.png)  
 Speculative map could be wrong  

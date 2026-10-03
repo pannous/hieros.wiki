@@ -137,7 +137,7 @@ PU ∼ Փ ∼ ɸ ∼ B ∼ 𐊷𐎔 [[bi]][[part]] ⇔ 𐀟? 𐙐?
 zu ∼ ZA	[[𐎕]] Zain [[𐎑]] ZU Śade [[𐏂]] SSA  [[𒍝]] ZA ⇔ [[𒌉]] ⇔ 𓊃  
 R ∼ 𓎫 ∼ [[𓂋]]  
 Šu 𒈝 ∼ 彡 shān  三 sān 巛 chuān 川, 巜 channel 𐙦? ⇔ [[sys]]  
-NA ∼ 𓈖𓈖 ∼ 𐦊 ∼ niér 二 [2](2) nahr  نهر nāru  
+NA ∼ 𓈖𓈖 ∼ 𐦊 ∼ niér 二 [[2]] nahr  نهر nāru  
 k ∼ क ∼ 𐌊K in one form:  
 ![](https://user-images.githubusercontent.com/516118/122801376-4e0f9880-d2c4-11eb-9003-0ac248eba5a9.png)  
 
@@ -165,7 +165,7 @@ worm    *krmi-*  кирм! krumm wurm कीड़ा kīṛā 𐍅𐌰𐌿𐍂�
 snake   ši-in   šinak [[𓆑]]𓈖𓍿[[𓆙]] ⇔ 𓋴𓃀𓈖𓂻 [[serpent]]  
 blood   sa-an   sangue 𓊃𓈖𓆑𓂐 𓏥 snám ख़ून xūn 血 xuèn goni    gene  
 horn    qa-as-su    κέραs qurs 𓄋 قرن=carn ⇔ ossu,osteo  
-rope	šama [𓍿](𓍿) [[𓎀]] sīma@OEN ገመድ gämäd  σχοινί shoini  綱 ちな china 綱 つな tsuna ⇔ Strang, Saum  
+rope	šama [[𓍿]] [[𓎀]] sīma@OEN ገመድ gämäd  σχοινί shoini  綱 ちな china 綱 つな tsuna ⇔ Strang, Saum  
 [[hair]]	še shair  
 nose    *šim-* 𓋴𓈖𓂉𓀁 smell, sense  
 [[woman]] zana зан san gyne [[dame]] 𓊃𓏏𓁐 zante  
@@ -180,7 +180,7 @@ hand    [[ŠU]].MEŠ, kir-pi (hands)  手shǒu carpe [[2]]
 mountain    el-pi   Alp(en)  
 day     na-an   noon (ƒ)  
 name    hi-iš   heisse ⇔ near r.m in Elamite!  
-[[all]]	ku-ti-na  ⇔ [𓎟](𓎟) = [[𒆗]] kall  [[𒌦]] kalam  
+[[all]]	ku-ti-na  ⇔ [[𓎟]] = [[𒆗]] kall  [[𒌦]] kalam  
 other	'daae   ⇔ [[dual]]  
 to see  siya-   seeye  
 to kill     halba-  kill.ba  

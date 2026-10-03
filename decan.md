@@ -74,7 +74,7 @@ Decans gave way to a lunar division of 27 or 28 lunar stations, also known as ma
 💡 𓇮𓏏𓇼 | 𓊨𓏏𓆇  Sopdet & Ishtar ≈ 𓊨 𓏏 𓏙 𓏏 near 𓃅 Orion & Twins  ⚠️  
 💡 𓇼𓇔 "King Star" Sirius ≈ Shar-i-Sharu [[Shar]] 𒊹 šar₂ Šukūdu Procyon ⇔ 𓊁 𓄊 𓋴 𓏏 | 󳙝  
 𓇮 cone ≈ canopy ≈ Canopus 2nd brightest star💡 “Kar-bash” or “Pe-sebet” 𓋴 𓇮 𓂧 𓌪 / 𓋴 𓃀 𓇼 𓏤  
-𓇮 cone ≈ chien ≈ canis (major/minor) [wanderword](Wanderword) for [dog](dog) [𓃡](𓃡) [𓃢](𓃢)  
+𓇮 cone ≈ chien ≈ canis (major/minor) [[wanderword]] for [[dog]] [[𓃡]] [[𓃢]]  
 𓇮 ᶜanubis < janupus < Jnpw > ⲁⲛⲟⲩⲡ Anubis 𓇋 𓈖 𓊪 𓁣 ≈ 𓉈 𓊹 𓉯 ≈ 𓃢 ≈ 𓃡 ☑ ⇔ Januar ♀  
 𓊨 𓏏 𓏙 𓏏 | Ishtar Sothis Sopdet Thea Sirius main star(s) [[twin]]s? ⇔ Stunden Calendar!  
 

@@ -269,7 +269,7 @@ Days of the lunar month Day  Name  Egyptian  Meaning (if known)
 27 𓅱 𓈙 𓃀 𓎲 	Wšb  	Unknown  
 28 𓉳 𓏌 𓏏 𓇯  𓎲 Ḥb Sd Nwt  	"The Jubilee of Nut"  
 29 𓊢 𓀸 𓎲 Ꜥḥꜥ  	Unknown  
-30 𓉐 𓂋  𓏏 𓂻  𓊃 𓊾 𓏏 𓏭  𓎲 	Prt Mn  	"The Going Forth of Min" [𓋉](𓋉) sic??  
+30 𓉐 𓂋  𓏏 𓂻  𓊃 𓊾 𓏏 𓏭  𓎲 	Prt Mn  	"The Going Forth of Min" [[𓋉]] sic??  
 
 # 24 hours vs 24 days in month?
 365 = 15 "months" à 24 days + 5 extra days  

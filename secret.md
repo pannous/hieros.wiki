@@ -1,4 +1,4 @@
-[𓂦](𓂦)  
+[[𓂦]]  
 
 𓋴 𓈙 𓏏 𓍔 𓄿 𓏜 | (adj.) secret | seç'et(tia) secretary  
 𓋴 𓈙 𓏏 𓍔 𓄿 𓏜 | © make secret, mysterious, make inaccessible |  

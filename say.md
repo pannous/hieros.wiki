@@ -1,4 +1,4 @@
-[𓆓](𓆓)𓂧 [[chat]] / [[dice]] say > ce @ Hausa  
+[[𓆓]]𓂧 [[chat]] / [[dice]] say > ce @ Hausa  
 
 𓊥 ∼= 𓐍𓂋𓊤𓆑𓏮 says  
 𓇋𓋓  

@@ -7,13 +7,13 @@ Sambet ≈ [[𒌓]] [[𒂍]] [Shamas](sun) [[Beith]]  ( 𒌓 TAM > ŠAM )
 𒂍𒌓	 e₂ud  House of the Sun  week(days)  
 𒂍𒌓 e₂ud	ʷeũd	Wende week 𒌚  
 
-SAMBET   𓋴𓃀𓄿[𓇼](𓇼)𓇳   𓊃 𓊪 𓊗  
-[7](7) stars (5 planets 𓇻 + 𓇳 𓇹 )  
+SAMBET   𓋴𓃀𓄿[[𓇼]]𓇳   𓊃 𓊪 𓊗  
+[[7]] stars (5 planets 𓇻 + 𓇳 𓇹 )  
 7 simple times 𓊃𓊪𓊗  
-7 symbols [𓊃](𓊃) ϫⲓⲛⲃⲱⲗ ⲉϭⲟⲩ  
+7 symbols [[𓊃]] ϫⲓⲛⲃⲱⲗ ⲉϭⲟⲩ  
 7-day-week: 7-moon / semi-moon / half-moon  
 7 𐍃𐌰𐌼𐌰𐌸 gesammt samst(tag) SAMBET(Tag) semaine(week) vs 𓁶 𓏤 𓇳 𓎆 ten day week  
-8 'samānā@Akkad 8 ach.many [𓎛](𓎛)[𓏠](𓏠)[𓈖](𓈖)[𓅱](𓅱) < восьмой ∼ bosmony ϣⲙⲟⲩⲛ 八丷♉𓃾𐂍 ثَمَانِيَة  ṯamāniya ṯ∼f!  
+8 'samānā@Akkad 8 ach.many [[𓎛]][[𓏠]][[𓈖]][[𓅱]] < восьмой ∼ bosmony ϣⲙⲟⲩⲛ 八丷♉𓃾𐂍 ثَمَانِيَة  ṯamāniya ṯ∼f!  
 10 𒌑 𒁲 𒇷 šam.bi.li sampulo "ten" ⇔ лу lu  
 
 𒉆 SIM/NAM •number numero = sumero شماره šomâre in 𒉆𒐊 "group of 5" [[sambet]]  
@@ -40,7 +40,7 @@ SAMBET   𓋴𓃀𓄿[𓇼](𓇼)𓇳   𓊃 𓊪 𓊗
 Tags after [[Sambet]] (Samstag)  
 days after saturday: Sunday  
 
-SATURDAY < SAM[PeTer](Peter)-DAY:  
+SATURDAY < SAM[[PeTer]]-DAY:  
 sâmbătă Romanian  
 szombat Hungarian  
 šambat Parthian šmbt  
@@ -61,7 +61,7 @@ Saturday (sept-day seventh-day 7-day)
 The 'M' in the root SAMBET was not added to semitic Sabat שַׁבָּת shabát,  
 Sabat is a contraction of Sambet! However it was a pretty early one: 𒋗𒁀𒀜 šu-ba-at jubilations  
 
-[𓊃](𓊃)Sym was reduced to Sys/Sy-  
+[[𓊃]]Sym was reduced to Sys/Sy-  
 
 WEEK:  
 ἑβδομάς (s)hebdomás  
@@ -72,15 +72,15 @@ septimāna
 sabata  
 тхьамафэ (tḥāmāfă)  
 semajno  
-semaine (7=14/2) [semi](semi) = 1/2  
+semaine (7=14/2) [[semi]] = 1/2  
 saba𓇼 𓋴𓃀𓄿𓇼𓇳  星期 xīngqī  
 सप्ताह (hi) m (saptāh)  
 हफ़्ता (hi) m (haftā) Hälfte 1/2  
 هفته (fa) (hafte) < hebdomás < ἑβδομάς septimā𓇼 7  
 
-ἑβ : epi-zyklen < sept [separate](separate) > sect  
+ἑβ : epi-zyklen < sept [[separate]] > sect  
 
-[SEMI](semi)T  
+[[SEMI]]T  
 
 zambet > zaman(time/Zeit)  
 

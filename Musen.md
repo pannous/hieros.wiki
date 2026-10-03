@@ -17,17 +17,17 @@
 𒄷 𒈬𒁷 𒈬𒋾𒅔	mušen mu-ti-in mu-tin	mutin "bird"  
 
 [[𒄷]] mušen Mus/Hen Huhn = Bird  
-[𓄿](𓄿) [Har](Har)[bingers](Ba) Häher Heron  
-[𓅃](𓅃) Herolds [Messenger](Ba) Sänger 🎜  
-[𓅓](𓅓) letter M  (amBi-valent: B.r) mute 🔇 brut ≠ hoot  
-[𓅱](𓅱) letter [W](w):UN *mwn* *huhn* *hen* quail chicken 🎜 moan maulen  
-[𓅐](𓅐) Mut = Mutter (mother earth) 🔇 mute 🎜 mourn death [𓅞](𓅞)  
-[𓅃](𓅃) chorus 🎜 chrysus [𓋞](𓋞) screetch  
-[𓅂](𓅂) Tweet 🎜 #ty[w](w) thoot [𓅞](𓅞) vs  
-[𓅭](𓅭) sang 🎜 [𓅂](𓅂) sing fink  
-[𓅠](𓅠) FAI find ⇔ fink pfeifen 🎜 pick  
-[𓅡](𓅡) Pfauchen (hiss)  
-[𓅰](𓅰) Mast?  
+[[𓄿]] [[Har]][bingers](Ba) Häher Heron  
+[[𓅃]] Herolds [Messenger](Ba) Sänger 🎜  
+[[𓅓]] letter M  (amBi-valent: B.r) mute 🔇 brut ≠ hoot  
+[[𓅱]] letter [[W]]:UN *mwn* *huhn* *hen* quail chicken 🎜 moan maulen  
+[[𓅐]] Mut = Mutter (mother earth) 🔇 mute 🎜 mourn death [[𓅞]]  
+[[𓅃]] chorus 🎜 chrysus [[𓋞]] screetch  
+[[𓅂]] Tweet 🎜 #ty[[w]] thoot [[𓅞]] vs  
+[[𓅭]] sang 🎜 [[𓅂]] sing fink  
+[[𓅠]] FAI find ⇔ fink pfeifen 🎜 pick  
+[[𓅡]] Pfauchen (hiss)  
+[[𓅰]] Mast?  
 
 𒄷 mıriçık @ [[Zazaki]] µbiriç "bird"  
 
@@ -50,11 +50,11 @@ Musizieren = SuMa 𓈙𓅓 MuSa 𓇗 music ⇔ Mythen
 
 𒀭𒅎𒈪𒄷 anzud2  mušen  𒀭𒅎𒂂𒄷 anzud mušen  𒀭𒅎𒄷 AN.IM mušen  "a mythological eagle" #anzû  
 
-Living on the Tree of [Life](Life) / Tree of [Birth](Ba) :  
-The famous 木 Mùs Tree [𓄟](𓄟) 3 [𓅓](𓅓) 🎜  
+Living on the Tree of [[Life]] / Tree of [Birth](Ba) :  
+The famous 木 Mùs Tree [[𓄟]] 3 [[𓅓]] 🎜  
 Magic 魔术 móshù  
 Mystic Mythen  
-See [cosmos](cosmos)  
+See [[cosmos]]  
 
 # messanger
 𒄷 bu₃ bird bøate Boote
@@ -63,8 +63,8 @@ See [cosmos](cosmos)
 𒀭𒃲 an.gul angel
 
 
-[𓇋](𓇋) Fie(ξ/δ/γ) 飛 fēi(gel) fly flee OPTER [𓇋](𓇋)PTHER  
-[𓅯](𓅯) flu gale gull vol(er)𓅫GVAL/GVER𓅪 𒃲 (S)wal𓅪very fowl viel foul? Vul𓅐 Vieh flieg⇔frog?  
+[[𓇋]] Fie(ξ/δ/γ) 飛 fēi(gel) fly flee OPTER [[𓇋]]PTHER  
+[[𓅯]] flu gale gull vol(er)𓅫GVAL/GVER𓅪 𒃲 (S)wal𓅪very fowl viel foul? Vul𓅐 Vieh flieg⇔frog?  
 
 GVER𓅪 gorrión gavilán 𓅫GVAL Sperling vs Sperber sparrow (hawk) Sperberbird;)  
 

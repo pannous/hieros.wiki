@@ -1,5 +1,5 @@
 [[noble]] TODO:  
-[𓋞](𓋞)  
+[[𓋞]]  
 [[𓎟]] Napf (sic)  
 [[𓅉]] bik-nbw Horus name  
 [[𓃶]]  

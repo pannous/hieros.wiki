@@ -8,9 +8,9 @@
 𓊪 𓃹 𓈖 𓏏  •Paranat ⇔ Berenice ⇔ pronto ⇔ भारत Bhārata (Sind)  
 𓊪 𓃹 𓈖 𓏏  •Parsinat ⇔ Persian pheasant 𓊝 trade routes beyond the red sea  
 𓊪 𓃹 𓈖 𓏏  •Paraneptun [[𓋞]] ≈ Paradies  ( 𓃹 𓈖 𓃀 = ארנב Arneb אַרְנָב arnáv )  
-1) Pbunnyt Punt [𓊝](𓊝) shâphoina ال سفينة  
-2) Phasant [𓅡](𓅡) ?  
-3) [[Phoenix]] [𓅣](𓅣) [𓋹](𓋹) [𓋁](𓋁) ?  
+1) Pbunnyt Punt [[𓊝]] shâphoina ال سفينة  
+2) Phasant [[𓅡]] ?  
+3) [[Phoenix]] [[𓅣]] [[𓋹]] [[𓋁]] ?  
 
 𓊪 𓃹 𓈖 𓏏 𓈉 Posen™ Ποσὴν !  
 𓊪 𓃹 𓈖 𓏏 𓈉 Pwene™ Opone, Ὀπώνη ἐμπόριον as later known by the ancient Greeks  

@@ -3,8 +3,8 @@
 
 𒈬𒌌𒇷; 𒈪𒂖; 𒈪𒌌 mu-ul-li; mi-el; mi-ul	miel “sap” ⇔ milk & honey  
 
-[𓏇](𓏇) მილაკი  milɑkˀi tube  
-[𓏇](𓏇) milk mi.like galac  𓏇≠𓄡  
+[[𓏇]] მილაკი  milɑkˀi tube  
+[[𓏇]] milk mi.like galac  𓏇≠𓄡  
 [[𓏇]] 𒋆𒈬 	sim-mu “milk” (𒆠 kiʳ ∼ sour)  
 [[𓏇]] 𒋀 𒁍 	šiz-buʳ  “milk” @ [[tit]]/breast  
 

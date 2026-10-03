@@ -1,6 +1,6 @@
 𓂧 𓈙 𓂋 𓂐 | blood | δeshr > *ésHr̥* 𒂊𒌍𒄯 ēšḫar PIE ☑ das Rot  
 
-𓊃 𓈖 𓆑 𓅱 [𓂐](𓂐) sangue ⲥⲛⲱϥ ⲥⲛⲟϥ  𒊕 SAĜ ∼ [[𒅘]] [con](CON) 血 xuèn sangre ⇔ Soma [[𒁁]]𒈠 šum-ma  
+𓊃 𓈖 𓆑 𓅱 [[𓂐]] sangue ⲥⲛⲱϥ ⲥⲛⲟϥ  𒊕 SAĜ ∼ [[𒅘]] [[con]] 血 xuèn sangre ⇔ Soma [[𒁁]]𒈠 šum-ma  
 
 𓊃 𓈖 𓆑 𓅱 𓂐 •sanñŋƞɲɳ san sa-an @ Elamite senggi ʃə:kʃə 	@ Tungusic ⇔ gan @ Turk  •𜒚𜒉 •𜒚𜒇 ?  
 
@@ -33,10 +33,10 @@
 𓍘 𓅓 𓋴 𓏞 | red, ruddy, violet | #ṯms damsè𓏞 dānsè 丹色 vs crimson! [[𓍖]]  ⇔ blood  
 
 
-# iron  
+# iron
 h₁ésh₂r̥ > īsarną > eisern > iron  
 
-# barzel “iron”  
+# barzel “iron”
 𓃀 𓇋 𓈞 𓊌 | metal (bronze ?, iron ?) |  
 𓃀 𓇋 𓄿 𓈅 𓈞 | metal (bronze ?, iron ?) |  
 𒌓𒉣𒇻 	par-zil-lu | iron | 𐤁𐤓𐤆𐤋 brzl /barzel/ “iron” פַּרְזְלָא ܦܪܙܠܐ parzəlā 𐎁𐎗 𐎏 𐎍 brḏl ⇔ bronzeˡ  

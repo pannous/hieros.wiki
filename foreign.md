@@ -1,6 +1,6 @@
 foreign  
 [[𒁽]]  #ubāruⁿ foreigner  
-[𓏄](𓏄)  
+[[𓏄]]  
 [[𓏅]] foreigners @ front  
 𓏅 𓏏 𓅂 𓇾 𓈅 𓏤 | Southerners |  
 

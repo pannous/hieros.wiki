@@ -1,4 +1,4 @@
-[𓈐](𓈐) path путь putʹ путь putĭ пѫть pǫtĭ ⱂⱘⱅⱐ pǫtĭ  পথ pôth বাট bat bide <> pod 𓃀 𓂾  
+[[𓈐]] path путь putʹ путь putĭ пѫть pǫtĭ ⱂⱘⱅⱐ pǫtĭ  পথ pôth বাট bat bide <> pod 𓃀 𓂾  
 [[𓈘]] 𒦁 PA 𒦂 PA 𒉺 pa
 𒀀 𒚐 𒮩 𒮪 𒮫  𒮨 bu₄  water-way
 𒀀 𜎋 𜎌 𜎍 𜎔 𜎕 𜎖 o ≈ eau

@@ -1,4 +1,4 @@
-[𓄟](𓄟) Mnaiss 𓋤 𓄠 [[Menes]]ᵘˢ  
+[[𓄟]] Mnaiss 𓋤 𓄠 [[Menes]]ᵘˢ  
 𓄟 Mose < ọmọdé "[[child]]"
 𓄟 Marias "[[Child]]" < Marcus [[king]] ♂/ ☿ 
 𓄟 Moses Messiah @ Masani "Gods" 𒀭𒎌 AN.MES MES.AN reverse reanalysis  
@@ -47,7 +47,7 @@ MAS [[𒈩]] Master = HERO (e.g. [[𒄑]][[𒉈]][[𒂵]]𒈩 Bilgameš) ⇔ [[M
 𒈨𒃻𒊑 me-šá-ri mešári mosari •measure "justice" ⇔ ⲙⲉⲉ Moses commandments  
 
 Moses  
-[Ramesses](https://en.wikipedia.org/wiki/Ramesses_II) [𓇳](𓇳)[𓄟](𓄟)[𓋴](𓋴)[𓋴](𓋴)  
+[Ramesses](https://en.wikipedia.org/wiki/Ramesses_II) [[𓇳]][[𓄟]][[𓋴]][[𓋴]]  
 Ramses ≠ ram 𓃝 𓄅  
 Ramses ⇔ Ramshahr title was added to the traditional "King of Kings" (peacekeeper in [his] dominion)  
 ⇔  

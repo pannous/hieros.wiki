@@ -45,9 +45,9 @@ https://en.wikipedia.org/wiki/Prehistoric_pile_dwellings_around_the_Alps
 
 
 
-[𓇫](𓇫)			piece of wood ([𓆩](𓆩) chip ϫⲉⲡⲓ vs chop [𓈔](𓈔)[𓈕](𓈕) copper) 𓌛 𓌜 "Khopesh"  
-[𓍉](𓍉)	adze on wood  
-[𓌙](𓌙)	tangens	ang’	joined pieces of wood  
+[[𓇫]]			piece of wood ([[𓆩]] chip ϫⲉⲡⲓ vs chop [[𓈔]][[𓈕]] copper) 𓌛 𓌜 "Khopesh"  
+[[𓍉]]	adze on wood  
+[[𓌙]]	tangens	ang’	joined pieces of wood  
 
 |glyph|phon|meaning|note|  
 |-----|----|-------|----|  
@@ -56,7 +56,7 @@ https://en.wikipedia.org/wiki/Prehistoric_pile_dwellings_around_the_Alps
 𓂝 𓆱||wooden rod|Ast ⲁⲣⲟ=cyperus  
 𓆱 𓏏 𓏤||wood, timber, tree, woodland, mast, stick, pole, rod (measurement)| ard ⇔ axt, Esche, rod  
 𓂝 𓈙 𓐎||cedar|aspen espe ash plane Esche/Platane ➙ Zeder Wacholder Juniperus !! ++++  
-𓇋 𓄿 [𓆭](𓆭) 𓅓||a tree|firm ⇔ juniPer fir *apro/afro>ⲁⲣⲟ=cyperus  
+𓇋 𓄿 [[𓆭]] 𓅓||a tree|firm ⇔ juniPer fir *apro/afro>ⲁⲣⲟ=cyperus  
 𓅓 𓆭||in excess of|im Esches ∼ in excess  
 𓅓 𓂝 𓆭||make fast, bind|  
 𓃀 𓈎 𓆭||bright|∼brighter 𓃀 𓐍 𓏴 𓏛  
@@ -120,7 +120,7 @@ https://en.wikipedia.org/wiki/Prehistoric_pile_dwellings_around_the_Alps
 𓂓 𓏌 𓆭 𓆭 𓆭||vineyard|>Garten (3=teen) > garden  
 𓎡 𓄿 𓅓 𓅱 𓉐||vineyard, orchard|  charmun ∼∼ o'chardim ⇔ charine garden ++?  
 𓎡 𓄿 𓅱||GREEN|carun GRÜN ++  other root: gwyrdd@cym!!  
-[𓏠](𓏠) 𓈖 𓈖 𓏌 𓏥||Wood pitch|mount moot  
+[[𓏠]] 𓈖 𓈖 𓏌 𓏥||Wood pitch|mount moot  
 𓐍 𓈖 𓂧 𓌻||bend (wood)|krümmed?  
 𓍑 𓄿 𓃭 𓅖 𓆰 𓏥||(fragrant African wood) Aspalathos|  
 𓌷 𓂝 𓏲 𓆱 𓏥||type of wood|木mù Mauren-wood  

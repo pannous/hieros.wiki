@@ -47,7 +47,7 @@ being decreed for (for his name)
 
 быць (be) (bycʹ)  
 
-[[Being]] [𓃹](𓃹) 𓆑  
+[[Being]] [[𓃹]] 𓆑  
 
 bar [[bear]] > [[faire]]  
 Turkish: var (tr)  

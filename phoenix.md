@@ -1,4 +1,4 @@
-# 𓃀 𓈖 [[𓅡]] [[𓅷]] [[𓅣]] [PHOENIX](https://en.wiktionary.org/wiki/%CF%86%CE%BF%E1%BF%96%CE%BD%CE%B9%CE%BE)  
+# 𓃀 𓈖 [[𓅡]] [[𓅷]] [[𓅣]] [PHOENIX](https://en.wiktionary.org/wiki/%CF%86%CE%BF%E1%BF%96%CE%BD%CE%B9%CE%BE)
 
 Wanderwort, strongly related to the far-spread [[Venus]] religion and later (non-exhaustive!) Phoenician ethnie.  
 A word similar to Phoenician is needed used in a similar way as Bhuddhist, Christian and Muslim:  
@@ -6,9 +6,9 @@ A word similar to Phoenician is needed used in a similar way as Bhuddhist, Chris
 Pinikian / Piniker := Follower of the Phoenike (Pinikism?) religion:  
 
 ⲃⲏⲛⲓ ⲃⲉⲛⲓ •phoenix  
-𓃀 𓈖 𓏌 [𓅂](𓅂) heron ∼ bennurang “Bennu” bird  
-𓃀 𓈖 𓏌 [𓅱](𓅱) 𓅣 heron ben.huron ⇔ phoenix 𓅡 pyro.niao ?  
-𓃀 𓈖 𓏌 [𓅂](𓅂) •[[ה]]brn he'bronze he'brown > hebron > Hebrew, heron  
+𓃀 𓈖 𓏌 [[𓅂]] heron ∼ bennurang “Bennu” bird  
+𓃀 𓈖 𓏌 [[𓅱]] 𓅣 heron ben.huron ⇔ phoenix 𓅡 pyro.niao ?  
+𓃀 𓈖 𓏌 [[𓅂]] •[[ה]]brn he'bronze he'brown > hebron > Hebrew, heron  
 𓍲 𓈖 𓏏 𓏮 𓅣 | heron| bunt? ᵠheronit? ⇔ pyro [[fire]]  
 
 𓃀 𓈖 𓅣 [[Venus]] !  
@@ -87,10 +87,10 @@ According to Herodotus early Phoenician settlers “came via the red sea”, whi
 匚 方 ²  
 
 
-heron ⇔ [frank](frank) ± 𓃀𓈖𓏌𓅂  
+heron ⇔ [[frank]] ± 𓃀𓈖𓏌𓅂  
 Proto-Germanic *frankô* “javelin”.  
 
-[𓆄](𓆄) Shu ⇔ FeaShur 𓆅𓆄 βeta 𓇋Feather ⲃⲏⲛⲓ , ⲃⲉⲛⲓ phoenix  
+[[𓆄]] Shu ⇔ FeaShur 𓆅𓆄 βeta 𓇋Feather ⲃⲏⲛⲓ , ⲃⲉⲛⲓ phoenix  
 
 𓅣 ∼ 𓅥 notice "ph" ligature  
 

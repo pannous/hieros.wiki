@@ -1,39 +1,39 @@
-# Pronouns  
+# Pronouns
 
 Egyptian pronouns seem to hint at a linguistic Bridge between Semitic/Berber- languages and European languages:  
 
 |	Person	| Sign	| Suffix 	| Dependent 	| Cognates  
 |----------------|-------|---------------|---------------|---------------  
-1st s. 		|[𓇋](𓇋)	|-ı͗ 	|[𓏌](𓏌)[𓎡](𓎡)[𓍢](𓍢) urkwo, 𓍢𓇋 wı͗  |I,je,ich,[[ego]],•eghwo,we,wo,[𓅱](𓅱),my,me,𒈨  
-2nd s.m. 	|[𓎡](𓎡)	|-qu |𓏏𓍢 tu 		|you / thou,tu,Du,thou∼cou∼𓍿∼[[𒍪]] zu [[𒅗]] ka [[𒆪]] ku [[𒆠]] kī  
-2nd s.f. 	|[𓏏](𓏏)	|-te 	|𓏏𓈖 tən 		|ta,tien,ton,thyn,Deine, [[𒌆]] tu  
-3rd s.m. 	|[𓆑](𓆑)	|-φ •qvr   | who,phe,phisšina,[[que]] •wer  
-3rd s.m. 	|[𓆑](𓆑)	|•sn 	|𓇓𓍢 su		|sein,son,su[𓍢](𓍢) [[𒋙]] šú [[𒋗]]su [[𒋗]][[𒉡]]šunu [[𒅆]][[𒈾]]šina  
-3rd s.f. 	|[𓋴](𓋴)	|-s 	|𓋴𓏭 si 𓋴𓏮, 𓋴 s 		|she, sie, es, 𒐼sa, 𒅆si  
-1st p. 		|[𓈖](𓈖)𓏪	|-nu 	|𓈖𓏥 nu 		|#nīnu,nu[𓍢](𓍢),nous,uns,on,[[𒉡]],[[𒉌]],𐎵Nu nos n̥s-mé @ PIE  
+1st s. 		|[[𓇋]]	|-ı͗ 	|[[𓏌]][[𓎡]][[𓍢]] urkwo, 𓍢𓇋 wı͗  |I,je,ich,[[ego]],•eghwo,we,wo,[[𓅱]],my,me,𒈨  
+2nd s.m. 	|[[𓎡]]	|-qu |𓏏𓍢 tu 		|you / thou,tu,Du,thou∼cou∼𓍿∼[[𒍪]] zu [[𒅗]] ka [[𒆪]] ku [[𒆠]] kī  
+2nd s.f. 	|[[𓏏]]	|-te 	|𓏏𓈖 tən 		|ta,tien,ton,thyn,Deine, [[𒌆]] tu  
+3rd s.m. 	|[[𓆑]]	|-φ •qvr   | who,phe,phisšina,[[que]] •wer  
+3rd s.m. 	|[[𓆑]]	|•sn 	|𓇓𓍢 su		|sein,son,su[[𓍢]] [[𒋙]] šú [[𒋗]]su [[𒋗]][[𒉡]]šunu [[𒅆]][[𒈾]]šina  
+3rd s.f. 	|[[𓋴]]	|-s 	|𓋴𓏭 si 𓋴𓏮, 𓋴 s 		|she, sie, es, 𒐼sa, 𒅆si  
+1st p. 		|[[𓈖]]𓏪	|-nu 	|𓈖𓏥 nu 		|#nīnu,nu[[𓍢]],nous,uns,on,[[𒉡]],[[𒉌]],𐎵Nu nos n̥s-mé @ PIE  
 2nd p. 		|𓏏𓈖𓏪	|-tn 	|𓍿𓈖𓏥 tn𓏥 		|ton,thine,τιμή 𒆪𒉡 [[𒆪]] [[𒉡]]  … 𐌅𐌍  
 3rd p. 		|𓋴𓈖𓏪	|-sn 	|𓋴𓈖𓏥 sn𓏥 		|𒋙𒌦 šúun 𒋙𒉌šúni 𒅆𒈾 šina  𐌄𐌉𐌍 semn∼them (their)  [𐌄](ε)  
 
 𓋴𓈖𓏥 šunūti 𒋗𒉡𒋾 𒋙𒉡𒋾 they  
 
-# plural 𓈖𓏥 -n  
-Note the International [plural](Plural) marker -n 𓈖𓏥  
+# plural 𓈖𓏥 -n
+Note the International [[plural]] marker -n 𓈖𓏥  
 Straßen… children… -𒉈𒉈 seine…  
 𓏤 on "man" 𒂊𒉈 e-ne; 𒀀𒉈  a-ne "he, she" 3ʳᵈ case ⇔ 𒂊𒉈𒉈 e-ne-ne 𒀀𒉈𒉈 a-ne-ne "they"  
 𒈨𒂗𒉈𒂗 me-en-de₃-en /menden/ me.ante.nu 𓈖 𓏏 𓈖 𓏦 we are << 𒈨𒂊 me-e me "I" [[ego]] [[𒂊]] meᵍe mich [[am]]  
 𒈨𒂗𒍢𒂗 me-en-ze₂-en /menzen/ me.ante.thine 𓈖 𓏏 𓍿 𓈖 𓏥 you are (plural)  
 
-# bound plural:  
+# bound plural:
 𒉿𒄿𒋙𒉡 pi-i-šú-nu Phressen "their mouths"  ( bound plural pronouns )  
 
-# that  
+# that
 3rd neutrum 𓋴 𓏏 cet [[that]]  
 
-# who  
+# who
 𓏲 𓏥 | (suffix prn.) they, them, their | ⇔ [[who]] wem wen  
 
-# ante 𓈖 𓏏 …  
-Independent pronouns are prefixed by [𓈖](𓈖)[𓏏](𓏏) which is similar to latin **[[ante]]-** or 𓈖𓈖  'anna' as directional [An](Prepositions)rede (address), comparable with ancient greek ἦστ (n)este forms, Albanian un-ë and Hebrew an-i.  
+# ante 𓈖 𓏏 …
+Independent pronouns are prefixed by [[𓈖]][[𓏏]] which is similar to latin **[[ante]]-** or 𓈖𓈖  'anna' as directional [An](Prepositions)rede (address), comparable with ancient greek ἦστ (n)este forms, Albanian un-ë and Hebrew an-i.  
 
 𓈖 𓏏  [[ANTE]] in Pronouns  
 𓈖 𓏏 𓆑   ntof m, nətta m @ Tarifiyt Berber  
@@ -47,13 +47,13 @@ Berber Pronouns
 𓈖 𓏥    nchny - نحن nous we  
 𓋴 𓈖 𓏪   sizissane - منهم them  
 
-# them  
+# them
 𓋴 𓈖 𓏪 ≈ 𒌍𒀀𒀭 ešam₃  
 𒈾 𒈠𒉌𒅔 𒃻𒊑 𒌍𒀀𒀭  
 na¬ ma-ni-in.ĝar-re.eš-am3  they did not grant  
 
 
-# sein  
+# sein
 𓋴 𓈖 𓏪  ενέενσι  
 𐀁𐀃 ˢe.oⁿ  [[sein]] εών ειμί  I am , to be  
 𐀁𐀚𐀁𐀯  ˢe-ne-e-si  ενέενσι ειμί    they/there are  
@@ -66,12 +66,12 @@ EG| |EN|note
 𓏏 𓄿 𓇋 𓇋 𓀀||(pos. adj.) my|[TO](Prepositions) me (der Meine)  
 𓏏 𓄿 𓇋 𓇋 𓆑||(pos. adj.) his|TO svun (dessen,dem,den)  
 𓏏 𓄿 𓇋 𓇋 𓎡||(pos. adj.) your|TO kyou (Dich,Dir,Dein)  
-𓏏 𓄿 der, die, das, that [𓏏](𓏏)[𓏏](𓏏) see [Reflexives](Reflexives)  [𓊪](𓊪)[𓅱](𓅱) who(n) ∼ pwy (Celtic)  
+𓏏 𓄿 der, die, das, that [[𓏏]][[𓏏]] see [[Reflexives]]  [[𓊪]][[𓅱]] who(n) ∼ pwy (Celtic)  
 
-# ich ick ego 𐌿𐌲𐌺𐌰𐍂  
+# ich ick ego 𐌿𐌲𐌺𐌰𐍂
 ⚠️ 𒆪𒈠 ku.ma 𒁹𒆪 iku “anaku”  vs 𒆪𒉡 kunu 𓎡𓈖 thine 二²  
 
-# ego < enkwo < 𓏌𓎡𓍢 urnkwo/nurkwo  
+# ego < enkwo < 𓏌𓎡𓍢 urnkwo/nurkwo
 𒀀𒈾𒆪 a-na-ku < [[ante]]-Icku  
 
 The complicated form for "I" 𓏌𓎡[[𓍢]] urkwoʳ is echoed in  
@@ -81,31 +81,31 @@ In it's old reading 𓏌 nur > urn 𓏌 it reads as :
 𓏌𓎡[[𓍢]] urnkwo > anaku 𒀀𒈾𒆪 [[ante]] Ich אָנוֹכִי ʾānôḵî 我 ngo5 and Phoenician 𐤀𐤍𐤊 ʾnk 𐤀𐤍𐤊𐤉 ʾnky “I” 𓇋𓀀 𒁹𒆪 Ĩku  
 
 The first person form is irregular with variants of  
-[𓅱](𓅱)𓎡[𓀀](𓀀) ück,ego,ich,eghwo,wogo, ĝu𒈬,ĝa𒂷,𐎀𐎐𐎋, an'ich, nik, nga 我 < ante.yo  ☑!  
-𓅱[𓀀](𓀀) own wo 我 we ma म moi,মই,mon,мань, man, мин min,mine,manch,mich,moi,ⲙⲙⲟ⳼ … 𐎀𐎐 ^^  
-𓅱[𓀀](𓀀) ami 𐤠𐤪𐤰 amu 𐊚𐊎𐊒 ẽmu 𐎀𐎐 AnI unë  እኔ (ʾəne) أَنَا ʾanā æna אנא inā ܐܢܐ naya an-yo Ente.I ante-I [AmBi](ambi)  
+[[𓅱]]𓎡[[𓀀]] ück,ego,ich,eghwo,wogo, ĝu𒈬,ĝa𒂷,𐎀𐎐𐎋, an'ich, nik, nga 我 < ante.yo  ☑!  
+𓅱[[𓀀]] own wo 我 we ma म moi,মই,mon,мань, man, мин min,mine,manch,mich,moi,ⲙⲙⲟ⳼ … 𐎀𐎐 ^^  
+𓅱[[𓀀]] ami 𐤠𐤪𐤰 amu 𐊚𐊎𐊒 ẽmu 𐎀𐎐 AnI unë  እኔ (ʾəne) أَنَا ʾanā æna אנא inā ܐܢܐ naya an-yo Ente.I ante-I [[AmBi]]  
 𓀀 ⲙⲙⲓⲛ ⲙⲙⲓⲛⲉ ⲙⲙⲟ⳼ (my)self ⇔ mono, mine, moi  
 
 Ente 𓅱 ĝuĝa 𒈬𒂷 𓅱 𐊚𐊎𐊒 ẽmu 𓆂 niǎo 鸟 𓈖𓇋𓅱𓅦  !  
 
 It belongs to the Eurasian superfamilies which use m,w,n,g for first person consonants, but not say b,l,r,t (at least not in a leading position). Like "[mama](https://en.m.wikipedia.org/wiki/Mama_and_papa)" it might be anatomically prewired though.  
 
-# dyuk / kyut  
+# dyuk / kyut
 Astonishingly the second person is perfectly attested in [[Gothic]]: 𓎡𓏏𓍢 𐌾𐌿𐍄 ᵏyou-two  [[𓎡]] [[𐌾]]  
 
-The compound form 𓏏 𓅱 𓎡 Dich ∼ դուք  dukʰ ∼ تك tak combines t&k [𓏏](𓏏)&[𓎡](𓎡),  
+The compound form 𓏏 𓅱 𓎡 Dich ∼ դուք  dukʰ ∼ تك tak combines t&k [[𓏏]]&[[𓎡]],  
 as does [[Kartvelian]]  თქვენ (tkven) < 𓏏 [[𓅱]] 𓍿 𓈖 𓏥 ( Du Dein / Dir Dein / die Deinigen... )  
 
-# old forms  
-The hypothesized ancient forms of the ‘letters’  𓆑 𓎡 𓇋 𓅱 (see [Alphabet](Alphabet) and [Axioms](Axioms)) with slight shifts and dangling connotations play well into the above table:  
-[𓆑](𓆑) φ pthn∼s*n:  φίδιn python snake [usually simply transcribed as ‘f’]  
-[𓎡](𓎡) *tcu: Kelle/cup/tasse [alt] vs jug, jar  
-[𓇋](𓇋) *fe* feather/vieh ⇨ ve / we  
-[𓅱](𓅱) µω:= u, uu, w, ‘un, ‘en, mwn  
+# old forms
+The hypothesized ancient forms of the ‘letters’  𓆑 𓎡 𓇋 𓅱 (see [[Alphabet]] and [[Axioms]]) with slight shifts and dangling connotations play well into the above table:  
+[[𓆑]] φ pthn∼s*n:  φίδιn python snake [usually simply transcribed as ‘f’]  
+[[𓎡]] *tcu: Kelle/cup/tasse [alt] vs jug, jar  
+[[𓇋]] *fe* feather/vieh ⇨ ve / we  
+[[𓅱]] µω:= u, uu, w, ‘un, ‘en, mwn  
 
-# possessives  
+# possessives
 Compare "possessive adjectives"  
--[𓏌](𓏌)[𓅱](𓅱) -URN! nord⇨ northern 𓎔𓎛𓅱𓇇  
+-[[𓏌]][[𓅱]] -URN! nord⇨ northern 𓎔𓎛𓅱𓇇  
  Late reading of «𓏌» as «o» meaning 'of'  
 
 The differend casi are related to [[numbers]] :  
@@ -114,8 +114,8 @@ The differend casi are related to [[numbers]] :
 3. [[𒋗]] su/er … some  
 
 
-[Plural](Plural) 𓏪 ‘thir3’ 𓈖𓏪 n.thir⇨unser   ω+𓋴+𓂋  
-[Dual](Dual)  
+[[Plural]] 𓏪 ‘thir3’ 𓈖𓏪 n.thir⇨unser   ω+𓋴+𓂋  
+[[Dual]]  
 
 The following are the personal pronouns of Mehri, an extant language spoken in Yemen & Oman:  
 
@@ -143,34 +143,34 @@ In the context of Maykop, the central new puzzle-piece in the formation of urban
 
 |	Person	|Suffix  	| Kartvelian	| Dependent 	| Cognates  
 |----------------|-------|---------------|---------------|---------------  
-1st s. 		|𓇋	|me 	| 	[𓅱](𓅱)	|I,je,ich,we,wo,wir,[𓅱](𓅱),me,my  
-2nd s.m. 	|𓎡	|she(n) 	|𓏏[𓍢](𓍢) tu(n) 		|thou,tu,Du,Seine…(majestic)  
+1st s. 		|𓇋	|me 	| 	[[𓅱]]	|I,je,ich,we,wo,wir,[[𓅱]],me,my  
+2nd s.m. 	|𓎡	|she(n) 	|𓏏[[𓍢]] tu(n) 		|thou,tu,Du,Seine…(majestic)  
 2nd s.f. 	|𓏏	|she(n) 	|𓏏𓈖 tən 		|ta,tien,Deine  
-3rd s.m. 	|[𓆑](𓆑)	|es 	|𓇓𓍢 su		|phe,phis,son,sein,su,es  
+3rd s.m. 	|[[𓆑]]	|es 	|𓇓𓍢 su		|phe,phis,son,sein,su,es  
 3rd s.f. 	|𓋴	|es,eg 	|𓋴,Γ	 		|she, sie, es  
-1st p. 		|𓈖𓏪	|ჩვენ čvenu 	|𓈖𓏥 nus 		|nu[𓍢](𓍢),nous,uns,on  
+1st p. 		|𓈖𓏪	|ჩვენ čvenu 	|𓈖𓏥 nus 		|nu[[𓍢]],nous,uns,on  
 2nd p. 		|𓏏𓈖𓏪/𓎡𓈖𓏥 |tkven! 	|𓏏𓈖𓏥 tn𓏥 		|ton,thine  
 3rd p. 		|𓋴𓈖𓏪	|eseni 	|𓋴𓈖𓏥 sn𓏥 		|semn∼them (their)  
 
 note the second person plural 𓏏𓎡𓈖𓏪 tkven, being the perfect intermediate between Egyptian 𓏏𓈖𓏪 and 𓎡𓈖𓏥.  
 
 Is it possible that Kartvelian languages belong to the same superfamily?  
-Through intense contact, people of different genetical and linguistic background can adopt not just loanwords and [wanderwords](wanderwords) but even grammatical features. We propose that PIE and Semitic were both heavily influenced by the pioneers of the copper revolution, with their early centers in Varna and Maykop, Caucasia.  
+Through intense contact, people of different genetical and linguistic background can adopt not just loanwords and [[wanderwords]] but even grammatical features. We propose that PIE and Semitic were both heavily influenced by the pioneers of the copper revolution, with their early centers in Varna and Maykop, Caucasia.  
 
-[𓏏](𓏏)[𓍿](𓍿) as th/c is forgivably cose to 'sh'  
+[[𓏏]][[𓍿]] as th/c is forgivably cose to 'sh'  
 Also note the [pluralis maiestatis](https://en.wikipedia.org/wiki/Royal_we)  
-We [𓅱](𓅱) 我  
-Dein 𓏏𓈖 𓍿[𓈖](𓈖) Shenǐ 你  
+We [[𓅱]] 我  
+Dein 𓏏𓈖 𓍿[[𓈖]] Shenǐ 你  
 
-Looking at [Uralic](https://en.wikipedia.org/wiki/Finnish_grammar), the idea of a [Nostratic](Nostratic) core structure seems very plausible.  
+Looking at [Uralic](https://en.wikipedia.org/wiki/Finnish_grammar), the idea of a [[Nostratic]] core structure seems very plausible.  
 
-Contrast this beautiful alignment with [Turk](Turk) grammar.  
+Contrast this beautiful alignment with [[Turk]] grammar.  
 
 Oddity: compare Berber natta - هو  with 𓆑 φ pthn∼s*n:  φίδιn python snake  
 
 𓏏 𓄿  der / dlar : reflexive 'that'  
 
-Next: [Interrogatives](Question) / [Reflexives](Reflexives)  
+Next: [Interrogatives](Question) / [[Reflexives]]  
 
 The second person has strong connections to "[Your](https://github.com/pannous/hieros/wiki/%F0%92%86%AA) [honor](https://en.wiktionary.org/wiki/honor#Translations) / my esteemed" ⇔ Timo deem τιμή  German 'Anerkennung' might preserve or reflect old forms as [[𒆪]][[𒉡]]  
 
@@ -211,20 +211,20 @@ Köner "He, king"
 
 𒈬 ŊU/ĜU G̃U₁₀ ngô 我 I ≈ nous  “i14” “ia5”  my mine (1.st person [[pronouns]]) ⇔ ÑU ≈ nous 𓈖 𓏥  
 
-# mein(e)  
+# mein(e)
 𓈖𓏥 𒈨𒂗𒉈𒂗  me-en-de₃-en menden "we"  
 𓈖𓏥 𒈨𒂗𒉈𒂗  #nīnu "wir" 𐌌𐌉𐌓 mir 𓈗  
 
 من man من min "mine" Persian / Kurdish 𓅱  
 
-# ante  
+# ante
 𓈖 𓍇 𓏌 𓅱 | (demon. prn.) these! | need @ Uralic  呢啲 nīdī neīdī ēnei jene  
 𓈖 𓍇 𓏌 𓅱 | (demon. prn.) these! | nämät @ Uralic  
 𓈖 𓍇 𓏌 𓅱 | (demon. prn.) these! | nämliche nazur : na'ur : nar nieser vs dieser?  
 
 𒋗𒉡 šunu seine / their 𓋴 𓈖 𓏥 both [[two]] [[2]]  
 
-# [[Akkadian]]  
+# [[Akkadian]]
 Selbständiges Personalpronomen  
 Singular Nom. Gen./Akk. Dat. Plural Nom. Gen./Akk. Dat  
 1. P. c. anāku jâti jâšim nīnu niāti niāšim  
@@ -279,7 +279,7 @@ all two shall be burned
 
 𒀀𒈾𒆪𒈠 a-na-ku-ma ana-icku (me)  
 
-# Celtic Bound Pronouns  
+# Celtic Bound Pronouns
 -in -on ⇔ an'iᵏ  𓏌𓀁  
 -it -out ⇔ -𓏏 / 𓏏𓍢  
 -añ / -i ⇔ on ≠ 𓈖  

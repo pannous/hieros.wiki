@@ -1,4 +1,4 @@
-[𓏋](𓏋)  
+[[𓏋]]  
 
 𓇋 𓄿 𓏏 𓅱 𓉔 jHerden טשערעדע tšerede < cared catered [[cattle]] көтөү көтү kötü  
 𓇋 𓂧 𓂋 𓎪 𓃒 𓏥 | herd (of animals) | עֵדֶר 'éder Getier  

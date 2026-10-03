@@ -1,4 +1,4 @@
-[𓍋](𓍋)  
+[[𓍋]]  
 𓊨 sit steh stätte ашьаҿа ɑʃɑʈʈ͡ʂʼɑ a štatt steltz צַעַד tsá'ad (step)  
 𓊨[[𓃀]] sta.bid͡ʒi ბიჯი steps  
 𓊍 טיפס tipés 𓊨𓃀𓂾 @ tip, top (climb)  
@@ -6,7 +6,7 @@
 [[𓊎]]  
 [[𓍇]] 𓈖 𓇳 Step in Setepenre "Elect of Re"
 
-see step pyramid [[𓉵]] [[𓉷]] [𓉴](𓉴) [[𓉶]]  
+see step pyramid [[𓉵]] [[𓉷]] [[𓉴]] [[𓉶]]  
 
 
 𓋴 𓃀 𓂻 | overstep | step  

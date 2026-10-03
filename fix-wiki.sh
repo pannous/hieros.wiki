@@ -15,7 +15,7 @@ for f in `find . -maxdepth 1 -mtime -3`; do
  sed -i 's/~/∼/g' $f
  sed -i 's/^  $//' $f
  sed -i 's/-⇨/-->/g' $f
- sed -i 's/\[\[\(.*?\)\]\]/[\1](\1)/g' $f #gehtnet => use js
+ sed -i 's/\[\[\(.*?\)\]\]/[[\1]]/g' $f #gehtnet => use js
 done
 # ./repair-links.js not necessary?
 git commit -a --allow-empty-message -m '⇔'

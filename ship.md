@@ -2,7 +2,7 @@
 𓊛 𳊛 𴂶𴂩 𓊃𓊪  𓐚𓏘 / 𴂭𴃣 𓂜 shiponaut
 𓊟 𳊟 ship 𓇓𓊪 
 
-[𓊝](𓊝) [[𓊞]] [𓊛](𓊛) [𓊜](𓊜) [𓊠](𓊠) [[𓏝]]? [[𓊡]][𓅱](𓅱)  
+[[𓊝]] [[𓊞]] [[𓊛]] [[𓊜]] [[𓊠]] [[𓏝]]? [[𓊡]][[𓅱]]  
 SHIP/[[BOAT]] 𓐚𴂭 shâphoina سفينة phønit 般 pan > bo'at  𐇨 @ pont π 𓈖 / 𓎛 𓃀 𓃀 𓈅 𓈗 𓈘
 
 󴎏 󴎐 󴎑 󴎒 󴎓 󴎔 󴎕 󴎖 󴎗 󴎘 󴎙 󴎚 󴎛 󴎜 󴎝 󴎞 󴎟 󴎠 󴎡 󴎢 󴎣 󴎤 󴎥 󴎦 󴎧  
@@ -75,7 +75,7 @@ SHIP/[[BOAT]] 𓐚𴂭 shâphoina سفينة phønit 般 pan > bo'at  𐇨 @ pon
 connecting two forms:  
 𒄑𒆤𒎌 elappi® 𒆤 ≈ 𒋰𒐈 ≈ 𒐺𒁹𒋰 ≈ 𒈜 in 𒂊𒈜𒁍 Schlepper "ship"  
 
-𓈐 road [𓍯](𓍯)𓏏[𓈐](𓈐)  رَافِد rāfid 𓈐 #ardi "tributaries" 3-[[path]]s rapids > raft  
+𓈐 road [[𓍯]]𓏏[[𓈐]]  رَافِد rāfid 𓈐 #ardi "tributaries" 3-[[path]]s rapids > raft  
 
 
 𒋳 sub₆ σκεπάζω skepázo "coat" @ [[ship]] ?  

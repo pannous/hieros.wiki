@@ -1,4 +1,4 @@
-[𓈖](𓈖)  
+[[𓈖]]  
 
 The name Nile (Νεῖλος) is surely related to readings of [[𓈖]] n…  
 𓈖 नाला nālā नाडी nāḍī ravine  

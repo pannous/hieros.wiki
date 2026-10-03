@@ -1,4 +1,4 @@
-[𓌪](𓌪)  
+[[𓌪]]  
 
 𓌰  knife / KN / NK / Ink / ⚫ NEGRO / 𓈖 𓌰 ⇔ [[night]] / 𓂜 nix ignorance 𓇋𓐍𓅓𓂜  
 

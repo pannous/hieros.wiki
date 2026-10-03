@@ -20,7 +20,7 @@ hamanzer 	𒉺𒅁 	√hair:combed
 𒋃 ≈ 𒋄 @ 𒊔 𒊕 𒅗  
 𒋃 dilib => 𒊤 dilib2 𒆂 dilib3 "Tolle" hair => 𒊞 dilib4 𒊦 dilib5 𒊟 dilib6  
 
-[𓁸](𓁸)    𓍵𓈖𓏳 mesh [[𓄟]] net 𓈖𓏏𓅐!  
+[[𓁸]]    𓍵𓈖𓏳 mesh [[𓄟]] net 𓈖𓏏𓅐!  
 𓍲 𓈖 𓏮 𓁸 𓏥 | hair | Haaren ʰirun @ Yoruba, Niger
 𓍲 𓈖 𓏮 𓁸 𓏥 | hair | 𒊺 / 𒊺𒂊 šeᵒⁿ @ Elamite ⇔ 𒊺	šeʳ šɛar shair  
 𓍲 𓈖 𓏮 𓁸 𓏥 | hair | kuna 𒆪𒈾 @ Elamite  

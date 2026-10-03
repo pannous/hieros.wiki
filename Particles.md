@@ -12,7 +12,7 @@ many bound [[prefix]]es can also be seen as unbound Particles, e.g. [[Gerund]] f
 𓅓 𓂝 𓎡|mark!|(non-enclitic) behold|frog: question mark!?  
 𓅓 𓂝||(non-enclitic) behold|moy! / ma' ... / man ... / mais ...  
 𓅓 𓂝||(enclitic) (not translated)|ma?  
-[𓅓](𓅓) 𓂟|mo! lo!|(non-enclitic) behold|  
+[[𓅓]] 𓂟|mo! lo!|(non-enclitic) behold|  
 𓅓 𓂟|mvoi!|(enclitic) (not translated)| ja mai! 目 mù!  
 𓏏 𓆵|tja!|(enclitic) forsooth, pray| tja!  
 𓏏 𓂋 𓆵 𓀁||(enclitic) forsooth, pray|triar ⇔ trial?  

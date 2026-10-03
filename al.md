@@ -24,7 +24,7 @@ Noun suffix -li მატყლი Tüchle ⇔ -erle -al ⇔ Adjective suffix -l
 [[𓏴]] terminal [[AL]] < Halt End  
 𓏴 Tur ⇔ Kur 𒉽 ?  
 
-AL < -ful FULL -voll  see [𓃾](𓃾) [[α]] al'pha !  
+AL < -ful FULL -voll  see [[𓃾]] [[α]] al'pha !  
 
 𓃴 gazelle غَزَال ḡazāl < gracefull  
 

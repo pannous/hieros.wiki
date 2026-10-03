@@ -1,4 +1,4 @@
-[𓍏](𓍏)  ⲁⲟⲩⲱⲛ ouphvn/apourwn open  
+[[𓍏]]  ⲁⲟⲩⲱⲛ ouphvn/apourwn open  
 𒅁 ᵒIB 𒅁𒋼 [[open]]ed  
 𓅱 𓊪 [[𓄋]] | open| open up #wp  <> 𓅱 𓊪 𓂝 | cut, divide, carve | wpꜣ | whip
 𓄋 𓊪 𓏴 | open, open up, inaugurate, part, separate, divide, judge, discern, distinguish, take| #paţāru  

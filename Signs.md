@@ -1,6 +1,6 @@
-[Gardiner-signs](Gardiner-signs)  
+[[Gardiner-signs]]  
 
-# sign  
+# sign
 
 𒋗𒊺𒅕	šu-še-er	šušer	sign	شەقە şeqe'er #ittu  
 

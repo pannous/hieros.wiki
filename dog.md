@@ -1,4 +1,4 @@
-[𓃡](𓃡) 󳢳 󳢴 󳢵 󳢶 󳢷 󳢸 󳢹 󳢺 󳢻 󳢼 󳢽 󳢾 󳢿 󳣀 󳣁 󳣂 󳣃 󳣄 󳣅 󳣆 󳣇 󳣈 󳣉 󳣊  
+[[𓃡]] 󳢳 󳢴 󳢵 󳢶 󳢷 󳢸 󳢹 󳢺 󳢻 󳢼 󳢽 󳢾 󳢿 󳣀 󳣁 󳣂 󳣃 󳣄 󳣅 󳣆 󳣇 󳣈 󳣉 󳣊  
 󳬉 󳬊 󳬋 󳬌 󳬍 󳬎 󳬏 󳬐 󳬑 󳬒 󳬓 󳬔 󳬕 󳬖 󳬗 󳬘 󳬙 󳬚 󳬛 󳬜 󳬝 󳬞 󳬟 󳬠 󳬡 󳬢 󳬣 󳬤 󳬥 󳬦 󳬧  
 𜈫𜈬𜈭𜈮𜈯
 
@@ -49,7 +49,7 @@ NU17	[[𓉈]]	seventeenth nome 𓉈 Input Inpu (Anpu), God Anubis! 	Saka (Cynopo
 狸 tatake or tatage raccoon dog  
 # dark dog
 大犬 da-quǎn *d-kʷəj-n* “(big) dog(s)” @ Sino-Tibetan  狗 OC koːʔ  ཁྱི khyi ခွေး hkwe: 
-<> 𒈪 ku₁₀-ku₁₀;kukku₅ 𓎡𓎡𓇰 𒈪 kako 𓐍𓐍
+<> 𒈪 ku₁₀-ku₁₀;kukku₅ 𓎡𓎡𓇰 𒈪 kako [[𓐍]]
 𒁱	dara₄ 𒌓𒁺𒊒   𒁯 DAR 𒁯 GUN3 
 # speckled dog
 𓇼 ≈ 大 in  𓋴 𓃀 𓇼 𓏤 ? zodiac ? 𒀯𒅊	mul-sig₇	mulsig	darkness

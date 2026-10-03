@@ -1195,7 +1195,7 @@ Linear-B
 𐘂 PA male පුරුෂ puruṣa පිරිමි pirimi (IE Sinhalese) ผู้ pûu pria > vir > hero > *uros@Ural > úr > е р er արու aru ἄρσην ársēn  
 
 Micro ornament vi 𓇌 in hieratic ligatures  
-* similar to 𐀞 «pa» in Linear B: 𐀡𐀰𐂓ka[𓊖](𓊖)po[𓊪](𓊪) male 𒉺/π/bi/pe[𓂸](𓂸)  
+* similar to 𐀞 «pa» in Linear B: 𐀡𐀰𐂓ka[[𓊖]]po[[𓊪]] male 𒉺/π/bi/pe[[𓂸]]  
 * similar to 𐘠 ∼ v «femme» in Linear B: 𐂆𐂈𐂊  soft m/v/u/o/w/f 𐁄DWO  
 
 neuter |male|female|comment  
@@ -1203,7 +1203,7 @@ neuter |male|female|comment
 𐙫 𐘇 𐘇 	| 𐘂 𐀞 	| 𐘠 𐀴| 𐘡 E 𐙛 •ES 𐙛 𐘠𐘂  
 𐁂 hog| 𐂋 (e)boar,pig|𐂊 sow,sod| swine  
 𐀪 rin:man|𐂀 vir:man|𐁑𐂁 mul woman|𐁐  
-𐂃horse|𐂅 asp,hippo|𐂄mare[马](马)|  
+𐂃horse|𐂅 asp,hippo|𐂄mare[[马]]|  
 𐀥 we∼ovis|𐂇 ram/bock|𐂆eve| sheep  
 𐁒 qi∼ goat |𐂉 bock  	| 𐂈 sheep-goat| capre   gamma∼ram  
 𐘏 qi∼goat |𐘑 bock  	| 𐚽/𐘐 she-goat|  𐛖 𐚽 𐘏+𐘤 capre 𐘏 qi ∼ 𐘕 cattle  

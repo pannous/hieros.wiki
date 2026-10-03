@@ -1,6 +1,6 @@
 𒎐 nin9 nin₉ [[nin]] niña	sister  
 
-[𓌢](𓌢)[𓏏](𓏏)  
+[[𓌢]][[𓏏]]  
 
 𓌢 𓏏 𓁐 | sister, sibling | ⇔ brother
 𓊃 𓏏 𓁐 | woman, wife | ⇔ sister (incest)  

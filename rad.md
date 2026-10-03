@@ -1,5 +1,5 @@
 # rad , [[round]] < rotundus rotate redondo rotulāre roll
-[𓇳](𓇳) ray,rad² rana round  
+[[𓇳]] ray,rad² rana round  
 [[𓐍]] kraḍ ŧřaŧa [[3]] @ Berber ++  
 [[𓂋]] Rad Reif Riemen Erbse  
 [[𓏛]] 𓏏 𓏤  ⇔ read roll [[book]]  

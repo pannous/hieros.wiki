@@ -49,7 +49,7 @@ manu ⇔ [[nam]] / nimm / nemen / nämlich
 𒉆𒁷 nehme deem make decisions  
 𒈾[[𒁷]] na.[[don]] give (orders)  
 𓂝 𐌲𐌰 [[Ge]]ben ⇔ Nehmen  
-[𓂜](𓂜)  manu ⇔ [[NAM]] (nomen prefix:)  
+[[𓂜]]  manu ⇔ [[NAM]] (nomen prefix:)  
 𓂝 𓃀 𓅱 𓄐 | purification, purity | (𓂝)pwrⁿ∼pure 𓄐?  
 
 

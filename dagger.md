@@ -48,7 +48,7 @@ Degen ⇔ dacun "sharp" šulihun, šolonggo, sliceing
 𓋴 𓇮 𓂧 𓌪 | sharp, effective, skilled | sharpth  
 𓋴 𓇮 𓂧 𓈋 𓅱 𓀭 | Sopd (god) |  SuPiter Captaîn Copth shepherd  𒉺𒇻 SIPAD šìp  
 
-dagger Dolch dork dirk (knife) ⇔ dick [[𓂸]][𓂭](𓂭) zeigen tick [[causative]] sTick  *(s)teyg-  
+dagger Dolch dork dirk (knife) ⇔ dick [[𓂸]][[𓂭]] zeigen tick [[causative]] sTick  *(s)teyg-  
 
 Important [[wanderwort]] as it was used as a Letter in many early alphabets (source?)  
 
@@ -66,10 +66,10 @@ long = dogo @[[Hausa]] 大 dàge 犬 [[𓃡]]
 
 ᛡ ᛄ Gēr ⇔ year ᛃ ᛅ ᛆ 𓆳  
 
-[𓏏](𓏏) Dell/Tell [dual](Dual)  
-[Δ](δ) deltal  
-[𓇮](𓇮) dorn / thorn  
-[𓏙](𓏙) Diu / [Ding](Ding)ir / Don™ ⇔ [dual](Dual) [[𓂝]][[𓂢]]  
+[[𓏏]] Dell/Tell [[dual]]  
+[[Δ]] deltal  
+[[𓇮]] dorn / thorn  
+[[𓏙]] Diu / [[Ding]]ir / Don™ ⇔ [[dual]] [[𓂝]][[𓂢]]  
 [[刂]] [dāo](dagger)  
 [[大]] [dàgr](dagger) ⇔ [[dog]] /der 𓄛  
 

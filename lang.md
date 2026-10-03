@@ -1,4 +1,4 @@
-[𓄫](𓄫) lang  
+[[𓄫]] lang  
 [[𓄓]] langue > log (language,word,lug,lüge)  
 [[𓆓]] Schlange  
 

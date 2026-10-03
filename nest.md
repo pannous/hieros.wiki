@@ -1,4 +1,4 @@
-[[𓅹]] [𓅸](𓅸)  
+[[𓅹]] [[𓅸]]  
 
 𓊃 𓈙 𓏮 𓅹  |  nest | zhnízdo Genist  
 𓊃 𓈙 𓈙 𓅹 | nest| •cynesšos #qinnuˢ [[𒇦]] [[𒆼]] 𒀊𒋭 ⇔ [[kin]]  

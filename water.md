@@ -21,7 +21,7 @@ WATER roots (continuum)
 
 𓈄   #wḏb  riverbank ≈ 𓇋 𓂧 𓃀 𓈅 #jdb riverbank  
 
-See [𓈗](𓈗) for egyptian variants  
+See [[𓈗]] for egyptian variants  
 
 𓈗 sea ≈ 𜎒 su šiwe šiye "water" @ Hurrian  
 
@@ -69,8 +69,8 @@ See [𓈗](𓈗) for egyptian variants
 𓇋 𓂧 𓃀 𓈅 𓈅 | river-bank, riparian land, shore (of flood)|water-bank 𓃀 𓈅 𓈅  
 𓇋 𓂝 𓈗 wash   1. vasea 2. vta  
 𓅱 𓂧 𓎛  | pour out, pour off | water  
-𓏲 𓂧 𓎛 𓀜 wa[tern](3) (pour out, pour off) [𓏂](𓏂) 𓈗  
-𓎘 𓎛 𓏌 𓂝 wat[urn](urn) (pour out, pour off) [𓋫](𓋫) 𓈗  
+𓏲 𓂧 𓎛 𓀜 wa[tern](3) (pour out, pour off) [[𓏂]] 𓈗  
+𓎘 𓎛 𓏌 𓂝 wat[[urn]] (pour out, pour off) [[𓋫]] 𓈗  
 
 𓏌 𓏌 𓏌 𓇯 𓀭 Nun [[9]] 𓈖 Neptune 𓋞 ≙ Poseidon 𓊪 𓋴 𓆓 𓏲 "water god" ≈  
 𓊪 𓏏 𓇯 𓀭 ‘Ptah’, Petrus ⇔ [[water]] [[weather]] Dio Piter, God Father, Saint Peter  
@@ -202,7 +202,7 @@ water wasser waᵗer wa'er वार् vār 𐬬𐬀𐬭 var
 [[𓆛]] ⲣⲁⲙⲓ rami 𓂋 𓅓 𓆛 𓂻 URIM [[𒌶]] URIN ⲣⲁⲙⲓ pêma πῆμα @ [[Rhein]] arrain @ basque  
 [[𓆘]] Fortuna urania! [Uraeus] οὐραῖος jꜥrt rearing cobra[[𓏌]] urn ⇔ [[nur]] 𓈖 𓂝 𓂋 𓆛  
 
-# Gewässer  
+# Gewässer
 כ־ב־ס =>  
 כְּבִיסָה a washing, A laundering  
 
@@ -277,7 +277,7 @@ adag  [RAFT]  𒄀𒀀𒁖  gi ʷa-dag ᠠᡩᠠ ada "water raft" 𒀀𒁖 ba.da
 𓈎 𓃀 𓃀 | cool, refreshment | qbb | قَبَّ qabba "to be dry/cool";  Akkadian qabû "to cool"  𓏁  
 κρύος krýos "cold"; PIE *gel-* "cold, freeze"; cool, cold " Heb. קַר qar "cool"; 𓏂  
 
-# pure bar bach:  
+# pure bar bach:
 𒄰 TU₇ 𜏝 tu 𓈗 θάλασσα thálassa Tall Sea [[3]] oceans Tümpel Teich? √bar ☑ ⇔  
 
 𓅱 𓂝 𓃀 | pure, clean | wꜥb | Heb. טָהוֹר ṭāhōr "pure"; طَاهِر ṭāhir "pure"; Akkadian ebbu "pure, bright"; Lat. albu"white" (pure); PIE *h₂elbʰ-* "white"; ἀλφός alphós "white" "  

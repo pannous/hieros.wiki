@@ -1,4 +1,4 @@
-# wend 𓄲 ⇔ [[wind]] 𓊡𓏲 < pan 𓊝 < 𓋴𓊪𓈖𓂝[𓊛](𓊛) spin! 𓊜
+# wend 𓄲 ⇔ [[wind]] 𓊡𓏲 < pan 𓊝 < 𓋴𓊪𓈖𓂝[[𓊛]] spin! 𓊜
 
 𓆑 𓈖 𓏏 [[𓆑]] ϥⲉⲛⲧ worm (verb and noun)  
 𓆑 𓈖 𓍿 [[𓆙]] ϥⲉⲛⲧ snake (verb and noun)  

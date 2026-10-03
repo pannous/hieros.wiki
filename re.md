@@ -1,6 +1,6 @@
 𓇳
 𓄙 [[Re]] [[reverse]] ferse  
-[𓄙](𓄙)  [[𒊑]] [[w]][[3]] wieder  @ Rind  
+[[𓄙]]  [[𒊑]] [[w]][[3]] wieder  @ Rind  
 [[𓅱]] 𓈙 𓃀 𓀁 answer [[re]]spond  
 𓇳 re 回 hui 口 [[kur]] 𓐍 [[kreis]] 归cui  
 𓂋 re à  

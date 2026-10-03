@@ -25,8 +25,8 @@
 𐌱𐌰 Gothic pre- and -suffix for [[be]] (do)  
 
 
-Ba's were the souls of the deceased: birds acting as singing [𓅓](𓅓)[mes](Musen)sanger Sänger angles(Boten).  
-___ 𓎻𓅡[𓏱](𓏱) Mind  
+Ba's were the souls of the deceased: birds acting as singing [[𓅓]][mes](Musen)sanger Sänger angles(Boten).  
+___ 𓎻𓅡[[𓏱]] Mind  
 
 
 
@@ -49,19 +49,19 @@ Harbinger Bringer
 ⇔ Pharaoh [Horus Ba](https://en.wikipedia.org/wiki/Ba_(pharaoh)) = [Horus Bird](https://en.wikipedia.org/wiki/Horus_Bird_(Pharaoh))  
 
 Often conflated with  
-𓅢 Power frawahr@Persia po'work [𓂓](𓂓) 𓅡𓎡𓅂 𓅢 Ba Wow 𓅨 pāo 🏐  
+𓅢 Power frawahr@Persia po'work [[𓂓]] 𓅡𓎡𓅂 𓅢 Ba Wow 𓅨 pāo 🏐  
 
 魄 po4 ba 𓅽 魂 hûn 𓅱  
 魄 ba! Pòwer 𓅢	soul  
 吧 ba! basta  
 
 𓈎 𓃀 𓎛 𓅂 халлаан ciel soul/sky?  
-𓈎 𓃀 𓎛 𓏂 𓈗 sky Kübeln⇔Gießen:[Gott](Gott)  
+𓈎 𓃀 𓎛 𓏂 𓈗 sky Kübeln⇔Gießen:[[Gott]]  
 𓈎 𓃀 𓎛 𓅱 𓏁 𓅭 𓏥 𓈉 καπνός kapnós : smoke  
 
 smoke: Rauch rook rosi  
 smoke: pume fume palak ბოლი boli пушек pušek (Pust?)  (pyro⇔tyr) θυμός thymós (θ:pt<part) Sumerian: ibi∼𓅽  
-smoke: Dunst θυμός thumós Sanskrit धूम dhūmá dým dúañ 𐌳𐌰𐌿𐌽𐍃 (dauns) שן[ע](ע) dusn dust дуд dud тӱдӱн tüdün…  
+smoke: Dunst θυμός thumós Sanskrit धूम dhūmá dým dúañ 𐌳𐌰𐌿𐌽𐍃 (dauns) שן[[ע]] dusn dust дуд dud тӱдӱн tüdün…  
 smoke: Sud suits д̌уд δud ^^ savu ∼ soul  
 smoke: ashes עשן ashán  
 

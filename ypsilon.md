@@ -14,7 +14,7 @@ Y < ĞY < ǦY < G 𒅆
 
 Even though the same sign, all have different phonetic values, in a series of corruption and adoption:  
 
-υ consonant corrupted into [silent](silent) (semi)vowel γ ⇨ gj ⇨ y j ⇨ i  …  
+υ consonant corrupted into [[silent]] (semi)vowel γ ⇨ gj ⇨ y j ⇨ i  …  
 
 Y had strong affinities with G and R, so what were its original phonetic values?  
 
@@ -28,7 +28,7 @@ The y question is strongly related to the epsilon question.
 
 Gaza was written as עזה and is today mispronounced as עַזָּה 'áza.  
 
-Υ may have been adapted as gḫy ghy ǧy dj dg gs ע ∼ γ[y](y)  
+Υ may have been adapted as gḫy ghy ǧy dj dg gs ע ∼ γ[[y]]  
 
 𐀂 Y ψ G[[Ypsilon]] in gero > ᵍiero 𐀂-𐀁-𐀩-𐀄 i-e-re-u hiero "priest" 𓎳  
 

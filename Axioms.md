@@ -5,11 +5,11 @@ General historical axioms
 * The Egyptian language has strong connections to Semitic, European and African languages  
 * The Egyptian language(s) continued to influence other languages from 3500BC to 500AD  
 * The (Proto)-Indo-European languages continued to influence other languages from 4000BC  
-* The role of [PIE](PIE) in Mesopotamia and Egypt has to be rethought  
+* The role of [[PIE]] in Mesopotamia and Egypt has to be rethought  
 * *Independent* innovations are very rare / unlikely :  
 * If a technology appears almost simultaneously in two different locations, it has one source  
 
-# DO NOT BREAK WORDS INTO components! Examples: [[Lapis]] [[chariot]]  
+# DO NOT BREAK WORDS INTO components! Examples: [[Lapis]] [[chariot]]
 
 Linguistic axioms  
 * There is a high (but not perfect) correlation between languages and genes  
@@ -23,7 +23,7 @@ Linguistic axioms
 *   if only through [[phono-semantic-matching]]  
 * enforcement: if a native community has several synonyms, foreign communities influence and repeatedly select the word which has the closest perceived relative in their native language. sheriff (shire + reeve) ⇔ sharif Might be an example  
 * [[opposites]] are often related, because in a orthogonal semantic dimension they are identical ([[guest]]⇔host …)  
-* many things can be understood just using the [Alphabet](Alphabet)  
+* many things can be understood just using the [[Alphabet]]  
 *  words connected with those letters were hyper conserved (changed very little)  
 * words connected with the alphabet formed conserving, re-converging clusters  
 * words connected with those signs underwent [[alphabetic-change]]  
@@ -36,14 +36,14 @@ Linguistic axioms
 * Connecting individual words outside [[Coptic]] remains thus forever tentative  
 * On the other hand tentatively [connecting](relatedness) individual words outside [[Coptic]] cannot be dismissed via 'formal arguments' but should be subject to historic plausibility.  
 * Most [Gardinger signs](Gardinger-signs) assumed to be silent receive a pronounciation.  
-* [Determinants](Determinants) often had a vocalisation which was optional: akin to New York (city).  
+* [[Determinants]] often had a vocalisation which was optional: akin to New York (city).  
 * Puns and the rebus principle lead to wrong etymologies  
 * This kind of wrong etymology is a true etymology in the sense of [influence](relatedness)  
 * Confusion of signs lead to wrong readings  
 * After centuries of consistent wrong readings, they become true, if adapted by the populous  
 * Ambivalent readings can be both correct  
 * The ultimate reading of some gardener signs is not fully determined  
-* Once a European connection is accepted, European suggestions are allowed Pyr⇔Fire [𓍑](𓍑)  
+* Once a European connection is accepted, European suggestions are allowed Pyr⇔Fire [[𓍑]]  
 * Most letters had a full (original) reading and an alphabetic one  
 * The vowels where mostly lost, the consonants blurred out 𓏏 Delle=tell 𓏏𓏏 dad=tit 𓏏 dough=Teig  
 * Some signs had different associated entities  
@@ -53,7 +53,7 @@ Linguistic axioms
 * The alignment of one word alone is rarely evidence enough  
 * The alignment of whole [clusters](mutual-evidence) of words can be prove  
 * Deus, Theus and Zeus are related period. Anyone who thinks differently must stop reading  
-* The Egyptian language and [Grammar](Grammar) is rather simple.  
+* The Egyptian language and [[Grammar]] is rather simple.  
 * Over the course of three millenia, most universal [[sound changes]] did occur  
 * Many signs exhibited a quantum state: the reading would flip with the context. Two completly different but harmonious readings might have occasionally occured.  
 * After the last dynasty the Egyptian system was already riddled with ambiguities, corruption, confusion and dialectic readings, not just in the modern meaning but truely literally dialectic (see [[Sumerian]] signs).  
@@ -61,5 +61,5 @@ Linguistic axioms
 The reconstructed [[Alphabet]] is the most crucial part of Egyptology  
 We mostly follow the [conventional reading](https://en.wikipedia.org/wiki/Transliteration_of_Ancient_Egyptian#Table_of_transliteration_schemes) of the letters  
 With some minor shifts and with the exception of  
-'v' letters:  [𓇋](𓇋) as fE, 𓍢𓅱 as wə with dangling 'on', [𓆑](𓆑) as vhe or [φhethn](wildcard-fallacy)  
+'v' letters:  [[𓇋]] as fE, 𓍢𓅱 as wə with dangling 'on', [[𓆑]] as vhe or [φhethn](wildcard-fallacy)  
 

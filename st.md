@@ -10,7 +10,7 @@
 [[𓊃]] ∼ zu 之在住隹 [shut](stand) steingja stänga √Stange  *stegʰ* sting stiff  
 [[𓅹]] 𐍃𐌹𐍄𐌻𐍃 sead@Irish settle Sitz sitas stilt  (with S [[𓈙]])  
 [[𓍞]] straighten? s'raise  
-[[𓀻]] 𓀼 𓁖 seat stuhl θᾶκος sthâkos 𓎛 𓊨 𓏏 𓆱 chair < cadira > [sit](sit) ⇔ sultan  
+[[𓀻]] 𓀼 𓁖 seat stuhl θᾶκος sthâkos 𓎛 𓊨 𓏏 𓆱 chair < cadira > [[sit]] ⇔ sultan  
 [[𓍿]][[𓎀]] strings?  
 [[𓍿]][[𓎀]][[𐀲]] : 𐀲-𐀵-𐀗	ta-to-mo	σταθμός Stätte stable  
 [[𓊯]] 𓊰 𓊱 𓊲 𓊴 𓊳 [[stell]]  

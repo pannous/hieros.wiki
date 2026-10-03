@@ -2,7 +2,7 @@
 
 𓂝 𓊪 𓂻 | traverse (a waterway), pass (by) | apo over quer עֲבָר avár +++ I18N off-ir fahr ++<<  
 
-Hyper 𓇋 𓃀 𓀤  < [Super](Super) < چاپ cáp  
+Hyper 𓇋 𓃀 𓀤  < [[Super]] < چاپ cáp  
 
 √hypo *h₃ewp* “down”  | hyper *h₃ewp*  “up, over” =>  
 𒄷𒉿𒀊𒉺𒀸 huwappa- Übel “evil, badness”  ⇔ 𒅆𒌨 ḪUL evil (eye)  𓈋 𓏴 𓅪  

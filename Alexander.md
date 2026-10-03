@@ -12,7 +12,7 @@ And given the central importance of the root N-T-R to egyptian cults 𓊹 𓈖�
 
 Suggestions:  
 
-SunDra [𓇳](𓇳) Su'Ray सूर्य Re 日  
+SunDra [[𓇳]] Su'Ray सूर्य Re 日  
 
 𓅭𓇳 𓅬 sin@Persian χήν γynhth 𓋴𓅱𓎛𓏏𓆇  
 

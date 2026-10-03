@@ -1,4 +1,4 @@
-𒃲 [[𒃲]] [𓅨](𓅨)[𓅪](𓅪) vor fore- former  
+𒃲 [[𒃲]] [[𓅨]][[𓅪]] vor fore- former  
 𒟞 GAL < Gabel 𒆏𒑙 GAB Gabel, Giebel, Gipfel, Gebail "roof, (mountain) top"  
 𒟟 Gabel ≈ Gebail 𒃮𒇻𒑙𒂊  𒁺𒆷 GUB.LA #Gubla גבל  𐤂𐤁𐤋 GBL Gebail جُبَيْل Jubayl [[𐤋]] NL   个 gè  戈 ge    𓎼  
 𒅅 GAL ĝal2  

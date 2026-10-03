@@ -1,4 +1,4 @@
-[𓄊](𓄊)  
+[[𓄊]]  
 US  [[𒊻]]  
 US2 [[𒍑]]  uš -US -𐌰𐍃 noun / adjective / “man”  
 uš2 [[𒅘]] blood  

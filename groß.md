@@ -1,6 +1,6 @@
 [[𒁍]] [SIR](kur)  
-[𓅨](𓅨) [[𒃲]]  
-[𓈎](𓈎)𓄿𓅱[𓀠](𓀠)  [[great]]  
+[[𓅨]] [[𒃲]]  
+[[𓈎]]𓄿𓅱[[𓀠]]  [[great]]  
 𓋴𓂋𓏮[[𓃱]] [[great]],long  
 [[𓄊]]𓋴𓂋𓂡   ⇔ [[Kraft]]  
 [[ma]]groß macros megalos > mega [[gal]] [[make]][[rise]]  

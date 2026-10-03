@@ -34,17 +34,17 @@ similar semantics with different phonetics
 
 𒈦 MAŠ masonry in 𒎎𒈦𒁕	na₄ maš-da mašda	"stone" ⇔ Marmor marble ⇔ mace  
 
-# machete  
+# machete
 𓅓 𓈙 𓂝 𓅱 𓈔 𓏤 | machete | μάχαιρα mákhaira ⲙⲁⲭⲉⲣⲁ 𐌼𐌴𐌺𐌴𐌹𐍃 mēkeis (sword ξιφο)  
-[𓌜](𓌜) scimitar sword ?  
+[[𓌜]] scimitar sword ?  
 [[𓌳]] sickle  
 [[𓌴]]  
 [[𓌷]] machete  
 [[𓌂]] 𓅓 𓏏 𓏥 Macht (power) ⇔ [[mace]] [[𓍛]]  
 [[𓄫]] μῆκος mêkos measure machete 𓄫 𓅱 𓏏 [[𓌪]] (long-knife) Messer  
 [[𓌰]] 𓅓 𓋴 ⇔ [[machete]] 𓌰 𓅓 𓋴 𓀙 amīcōs amigo ⇔ Mücke  
-[𓌱](𓌱)  #Maten  
-[𓌪](𓌪) #Maten  
+[[𓌱]]  #Maten  
+[[𓌪]] #Maten  
 [[𓉎]]	twenty-second Mednit/ Medenit 𓉎/𓉏 (Maten) 	𓁶𓏤𓃒𓏪𓊖 Tepihu (Aphroditopolis) 	Atfih 	Knife 	Hathor  
 
 

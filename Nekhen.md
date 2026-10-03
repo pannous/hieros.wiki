@@ -1,4 +1,4 @@
-[𓊕](𓊕)  [[nagar]] vs karnakh  
+[[𓊕]]  [[nagar]] vs karnakh  
 𓊕𓈖𓊖 Nekhen  
 Hierakonpolis:  
 𓄿 𒄩𒀀𒊏𒀸 ḫāras eagle ⇔ horus 𓅃 < garabe 𓅃  

@@ -1,4 +1,4 @@
-Reflexive & Interrogative [Pronouns](Pronouns)  
+Reflexive & Interrogative [[Pronouns]]  
 
 𓏏 𓄿 **der** (that)  
 𓏏 𓅱 𓇋 𓇋 **die** (this)  
@@ -44,13 +44,13 @@ what?   |𓐍  𓏮   			|khie| que? qui?
 who/ what ?|   𓅓 𓂟   	|mwhoda| who? pro? what?  
 when|𓐍 𓆑 𓏏|qvnda| quando, cuando, whence, when-dann  
 when|𓍿𓈖𓌙𓅯 |cntan|cuando ^^ qvnda  
-when|[𓅯](𓅯)𓅯|swans?|quando? qwhen  𓍿𓈖𓌙𓅯 whence  
-where?|𓏏 𓈖 [𓌙](𓌙) 𓅯|dntan| donde-quen  
+when|[[𓅯]]𓅯|swans?|quando? qwhen  𓍿𓈖𓌙𓅯 whence  
+where?|𓏏 𓈖 [[𓌙]] 𓅯|dntan| donde-quen  
 
 the last words obviously related to  
-`𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 𓏜 count, quantity` [Numbers](Numbers)  
+`𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 𓏜 count, quantity` [[Numbers]]  
 
-Assuming as axiom a similarity between [𓅮](𓅮) opthe and opter(fly) and between [𓆑](𓆑)ƒn/sn and phython.  
+Assuming as axiom a similarity between [[𓅮]] opthe and opter(fly) and between [[𓆑]]ƒn/sn and phython.  
 
 Question particle  ‘𓆵’==‘?’  
 Whether 𓊪𓏏𓂋𓆵 	Whether Petrus* brings watery weather?  
@@ -68,7 +68,7 @@ Al gin al genie.
 El gin El genie.  
 All Genie All Wissend.  
 Genial Alwis Elvis  
-Almighty All-Vater [𓎟](𓎟) 𓊪 𓏏 𓇯  
+Almighty All-Vater [[𓎟]] 𓊪 𓏏 𓇯  
 Alice Queeneth Potanz 𓎟 𓏏 𓆗 𓊪 𓏏 𓇯  
 
 𓆑 वहि vhi ƒhe the 𓐃  

@@ -1,1 +1,1 @@
-Djudge [Ting](Ting)  
+Djudge [[Ting]]  

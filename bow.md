@@ -34,8 +34,8 @@ qaš 𒌅 	qaš-tu 𒄑𒌅  ахыц axəc ატყ aṭq̇ adze, axe, bow �
 
 [[𒉼]] PAN	in tilPanu 𒌀𒉺𒉡 til-pa-nu “bow” < ⲫⲓϯ phoi™ 𓌔 𓏏 𓏤 𓆱  
 𓌔 𓏏 𓏤 𓆱  τόξον Tocharian  
-[𓌔](𓌔)𓏏 𓏤 𓆱  #pḏt  π.τόξον Tocharian  
-[𓌔](𓌔)𓏏 𓏤 𓎡𓎡𓏏 𐎋𐎛𐎏  curved  [[𓄏]]+ [[𓌕]]  
+[[𓌔]]𓏏 𓏤 𓆱  #pḏt  π.τόξον Tocharian  
+[[𓌔]]𓏏 𓏤 𓎡𓎡𓏏 𐎋𐎛𐎏  curved  [[𓄏]]+ [[𓌕]]  
 [[𓉺]] 𓏏 𓌔 bolt vs bow & Pfeil  
 [[𓌓]] + [[𓌖]] crossbow?  “قوس” qaws “bow”  
 [[𓌒]] 𓊪𓆓𓌒 P*D/BlT bolt? 𓂋 𓏤 𓊪 𓂧 𓏏 𓌒 𓌙 𓀀 𓏥 Rasputin?:Foreign  𓊪 𓂧 𓌒 𓌪 butcher ⇔  

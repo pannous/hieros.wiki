@@ -31,7 +31,7 @@ genetive/possessive marker de [[的]] [[𐀆]] "of" (e.g. cul-de-sac)
 der des dem den  
 dela del 'el 𐤋 ל  
 
-[𓏚](𓏚)  
+[[𓏚]]  
 
 
 𐀁𐀠	 e-pi			επί	ˢepi < super	towards/on top  

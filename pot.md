@@ -30,7 +30,7 @@
 
 [[𓎺]] [[𓎻]] [[𓐐]] [[𓊸]] ⇔ [[burn]] [[incense]]  
 [[𓎿]]   pot > vase > FAss fazék => face faience pentola pignatta  
-[𓊛](𓊛) boat  
+[[𓊛]] boat  
 𓎯 𓏏 𓏏		(divinity) Bastet Ⲟⲩⲃⲁⲥⲧⲉ [[𓎯]]  
 
 𓃀 𓇋 𓏏 | vase (in oval form) | pot / bathe / vase  

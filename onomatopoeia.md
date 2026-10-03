@@ -1,4 +1,4 @@
-# onomatopoeia  
+# onomatopoeia
 
 
 𓂝 𓈖 𓂝 𓃷 | baboon | 𓂝 𓂝 𓈖 𓂝 𓃷 Ono 𓃻 ⲉⲛ@coptic! 𓃸 gaboon baboono bonobo  
@@ -18,7 +18,7 @@ However in case of bird names 𓅚 𓅙 and other animals, special care is appro
 
 quieck pig poink ⇔ pink  
 quack duck?  
-wolf (whoul.[fair](fair))  
+wolf (whoul.[[fair]])  
 
 [List_of_onomatopoeias](https://en.wikipedia.org/wiki/List_of_onomatopoeias)  
 
@@ -28,5 +28,5 @@ squabble •s'quabble ∼ quarrel
 
 𓂋  𓂋  𓇋  𓃟 ⇔ roar [[onomatopoeia]]  
 
-# onomatopoeia Pater [[π]] / t  
+# onomatopoeia Pater [[π]] / t
 𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 | male, man | parai.sen > ἄρσην ᵖársēn ⇔ person pêre pria @ Malay  

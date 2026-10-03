@@ -1,1 +1,1 @@
-[Getae](Getae)  
+[[Getae]]  

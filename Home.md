@@ -1,6 +1,6 @@
-## Traces of Old Egyptian in Eurasian languages  
+## Traces of Old Egyptian in Eurasian languages
 
-### 𓉔 Historical Context  
+### 𓉔 Historical Context
 
 𐀂𐀋𐀫 ʰi-je-ro ἱερό- hieró- holy, sacred, priestly  
 
@@ -35,7 +35,7 @@ The countries surrounding the black sea:
 
 It is important to note that after the [[inventions]] of rowing and [[sailing]] boats, rivers and oceans should be considered not a barrier but a superhighway. The Euphrates river, the Tigris and the Nile soon became arteries of an ever increasing international trade network. The role of the Black Sea as the heart of the early copper age has previously been mostly neglected.  
 
-![https://user-images.githubusercontent.com/516118/34747856-4410ad5c-f59a-11e7-9487-09e0edb096f6.png](https://user-images.githubusercontent.com/516118/34747856-4410ad5c-f59a-11e7-9487-09e0edb096f6.png)  
+![[https://user-images.githubusercontent.com/516118/34747856-4410ad5c-f59a-11e7-9487-09e0edb096f6.png]]  
 
 5000BC - 3000BC  
 A brief summary of the two millenia leading to historic dynastic civilizations.  
@@ -55,9 +55,9 @@ Varna King, Romania ∼4000BC [R1b-V88](PIE)
 Only recently has the Caucasian [Maykop culture](https://en.wikipedia.org/wiki/Maykop_culture) been redated to begin about 4000BC. As it contains more gold and artifacts from Sumer than the rest of the whole Mesopotamia, its central position in the formation of urbanization becomes more and more evident. Their [kurgan](https://en.wikipedia.org/wiki/Kurgan) mounds, some still reaching over 50 meters in height, can be seen as predecessors of Egyptian, [Iranian](https://en.wikipedia.org/wiki/Tepe_Sialk) and [Peruvian pyramids](https://de.wikipedia.org/wiki/Caral), which appeared some thousand years later. The Maykop culture united two genetically distinguishable clusters which may have given rise to a Sprachbund.  
 
 
-# Inventions  
+# Inventions
 
-Central to the [Kurgan Copper Revolution](https://www.academia.edu/14001057/Kurgan_Copper_Revolution) was a bag of [inventions](inventions), including metallurgy, brewing, proto-writing, kingship and the **sail** boat, which became a cult object in the [Ubaid period](https://en.wikipedia.org/wiki/Ubaid_period) - 3800BC. The first **carts** pulled by bulls (only later by donkeys and horses) appeared about the same time. Trade exploded in the so called [secondary products revolution](https://en.wikipedia.org/wiki/Secondary_products_revolution): Industrial milk, wool wheel and wine production, the first leather shoes in Europe and Armenia… This earth-transforming metamorphosis reached Egypt comparatively late, in the 4th millennium, though one of its hallmarks, [industrial brewing](https://www.researchgate.net/publication/298191529_City_of_the_hawk_-_From_ancient_breweries_to_the_earliest_mummies_excavations_at_Hierakonpolis_are_rewriting_the_origins_of_Egyptian_civilization), can be found as early as 3700BC. Still, this new dramatic wave reached remote [China](china) a thousand years later; the real push there came with the [Seima-Turbino_phenomenon](https://en.wikipedia.org/wiki/Seima-Turbino_phenomenon) and chariots after 2000BC.  
+Central to the [Kurgan Copper Revolution](https://www.academia.edu/14001057/Kurgan_Copper_Revolution) was a bag of [[inventions]], including metallurgy, brewing, proto-writing, kingship and the **sail** boat, which became a cult object in the [Ubaid period](https://en.wikipedia.org/wiki/Ubaid_period) - 3800BC. The first **carts** pulled by bulls (only later by donkeys and horses) appeared about the same time. Trade exploded in the so called [secondary products revolution](https://en.wikipedia.org/wiki/Secondary_products_revolution): Industrial milk, wool wheel and wine production, the first leather shoes in Europe and Armenia… This earth-transforming metamorphosis reached Egypt comparatively late, in the 4th millennium, though one of its hallmarks, [industrial brewing](https://www.researchgate.net/publication/298191529_City_of_the_hawk_-_From_ancient_breweries_to_the_earliest_mummies_excavations_at_Hierakonpolis_are_rewriting_the_origins_of_Egyptian_civilization), can be found as early as 3700BC. Still, this new dramatic wave reached remote [[China]] a thousand years later; the real push there came with the [Seima-Turbino_phenomenon](https://en.wikipedia.org/wiki/Seima-Turbino_phenomenon) and chariots after 2000BC.  
 
 
 ![](http://www.irregularminiatures.co.uk/images6/OXcart.jpg)  
@@ -67,11 +67,11 @@ In Jiroft, south Iran, a 5000 year old woman with a golden eye implant was [disc
 ![](https://user-images.githubusercontent.com/516118/44733984-5295b180-aad8-11e8-84a4-e49911efcbdd.png)  
 Genetic affinities of el-Meleq mummies from New Kingdom {[Nature Communications May 2017](https://www.nature.com/articles/ncomms15694)}  
 
-Further east, the Copper Age quickly spread via [Maykop](Maykop) and Sumeria to Susa/Iran and by 4000BC had reached [Mehrgarh](Mehrgarh), the gate of the Indus Valley civilization: The oldest known example of the lost-wax technique comes from a 6,000-year-old copper, wheel-shaped amulet found at Mehrgarh, Pakistan. On their way they picked up the technology of channel building, a most important addition to their already impressive technological bag of inventions. The brotherhood of copper kings should soon apply it to many renowned rivers.  
+Further east, the Copper Age quickly spread via [[Maykop]] and Sumeria to Susa/Iran and by 4000BC had reached [[Mehrgarh]], the gate of the Indus Valley civilization: The oldest known example of the lost-wax technique comes from a 6,000-year-old copper, wheel-shaped amulet found at Mehrgarh, Pakistan. On their way they picked up the technology of channel building, a most important addition to their already impressive technological bag of inventions. The brotherhood of copper kings should soon apply it to many renowned rivers.  
 
 The roots of the Persian language came via the region of Elam, south Iran, with its capital Susa on the eastern border of Sumeria. Strikingly, the cultural artifacts of Egypt and Susa were nearly identical:  
 
-![susa-egypt.png](susa-egypt.png)  
+![[susa-egypt.png]]  
 Nearly identical building plans of the early temples and very similar early Egyptian and Sumerian [ceremonies](Hieros-gamos) clearly demonstrate that these are not mere trade-artefacts, but in fact proof of a common ancestry of both higher civilizations.  
 
 Some context of this urbanization can be explored in the paper the [Kurgan Copper Revolution](https://www.academia.edu/14001057/Kurgan_Copper_Revolution)  
@@ -85,59 +85,59 @@ If nothing else, the little introduction above demonstrates how well the world w
 
 Here, we investigate how deeply the roots go and how the Egyptian system, its [cosmology](cosmos) and language are intertwined with our own:  
 
-# Hieroglyphics and Alphabets  
+# Hieroglyphics and Alphabets
 
-The Egyptian Hieroglyphic writing system started as an extended [syllabary](https://en.wikipedia.org/wiki/Syllabary) but soon converged to a rather small set of frequent signs and sounds plus [determinants](Determinants) (like [𓈉](𓈉) for land).  
+The Egyptian Hieroglyphic writing system started as an extended [syllabary](https://en.wikipedia.org/wiki/Syllabary) but soon converged to a rather small set of frequent signs and sounds plus [[determinants]] (like [[𓈉]] for land).  
 
 One of the most recognizable letters is '𓃀' with phonetic value 'b' and mnemonic 'boot':  
 
-Babylon is written [𓃀](𓃀)[𓃀](𓃀)[𓂋](𓂋)[𓏤](𓏤)[𓈉](𓈉) b.b.l.[1](Numbers)(𓈉land) (or b.b.r)  
+Babylon is written [[𓃀]][[𓃀]][[𓂋]][[𓏤]][[𓈉]] b.b.l.[1](Numbers)(𓈉land) (or b.b.r)  
 
-Using the conventional Egyptian [alphabet](Alphabet) in its late form, which is preserved to us by comparisons with the derived Coptic and demotic languages, as well as comparisons to Greek and Semitic languages.  
+Using the conventional Egyptian [[alphabet]] in its late form, which is preserved to us by comparisons with the derived Coptic and demotic languages, as well as comparisons to Greek and Semitic languages.  
 
-# The Egyptian [[Alphabet]]  
+# The Egyptian [[Alphabet]]
 
 Open collection of most frequent signs  
 
 |letter|glyph|mnemonic  
 |-----|----|-------  
-a|[𓄿](𓄿)|[Aar](https://dict.leo.org/englisch-deutsch/aar) [air](Air)  
-A|[𓂝](𓂝)|arm  
-b|[𓃀](𓃀)|bein  
-c|[𓍿](𓍿)|ⵛeh/Tau  
-D|[𓏏](𓏏)|Delle/dent  
-δ|[𓂧](𓂧)|dast  
-E|[𓇋](𓇋)|fEather  
-F|[𓇋](𓇋)|feather 𓆑Viper  
-G|[𓎼](𓎼)|ɠiebel  
-h|[𓉔](𓉔)|house  
-I|[𓇋](𓇋)|fIeder 𓏭  
-J|[𓆓](𓆓)|djungle  
-Ky|[𓎡](𓎡)|cup  
-Kr|[𓐍](𓐍)|Kreis [𓊖](𓊖)court  
-L|[𓃭](𓃭)[𓏯](𓏯)|leo  
-M|[𓅓](𓅓)|[Musen](Musen)  
-N|[𓈖](𓈖)|nile  
-ϱO|[𓍯](𓍯)|rogue  
-Po|[𓊪](𓊪)|pool  
-Q|[𓏘](𓏘)|kurgan  
-R|[𓂋](𓂋)|rim  
-S|[𓋴](𓋴)|sit  
-T|[𓏏](𓏏)|tell 𓏏𓏏tit  
-U|[𓅱](𓅱)[𓍢](𓍢)𓏲|wren  
-V|[𓆑](𓆑)|viper  
-W|[𓅳](𓅳)|wren  
-X|[𓎛](𓎛)|helix  
-Y|[𓏭](𓏭)|𓇌ee  
-Z|[𓊃](𓊃)|zusym  
+a|[[𓄿]]|[Aar](https://dict.leo.org/englisch-deutsch/aar) [[air]]  
+A|[[𓂝]]|arm  
+b|[[𓃀]]|bein  
+c|[[𓍿]]|ⵛeh/Tau  
+D|[[𓏏]]|Delle/dent  
+δ|[[𓂧]]|dast  
+E|[[𓇋]]|fEather  
+F|[[𓇋]]|feather 𓆑Viper  
+G|[[𓎼]]|ɠiebel  
+h|[[𓉔]]|house  
+I|[[𓇋]]|fIeder 𓏭  
+J|[[𓆓]]|djungle  
+Ky|[[𓎡]]|cup  
+Kr|[[𓐍]]|Kreis [[𓊖]]court  
+L|[[𓃭]][[𓏯]]|leo  
+M|[[𓅓]]|[[Musen]]  
+N|[[𓈖]]|nile  
+ϱO|[[𓍯]]|rogue  
+Po|[[𓊪]]|pool  
+Q|[[𓏘]]|kurgan  
+R|[[𓂋]]|rim  
+S|[[𓋴]]|sit  
+T|[[𓏏]]|tell 𓏏𓏏tit  
+U|[[𓅱]][[𓍢]]𓏲|wren  
+V|[[𓆑]]|viper  
+W|[[𓅳]]|wren  
+X|[[𓎛]]|helix  
+Y|[[𓏭]]|𓇌ee  
+Z|[[𓊃]]|zusym  
 
 With this alphabet, which linguists deciphered 200 years ago, and which received only minor modifications since then, we can start to decipher words:  
 
-[𓃀](𓃀)[𓇋](𓇋)[𓅱](𓅱)[𓆤](𓆤)𓏨  [𓃀](𓃀)=b [𓇋](𓇋)≈j/i/e [𓅱](𓅱)≈[𓍢](𓍢) bee [𓆤](𓆤)  
+[[𓃀]][[𓇋]][[𓅱]][[𓆤]]𓏨  [[𓃀]]=b [[𓇋]]≈j/i/e [[𓅱]]≈[[𓍢]] bee [[𓆤]]  
 
 One similar word might be coincidence, especially one with so few syllables, but whole clusters of words hint at connections which need renewed investigation:  
 
-# [[preserved]] roots  
+# [[preserved]] roots
 
 We subscribe to the [idea](Eurasian) that central words of frequent use and large semantic clusters have a much lower probability of mutating than other words, similar to ultra-conserved genes. Especially if they are codefied as those words that had a glyph of their own.  
 
@@ -161,7 +161,7 @@ Since the vocalization of Egyptian linguistic material from pre-Coptic times is 
 
 Even the pronunciation of some characters as vowels, which in the vast majority of cases lacks authenticity, was not sufficient to ensure that, for example, only those phonetic sequences would occur in the transcription that could have been used effortlessly by scholars of Romanesque, Slavic, Semitic or Germanic tongues.  
 
-# Order in chaos  
+# Order in chaos
 
 Sumerian / Akkadian cuneiform is notorious for having sometimes half a dozen reconstructed and assumed readings for a single sign. Fortunately, in Egypt, there are fewer signs with ambiguous readings, which makes interpretation much less arbitrary, and much less error-prone.  
 
@@ -169,57 +169,57 @@ It is impossible to reconstruct the exact phonetic reading, which probably varie
 
 Glyphs|letters|cognate|meaning  
 --|--|--|--|  
-[𓂧](𓂧)[𓈙](𓈙)[𓂋](𓂋)[𓏏](𓏏)[𓈉](𓈉)|d.š.r.t|desert|desert/dashred(red-stones)  
-[𓌹](𓌹)[𓅓](𓅓)[𓂋](𓂋)|[𓌹](𓌹)+M+R|Amur marry|admire, love …  
-[𓃀](𓃀)[𓇋](𓇋)[𓅱](𓅱)[𓆤](𓆤)𓏨 |b+i/e+𓅱[𓆤](𓆤)|Biene, deBora|bee  
-[𓃀](𓃀)[𓇜](𓇜)[𓈖](𓈖) |b+𓇜+n| bien ⇔ bonbon|sweet/good  
+[[𓂧]][[𓈙]][[𓂋]][[𓏏]][[𓈉]]|d.š.r.t|desert|desert/dashred(red-stones)  
+[[𓌹]][[𓅓]][[𓂋]]|[[𓌹]]+M+R|Amur marry|admire, love …  
+[[𓃀]][[𓇋]][[𓅱]][[𓆤]]𓏨 |b+i/e+𓅱[[𓆤]]|Biene, deBora|bee  
+[[𓃀]][[𓇜]][[𓈖]] |b+𓇜+n| bien ⇔ bonbon|sweet/good  
 𓃀 𓇋 𓈖 𓅪|b+ei+n|bane|evil,pain?  
-[𓎛](𓎛)𓆰𓈖𓄏|Ḫ+𓆰+n |horn,κέρας,शृङ्ग (śṛṅga)|horn  
-[𓎛](𓎛)[𓆰](𓆰)[𓈖](𓈖)[𓏌](𓏌)[𓏲](𓏲)𓈗 𓈘 𓈇 𓏤|Ḫ+n+[𓏌𓏲](𓏌𓏲)|channel,قناة|canal  
-[𓆣](𓆣)[𓐍](𓐍)[𓊪](𓊪)[𓂋](𓂋)𓂋𓆣|K-p-r-r|Käfer,κάραβ|scarab,beetle  
-[𓈎](𓈎)[𓄿](𓄿)[𓅱](𓅱)[𓊎](𓊎)|𓈎q 𓄿air 𓅱wun|cairn|cairn  
-[𓈎](𓈎)[𓄿](𓄿)[𓇋](𓇋)𓇋𓈒𓏥 |   q+air+y+[𓈒](𓈒)+[𓏥](Plural)|grains / corn|grains  
-[𓈎](𓈎)𓄿𓅱𓏏[𓀠](𓀠)|q+air+wu+t|great(f.)|great,big …  
-𓈎 𓌳 𓄿 [𓌙](𓌙) 𓅯 𓏜|q+m+air+iang|qvmerang|boomerang 𓌚  
+[[𓎛]]𓆰𓈖𓄏|Ḫ+𓆰+n |horn,κέρας,शृङ्ग (śṛṅga)|horn  
+[[𓎛]][[𓆰]][[𓈖]][[𓏌]][[𓏲]]𓈗 𓈘 𓈇 𓏤|Ḫ+n+[[𓏌𓏲]]|channel,قناة|canal  
+[[𓆣]][[𓐍]][[𓊪]][[𓂋]]𓂋𓆣|K-p-r-r|Käfer,κάραβ|scarab,beetle  
+[[𓈎]][[𓄿]][[𓅱]][[𓊎]]|𓈎q 𓄿air 𓅱wun|cairn|cairn  
+[[𓈎]][[𓄿]][[𓇋]]𓇋𓈒𓏥 |   q+air+y+[[𓈒]]+[𓏥](Plural)|grains / corn|grains  
+[[𓈎]]𓄿𓅱𓏏[[𓀠]]|q+air+wu+t|great(f.)|great,big …  
+𓈎 𓌳 𓄿 [[𓌙]] 𓅯 𓏜|q+m+air+iang|qvmerang|boomerang 𓌚  
 𓋴𓂋𓃱 | Γ+R+𓃱|𓋴 soft Γ≈ǧ≈š  |giraffe  
 𓈖𓄓𓋴𓂋𓀁|‘n+Γ+r|∼anǧer|anger  
-[𓃀](𓃀)[𓃀](𓃀)|BT|ⲃϯ beide podes|both feet  
+[[𓃀]][[𓃀]]|BT|ⲃϯ beide podes|both feet  
 𓈞 | 𒁓 𒅁 | bur, Brunn | well, inn  
-[𓃀](𓃀)[𓈞](𓈞)[𓄑](𓄑) |b+in+zah|ⲃⲁⲣⲟⲧ|bronze, brass  
-𓃀 𓇋 𓄿 𓅱 [𓊌](𓊌) 𓏥|b+i+air+wn+s|ⲃⲁⲣⲟⲧ,bronze|brass  
+[[𓃀]][[𓈞]][[𓄑]] |b+in+zah|ⲃⲁⲣⲟⲧ|bronze, brass  
+𓃀 𓇋 𓄿 𓅱 [[𓊌]] 𓏥|b+i+air+wn+s|ⲃⲁⲣⲟⲧ,bronze|brass  
 𓃀 𓇋 𓈅 𓄑 𓊌 𓈓|b+i+𓈅+za+s|∼bronze|bronze  
-[𓂝](𓂝) [𓈎](𓈎) 𓂭 𓂭 𓏜|a+qr+𓂭𓂭𓏜||accurate  
+[[𓂝]] [[𓈎]] 𓂭 𓂭 𓏜|a+qr+𓂭𓂭𓏜||accurate  
 𓂋 𓋴 𓌘 𓁹|r+s+𓌘𓁹|rise|wake  
 𓃀 𓇋 𓎡 𓅅 𓊛|bik|beak,bug|Harbicht, falkon-ship  
-[𓂧](𓂧) [𓊪](𓊪) [𓏏](𓏏) 𓊛|Ϫipot||ship/boat  
-[𓅓](𓅓)𓏱[𓏏](𓏏)|M+𓏱+t|mord,mortal,moot|die …  
-[𓂜](𓂜)[𓈖](𓈖)|N.n|None, mano, nein|none, no, …  
-[𓂜](𓂜)[𓏏](𓏏)|not, nada, njet|no, not, …  
-[𓂓](𓂓)𓂓|Ka| ★kwerkar| kar = work in Persia  
-[𓊪](𓊪) [𓊃](𓊃) [𓈙](𓈙) 𓏴|p+ṣ+ṡ|pass|pass,part,devide  
+[[𓂧]] [[𓊪]] [[𓏏]] 𓊛|Ϫipot||ship/boat  
+[[𓅓]]𓏱[[𓏏]]|M+𓏱+t|mord,mortal,moot|die …  
+[[𓂜]][[𓈖]]|N.n|None, mano, nein|none, no, …  
+[[𓂜]][[𓏏]]|not, nada, njet|no, not, …  
+[[𓂓]]𓂓|Ka| ★kwerkar| kar = work in Persia  
+[[𓊪]] [[𓊃]] [[𓈙]] 𓏴|p+ṣ+ṡ|pass|pass,part,devide  
 𓊪 𓊃 𓈙 𓏏 𓏴 𓏛 𓏥|p+ṣ+ṡ+t+𓏴|Posten|portion  
-[𓉔](𓉔)[𓂋](𓂋)[𓅱](𓅱)[𓇳](𓇳)𓏤|Ho+r+u|hour/jour|hour / day  
-[𓈖](𓈖) [𓍇](𓍇) [𓏌](𓏌) 𓁹|nvιδur|videor,nadzar|see  
-[𓎛](𓎛) [𓄿](𓄿) [𓏏](𓏏) 𓏮 𓄣|H+ar+t|heart|heart (vs Lieb♡)  
-[𓉗](𓉗)|h.t|1. hut  2. die Hut|1. house 2. [protection](hotel)  
-[𓉡](𓉡)|[𓉗](𓉗)hut+[𓅃](𓅃)hor(us)|Hathor|Hathor  
-[𓁶](𓁶) 𓏤 𓉗 𓏏 𓉐 |top.hut| Obhut |roof  
+[[𓉔]][[𓂋]][[𓅱]][[𓇳]]𓏤|Ho+r+u|hour/jour|hour / day  
+[[𓈖]] [[𓍇]] [[𓏌]] 𓁹|nvιδur|videor,nadzar|see  
+[[𓎛]] [[𓄿]] [[𓏏]] 𓏮 𓄣|H+ar+t|heart|heart (vs Lieb♡)  
+[[𓉗]]|h.t|1. hut  2. die Hut|1. house 2. [protection](hotel)  
+[[𓉡]]|[[𓉗]]hut+[[𓅃]]hor(us)|Hathor|Hathor  
+[[𓁶]] 𓏤 𓉗 𓏏 𓉐 |top.hut| Obhut |roof  
 𓉗 𓏲 𓏏 𓉐 𓏥 𓅨 𓂋 𓇋 𓇋 𓉐 𓏏 𓏪|hout𓏥 (g)veryt|House Gvreat|(Law) Courts "Great House"  
 𓉗𓏏𓏏𓈉|hut.t.t|die Hütte| mine  
-[𓈎](𓈎)𓅱𓂋𓏤|𓈎q 𓅱u r𓂋𓏤 qur𓏤|𓉗,quarry,chyros |gold miner  
-[𓎡](𓎡)[𓄿](𓄿)[𓊪](𓊪)[𓄿](𓄿)|c+A+ph+A|cover חפז châpha|cover  
-[𓋴](𓋴)[𓍿](𓍿)[𓎤](𓎤)|𓋴𓌢𓈖𓂉|scent|smell  
-[𓉐](𓉐)|Pr(t)|porta,Pforte|door  
-[𓉐](𓉐)𓂋𓂻|pr(t)ier|partier|part,leave  
-[𓉐](𓉐)[𓂋](𓂋)[𓏏](𓏏)𓍁 𓈓|P-R+R+T|phárat,φρούτ,Brut|fruit,offspring  
-[𓂧](𓂧)[𓄿](𓄿)[𓃀](𓃀)[𓆳](𓆳)|D+air+b|Traube|figs/fruits/vines  
-[𓏏](𓏏)[𓈖](𓈖)[𓌰](𓌰)[𓅓](𓅓)[𓅱](𓅱)𓇰|d+n+𓌰…|dunkel/tenebre/temnota|dark,taint-less  
-[𓋴](𓋴)[𓃀](𓃀)[𓇋](𓇋)[𓏏](𓏏)[𓎸](𓎸)[𓄑](𓄑)|S+b+i+t+𓄑|Spitzen/Späße|shenanigans,mirth  
-[𓉔](𓉔)[𓄿](𓄿)[𓂋](𓂋)[𓏏](𓏏)[𓄜](𓄛)[𓏥](𓏥)[𓃒](𓃒)|H+AI+R+D+[𓏥](𓏥)|Herden|herds  
+[[𓈎]]𓅱𓂋𓏤|𓈎q 𓅱u r𓂋𓏤 qur𓏤|𓉗,quarry,chyros |gold miner  
+[[𓎡]][[𓄿]][[𓊪]][[𓄿]]|c+A+ph+A|cover חפז châpha|cover  
+[[𓋴]][[𓍿]][[𓎤]]|𓋴𓌢𓈖𓂉|scent|smell  
+[[𓉐]]|Pr(t)|porta,Pforte|door  
+[[𓉐]]𓂋𓂻|pr(t)ier|partier|part,leave  
+[[𓉐]][[𓂋]][[𓏏]]𓍁 𓈓|P-R+R+T|phárat,φρούτ,Brut|fruit,offspring  
+[[𓂧]][[𓄿]][[𓃀]][[𓆳]]|D+air+b|Traube|figs/fruits/vines  
+[[𓏏]][[𓈖]][[𓌰]][[𓅓]][[𓅱]]𓇰|d+n+𓌰…|dunkel/tenebre/temnota|dark,taint-less  
+[[𓋴]][[𓃀]][[𓇋]][[𓏏]][[𓎸]][[𓄑]]|S+b+i+t+𓄑|Spitzen/Späße|shenanigans,mirth  
+[[𓉔]][[𓄿]][[𓂋]][[𓏏]][𓄜](𓄛)[[𓏥]][[𓃒]]|H+AI+R+D+[[𓏥]]|Herden|herds  
 
 Is this all a German hoax from the 19th century? The alphabet and the standard reading of signs were developed by French, English and Semitic scholars, so it all seems genuine.  
 
-Are these just random picks from an otherwise unrelated dictionary corpus? Far from it: The whole [Dictionary](https://github.com/pannous/hieros/raw/master/dicts/my_egyptian_dictionary.csv) is full of [[preserved]] words. Most interesting are the Egyptian [Grammar](Grammar) and [Numbers](Numbers).  
+Are these just random picks from an otherwise unrelated dictionary corpus? Far from it: The whole [Dictionary](https://github.com/pannous/hieros/raw/master/dicts/my_egyptian_dictionary.csv) is full of [[preserved]] words. Most interesting are the Egyptian [[Grammar]] and [[Numbers]].  
 
 This discovery is not entirely new; Dr. Christian De Vartavan, head of the Armenian Egyptology Center, released several [papers](https://www.academia.edu/357726/Several_Ancient_Egyptian_numerals_are_cognates_of_Indo_European_or_Proto_Indo_European_equivalents) on the subject. In fact this observation was more widespread before the Second World War, after which it became taboo. Either because the Nazis abused the Indo-European data for their ideology, or because of the undeniable strong connections between Egyptian and Semitic languages; the latter, however, is not a contradiction:  
 
@@ -227,9 +227,9 @@ Egyptian could be related to Afro-Asiatic _and_ Eurasian languages.
 
 In the first half of the last century, the best Semitic scholars were convinced that the Semitic and Indo European superfamilies were related. This view is now out of vogue, but the evidence is still there: The genetic proximity of Gobekli Tepe, the Southern Arc and Semitic groups seems to have resulted in some kind of contact between these families.  
 
-In order to appreciate the deep relationship which goes beyond lexical interbreeding, one needs to study the Egyptian [Grammar](Grammar). It seems surprisingly compatible with Indo-European. No feature of the grammar forbids a common ancestry; many similarities corroborate one.  
+In order to appreciate the deep relationship which goes beyond lexical interbreeding, one needs to study the Egyptian [[Grammar]]. It seems surprisingly compatible with Indo-European. No feature of the grammar forbids a common ancestry; many similarities corroborate one.  
 
-Once it is accepted that there is a connection between Egyptian and European languages, we can postulate that '𓃀' b belongs to the ultra-preserved [Eurasian](Eurasian) 'pod'-cluster (all meaning 'leg'):  
+Once it is accepted that there is a connection between Egyptian and European languages, we can postulate that '𓃀' b belongs to the ultra-preserved [[Eurasian]] 'pod'-cluster (all meaning 'leg'):  
 
 cognate|language  
 --|--  
@@ -265,12 +265,12 @@ Here are the (deified) Egyptian variants:
 
 hieroglyphs|transcribed|suggested|english  
 --|--|--|--  
-[𓊪](𓊪)[𓏏](𓏏)[𓇯](𓇯)𓀭 |𓊪=P 𓏏=T [𓇯](𓇯)=Air|★Photair|Sky Father "Ptah" Petrus Weather:  
-[𓇋](𓇋)𓏏𓆑𓀀 |[𓇋](𓇋)=ᶠja 𓏏=t 𓆑=vʳ 𓀀 | ★fjathvaʳ | attav < father < pjotre  
-[𓅓](𓅓)[𓅱](𓅱)[𓏏](𓏏)[𓅐](𓅐) |𓅓=M 𓅱=ⲱ 𓏏=t|  Muta (Geier)|Mother (Gaia:Nature)|  
-[𓈖](𓈖)[𓏏](𓏏)[𓂋](𓂋)[𓏯](𓏯)[𓅐](𓅐)|𓈖=𐊪 𓏏=T 𓂋=R 𓏯| Nνture| (Mother) vulture |  
-[𓅭](𓅭)| sA' | [χήν](Genesis) x̌aŋ| son  
-[𓅭](𓅭)[𓏏](𓏏)| 𓅭 𓏏=t |sAta/[δ](demi)Ata ?| daughter 𓅭=duck 𓏏=ta  
+[[𓊪]][[𓏏]][[𓇯]]𓀭 |𓊪=P 𓏏=T [[𓇯]]=Air|★Photair|Sky Father "Ptah" Petrus Weather:  
+[[𓇋]]𓏏𓆑𓀀 |[[𓇋]]=ᶠja 𓏏=t 𓆑=vʳ 𓀀 | ★fjathvaʳ | attav < father < pjotre  
+[[𓅓]][[𓅱]][[𓏏]][[𓅐]] |𓅓=M 𓅱=ⲱ 𓏏=t|  Muta (Geier)|Mother (Gaia:Nature)|  
+[[𓈖]][[𓏏]][[𓂋]][[𓏯]][[𓅐]]|𓈖=𐊪 𓏏=T 𓂋=R 𓏯| Nνture| (Mother) vulture |  
+[[𓅭]]| sA' | [χήν](Genesis) x̌aŋ| son  
+[[𓅭]][[𓏏]]| 𓅭 𓏏=t |sAta/[δ](demi)Ata ?| daughter 𓅭=duck 𓏏=ta  
 
 The out of ordinary reading daughter 𓅭=duck 𓏏=ta is supported by 𓂧 𓎼 𓇋 𓇋 𓏏 𓅭 •dagyta "bat"  
 or [[𓅭]] बेटी bēṭī بت bett 𐎁𐎚 bιt "daughter"  
@@ -279,18 +279,18 @@ The english word daughter is just a representative of the [[cluster]] दुह�
 
 Because the exact original phonetics are impossible to reconstruct, the suggested readings must be consumed with a boat load of fine Sahara salt.  
 
-<!-- Crazy, but possible: The suspicious looking 𓅭=duck in the word 𓅭𓏏 daughter (𓅭=duck𓏏=ta) is part of the [Indo-European vocabulary](https://en.wikipedia.org/wiki/Indo-European_vocabulary), e.g. in Persian duck = ordak . If nothing else, a fabulous mnemonic which makes Egyptian more accessible than most other languages. In fact, given its relative simple [Grammar](Grammar) and it's central position in the language families, every student of linguistics should learn it. Egyptian is riddled with [puns](puns), making formal analysis at times difficult, but not less accessible. See [[𓅭]]  -->  
+<!-- Crazy, but possible: The suspicious looking 𓅭=duck in the word 𓅭𓏏 daughter (𓅭=duck𓏏=ta) is part of the [Indo-European vocabulary](https://en.wikipedia.org/wiki/Indo-European_vocabulary), e.g. in Persian duck = ordak . If nothing else, a fabulous mnemonic which makes Egyptian more accessible than most other languages. In fact, given its relative simple [[Grammar]] and it's central position in the language families, every student of linguistics should learn it. Egyptian is riddled with [[puns]], making formal analysis at times difficult, but not less accessible. See [[𓅭]]  -->  
 
-… common expression:  [𓅭](𓅭)[𓇳](𓇳) sA'Ra = son of the sun = ★sonray?  
+… common expression:  [[𓅭]][[𓇳]] sA'Ra = son of the sun = ★sonray?  
 
-When it comes to conventionalized phonology, Egyptologists followed the path of the lowest common denominator, with the bizarre result that quite a few words are reduced to mere sequences of vowels, e.g. [𓂣](𓂣)[𓉻](𓉻)[𓄿](𓄿) = a.a.a  (magnify)  
-We offer working hypothesis and consonantic phonetic readings for most signs outside the alphabet, including so far silent [Determinants](Determinants). Similarly, we reject that the four signs [𓇋](𓇋)=ᵠj 𓏏=t 𓆑=vʳ 𓀀 in 'father' should be reduced to a mere 'it' as in some modern dictionaries.  
+When it comes to conventionalized phonology, Egyptologists followed the path of the lowest common denominator, with the bizarre result that quite a few words are reduced to mere sequences of vowels, e.g. [[𓂣]][[𓉻]][[𓄿]] = a.a.a  (magnify)  
+We offer working hypothesis and consonantic phonetic readings for most signs outside the alphabet, including so far silent [[Determinants]]. Similarly, we reject that the four signs [[𓇋]]=ᵠj 𓏏=t 𓆑=vʳ 𓀀 in 'father' should be reduced to a mere 'it' as in some modern dictionaries.  
 
 This obviously needs further work, but the case should be reopened.  
 
 For comments, questions, remarks,… join the [discussion](https://github.com/pannous/hieros/issues/3)  
 
-Suggested reading: [Grammar](Grammar), [Pronouns](Pronouns) and [Numbers](Numbers) & [Axioms](Axioms)  
+Suggested reading: [[Grammar]], [[Pronouns]] and [[Numbers]] & [[Axioms]]  
 
 ![image](https://user-images.githubusercontent.com/516118/36503030-10d18802-174c-11e8-96db-219ebc69ab35.png)  
 

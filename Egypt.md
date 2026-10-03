@@ -1,4 +1,4 @@
-Egypt = [Hut](hut)-[Ka](Ka)-[Ptah](Ptah) [[𓉗]][[𓂓]]𓊪𓏏𓀭 spelled out 𓉗𓏏𓉐𓂓𓏤𓊪𓏏𓎛  
+Egypt = [[Hut]]-[[Ka]]-[[Ptah]] [[𓉗]][[𓂓]]𓊪𓏏𓀭 spelled out 𓉗𓏏𓉐𓂓𓏤𓊪𓏏𓎛  
 Mycenaean 𐁁𐀓𐀠𐀴𐀍 ai-ku-pi-ti-jo (egyptian)  
 ⲁⲓⲍⲩⲡⲧⲓⲁ ↔ ⲁⲓⲍⲩⲡⲧⲓⲟⲥ Egyptian Αἴγυπτος Aíguptos  
 [[𒄭]][[𒆪]][[𒌒]][[𒋫]][[𒀪]] ḫikuptaḫ  
@@ -22,7 +22,7 @@ Likely but unattested are [[PSM]] associations of
 
 𓃷 𒌋𒅗𒆪𒁉 ukubi #uqūpu u-gu₅-bi ugubi @ Egypt 𓎡 𓇋 𓇋 𓃷 ky •kubi gibbon 𓎼 𓇋 𓆑 gif 𓎼 𓄿 𓆑 Gaffe Qooph  
 
-# [[Mose]]s Land  
+# [[Mose]]s Land
 𒆳𒈣𒃶 KUR.má-kan > Mosean ( 𓄟 secondary Masani "Gods" 𒀭𒎌 AN.MES MES.AN )  
 𒆳𒈬𒀫 KUR.mu-ṣur muṣur [[Mizraim]] "Egypt"  
 𒆳𒈬𒀫 KUR.mu-ṣur Kuramessiah :  
@@ -51,19 +51,19 @@ E as abbrevation for Hut(house) compare
 
 Other names:  
 
-# Beloved  
+# Beloved
 ⲁⲍⲁⲡⲏⲧⲟⲥ "beloved" Egyptos ⇔ 𓌸 𓂋 [[Mizraim]]  
 
 𓇾 𓌻 𓂋 𓇋 𓈙 𓊖 CarMis® ⲭⲏⲙⲓ khēmi (Bahairic) ⲕⲏⲙⲉ kēmes (Sahidic)  
-𓇾 𓌻 𓂋 𓇋 𓈙 𓊖 māt muṣur 𒆳𒈬𒀫   𒆳=[𓇾](𓇾)  
+𓇾 𓌻 𓂋 𓇋 𓈙 𓊖 māt muṣur 𒆳𒈬𒀫   𒆳=[[𓇾]]  
 𓇾 𓌻 𓂋 𓇋 𓈙 𓊖 M_R.I.S.UR ⇔ Masar مصر mesr MarsUr 𓈙𓊖  Mars ♂ | Merser ☿ MERKUR  
   𓌻𓂋𓇋𓈙 Marsur ⇔ Mason 𓈙 | (Stein)Metz :  
 𓇾𓌻𓂋𓇋𓈙𓊖 M*R.I𓈙 ⇔ מִצְרַיִם mitsráyim Mizraim מצרין miṣrēn Miseren Мисар मिस्र  
   𓌻𓂋𓇋𓈙 ⇔ מצ Miz MUS 𓇗 Music Mistel Misery Mystery Myth famoser  
-𓇾𓂋𓌻𓇋 CarMi® ⲭⲏⲙⲓ khēmi [𓆎](𓆎) ⲕⲏⲙⲉ kēme ⇔ kolm=**3**@FIN golbmɑ  
+𓇾𓂋𓌻𓇋 CarMi® ⲭⲏⲙⲓ khēmi [[𓆎]] ⲕⲏⲙⲉ kēme ⇔ kolm=**3**@FIN golbmɑ  
 𓇾 Mizraim מצרין mica=3 @Muysca/Mosca/Moche (Columbia) kimiša  
 𓇾𓌻𓂋𓇋𓈙𓊖 TerraMarissa Maurithia ⇔  
-𓇾𓌻𓂋𓇋 Terra Maria & [Jakob](Jakob) E-Copts Egypt  
+𓇾𓌻𓂋𓇋 Terra Maria & [[Jakob]] E-Copts Egypt  
 𓇿𓌻𓂋𓏮𓇜𓊖  Tamerika  Tamerita Amoricha Amfrica  
 
 ⇔ Africa  
@@ -75,7 +75,7 @@ Other names:
   crown of Upper Egypt   𓏇  𓇋  𓊃  𓏏  𓏯  𓆗  
   crown of Upper Egypt   𓏇  𓊃  𓅱  𓏏  𓋒  
   Mizwt ⇔ Mesut : son/heir  
- ⇔ Ra[Moses](Moses)  
+ ⇔ Ra[[Moses]]  
 
    (locality) Egypt   𓇾  𓌻  𓂋  𓇋  𓈙  𓊖  
    (locality) Egypt   𓇾  𓌻  𓇇  𓊖  
@@ -85,7 +85,7 @@ holy Tamerisk tree
 
    (locality) the Black Land, Egypt   𓆎  𓏏  𓊖  𓏏  
    (locality) the Black Land, Egypt   𓆎  𓅓  𓏏  𓊖  
-Khmet or Cometheor [𓆎](𓆎)  
+Khmet or Cometheor [[𓆎]]  
 
   Therapies  
   Serapis (Σέραπις, Attic/Ionian Greek)  
@@ -97,7 +97,7 @@ Khmet or Cometheor [𓆎](𓆎)
 
 
 "Founding Father"  
-[𓋉](𓋉) Menes 𓋊 => k'Amon amen Moon Monthu ... Narmer∼Norman?  
+[[𓋉]] Menes 𓋊 => k'Amon amen Moon Monthu ... Narmer∼Norman?  
 Children of [Men](Human)?  
 𓈾 Mensartio  
 

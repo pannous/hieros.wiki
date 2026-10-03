@@ -2,7 +2,7 @@
 
 [[𓃛]] 𓆩𓃛𓀷 Khayu  
 
-[𓃒](𓃒) #ka in 𓈪 Ka-Ka'm Ka-khem nome  
+[[𓃒]] #ka in 𓈪 Ka-Ka'm Ka-khem nome  
 
 [[𓄈]] gù/KA 𒄘
 
@@ -19,7 +19,7 @@
 gɀouʢ-ró- ‘bovine (adj.)’ → gara4 unglossed value of the bovine sign
 • *gɀouʢ-kolh1-i-s* ‘cowherd’ → gugarid cow-guard Akkadian #gugalita
 
-[[𓃾]][[𓄚]][[𓃽]][𓃖](𓃖)  
+[[𓃾]][[𓄚]][[𓃽]][[𓃖]]  
 
 𓇋 𓎛 𓃾 OX Viech  
 

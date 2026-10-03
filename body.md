@@ -62,7 +62,7 @@ wassina- (a body) Wesen
 𓃀 𓋴 𓆝 fish ⇔ Fuß basket pisces *ɸēskos* ψάρι Fischerei ⇔ *piťa* (“food”), Sanskrit पितु (pitu, “food”)  
 𓃀 𓋴 𓆝 fish ⇔ Fuß food ὀψάριον opsárion diminutive of ὄψον ópson, “delicacy”  
 
-[𓄥](𓄥) σῶμα sôma “body”  
+[[𓄥]] σῶμα sôma “body”  
 [[𒋢]]𒈬    soma my body  
 𒍮𒊒 zum-ru •somar “body”  
 𒍮𒊒 zum-ru •somar (mar∼mere∼μέρος méros [[part]] > body )  

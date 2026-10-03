@@ -1,1 +1,1 @@
-[ambi](ambi) [mb](mb)  
+[[ambi]] [[mb]]  

@@ -1,4 +1,4 @@
-# Reflexive & Interrogative [[Pronouns]]  
+# Reflexive & Interrogative [[Pronouns]]
 
 𓅱 𓈙 𓂧 𓀁 [[question]] & 𓅱 𓈙 𓃀 𓀁 answer  
 
@@ -19,15 +19,15 @@ that (yonder)|    𓊪   𓆑	|whosn| what
 this, that|   𓊪  𓅱  𓇋   𓇋  |whouy| who [with ancient 𓊪 as kou: qui, quoi]  
 what?   |𓐍  𓏮   			|khie| que? qui? [[𒆠]][[𒄿]]?  
 who/ what ?|   𓅓 𓂟   	|mwhoda| who? pro? what?  
-when|[𓅯](𓅯)𓅯|swans?|quando? qwhen  𓍿𓈖𓌙𓅯 whence  
-where?|𓏏 𓈖 [𓌙](𓌙) 𓅯|dontan| donde-quen  
+when|[[𓅯]]𓅯|swans?|quando? qwhen  𓍿𓈖𓌙𓅯 whence  
+where?|𓏏 𓈖 [[𓌙]] 𓅯|dontan| donde-quen  
 when|𓐍 𓆑 𓏏|qvnda| quando, cuando, whence, when-dann  
 when|𓍿𓈖𓌙𓅯 |cntan|cuando ^^ qvnda  
 
 the last words obviously related to  
-`𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 𓏜 count, quantity` [Numbers](Numbers)  
+`𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 𓏜 count, quantity` [[Numbers]]  
 
-## dialectic  
+## dialectic
 
 There is an astonishing consistency in the dialectic of signs, almost as if the _writing_ gave rise to multiple _spoken_ languages:  
 
@@ -38,12 +38,12 @@ There is an astonishing consistency in the dialectic of signs, almost as if the 
 
 𓅯𓅯 query inquiry pronoun prefixes [[𐍈]] ∼ [[𒆪]]  
 
-Assuming as axiom a similarity between [𓅮](𓅮) opthe and opter(fly) and between [𓆑](𓆑)ƒn/sn and phython.  
+Assuming as axiom a similarity between [[𓅮]] opthe and opter(fly) and between [[𓆑]]ƒn/sn and phython.  
 
 Whether Petrus* brings watery weather?  
 *Pater* Petairus 𓊪𓏏𓇯 DioPiter 𓏙𓏚 Jupiter ♃ - Skygod - Vater of Gods (now solely a planet)  
 
 𒀀𒊏𒍪 ᵛa-rá-zu Frage ⇔ [[savoir]] survey [[search]]  
 
-[𓆓](𓆓)𓂧 [discuss](dice) / qais / quoth / quest / quatschen / [[𐌵]]𐌹𐍃𐍃 / quiz / ϩⲓⲱⲓϣ /qiz / 𐌵𐌹𐍃𐍃 / 𐌵𐌹𐌸𐌰𐌽  
+[[𓆓]]𓂧 [discuss](dice) / qais / quoth / quest / quatschen / [[𐌵]]𐌹𐍃𐍃 / quiz / ϩⲓⲱⲓϣ /qiz / 𐌵𐌹𐍃𐍃 / 𐌵𐌹𐌸𐌰𐌽  
 

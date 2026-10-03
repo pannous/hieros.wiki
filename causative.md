@@ -9,7 +9,7 @@ Related to perfective completive
 
 In Egyptian the causative is marked by prefix 𓋴 's' or 𓅨(faire) or suffix 𓇋𓀁(faire)  
 
-𓋴- causa- cause- cess- syn- sym- set- zu- zum- con- 𓋴𓈖- 𓋴[𓅱](𓅱)- sich- self- se- ge- Γ  
+𓋴- causa- cause- cess- syn- sym- set- zu- zum- con- 𓋴𓈖- 𓋴[[𓅱]]- sich- self- se- ge- Γ  
 𓋴- Γ- s- 𓐍- 𓊃- causative vs s⇨h⇨ø erosion !  
 𓋴- Γ 𒅅 ig- ik- ex- -ige- [[ge]]  
 
@@ -38,7 +38,7 @@ In Coptic interestingly a harder form [[ϯ]] ƒt fait… is used
 Ubiquitous prefixes in IE languages.  
 Contrast the repetitive component of re- versus the causative component of german er ir- *uʀ-* ver… ⇔ over [[faire]]  
 
-[𓂦](𓂦) secret  𓏴 ⇨  
+[[𓂦]] secret  𓏴 ⇨  
 𓋴 𓂦 𓂋 𓏜  consecrate, sanctify  
 
 𓈎 𓋴 𓌟 [[kraft]] … ⇔ causa cause [[𓋴]] 𓏙  
@@ -118,8 +118,8 @@ word ⇨ swear (answer, Antwort)
 creel 𓐍𓈖𓏛 ⇨ 𓋴𓈖 𓐍𓈖𓏛 control ©  
 moot ⇨ [[smooth]] 𓋴 𓈖 𓂝 𓂝 𓏞 𓏛  
 way ⇨ convey  
-way [𓍑](𓍑)𓄿  ⇨ 𓋴𓅱 𓍑𓄿𓂻 convey  
-bend ⇨ serpent ⇔  ἕρπω (hérpō) [harpy](harpy)!  
+way [[𓍑]]𓄿  ⇨ 𓋴𓅱 𓍑𓄿𓂻 convey  
+bend ⇨ serpent ⇔  ἕρπω (hérpō) [[harpy]]!  
 𓅡 𓈎 bright ⇨ 𓋴 𓅡 𓈎 𓆭 cleanse  
 guard,wehr ⇨ gewähr (guarantee, warranty)  
 fahr ⇨ safari 𓋴 𓍯 𓄿 𓅱 𓈐 𓂻 (travel) < caporeía 𓐍 𓊪 𓂻 = travel ⇔ [[curve]]  
@@ -191,7 +191,7 @@ allo ⇨ salut
 maim ⇨ •simaim 𒍣𒅎𒈠𒄠 sí-im-ma-am 𓇶 𓄻 √maim wound  𒀭𒌓  
 plane ⇨ planet  
 grab ⇨ 𓎼 𓂋 𓍅 𓏲 𓀜 ⇨ shikâr شكار šekâr ⇔ ϭⲱⲣϫ search, hunt  
-[faire](faire) ⇨ sphere  
+[[faire]] ⇨ sphere  
 turn ⇨ Saturn (planet)  
 tree ⇨ satyr (god of woods)  
 fire ⇨ sapphire (red vs blue!)  
@@ -202,8 +202,8 @@ acha (rule) ⇨ sachem
 acra? ⇨ sacra  
 Agni अग्नि ignite ⇨ 𓋴 𓍑 𓏏 𓅱 𓋩 | seal | signet signum “stigma/sign” 𓍑 (Brandmal, sinetti)  
 guitar ⇨ sagittarius ƒ  
-photo ⇨ 𓋴𓈙𓊪𓇳 سپید sapêd/saphir [𓁽](𓁽)   [[causative]]  
-AN [[𒀭]] [𓇼](𓇼) ⇨ 𓇶 Sun 三 𓋴𓌈𓇶 [[shine]] 𓋴𓌌𓇳  
+photo ⇨ 𓋴𓈙𓊪𓇳 سپید sapêd/saphir [[𓁽]]   [[causative]]  
+AN [[𒀭]] [[𓇼]] ⇨ 𓇶 Sun 三 𓋴𓌈𓇶 [[shine]] 𓋴𓌌𓇳  
 
 𓋴 𓂋 𓅓 𓁿 | cause to weep | grämen ärgern ++  
 𓋴 𓂝 𓂋 𓂻 | cause to approach (of death), bring to an end, forward (pleas, affairs) |  
@@ -227,11 +227,11 @@ AN [[𒀭]] [𓇼](𓇼) ⇨ 𓇶 Sun 三 𓋴𓌈𓇶 [[shine]] 𓋴𓌌𓇳
 𓋴 𓏏 𓎡 𓈖 𓂻 | cause to approach, induct (into), cut short, bring on (doom), execute (judgements) | (voll)strecken  
 𓋴 𓐪 𓂧 𓈒 𓀨 | cause to build | s'parta s'builda  
 
-### Egyptian causative forms without known correspondence:  
+### Egyptian causative forms without known correspondence:
 𓋴 𓌴 𓁹 𓄿 𓅱 | renovate, renew | < 𓌴 new  shine?  
 𓋴 𓌴 𓁹 𓄿 𓂋 𓌗 | impoverish | ϩⲏⲕⲓ ?  
 
-### Coptic prefixes  
+### Coptic prefixes
 zu- ⲉ-  to  
 à- ⲉ-  to  
 er- ⲉ-  to  
@@ -243,7 +243,7 @@ er- ⲉ-  to
 [[main]] => remain  
 main => [[ϫⲓⲛ]]ⲁⲙⲟⲛⲓ   arrest, restrain  
 
-# 𒋗 šu  
+# 𒋗 šu
 𒄩kud:cod-fish ⇨ 𒋗𒄩 šu'kud Catcher: Fisher  (causative/always [[reverse]])  
 
 ge-…  german prefix (Gesicht, Gehör, Glaube)  
@@ -251,7 +251,7 @@ be-…  german prefix (Begriff, believe)
 q’…  q’nosva 𓂉 ყნოსვა q̇nosva (smell) 𓐍.[[nose]]𓂉  
 𓐍…   𓐍𓈖[[𓌰]]𓂉𓏥   q’nosva 𓂉 ყნოსვა q̇nosva (smell) ☑  
 
-# Compare passive/abstract marker  
+# Compare passive/abstract marker
 be- [[bu]]-…  бу бо пу [[turk]]ish prefix (the/this) 𓂧 𓂋 𓄛||bat (mammal)| bat < বাদুড় baduṛ < bu.𓂧𓂋[[𓄛]]  
 
 𓄋 𓊪 𓀁 | judge(ing) |  
@@ -259,7 +259,7 @@ be- [[bu]]-…  бу бо пу [[turk]]ish prefix (the/this) 𓂧 𓂋 𓄛||bat
 
 𓋴 𓂧 𓈙 𓂋 𓅱 𓅪  𓏥 | reddening | se'dasher (causative)  
 
-# 𒉆 [[nam]]  
+# 𒉆 [[nam]]
 𒉆𒊑 nam-ri ار nawru "light" like ray 𓇳 !  
 
 𓈖 𓆑 𓏏 𓊡 𓏲 | breath | naut? ( atem [[reverse]] )  ⇨  
@@ -281,7 +281,7 @@ maybe double causative of • 𓃀 𓅱 𓐎 𓏛 počítat “count” ⇔ Post
 Hebrew [[ה]] letter h < ch < the? ₪  causative from nouns / article for nouns  
 [[𓈍]] הִכְתִּיר hikhtír coronate <= כ־ת־ר k-t-r kéter “crown”  
 
-𓋴 𓊪 𓂧 𓏏 𓇮 spitz   √s'point causative [𓂭](𓂭)  
+𓋴 𓊪 𓂧 𓏏 𓇮 spitz   √s'point causative [[𓂭]]  
 
 𒉌𒋝  ni-šik | bite | נגס nagás “bite” => snake causative  
 
@@ -299,7 +299,7 @@ Naht => स्नायति snāyati Schneider √νέω néō, Näher, Naht, 
 
 𓊪 𓈖 𓏏 | (seagoing) ship | phønit 𓊡 @ 𓊝 ⇔ causative سفينة sphynea ⇔ shipphoineat  
 
-# Akkadian bound causative úš… 𓋴  
+# Akkadian bound causative úš… 𓋴
 𒌑𒊺𒆗𒈠 ú-še-rib-ma I made enter (úš)√erēbu "enter"  
 𒌑𒃻𒄭𒍪 ú-šá-ḫi-zu (úš)√ahāzu take, instruct  
 𒌑𒊬𒁍𒌑 úšarbuú  magnify √rabû "big" 𓅆 [[rabe]]  
@@ -308,7 +308,7 @@ Naht => स्नायति snāyati Schneider √νέω néō, Näher, Naht, 
 
 क्षेपयति kṣepayati “to cause to be thrown”  
 
-# ablaut causatives  
+# ablaut causatives
 fall ⇔ fell  
 Haut ⇔ häuten  
 …  
@@ -338,7 +338,7 @@ Bone spoons @ Armenian
 𓎡 𓏏 𓎡 𓏏 𓀁 | quiet | =>  
 𓋴 𓉔 𓏏 𓊪 | pacify, satisfy | #sḥtp | שָׁקַט šāqaṭ "to be quiet"; Ar. سَكَتَ sakata "to be silent"; Akk. šuḫtupu "pacify"  
 
-# amen  
+# amen
 𓋴 𓅓 𓈖 | establish, make firm | #smn | אָמַן ʾāman "to be firm, faithful" > amen; Ar. أَمِنَ ʾamina "to besafe"; Akk. emēnu  
 𓊃 𓌳 𓈖 | establish, make firm | smn سَمَّنَ sammana "to fatten/firm up"  
 

@@ -1,5 +1,5 @@
-[[𓆜]] [𓆝](𓆝) ⲧⲉⲃⲧ tebt 𓆞 
-[𓂜](𓂜) but, ba ... @[[Hausa]]  
+[[𓆜]] [[𓆝]] ⲧⲉⲃⲧ tebt 𓆞 
+[[𓂜]] but, ba ... @[[Hausa]]  
 
 butt, Butt, Heilbutt, halibut  
 

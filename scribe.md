@@ -1,4 +1,4 @@
-# [[𓏞]] 𓏟 scribe [[scrape]] [[script]] ⲍⲣⲁⲫⲏ ⲕⲣⲁⲫⲏ graph  
+# [[𓏞]] 𓏟 scribe [[scrape]] [[script]] ⲍⲣⲁⲫⲏ ⲕⲣⲁⲫⲏ graph
 
 𒊬 ŠAR šakar šahar •SCAR scribe!  सब्ज़ sabz 𒍨 zib2 IE *sker-* ‘cut’ sek- 𒍨 zig zeug- zeig-  
 
@@ -10,7 +10,7 @@ graph > فرح harf "letter" < ح ر ف ḥ-r-f  חָרַף ḥarap “to scrape
 
 𓋇 𓏏 𓁐 | (divinity) Seshat (goddess) | •Scrwty [[scrit]] script  
 
-# [[ϧ]] 𓐍 ˢcr  
+# [[ϧ]] 𓐍 ˢcr
 ⲥⲁⲓ ↔ ⲥϧⲁⲓ 	 to write: SCHREI.ben sⲤϦⲀⲒ  
 
 𒈬 𒊬𒊏	mu-sar-ra	im-scarra	inscription	musara #musarû  
@@ -22,7 +22,7 @@ graph > فرح harf "letter" < ح ر ف ḥ-r-f  חָרַף ḥarap “to scrape
 𓊃 𓈙 𓏞 𓏝 | write, inscribe | ⲥϧⲁⲓ  sxai{b/t} [[scribe]] [[scrit]] schreib  ⇔ script  
 𓋴 𓐍 𓂋 𓏏 𓍼 𓏤 | roll (of papyrus) | scrit  
 𓂧 𓇋 𓇋 𓏏 𓇇||papyrus plant|χειρit™ > scrit Schrift script  ⇔ write [[𓏟]]  
-𓂧 𓇋 𓇋 𓏏 𓇇||papyrus plant|cherīd™ > reed [𓇅](𓇅)  
+𓂧 𓇋 𓇋 𓏏 𓇇||papyrus plant|cherīd™ > reed [[𓇅]]  
 
 𒁾𒊬𒊒 	tup-šar-ru טפסר tafsar 𐎒𐎔𐎗 spr +++  
 𒁾𒊬𒊒 	scribe ⇔ סופֿר soyfer  
@@ -58,7 +58,7 @@ recorded on this inscribed object
 
 𓋴 𓈙 | scribe, write | #sš | שָׁרַשׁ šāraš "to inscribe"; Ar. سَطَرَ saṭara "to write a line"; Akk. šaṭāru "to write"  
 
-# sec-  
+# sec-
 𒍨 ZIQ 𒍠 ZAG ⇔ 𓄡 𓄡 𓂝 𓀁 | scar | ⇔  
 𒍨 ZIQ 𒍠 ZAG 𒍮 «Zeugnis» sign, mark, token, colour, paint •šrib @ zebra 𒍦 𒌍   𒍨 ZIK sᵖiq "speak, zeig"  
 

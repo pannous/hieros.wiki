@@ -59,7 +59,7 @@ cavern
 Koffer  
 ```  
 [Caveat emptor](https://en.wikipedia.org/wiki/Caveat_emptor)  
-[𓆣](𓆣)?  
+[[𓆣]]?  
 
 cover itself is part of the cyper/[[super]] root,  
 meaning high(est) head:cephal over above.  

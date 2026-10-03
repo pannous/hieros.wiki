@@ -11,7 +11,7 @@ see [[metal]]s
 𒄘𒁇	gu₂bar (copper) metal ingot 2. [[cup]] 3. a measure  
 
 [[𒆬]] KU₃ Erz 𒍏 +𒆬=𒍐  (𒆬> 𒌋 )  
-[𓈕](𓈕) [𓈕](𓈕) copper chop [cone](cone) [tin](tin) [𓆩](𓆩)  
+[[𓈕]] [[𓈕]] copper chop [[cone]] [[tin]] [[𓆩]]  
 𓈔 𓏏 𓏮 𓂡 coppersmith Copten  
 𓆗/𓆚 CobRa 𓇴𓏤 𓆘  
 𓃶 ♑ [[capre]][cor](kur)n copper vs tin 𓋹 𓃶 Θankh  
@@ -37,18 +37,18 @@ see [[metal]]s
 
 𒀜𒄬 adḫal "secret" ≈ adgal ≈ 𓂧 𓎼 𓀃 dagal duck deck versteck √hide  
 
-[Tin](tin) and [copper](copper) have to be investigated together, as silver and gold. [Erz](Erz)e,Erden  
+[[Tin]] and [[copper]] have to be investigated together, as silver and gold. [[Erz]]e,Erden  
 
 ♀ 单 dān Devane Ivonne Venus goddess of copper/tin  
 
-[𓋹](𓋹) places of Sacred prostitution [Hieros-Gamos](Hieros-gamos) :  
+[[𓋹]] places of Sacred prostitution [[Hieros-Gamos]] :  
 
 Cyprus 𓋹(Greek-settled since 1100 BC),  
 Cappadocia (c. 330 BC hellenized)! 𓋹  
-Carpathian Mountains Karpaten [Kur](kur) !!! <<  
-Caspian = [tin](tin)  
+Carpathian Mountains Karpaten [[Kur]] !!! <<  
+Caspian = [[tin]]  
 Sicily (Hellenized since 750 BC), in the Kingdom of Pontus (8th century BC)  
-Sicily [chisel](chisel) [Susa](Susa) スズ suzu @ Scythian  
+Sicily [[chisel]] [[Susa]] スズ suzu @ Scythian  
 
 Qoph, Cobra, Käfer, Copper, Kopf, (ver)Käufter?, Schopf, Haupt, Koban, quib, gypt, keep … ? <<  
 

@@ -155,13 +155,13 @@ Montu monad "nomad" ≠ Khonsu
 𒌍 ušu₃ thirty, 30 •eš₅u 𒐈×𒌋 3×10 (eš₅ “three” * 𒌋 u “ten”  
 
 𒌓 UT ⇔ 𒌗 = 𒌚 ITI, ITU, TI₁₀ time itud, itid Zeit 𒌓 𒌍 moon, month  => 𒌘 𒌗𒁕 (itu-da /ituda/ “monthly”  
-𓂸 𓏏 𓏏 𓇳 𓏤 | exact moment, instant | tit [𓆴](𓆴) Zeit.  
+𓂸 𓏏 𓏏 𓇳 𓏤 | exact moment, instant | tit [[𓆴]] Zeit.  
 𓇋 𓏏 𓂋 𓇳 | time, season | iteration  
 
 🌣 Sun Shine σελήνη selíni 🌕 𒀭 𒌋𒌋𒌋 Sin 三 san জোন zün լուսին lusin चन्द्र candra ⇔ somnus (sleep)  
 [[𒌋𒌋]] man moon  
 
-𓇹 多 DiarMunDuo 🌗 aMount [𓏠](𓏠) TIME!  
+𓇹 多 DiarMunDuo 🌗 aMount [[𓏠]] TIME!  
 𓇺 Moon Mond Monthu 𓁳 Toute Mundo 🌕  [[𒌋𒌋]] man [[门]]  
 𓇺 i'ḥ Iah JAHR ⇔ YHWH iAh.moses Ammon  
 𓇺 Iah 月 yuèri ayyur [[YEAR]] yua @ Berber 曰yuē 日rì  于 Yú  
@@ -169,10 +169,10 @@ Montu monad "nomad" ≠ Khonsu
 
 # 𓇹 𓇺 mount ⇔ tell ⛰
 🌙 TAL 달 tal タtar tjahr 多 duor dyear 多 Day Taλ  
-☽ tal tell 𓇹 𓇺 [dual](Dual) 𓈋 🌙 TAL Teller Teil 10tel 10er 𓂌𓂍  
+☽ tal tell 𓇹 𓇺 [[dual]] 𓈋 🌙 TAL Teller Teil 10tel 10er 𓂌𓂍  
 ☽ dayax dags 𐌳𐌰𐌲𐍃 ⇔ day! duo 多  
 [[☾☾☾]] ☽☽☽ տարի tari  three seasons = year! iteration!  
-[𓐍](𓐍) चन्द्रमाि [𓊹](𓊹)xandre-mai  (mah=moon@Persia)  
+[[𓐍]] चन्द्रमाि [[𓊹]]xandre-mai  (mah=moon@Persia)  
 
 The week days were coupled to the faces / phases of the moon [[month]]  
 🌑  
@@ -191,7 +191,7 @@ neu     𓇸	9 neun	ichneumon
 曰yuē speaka 𓁹𓊨 Maystar 𓂀  
 月moond yond  
 月  
-⇔ [𓏠](𓏠) Mon?  
+⇔ [[𓏠]] Mon?  
 𓅱𓐍 mooNa / luNa [Nanna](https://en.wikipedia.org/wiki/Nanna_(Norse_deity)) [Nannar](https://en.wikipedia.org/wiki/Sin_(mythology))  
 𓅓𓐍 Mu*  
 𓋊 Menes Amon amen Moon Monthu  
@@ -201,19 +201,19 @@ neu     𓇸	9 neun	ichneumon
 
 # LUNA
 la lune  
-le moon 🍋lemon (yellow [color](color))  
+le moon 🍋lemon (yellow [[color]])  
 luna Old Latin losna, Proto-Italic *louksnā, PIE √lówksneh₂  *lewk-* light 𒇻𒊌𒅗𒊑 (lu-uk-ka-ri)  
 лѹна luna Old Church Slavonic  
 σελήνη selḗnē סַהַר sáhar.mḗnē μήνη ⇔ nin [[𒊩]]  
 σελήνη selḗnē  selas-nā σέλας sélas  *swelō* (“dazzling light, a glare”) [[shine]]  
 月亮 yuèliàng ☽ 列 liè line (lune)
 
-moon measurement: Menge [𓏠](𓏠) 𓈖 𓏴 𓏌 ⇔ [Numbers](Numbers)  
+moon measurement: Menge [[𓏠]] 𓈖 𓏴 𓏌 ⇔ [[Numbers]]  
 
 # Mother / Father moon ? ⲉⲃⲁⲧⲉ / empathy
-𓅐 Mother [𓈖](𓈖)[𓏏](𓏏)[𓂋](𓂋)𓏯𓅐  ⲛⲟϣⲉⲣ = vulture  n-sh-r  
-𓅐 Mother [Nature](cosmos) [𓈖](𓈖)[𓏏](𓏏)[𓂋](𓂋)𓏯𓅐  ⲛⲟϣⲉⲣ = vulture  n-sh-r  
-Early roots of this [image](image) may go back to [Shamanism.png](Shamanism.png) and [göbekli tepe](https://en.wikipedia.org/wiki/G%C3%B6bekli_Tepe), as does [𓅐](𓅐) and the [city](http://www.egyptprivatetourguide.com/wp-content/uploads/2017/05/Ancient-Egyptian-art-the-Libyan-palette2.png) ![covenante](http://gobeklitepe.info/wp-content/uploads/Gobeklitepe_Galeri_008.jpg)  
+𓅐 Mother [[𓈖]][[𓏏]][[𓂋]]𓏯𓅐  ⲛⲟϣⲉⲣ = vulture  n-sh-r  
+𓅐 Mother [Nature](cosmos) [[𓈖]][[𓏏]][[𓂋]]𓏯𓅐  ⲛⲟϣⲉⲣ = vulture  n-sh-r  
+Early roots of this [[image]] may go back to [[Shamanism.png]] and [göbekli tepe](https://en.wikipedia.org/wiki/G%C3%B6bekli_Tepe), as does [[𓅐]] and the [city](http://www.egyptprivatetourguide.com/wp-content/uploads/2017/05/Ancient-Egyptian-art-the-Libyan-palette2.png) ![covenante](http://gobeklitepe.info/wp-content/uploads/Gobeklitepe_Galeri_008.jpg)  
 
 <?> قَمَر qamar ⇔ 𓇋 𓂝 [[ma]] verb prefix versus [[faire]] ver-  
 

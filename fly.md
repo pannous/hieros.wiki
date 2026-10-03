@@ -1,5 +1,5 @@
 [[𓅮]] [[𓆃]]  
-[𓅯](𓅯) afeɣ fāfā ayl  
+[[𓅯]] afeɣ fāfā ayl  
 [[𓅡]] Pfau ≈ 󳴟 plow 󳴠 plough 󳴡 Pflug ⇔ flight fly  
 [[𓆤]] bee  
 

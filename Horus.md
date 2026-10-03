@@ -3,7 +3,7 @@
 [[𓅄]]  
 [[𓅆]]  
 [[𓅃]] Horus Harpies Har.bicht #bik  
-[[𓅃]] Horus < [[𓄿]] [𓅀](𓅀) Häher [[𒄩]][[𒀀]][[𒊏]][[𒀸]] ḫāras h₃érō Heron < Geier [[𓅐]] gyp  
+[[𓅃]] Horus < [[𓄿]] [[𓅀]] Häher [[𒄩]][[𒀀]][[𒊏]][[𒀸]] ḫāras h₃érō Heron < Geier [[𓅐]] gyp  
 [[𓅆]] Greif غَرْب ḡrb غُرَاب ḡurāb kolkrabe crow  
 [[𓁛]] 𓁜 𓁝 𓁞  
 [[𓁜]] Hora Hera 𓇳 Ra  

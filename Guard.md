@@ -5,7 +5,7 @@
 𓉗 Hut 𓊀 gate [[guard]] 𓉔 gard “house”@Gothic > garden, yard  
 𓉔 Home ≈ Ham حَمَى ḥamā 𓉔 Hagen(kamp) הֲגַנָּה hagana hägen <> charm
 [[𓉕]]  
-[𓐩](𓐩)  [[kur]]ᵗ < court < guard < ge.ward but a productive root of its own, with [[reanalysis]] gvr.de  
+[[𓐩]]  [[kur]]ᵗ < court < guard < ge.ward but a productive root of its own, with [[reanalysis]] gvr.de  
 [[𓌗]] guard ⇔ [[se]]cured [[secure]] 𓋴 𓌗 𓂋 𓎗 𓅱 𓆓 𓏛  
 [[𓏘]] [kudurru](https://en.wikipedia.org/wiki/Kudurru) גדר gader Gatter fence ⇔ [[guard]]  
 [[𓄣]] √cure ხურავს  xurɑvs secure বন্ধ করা bôndh kôra סָגַר sagár 𐎒𐎂𐎗 sera къовла  qʼɔ͡ʊlə аркра   ɑrkʼrɑ SHUT  

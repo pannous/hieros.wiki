@@ -2,7 +2,7 @@ fill < pull (out) < [[pour]] (out)
 
 full ≈ ample ≈ poly [[ambi]]
 
-[𓎕](𓎕)  
+[[𓎕]]  
 
 𒉺𒇻 	pa-lu pour (out) ⇔ pull, fill  
 

@@ -1,6 +1,6 @@
 [𓍛](https://github.com/pannous/hieros/wiki/%F0%93%8D%9B) ḥm [𓇅](https://github.com/pannous/hieros/wiki/%F0%93%87%85)  
 
-[𓎳](𓎳)  
+[[𓎳]]  
 
 [[𓂗]] | soul priest  
 

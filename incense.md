@@ -17,12 +17,12 @@ sense, scent, zünd, kindle 𓌢  θυμ
 𓊪 ≈ 𓎺 𓎻 𓐐 𓊸 "b" bucket 𓃜 bock   ( Champollion )  
 𓊪 ≈ 𓎺 𓎻 𓐐 𓊸 "b" bowl with smoke  
 
-[𓊹](𓊹) [𓌢](𓌢) [𓏏](𓏏) [𓂋](𓂋) [𓆴](𓆴) [𓈒](𓈒) [𓏥](𓏥)  
+[[𓊹]] [[𓌢]] [[𓏏]] [[𓂋]] [[𓆴]] [[𓈒]] [[𓏥]]  
 
-# 𓏏 𓂋 𓊸  •durpa  
+# 𓏏 𓂋 𓊸  •durpa
 धूप dhūpa "incense"  
 
-# 𓂋 𓊸  •agarbattī अगरबत्ती  ≈ pot  
+# 𓂋 𓊸  •agarbattī अगरबत्ती  ≈ pot
 
 
 𓌢  𓏏  𓂋  𓆴  

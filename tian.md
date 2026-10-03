@@ -1,4 +1,4 @@
-[𓌙](𓌙) 丁	ding/dīng/ting/sting 叮	 ⇔ thorn [𓇮](𓇮) [D](D)[orn](𓏌)  
+[[𓌙]] 丁	ding/dīng/ting/sting 叮	 ⇔ thorn [[𓇮]] [[D]][orn](𓏌)  
 
 田	tián 𜏏 toⁿ <> 𜏧 𓊕
 

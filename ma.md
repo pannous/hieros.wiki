@@ -83,7 +83,7 @@ noun prefix 'um' : a, an, ein, one
 
 [[𓅓]] gerund prefix: im Tanze = dancing  
 
-may-I = Frage partikel [𓅓](𓅓) «[ma](ma)?» 吗 ⇔ mama 妈 mā [𓅐](𓅐) 鸟 niǎo, ne? genau? gnost?  
+may-I = Frage partikel [[𓅓]] «[[ma]]?» 吗 ⇔ mama 妈 mā [[𓅐]] 鸟 niǎo, ne? genau? gnost?  
 
 ⇔ ghost: guest+host?  
 
@@ -119,7 +119,7 @@ Some known (and tentative) examples:
 λιμά ? => why?  
 κτίσμα create => creature  
 κρίμα cry/decree => verdict  
-κήρυγμα cry@[Kur](kur) => proclamation  
+κήρυγμα cry@[[Kur]] => proclamation  
 κοιμάο Koie => Koma  
 κάλυμμα  column => veil ?  
 πάθημα   pain => passion  
@@ -139,10 +139,10 @@ As prefix
 μαγεύ manna? => magic  
 μυελός 肉? => marrow  
 μεθύσκ toxic => metaxa (make drunk)  
-μεγαλύν [gal](gal)<[gvr](kur) => megalo, magnify  
+μεγαλύν [[gal]]<[gvr](kur) => megalo, magnify  
 μάχαιρα Schere/sword => Machete √cut  
 μάκελλον ∼carne/∼sell? => market  
-Μακεδονία [getae](Getae) => Macedonia (ma semitic: Land(of))  
+Μακεδονία [[getae]] => Macedonia (ma semitic: Land(of))  
 μακαρίζ care/glad => blessed  
 μαθητεύ tutor? => make disciples  
 
@@ -152,7 +152,7 @@ ma- Austronesian verb prefix (vs -ín sipsipín ∼ sippen ) mit- (with)
 magrasa greasy (from Spanish < crassus)  
 makita  mak.ⲓⲁⲧ⳼ ido 𓌻 𓂋 𓏏 𓏮 𓁹 𓁹 matá (gucken)  
 marinig, (makiníg) ma.hearing ma.sense  
-mag-isíp make-sophie 𓋴[𓐟](𓐟)𓄿𓇋[[𓋷]]𓀁 sapiens (think)  
+mag-isíp make-sophie 𓋴[[𓐟]]𓄿𓇋[[𓋷]]𓀁 sapiens (think)  
 magbiyák make-bi2  [[s']]plit  
 matulog to sleep (liegen)  
 mabuhay √vita  

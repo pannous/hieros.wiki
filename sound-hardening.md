@@ -8,5 +8,5 @@ The Latin suffix "-alis" dissimilated to "-aris" when the root word contained an
 
 This list might have incorrect entries if the reconstructed roots are wrong  
 
-𓁶 1. Top ᵗSchopf Zopf Schöpfer [Cover](cover) cephal Kopf caput *kaput* 𐌷𐌰𐌿𐌱𐌹𐌸 > Haupt > hēafod > Hööft > hoofd > head  
+𓁶 1. Top ᵗSchopf Zopf Schöpfer [[Cover]] cephal Kopf caput *kaput* 𐌷𐌰𐌿𐌱𐌹𐌸 > Haupt > hēafod > Hööft > hoofd > head  
 

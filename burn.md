@@ -1,4 +1,4 @@
-[𓊮](𓊮)  
+[[𓊮]]  
 
 𒉈 bar₅ne burn בעירה be'irah  
 𒉋 bir₉ne brenne  
@@ -17,7 +17,7 @@
 𒐊𒃲𒇻𒌑𒅆 i-ḳal-lu-u2.ši iqallûši  
 𒐊𒃲𒇻𒌑𒅆 burn (a woman) ⇔ έγκαυ călŏr “heat” ⇔ Ikarus  
 
-# both  
+# both
 𒆠𒆷𒇷 𒋗𒉡 𒐊𒃲𒇻𒌑 𒋗𒉡𒋾  
 kalali  sunu i'ḳallū  sunt  
 all two shall be burned  

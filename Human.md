@@ -108,12 +108,12 @@ Rex
 𒇽   LÚ λαός laós  
 𒇽   LÚ लोग log™  
 
-𓂋𓍿𓏏[[𓀀]]𓏥 𐩹𐩫𐩧 𐎏𐎋𐎗 ḏkr [mirrored](mirrored) !  
+𓂋𓍿𓏏[[𓀀]]𓏥 𐩹𐩫𐩧 𐎏𐎋𐎗 ḏkr [[mirrored]] !  
 
-ĝa 𒂷 [𓎡](𓎡)𓍢/𓎡𓅱 ego icke : me mine ⇔ man,men [𓀀](𓀀) 𒂷 ⇔ gamma?  
-ĝa 𒂷 ⇔ lu[gal](gal)  
+ĝa 𒂷 [[𓎡]]𓍢/𓎡𓅱 ego icke : me mine ⇔ man,men [[𓀀]] 𒂷 ⇔ gamma?  
+ĝa 𒂷 ⇔ lu[[gal]]  
 
-[Khem](Khem)[en](men) 𓆎 𓏏 𓀀 𓁐 𓏥 Common Kommune kommt ∑ [sum](Numbers) total [𓆎](𓆎) 𓅓 𓏜  
+[[Khem]][en](men) 𓆎 𓏏 𓀀 𓁐 𓏥 Common Kommune kommt ∑ [sum](Numbers) total [[𓆎]] 𓅓 𓏜  
 chaimans 𓆊𓆌𓏏 caiman, Khmti, Champsai  
 Chimera, one of Greeks mythological arch-enemies  
 Khmen children of men: 𓃝 Khmun 𓋉 Khmin [𓇋𓏠𓈖](Amen) 𓋊 Menes  
@@ -208,7 +208,7 @@ camel?
 ```  
 Ritter Riten ⇔ [Britten](Ba)  
 
-Hopeless endevour. The only thing pretty certain is that these words have seemingly little to do with «Egyptian», but something with 𓂋𓅓𓍿 Ra[moses](Moses) and Misraim 𓅓𓍿𓂋, 𓈖𓂋𓀀.  
+Hopeless endevour. The only thing pretty certain is that these words have seemingly little to do with «Egyptian», but something with 𓂋𓅓𓍿 Ra[[moses]] and Misraim 𓅓𓍿𓂋, 𓈖𓂋𓀀.  
 
 𓂋 𓍿 𓀀 | humans | Lakhmids ⇔ 𓆎 > Semites > Hamites  
 

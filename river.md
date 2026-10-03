@@ -1,4 +1,4 @@
-[𓈘](𓈘)  
+[[𓈘]]  
 [[𒌫]] ᵛur₂ weir ⲉⲓⲟⲟⲣ ⲓⲟⲣ ᵛior "river" ⇔ fjord  
 [[𒀀𒇉]] ÍD #nar  
 𒀭𒀀𒇉 "The River" @ Hammurabi  "Don Jordan?"  

@@ -1,11 +1,11 @@
-Small excerpt of the [Tale of the shipwrecked Sailor](Tale of the shipwrecked Sailor)  
+Small excerpt of the [[Tale of the shipwrecked Sailor]]  
 
 This is a lesson in **grammar**  
 
 
 For now ignore of the orthography and the suggested cognates.  
 To start just treat everything as a mnemonic and you should very quickly get the hang of the text.  
-Then see how the [Alphabet](Alphabet) corroborates some similar (not exact!) reading of the words.  
+Then see how the [[Alphabet]] corroborates some similar (not exact!) reading of the words.  
 
 
 Episode 2	Beginning  

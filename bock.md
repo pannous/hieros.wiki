@@ -31,7 +31,7 @@ bock > αἴξ ?
 𓃶 αἴξ aíx այծ ayc αἶγες عنزة ʿanze 𒍚 enzu 𓇬 #wn 𓇬𓈋𓏌 𒍚 ÙZ uzud antx ahuntz@Basque! ⇔ مَاعِز māʿiz ಮೇಕೆ mēke ⇔ mbuzi  
 𓃶 αἴξ [[ma]]uz مَاعِز māʿiz עֵז ez āzis ožka ožys эчки eçki ئۆچكە öchke  echki өшкү öşkü  
 
-[𓃾](𓃾) α  al'byk : der Bock “bull” Proto-Slavic *bykъ. Proto-Turkic *buka* “bull” bika буга  
+[[𓃾]] α  al'byk : der Bock “bull” Proto-Slavic *bykъ. Proto-Turkic *buka* “bull” bika буга  
 ⇔ bucêt “to sound, to buzz” Latvian bukti “to moo” bukas “bittern” Welsh bugad “lowing, bellowing”  
 
 

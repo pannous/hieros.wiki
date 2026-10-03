@@ -107,7 +107,7 @@ the connection between bock and bos or goat and cattle becomes apparent:
 𓉻 𓂝 𓄿 𓄿 | Asiatic | Achaeans , Achaear, Aegear Αἰγαῖος ⇔ αἶγες aîges, “waves”  
 𓉻 𓂝 𓄿 𓏜 | greatness |  ἄριστος áristos, “best” ⇔ aristocracy  
 
-羔着 gāo-zhao koza Geiß-zoon [𓋹](𓋹) 翔  gāo-zhao2/zhe/zhu4/zhuo2  
+羔着 gāo-zhao koza Geiß-zoon [[𓋹]] 翔  gāo-zhao2/zhe/zhu4/zhuo2  
 羔羊 gāoyáng goat Geiß OCS koza Alb. kedh [[kid]] Semitic *gadi̯*! ጃዲ ⇔ [[cattle]]  haedus <?> hēcen hoekijn  
 
 коза koza geiz 𐌲𐌰𐌹𐍄𐍃 (gaits), γίδα (el) f (gída), γίδι (el) n (gídi) Geiss geiz ziga reverse : Ziege, Geiß kecske geit  
@@ -161,9 +161,9 @@ Historically, goat hide has been used for water and wine bottles in both traveli
 羊 yáng [[𓃶]] αἶγες 𓃶𓋩𓋹 ankh  
 羊着 yáng-zhao1/zhao2/zhe/zhu4/zhuo2  enzu 𒍚 𐎓𐎇 ain+ze “she-goat” Arabic عَنْز ʿnz <?> *h2eǵ* hēcen  
 手 shǒu : Schaf(t) 𓃙  ⇔ Schäfer ⇔ √capr+√[[horn]] ? κάπρος caper gabor gafr hæfer  
-[生](生) shankh 𓋹𓃶𓋩 > zinga > ziga Ziege δίζα OE ticcen  
+[[生]] shankh 𓋹𓃶𓋩 > zinga > ziga Ziege δίζα OE ticcen  
 𐂇 ram/bock|𐂆eve|𐀥 we∼ovis|sheep  
-𐂉 cap|𐂈sheep-goat|𐁒 [goat](goat) gamma∼ram|  
+𐂉 cap|𐂈sheep-goat|𐁒 [[goat]] gamma∼ram|  
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/%E7%BE%8A-oracle.svg/120px-%E7%BE%8A-oracle.svg.png)  
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/%E7%BE%8A-bronze.svg/120px-%E7%BE%8A-bronze.svg.png)  
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/%E7%BE%8A-seal.svg/120px-%E7%BE%8A-seal.svg.png)  

@@ -1,4 +1,4 @@
-[𓀦](𓀦)  
+[[𓀦]]  
 
 https://en.wiktionary.org/wiki/%27-l-k  
 
@@ -34,7 +34,7 @@ https://en.wiktionary.org/wiki/%27-l-k
 
 
 
-# 𐤏𐤋𐤉 ʿly  
+# 𐤏𐤋𐤉 ʿly
 𐤅𐤕𐤌𐤀 𐤟 𐤌𐤇𐤍𐤕 𐤟 𐤏𐤋𐤉 𐤟 𐤂𐤁𐤋  
 w'tmʾ 𐤟 mḥnt 𐤟 ʿly 𐤟 gbl  
 or a commander of the army [will rule/ march] over Byblos  

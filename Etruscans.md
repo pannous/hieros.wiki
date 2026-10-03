@@ -14,7 +14,7 @@ Aeneas Sage tale: Virgil's Aeneid
 The Aeneid explains that Aeneas is one of the few Trojans who were not killed or enslaved when Troy fell.  
 He was the progenitors of Romans.  
 
-This is corroborated by connections between [Luwian](Luwian) and [Etruscan](Etruscan)  
+This is corroborated by connections between [[Luwian]] and [[Etruscan]]  
 
 The phonology of Etruscan is known through the alternation of Greek and Etruscan letters in some inscriptions (for example, the Iguvine Tablets), and many individual words are known through loans into or from Greek and Latin, as well as explanations of Etruscan words by ancient authors. A few concepts of word formation have been formulated (see below). Modern knowledge of the language is incomplete.  
 

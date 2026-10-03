@@ -1,6 +1,6 @@
 𓎆 ten ≈ 𐍄𐌰𐌹𐌷𐌿𐌽™ ≈ two-hand ≈ δέκα decans see [[Voynich]] 
 𓎆 [[number]] 10 in [[Indus]] Civilization  
-[[𓎆]] < [[𓎅]] TENT [[𓐡]] Tenne [𓇭](𓇭)  
+[[𓎆]] < [[𓎅]] TENT [[𓐡]] Tenne [[𓇭]]  
 [[𓎆]] [[𓎭]] [[𒌋]] 10 [[𒀹]] tenû (turned)  
 𓎆 ≠ 󲆪 1 in [[Cretan]]  
 𓎆 ≈ 𐘠 in hieratic  

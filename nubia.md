@@ -1,4 +1,4 @@
-[[𓋞]] [𓋟](𓋟)  
+[[𓋞]] [[𓋟]]  
 
 𓈖 𓋞 𓃀 𓈉 •Nubia ⇔ Libya/Lybia Λιβύη Libúē  ሊቢያ 𐤋𐤁𐤉  
 𓈖 𓋞 𓃀 𓈗 | swim |  ⇔ νέω κολυμβάω لامبل lambə́l néō nadal nadar nani nāsk- •bath  

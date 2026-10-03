@@ -2,7 +2,7 @@
 
 [[𓆎]]𓅓𓏜 
 
-[𓎃](𓎃) charm ϧⲏⲙ "heat" ϧⲙⲟⲙ ⇔ sign 𓋩 𓎃 𓎄  
+[[𓎃]] charm ϧⲏⲙ "heat" ϧⲙⲟⲙ ⇔ sign 𓋩 𓎃 𓎄  
 [[𓊮]] | be warm, hot, have fever, become feverish |  
 [[𒉘]] EM3 •charm  
 𒌓 kum4 •charm "(be) hot"  
@@ -126,7 +126,7 @@ charm 𓋴𓂋𓆑𓊮 warm ⇔ worm < Gewürm GVR.ma ⇔ therma
 ⲉⲣⲙⲁⲍⲓⲛ ↔ ⲙⲁⲍⲓⲁ      to [[charm]] (•charmazin)  
 
 heka Hexer 𓎛 𓂓 𓄿 𓀁 𓏪  (magician) < trick 𓎛 𓂓  
-[𓋾](𓋾) Herrscher Häscher  (ruler pursuer)  
+[[𓋾]] Herrscher Häscher  (ruler pursuer)  
 𓋾 Maga / Hexa ⇔ mega, maha, exa  
 
 

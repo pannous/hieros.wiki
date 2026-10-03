@@ -16,7 +16,7 @@
  𓈄[[𓃀]] pan bend Wende 𓅱𓂧𓃀𓄲𓂻 [[turn]]  
 
 𓊜 pan 𓊪𓈖𓂝𓈖𓂝𓊜 turn over and over > panning > wenden wanken (up-n-down) schwenken  
-[[𓊜]] pan 𓊪𓈖𓂝𓇋𓇋 ⇔ 𓋴𓊪𓈖𓂝[𓊛](𓊛) spin  
+[[𓊜]] pan 𓊪𓈖𓂝𓇋𓇋 ⇔ 𓋴𓊪𓈖𓂝[[𓊛]] spin  
 
 𓄲 𓄳 𓄴 𓄵 𓄶 𓄷 pan/parᵗ ⇔ 𓏲 𓍢 𓍬 WN/WR  
 

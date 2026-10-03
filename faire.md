@@ -1,12 +1,12 @@
-[Verbs](Verbs) often have suffix -ier  
-1. faire [𓅨](𓅨)[𓅩](𓅩)  
-2. gir=go [𓅪](𓅪)[𓅫](𓅫) [𓂻](𓂻)  
+[[Verbs]] often have suffix -ier  
+1. faire [[𓅨]][[𓅩]]  
+2. gir=go [[𓅪]][[𓅫]] [[𓂻]]  
 
 # faire were war var ∃
 
 𓄤 fair  
 
-[Verbs](Verbs) often have prefix:  
+[[Verbs]] often have prefix:  
 𓁹 ⲓⲉⲣ ∼ ⲓⲣⲓ ⇔ ⲁⲣⲓ [[faire]] > [[re]]-… [[ⲉⲣ]]- er-… ver… [faire](causative)  
 𓁹 ⲉⲣ faire ubiquitous coptic particle / prefix / half-verb [[be]]  
 

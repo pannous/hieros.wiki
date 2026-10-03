@@ -6,8 +6,8 @@ Standard reading:
 
 Plural [[𓈖]] Pronouns:  man / mun = vir / wir [[dual]] ( 1PL plural form of "I") in Chadic German etc  
 Plural [[𓅱]] w < -wn -wouns -**wren** -wr > -er > -[ae](alumnae) > [i](alumni)/[a](medium-media)  
-[Dual](Dual) ᵗj 𓏭 [𓏮](𓏮)  
-[Determinant](determinant) [𓏥](𓏥) or  𓏪 𓏤𓏤𓏤 𓏼 𓏨  
+[[Dual]] ᵗj 𓏭 [[𓏮]]  
+[[Determinant]] [[𓏥]] or  𓏪 𓏤𓏤𓏤 𓏼 𓏨  
 
 [[Dual]] => Plural wn 𓅱[[𓏌]] 𓏌[[𓏲]] see greco-[[saxon]]ic [plural marker](https://en.wikipedia.org/wiki/English_plurals#Plurals_in_-(e)n) **-n** 𓈖𓏤𓏤𓏤 used in [[Pronouns]] vs (oxen… Augen… )  
 
@@ -21,7 +21,7 @@ Plural wren 𓅱 see atypical form child ⇨ child**ren**
 
 𒀀𒃼𒎌 a-gar-i Äcker acres  
 
-# doubling  
+# doubling
 
 𒀀𒇉 𒀀𒇉 ÍD-ÍD (nârâti) rivers  
 
@@ -37,23 +37,23 @@ Plural -η –ες -es not attested in Egypt (?), only via 𓋴𓈖𓏪 𓋴𓈖
 
 -ne 𒉈 -me 𒈨 [[plural]]  
 
-Following our [Axioms](Axioms) we try to determine earlier more complete forms  
+Following our [[Axioms]] we try to determine earlier more complete forms  
 
-[𓅱](𓅱) *wen* -wn -en -n  See ⇨ Seen  
-[Dual](Dual) 𓏭 [𓏮](𓏮) du/di/tu/ti  
+[[𓅱]] *wen* -wn -en -n  See ⇨ Seen  
+[[Dual]] 𓏭 [[𓏮]] du/di/tu/ti  
 Plural 𓏥 *-ter* -*tri*  -terii  
 
 Standard reading of feminine plural swaps the letters 𓅱 and 𓏏:  
-sister ⇨ sister*s* 𓏏𓏥  𓏏[𓅱](𓅱)  «-wt»  
+sister ⇨ sister*s* 𓏏𓏥  𓏏[[𓅱]]  «-wt»  
 
-Again the most ancient reading of [𓅱](𓅱) might have been -*mwn* -mun -men  
-[plural](Plural) [𓅱](𓅱) manche much many [menge](Menge) •mengān  [𓏠](𓏠)𓈖 gān:  
-[plural](Plural) [𓅱](𓅱) •wren > gān > yān > ān > hā > ā  
-[dual](Dual) 𒋰 dubi double  
-[dual](Dual) 𒈫 MIN 门 門 mén  
+Again the most ancient reading of [[𓅱]] might have been -*mwn* -mun -men  
+[[plural]] [[𓅱]] manche much many [[menge]] •mengān  [[𓏠]]𓈖 gān:  
+[[plural]] [[𓅱]] •wren > gān > yān > ān > hā > ā  
+[[dual]] 𒋰 dubi double  
+[[dual]] 𒈫 MIN 门 門 mén  
 
-In Arabic, bahr**ayn** is the [dual](Dual) form of bahr ("sea")  
-The late reading of 𓏭 𓇌 [𓇋](𓇋)𓇋 **ay** is consistent with the Arabic bahrayn  
+In Arabic, bahr**ayn** is the [[dual]] form of bahr ("sea")  
+The late reading of 𓏭 𓇌 [[𓇋]]𓇋 **ay** is consistent with the Arabic bahrayn  
 
 Was there once a distinction between •Augum 𒅆 Ein Auge עַיִן Ayin Augen (two eyes) and •Auger (some eyes)?  
 
@@ -62,7 +62,7 @@ Interestingly 𒅆 Ein Eyen connects Elamite 𒀀𒈾𒈾 anana and Hindu नै
 Interestingly 🥚𓆇 Aug∼egg has no dual, but plural Eier!  
 
 New reading:  
-suffix [𓏮](𓏮) as *di* *ti* or bi [𓏭](𓏭) 𓇌 [𓇋](𓇋)𓇋  
+suffix [[𓏮]] as *di* *ti* or bi [[𓏭]] 𓇌 [[𓇋]]𓇋  
 
 Ein Arm ⇨ 2 Hände  
 Ein Bein ⇨ 2 Podi  

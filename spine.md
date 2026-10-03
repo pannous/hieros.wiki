@@ -1,6 +1,6 @@
 [[𓄪]]  ∼ [[𓄩]] ∼ [[𓄦]] in posture ∼ спина [[spine]] = back in russian (back)  
 
-[[𓐠]] Schalter Spint [[𓐟]] spine [[𓈙]] sophie sapient <?> [𓍕](𓍕)  
+[[𓐠]] Schalter Spint [[𓐟]] spine [[𓈙]] sophie sapient <?> [[𓍕]]  
 
 
 𓊪 𓋴 𓆓 𓄪 𓄪 [[𓄪]]||back, spine|∼posture posterior  

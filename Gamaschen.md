@@ -1,5 +1,5 @@
-# Gamaschen  
-[𓋳](𓋳)  
+# Gamaschen
+[[𓋳]]  
 ga 	[[𒂵]]  
 gam 	[[𒃵]]  
 gam2 	[[𒄰]]  

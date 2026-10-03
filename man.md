@@ -55,7 +55,7 @@ Herr Ries "er" 𐀪 ri 󲀀 𒊒𒄴 ruh 𒊒𒌑 ruú 人 rén Runa / Nuna @ [[
 
 arē (pl. arisk) 'male individual' @ Brahui ⇔ Elamite 𒊒𒄴 ruh  
 
-[𓋊](𓋊)  
+[[𓋊]]  
 
 [[𓂜]] manu ≠ 𓇋 𓏠 もの𓈖 𓊿  
 
@@ -186,13 +186,13 @@ Geber ࠂࠁࠓࠀ gabra גֶּבֶר géver gŵr(Welsh) > wir/vir
 
 
 1) Game (play)  
-2) Game (herds)  𓏠 𓈖 [𓃒](𓃒) 𓏥  moȣ'niú  
+2) Game (herds)  𓏠 𓈖 [[𓃒]] 𓏥  moȣ'niú  
 3) камꙑ kámen 𓏠 stone! 𓈙[[𓊌]]! ⇔ Kamin, Zinnen, ...?  
-3) Gemenge many ☾☾☾☽☽☽ [numbers](Numbers)/multitude 民 mín 蛮 mán 满 mǎn  
+3) Gemenge many ☾☾☾☽☽☽ [[numbers]]/multitude 民 mín 蛮 mán 满 mǎn  
 4) 门 門 mén -men -en plural 民 rénmín∼[humen](Human)  
-4) 𓏠𓈖 manner -ment mind [𓄣](𓄣)  
-4) [𓏠](𓏠) Menge manche number many mega much macha 𓉻𓂝[𓄿](𓄿)𓏜 ⇔ [𓆈](𓆈)  ⇔ 𓏠 gainem = Sand  
-4) maen moen mamor mauern [[𓊌]]! menfair Memphis = white/fair walls [𓌶](𓌶)[𓌻](𓌻)  
+4) 𓏠𓈖 manner -ment mind [[𓄣]]  
+4) [[𓏠]] Menge manche number many mega much macha 𓉻𓂝[[𓄿]]𓏜 ⇔ [[𓆈]]  ⇔ 𓏠 gainem = Sand  
+4) maen moen mamor mauern [[𓊌]]! menfair Memphis = white/fair walls [[𓌶]][[𓌻]]  
 4) 𓏠 ⇔ 𓉧 mason maison mae+hom 𓉔 ho+me home 𓉧 𓏠  
 5) 皿 [皿] mǐn  Geschirr 宀 mian = mi 冖 + an 丶 🌙   满 mǎn : viel:voll:füll  
 

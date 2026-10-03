@@ -1,8 +1,8 @@
 ⲕⲟⲧⲥ , ⲧⲟⲧⲥ , ⲧⲟϫⲥ 	 	seat, chair; (mod) f. sofa; m. a thing firmly fixed;  
 
-𓎛 𓊨 𓏏 𓆱 chair < cadira > [sit](sit)  θᾶκος sthâkos Stuhl  
+𓎛 𓊨 𓏏 𓆱 chair < cadira > [[sit]]  θᾶκος sthâkos Stuhl  
 𓊨 qursi كرسي chair Stuhl стол [[kur]][seat](sit)  
-𓊨 qari stand [𓊢](𓊢)[𓊾](𓊾)  
+𓊨 qari stand [[𓊢]][[𓊾]]  
 [[𓊨]] [qur](kur) Stätte  
 
 [[𒁈]] BÁRA preike(stuhl) 𒉺𒊩𒆠 pa-rak-ki preachers-throne-dais > [[Baal]]  
@@ -26,7 +26,7 @@
 𒀀𒄖 KURᵒⁿ “crown” [[𓈍]]  
 𒊭 ša •sher 🪑 chair [[𓀻]] > ARA  
 
-chair [wanderword](Wanderword) :  
+chair [[wanderword]] :  
 
 Albanian: karrige (sq)  
 Arabic: كُرْسِيّ m (kursiyy)  
@@ -65,14 +65,14 @@ Telugu: కుర్చీ (te) (kurcī)
 Tajik: курсӣ (tg) (kursī), курси (kursi)  
 
 
-[𓀔](𓀔) chird:child  
-[𓀖](𓀖) chard  
-[𓀼](𓀼) Ammon  
-[𓀻](𓀻) cinnamon  
-[𓀻](𓀻) 𓈙 𓊪 𓋴 𓋴 𓀻 𓏥 special  
-[𓀼](𓀼) #Spsi sess sit  
-[𓁖](𓁖)  
-[𓃢](𓃢) sith Sethi [𓃣](𓃣)  
+[[𓀔]] chird:child  
+[[𓀖]] chard  
+[[𓀼]] Ammon  
+[[𓀻]] cinnamon  
+[[𓀻]] 𓈙 𓊪 𓋴 𓋴 𓀻 𓏥 special  
+[[𓀼]] #Spsi sess sit  
+[[𓁖]]  
+[[𓃢]] sith Sethi [[𓃣]]  
 
 cadira cdor stor stur stuhl sitlet?  
 Czech: židle  
@@ -98,7 +98,7 @@ Tajik: сандали (sandali)
 
 椅子 (zh) (yǐzi) hin-sit  
 
-[𓊪](𓊪) [𓌈](𓌈) 𓆓 𓅱 chair ∼podest  
+[[𓊪]] [[𓌈]] 𓆓 𓅱 chair ∼podest  
 
 Arabic ثور (t̠wr) : Hebrew שור (šwr) with Sanskrit स्थूर (stʰūra) : Avestan 𐬯𐬙𐬀𐬊𐬭𐬀 (staora) [Bull, Ox]. • Arabic ثأر (ṯʾar) [Revenge] has a probable cognate with Sanskrit स्थार (stʰāra) (Archaic स्थाल (stʰāla)) (Taking a Stand) traditionally traced to the same root as स्थूर ; ष्ठा [to stand].  
 

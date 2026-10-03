@@ -24,7 +24,7 @@
 
 𓎡 𓇋 𓇋 𓆓 𓂧 ceteri citation "other reading" varia lectio Glosse Textvariante  
 
-[𓍉](𓍉)  
+[[𓍉]]  
 
 xeno  
 

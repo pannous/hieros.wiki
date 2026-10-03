@@ -1,4 +1,4 @@
-[𓀟](𓀟) run revîn  
+[[𓀟]] run revîn  
 
 𓂾 ⲣⲁⲧ	 reez "knee" ⇔ רָץ rats ratz ruith@Gaelic rasen wetzen race "run"  रान rān  rest?  
 

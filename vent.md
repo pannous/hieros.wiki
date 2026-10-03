@@ -1,1 +1,1 @@
-𓆄[𓊡](𓊡)𓅱[𓍢](𓍢) vent [[wind]] phonit [[phoenix]]  
+𓆄[[𓊡]]𓅱[[𓍢]] vent [[wind]] phonit [[phoenix]]  

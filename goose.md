@@ -1,8 +1,8 @@
-# [[𓅬]] goose < Ganter 𓅷 ?  
+# [[𓅬]] goose < Ganter 𓅷 ?
 
 𓅬 𓅭 𓅾  󳳈 󳳉 󳳊 󳳋 󳳌 󳳍 󳳎 󳳏 󳶞 󳶟 󳶠 󳶡 󳶢 󳶣 󳶤 󳶥 󳶦  
 
-[𓅾](𓅾)  
+[[𓅾]]  
 
 𓅭𓇳 gens ∼ güne [[𓇳]] ∼ gander / Gans Gänse goose geese  
 
@@ -12,7 +12,7 @@
 
 𒍖 ᵍuz fisH? goose? duck : bat ∼ 𒁁 BÀD “blood” uš₂ ēshar असृज् asṛj *h₁ésh₂r̥*  
 
-# goose < goorge :  
+# goose < goorge :
 𒆳𒄄𒄷 	kur-gi₄ mušen  kurgi "goose"  
 𒆳𒄀𒄷 	kur-gi  mušen  kurgi "goose"  
 𒆳𒄃𒄷 	kur-gi16 mušen kurgi "goose"  

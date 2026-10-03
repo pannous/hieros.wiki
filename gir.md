@@ -1,5 +1,5 @@
 [[𓃱]]  
-[𓂻](𓂻) 𒄊 
+[[𓂻]] 𒄊 
 [[𓈝]]  𓈙 𓂻 sh.ir ≈ [[gir]]  
 [[𒄊]] gir₃ 𓂻 جري gerī courier "run"  
 𒄊 ≠ 𒠒 GIR 𒠔 GIR 𒠕 GIR2
@@ -18,7 +18,7 @@
 𒄀𒊒 	ge-ru [[guerre]] 	attack, to be hostile to  
 𒃼 𒊏𒁺  qar-ra-du guerre Garde  hero, warlike, warrior  
 
-vs [gur](gur) [𓅨](𓅨)  
+vs [[gur]] [[𓅨]]  
 
 [[KUR]]  
 

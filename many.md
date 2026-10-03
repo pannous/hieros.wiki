@@ -1,3 +1,3 @@
-[Menge](Menge) > mega
+[[Menge]] > mega
 [[man]]
 𒎙 𒌋𒌋 

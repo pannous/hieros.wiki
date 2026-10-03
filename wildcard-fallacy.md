@@ -64,7 +64,7 @@ P-T-R father ...
 𓆑 PTHN? probably PTH ⇔ 'PSI' though  
 CEPHAL (head) ⇔ KOPPER ⇔ CAPUT.ma  
 
-For [𓆑](𓆑) at least the pain can be alleviated:  
+For [[𓆑]] at least the pain can be alleviated:  
 Axiom 8: Most letters had a full (original) reading and an alphabetic one.  
 
 𓏶 MAS/PRO/CEN  

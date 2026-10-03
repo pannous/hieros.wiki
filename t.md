@@ -12,7 +12,7 @@ D 	[[𓏏]]  Delle/Tell
 δ 	[[𓂧]]  dast/cheiro  
 t       𓏏 Tell/Delle/citadel [[𓊘]]  
 ta  [[𓏝]] [[𓇿]] 𓋱 ⇔ ter 𓇾 [[3]]  
-two [𓈇](𓈇) tawi [𓏮](𓏮) [[2]]  
+two [[𓈇]] tawi [[𓏮]] [[2]]  
 ten [[𓎆]] 𐘠 TI 𐠯 ti	 𔖪	 za 𔖩 	zi ᑎ ti ﬨ tav ח het Ո vo ᙁ  ⌒◠ᴖᣕᵔᐢ∩⋂𝉅 
 𓅂 tywʳ ≈ 𓅷 ṯꜣʸʷʳ
 𐀴 ti 𐠯 ti  

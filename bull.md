@@ -26,7 +26,7 @@ see [[alpha]] [[cow]] [[taur]]
 
 [[𓂸]] phallus => 𒉢	 pil₆	 “male”  
 [[𓂸]] phallus => 𓂸𓃒 bull  
-[𓃒](𓃒) #ka see cow  
+[[𓃒]] #ka see cow  
 [[𓃝]] #bꜣ see [[Khnum]] bock  
 𓎡 𓄿 𓅱 𓃾 | cow |  
 𓎼 𓅱 𓃒 | class of bull | gaw PIE √gʷṓws “cow, bull, cattle” :  
@@ -67,13 +67,13 @@ Complete reduction in alphabets
 
 [[𓄋]] U < V < W < B < P part ∼ [par](bull) פָּרָה ∼ 𓄋 ∼ 𓃾 ∼ α ∼ a ∼ ou  
 
-[𓃾](𓃾) α  alpha 𒀠𒁍 	al-pu  
-[𓃾](𓃾) α  al'pha [ال](article)  
-[𓃾](𓃾) α  al'phai : das Vieh  
-[𓃾](𓃾) α  al'phal : the bull  
-[𓃾](𓃾) α  al'par פר : the [[bull]]  
-[𓃾](𓃾) α  al'phais : bos (buffallo)  𓐑𓊪[𓃒](𓃒) '[Apis](Apis)' Bull  < bos < boc < byk:  
-[𓃾](𓃾) α  al'byk : der [[Bock]] “bull” Proto-Slavic *bykъ. Proto-Turkic *buka* “bull” bika буга  
+[[𓃾]] α  alpha 𒀠𒁍 	al-pu  
+[[𓃾]] α  al'pha [ال](article)  
+[[𓃾]] α  al'phai : das Vieh  
+[[𓃾]] α  al'phal : the bull  
+[[𓃾]] α  al'par פר : the [[bull]]  
+[[𓃾]] α  al'phais : bos (buffallo)  𓐑𓊪[[𓃒]] '[[Apis]]' Bull  < bos < boc < byk:  
+[[𓃾]] α  al'byk : der [[Bock]] “bull” Proto-Slavic *bykъ. Proto-Turkic *buka* “bull” bika буга  
 
 ⇔ bucêt “to sound, to buzz” Latvian bukti “to moo” bukas “bittern” Welsh bugad “lowing, bellowing”  
 

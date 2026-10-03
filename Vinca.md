@@ -12,7 +12,7 @@ First proto-writing in western Eurasia:
 
 Interestingly much of this «infant civilisation» has been replaced some centuries later by their 70% technology-only-descendants from [[Varna]], [[Yamnaya]] and [[Maykop]] as evidenced by their R1b genes, replacing much of the ancient G2 gene pool.  
 
-Only 2000 years later do symbols of equal complexity reappear [synchronously](Home) in Sumeria and Egypt, possibly transmitted through the [Maykop](Maykop) culture. Such a persistence in time and space of a tradition or idea Is Not Unusual in history. It is most likely that the system lived on on perishable materials and those bark/textile *receipts* were just never hammered into stone until 3000BC.  
+Only 2000 years later do symbols of equal complexity reappear [synchronously](Home) in Sumeria and Egypt, possibly transmitted through the [[Maykop]] culture. Such a persistence in time and space of a tradition or idea Is Not Unusual in history. It is most likely that the system lived on on perishable materials and those bark/textile *receipts* were just never hammered into stone until 3000BC.  
 
 The only proto-writing symbols that are older than the Vinca symbols are  
 [Neolithic signs in China](https://en.wikipedia.org/wiki/Neolithic_signs_in_China#Banpo_and_Jiangzhai) :  
@@ -20,7 +20,7 @@ The only proto-writing symbols that are older than the Vinca symbols are
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Banpo_pottery_symbols.svg/440px-Banpo_pottery_symbols.svg.png)  
 
 However these symbols, which may go back to pan-Russian shamanism and cave painting, are less sophisticated then the Vinca symbols.  
-True writing in [China](china) appears much later, about 1200BC, in a very advanced form, most likely via the [Andronovo](Andronovo) or [Oxus](Oxus)/BMAC cultures. See the [Anau seal](China) as a central piece of evidence.  
+True writing in [[China]] appears much later, about 1200BC, in a very advanced form, most likely via the [[Andronovo]] or [[Oxus]]/BMAC cultures. See the [Anau seal](China) as a central piece of evidence.  
 
 
 See [[Samara]] culture as an Asian intermediate!  

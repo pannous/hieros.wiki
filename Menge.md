@@ -1,5 +1,5 @@
 𓏠 ⲙⲏϣ Menge  
-𓏠 [Numbers](Numbers) have a strong [𓏶](𓏶) M/N/BR component  
+𓏠 [[Numbers]] have a strong [[𓏶]] M/N/BR component  
 𓏠 𓈖 𓐍 𓍊 𓏛 | potent, excellent | mnḫ manig mächtig "mighty"; PIE *magʰ-* "to be able"; might  
 𓏠 𓈖 𓃒  
 
@@ -33,14 +33,14 @@ mostly M+N Mengen:
 
 𓏠 Gemenge Menge mnnaw many @ Berber  
 
-[𓏠](𓏠)𓈖 門 mén plural see [[min]] ene mene miste, ene mene mine mo  
-[𓏠](𓏠)𓈖 門 mén plural see [Gypsies](Gypsies) or below  
-[𓏠](𓏠)  Menge manche many Maß Maat math Mathematik salaMander[𓆈](𓆈)  
-[𓏠](𓏠)  mânâ ܡܢܐ  manû = 𐎎𐎐𐎚 mnt AMOUNT septim=seven •mn count = [għadd](cut) ∼ cut⇔cattle Q.E.D.  
-[𓋳](𓋳) [gar](gar)ment gameⁿ  
-[𓉻](𓉻) men 𐎎𐎐𐎋=manche much macha μακεδνοι mega 𒋰𒈫 MIN 门 門 mén zusammen -en  
-[𓇺](𓇺) mond moon months 𓇹 mount mound mountain mont  ⇔ mines menes?  
-[𓏶](𓏶) 'M' medi mitte middle metric measure manger mangel mast++ minus-- [𓅓](𓅓)[𓃺](𓃺)  
+[[𓏠]]𓈖 門 mén plural see [[min]] ene mene miste, ene mene mine mo  
+[[𓏠]]𓈖 門 mén plural see [[Gypsies]] or below  
+[[𓏠]]  Menge manche many Maß Maat math Mathematik salaMander[[𓆈]]  
+[[𓏠]]  mânâ ܡܢܐ  manû = 𐎎𐎐𐎚 mnt AMOUNT septim=seven •mn count = [għadd](cut) ∼ cut⇔cattle Q.E.D.  
+[[𓋳]] [[gar]]ment gameⁿ  
+[[𓉻]] men 𐎎𐎐𐎋=manche much macha μακεδνοι mega 𒋰𒈫 MIN 门 門 mén zusammen -en  
+[[𓇺]] mond moon months 𓇹 mount mound mountain mont  ⇔ mines menes?  
+[[𓏶]] 'M' medi mitte middle metric measure manger mangel mast++ minus-- [[𓅓]][[𓃺]]  
 𒀭 multi 𒄬 𒈹 MathemaTheia  𒈠𒆷 many/multa  
 𒎌 MEŠ 𒎌 much Mehrzahl many Einige 𒃻𒅆 NÍG  
 𒅓 IMIN [[7]] 𒄿𒈫 5+2  
@@ -48,7 +48,7 @@ mostly M+N Mengen:
 few мæнги mængi мæнкъæй mænk’æj  
 
 
-0 [𓅓](𓅓) [𓅱](𓅱) manu@celtic [𓂜](𓂜) empty hand  
+0 [[𓅓]] [[𓅱]] manu@celtic [[𓂜]] empty hand  
 0 𓅓𓐍 mnacht = nought,nix, new-moon  
 0 𓅓 ⲙⲙⲟⲛ 'mais-non' ⇔ 0. Memnon?  
 0 𓎫 mull/null  
@@ -200,16 +200,16 @@ ManGauls монгол#Mongolian 蒙古 měnggǔ
 монг (mong, “brave”. ↔  
 
 
-POLY ⇔ [bird](bird)  
-Sanskrit: बहु bahu ⇔ [bird](bird)  
+POLY ⇔ [[bird]]  
+Sanskrit: बहु bahu ⇔ [[bird]]  
 Romansch: bler  
-∑summen remainder [𓏠](𓏠)𓈖𓏛  
+∑summen remainder [[𓏠]]𓈖𓏛  
 
 2. MIN 𒈫 𒐖 𒑖 𒋰 𒋰 𒐀 𒑊 𒑲  
 
 𒃲 GAL 🐓 gallus in Gemini 	♊ 	𒀯𒈧𒋰𒁀𒃲𒃲 mul.maš₂-tab-ba.gal-gal ∈ Rooster  
 
-[Gypsies](Gypsies) pronouns  
+[[Gypsies]] pronouns  
 
 | person | singular |	plural |  
 |--------|----|----|  

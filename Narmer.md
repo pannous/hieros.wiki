@@ -1,4 +1,4 @@
-[𓆢](𓆢)  
+[[𓆢]]  
 
 'Catfish' Founding father ⇔ [[Min]] [[Menes]]  
 

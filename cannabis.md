@@ -1,8 +1,8 @@
-[Wanderwort](Wanderwort)  
+[[Wanderwort]]  
 
-[𓎛](𓎛) [𓆰](𓆰) 𓈖 canna “cane, [reed](reed)”, κάννα “reed”, Akkadian 𒄀 (qanû, “reed”, Sumerian 𒄀𒈾 (gi.na)  
-𓎛 [𓆰](𓆰) 𓈖 canna “cane, plant” 𒌑 šammu ⇔ 𒉌 šaman oil ⇔ Soma haoma oil  
-𓎛 𓈖 [𓆰](𓆰) cannabis κάνναβος 𒋆𒄣𒌦𒈾𒁍 qunnapu ܩܢܦܐ qnpʾ قِنَّب qinnab կանեփ kanepʿ kenevir  
+[[𓎛]] [[𓆰]] 𓈖 canna “cane, [[reed]]”, κάννα “reed”, Akkadian 𒄀 (qanû, “reed”, Sumerian 𒄀𒈾 (gi.na)  
+𓎛 [[𓆰]] 𓈖 canna “cane, plant” 𒌑 šammu ⇔ 𒉌 šaman oil ⇔ Soma haoma oil  
+𓎛 𓈖 [[𓆰]] cannabis κάνναβος 𒋆𒄣𒌦𒈾𒁍 qunnapu ܩܢܦܐ qnpʾ قِنَّب qinnab կանեփ kanepʿ kenevir  
 
 汉麻 hanma hemp of the [[han]]s  
 胡麻 huma hemp of foreigners  

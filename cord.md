@@ -5,7 +5,7 @@ Doric Ancient Greek χορδά khordá, “string of gut, the string of a lyre�
 
 yarn garn  
 [[𓎛]]  hernia  
-[𓄪](𓄪)  
+[[𓄪]]  
 [[𓄩]]  𓇋 𓌳 𓐍 𓄩 𓏤 | spinal cord | 𓐍 𓄩 𓏤 cord  
 [[𓌗]] 𓂋 𓎗 𓅱 𓌗 cord, [[hard]] [[rigid]] [[rope]] , bow-string  
 𓈎 𓄿 𓋴 𓍢 𓂡   cords: string (bow), bind (victim), tie (rope-ladder)  

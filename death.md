@@ -1,4 +1,4 @@
-see [𓏱](𓏱) [[𓇽]]  
+see [[𓏱]] [[𓇽]]  
 
 𓐍 𓊪 𓏏 𓁀 | death | qphet > quietus@LAT > quiet quit  
 𓐍 𓊪 𓏏 𓁀 | death | qorphit > obitus@LAT obituary  

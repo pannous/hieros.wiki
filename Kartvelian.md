@@ -1,4 +1,4 @@
-Kartvelian languages belong to the [Eurasian](Eurasian) superfamily :  
+Kartvelian languages belong to the [[Eurasian]] superfamily :  
 
 Kartvelian languages belong to the [[Caucasian]] loanword sphere  
 
@@ -11,12 +11,12 @@ Kartvelebi ქართველები 'Kartvelians' in the Umm Leisun inscri
 
 |	Person	|Suffix  	| Kartvelian	| Dependent 	| Cognates  
 |----------------|-------|---------------|---------------|---------------  
-1st s. 		|𓇋 I	|me 	| 	[𓅱](𓅱)	|I,je,ich,we,wo,[𓅱](𓅱),me,my  
-2nd s.m. 	|𓎡 c	|shen 	|𓏏[𓍢](𓍢) thə 		|thou,tu,Du,Dein,Sie,Seine Hoheit,sen  
+1st s. 		|𓇋 I	|me 	| 	[[𓅱]]	|I,je,ich,we,wo,[[𓅱]],me,my  
+2nd s.m. 	|𓎡 c	|shen 	|𓏏[[𓍢]] thə 		|thou,tu,Du,Dein,Sie,Seine Hoheit,sen  
 2nd s.f. 	|𓏏 th	|shen 	|𓏏𓈖 th.n 		|ta,tien,Deine  
-3rd s.m. 	|[𓆑](𓆑) phs	|es 	|𓇓𓍢 su		|phs,son,sein,su,es,is,his  
+3rd s.m. 	|[[𓆑]] phs	|es 	|𓇓𓍢 su		|phs,son,sein,su,es,is,his  
 3rd s.f. 	|𓋴 s	|es,eg 	|𓋴,Γ	 		|she, sie, es  (soft Γamma as gym)  
-1st p. 		|𓈖𓏪 νn	|chven 	|𓈖𓏤𓏤𓏤 νn 		|nu[𓍢](𓍢),nous,uns,on  
+1st p. 		|𓈖𓏪 νn	|chven 	|𓈖𓏤𓏤𓏤 νn 		|nu[[𓍢]],nous,uns,on  
 2nd p. 		|𓏏𓈖𓏪 tνn|tkven 	|𓏏𓈖𓏤𓏤𓏤 t'n𓏤𓏤𓏤 		|ton,thine  
 3rd p. 		|𓋴𓈖𓏪 sνn |eseni	|𓋴𓈖𓏤𓏤𓏤 s'n𓏤𓏤𓏤 		|semn∼them (their)  
 
@@ -38,7 +38,7 @@ Numbers
 5) (wo)xuid  (五wǔ)𓂧𓇋𓏏  1+𓏃=𓏅 ?  
 6) `ekvs-i sechse 𓋴𓇋𓋴 sis hexa  
 7) svid-i seven siebente 𓋴𓆑𓎛𓅱  
-8) ara achte eight 𓎛(𓏠𓈖𓅱)  八bānara [𓃹](𓃹)[𓏌](𓏌)[𓊖](𓊖)=𓏤𓏤𓏤𓏤𓏤𓏤𓏤𓏤𓏌𓊖  
+8) ara achte eight 𓎛(𓏠𓈖𓅱)  八bānara [[𓃹]][[𓏌]][[𓊖]]=𓏤𓏤𓏤𓏤𓏤𓏤𓏤𓏤𓏌𓊖  
 9) pcxar-a   𓊪𓋴𓆓?  பத்து-1 ?  
 10) vit-i ?  𓎆𓏏 ?  
 100) aSir ⇔ Asur  
@@ -48,13 +48,13 @@ compare 4,5 with
 восемь  ("vo-syem")  
 Old double system: x, wo+x = one±x  
 
-Kartvelian has some connections to Anatolian and [Turk](Turk) languages.  
-Kartvelian has very remote [Eurasian](Eurasian) connections to [Tamil](Dravidian) [numbers](Numbers) :  
+Kartvelian has some connections to Anatolian and [[Turk]] languages.  
+Kartvelian has very remote [[Eurasian]] connections to [Tamil](Dravidian) [[numbers]] :  
 
 1 one (onnu) ஒன்று  one  
 2 two (இendu) இரண்டு second / ir 儿 二 èr  
-3 three (moonu) மூன்று [man](Menge) 𓐍𓏠 (3rd person) 3 moons [☾☾☾](☾☾☾) Ϣomte some 𒐗vs𒈫 門门thir vs door鬥  
-4 four (naalu) நான்கு  ? 𒈾[𓈖](𓈖) naul     八 bānara=8 2*4* [𓏌](𓏌) [𓊖](𓊖) arba  
+3 three (moonu) மூன்று [man](Menge) 𓐍𓏠 (3rd person) 3 moons [[☾☾☾]] Ϣomte some 𒐗vs𒈫 門门thir vs door鬥  
+4 four (naalu) நான்கு  ? 𒈾[[𓈖]] naul     八 bānara=8 2*4* [[𓏌]] [[𓊖]] arba  
 5 five (anJu) ஐந்து panj 𓂬 (5) vs 𓂧𓇋𓏏 (5)  
 6 six (Aaru) ஆறு ?  
 7 seven (yElu) ஏழு ?  

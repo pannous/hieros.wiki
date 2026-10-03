@@ -1,6 +1,6 @@
-# sting ⇔ stern ⇔ δuan ⇔ Dorn  
+# sting ⇔ stern ⇔ δuan ⇔ Dorn
 
-[[𓇽]] [[𓇻]] [[𓇼]] #DWA [[δ]]oan [𓇮](𓇮) thorn [𓏙](𓏙) 屯  
+[[𓇽]] [[𓇻]] [[𓇼]] #DWA [[δ]]oan [[𓇮]] thorn [[𓏙]] 屯  
 
 [[丁]] s[[Ting]] 叮 dīng  
 

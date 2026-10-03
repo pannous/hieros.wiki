@@ -1,4 +1,4 @@
-[𓆥](𓆥)  
+[[𓆥]]  
 
 𓊺 Jupiter Pater "Father" < Panter 𓊹 !
 

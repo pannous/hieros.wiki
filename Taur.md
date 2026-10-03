@@ -34,7 +34,7 @@ Taur 𐎘𐎗 ṯr 𐩻𐩥𐩧 ṯwr תורא tawrā ثَوْر ṯawr ሶር s
 Kartvelian ხარი xari  
 
 Taurᵘˢ Pan-Eurasian wanderword and mega root (Stier Torrero Minotaur, ...)  
-[[𒋫]] [[𓄀]] [[𓃒]] [[𓃓]] [[𓃽]] [[𓃾]] ... [𓌻](𓌻)  [[Turk]] [[Oxus]] [[8]]  
+[[𒋫]] [[𓄀]] [[𓃒]] [[𓃓]] [[𓃽]] [[𓃾]] ... [[𓌻]]  [[Turk]] [[Oxus]] [[8]]  
 [[Tier]] Tail 𓄢 𓄜 𓄛 < tear Track drag  
 𓈋 dual [[𓏏]]𓏏 dvał duo dos 2 多 🌙 dale Tal valley  
 𓈋 ⇔ 𓃾 𓄀 𓃒 𓃓 𓃽 [[Taur]]/[[cattle]] [[𒄞]] gudeal үгеҙ ügeð  
@@ -152,7 +152,7 @@ bull ⇔ [[cow]] គោបា koo baa
 
 
 
-[𓃾](𓃾) [α](alpha) al’phai : das Alp Vieh  
+[[𓃾]] [α](alpha) al’phai : das Alp Vieh  
 𓃾 [[α]] al’phais : bos (buffallo)  
 𓃾 α al’phal : the bull [[𒄞]] alpu α [[𓂸]][[𓂹]]  
 𓃾 α > [[𒀖]] AP 𓐑𓊪𓃒 ‘Apis’  

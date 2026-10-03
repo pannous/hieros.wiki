@@ -51,9 +51,9 @@ B-L-T փայլել pʿaylel bald balt > abyat (semitic) beyaz (turk)  白的 bai
 L-B-[T](de) > [[levante]]  
 L-B-[Q](que) levkos lykos light لَقّ lagg 𓃀𓈎[[𓆭]] lacu llucir valk valg lyse  
 aL-B > alp alba albino Elbe ebony [[𓃀]] [[bone]] Lebanon 𓅱 𓃀 𓈖 [[𓇶]] (shining)  
-[𓌉](𓌉)  B-L-T > B-T B-L L-B > V-T L-V  
+[[𓌉]]  B-L-T > B-T B-L L-B > V-T L-V  
 [[𓌈]]  [S-](causative)P-R S-P-T  
-[𓆭](𓆭) aspen 𓋴𓈙𓇶 ashes?  
+[[𓆭]] aspen 𓋴𓈙𓇶 ashes?  
 
 𓌈 | white, bright | bei.de white  
 𓌈 𓂂 | white (of the eye) |  
@@ -115,7 +115,7 @@ Sanskrit श्वेत (śvetá, “white, bright”.
 [[𓌌]] ∼ 𓋴𓌈𓆓𓇳  
 [[ⲉ]][[ⲣ]]ⲟⲩⲱⲃϣ white ⇔ ivory ebony?  
 
-[𓇎](𓇎) boreal 𓃀𓈎[[𓆭]] bright [𓆰](𓆰)[arbor](herb)  ⇔ birch bagum Baum ⇔ white wood  
+[[𓇎]] boreal 𓃀𓈎[[𓆭]] bright [[𓆰]][arbor](herb)  ⇔ birch bagum Baum ⇔ white wood  
 
  valg valk ⇔ ak akvit cwayt white ?  
 Although 'k' is absent in most forms, it may be noteworthy that they [[𓊶]] Kaba(n)t = levante  

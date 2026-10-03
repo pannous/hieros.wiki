@@ -1,13 +1,13 @@
-# capture  
+# capture
 
 capture ⇔ Kiebitz (sign of captured)  
 
 𓎡 𓆑 𓍘 𓅱 𓈉||(locality) Crete !|Koufonisi  
 𓎡 𓆑 𓂝 𓈉 capture expedition  
-𓎡 𓆑 𓂝 [𓂬](𓂬) capture 𓂡 Kab=Hand/head ⇔ [cover](cover)  
+𓎡 𓆑 𓂝 [[𓂬]] capture 𓂡 Kab=Hand/head ⇔ [[cover]]  
 𓆼 𓄿 𓆑 𓂝 𓂡||grasp, make captures (in war)|  
 𓇉 𓄿 𓈎 𓂝 capture @ [[Kerker]]  
-[𓈎](𓈎) 𓂋 𓐓 𓋹 𓀏  captured @ [[Kerker]]  
+[[𓈎]] 𓂋 𓐓 𓋹 𓀏  captured @ [[Kerker]]  
 𓋴 𓈎 𓂋 𓐓 𓋹 𓀏||captive, living prisoner| secured [[slave]]s  
 𓐍 𓊪 𓊪 𓀏 "strangers" vs Coptains  
 𓐍 𓊪 𓏏 𓁀  death  

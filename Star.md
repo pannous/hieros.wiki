@@ -4,7 +4,7 @@
 𓆼 𓋴 𓎰 | stars | Gestirn •koιsιba ≈ •kogäba ≈ kokäb
 𓋴 𓃀 𓇼 𓏤  sb < •ˢgabu < kakkabu ኮከብ kokäb 󵋟
 𓋴 𓃀 𓇼 𓏤   per aspera ad astra
-[𓅆](𓅆)  
+[[𓅆]]  
 [[𓅩]]  
 [[𓇼]] ⲥⲓⲟⲩ siouʳ < svor < 𓋴 𓃀 𓇼  
 [[𓇼]] Sabturn 𓋴 𓃀 𓇼 sphere spikes > Saturn, Sabath < [[Sambet]]  

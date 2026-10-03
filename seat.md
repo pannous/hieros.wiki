@@ -1,4 +1,4 @@
-[𓊨](𓊨)  1/𐀮 se  sit
+[[𓊨]]  1/𐀮 se  sit
 
 𒊭 šaᵗ / sᵗa [[seat]] in 𒄿𒊭𒊏𒀜 i-ša-ra-at straight(en)  
 

@@ -18,7 +18,7 @@ Unlike German, which has a similar rule, the whole word or syllable is repeated,
 
 𓎡 𓏏 𓎡 𓏏 quiet!  quuiieet vs chute-chute  
 𓃀 𓂋 𓃀 𓂋 𓊮 | boil | vs burn फोड़ा phoṛā 𑀨𑁄𑀟 phoḍa फुंसी phunsī pustola פוּרוּנְקֶל furúnkel furie  
-𓈖 𓆑 𓈖 𓆑 𓈖 𓍢  unwind 𓆑𓈖[𓊡](𓊡) [𓍬](𓍬) vs nvnvn 'unroll'  𓆑𓏲𓏏𓊡  
+𓈖 𓆑 𓈖 𓆑 𓈖 𓍢  unwind 𓆑𓈖[[𓊡]] [[𓍬]] vs nvnvn 'unroll'  𓆑𓏲𓏏𓊡  
 𓊃 𓊃 𓆑 𓂉 | © soothe | syyssin ∼ soothing [[doublication]] BUT:  
 𓊃 𓊃 𓊮 | ashes |  
 𓏘  𓏘  𓀁 | eat | കഴിക്കുക kaḻikkuka !  
@@ -60,7 +60,7 @@ somehow this doubling also encourages a 'ti'/'[di](Dual)' syllable :
 𓈖 𓎛 𓎛 𓇳 𓈇||eternity, for ever|ⲉⲛⲉⲣⲍⲓⲁ < inhouratia ⲉⲛⲉⲣⲍⲓⲁ∼eternia narration<know  
 
 𓅓𓂝𓅓𓂝𓄛 MaMa ⇔ 马⻢ καμηλοπάρδαλις kamēlopárdalis Kamel-Pferd@Afrikaans  
-𓅓𓂝𓅓𓂝𓄛 shiraapher=𓋴𓂋𓃱 ? [mirrored](mirrored) and [𓄛](𓄛)shir(kan) and 𓅓br and doubling  
+𓅓𓂝𓅓𓂝𓄛 shiraapher=𓋴𓂋𓃱 ? [[mirrored]] and [[𓄛]]shir(kan) and 𓅓br and doubling  
 
 𒀀𒀀𒋻 µWater [[𓈗]]  [[doubling]]  
 
@@ -99,7 +99,7 @@ i-i-ti wāte waten "walk"
 𓂝 𓅓 𓂝 𓅓 𓐢 | container (for bread etc..) | amphore ? [[doubling]]  
 
 
-𓍯 𓍯 𓏏 𓍢 [[cord]] rrod ⇔ [[𓌗]] rigid ridge ⇔ rope Reif robber [𓍱](𓍱) ?  
+𓍯 𓍯 𓏏 𓍢 [[cord]] rrod ⇔ [[𓌗]] rigid ridge ⇔ rope Reif robber [[𓍱]] ?  
 
 𒊕 Kopf in 𒊕𒁺 qaqadu qaqqadum 𐎖𐎄𐎖𐎄 •qpr/qdqd qoḏqōḏ קָדְקוֹד [[peculiar]] crown 
 𒅗 KA | kǒu 口 𒅴 kʲap@Luri Klappe "mouth"  

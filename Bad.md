@@ -37,7 +37,7 @@ see [[Bad-Linguistics]]
 
 [[𒁁]] BÀD blood  
 [[𒂦]] bàd baut  
-[𓏁](𓏁) bath  
+[[𓏁]] bath  
 
 [[𔖟]] 𐘼 ZE 𐀽 ze 𔗄 sick 𓌳  
 
@@ -100,7 +100,7 @@ original full reading of 𓃀 𓇋 𓈖 𓅪 "bane" might connect to bad, böse 
 𓃀 𓇋 𓈖 𓅪 ⲃⲱⲛ [[bu]][[no]] ≠ bon bueno  
 𓃀 𓇋 𓈖 𓅪 πονηρός ponērós : evil  
 𓃀 𓇋 𓈖 𓅪 bane bad, ruin bile übel evil mbal mal malauns  
-𓃀 𓇋 𓈖 𓏏 𓅪 bãd[foul](foul) بدکار badkâr böse paha@fin  
+𓃀 𓇋 𓈖 𓏏 𓅪 bãd[[foul]] بدکار badkâr böse paha@fin  
 
 𓃀 𓇋 𓈖 [[𓅪]] [[bane]] “bent” bad ⇔ [[bend]]  
 𓃀 𓇜 𓈖 sweet, pleasant | bien / bom / bon / bene ≠ bane [[opposites]]  

@@ -1,4 +1,4 @@
-[𓄔](𓄔)  
+[[𓄔]]  
 
 𓊃𓆓 𓅓 𓄔 | ⲥⲱⲧⲉⲙ | hear | c.D.M : ⲥⲱⲧⲉⲙ : écoutemo
 𓋴𓅓𓂸𓏏𓄔 | hear | ሰማ säma שָׁמַע shamá'  𒅖 ≈ 𒊺𒈬  šemû 𒅆𒈨𒂊 šimee سَمِعَ samiʿa ⇔ 
@@ -24,7 +24,7 @@
 𓋴 𓆓 𓄔 𓅓 #sḏm istamaʕa اِسْتَمَعَ "listen" @ Stimme “voice” στόμα stóma “mouth”  
 
 sent ⇔ sondieren  
-<?> σημαίνω(sēmaínō) sema:sign/[mano](mano) <?> σχῆμα (skhêma, “form, shape”  
+<?> σημαίνω(sēmaínō) sema:sign/[[mano]] <?> σχῆμα (skhêma, “form, shape”  
 
 
 to listen, to ponder  
@@ -78,7 +78,7 @@ hear: 𓋴𓂸𓏏𓄔 sent:oir @ Catalan < hear𓄔
 hear: 𓋴𓂸𓏏𓄔 sent> eşit.[[mek]]  
 hear: 𓋴𓂸𓏏𓄔 sent/sonate < sound  
 hear: 𓋴𓂸𓏏𓄔 सुनना sunnā ⇔ sinnen ∼  
-hear: 𓋴𓅓𓂸𓏏𓄔 שָׁמַע shamá' ⇔ shame [𓂸](𓂸)  
+hear: 𓋴𓅓𓂸𓏏𓄔 שָׁמַע shamá' ⇔ shame [[𓂸]]  
 hear: 𓋴𓅓𓂸𓏏𓄔 > чу́вам čúvam > ሰማ säma  
 hear: 𓋴𓅓𓂸𓏏𓄔 > 𓊃𓆓𓅓𓄔 | ⲥⲱⲧⲉⲙ ∼ sentem?  
 hear: 𓋴𓅓𓂸𓏏𓄔 شنیدن šenidan  
@@ -101,7 +101,7 @@ deprecated:
 𓋴𓅓𓂸𓏏𓄔 Szameit? Schmidt esprit  
 𓋴 𓅓 𓂸 𓏏 𓄔 > чу́вам (čúvam) ⇔ Schwanen? 𓂸  
 sent ⇔ sondieren  
-<?> σημαίνω(sēmaínō) sema:sign/[mano](mano) <?> σχῆμα (skhêma, “form, shape”  
+<?> σημαίνω(sēmaínō) sema:sign/[[mano]] <?> σχῆμα (skhêma, “form, shape”  
 <?> Stimme < 𐍃𐍄𐌹𐌱𐌽𐌰 stibna, “voice” στόμα stóma, “mouth” Stephane phone > stumm!  
 
 

@@ -6,7 +6,7 @@
 𓇳  
 𓈖  
 
-[𓇼](𓇼) #DWA Doan ∼ Stern Stunden Duan 𓇽	Du’ort	Dort Orbit  
+[[𓇼]] #DWA Doan ∼ Stern Stunden Duan 𓇽	Du’ort	Dort Orbit  
 𓏏 𓇼 𓄿 𓇳 |dawn, morning| DAWN!  旦 dàn  
 
 𓇼 𓄿 𓇳 djournéra ≈ Dorn ≈ dawn  𓆓 𓂝 𓈖  / 𓂝 𓈖 𓆓  𓇳 𓇯  𓈌  

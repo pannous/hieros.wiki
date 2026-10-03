@@ -1,6 +1,6 @@
 [[𓀙]] [Karian](Ger) 𓍿 𓂋 𓀀 𓁐 𓏥 < [Kurtan](Kurd) [[𒂟]] > Geros >  𓎛 𓂝 𓄻 𓃒 Hieros > [[Hero]]'s [[ethnonym]]s  
 
-See [Getae](Getae) [[Gothic]]  [[𒍑]]  
+See [[Getae]] [[Gothic]]  [[𒍑]]  
 
 𒄖𒋾𒅎     Gutiim Gutian people ⇔ Kassite "Cissia" Susa  only a few dozen words are known ⇔ Hurrian  
 
@@ -16,7 +16,7 @@ Unless we read 𓋴 as Γ (Gamma) and 𓏏 demi as δemi (semi)
 𓋴 𓏏 𓏏||pour (water)| g.s.s = giess Guss Guß gush <?> Goth God? vs γith jizz  
 𓋴 𓏏 𓏏||pour (water)| s.t.t = schütt ++ / shoot vs  
 𓊃 𓍿||make libation, pour out (water)|s.th = schütt ++ / shoot  
-[𓄝](𓄝) 𓏏 𓇋 𓇋 𓈗||pour (water)|shyt: Schütt, shoot, shed ++ / anάchυs.ις ana.chys ⇔ Schüssel schieß shoot schüth!  
+[[𓄝]] 𓏏 𓇋 𓇋 𓈗||pour (water)|shyt: Schütt, shoot, shed ++ / anάchυs.ις ana.chys ⇔ Schüssel schieß shoot schüth!  
 
 The 'schütt' reading is very strong  
 

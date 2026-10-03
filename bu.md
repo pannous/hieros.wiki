@@ -6,7 +6,7 @@
 
 𓅡 𓎡 𓀀 | servant | bursag barsaq Bursche "servant"  <>  𒋚  SUBUR 𒈛 subur₂ 
 
-𓃀 𓍢 𓇩 [abstract](abstract) 𓃀 𓅱 [[𓇩]] Buch marker to turn adjectives into verbs or [nouns](Nouns)  
+𓃀 𓍢 𓇩 [[abstract]] 𓃀 𓅱 [[𓇩]] Buch marker to turn adjectives into verbs or [[nouns]]  
 
 𓃀 𓍢 𓇩 -ship via ϣⲟⲡ šop 𒄊 šēp šēpum ше́па šépa шепа "paw" 𓋴𓃀𓏘 šepíqa
 
@@ -40,8 +40,8 @@ per- latin prefix
 be-…  german prefix (Begriff) ⇔ [[causative]]  
 bu-…  бу бо пу [[turk]]ish prefix (the/this) 𓂧 𓂋 𓄛||bat (mammal)| bat < বাদুড় baduṛ < bu.𓂧𓂋𓄛  
 
-1. 𓄤 [nefer](nefer) schön=fair  
-2. [𓃀𓍢](𓃀𓍢)𓄤 bein'fair = beauty  
+1. 𓄤 [[nefer]] schön=fair  
+2. [[𓃀𓍢]]𓄤 bein'fair = beauty  
 3. नग्न naken => नग्नपनि nakedness -पनि ∼ being 𓃀𓍢 -pean / -pion  
 
 # Related suffix -𓇋𓇋

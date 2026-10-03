@@ -3,7 +3,7 @@ chok چۆک knee
 Knie  
 chin  
 Gon  
-Genus (Beugung)  ⇔ [Genesis](Genesis) Abstammung  
+Genus (Beugung)  ⇔ [[Genesis]] Abstammung  
 Gen : Abzweigung Abstammung Abgang?  
 Knick  
 Kante  

@@ -1,4 +1,4 @@
-[𓂟](𓂟)  
+[[𓂟]]  
 
 𓊪 𓅮 𓄿 |  'past tense' marker | PRE prä prae "the"  
 

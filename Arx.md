@@ -14,4 +14,4 @@ Arxer-men Akkad Archaic = Alt ☑
 Hier-archie Ger-archie  
 Die alte Herrschaft der Germanen.  
 
-Central syllable cluster comparable in importance to [KUR](kur), [TYR](TYR)  
+Central syllable cluster comparable in importance to [[KUR]], [[TYR]]  

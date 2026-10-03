@@ -54,7 +54,7 @@ Definative reanalysis between
 * Flower  
 * 𓃀𓏏𓆸, 𓃀𓏏𓆹, 𓊪𓏏𓆰 पद्म padma পদুম podum бадма badma (lotus) !  
 
-𓅘 𓎛 𓃀 𓏏 𓆰 herbs / phyto [𓆰](𓆰)  
+𓅘 𓎛 𓃀 𓏏 𓆰 herbs / phyto [[𓆰]]  
 
 # Band 本 [[plant]]
 𓊹 𓏜 | god's book | Banter ⇔ der Band [[bind]] 𓃀 𓏏 𓎱  

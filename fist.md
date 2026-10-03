@@ -1,4 +1,4 @@
-[𓂬](𓂬)  
+[[𓂬]]  
 𔐨 #pugnus πυγμή pugmḗ fist  
 
 𓂬 dòrn 𓂧  

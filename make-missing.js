@@ -10,7 +10,7 @@ for(item of gardiner){
 	if(!short)continue 
 	if(short.match("/"))continue 
 	if(!file_exists(short+".md"))
-			write(short+".md","["+glyph+"]("+glyph+")")
+			write(short+".md","[["+glyph+"]]")
 		// console.log(short,glyph)
 		// if(file_exists(glyph+".md")){
   // '0': 'GA',
@@ -37,9 +37,9 @@ for(line of lines(file)){
 		gard=gard.replace(/[^\w]/g,'')
 		// console.log(glyph)
 		// console.log(ga)
-		console.log(gard,"["+glyph+"]("+glyph+")")
+		console.log(gard,"[["+glyph+"]]")
 		// if(!file_exists(gard+".md"))
-			// write(gard+".md","["+glyph+"]("+glyph+")")
+			// write(gard+".md","[["+glyph+"]]")
 			if(file_exists(gard+".md"))
 			sys(`mv ${gard+".md"} gardinger`)
 		// if(!file_exists(glyph+".md"))

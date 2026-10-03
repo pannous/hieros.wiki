@@ -1,5 +1,5 @@
 [[𓃀]]  
-[𓂾](𓂾)  
+[[𓂾]]  
 𒁇 𒁁 𒑙 𒉺
 
 𓂋 𓂧 𓂾   (right) foot  ⇔ ⲣⲁⲧ regel regal رجل rijil

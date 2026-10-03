@@ -19,12 +19,12 @@ Uralic: paha, pähee
 
 𓈖 𓃀 𓂧 𓁸 𓀭 | the Evil One | 1. BAD Beduine ⇔ AnBind, Bande, Bandit  
 
-[𓅫](𓅫) foul / 煞 shā 刹 shā [SAR](SAR) չար čʿar зъл  
-[𓅫](𓅫) [[ϩ]]ⲟⲟ[[ⲩ]] sour شرور šarur شرير šarīr (evil)  
-[𓅫](𓅫) sour > [[𒅆]][[𒉌]] ZAL,ṣal зъл zǎl [[ε]]vil [[evil]] < Schl[ech](ig)[t](de) ⇔ schwül?  
-[𓅫](𓅫) ϩⲟⲟⲩ raw [[reverse]]  
+[[𓅫]] foul / 煞 shā 刹 shā [[SAR]] չար čʿar зъл  
+[[𓅫]] [[ϩ]]ⲟⲟ[[ⲩ]] sour شرور šarur شرير šarīr (evil)  
+[[𓅫]] sour > [[𒅆]][[𒉌]] ZAL,ṣal зъл zǎl [[ε]]vil [[evil]] < Schl[ech](ig)[t](de) ⇔ schwül?  
+[[𓅫]] ϩⲟⲟⲩ raw [[reverse]]  
 
-# Fates  
+# Fates
 𓇋 𓇩 𓋴 𓆑 𓏏 𓅪  | wrong, wrong-doing, falsehood |  
 𓇋 𓇩 𓋴 𓆑 𓏏 𓅪  | falsehood | 𓆑 𓏏 𓅪 fate fāta ᶜfātus (“spoken”) 𓆓 𓂧 Quatsch  
 𓇋 𓇩 𓋴 [[false]] ⇔ 𓍑 𓄿 𓇋 𓇋 𓏏 𓅪  𓏥 fault faut faux  
@@ -55,7 +55,7 @@ Uralic: paha, pähee
 
 𒌨 ≈ 𓈋   𒅆 ≈ 𓅪  
 
-# evil evḪUL foul faulty  
+# evil evḪUL foul faulty
 𒅆𒌨𒁴 ᵛḪUL-tim evil™  𓈋 𓅱 𓅪 evil  
 𒅆𒌨𒋾 ḪUL-ti limut-ti limutti  
  𒅆𒌨𒌅 limut-tu  
@@ -63,13 +63,13 @@ Uralic: paha, pähee
 𒊩𒅆𒌨𒌓 limᵇutu “bad” damn evil  
 𒊩𒅆𒎕 #damqati damn good  
 
-# mean  
+# mean
 𒊩𒅆𒌨 MUNUS.ḪUL meanness mean-ways  
 𒈝𒉌 lumni l'mean  
 𒈝𒉌 lumni evil  ⇔ 𒅆𒉡  (sic)  
 𒈝 lumni ⇔ lame lane  
 
-# Leumut Lie.mut Lüg.mot Lügenmund Leugnermund ⇔ logo [[mot]]  
+# Leumut Lie.mut Lüg.mot Lügenmund Leugnermund ⇔ logo [[mot]]
 𒌨 lig/lik/liq লাজ laz lotsa लज्जा lajjā "shame"  
 𒅆𒌨𒋾 si.lik.ti schlecht!  
 𒅆𒌨𒁴 ḪUL-tim #limut "evil"  

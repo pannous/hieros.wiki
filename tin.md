@@ -23,9 +23,9 @@ Bronzen alloys developed slowly and gradually by first selecting harder [[copper
 
 Thankfully these metals are also linked to the symbols [[𓏣]]∼[[𓋹]] and [[𒋾]] since ancient times.  
 
-𒁷 TIN < ⲑⲣⲁⲛ stern:σίτερος:stanna [Ištar](Isis) [𓊨](𓊨)[𓏣](𓏣)  < ♀[𓋹](𓋹) Θankh > Zink > אָנְכָא ānḵā नाग 𒀭𒈾 anaku > nāgá [𓊖](𓊖) [[nagar]]  
+𒁷 TIN < ⲑⲣⲁⲛ stern:σίτερος:stanna [Ištar](Isis) [[𓊨]][[𓏣]]  < ♀[[𓋹]] Θankh > Zink > אָנְכָא ānḵā नाग 𒀭𒈾 anaku > nāgá [[𓊖]] [[nagar]]  
 
-𒁷 TIN [𓍿](𓍿) [CON](CON) cin Cimbery/Timberley timah Zinn 𒀭 DinGir スズ suzu @ [Scythian](Scythian)  
+𒁷 TIN [[𓍿]] [[CON]] cin Cimbery/Timberley timah Zinn 𒀭 DinGir スズ suzu @ [[Scythian]]  
 
 𓆓 𓎛 𓏏 𓏮 𓈓 | lead (metal) | ᡨᠠᡵᠴᠠᠨ tarcan darma tingga ⲑⲣⲁⲛ [[tin]]  
 𓂧 𓎛 𓏏 𓏮 𓈓 | lead (metal) |  
@@ -45,15 +45,15 @@ There seems to be a persistent connection to the [Divine twins](https://en.wikip
 
 Gir ⇔ chrome калај kalaj chalco ≠ clay  
 
-Tin and [copper](copper) have to be investigated together, as silver and gold.  
+Tin and [[copper]] have to be investigated together, as silver and gold.  
 
-金 ⇔ Zinke [Zahn](Zahn) [cone](cone)  
+金 ⇔ Zinke [[Zahn]] [[cone]]  
 
 Tin was more valuable than gold in the Bronze age.  
 
-High shining tin 金 (釒⻐) jīn > gold 天 Tian Dayn Theon (Main god 帝 dì Deus) [𓏙](𓏙)[𓏚](𓏚)太大  
-[RED](red) tin 丹 dān δn 🔴 taint ≠ Ton 陶 ⻐≠ 屯/缶/巾/土/田  
-[RED](red) tin chrome 𓍿𓅓色  🔴 crimson Zinn-ober  
+High shining tin 金 (釒⻐) jīn > gold 天 Tian Dayn Theon (Main god 帝 dì Deus) [[𓏙]][[𓏚]]太大  
+[[RED]] tin 丹 dān δn 🔴 taint ≠ Ton 陶 ⻐≠ 屯/缶/巾/土/田  
+[[RED]] tin chrome 𓍿𓅓色  🔴 crimson Zinn-ober  
 ORANGE tin 🔶 铜色 tongsè (copper)  
 ORANGE tin 🔶 橙色 zhongsè ⇔ BronZe ZinnZen  
 FIREY tin ⇔ ♀ 单 dān / Prs ⇔ πυρός phyros pers !! / πυρός fire-colored / πυρράζ phyred = red  
@@ -80,7 +80,7 @@ versus
 钛	tai4	Ti	titanium	taì:钛:⿰钅太 jīn taì  
 铁	tie3	🔥 tiet 🜂 tyran	iron 然∼热 ♂	tiě:铁:⿰钅失 jīn shī  
 ```  
-Θankh > zwinkern twinkle 🌟[𓇼](𓇼)  
+Θankh > zwinkern twinkle 🌟[[𓇼]]  
 Θankh > Dianka Diana Devas Venus  
 Θankh > dongle 单 > single  
 

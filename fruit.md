@@ -4,7 +4,7 @@ fruit < [[part]] of plant
 
 𒄒 bura ⲡⲉⲣⲉ pere "crops or produce"  
 
-[𓇨](𓇨)  
+[[𓇨]]  
 [[𓂋]] 𐌰𐌺𐍂𐌰𐌽 аргуц ɑrɡučʰ ⇔ acorn, [[corn]] കുരു kuɾu  ⇔ seed  
 [[𓂋]] 𐀨-𐀏	ra-ka	ῥάξ rhṓx racēmus ῥάματα rhámata “bunch of grapes”  
 [[𓂋]] 𐀨𐀏	raka ῥάξ rhṓx Sanskrit रजनी rajanī, “grape, lac”, Persian رز (raz, “vine”) rrush (“grape”)  

@@ -1,4 +1,4 @@
-see [gir](gir) [gene](gene) [con](CON) [goto](goto)  
+see [[gir]] [[gene]] [[con]] [[goto]]  
 𒁺 ĝen gehen  
 𒁺 RE₆ regen regeln [[𓂾]] rekeln  
 

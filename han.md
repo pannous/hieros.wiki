@@ -1,7 +1,7 @@
 Han Man Ghat [[PIE]] [[ethnonyms]]!  
 Hand Manu  
 [[𓂝]] [[𓂣]] ÷ [[𓂧]]  
-[𓅴](𓅴) [[𓅱]] Huhn Mwn  
+[[𓅴]] [[𓅱]] Huhn Mwn  
 Hüne vs Männer vs Teutons (giants/people/titans)  
 Hungar = Magyar vs Thraker  
 Hun vs Mongol [[⻢]][[𓃗]]  

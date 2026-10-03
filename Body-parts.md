@@ -237,7 +237,7 @@ Hand:Cover  𓂧 vs 𓃆 𓊏 𓊪 𓇹
 
 𒌈𒇲 hip-LA₂ λουρί lōrum lace leash lead λῶρος lôros “umbilical cord”  
 
-[𓄒](𓄒)  
+[[𓄒]]  
 
 𒄿𒋢  iᵃsu •joshua  
 𒄿𒋢  jaws, tree  

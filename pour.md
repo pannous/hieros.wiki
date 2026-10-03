@@ -1,10 +1,10 @@
 𓀆  
-[𓀆](𓀆)  
-[𓃂](𓃂) [pour](pour)  
+[[𓀆]]  
+[[𓃂]] [[pour]]  
 [[𓏁]] 𒡳
 [[𓏂]] pour libation
 
-[𓇅](𓇅) papyr  
+[[𓇅]] papyr  
 [[𒀫]] būru [[𒀬]] pour   𓃂  
 [[𒀫]] būru [[𒀬]] prayer 𓀆  
 [[𒁍]] púʳ pull ⇔ [[pour]]  
@@ -26,7 +26,7 @@
 [[𓇲]] باران bârân [[pour]]on [[bu]].rain [[bach]][[rhein]] Bahrain : Waters  
 [[𓇲]] ਬਾਰਸ਼ bāraś   [[pour]]os @ boreal? beriesel?  
 
-vs [schütt](schütt)en  
+vs [[schütt]]en  
 
 𒌤 #šapāku separate pour  
 

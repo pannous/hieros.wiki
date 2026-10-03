@@ -1,7 +1,7 @@
 𒍣  
 [[𓍿]]  
-[𓊃](𓊃)  
-[𓍔](𓍔)  
+[[𓊃]]  
+[[𓍔]]  
 [[𓍼]]  
 [[𒍥]] ZID seed, flour  
 [[𒍣]]	ZI zoo 𒍤 cypres grass  

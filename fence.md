@@ -1,4 +1,4 @@
-[𓊏](𓊏)  
+[[𓊏]]  
 
 𒊺 še < dix 10 in 𒆠𒊺𒅕 ki.δe.er גידר gidér [[guard]] [[fence]]  
 

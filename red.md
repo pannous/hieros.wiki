@@ -1,4 +1,4 @@
-Red [colors](colors)  
+Red [[colors]]  
 
 𓂋 red = mouth @ Russian  
 𓂋 ratio 𒊑𒋗 	rešu [[head]]  
@@ -41,7 +41,7 @@ KÙ.GI  ḪUŠ.A    rosen-gold
 𓍿𓅓𓋴𓏞 ∼ χρῶμα khrôma “(chrome) color” ⇔ chromatics  
 𓍿𓋴𓏞 Tjemes [[decan]]  
 𓂧 𓇋 𓏇 𓋳 | red linen | •χειρόιμιˢ  crimson  
-𓎡 𓄿 𓅷 𓏤 𓆰 𓏤𓏤𓏤 Carthamos Ketsch-Emmer √kirsch cherry vs karun=[green](green) 𓎡𓄿∼chroma/chlora  
+𓎡 𓄿 𓅷 𓏤 𓆰 𓏤𓏤𓏤 Carthamos Ketsch-Emmer √kirsch cherry vs karun=[[green]] 𓎡𓄿∼chroma/chlora  
 
 𓍿 𓅓 𓋴 𓏞 ∼ crimson ≈ 𒄭𒈨𒁕 	he-me-da hemeda purple  
 
@@ -91,7 +91,7 @@ Kinaḫḫu "red-purple" see [[phoenix]]
 𒄭𒈨𒁕 (ḫe-me-da /ḫemeda/) pink, purple ⇔ adam  
 𒄭𒄭 ḪE.ḪE **blood**  
 
-[𓂋](𓂋)  [[ma]]rub₆ = rot (ruby⇔red)  
+[[𓂋]]  [[ma]]rub₆ = rot (ruby⇔red)  
 [[𒌙]]   murub₆ mouth / middle  
 [[𒌙]]   ma.utu mouth / middle  (𒌓𒆦 utu [[gunu]])  
 
@@ -101,7 +101,7 @@ The following signs where consistently painted red:
 𓂝 dan 丹 tan tain dar der(red) [[𓂞]] 𐎏𐎗𐎓 ḏrʿ ذِرَاع ḏirāʿ ذراع durāʿ دراع drāʿ  
 𓂧 dar der(red) ^^  
 𓂧 'chir kir 🔴 🍎 🍒 🌸 vs 𓐍 kara/gry  
-𓇳 red sun-rad 🔴 vs 🌞 [𓇳](𓇳)SáRa/sary@Turk,Ural,Sem > žǎlt > geld  
+𓇳 red sun-rad 🔴 vs 🌞 [[𓇳]]SáRa/sary@Turk,Ural,Sem > žǎlt > geld  
 𓃓 taurind (red) vs 𓄛𓄜?  
 𓆱 ast ∼ 赤 aka®  
 𓆱 ast ∼ ocker ocre  
@@ -116,8 +116,8 @@ The following signs where consistently painted red:
 lolo le'lun লাল lal red vs lemon  
 𓂋 rot core-mouth CRMTH ^^ vs  
 𓎡 𓏏 𓏏 cootie=louse Kitt-Laus Rote-Färber-Laus  
-[𓆙](𓆙) KAR™ 𓎡 𓄿 𓂓 𓏤 𓆙 worm qurd キキㇼ ҡорт (qort) (kikir) krimb   ትል (təl) +++  
-[𓆙](𓆙) curve ⇔ [cover](cover) krumm [kirmis](red) 🔴 carnelian chrimson  
+[[𓆙]] KAR™ 𓎡 𓄿 𓂓 𓏤 𓆙 worm qurd キキㇼ ҡорт (qort) (kikir) krimb   ትል (təl) +++  
+[[𓆙]] curve ⇔ [[cover]] krumm [kirmis](red) 🔴 carnelian chrimson  
 
 𓐍 charamde chromet KMT 'ballque' green/gray/blue/black  
 𓃀 b'n ∼ brown punic@FIN pink body red⇔regel 𓃀 𓄟 meso brown animals  
@@ -130,7 +130,7 @@ lolo le'lun লাল lal red vs lemon
 
 𓏏 𓅓 𓋴 𓏞 𓏜 red ∼ #tmsa तांबडा tāmbḍā ⇔ אָדוֹם adom 𓋴𓏞 > 丹 dan1 tan tin Ton taint > ແດງ dǣng  
 𓏏 𓅓 𓋴 𓏞 𓏜 red *tyrmis* > qırmızı, kirmiz > kirsch,cherries ⇔ 𓌙 tan 𓍘 tyr Troy?  
-𓏏 𓅓 𓎛 𓌆 [Libyans](Libyans) ⇔ .T.M.Hr aDaMaH? TiMoor? @ Mali<Moor < 𓅓𓎛 < Miger > Niger Damascus ?  
+𓏏 𓅓 𓎛 𓌆 [[Libyans]] ⇔ .T.M.Hr aDaMaH? TiMoor? @ Mali<Moor < 𓅓𓎛 < Miger > Niger Damascus ?  
 𓍿 𓅓 𓎛 𓌙 𓀀||Libyan| ⇔ Timber, Timbuktu ⵜⵏⴱⴾⵜⵓ, ⵜⵉⵏⴱⵓⴽⵜⵓ bâkhtàr باختر = Sun-Set vs 旦 dan4 = dawn  
 𓍿𓅓𓋴𓏞 ∼ crimson kırmızı クリムゾン 🔴⚫  
 

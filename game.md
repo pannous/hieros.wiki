@@ -1,6 +1,6 @@
-# game  
+# game
 
-𒄾 ≈ [𓏠](𓏠)  gammon  
+𒄾 ≈ [[𓏠]]  gammon  
 
 
 

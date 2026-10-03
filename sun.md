@@ -34,7 +34,7 @@
 🌕 𒌗 סהרא sahrā ⲟⲟϩ ( [[ⲟ]] ⲟ=𐤏=ס=σ s!)    "moon"  
 
 𒌓 UTᵒⁿ 𓇋 𓏏 𓈖 𓇳 υθν θυν > [[sun]]  
-𒌓 UTᵒⁿ 𓇋 𓏏 𓈖 𓇳 Aten > •atno > anno 𓆳 aŋŋanɪ 𒈬𒀭𒈾 年 𑀜 𓆳 נג 𜎝	𜎜 [[𒀭]] [𓇼](𓇼) ⇔ [[ante]]  
+𒌓 UTᵒⁿ 𓇋 𓏏 𓈖 𓇳 Aten > •atno > anno 𓆳 aŋŋanɪ 𒈬𒀭𒈾 年 𑀜 𓆳 נג 𜎝	𜎜 [[𒀭]] [[𓇼]] ⇔ [[ante]]  
 𒌓 UTU® 𓇋 𓏏 𓆵 𓇳 iteration 𓆳 𓆴 𓆵 𓆶 [[season]]  
 
 𓏏 •setting 󴃯 sun 𓇶 /  
@@ -292,8 +292,8 @@ Sirius, Great Dog, Greek Σεῖριος Seirios "glowing, burning"
 世  shì  zooⁿ life/age/generation/era/world/lifetime  
 生 shēng 𓋹  
 晒	shai4   shine@sun : to sun  
-阳	ßyang2 sun > 荫	ßyin4 [shade](shade)  
-伞	san3	shun sun : shade [3](3)  
+阳	ßyang2 sun > 荫	ßyin4 [[shade]]  
+伞	san3	shun sun : shade [[3]]  
 者       sir 者 sara士日  
 
 𓈍 corona crown  

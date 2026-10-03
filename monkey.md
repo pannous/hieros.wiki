@@ -1,4 +1,4 @@
-[𓃸](𓃸) [[𓃷]] [[𓃻]]  
+[[𓃸]] [[𓃷]] [[𓃻]]  
 E32	𓃷	monkey  𓂝 𓂝 𓈖 𓂝 𓃷 monu µⲉⲛ 𓎡 𓇋 𓇋 𓃷 key  
 E33	𓃸	ape 𓎼 𓇋 𓆑 gibbon gaboon  
 E35	𓃻   baboon 𓃀 𓈖 𓏏 𓏮 𓃻  
@@ -9,17 +9,17 @@ monkey vs frog 󳕊 󳕋 󳕌 󳕍 󳕎
 𓂝 𓂝 𓈖 𓂝 𓃷 aana "monkey" ⲉⲛ @ Coptic  
 𓂝 𓂝 𓈖 𓂝 𓃷 ᵐaana [[manu]] monu @ Asturian  
 
-# monkey  
+# monkey
 𓂝 𓂝 𓈖 𓂝 𓃷 ᵐaana monu 𓎡 𓇋 𓇋 𓃷 ky monu.ky monkey  
 𓂝 𓂝 𓈖 𓂝 𓃷 ميمون meymōn(key)   {𓂝∼man}  
 
-# baboon bonobo  
+# baboon bonobo
 𓃀 𓈖 𓏏 𓏮 𓃻 | two baboons (which greet the morning sun) |  
 𓂝 𓂝 𓈖 𓂝 𓃷 oono bonobo  'b' via 𓃷 ape or [[duplication]]  
 𓂝 𓂝 𓈖 𓂝 𓃷 baboon حِبْن ḥibn, “monkey” ⇔ bab 𓉔 𓏏 𓏲 𓄛 pitʰēkos < 𓃀 𓈖 𓏏 𓏮 𓃻  
 
 ⇔ Gibbon حِبْن ḥibn, “monkey” ⇔ Chimpanzoo𓄛  
-# gibbon gaboon ᵍape ᵍAffeʳ  
+# gibbon gaboon ᵍape ᵍAffeʳ
 𓎡 𓇋 𓇋 𓃷	key कपि kapi کپی kapi կապիկ kapik 𒌋𒅗𒆪𒁉 ukubi ugubi #uqūpu  
 𓎡 𓇋 𓇋 𓃷  కపి kapi குரங்கு kuraṅku ಕೋಡಂಗಿ kōḍaṅgi కోఁతి kōnti కోతి kōti @ Dravidian  
 𓎡 𓇋 𓇋 𓃷  kōti, krōti ⇔ kera, cewe kerek, ketek  @ Malay ⇔ to steal  

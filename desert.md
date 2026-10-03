@@ -1,4 +1,4 @@
-[𓈉](𓈉)  
+[[𓈉]]  
 
 𓂧 𓏏 𓅟 𓈉 | the Red Land, desert |  
 

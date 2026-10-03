@@ -49,7 +49,7 @@ scrape > [[carve]] Kerbe PIE √gerbʰ- ⇔ [[craft]] engrave
 
 ⇔ grab  
 
-[𓈉](𓈉) Шkара KORShān 𐎅𐎗𐎒̌𐎐 hršn "mountain" 山Ш  
+[[𓈉]] Шkара KORShān 𐎅𐎗𐎒̌𐎐 hršn "mountain" 山Ш  
 𓈉 𓏏 𓏤 Karst  
 
 ⇔ [[curve]]  

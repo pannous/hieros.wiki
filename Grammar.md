@@ -31,7 +31,7 @@ Todo suffixes 𓅱𓏏𓏪 -ness -[[mes]] -[[tum]] -[[tion]] -ter [[𓏛]]
 
 Some authors, notoriously James P. Allen, project 'a few' more grammatical categories on the very limited set of suffixes, but the set given above covers approximately >95% of all sentences.  
 
-To get a feeling for the grammatical flow try an excerp of the [Tale of the shipwrecked Sailor](Tale of the shipwrecked Sailor)  
+To get a feeling for the grammatical flow try an excerp of the [[Tale of the shipwrecked Sailor]]  
 
 Is important to remember that alignments between ancient Egyptian and Semitic languages do not contradict alignments between ancient Egyptian and European languages, since both may share common roots or were subject to incensive [contact](theory). 
 

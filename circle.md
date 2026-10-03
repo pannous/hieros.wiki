@@ -247,7 +247,7 @@ circolo (it) m, cerchio
 𓎛 crātis “wickerwork”.  
 
 completly eroded letter:  
-curl > [𓏲](𓏲) wrl > wr > w [𓍢](𓍢) > و w/v/u > vowel e  
+curl > [[𓏲]] wrl > wr > w [[𓍢]] > و w/v/u > vowel e  
 
 
 # [[churn]]
@@ -470,8 +470,8 @@ kucke [[𓏖]] [[𓏗]] look
 
 [[𓌇]][[𓌈]]  ᶜERZ ARZ < quartz  
 
-[𓋪](𓋪)  στρογγύλος 𓈙𓈖[[𓍶]] strongúlos (round)  
-[𓋪](𓋪)  զնգալ   zŋkʰɑl 𓈙𓈖𓍶 Senkel > ci[r](rn)cle RING  
+[[𓋪]]  στρογγύλος 𓈙𓈖[[𓍶]] strongúlos (round)  
+[[𓋪]]  զնգալ   zŋkʰɑl 𓈙𓈖𓍶 Senkel > ci[r](rn)cle RING  
 [[𓍶]] SchnUr/Schnörkel 𓍲𓈖𓏌𓅱𓍶  
 [[𓍶]] 𓍲𓈖𓏌𓅱𓍶 שnur > [[ա]]նուր anur  
 [[𒉭]] RÍN ring/egg shape  
@@ -493,7 +493,7 @@ charm 𓋴𓂋𓆑𓊮 warm ⇔ worm < Gewürm GVR.ma ⇔ therma
 акəтаӷь ɑkʼətʼɑʁʲ  
 კვერცხი kˀvɛrčʰxi  
 
-ყელი    qˀɛli   Kehle < Gurgel 𓐍𓐍𓄈 (cylinder)  
+ყელი    qˀɛli   Kehle < Gurgel [[𓐍]]𓄈 (cylinder)  
 
 𓐍 𓆼 𓄿 𓎸 𓏤 | bowl | Krug?  
 𓐍 𓆼 𓄿 𓎸 𓏤 | bowl | caraffe? √𓐍 circle  

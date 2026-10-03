@@ -15,7 +15,7 @@ for(f of files){
  text=text.replace(/~/g,"∼")
  text=text.replace(/^  $/g,"")
  text=text.replace(/-⇨/g,"-->") // fix back
-	text=text.replace(/\[\[([^\]]+?)\]\]/g,"[$1]($1)")  // no textile links :(
+	text=text.replace(/\[\[([^\]]+?)\]\]/g,"[[$1]]")  // no textile links :(
 	text=text.replace(/\s*\~\s*/g," ~ ")  // no ~strikethroughs!~
 	for(g of docs)
 		text=text.replace(new RegEx("\\("+g+"\\)","gi"),"("+g+")") //?

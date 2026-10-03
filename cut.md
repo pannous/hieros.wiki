@@ -55,7 +55,7 @@ CNIT 𒃰 cut Schneider 𒃱	kinda	barber, hairdresser #gallābu 𒅅 GAL = 𓌳
 
 𓄿 𓋴 𓐍 𓌴 | sickle | aˡSichel a sickle ⇔  
 𓄿 𓋴 𓐍 𓌴 | sickle | [[scar]]ᵃˡ чарла čarla  
-𓄿 𓋴 𓐍 𓌴 | sickle | [[scrape]ᵃˡ серп סערפּ срьпъ srĭpŭ  δρεπάνι दरांती ⇔ sterben  [𓌛](𓌛) chopper ⇔ scope  
+𓄿 𓋴 𓐍 𓌴 | sickle | [[scrape]ᵃˡ серп סערפּ срьпъ srĭpŭ  δρεπάνι दरांती ⇔ sterben  [[𓌛]] chopper ⇔ scope  
 𓄿 𓋴 𓐍 𓌴 | sickle | ᵃˡ[[skin]] чин čin  
 
 𒋳 sub₆ chop  
@@ -147,7 +147,7 @@ over a thousand words with √CUT root, with sub-clusters in all [[Eurasian]] la
 
 Cut < Ge[[teil]]t? Çatalhöyük = geteilter Hügel  
 
-CUT [𓌪](𓌪) 𓐍𓏏𓏏 pluck, cut  
+CUT [[𓌪]] 𓐍𓏏𓏏 pluck, cut  
 
 𒋻 kud ≈ cut, decret, …  𒀫𒋻  amar-kud "castrated"  
 
@@ -221,7 +221,7 @@ karsti
 
 CNT schneid shinel  
 SCHOPF 𓁸 vs SCHER/sHAIR  
-CUT [𓌪](𓌪) vs [[𓎡]] CUP  
+CUT [[𓌪]] vs [[𓎡]] CUP  
 
 SUBFAMILIE  
 CUT ⇨ CUTE(short,small)  

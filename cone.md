@@ -1,6 +1,6 @@
 Strong PIE [[root]] for … cone𓎀 ∼ can[[𓎶]][[𓎸]]/ton[[𓈄]]/tent𓎆/dent𓎭/dorn𓇮Δ 榫sǔn ≠ stone 𓊌⽯  
 [[𓎀]] [[con]]vergence  
-[𓎷](𓎷)  
+[[𓎷]]  
 𓎀𓎆𓎭 cuneiform  
 [[𓈞]][[𓈟]]女 cunnu / gyne  
 𓎡 𓈖 𓋴 𓄹||pubic region?|cunnus (cunt) 𒊩 𓋴 𓊪 𓏏 𓂏  

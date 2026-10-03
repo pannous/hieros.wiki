@@ -30,7 +30,7 @@ young and old
 # [[gero]] ⇔ [[great]]
 γηραιός gero кәрі kärı ծեր cer garry карт qart qa-ra@Elamite ⇔  كَبير kabīr  
 Hoch an Jahren : كَبِير اَلسِّنّ kabīr as-sinn  
-𓈖𓐍𓐍 | old | ngũru √kũrũ kulukulu @ Bantu  
+𓈖[[𓐍]] | old | ngũru √kũrũ kulukulu @ Bantu  
 
 # gealtert 𒃲 GAL.TUM
 قَدِيم qadīm "old"  

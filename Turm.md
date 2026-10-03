@@ -1,8 +1,8 @@
 [[𓏏]]  
-[𓊓](𓊓)  
+[[𓊓]]  
 [[𓍔]]  
 
-# Turm  
+# Turm
 𒁴𒈬 	tim-mu •TURM  
 𒁴𒌅 	dim-tu tower ☑  
 

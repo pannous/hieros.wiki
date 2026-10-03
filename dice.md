@@ -1,4 +1,4 @@
-# dictum  
+# dictum
 𒅗𒂵	dug₄-ga	duga	command	, talk 	#qibītu gebiete Gebot  
 
 𓆓 𓂧    𒂊 ᵈīkum “dyke, ditch”  
@@ -11,7 +11,7 @@
 
 𐎰𐎠𐎫𐎡𐎹 θātiy said declare(d)  
 
-# directions  
+# directions
 𒁲𒊑𒁕;𒋾𒊑𒁕;𒋼𒊑𒋫	di-ri-da;ti-riᶜda;te-riᶜta 	dirida	directions, (divine) instruction, order			#têrtu  
 
 𒁕𒀊𒁀𒆪 da-ab-ba-ku 𓆓𓃀𓂧 δabaku > speak 𓆓𓂧 davk talk  
@@ -25,7 +25,7 @@
 𓆓 𓂧 𒅅𒋫𒁉 iq-ta-bi quoth  
 
 𓆓 𓂧 θātiy (old persian)  
-𓆓 𓂧 diδe 𓆗𓆗 **dice** decir dictate justice  𓂧𓇓𓅱𓀁 call (to) : √dicer tratschen [𓆄](𓆄)𓆄𓆗𓆗  
+𓆓 𓂧 diδe 𓆗𓆗 **dice** decir dictate justice  𓂧𓇓𓅱𓀁 call (to) : √dicer tratschen [[𓆄]]𓆄𓆗𓆗  
 𓆓 𓂧 дийца    dɪɪ̆t͡sə  
 𓆓 𓂧 [[Ha]][dith](https://en.wikipedia.org/wiki/Hadith)  
 
@@ -66,7 +66,7 @@ QUOTH < [[𒅗]][[𒆤]] kiti <
 [𒆠𒁉𒋾](kur) qí-bi-ti **Gebot** 𐌲𐌰𐌱𐌰𐌹𐌳 !!!  
 𒆠𒉈𒈠 qí-bí-ma [quoth](chat)  
 
-# Dictum 𓂧 𓏏 𓏜 ditum [[ma]]dita :  
+# Dictum 𓂧 𓏏 𓏜 ditum [[ma]]dita :
 𓌃 𓂧 𓏏 𓏜  MATTER  
 𓌃 𓂧 𓏏 𓏜 | matter, affair |  
 𓌃 𓂧 𓏏 𓈓 | 𐌼𐌰𐌸𐌻𐌴𐌹𐌽 “speech,discourse” | [[mouth]]eln mauscheln  masln ⇔ [quasseln](chat)  
@@ -112,7 +112,7 @@ ge'fasel: φασί ⇔ pthisi= ∼ phrase
 
 𓋴 𓆓 𐌿𐍃𐍃𐌹𐌲𐌲𐍅𐌰𐌽 𓆓  𐍃𐌰𐌲𐌲𐍅𐍃 Singen ∼ Schlangen!  
 
-𓆓𓂧𓈖[𓆑](𓆑) schnacken, schNattern vs talk [𓅭](𓅭)  
+𓆓𓂧𓈖[[𓆑]] schnacken, schNattern vs talk [[𓅭]]  
 ⲁϫⲟ          viper  
 ⲁϫⲟ[⳼](𓏭)    say (ϫⲟ⳼)  turu,tell@ Elamite  
 

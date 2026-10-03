@@ -87,7 +87,7 @@ Linear-B
 𐀞 pa' fēil 非 𐀸 vn 𐀺 > vir "male" person  
 𐘂 PA male පුරුෂ puruṣa පිරිමි pirimi (IE Sinhalese) ผู้ pûu pria > vir > hero > *uros@Ural > úr > е р er արու aru ἄρσην ársēn  
 Micro ornament vi 𓇌 in hieratic ligatures  
-* similar to 𐀞 «pa» in Linear B: 𐀡𐀰𐂓ka[𓊖](𓊖)po[𓊪](𓊪) male 𒉺/π/bi/pe[𓂸](𓂸)  
+* similar to 𐀞 «pa» in Linear B: 𐀡𐀰𐂓ka[[𓊖]]po[[𓊪]] male 𒉺/π/bi/pe[[𓂸]]  
 * similar to 𐘠 ∼ v «femme» in Linear B: 𐂆𐂈𐂊  soft m/v/u/o/w/f 𐁄 DWO  
 
 𐰼 r² "male" @ Old Turk 𐀪 ri:man 	| 𐂀 vir:man  

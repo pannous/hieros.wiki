@@ -11,7 +11,7 @@
 
 𒄑𒐈 ĝeš Geschlecht 𒄑𒐈𒆕	ĝeš₃du₃	copulate  
 
-[𓂹](𓂹) ასო aso Ständer 󳢈 󳢉 󳡫 󳟼 󳟽 󳟾 󳟿 󳛦 󳛧 󳛨 󳛩  
+[[𓂹]] ასო aso Ständer 󳢈 󳢉 󳡫 󳟼 󳟽 󳟾 󳟿 󳛦 󳛧 󳛨 󳛩  
 [[𓁤]]  
 
 𒇷𒄫𒌅 	li-piš-tu le “Pisser” penis  

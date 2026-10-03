@@ -1,4 +1,4 @@
-[𓄽](𓄽)  
+[[𓄽]]  
 
 [[scheide]]n [[schütt]] shed shit scheiss schiess schied schuss shot 𓄝 [[sit]] [[steh]]  
 

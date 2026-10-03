@@ -39,7 +39,7 @@
 
 
 1. koura+le  
-2. [𓅫](𓅫) CvrL  ⇔ quirlig  
+2. [[𓅫]] CvrL  ⇔ quirlig  
 𐀒 𐀷 ko-wa korfa (>koure, kore) young woman, girl ⇔ kurwa : whore  
 
 5008 ταλιθά Aram. little girl  
@@ -49,7 +49,7 @@
 pedo ⇔ pedagoge  π[[DUMU]]  
 
 ⲡⲁⲣⲑⲉⲛⲟⲥ 	 🇬🇷 f. virgin, maiden, girl  
-ⲃⲱⲕⲓ ↔  ⲃⲱⲕ 	 servant girl ⇔ wor[kar](kar) buckeln  
+ⲃⲱⲕⲓ ↔  ⲃⲱⲕ 	 servant girl ⇔ wor[[kar]] buckeln  
 
 Kerl vs Girl  
 𓅱;feminine; female counterpart of the KA 𓂓  

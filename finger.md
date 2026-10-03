@@ -1,4 +1,4 @@
-[𓂷](𓂷)  
+[[𓂷]]  
 [[𓂭]]
 𒌋𒁀𒉡   u-ba-ŋu a finger 𒌋 #ubānu •bvañu  
 

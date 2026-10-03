@@ -1,4 +1,4 @@
-see [reverse](reverse)d  
+see [[reverse]]d  
 
 Todo merge :  
 [[RTL]] [[right-to-left]] [[mirrored]]  

@@ -9,7 +9,7 @@ First city after the flood (Nippur), maybe most important Sumerian city.
 
 The names of the next Early dynastic nine kings of Kish preceding Etana are all Akkadian words for animals, e.g. Zuqaqip "**scorpion**"  
 
-Court cyrus [𓀬](𓀬) [[𓊖]] 𒆠 KI® Kish [[cosmos]] [[𓎟]]  
+Court cyrus [[𓀬]] [[𓊖]] 𒆠 KI® Kish [[cosmos]] [[𓎟]]  
 
 
 [Kish civilization](https://en.wikipedia.org/wiki/Kish_civilization) (old theory discarded)  

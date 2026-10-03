@@ -1,5 +1,5 @@
 √[[stand]]  
-[𓆖](𓆖) steady  
+[[𓆖]] steady  
 𓆓 𓏏 𓇾 𓇳 𓏭 | daily, every day | quotidien ⇔ [[total]] [[dura]]  
 𓆓 𓏏 𓇾 | eternity, for ever|  static [stasis](stand)  
 𓆓 𓂧 𓊽 | stable, enduring|stetig  

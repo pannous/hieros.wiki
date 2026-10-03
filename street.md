@@ -2,7 +2,7 @@ MURGU [[𒈱]][[𒋞]] ⇔ मार्ग mārga (road) [[march]] ⇔ Meer?
 
 MA.EGIR [[𒈱]] 길 gil ڕێگە rêge орук oruk < سڑک saṛak [[street]]  
 
-[[𓈘]] = [[ma]]roadan [𓐝](𓐝) 𓂝 𓏏 𓈖 𓌙 [𓈐](𓈐) 𓂻  
+[[𓈘]] = [[ma]]roadan [[𓐝]] 𓂝 𓏏 𓈖 𓌙 [[𓈐]] 𓂻  
 𓈘 𓏤 𓊢 𓂝 𓏏 𓉐| mastaba / murod staette  
 
 𓌻 𓂋 𓂋 𓏏 𓉕 𓉐||street, avenue (of statues)|maur-road++ ⇔ मार्ग mārga marode > 馬路 ma.lu™ [[mall]]  

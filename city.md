@@ -1,4 +1,4 @@
-[𓊖](𓊖) [[𒆠]] enclave quarters  
+[[𓊖]] [[𒆠]] enclave quarters  
 [[𓊕]] town 𐍄𐌿𐌻𐌲𐌹𐌸𐌰 tulgiþa ma[[don]] [[[medina]]  
 [[𓈇]] tawi ظوحي tawahi  
 [[𓊨]] [[𒌷]]  𓊨 𓏏 station  

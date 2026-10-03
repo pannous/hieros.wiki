@@ -1,4 +1,4 @@
-# *Dyēus*  
+# *Dyēus*
 [Dyēus](https://en.wikipedia.org/wiki/*Dy%C4%93us) Important [[God]] of [[PIE]] cultures  
 
 "daylight-sky-god"  
@@ -19,39 +19,39 @@ deity
 𒀭𒀀𒉣𒈾 ᵈAnunnaki 𒁕𒉡𒁲𒉈 da-nuna-ke4-ne 𒁕𒉣𒈾 da-nun-na 𒁕𒉡 da-nuna Deon  
 𒀭𒀀𒉣𒈾 ≈ "offspring of An" 𓀔 𓈖 𓈖 "princely offspring"  
 
-# dayⁿ  
+# dayⁿ
 [[Day]]ⁿ personification of the day  
 տիւ tiw "bright day"  
 天	 tiān 𐀪 don  
 Dies, goddess of the day ⇔ Greek Hemera  
 
-# dawn  
+# dawn
 𓈍 [[Dawn]] din ("break of the day")  
 𓆓𓇳𓈖 = 旦 dàn dawn Tan@Turk 𒀭 DINGIR  
-[𓇼](𓇼) #DWA Doan ∼ Stern Stunden Duan 𓇽	Du’ort	Dort  
+[[𓇼]] #DWA Doan ∼ Stern Stunden Duan 𓇽	Du’ort	Dort  
 𓏏 𓇼 𓄿 𓇳 |dawn, morning| DAWN!  旦 dàn  ⇔ 𒀭 DINGIR  
 𓇼 𓄿 𓇳 djournéra ≈ Dorn ≈ dawn  𓆓 𓂝 𓈖  / 𓂝 𓈖 𓆓  𓇳 𓇯  𓈌  
 𒌓𒉌 UTU.NI  to dawn; to do something at daybreak  
 𒌓𒁺 DU (sun)dawn  
 𓏏 𓋁 𓏮 | sunrise | dawn day طوغمه doğma طوغ doğ- “to be born” + مه -ma 𒌉 DUMU ≈ doğmak Tag ⇔ [[do]] beget  
 
-# dais  
+# dais
 𓍿 𓈖 𓏏 𓏏 𓊍 | dais | *deywṓs* 𓊨 [[seat]] of the Gods  
 
-# devine  
+# devine
 𒀭 DINGIR  
 *diwyós* ("divine")  
 
-# πTah Ptah Pater  
+# πTah Ptah Pater
 𓊪 𓏏 𓇯 𓀭 Petrus > weather दिवि ftvi > [[ि]] divi [[deus]] taivas 𓇯 𓏏 𓊪 тӳпе “sky” father  
 𓊪 𓏏 𓇯 𓀭 ⇔ [[bright]]  
 
-# Sun  
+# Sun
 Tīyat- ("Sun, day")  
 [[Sun]] •Theon "eye of the sky"  
 𓁹 𓁺 𓁻 𓁼 𓂀 𓂁 𓂂 𓂃 𓂄 𓂆 𓂇 𓂅  
 
-# shine  
+# shine
 *di* or dei- "to shine, be bright"  
 𒌓 dag₂	𒌓𒌓 dadag	 "bright" ⇔ day  
 dyumán- 'heavenly, shining, radiant'  
@@ -63,10 +63,10 @@ dyumán- 'heavenly, shining, radiant'
 sumunar!  
 चन्द्र candra  
 
-# ᵀHorus 𓅃 < 𓅂  
+# ᵀHorus 𓅃 < 𓅂
 οὐράνιος ouránios "heavenly"  
 
-# Thor  
+# Thor
 田	tián 田儿	tiár ⇔ 𜏏 𜏧	𜏂 tar [[kar]]  
 
 # Sky  
@@ -81,10 +81,10 @@ Skimmel shimmer Himmel سَمَاوِيّ samāwiyy
 天	 tiān 𐀪 don  
 ზეციური zeciuri ?  
 
-# tears  
+# tears
 Deus' [[Rain]] fertilizes consort [[Mother]] [[Earth]]  
 
-# trinity / dual  
+# trinity / dual
 𓊹𓊹𓊹 gods  
 𐀳𐀃 te-o [[god]]  
 𓈋 dual 𓏏𓏏 ?  

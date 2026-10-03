@@ -335,14 +335,14 @@ tin < ⲑⲣⲁⲛ ≈ tu₃.urudᵒⁿ ≈
 
 𒀭𒈾 ⇔ dēnārius dinar dēnī (“ten each”) ?  
 
-[[𓈕]] [cone](cone) [tin](tin) [𓆩](𓆩)  
+[[𓈕]] [[cone]] [[tin]] [[𓆩]]  
 [[𓈕]] #tsa *tza* *ts* tsc sc  
 
 Thankfully these metals are also linked to the symbols [[𓏣]]∼[[𓋹]] and [[𒋾]] since ancient times.  
 
-𒁷 TIN < ⲑⲣⲁⲛ stern:σίτερος:stanna [Ištar](Isis) [𓊨](𓊨)[𓏣](𓏣)  < ♀[𓋹](𓋹) Θankh > Zink > אָנְכָא ānḵā नाग 𒀭𒈾 anaku > nāgá [𓊖](𓊖) [[nagar]]  
+𒁷 TIN < ⲑⲣⲁⲛ stern:σίτερος:stanna [Ištar](Isis) [[𓊨]][[𓏣]]  < ♀[[𓋹]] Θankh > Zink > אָנְכָא ānḵā नाग 𒀭𒈾 anaku > nāgá [[𓊖]] [[nagar]]  
 
-𒁷 TIN [𓍿](𓍿) [CON](CON)  
+𒁷 TIN [[𓍿]] [[CON]]  
 
 # tainted vs pure
 𒃩 DAN₃ clean [[pure]]  
@@ -381,7 +381,7 @@ W6  𓎵   vessel      metal vessel
 
 Metals are part of a syllable carousel, revolving around roots for 'shine':  
 
-[𓋞](𓋞) Nobel 𒀭𒀝 Nabu  
+[[𓋞]] Nobel 𒀭𒀝 Nabu  
 𓋞 Kyros [[𒆬]][[𒄀]] KU₃.GI  
 𓐍𓋴𓋞  χρύσεος gold chryso christ:shine  
 𓌈𓋞𓈓  ἄργυρος silver a-kyros => argent (money)  

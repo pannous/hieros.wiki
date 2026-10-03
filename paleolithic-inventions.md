@@ -1,4 +1,4 @@
-[inventions](inventions) [wikipedia](https://en.wikipedia.org/wiki/Timeline_of_historic_inventions)  
+[[inventions]] [wikipedia](https://en.wikipedia.org/wiki/Timeline_of_historic_inventions)  
 
 https://en.wikipedia.org/wiki/Timeline_of_historic_inventions  
 
@@ -270,7 +270,7 @@ Early Signs of both before Gobekli Tepe: Stone circles as foundation/tent-poles?
 Three different house architectures developing in [[https://en.wikipedia.org/wiki/%C3%87ay%C3%B6n%C3%BC]]  
 Initially Round houses the south Levante, square in the North  
 
-Hütte [Hut](Hut) comes from Hide!  
+Hütte [[Hut]] comes from Hide!  
 
 [Mesolithic Egypt](https://en.wikipedia.org/wiki/Prehistoric_Egypt#Mesolithic)  
 

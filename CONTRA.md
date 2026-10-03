@@ -82,4 +82,4 @@ EG||meaning|note
 
 
 𓂜 νέμω nehmen=geben in PIE  
-[𓇋](𓇋)𓐝[𓅓](𓅓)[𓂝](𓂝) (imperative) give!  
+[[𓇋]]𓐝[[𓅓]][[𓂝]] (imperative) give!  

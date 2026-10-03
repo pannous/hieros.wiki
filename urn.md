@@ -1,4 +1,4 @@
-[𓏌](𓏌) #nur •urn  
+[[𓏌]] #nur •urn  
 [[𐃫]]	LB*212* URN 𓏋  
 
 𒂊𒊑𒉌 e-ri-ni •iron copper, bronze  

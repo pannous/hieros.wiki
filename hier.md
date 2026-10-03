@@ -8,7 +8,7 @@ todo : merge hier hiero
 𓎡 𓎛 𓎡 𓎛 𓀘||become old|ger-gero hier-hier / cheiro=need a hand?  
 𓎡 𓎛 𓎡 𓎛 𓀘||become old| γεραιός geraiós greisen ἀρχαῖος arkhaîos archaic  
 
-[𓇒](𓇒)  
+[[𓇒]]  
 
 𓇋𓄿𓂋𓅱𓆰𓆰𓆰 [[Aaru]]  
 Hieru Salem[[𓆰]]𓆰𓆰  

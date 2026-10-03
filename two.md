@@ -1,5 +1,5 @@
-[𓏮](𓏮) two [[2]]  
-[𓈇](𓈇) tawi  
+[[𓏮]] two [[2]]  
+[[𓈇]] tawi  
 [[𓌟]] toe  
 [[𓈋]] dual  
 [[𓂓]] [[𓃒]] Taur vs Karbull  

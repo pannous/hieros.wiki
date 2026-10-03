@@ -1,6 +1,6 @@
 [[𓇳]] ray > ⲣⲁⲥϯ morrow  
 [[𓇶]] rains rana@Hausa  
-[𓁿](𓁿) Träne 3  
+[[𓁿]] Träne 3  
 𓌳 𓄿 𓄫 𓏏 𓅱 𓏛 𓏥 | rays (of light) | nahr™ нур nur نۇر nur (Arab/Turk/Albanian)⇔ sinar  
 𓌳 𓄿 𓄫 𓏏 𓅱 𓏛 𓏥 | rays (of light) | light ⇔ лъч lǎč лоуча luča  
 𓌳 𓄿 𓄫 𓏏 𓅱 𓏛 𓏥 | rays (of light) | ⲁⲕⲧⲏⲛ ↔ ⲁⲕⲧⲓⲥ 	ⲁⲕⲧⲏⲣ  	 ray ↔ actor ↔ akhen action! arktis?  

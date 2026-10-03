@@ -1,4 +1,4 @@
-[𓊕](𓊕)  
+[[𓊕]]  
 
 𒅁 •BR barley ᵇURAŠ/ᵇURTA ear of barley 𓇋 𓏏 𓇠 / 𓇡 𓇣 / 𓌽 𓌾 𓌿 / 𓃀 𓂧 𓏏 𓇣  
 

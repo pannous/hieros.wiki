@@ -1,4 +1,4 @@
-[Cosmos](cosmos)  
+[[Cosmos]]  
 [[sky]], [[heaven]] 𓊪 𓏏 𓇯 𓀭  <> [[feather]]
 Petrus = St. Peter  
 𓊪 𓏏 𓇯 𓀭  sky [[father]] 𓇋 𓏏 𓆑 𓀀  
@@ -24,7 +24,7 @@ Petrus = St. Peter
 pótis “master” պետ pet بد  
    lord, master  
 
-WÀN 卍 网 wǎng ⇔ 凤 Fèng Phoenix 𓅂 Fang 凡 fán 盘 pán = all ⇔ [Peter](Peter) 𓊹  
+WÀN 卍 网 wǎng ⇔ 凤 Fèng Phoenix 𓅂 Fang 凡 fán 盘 pán = all ⇔ [[Peter]] 𓊹  
 
 
 Hospital = Haus Peter @Hun  

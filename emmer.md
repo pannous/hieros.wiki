@@ -1,4 +1,4 @@
-[𓇣](𓇣)  
+[[𓇣]]  
 
 𓅓 𓂝  𓌨  𓂋  𓉐 | granary | ամբար ambar-grain  
 

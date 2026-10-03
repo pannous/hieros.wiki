@@ -1,5 +1,5 @@
-See  [Mergar](Mergar)/Mehrghar for Harappan civilization  
-compare [Oxus](Oxus) Civilization and [china](china)  
+See  [[Mergar]]/Mehrghar for Harappan civilization  
+compare [[Oxus]] Civilization and [[china]]  
 
 In India there are still Malay language groups!  
 These must either be the true indigenous or the very first wave of wailers and sailors 8000-5000 BC  

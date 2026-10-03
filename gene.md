@@ -1,4 +1,4 @@
-see [con](CON) [and](and) [add](add) creation genesis root and [PIE](PIE) for gene haplogroups.  
+see [[con]] [[and]] [[add]] creation genesis root and [[PIE]] for gene haplogroups.  
 
 Gene > Sein 𒄀;𒄀𒈾;𒄀𒅔;𒍻𒂗;𒁺 gin "Sein"  
 
@@ -46,7 +46,7 @@ Genie 'Venus' Gvyn Queen Gyne:
 娼	3578	chang1	GENIE	prostitute  
 辰	7	chen	chén	morning		gen ian chen ♀sankt	𓋹	辱,農, 長 (镸) cháng = lang	thần/thìn  
 
-4239	埂	geng3		[channel](channel) for irrigation  
+4239	埂	geng3		[[channel]] for irrigation  
 
 𓏠 𓈖 𓃒 ≈ 󱁕 ≈ 𜑊 ⇔  𒉒 ᵍNINDA breed bull √[[gene]]  
 
@@ -56,7 +56,7 @@ Genie 'Venus' Gvyn Queen Gyne:
 
 ⲍⲉⲛⲏⲥ genos, race  
 
-# Δίη Dirne Din Jeanne  
+# Δίη Dirne Din Jeanne
 dju-wa-e diva 𐌃𐌄𐌝𐌅𐌀𐌝 deívaí Δίϝια Δίια Δία Δί Δίη diwia "goddess (of city)"  
 
 كَانَ kāna *kawan-* “to be or exist in a place”  
@@ -65,14 +65,14 @@ ma + causative + gene
 𒈦𒃷 mas-gan2 masgan "building" ⇔ mosque  
 𒈦𒃷 mas-gan2 مَبْنَى mabnā ⇔ ماڑی máří  
 
-# jeune  
+# jeune
 𒌉𒁹	genna	small; (young) child	jeunne		#şehru;šerru  
 𒌉𒌉𒍝𒍝𒄩	zizna	zizna	early childhood; creation; shape, appearance, structure; womb	𓆣 ?		#binītu;šassūru;şehrūtu  
 
 
-# genitals  
+# genitals
 𒄑𒐈 ĝeš Geschlecht 𒄑𒐈𒆕	ĝeš₃du₃	copulate  
-[𓂹](𓂹) ასო aso Ständer 󳢈 󳢉 󳡫 󳟼 󳟽 󳟾 󳟿 󳛦 󳛧 󳛨 󳛩  [[𓁤]]  
+[[𓂹]] ასო aso Ständer 󳢈 󳢉 󳡫 󳟼 󳟽 󳟾 󳟿 󳛦 󳛧 󳛨 󳛩  [[𓁤]]  
 other:  
 𓌢 ძმა ʒma Scham 𒉓 šàm 𒉚	sam₂  ⇔  
 𒋢𒊒 su-ru сарпай sarpai zar @ Kurdish "vulva female genitals" ⇔ 𓅭𓇳 ϣⲉⲣⲓ šeri ϣⲉⲉⲣⲉ soeure  

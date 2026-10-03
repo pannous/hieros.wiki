@@ -41,7 +41,7 @@ ponder in 𔑂 penta 5 𔐨 𓂬
 
 sanamoq  
 
-# tell zähl  
+# tell zähl
 𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 Zahl ציילן tseyln [[Teil]] թիւ tʿiw  tell თვლა tvla тоолох toolox [[count]] ( L reading )  
 
 𒌋𒌆𒌅 	tul-tu √tilt ትል təl دُودَة dūda “worm”          ⇔ tell  
@@ -57,7 +57,7 @@ sanamoq
 𒆪𒄯𒊒 	ku-mur-ru [[que]]+more  
 𒆪𒄯𒊒 	addition  
 
-[numbers](Numbers)  
+[[numbers]]  
 
 𒍦  
 
@@ -74,7 +74,7 @@ count ⇔ korb 𓇥 󳽚 󳽛 󳽜 󳽝 󳽞 󳽟 󳽠 󳽡 󳽢 󳽣 󳽤 󳽥 
 𓂧 𓈖 𓇋 𓏏 𓐡 | basket | δyn > cynt ≈ count കുട്ട kuṭṭa  
 𓂧 𓈖 𓇋 𓏏 𓐡 | basket | δynbit! > себет sebet سېۋەت sëwet < sepet سبد sabad [[sambet]]  
 
-# Deben  
+# Deben
 𓄲 𓈖 𓊌 | weight (of about 13.6 grammes), weight (of balance) | Ben 1ˢᵗ (copper) deben  
 𓄷 𓈖 𓊌 | weight (of about 27 grammes), weight (of balance) | (gold) Deben™ •di²ben  
 𓂧 𓈖 𓊃 𓊌 | heaviness | density +++ ⇔ 𓃀𓍢…  وزن vazn  
@@ -88,7 +88,7 @@ count ⇔ korb 𓇥 󳽚 󳽛 󳽜 󳽝 󳽞 󳽟 󳽠 󳽡 󳽢 󳽣 󳽤 󳽥 
 
 𜐌 ≈  [[𓋭]] ≈ [[𓊃]] in  𜐌𜏐𜎅 zemt "compt, lord" 𓊃 𓇋 𓀀 •zemate  
 
-# Ziffern sophie  
+# Ziffern sophie
 𓋴 𓃀 𓄿 𓎢 𓇼 | teach, instruct | #sbꜣ | סָפַר sāpar "to count, tell"; Akk. šapāru "to send (a message)"; Ar. سَبَّرَsabbara  
 
 
@@ -106,7 +106,7 @@ count ⇔ korb 𓇥 󳽚 󳽛 󳽜 󳽝 󳽞 󳽟 󳽠 󳽡 󳽢 󳽣 󳽤 󳽥 
 𒌉𒐈𒀀𒀭 3 children  
 𒌉𒎌 children  
 
-# Fractions  
+# Fractions
 Fractions are formed with the phrase  
 𒅆 ...N...𒅅 igi-N-g̃al2 : "one-Nth";  
 where 𒅅 g̃al2 may be omitted. "One-half", however, is 𒋗𒊒𒀀 šu-ru-a, later 𒋗𒊑𒀀 šu-ri-a. Another way of expressing fractions was originally limited to weight measures, specifically fractions of the mina (𒈠𒈾 ma-na): 𒑚 šuššana "one-third" (literarlly "two-sixths"), 𒑛 šanabi "two-thirds" (the former two words are of Akkadian origins), 𒑜 gig̃usila or 𒇲𒌋𒂆 la2 gig̃4 u "five-sixths" (literally "ten shekels split off (from the mina)" or "(a mina) minus ten shekels", respectively), 𒂆 gig̃4 "one-sixtieth", lit. "a shekel" (since a shekel is one-sixtieth of a mina). Smaller fractions are formed by combining these: e.g. one-fifth is 𒌋𒁹𒁹𒂆 "12×1/60 = 1/5", and two-fifths are 𒑚𒇹𒂆 "1/3 + (4 × 1/60) = 5/15 + 1/15 = 6/15 = 2/5".[248]  

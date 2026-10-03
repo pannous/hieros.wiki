@@ -1,8 +1,8 @@
 ¦ [[𓄙]]  
 
-Todo: merge [[RTL]] [[right-to-left]] [[mirrored]] rotated [reverse](reverse)d  
+Todo: merge [[RTL]] [[right-to-left]] [[mirrored]] rotated [[reverse]]d  
 
-[Wanderwords](wanderwords) and Kulturwords often exhibit extended matches with permuted consonants.  
+[[Wanderwords]] and Kulturwords often exhibit extended matches with permuted consonants.  
 While permutations themselves can simply be genetic mutations of words, something deeper seems to go on.  
  One reason for perfectly reversed orthography might be that during the foundation period of writing the reading order of phrases and compound signs was not set in stone. Between cultures there might have been confusion between left to right and [right to left](right-to-left) readings.  
 
@@ -66,7 +66,7 @@ MAŠ2	𒈧 Dam+mas maš𒈦 Dammwild [[deer]]
 One example c-n-b | b-n-g in  
 
 𓆰 cannabis κάνναβος 𒋆𒄣𒌦𒈾𒁍 qunnapu ܩܢܦܐ qnpʾ قِنَّب qinnab կանեփ kanepʿ kenevir  
-भाङ्ग (bhāṅga) بنگ (bang), the "[reversed](reversed)" forms of it (due to a taboo)  
+भाङ्ग (bhāṅga) بنگ (bang), the "[[reversed]]" forms of it (due to a taboo)  
 
 https://en.m.wiktionary.org/wiki/κάνναβις#Ancient_Greek  
 
@@ -136,11 +136,11 @@ Many words are cognate if they are read right to left
 
 In a time when reading order was not settled these variants might have arisen via errors 'lost in translation', puns, consonant permutations or (less likely) : coincidence.  
 
-According to Wikipedia Some [reverse](reverse)d forms may have arisen from taboos  
+According to Wikipedia Some [[reverse]]d forms may have arisen from taboos  
 
-[mirror](mirror) 𓌴 𓁹 𓄿 𓅱 𓁷 𓏤 𓈔  
-[mirror](mirror) 𓋹 𓏤 𓈔  ⲓⲁⲗ  
-[mirrored](mirrored)  
+[[mirror]] 𓌴 𓁹 𓄿 𓅱 𓁷 𓏤 𓈔  
+[[mirror]] 𓋹 𓏤 𓈔  ⲓⲁⲗ  
+[[mirrored]]  
 resemble 𓈖 𓁷 𓂋 near ⲓⲁⲗ mirror  
 
 𓏇|𒁲|equal|𒁲 sá@Sumer gleich g'equal g'like  𓏇𓏏𓏲𓏛𓀀 hamtag@Pers  𒃮 si-sá:right?  [Sem g-l-b = catch<grab]  
@@ -168,14 +168,14 @@ maybe also see
 𓂋 𓈖 𓂢||shoulder, arm, uprights (of ladder), side|AR+M  
 
 
-Meso/semi misma/[similar](similar)  
+Meso/semi misma/[[similar]]  
 𒈦 maš vs 𒈨 MES Meso: Half 𒈦 Akk. mišlu = middle 𒈦 ša/mas=semi mirrored  
 
 Human race 𐀪 人 ris 𓂋𓍿𓏏𓀀𓏥 = 𐩹𐩫𐩧 [ḏkr](https://en.wiktionary.org/wiki/Reconstruction:Proto-Semitic/%C3%B0ikar-) 𒍑  
 
   shield  𓇋 𓎡 𓅓 𓄛  
 ⲑⲁⲣⲙⲓ     f. leathern shield  
-𓄛Ther+𓅓M+𓎡+I = ⲑⲁⲣⲙⲓ   [wrong-way](wrong-way) [mirrored](mirrored)  
+𓄛Ther+𓅓M+𓎡+I = ⲑⲁⲣⲙⲓ   [[wrong-way]] [[mirrored]]  
 cuirass (der Kürass = Brustharnisch ⲑⲁⲣⲙⲓ ∼ tharnisch :)))  
 
 имѧ  NAME!  jméno  

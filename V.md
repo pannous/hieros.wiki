@@ -9,7 +9,7 @@
 [[𒈨]] we  
 [[𐎺]]  VA /u/  
 
-[𓐃](𓐃)  
+[[𓐃]]  
 e < و vowel < whirl < •ghvrl < curl  
 
 𐋊  CARIAN LETTER MB MV! 𓅓 (owl) [[ambi]]valent hieratic forms similar  

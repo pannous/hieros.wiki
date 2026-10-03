@@ -1,12 +1,12 @@
-𓆩 [shell](shell) shelter shield [shoulder](https://en.wiktionary.org/wiki/shoulder#English) [Good Linguistics](Good Linguistics)  
+𓆩 [[shell]] shelter shield [shoulder](https://en.wiktionary.org/wiki/shoulder#English) [[Good Linguistics]]  
 
 scales@scallop ⇔ 𓄋 1. open 2. devide vs *(s)kelH  
 
 |glyph|meaning|note|  
 |---------|-------|----|  
-𓊪 𓈎 𓏏 𓂂|shell|shell (of turtle, of [skull](skull))  
+𓊪 𓈎 𓏏 𓂂|shell|shell (of turtle, of [[skull]])  
 𓊪 𓈎 𓏏 𓂂|shell|bokrá@Nepal petxina pˀatˀyan@ARM parsteha@HITTI blaosc  
-𓊪 𓈎 𓏏 𓂂|shell|贝壳 bèiké 𓈎.𓊪 car.pa>… !! खोल kuori [cowry](cowry)! kónxa pū  
+𓊪 𓈎 𓏏 𓂂|shell|贝壳 bèiké 𓈎.𓊪 car.pa>… !! खोल kuori [[cowry]]! kónxa pū  
 𓊪 𓈎 𓏏 𓂂|shell|па́шка (cara)páška па́нцыр páncyr panssari karp∼𓈎𓊪 kilpi  
 𓊪 𓈎 𓏏 𓂂|shell|skull:penglog@Welsh puŋkluw bræg(en)panne pūniu por'cek bü 'esür  
 𓊪 𓈎 𓇋 𓇋 𓏏 𓊌|potsherd|∼ 𓊪𓏏.𓈎𓇋𓇋𓏏 ++ 𓊪=pad ☑ padellàs  
@@ -23,7 +23,7 @@ sea-shell  𓇋 𓈖 𓂋 𓊌 𓈖 𓂋 𓏤 𓈗
 pet𓈖ra = stone!  𓇋 𓈖 𓂋 𓊌  
 very old or corrupted arabian loanword  
 petra ⇔ vednar:) => even more corrupted: ⲱⲛⲓ  
-ϩⲓⲱⲛⲓ 	 throw stone, [stone](stone)  
+ϩⲓⲱⲛⲓ 	 throw stone, [[stone]]  
 
 Sometimes wiktionary fails miserably too,  
 connecting  
@@ -43,7 +43,7 @@ from σκέλλω (skéllō, “dry, dry up, make dry, parch”,
 from Proto-Indo-European *(s)kelh₁- “to parch, wither”;  
 compare Greek **σκληρός** "hard". !!!  
 
-*MarSchel/MurSchel ⇨ MuSchel anyone? ⇔ morsch : reiben Marsch ⇔ Mare mahlen (steine) ! [coral](coral)  
+*MarSchel/MurSchel ⇨ MuSchel anyone? ⇔ morsch : reiben Marsch ⇔ Mare mahlen (steine) ! [[coral]]  
 MuSchel ⇦ µshell / shell.ma ⇦ shell  
 MuCels myKe'ⲥ ⲙⲓⲁⲕⲏⲥ ??  
 ϫⲉⲗⲕⲏⲥ ↔ ϫⲉⲗⲕⲉⲥ 	 bugs  
@@ -53,7 +53,7 @@ MuCels myKe'ⲥ ⲙⲓⲁⲕⲏⲥ ??
 
 ⲙⲓⲁⲕⲏⲥ 	 	pl. shells, pearl-shells   MUSCHEL  
 
-# [Cowry](cowry)  
+# [[Cowry]]
 CORI < pũ.car / car.pu = (s)kal skull / shell ⇔ cranial koncha Geröll  
 
 Albanian: guaskë (sq) f  

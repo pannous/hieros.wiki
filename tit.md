@@ -5,7 +5,7 @@
 𓏏 tell ≈ #tulû 𓏏𓏏 [[tit]] (bosom)  
 𐇖 ti @ phaistos  
 
-[𓆴](𓆴) Zeit at [[𒌓]] ... a.d.  
+[[𓆴]] Zeit at [[𒌓]] ... a.d.  
 [[𒃮]] ≠ 𒂃  TUḪ, DU₈ (𐎔𒊺 DUDŠE ) tits 𓏏𓏏  
 𒂃 ≈ 𒌅𒇻 tulu 𒅕𒌅 ᵇir-ˢtu breast 𒌅 ⇔ 𒌉 DUMU  
 𒋼𒂊𒋫𒀭 te-e-ta-an Titten (vulgar) tits  
@@ -22,7 +22,7 @@
 
 vs  ممه mame @ mum,mammals  
 
-# 𒌓 tit : Zeit (time)  
+# 𒌓 tit : Zeit (time)
 𓏏 𓄿 𓄿 𓏏 𓏯 𓇳 ta'at 𒌓 tit Zeit "this time" ⇔ 𓄿 horus hour hawk  
 
 𓎟𓆴 πάντοτε always, at all times ⇔ [[total]]  

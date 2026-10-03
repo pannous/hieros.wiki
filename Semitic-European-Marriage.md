@@ -15,7 +15,7 @@ Is there any evidence? If the influence is as big as stated than it should be ev
 
 For some time there has been an agreement that there was a Sprachbund(marriage of tongues) between Akkadian(semitic) and Sumerian.  
 
-We suggest a Sprachbund between old Semitic and European languages, not just through loan words, but even down to the [Grammar](Grammar).  
+We suggest a Sprachbund between old Semitic and European languages, not just through loan words, but even down to the [[Grammar]].  
 
 𓂜𓈖 N.n egyptian for no, none, null, nein, nada, not, ...  
 
@@ -36,4 +36,4 @@ It gives us the Semitic negations 𒌑𒌌 UL and LA 𒆷 (¬) in one coherent p
 
 If you think the whole thing should be called off right now please explain in the [discussion](https://github.com/pannous/hieros/issues/3)  
 
-If you crave for more gifts of this kind please follow down the [rabbit hole](rabbit hole)(Home)  
+If you crave for more gifts of this kind please follow down the [[rabbit hole]](Home)  

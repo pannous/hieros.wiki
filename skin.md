@@ -6,7 +6,7 @@
 
 [[𒋢]]  
 
-[𓄛](𓄛)  
+[[𓄛]]  
 
 # le der
 𓂧𓂋𓄛 derma- der@Wolof "skin" <> le'der leather

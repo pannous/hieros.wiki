@@ -36,9 +36,9 @@ Quoth:
     «If all these and many other resemblances that might be adduced do not prove the common origin of Aryan and Ugrian, and if we assume that the Ugrians borrowed not only a great part of their vocabulary, but also many of their derivative syllables, together with at least the personal endings of their verbs from Aryan, then the whole fabric of comparative philology falls to the ground, and we are no longer justified in inferring from the similarity of the inflections in Greek, Latin, and Sanskrit that these languages have a common origin.»  
 
 
-This page picks up on main evidence in including [Egyptian](Grammar), [[Turk]], [[Uralic]] and [Kartvelian](Kartvelian) to be part of a bigger **Eurasian** language family.  
+This page picks up on main evidence in including [Egyptian](Grammar), [[Turk]], [[Uralic]] and [[Kartvelian]] to be part of a bigger **Eurasian** language family.  
 
- [Dravidian](Dravidian) languages also seem to be distantly related, even [Khmer](Khmer). The whole concept of purely genealogical development of languages becomes questionable once one analyses Creole languages which share equal traits of both parental languages not just in vocabulary but also in grammar. Linguists cling to the idea of monoparental language development similar to how racists cling to paternal Y-Haplogroups in the light of whole genome admixture.  
+ [[Dravidian]] languages also seem to be distantly related, even [[Khmer]]. The whole concept of purely genealogical development of languages becomes questionable once one analyses Creole languages which share equal traits of both parental languages not just in vocabulary but also in grammar. Linguists cling to the idea of monoparental language development similar to how racists cling to paternal Y-Haplogroups in the light of whole genome admixture.  
 
 The strongest evidence of some kind of common heritage, relationship, intense contact, sprachbund or hegemony is found in [[Pronouns]] and grammatical features. These features are often super regional with patches extending language barriers being of special interest.  
 

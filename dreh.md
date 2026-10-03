@@ -1,6 +1,6 @@
 # dreh ⇔ [[drive]]
 [[𓍍]] drill  
-[𓈅](𓈅)  
+[[𓈅]]  
 [[𓈄]] [[turn]]  #trn tongue of land ⇔ trenn ⇔  [[terrain]] 𓇾  
 [[𓈄]] 𓃀 | turn (to) | [[wend]]en  
 [[𓎙]] 𓏤 𓆱 | spool, reel | √dreh? √circ √rad?  

@@ -116,26 +116,26 @@ Meter Maß ⇦ ܡܛܪܐ meṭrā מָטָר matár مطر mwater Wasser [[𓇲]]
 Maß ⇔ амзыз   ɑmzɨz       მიზეზი  mizɛzi (reason)  
 Meter [[𓍰]]𓏏 measure مؤسسة ! 𓌓𓏏𓏤 Maß 𓏠𓈖𓏴𓏌 [[Menge]] [[𓍅]] 𓍆 (Vollmaß) 𓎔𓏛𓅓 corn-measure 𓋾𓈎𓏏𓌽 = 𓌿  
 Maß 𓅓𓂝𓆼𓄿𓏏𓌙𓌙𓍝 balance Mathat ⇔ ⲙⲁϣⲓ muwazana  
-Mother [𓅐](𓅐)  
+Mother [[𓅐]]  
 Mati [[𒆤]][[𒋾]] ∼ 𐎫𒋾 Truth ⇔ Mata 𐎶𐎠𐎫𐎠  
-[Master](Master)  
+[[Master]]  
 Martha  
-[uma](ma)[Order](Order)  
+[uma](ma)[[Order]]  
 Arta  
 Rta  & truth  
-Right [𓁦](𓁦)  
+Right [[𓁦]]  
 Raha, Rex  
 real  
 𓌴𓐙𓂝𓏜  
-[𓌳](𓌳) 𓏥 𓀀 Seer  
-𓅨 𓂋 [𓌕](𓌕) 𓏌 𓅱 𓏪 𓀀||master physician|  
+[[𓌳]] 𓏥 𓀀 Seer  
+𓅨 𓂋 [[𓌕]] 𓏌 𓅱 𓏪 𓀀||master physician|  
 𓅨 𓂋 𓌳 𓏥 𓀀||Greatest of Seers  
-𓆓 𓅓 [𓋬](𓋬) 𓂧 𓏛  unite (lands), join (someone) << [Zusammen](Zusammen)  
+𓆓 𓅓 [[𓋬]] 𓂧 𓏛  unite (lands), join (someone) << [[Zusammen]]  
 
 ![](https://i.redd.it/4y2drhjkqfk61.jpg)  
 Maat ⇔ [[machete]] ⇔ Macht  
 
-𓊹 [𓍛](𓍛) 𓆄||Prophet of Maat| ⇔ Hermes?  
+𓊹 [[𓍛]] 𓆄||Prophet of Maat| ⇔ Hermes?  
 
 
 #math ⇔ [[ma]].TRUTH  
@@ -166,7 +166,7 @@ maat music mystic?
 
 ⲙⲏⲓ •ה•mony Harmony ⇔ munter?  
 
-Amore 𓌹[𓌸](𓌸)[𓌻](𓌻)𓂋 ?  
+Amore 𓌹[[𓌸]][[𓌻]]𓂋 ?  
 
 Wahrheit ⇔ worthy(ness)  
 

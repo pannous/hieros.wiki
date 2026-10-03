@@ -11,7 +11,7 @@
 
 𓂧 𓉔 𓈖 𓏏 𓁶 𓊌 | mountain | ḏḥnt dsenit cenith Turk. şyñ "summit" shan
 
-[mount](mount)  
+[[mount]]  
 
 [[KUR]] gairi “[[mountain]]”  
 

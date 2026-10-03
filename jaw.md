@@ -1,4 +1,4 @@
-[𓄒](𓄒)  
+[[𓄒]]  
 
 𒄿𒋢 	iᵃsu •joshua  
 𒄿𒋢 	jaws, tree  

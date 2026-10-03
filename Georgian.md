@@ -187,7 +187,7 @@ There is not a strong connection between Georgian and Egyptian, almost less than
 𓐍 𓈖 𓂧 𓌻 | ROUND | *kround > Kranz krenn krumm/rund  წრიული c̣riuli cruinn خِڕ xirr گرد gerd 근 geun …
 𓐍 𓈖 𓌰 𓅓 𓋴 𓁒 𓀀 | friend | con-amiga 𓌰 𓅓 𓋴 mögen,amur მეგობარ megobar ընկեր ənker [amicare](amur)
 𓐍 𓊃 𓏮 𓆰 | bribe | cash kyšis@Lithuan կաշառք kašaṙkʿ  ঘুষ ghuṣ ++++ ქრთამი krtami карын karın Gras=Geld 
-𓐍 𓊪 𓂧 𓅱 𓄹 𓏥 | buttocks | <> 𓐍𓐍 🌎🌎 🌕🌕 “monde” ⲙⲁⲛϩⲉⲙⲥⲓ manhemsi მუნდი mundi mông  “mount” - [[both]]
+𓐍 𓊪 𓂧 𓅱 𓄹 𓏥 | buttocks | <> [[𓐍]] 🌎🌎 🌕🌕 “monde” ⲙⲁⲛϩⲉⲙⲥⲓ manhemsi მუნდი mundi mông  “mount” - [[both]]
 𓎡 𓎛 𓄿 𓏐  | a meal | √cook carne comida ჭამა č̣ama 餐 cān
 𓇋 𓌳 𓂝 𓅓 𓉐 | tent | #jmꜥm@Jemen > Tamtor তম্বু tombu tent tendō = carpa კარავი ḳaravi
 𓃀 𓅱 𓏏 𓆜 𓏥 | ⇔ butt   | the butt ⲧⲉⲃⲧ tebt tepi@Brazil (Macro-Jê) თევზი tevzi ⇔ tadpole  

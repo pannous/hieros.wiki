@@ -1,1 +1,1 @@
-[𓊖](𓊖)  ma.orten = madina  
+[[𓊖]]  ma.orten = madina  

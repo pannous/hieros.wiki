@@ -1,4 +1,4 @@
-[𓉻](𓉻)  
+[[𓉻]]  
 [[𓂧]] 𒛷 DA
 [[𓂞]] da ⇔ [[dom]] [[𓂟]] ϯⲙ (give) [[don]] 𒛸 DA 𒛹 DA 𒛻 DAM ?
 [[𒁕]] DAᵘ Daumen Dauer 𒛶 DA
@@ -14,4 +14,4 @@
 d- 𐀅 da 𐀆 de 𐀇 di 𐀈 do 𐀉 du  
 
 
-大太头東 tai tall dari door tree tokyo east-turk-[kur](kur)  
+大太头東 tai tall dari door tree tokyo east-turk-[[kur]]  

@@ -1,4 +1,4 @@
-[𓋺](𓋺)  
+[[𓋺]]  
 
 𒆳𒁕𒆪	šad-da-ku šadaku schattig shade, shadow  @ Elamite  
 

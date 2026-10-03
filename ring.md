@@ -2,10 +2,10 @@ see
 [[𒄯]] ḪARᶥⁿ hring "ring" רינג 
 [[𓐍]] [[circle]] cearcall [[kur]] cringe 고리 gori  kör karika gyűrű évgyűrű चक्र cakra "ring" 𓏘 𓂋 𓂋 𓏏 𓋪
 [[𓍰]] [[𓍲]] cycle κύκλος kúklos kiarkyl
-[𓋪](𓋪) Kreis kroužek "ring"
+[[𓋪]] Kreis kroužek "ring"
 [[𓍶]] 𓍲 𓈖 𓏌 𓍶 #semiriᵑ [[𒄯]]  
 [[𓍶]] orb uruᵇ iru 𒅕𒊒 <> omega rabu
-[𓋹](𓋹) ⲱⲛϧ ˢōnx ⲱⲛϩ ˢōnḫ sank™  
+[[𓋹]] ⲱⲛϧ ˢōnx ⲱⲛϩ ˢōnḫ sank™  
 [[𒉭]] RÍN ring/egg shape  
 𒄒 ᵍhul₃ गोला golā collier  რგოლი rgoli 
 [[𒄯]]	harᶥⁿ ≈ 𒄒 hul₃ᶥⁿ 𒅆𒌨𒇻 ḫul-lu ḫullu ϩⲁⲗⲁⲕ халка́ halká छल्ला challāᶜ collier  кальцо́ kalʹcó колелце́ kolelcé

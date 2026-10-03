@@ -2,7 +2,7 @@
 
 𒉻 PAD ≈ 𒃻 ≈ 𓆰 [[phyto]]  
 
-𐦈 PAD [𓊪](𓊪) a [Wanderword](Wanderword)  
+𐦈 PAD [[𓊪]] a [[Wanderword]]  
 
 [[𓃀]] pod  
 [[𒁁]] BÀD blood  

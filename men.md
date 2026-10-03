@@ -1,4 +1,4 @@
-[𓏠](𓏠) Gamen [[Ge]]-[Menge](Menge) [[Numbers]]  
+[[𓏠]] Gamen [[Ge]]-[[Menge]] [[Numbers]]  
 
 𓏠 𓈖 𓃒  ≈ 󱁕 𔒁 𔑾 miⁿ  
 
@@ -25,7 +25,7 @@
 
 [[𓅱]] [[𓀀]] mon mine mein  
 
-[𓋉](𓋉) 𓊃 sym+[[mend]] = zusammen  
+[[𓋉]] 𓊃 sym+[[mend]] = zusammen  
 
 [[𒃞]] MEN •gmen g+m+en  
 
@@ -38,7 +38,7 @@
 𒈨𒁲𒇻 	me-de-lu  
 𒈨𒁲𒇻 	bar, bolt  
 
-# [[manner]]  
+# [[manner]]
 
 𒁍𒉡 	bu-nu | appearance, face | φαινό in phenomena φαινόμενον phenomenon  
 

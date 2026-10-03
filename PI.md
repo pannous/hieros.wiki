@@ -1,6 +1,6 @@
 [[𒉿]] PI  ≠ PA [[𒉺]]  
 𒉿 𒑊𒈨 𒋰𒁹𒀸 𒉺  
-[𓇤](𓇤) pile  
+[[𓇤]] pile  
 [[𓉺]] pillar pipe  
 [[𓉥]] 𓊁 palace [[bau]]  
 

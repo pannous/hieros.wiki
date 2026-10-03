@@ -3,7 +3,7 @@
 there may have been a philosophical and linguistical dispute of how to count, starting from zero or starting from one.  
 this problem arises when the learning the alphabet the days of the week, month and year and mathematics.  
 
-𓈒[[𓏸]][𓆇](𓆇)𓇳 solo 🌤 0 vs 1 🌘mono, 🌕single, 🌒lonely: being one vs having no-one  
+𓈒[[𓏸]][[𓆇]]𓇳 solo 🌤 0 vs 1 🌘mono, 🌕single, 🌒lonely: being one vs having no-one  
 
 this may or may not have resulted in cross identification of adjacent numbers:  
 

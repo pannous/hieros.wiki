@@ -55,7 +55,7 @@ kikki galirra 'mistress of heaven' @ Elam
 
 # zwein
 Venus binary double star ( morning and evening star )  
-[[𓋹]] [𓋹](𓋹) ⲱⲛϧ ˢōnx ⲱⲛϩ ˢōnḫ [[sank]]™ < •zwank < •çphnk [[ⲱ]]  
+[[𓋹]] [[𓋹]] ⲱⲛϧ ˢōnx ⲱⲛϩ ˢōnḫ [[sank]]™ < •zwank < •çphnk [[ⲱ]]  
 
 
 
@@ -137,7 +137,7 @@ Four [[side]]s or aspects of Venus:
 
 Cow/Bull of heaven connection speculative  
 
-♀[𓋹](𓋹)  
+♀[[𓋹]]  
 
 𓃀 𓈖 𓏏 𓏮 [[𓃻]] | two baboons (which greet the morning sun) | ⇔ Venus  
 
@@ -180,7 +180,7 @@ Hesperides = Nymphs = Atlantides
 
 𒀭𒁀𒌑 •ᵈba-u₂ Bau (healing and fertility goddess, daughter of Anu, wife of Ning̃irsuk)  
 
-伯 bó boss ⇔ ᵇhuáng 皇 ≈ fēng 蜂 [𓆤](𓆤) 𓆥 king / queen bees  
+伯 bó boss ⇔ ᵇhuáng 皇 ≈ fēng 蜂 [[𓆤]] 𓆥 king / queen bees  
 
 皖 wǎn    bright; bright star •[[Venus]] Anhui  
 

@@ -1,5 +1,5 @@
 [[𓂜]]  
-[𓏳](𓏳)  
+[[𓏳]]  
 
 𒌑𒌌 u-ul ūl u-, wa- @ Hurrian  
 𒌌𒇻 	ul-lu  negative answer, refusal, that  

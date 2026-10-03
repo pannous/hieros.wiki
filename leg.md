@@ -1,5 +1,5 @@
 𓃀 𓂾
-[[𓃀]] [𓄗](𓄗) 𔒗 li₃/lìᵍ •leg 𔒖 LIₓ 𓄙 RE 𓏯  
+[[𓃀]] [[𓄗]] 𔒗 li₃/lìᵍ •leg 𔒖 LIₓ 𓄙 RE 𓏯  
 𓂾 ∼ 𓋴𓃀𓏘 šepíqa ϣⲟⲡ spike  
 𓂾 ∼ 𓋴[[𓃀]]𓏘 sċanca shank > ankle  
 𓂾 ∼ 𓋴[[𓃀]]𓏘 sċanca shank < टङ्क ṭaṅka  

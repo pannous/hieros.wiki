@@ -2,7 +2,7 @@
 
 𓄲 𓄳 𓄴 𓄵 𓄶 𓄷 [[pan]]/[[par]]ᵗ/[[band]] ⇔ 𓏲 𓍢 𓍬 wr/wn/wnd  
 
-[𓊹](𓊹) Bander > [banner](https://en.m.wiktionary.org/wiki/banner) 中 ≈ 阝𠂤 ⻕!? ( four pennants )  
+[[𓊹]] Bander > [banner](https://en.m.wiktionary.org/wiki/banner) 中 ≈ 阝𠂤 ⻕!? ( four pennants )  
 
 pan 蟠  coil; curl
 band  

@@ -13,7 +13,7 @@ It's like saying that He=God therefore Heracles must mean 'God' + r-c-l (whateve
 
 A [[paradoxon]] of genetics called the extended Charlemagne Paradoxon is that after a couple thousand years all humans are genetically related, which might correlate with some linguistic drift or flow.  
 
-𓇋 𓄿 𓅱 𓀀 𓏪 vi.air.on > Hiero = Old < [gero](gero)  
+𓇋 𓄿 𓅱 𓀀 𓏪 vi.air.on > Hiero = Old < [[gero]]  
 
 Erde ⇔ ard@Semitic 𐌰𐌹𐍂𐌸𐌰 airþa [[𓇯]]𓏏 garden E'den 𓁷𓂋𓏏𓇯  
 Germanic and Semitic words are surprisingly similar. Maybe a loanword?  
@@ -31,4 +31,4 @@ The list of corresponding words is [significant](http://hieros.pannous.com/)
 https://github.com/pannous/hieros/blob/master/dicts/swadesh/SEMITIC.tsv  
 
 
-[Jakobiner](Jakobiner)  
+[[Jakobiner]]  

@@ -28,7 +28,7 @@
 𓂧 𓇋 𓇋 𓏏 𓇇 | papyrus plant| δeit ⇔ text ?  
 𓂧 𓇋 𓇋 𓏏 𓇇 | papyrus plant| ϫⲟⲟⲩϥ čoourift  
 𓂧 𓇋 𓇋 𓏏 𓇇 | papyrus plant| chrid™ > scrit schrift [[script]] ⇔ write [[𓏟]]  
-𓂧 𓇋 𓇋 𓏏 𓇇 | papyrus plant| chrid™ > reed [𓇅](𓇅) [[3]]  
+𓂧 𓇋 𓇋 𓏏 𓇇 | papyrus plant| chrid™ > reed [[𓇅]] [[3]]  
 𓂧 𓇋 𓇋 𓏏 𓇇 | papyrus plant| ≠ deed (sic) dates dict [[dice]]  
 
 
@@ -40,12 +40,12 @@
 𓏛 𓏏 𓏤  | papyrus roll | reed read rotulāre > roll ⇔ scrit ?  
 𓁹 𓏛 𓏏 𓏤 | read a book aloud | iri.der reader  
 𓄞 𓂧 𓀁   read, read aloud, recite | (re)der, (re)cite > read ⇔ rota roll 𓏛 𓏏 𓏤  
-𓂧 𓇋 𓇋 𓏏 𓇇 | papyrus plant| chrid™ > reed [𓇅](𓇅) [[3]]  
+𓂧 𓇋 𓇋 𓏏 𓇇 | papyrus plant| chrid™ > reed [[𓇅]] [[3]]  
 
 s'reed [[causative]] :  
 
 # scrit script scratch scritab?
-[𓎘](𓎘)  
+[[𓎘]]  
 𓏛 𓏏 𓏤 𓈔 | chisel | छेनी chenī 끌 kkeul Keule kalts@Latvian  
 𓋴 𓐍 𓂋 𓏏 𓍼 𓏤 | roll (of papyrus) | scrit s'card χάρτης khártēs “paper, papyrus”  
 

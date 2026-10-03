@@ -20,7 +20,7 @@ a¬ À- AT < [[𒀜]] ANTE < 𓂜  հանդի hɑntʰi < [[CONTRA]] [[𒈾]][[�
 𒀸𒆷 ina-la <> 𓂜 ante "against"
 
 𓈖 𓏏 | to | ante ∼ anto ∼ onto meta ?  
-𓈖 𓏏 ante, a [Pronouns](Pronouns) building particle  
+𓈖 𓏏 ante, a [[Pronouns]] building particle  
 𓈖 𓏏 ante an+to apposite anti 𐌰𐌽𐌳𐍅𐌰𐌹𐍂𐌸𐌹 versus face 𐌰𐌽𐌳𐌰𐌿𐌲𐌹 antagonist countenance  
 𓈖 𓏏 ante > an : 𐌰𐌽𐌳𐌽𐌹𐌼𐌰𐌽 andniman > annehmen  
 𓈖 𓏏 ante ⇔ andere 𐌰𐌽𐌸𐌰𐍂 (anþar) second 2ⁿᵈ 2-ander  
@@ -98,7 +98,7 @@ ubiquitous prefix later in [[gothic]]:
 𐌰𐌽𐌳𐌽𐌹𐌼𐌰𐌽 	 entnιmen	anti-nιme 	annehmen!	 	 accept,adopt,receive 𓊏 𓊪 𓂡 ?  
 
 
-"Anrede" vs [achter](achter) after  
+"Anrede" vs [[achter]] after  
 
 𒀭 vocative ᾰ̓́νᾰ (ána) is only used in the phrases ὦ ἄνα (ô ána, “O king” or ὦνα (ôna), and Ζεῦ ἄνα (Zeû ána, “O Zeus”, and always as an address to gods:  
 

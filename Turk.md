@@ -7,7 +7,7 @@ To distinguish the Turk language family, the region of Turkey is referenced as [
 天 see [[Tian]] [Tengrism](https://en.wikipedia.org/wiki/Tengrism) Maybe the first world religion? Türük Tängrisi “God of Turks” Tenger Etseg Sky Father
 
 "Turk" was often more of a loconym than an ethnonym, as was "Tartar".  
-The coexistence of Turkish speakers between Turkey and the Tarim with Indo-[Europeans](PIE) like [Tocharian](Tocharian)s surely lead to some confusion, but also to genetic, cultural and linguistic interbreeding. See [abc](https://github.com/pannous/hieros/blob/master/abc/turkic.abc) and [oxus](Oxus)  
+The coexistence of Turkish speakers between Turkey and the Tarim with Indo-[Europeans](PIE) like [[Tocharian]]s surely lead to some confusion, but also to genetic, cultural and linguistic interbreeding. See [abc](https://github.com/pannous/hieros/blob/master/abc/turkic.abc) and [[oxus]]  
 
 Some scientist even connect the Turk language family to the [root of PIE](https://www.nature.com/news/a-turkish-origin-for-indo-european-languages-1.11270)  
 We suspect Turk is associated with the Seima-Turbino phenomenon and thus an extreme Creole of Uralic, PIE and Pre-Proto-Turk languages. The connections to Korean and Japanese need to be further investigated, since they were also brought into the Bronze age via the Seima-Turbino phenomenon. Strong influences on China are now well documented.  
@@ -34,13 +34,13 @@ So the influence proto Turkish had on IE languages is constricted to rather late
 The [case system](  
 http://laktoz.yogurtcultures.org/?subject=Abbas&case=dative&predicate=A%C5%9F%C4%B1k&perfective=true&whom=third_person_singular) looks exactly like Latin, except for the Possessive case.  
 
- see [Pronouns](Pronouns)  
+ see [[Pronouns]]  
 
 Turk|PIE|note  
 ---|-----|---  
 beni/eyim |	bin ich / I am !  |  -yam [[persian]]  
-seni 	| Er/Du sein |thine shen@[kartvelian](Kartvelian) [[Uralic]]  
-onu/-sin | 	on | man@french  [𓆑](𓆑)  
+seni 	| Er/Du sein |thine shen@[[kartvelian]] [[Uralic]]  
+onu/-sin | 	on | man@french  [[𓆑]]  
 bizi |	wir sind? | note -zi plural  
 sizi |	sie sind! | note -zi plural  
 onları |  on/leur | note -lar plural  
@@ -49,18 +49,18 @@ grammatical forms are very mixed but can still be recognised
 
 [[Adjectives]] -[[ty]] күшті küşti -tüü күчтүү kräftig күштүг küştüg -tig -ig -y  
 Adjectives -[[like]] -lich -lig ـلۈك -lük كۈچلۈك küchlük 𐰛𐰈𐰲𐰠𐰈𐰏 küčlüg -ly -ig -y  
-Conditional  -se 	"if only" ⇔ si sei... whether [𓇋](𓇋)𓂋 währe fir for…  
-Inferential  -miş "seems" [𓏇](𓏇)  
+Conditional  -se 	"if only" ⇔ si sei... whether [[𓇋]]𓂋 währe fir for…  
+Inferential  -miş "seems" [[𓏇]]  
 Past 	-di "walk**ed**"  
-Positive 	-ier 𓂻 有 yor are 𓍘𓏲𓀁 sein [𓃹](𓃹)𓈖 being [𓃀](𓃀)  
-Negative 	-me "mano"  [𓅓](𓅓)[𓂜](𓂜)[𓅱](𓅱) meyor 没有  
-Necessitative 	-meli  must-I ⇔ 马 mwahri [𓐙](𓐙) «true?» vs 'really' خیلی  
+Positive 	-ier 𓂻 有 yor are 𓍘𓏲𓀁 sein [[𓃹]]𓈖 being [[𓃀]]  
+Negative 	-me "mano"  [[𓅓]][[𓂜]][[𓅱]] meyor 没有  
+Necessitative 	-meli  must-I ⇔ 马 mwahri [[𓐙]] «true?» vs 'really' خیلی  
 
 Interrogative particle mi is linked to Negative. German: ne? asiatic ma? 马mǎ?  
 
-This is not meant to be evidence of a Nostratic ancestral language, just for linguistic interbreeding between the [Getae](Getae) (Goth) [Saxa](Saxa) and Turks, who indisputably lived on the same territories for millennia.  
+This is not meant to be evidence of a Nostratic ancestral language, just for linguistic interbreeding between the [[Getae]] (Goth) [[Saxa]] and Turks, who indisputably lived on the same territories for millennia.  
 
-However the [Eurasian](Eurasian) pool of common syllables and patterns is astonishingly coherent.  
+However the [[Eurasian]] pool of common syllables and patterns is astonishingly coherent.  
 
 drag, trag, track, דרך ⇔ Turk? Taurus=Mountain  
 

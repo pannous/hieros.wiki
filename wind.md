@@ -111,8 +111,8 @@ Other words for wind:
 
 
 𓊡 𓏲 #TAw  𒅎 𒅎 tum9-tum9 winds tumult 
-𓊡 #TA[w](w) Tauen 𓏲   ⇔ [𓍲](𓍲)𓈖𓍢 schnur  
-𓊡 #TA[w](w) storm-wind  𒂈 DUN4 (wind; north; storm)  
+𓊡 #TA[[w]] Tauen 𓏲   ⇔ [[𓍲]]𓈖𓍢 schnur  
+𓊡 #TA[[w]] storm-wind  𒂈 DUN4 (wind; north; storm)  
 
 𓊖 [[cardinal]] 𓊖 coordinates directions ⇔ 4 [[wind]]s coort@LAT  
 𓊖 гӏуркх ɣu͡ʊrq pole ⇔ [[circle]]  

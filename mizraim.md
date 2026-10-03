@@ -44,7 +44,7 @@ I set foot on the territory of [Misir](Egypt)
 
 misery mystery  
 [[𓆊]]	mzH	Mizraim Messer[zahn] Messiah Fresser 𓆎𓅓𓏏 Kermit 🐸  
-𓅓 𓂠 𓈗 waters mwater √mizraim ⇔ mother [nature](Nature) 𓈖𓏏𓂋𓏯[𓅐](𓅐)  
+𓅓 𓂠 𓈗 waters mwater √mizraim ⇔ mother [[nature]] 𓈖𓏏𓂋𓏯[[𓅐]]  
 𓂋 𓐝 𓍿 𓀀 𓁐  man, men, mankind, Egyptians: Ramesser ⇔ Mizraim  
 [[𓏇]] 𓊃 𓅱 𓏏 [[𓋒]] Mzwt/Mzrt Red Crown  (lower egypt )  
 𓏇 𓇋 𓇋 𓏏 𓄛 Mietze Katze ￩ MiceCatch Mouser @ [[Mizraim]]  

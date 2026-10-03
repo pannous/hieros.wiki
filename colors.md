@@ -25,7 +25,7 @@ Herodotus on Ecbatana 7 circles (currently overbuilt by modern Hamadân)
 
 
 Rang/range = color  
-see rank/[race](race)  
+see rank/[[race]]  
 
 rəng reňk renk rengarenk 𐭫𐭭𐭢 (Rang) রং (rông) رنگ (Rang)  
 ... orange naranga tauranga ኣረንጓዴ (ʾarängʷade) = har'ranga=green ⇔ hari< sari< sahari< gari< kari>kaji...  
@@ -64,8 +64,8 @@ well attested color words:
 ⚫⚫ 𓋴 𓃀 𓂧 𓈒 𓏥 | swarthy | سَوْدَاء sawdāʾ svartur შავი šavi[[de]] שחורה \ שְׁחֹרָה sh'khorá 
 ⚫ kara kala : black color 𓐍 黒 kuro काली কালো kalo  
 𓐍 graun Green color chlora [𓐍 Transliteration](https://en.m.wikipedia.org/wiki/Transliteration_of_Ancient_Egyptian#𓐍)  
-[𓐍](𓐍) [[gray]] grey grau char kara  > color kala كحال хура chrome  
-[𓆎](𓆎) kharma chrome chemie 𓆏 nigra qerner שְׁחֹרָה sh'khorá vs أَسْوَد ʾaswad schwarz ash-[white](white)  
+[[𓐍]] [[gray]] grey grau char kara  > color kala كحال хура chrome  
+[[𓆎]] kharma chrome chemie 𓆏 nigra qerner שְׁחֹרָה sh'khorá vs أَسْوَد ʾaswad schwarz ash-[[white]]  
 𓐍 grau ≠ chrome chroma carne(skin/meat) 黒 kuro 灰色 haiiro hēi  
 𓎡 carun Green  
 𓎟 calla 𓎡 chlor color (green)  
@@ -124,10 +124,10 @@ well attested color words:
 𓆓 Djungelb 𓌌 jaune (yellow-white) 𓆑  
 𓄝 shot ⇔ scot?  (vs 𓄛𓄜 ??)  
 
-𓍿𓅓𓋴𓏞 crimson kırmızı クリムゾン [charm](charm) 🔴⚫ 🌸Kirsch-Rot 🌹 rose  
+𓍿𓅓𓋴𓏞 crimson kırmızı クリムゾン [[charm]] 🔴⚫ 🌸Kirsch-Rot 🌹 rose  
 𓅟𓏏𓈉  desert 🏜 𓐕𓏏𓈉 dashred 𓂧𓈙𓂋𓏯 < desperate  𓋾𓅱𓏏𓃙𓏥 𓈉𓏏𓏤  
-𓂓 kar Körper-Rot [𓆣](𓆣) 𓂓 καρκίνος 🦀  
-𓇳 [red](red) sun-rad 🔴  vs 🌞 Sára/sary@Turk,Ural,Sem > žǎlt > geld  
+𓂓 kar Körper-Rot [[𓆣]] 𓂓 καρκίνος 🦀  
+𓇳 [[red]] sun-rad 🔴  vs 🌞 Sára/sary@Turk,Ural,Sem > žǎlt > geld  
 𓍃 Schlitten tan den = oxi ∼ 赤 aka rot⇔not  
 𓂝 dan 丹 tan tain dar der(red)  
 𓂧 dar der(red) ^^  
@@ -184,7 +184,7 @@ lolo le'lun লাল lal red vs lemon
 𓇋 𓂋 𓏏 𓏏 𓏈||milk|←? yourthe / Fetter ⇔ butter / Euter Eiter / blue  
 
 
-SuRa[𓇳](𓇳) Suri=yellow ⇔ sur:yellow-green sar:green azur:green-blue!  
+SuRa[[𓇳]] Suri=yellow ⇔ sur:yellow-green sar:green azur:green-blue!  
 zař زهڕ gold  
 zeř ڕز gold  
 cyron 𐬰𐬀𐬭𐬀𐬦𐬌𐬌𐬀 (zarańiia-)  vs chrome chroma aroma  
@@ -233,7 +233,7 @@ Schwan swan gwen = white
 𓇳 Hell hell ∼ 𓎛  𓌈  𓆓  𓇶 white, bright ⇔ eyen 𓌈𓂂 oyn onion moyl 𓌈𓆓 milk mace 𓌈𓏤 mweiß Meissel 𓌈  𓏤  𓉐  Messe Muse  𓌈  𓏤  𓉐  𓅁 (bird - chapel)  
 
 
-[𓏠](𓏠)𓈖 Mauern (enclosures)  Mem-phis = "mauern-weiß" = white-walls 𓏠𓈖  
+[[𓏠]]𓈖 Mauern (enclosures)  Mem-phis = "mauern-weiß" = white-walls 𓏠𓈖  
 𓄤 𓆑 𓂋 𓉴 schön/shine:fair⇔phis/weiß  
 
 54	fruit 	果物 	くだもの 	kudamono	Gourdamon!果木 🌔🍋 木.da.ment	thing of tree!!  

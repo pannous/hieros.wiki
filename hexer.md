@@ -7,7 +7,7 @@ PIE √H4eğ- ‘mener, guider’ (a well-established root)
 𓄖 𓊾 | (divinity) god of Magic | Hexart ® / gallow, Galgen ⇔ Galle? Kibitz Flapwing  
 
 
-[𓌿](𓌿) H4ew *awiğ* Heu Hafer oats avena  
+[[𓌿]] H4ew *awiğ* Heu Hafer oats avena  
 𓎛 𓂓 𓄿 𓏲 𓀁 𓏪 | magic spells | ḥkꜣw | Eng. hex; Ger. Hexe "witch"; Per. سr siḥr "magic"  
 𓎛 𓂓 𓄿 𓀁 𓏪 | magic, magic spells |  
 𓎛 𓂓 𓇋 𓇋 𓏛 𓀭 | magician | Hexer  

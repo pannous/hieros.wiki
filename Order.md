@@ -1,4 +1,4 @@
-[Ratha](Ratha)  
+[[Ratha]]  
 
 # 7 orders of magnitude
 10⁰ = 𐄇 ≈ 𓏤  

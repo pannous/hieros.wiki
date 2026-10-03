@@ -1,4 +1,4 @@
-[𓌫](𓌫) CNT>[[CUT]] ⇔ Schmied  
+[[𓌫]] CNT>[[CUT]] ⇔ Schmied  
 𓍲 𓈖 𓏮 [[𓁸]] schnitt ⇔ schnur 𓍿𓈖𓏌𓅱𓏛𓏥  
 𓍲 𓈖 𓂧 𓇋 𓇋 𓏏 𓋳 kilt, apron | schnitt  
 𓍲 𓏌 𓏏 𓊘 granary < schnitt = hay!  

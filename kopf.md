@@ -1,4 +1,4 @@
-[𓄋](𓄋) capital  𓄋  ⲧⲁⲡ tap ⇔ tip [[Top]] 𓁷 > dup super  
+[[𓄋]] capital  𓄋  ⲧⲁⲡ tap ⇔ tip [[Top]] 𓁷 > dup super  
 𓃾 𓃿 α al.Phal < kai.bull < cow[[bull]] < karpar > cephal [[cop]] > ops  [[up]]  
 𓄅 Schopf 𓈙 𓆑 𓄅 ⇔ 𓈙 𓆑𓄆 σεβασμός  
 𓁷 [[super]] > cephalo  

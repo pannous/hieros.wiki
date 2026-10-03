@@ -1,4 +1,4 @@
-# pro > par (equal [[pair]]) < 𐎁𐎋𐎗 bkr בכור bkhor ?  
+# pro > par (equal [[pair]]) < 𐎁𐎋𐎗 bkr בכור bkhor ?
 
 𓃾 𓄀 par  
 𓁶 𓊪  paɣi [[head]] @ Hurrian  
@@ -55,7 +55,7 @@ Excessive prefix in myriad similar forms and meanings:
 
 [[𓋹]] pro > [[vir]] bio vita  
 
-[[𓏤]] 1st [[𒀸]] [[aš]]  vs [[𓌡]] [𓌠](𓌠) (har)poone > one [[𓌠]] bone [𓄹](𓄹) vs 𓌟 [𓇑](𓇑)[[𓇓]][[𓇔]]  
+[[𓏤]] 1st [[𒀸]] [[aš]]  vs [[𓌡]] [[𓌠]] (har)poone > one [[𓌠]] bone [[𓄹]] vs 𓌟 [[𓇑]][[𓇓]][[𓇔]]  
 [[𓏤]] erst < first < bereshid בראשית > proto  
 𓇭 3rd/10 vs  
 𓏃 4th [[PRO]] > FORe/FRo/FROm/FROnt/fourth/4th/front  vs  
@@ -76,7 +76,7 @@ Excessive prefix in myriad similar forms and meanings:
 PU  𒊒 𓂋 pà  
 RUᵇ 𒊒 𓂋 RUⁿ rund [[𓅱]] RU[[™]] rotaᵐ  
 
-# PRO as verb !  
+# PRO as verb !
 
 amīcōs parāre ― befriend ⇔  pariō “to produce” and properus “ready”  
 PIE √per- “produce, procure, bring forward, bring forth” prepare provide furnish comparo apparō purpose  
@@ -124,7 +124,7 @@ PIE √per- “produce, procure, bring forward, bring forth” prepare provide f
 
 𓂝 𓊪 𓂋 𓐢 𓏜 | provide, equip (with), man (a vessel), aquire, incur (injury) | apropriate? offer aphuire aquire  
 
-# in [[Front]] < im Vor…  
+# in [[Front]] < im Vor…
 𓅓 𓄂 𓏤 mahir 𓁹 𒈤𒊑𒅀 maḫ-ri-ia  ⇔ [[mayor]]  
 
 𒁍𒊑 bu-ri φορβή phorbḗ фура́ж furáž forage 𒁍𒊑 buᵗri fodder 𐍆𐍉𐌳𐍂 fōdrą food pābulum ⇔ Fahr Fuhre?  
@@ -165,7 +165,7 @@ PIE √per- “produce, procure, bring forward, bring forth” prepare provide f
 
 𒉺𒉡  paʳnu front, prime, first  
 
-# pro:active  
+# pro:active
 From Proto-Hellenic *prā́ťťō, from Proto-Indo-European *pr̥h₂-k-yé-ti, a *k-enlargement of *per-* (“to go over, cross”).[1]  
     IPA(key): /prǎːs.sɔː/ → /ˈpras.so/ → /ˈpra.so/ πρᾱ́σσω • (prā́ssō) (Koine) to do, practice  
  pragmatic πραγματικός (pragmatikós, “active, versed in affairs”), from πρᾶγμα (prâgma, “a thing done, a fact”), in plural πράγματα (prágmata, “affairs, state affairs, public business, etc.”)  

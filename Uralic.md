@@ -1,6 +1,6 @@
 [[Sumerian]]’s grammatical profile is agglutinative and ergative, a structure it shares with the Hurrian and Urartian languages, as well as [[Uralic]].
 
-Uralic languages are clearly distantly related with [Eurasian](Eurasian):  
+Uralic languages are clearly distantly related with [[Eurasian]]:  
 
 Minun nimeni on Adam  
 my name is Adam  
@@ -8,7 +8,7 @@ my name is Adam
 The language family spread together with PIE either via Corded Ware or the Seima Turbino complex (or both):  
 https://genomebiology.biomedcentral.com/articles/10.1186/s13059-018-1522-1  
 
-[Pronouns](Pronouns)  
+[[Pronouns]]  
 
 Uralic|cognate|english|note  
 -|-|-|-  
@@ -39,7 +39,7 @@ source:  Vladimir Skalitcka
 
 all but two numbers align nicely with European languages.  
 '5' is more closely related to Slavic languages where penta is reduced to n-less peta∼phiti.  
-Interestingly '4' shows a similar abnormality as [Dravidian](Dravidian).  
+Interestingly '4' shows a similar abnormality as [[Dravidian]].  
 
 Negation: nem, ei, а, абу, at  
 

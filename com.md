@@ -4,14 +4,14 @@ SYM/SYN/CON/…/JOIN megaroot [[cluster]] represented in Egyptian as 𓎛𓈖�
 
 ù 𒌋 ≈ , comma 𒅇  [[com]]  
 
-[[𓌢]]𓈖𓏮 [[kin]] ⇔ 𓊃 𓈖 𓆑 𓅱 [𓂐](𓂐) sangue (blood) 血 xuèn  
+[[𓌢]]𓈖𓏮 [[kin]] ⇔ 𓊃 𓈖 𓆑 𓅱 [[𓂐]] sangue (blood) 血 xuèn  
 [[𓌢]]𓈖𓏮 ⲥⲛⲁⲩ = two 2 ⇔ ⲥⲛⲁⲩϩ ↔ ⲥⲱⲛϩ bind 𓊃  
 [[𓄥]] scam 𓋴 𓌳 𓄿 𓅓 𓂻 𓀀 unite, join  
 [[𓌞]] Shem ≈ sym "follow"  
-[𓊃](𓊃) zam cym sym سَوِيًّا sawiyyan [[𓊃]] zusammen (iconic sys-symmetry and duplication)  
+[[𓊃]] zam cym sym سَوِيًّا sawiyyan [[𓊃]] zusammen (iconic sys-symmetry and duplication)  
 [[𓋭]] 𓊃 𓏲 𓂡  ج م ع j-m-ʿ join, unite   ج م ر	ʒ-m-r	sammel! collect  
 [[𓋉]] #xm cym Khmn Khem=Min 𓋊 [[com]] con  
-[[𓊃]] [[SYN]] 𓊃𓈖[𓆑](𓆑)[𓂐](𓂐)𓏥 *snk* sang sãndzi sangre ち chi ឈាម chiəm ...  
+[[𓊃]] [[SYN]] 𓊃𓈖[[𓆑]][[𓂐]]𓏥 *snk* sang sãndzi sangre ち chi ឈាម chiəm ...  
 [[𓍿]] [[𓎀]] tau[[ma] > šama sīma@OEN ገመድ gämäd   σχοινί shoini  綱 ちな china 綱 つな tsuna ⇔ Strang, Saum (rope)  
 [[𓂧]] 𓋬 𓏜 | join , unite | δym > Sym, chym > cym, com ⇔ common commune coine ⲕⲟⲓⲛⲱⲛⲓⲁ  
 𓂧 𓋬 𓅓 𓆓 𓏛 | associate (with), join (someone), unite (lands) |  δym δyn ᵈjoin  
@@ -30,9 +30,9 @@ SYM/SYN/CON/…/JOIN megaroot [[cluster]] represented in Egyptian as 𓎛𓈖�
 [[𓊃]] 𓌳 𓄥 | join, unite |  ⇔ 𓇋 𓈖 𓈎 𓂘 | unite / unique (𓈎 TAR ∼ QAR 𓏘) !  
 [[𓊃]] 𓌳 𓄥 | join, unite |  ⇔ 𓇋 𓆛 𓈖 𓈎 𓂷 𓂡 | unite  
 [[𓆛]] ⲥⲱⲙ 𓋴 𓇋 𓆛 𓈖 𓏲 𓂡 rub together ⇔ [[sym]] zusammen ⇔ swim?  
-[[𓌳]][𓁹](𓁹) ⲛⲁⲩ ⇔ ⲥⲛⲁⲩ  
+[[𓌳]][[𓁹]] ⲛⲁⲩ ⇔ ⲥⲛⲁⲩ  
 [[𓌴]] ⲛⲁⲩ < nadzar (look, behold, watch) ⇔ nexus  
-[[𓌷]] com حكم ḥukum •schema  ⇔  [𓌜](𓌜) scimitar sicle scimitar [[𓌴]] [[𓌳]]  
+[[𓌷]] com حكم ḥukum •schema  ⇔  [[𓌜]] scimitar sicle scimitar [[𓌴]] [[𓌳]]  
 [[𓋴]] sys syn sym (chaisse chair cushion)  
 [[𓎨]] #hnt hinder/hinter 𓎛 𓆰 𓈖 𓏏 𓎨 > Ende 𓈋  
 [[𓎨]] #ḫnt < con… 𓎨 bnt/knt Kante •bant / •knot ⇔ [[contra]] !  
@@ -74,7 +74,7 @@ SYM/SYN/CON/…/JOIN megaroot [[cluster]] represented in Egyptian as 𓎛𓈖�
 𓋩 𓏤 𓊌 |seal| signet (weight and value of a twelfth of one deben) sankett  
 𓋹 sank  
 [[𓆀]] cormorant  
-[𓅧](𓅧)  
+[[𓅧]]  
 [[𓍱]]  
 𓄥 𓄿 𓏛 𓇾 | unite  
 𓋴 𓇬 𓈖 syn/sym symmetry zusammen CON  
@@ -105,22 +105,22 @@ like a swarm of locusts
 [[KUM]] 𒈪𒅍𒆪𒌝 mi-íl-ku-um mit-ihr-com (with her)  𒉺𒊏𒀝𒅗𒄠 para.kom together  
 [[KUM]]  𒆪𒌝 salam alai**kum** khém יכֶם < with [you](pronouns) !  
 [[KIN]] [[𒆠]]𒈠 KIM [[𒄯]] KÍN  [[same]]; corresponding (to one another); like (one another)  
-Xûn 血 хаан къан qan кан kan gan goni gunî خوێن xwén  xwîn @[Kurdish](Kurdish)  
-[[TWIN]] [[𓌢]] [2](2) 𒄷𒄭 dāmu ደም däm adam דָּם dam vs արյուն aryun 𐎄𐎎 d-m dame [don](don)  
+Xûn 血 хаан къан qan кан kan gan goni gunî خوێن xwén  xwîn @[[Kurdish]]  
+[[TWIN]] [[𓌢]] [[2]] 𒄷𒄭 dāmu ደም däm adam דָּם dam vs արյուն aryun 𐎄𐎎 d-m dame [[don]]  
 [[TAN]] [ton](pronouns) 𒆠𒇲𒋫𒀭 ki-lá-ta-an 𓎟𓏏 ᵏalle [zusammen](con) / both => 同  
 tamam [تمام](https://en.m.wiktionary.org/wiki/تمام) entirety [[𓊃]] [[com]]pleteness  
-CHAIN ZONE [𓊃](𓊃) 串  
+CHAIN ZONE [[𓊃]] 串  
 չուանել çʰuɑn: TIE ⇔ con join  
 COMMON commune most  
 SYM  
 SIN 𓇳 𐍃𐌹𐌽𐍄𐌴𐌹𐌽𐍃 daily  
-SYS [zusammen](zusammen)  
-SUM [Numbers](Numbers) ∑  shín 十 shén 什 10 = X χin [add](add)  
+SYS [[zusammen]]  
+SUM [[Numbers]] ∑  shín 十 shén 什 10 = X χin [[add]]  
 CENTER 𓏶 中 zhong centipede = cenpod𓊃𓊪𓅮 ZOON ζωή 虫 chóng  
 QIN 亲 qin 心 XIN 血 xiěn/xuèn хун xun хан han  
-[GENE](gene) > [young](young) Gyn [gene](gene) 𒃶 GAN / KAN [[kin]] 根 gēn 产  chan3 源 yuan2 [1](1)  
+[[GENE]] > [[young]] Gyn [[gene]] 𒃶 GAN / KAN [[kin]] 根 gēn 产  chan3 源 yuan2 [[1]]  
 Gim [[𒁶]]  
-gēn 和 hé hé ⇔ [GEHEN](GEHEN) / [GOTO](GOTO)  
+gēn 和 hé hé ⇔ [[GEHEN]] / [[GOTO]]  
 gen1 跟=根    GEHN GEN CON    to follow/to go with/heel/with/and 赓    geng1   GOING   continue  
 can1/shen1  参   ∑ CON   take part in/participate/join/attend/to join/unequal/varied/irregular/to counsel/ ginseng  
 gǒng 廾  (two hands) ↔弓?  
@@ -131,19 +131,19 @@ jie1    接   JOIN
 jia1    枷   chain   cangue (Kragenfessel)  
 ji2 辑   ji∑ J+ Y+   gather up/collect/edit/compile  
 ji4 暨   ji4 y J+    and/reach to/the end  
-ji  儿   2   er ji   ér ir∼ji3 JI=J+I 丿丨=> [gir](gir) [and](and)==[[or]]  
+ji  儿   2   er ji   ér ir∼ji3 JI=J+I 丿丨=> [[gir]] [[and]]==[[or]]  
 
-cong2   丛 ∑ cluster/collection/collection of books/thicket cong 从   [2](2)  
+cong2   丛 ∑ cluster/collection/collection of books/thicket cong 从   [[2]]  
 chuan4 串        CHAIN 串 !! > CON    string together/mix up/conspire/connect/[count]/string  
 chang2 常        CON…    constant/common/general/always/ever/often/frequently/  
-Hen 𓎛𓈖𓂝 'Hand' 和 hé [and](and)  
+Hen 𓎛𓈖𓂝 'Hand' 和 hé [[and]]  
 han2    含 HEN < CON 含  
 han2 涵  ∑HEN    contain  
 hun1    婚 HEN < CON, HUN 💑 'honey'  
 hun2/hun4 混     hun:con…    confuse/dirty/mix/get along/thoughtless  
 hui4    汇   RE-  hun:con … ??   remit/to converge (of rivers)/to exchange, class/collection  
 quan4   券   CON…tract   deed/bond/contract/ticket  
-zhong4 仲        Zhøñior zhòng∼second    2nd in seniority ⇔ [center](Center) [2](2)  
+zhong4 仲        Zhøñior zhòng∼second    2nd in seniority ⇔ [[center]] [[2]]  
 shang 世 shi4    ZOO 生 shēng live 𓋹 (together)  
 <?> geng1/geng4 更   CHANGE  to change, more/even more/further/still/still more  
 

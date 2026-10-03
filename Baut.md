@@ -1,4 +1,4 @@
-[𓉨](𓉨)  
+[[𓉨]]  
 [[𓉧]]  
 [[𓊅]] > Hut 𓉗 𓉔  
 [[𒌷]]𒁁 URU.BÀD = fortified city •[[kur]][[beith]]   fort < port > beith > [[baut]]  

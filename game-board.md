@@ -1,4 +1,4 @@
-𒄾 ≈ [𓏠](𓏠)  gammon game board  
+𒄾 ≈ [[𓏠]]  gammon game board  
 
 𒁉 ≈ 𒊿  
 

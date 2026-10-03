@@ -12,7 +12,7 @@
 [[𓇋]] feather > ether > e'er > air ( British > Bri'ish )  
 [[𓇋]] ≈  
 [[𓆄]] in  𓈙 𓆄 𓅱 𓀭 Sky / air  
-[𓊪](𓊪)[𓏏](𓏏) 𓇯 𓀭 Sky Father Petrus St. Peter proto Ptah  
+[[𓊪]][[𓏏]] 𓇯 𓀭 Sky Father Petrus St. Peter proto Ptah  
 
 αἴρω aírō ἀείρω aeírō erect "raise"  
 
@@ -66,9 +66,9 @@ The Greeks associated Shu with Atlas, the primordial Titan who held up the celes
 𓈎𓂋𓂋𓊡 ქარი kʰɑri > ჰაერი hɑɛri aire [[air]]  
 𓈎𓂋𓂋𓊡 ქარი kʰɑri कोहरा kohrād coort@LAT گوات gwát gáeth кытэг Gewitter  
 
-Written as [𓄿](𓄿)[Aar](Aar)/Air  
+Written as [[𓄿]][[Aar]]/Air  
 
-[𓁷](𓁷) 𓂋 𓇯 𓈙 𓈇 𓆑 𓅆 (divinity) Arsaphes  
+[[𓁷]] 𓂋 𓇯 𓈙 𓈇 𓆑 𓅆 (divinity) Arsaphes  
 
 𓇯𓏏=Erde   (tomb garden  𓈙 𓈇 𓁷 𓂋 𓇯 𓏏)  
 ⇔ 1/pitair  
@@ -93,7 +93,7 @@ Kite 𓆓 𓂋 𓏏   *shrt*
 Kite 𓇥 𓂋 𓇋 𓇋 𓏏  *ohroit* *khorit*  
 
 
-[𓅭](𓅭) [𓅨](𓅨)  
+[[𓅭]] [[𓅨]]  
 
 𓅣;;benhurun heron ! ← benu-runner |;Bennu bird | Its name is related to the Egyptian verb wbn, meaning "to rise in brilliance" or "to shine". | ⇔ Bhuto ? | Bhut.ur  
 𓅣;;heron;⇔ HEROS  URU⇔UHU ⇔ ben.hur | Ardea bennuides is a large extinct heron  

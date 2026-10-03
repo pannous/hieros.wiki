@@ -36,7 +36,7 @@ Etruscan 𐌕𐌖𐌓𐌏𐌍 (turon, “mistress, lady”, a surname of Venus! 
 ∼10000 BC Invention of Taming and [[Domestication]] (after unconcious domestication of the dog)  
 ∼4400 BC [Invention of Kingship](https://en.wikipedia.org/wiki/Varna_Necropolis) (and slavery), extending (old) matrial dominance to patriarchic complete control  
 
-The famous "Tamer of two beasts"  𓀪 𓀫 𓀬 is a better trace symbol of [pioneers](PIE) than the [swastika](swastika)  
+The famous "Tamer of two beasts"  𓀪 𓀫 𓀬 is a better trace symbol of [pioneers](PIE) than the [[swastika]]  
 
 [Master of Animals](https://en.wikipedia.org/wiki/Master_of_Animals)  
 
@@ -50,7 +50,7 @@ The earliest known depiction of the Master of Animals appears on stamp seals of 
 30000 years early the [Lion-man](https://en.wikipedia.org/wiki/Lion-man) was an icon in much of Europe.  
 Afterwards the 'Venus' was *the* trans Eurasian Neolithic figurine!  
 
-He 𓀪 𓀫 𓀬 is very prominent from Egypt to [[Sumer]],[[Jiroft]]@Iran all the way to the [Oxus](Oxus) and [Indus](Indus) civilizations and even Europe.  
+He 𓀪 𓀫 𓀬 is very prominent from Egypt to [[Sumer]],[[Jiroft]]@Iran all the way to the [[Oxus]] and [[Indus]] civilizations and even Europe.  
 
 Indus:  
 ![](https://res.cloudinary.com/dk-find-out/image/upload/q_80,w_1440,f_auto/MA_00515492_11_lp8bso.jpg)  

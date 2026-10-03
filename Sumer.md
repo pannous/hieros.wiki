@@ -24,7 +24,7 @@ Sumerian’s grammatical profile is agglutinative and ergative, a structure it s
 
 Other languages that use the ergative case are Georgian, Chechen, and other Caucasian languages, as well as Basque, Burushaski in Pakistan and Tibetan. Among all Indo-European languages, only Yaghnobi, Kurdish languages and Pashto from the Iranian languages and Hindi/Urdu, along with some other Indo-Aryan languages, are ergative.  
 
-![susa-egypt.png](susa-egypt.png)  
+![[susa-egypt.png]]  
 Near identical building plans of the early Sumerian, [[Elamite]] and Egyptian temples, strongly linked iconography and similar [ceremonies](Hieros-gamos) clearly demonstrate that these are not mere trade-artefacts, but in fact proof of a common anchestry of these higher civilizations.  
 
 𓌢 𓎼 𓂋 𓈉 Egyptian Sngr [[𓌢]] Hebrew שִׁנְעָר [Šinʿar](china) [[ע]] , and Hittite Šanhar(a), all referring to southern Mesopotamia, could be western variants of Sumer.  
@@ -53,7 +53,7 @@ Kengir, the 'Country of the noble lords' (𒆠𒂗𒄀, k-en-gi(-r), lit. 'count
 𒊕[[𒈪]] saĝ-gíg  'head' + 'black' [[schwarz]]  
 
 [[𒆠]] [KIr](kur)  [[𒂗]] EN [[𒄀]] [GIrδ](ger)  / [[REed ]]  
-Land of Grass/Reed Enlil/Inri [𓊹](𓊹) God! [[𓇔]]  
+Land of Grass/Reed Enlil/Inri [[𓊹]] God! [[𓇔]]  
 
 𒆠𒂗𒄀𒊏 Kingira = Kalama(all lands), Matu(land), irsitu(earth)  
 𒆠𒂗𒄀𒊏 Khmer > Šumer  
@@ -72,15 +72,15 @@ Sa'Mariah?
 
 KI-EN-GI = Sumer 𒆠 KIr land + 𒂗 EN lord + 𒄀 GI {not gir15 see notes}  
 𒆠Sa 𒂗Sam/Ma 𒄀Re Sumer/Syria  
-N-GIr [Nagar](Nagar) the Black Headed  
+N-GIr [[Nagar]] the Black Headed  
 𒄀 Gir ⇔ [[sir]] sharif (noble)  
 
 𒆠 country, lower 𓌨, down below 𓌨| determinative &ki; after place names | KI (gi5) [32379xxx!] = cosmic (under)world (cf ABZU) earth, land, place, ground, toward 𓇾 𓇾 𓂋 𓐍 𓏏 𓊖 𓏏 𓈉 𓏏 𓏤  
 
-[𓏇](𓏇)𓇒𓇓𓇔 simil=white flour = samidu@Sumer!  
+[[𓏇]]𓇒𓇓𓇔 simil=white flour = samidu@Sumer!  
 𒄀 Reisig riese? sixty∼geštu ge-eš-tu = 60 (or 600?) [𒄀 gi 𒌍 eš 30 + 𒌅 tu small]  
 
-In sumerian the similar-sounding words "life" [til] and "arrow" [ti] were written with the same symbol [[𒋾]] ∼ [[𓋹]] @ Horus [𓂚](𓂚)  
+In sumerian the similar-sounding words "life" [til] and "arrow" [ti] were written with the same symbol [[𒋾]] ∼ [[𓋹]] @ Horus [[𓂚]]  
 ![](https://camo.githubusercontent.com/c0e44a089676e5f57bbbf58fdfd453162e2aea80/68747470733a2f2f75706c6f61642e77696b696d656469612e6f72672f77696b6970656469612f636f6d6d6f6e732f7468756d622f632f63372f476c617a6564466961656e636556657373656c467261676d656e744e616d654f664168612d427269746973684d757365756d2d41756775737432312d30382e6a70672f32323070782d476c617a6564466961656e636556657373656c467261676d656e744e616d654f664168612d427269746973684d757365756d2d41756775737432312d30382e6a7067)  
 
 [Phrases](https://tatoeba.org/eng/sentences/search?query=&from=sux&to=und&page=3)  

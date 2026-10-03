@@ -66,7 +66,7 @@
 𓊃 𓀀 𓏤  sir: some man someone  
 𓊃 𓆰 𓏤 sir: man  
 𓊃 𓇋 𓏤 sir: man  
-𓊃 𓏤  sir: man (𓊃 [common](common)er > human )  
+𓊃 𓏤  sir: man (𓊃 [[common]]er > human )  
 
 
 # 𓅭𓇳
@@ -107,11 +107,11 @@
 
 ش ر ف sharif honor, noble => [[sir]] ≠ sheriff (shire + reeve < scīr ġerēfa:(Kur)Graf 𐌲𐌰𐌲𐍂𐌴𐍆𐍄𐍃 γρᾰ́φω )  
 
-𓋴 𓇋 𓎛 [𓃶](𓃶) nobles syrier sharifa : officials  
-𓋴 𓂝 𓎛 [[𓋩]]||rank, dignity, dignities (Plural), honours (Plural)| sharif ⇔ Sacre [Sankt](sankt) [𓋩](𓋩) [𓃶](𓃶)  
+𓋴 𓇋 𓎛 [[𓃶]] nobles syrier sharifa : officials  
+𓋴 𓂝 𓎛 [[𓋩]]||rank, dignity, dignities (Plural), honours (Plural)| sharif ⇔ Sacre [[Sankt]] [[𓋩]] [[𓃶]]  
 
 
-⇔ [𓁷](𓁷) 𓂋 Super Ober Herr  
+⇔ [[𓁷]] 𓂋 Super Ober Herr  
 
 
 ⲇⲟⲩⲭ 	 🇬🇷 m. duke, prince, king, leader  

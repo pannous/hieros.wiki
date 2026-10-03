@@ -1,7 +1,7 @@
-# Ⲏⲥⲉ-Ēse Ἶσις Isis 𐦥𐦣𐦯 Wosᶥˢ  
+# Ⲏⲥⲉ-Ēse Ἶσις Isis 𐦥𐦣𐦯 Wosᶥˢ
 
 𓊨 𓏏 𓆇 𓁐 ꜣst 'Steia 𓇼 ⇔ 𓍯 𓃾 𓆷 Stier (f!) ⇔ astra Astarte  
-Isis Ištar [𓋹](𓋹) Oster Stern 𓊨𓏏𓅆 ( [[Venus]] Twins) ♀♀  
+Isis Ištar [[𓋹]] Oster Stern 𓊨𓏏𓅆 ( [[Venus]] Twins) ♀♀  
 Ištar stair 𓊨 𓏣 vs Astarte vs [[Aššur]] 𓇼  
 
 Alternative forms  

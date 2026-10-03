@@ -14,6 +14,6 @@
 [[𓌡]] HarPoone  
 [[𓌨]] Kar kyr CR  
 
-[[𓇈]][[𓇇]][[𓇉]] Floridar flω ḫar Flax [𓎛](𓎛) Hr Ḫr hreed  
+[[𓇈]][[𓇇]][[𓇉]] Floridar flω ḫar Flax [[𓎛]] Hr Ḫr hreed  
 
 𓅿 𓃿 𓁶 top/phr/1st 𓄂𓏏𓏤 head  

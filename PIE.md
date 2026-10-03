@@ -100,7 +100,7 @@ E3b1 Greek, Egyptian, Kush E-V13 European 'founders' diaspora, elite PIE/Jews, q
 ![](https://user-images.githubusercontent.com/516118/36258177-0cf816e8-125a-11e8-89e9-83f7241fc67c.png)  
 ![](https://cache.eupedia.com/images/content/Haplogroup_R1b_World.png)  
 
-**Noticably* the Caucasus was a hotspot for G2, J2, T1 and R1, making the [Maykop](Maykop) and Kura-Araxes cultures even more central in the history of urbanization!**  On the other hand genetic hotspots might indicate that these regions were secluded from 'modern' genes.  
+**Noticably* the Caucasus was a hotspot for G2, J2, T1 and R1, making the [[Maykop]] and Kura-Araxes cultures even more central in the history of urbanization!**  On the other hand genetic hotspots might indicate that these regions were secluded from 'modern' genes.  
 
 ![](https://cache.eupedia.com/images/content/Haplogroup_G2a.gif)  
 ![](https://cache.eupedia.com/images/content/Haplogroup_J2.gif)  
@@ -111,7 +111,7 @@ E3b1 Greek, Egyptian, Kush E-V13 European 'founders' diaspora, elite PIE/Jews, q
 Ancient Egyptians had little to no genetic kinship with sub-Saharan populations.  
 Strikingly, the mummies were more closely related to ancient Europeans and Anatolians than to modern Egyptians. The mummies in the study were of middle-class people, not royalty. "There was no detectable change for those 1,800 years of Egyptian history," Krause said. "The big change happened between then and now."  
 
-![https://upload.wikimedia.org/wikipedia/commons/e/ec/Haplogroup_R1b_%28Y-DNA%29.PNG](https://upload.wikimedia.org/wikipedia/commons/e/ec/Haplogroup_R1b_%28Y-DNA%29.PNG)  
+![[https://upload.wikimedia.org/wikipedia/commons/e/ec/Haplogroup_R1b_%28Y-DNA%29.PNG]]  
 
 They set out to conquer the world and conquer they did:  
 ![](https://upload.wikimedia.org/wikipedia/commons/8/80/Indo-European-speaking_world.png)  
@@ -137,7 +137,7 @@ There are three main aspects of DNA studies:
 Each person has up to 2^30 = 1 billion anchestor within 600 years:  
 Every human is related if you go back some centuries or millenia!  
 
-[Moral](moral):  
+[[Moral]]:  
 Famous DNA researcher David [Reich](https://www.theatlantic.com/science/archive/2018/03/ancient-dna-history/554798/?single_page=true) once had German collaborators drop out of a study when the findings seemed to mirror too closely Nazi propaganda about the Aryan race.  
 
 A queen of [Jiroft](https://en.wikipedia.org/wiki/Jiroft_culture) in Iran ∼3000BC was 1.80 tall with red hair and a [golden eye implant](http://www.iranreview.org/content/Documents/Iran_s_Burnt_City.htm). The first predynastic mummy in Egyptian Gebelein had [red hair](https://en.wikipedia.org/wiki/Gebelein_predynastic_mummies) too.  
@@ -193,12 +193,12 @@ Y-DNA
 [Three waves of European settlement](https://www.nationalgeographic.com/culture/2019/07/first-europeans-immigrants-genetic-testing-feature/)  
 
 
-We are all [human](Human)  
+We are all [[human]]  
 
 Next up: The famous "[Tamer of two beasts](Tyrant)" 𓀪 𓀫 𓀬 in Jirof & Indus:  
 ![](https://res.cloudinary.com/dk-find-out/image/upload/q_80,w_1440,f_auto/MA_00515492_11_lp8bso.jpg)  
 ![](https://i.ytimg.com/vi/ugvxB86biCU/maxresdefault.jpg)  
-Better trace symbol than the [swastika](swastika)  
+Better trace symbol than the [[swastika]]  
 
 <!-- About 5,400 years ago, everything changed. All across Europe, thriving Neolithic settlements shrank or disappeared altogether. The dramatic decline has puzzled archaeologists for decades. “There’s less stuff, less material, less people, less sites,” Krause says. “Without some major event, it’s hard to explain.” But there’s no sign of mass conflict or war.  
 

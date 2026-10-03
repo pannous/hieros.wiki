@@ -1,14 +1,14 @@
 # machete ⲙⲁⲭⲉⲣⲁ μάχαιρα mákhaira Messer [[ma]]Schere [ma](make)[[cut]] machada ([[axe]]) ⇔ [[Metz]]
 
-[𓌜](𓌜) scimitar sword ?  
+[[𓌜]] scimitar sword ?  
 [[𓌳]] sickle  
 [[𓌴]]  
 [[𓌷]] machete  
 [[𓌂]] 𓅓 𓏏 𓏥 Macht (power) ⇔ [[mace]] [[𓍛]]  
 [[𓄫]] μῆκος mêkos measure machete 𓄫 𓅱 𓏏 [[𓌪]] (long-knife) Messer  
 [[𓌰]] 𓅓 𓋴 ⇔ [[machete]] 𓌰 𓅓 𓋴 𓀙 amīcōs amigo ⇔ Mücke  
-[𓌱](𓌱)  #Maten  
-[𓌪](𓌪) #Maten :  
+[[𓌱]]  #Maten  
+[[𓌪]] #Maten :  
 [[𓉎]]	twenty-second nome  Mednit/ Medenit 𓉎/𓉏 (Maten) "Knife" 	Hathor  
 
 

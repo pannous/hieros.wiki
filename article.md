@@ -47,7 +47,7 @@ See [[Pronouns]] and [[Gender]] 𓄿 𓅱 𓅮 𓅭 𓅬
 
 # [[bu]]
 
-𓃀 𓍢 𓇩 [abstract](abstract) 𓃀 𓅱 [[𓇩]] Buch marker to turn adjectives into verbs or [nouns](Nouns)  
+𓃀 𓍢 𓇩 [[abstract]] 𓃀 𓅱 [[𓇩]] Buch marker to turn adjectives into verbs or [[nouns]]  
 
 𓃀 𓍢 𓇩  ∼ 𓊪 𓅮 𓄿 ∼ Ⲡ ⲡ ∼ [[π]]  
 
@@ -64,7 +64,7 @@ sunki-p (sie, die) Könige (who)
 𓅱 as article confirmed in  
 𓅱 𓃀 𓈖 𓏌 𓅱 𓇳 | eastern, the east | levāntem “raising” (sun) levante לְבָנוֹן  ⇔ Lebanon 𓂋𓏠𓈖𓈖𓈉 ⇔ Venus 𓃀 𓈖 𓏌  
 
-[𓃾](𓃾) α  al'pha ال'𓅮 double bound article :  
+[[𓃾]] α  al'pha ال'𓅮 double bound article :  
 
 [[𓅮]] of [[who]] which  
 𓃀 𓍢 𓇩 [[bu]] what wer 𓃀𓍢 being- -पनि / भाव bhāva  
@@ -124,10 +124,10 @@ sunki-p (sie, die) Könige (who)
 
 𓇋 𓋴 𓏏	noneclitic particle ⇔ [[ist]] just 𓋴 𓍘	cet c'est ...  
 
-Many words in [PIE](PIE) and Semitic are suffixed and prefixed with [[ma]] (suffixed especially in greek).  
+Many words in [[PIE]] and Semitic are suffixed and prefixed with [[ma]] (suffixed especially in greek).  
 
 
-**ποιέ** poie faire see-to [make](make)  
+**ποιέ** poie faire see-to [[make]]  
 ποίημα a thing made  
 ζῳοποιέ  
 

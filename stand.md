@@ -1,6 +1,6 @@
 [[𓊨]]  
-[𓊾](𓊾) standard  𓇋𓄿𓏏𓊾 stand-yard 准zhǔn 则zéⁿ  
-[𓊾](𓊾) standard 𓋴 𓂋 𓇋 𓇋 𓏏 [𓊾](𓊾) √skrt [[Sanskrit]]  
+[[𓊾]] standard  𓇋𓄿𓏏𓊾 stand-yard 准zhǔn 则zéⁿ  
+[[𓊾]] standard 𓋴 𓂋 𓇋 𓇋 𓏏 [[𓊾]] √skrt [[Sanskrit]]  
 [[𓍒]] zandan städ  
 [[𓊢]] stand 𓋴𓊣 SET up 𓋴𓊢𓀙 𓋴𓊢𓂝𓂻  𓋴𓉼 [[SUPER]]  
 [[𓊢]] ⇔ 𓊡 sail  ⇔ 𓎛 𓏏 𓍔 𓄿 𓏤 𓊡 ⇔  𓊡 𓏲 #ṯꜣw  𓊡 туг [[TUCH]]  

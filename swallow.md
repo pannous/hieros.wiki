@@ -1,7 +1,7 @@
 four similar signs  
 
-1. GVAL [𓅪](𓅪)[𓅫](𓅫) -full foul/evil/cul(small) k-lein -ling  
-2. GWøR [𓅨](𓅨)[𓅩](𓅩) -faire very great vs  voll, full, viel vs gewaltig  
+1. GVAL [[𓅪]][[𓅫]] -full foul/evil/cul(small) k-lein -ling  
+2. GWøR [[𓅨]][[𓅩]] -faire very great vs  voll, full, viel vs gewaltig  
 
 𓋴 𓅨 𓂋 svr > swallow 𓅨 (a bird)  
 𓋴 𓅨 𓂋 SIM [[𒉆]] SÍN šen 𐎒𐎐𐎐𐎚 snnt סנונית snunit synnaut @ senegal ? suni	juni yān:燕
@@ -34,4 +34,4 @@ four similar signs
 
 𓅨 𓅩 vs 𓅪 𓅫  𒉆𒌉𒌉𒇲	nam-di₄-di₄-la₂	ˢʸnamdidila  
 
-[𓄛](𓄛) terî@Kurd tail [[𓄜]] ذَيْل ḏayl ديل dīl شوال šwāl  
+[[𓄛]] terî@Kurd tail [[𓄜]] ذَيْل ḏayl ديل dīl شوال šwāl  

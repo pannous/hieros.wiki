@@ -2,16 +2,16 @@
 𓈙 𓂋 𓂋 𓅪 shor[[de]] short < 𓎡 𓅪 കുറു kuru kurz  > 𓎛 𓂝 𓅪, 𓎛𓅱𓂝𓅪
 𓎡 𓏏 𓏏 𓅪 cute < [[cut]]  small/short  #kurītum 
 𓎡 𓏏 𓏏 𓅪 cute छोटा choṭā short குட்டை kuttai കൊച്ചു kot͡ʃt͡ʃu kurz (z=ts) 𓎡 𓅪 കുറു kuru ಚಿಕ್ಕ chikka  
-[𓎡](𓎡)𓏏𓏏[𓅪](𓅪) cute, छोटा choṭā, short, کوچک kuchak, culittle gwanɖ quant  
-[𓎡](𓎡)𓏏𓏏[𓅪](𓅪) kurz, குறு kuru[de] [𓎡](𓎡)𓏏𓏏[𓅪](𓅪), 𒆸 gud8 ⇔ [cut](cut)  
-[𓆼](𓆼)𓄿𓀔𓅪 klein  ( be young, little) < cul.on  
+[[𓎡]]𓏏𓏏[[𓅪]] cute, छोटा choṭā, short, کوچک kuchak, culittle gwanɖ quant  
+[[𓎡]]𓏏𓏏[[𓅪]] kurz, குறு kuru[de] [[𓎡]]𓏏𓏏[[𓅪]], 𒆸 gud8 ⇔ [[cut]]  
+[[𓆼]]𓄿𓀔𓅪 klein  ( be young, little) < cul.on  
 
 𓋴 𓎛 𓅱 𓂝 [[𓅪]] shorten ϣⲁⲧⲉⲛ shatimحطّم [[small]]  
 
 [[𓇛]] Schote/छोटा choṭā/[[short]]/shao/少/cha/小xiao  
 𓇛 sorry זעורא صَغِير [[ע]] ⇔ sōricī shoaric sōrex ὕραξ (shrew=mouse) shorat short shura 鼠  
 𓇛 صَغِير sagir = asa¬gir  
-𓇛 sargo sugar ⇔ [𓇛](𓇛) Naschen? núkc̷=sweet 𓈖𓐍[𓅪](𓅪)  
+𓇛 sargo sugar ⇔ [[𓇛]] Naschen? núkc̷=sweet 𓈖𓐍[[𓅪]]  
 
 short ⇔ shrew : [[mouse]] micra 𓈖𓐍𓅪 minuscule [[small]]  
 
@@ -37,7 +37,7 @@ short ⇔ shrew : [[mouse]] micra 𓈖𓐍𓅪 minuscule [[small]]
 "dont cut STone cause it hurTS"  
 "trenne nie ST denn es tut ihm weh"  
 
-𓋴 [G](G) [S](𓋴)  
+𓋴 [[G]] [S](𓋴)  
 
 𓎡 𓏏 𓏏 𓅪 > 𒄭𒋾𒌅 	ḫi-ṭi-tu hiatus loss, shortfall
 

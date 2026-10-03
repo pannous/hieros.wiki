@@ -1,6 +1,6 @@
 𓋴 𓅓 𓏏 | cloth, garment | smt Samt Lat. camisa "shirt"; PIE *ḱam-* "to cover" قَمِيص qamīṣ "shirt"  
 
-[𓋳](𓋳)  
+[[𓋳]]  
 
 𓋯 in Pharaoh 󴛄  
 

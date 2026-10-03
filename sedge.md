@@ -1,6 +1,6 @@
-# sedge  
+# sedge
 
-[𓇓](𓇓) [[𓇔]]  sedge  
+[[𓇓]] [[𓇔]]  sedge  
 
 
 𒃻 šá [[sedge]]  

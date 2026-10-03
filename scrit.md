@@ -1,4 +1,4 @@
-𓏞 𓏟 [𓎘](𓎘)  script [[scratch]]  
+𓏞 𓏟 [[𓎘]]  script [[scratch]]  
 
 𓏞 𓏟  
 
@@ -28,7 +28,7 @@
 𓍼	𓈙 𓂝 𓏏 | scroll | scrit script (𓂝 crp) Schriftrolle  
 𓈙 𓆑 𓂧 𓅱 𓍼 | papyrus roll, register | •šrfdtu scrit schrift  
 𓂧 𓇋 𓇋 𓏏 𓇇 | papyrus plant|χειρit™ > scrit Schrift script  ⇔ write [[𓏟]]  
-𓂧 𓇋 𓇋 𓏏 𓇇 | papyrus plant|cherīd™ drīt > reed [𓇅](𓇅) 𓏞  
+𓂧 𓇋 𓇋 𓏏 𓇇 | papyrus plant|cherīd™ drīt > reed [[𓇅]] 𓏞  
 𓂧 𓇋 𓇋 𓏏 𓇇 | papyrus plant| ≠ deed (sic) dates dict [[dice]]  
 𓋴 𓐍 𓏏 𓇏 𓈅 | marshland, field, country | ⇔ scrit = [[reed]]s  
 𓋴 𓐍 𓏏 𓇏 𓈅 | marshland | •[[ma]]scarith мочурище močurište moczar™ [[marsh]]  

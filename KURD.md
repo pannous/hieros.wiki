@@ -1,5 +1,5 @@
 [[KAR]] court cult as ethnonym  󳅉 󳅊 󳃶 󳃷  
-[Kur](kur) / [Getae](Getae) [[Guti]] (Hill people)  
+[[Kur]] / [[Getae]] [[Guti]] (Hill people)  
 [[kurdish]] see [[zazaki]] 
 𒄩𒋾 Ḫatti = 𓐍𓏏𓍔𓄿𓌙 [[Goth]] [[Kurd]]i [[Crete]]s  
 𒇽𒆗𒁺 Lu kal-du : Les [Chaldean](https://en.wikipedia.org/wiki/Chaldea) < Haltamti [[Elam]] ethnonym < [[Kurd]]  

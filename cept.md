@@ -1,5 +1,5 @@
 scepter cephal Kopf Haupt Ob-  
-[𓌐](𓌐)  
+[[𓌐]]  
 [[𓄋]]  
 [[𓁷]]  
 [[𓁶]] cept ≈ sept [[7]] "seven" Ifrah Numbers p. 176  

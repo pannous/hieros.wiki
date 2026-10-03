@@ -12,7 +12,7 @@ dent ≈ ten 𓎆 𒌋 10 …
 𐁃-𐀲	dwe-ta dental…  
 
 
-# notches  
+# notches
 Primitive signs which were possibly connected to named scribal notches etc:  
 [[𓄑]] [[dent]]s were used to record numbers  
 [[𓎆]] dent ding dint ≈ ten  
@@ -24,7 +24,7 @@ Primitive signs which were possibly connected to named scribal notches etc:
 [[𔗐]] niᶜ nick 𒉡 notch 𒉌 nipple 𐘅 NA 𐀙 na 𐀚 ne 𐀛 ni 𐀝 nu  
 [[𔗐]] ᶜniᶜ knick kink quoin coign cone cuneiform channel contour 𓌴 𓌳  
 [[𓈔]] Keil … 𐘸 KI 𐘺•KO  𐙂 KU  
-[[𓈋]] Delle slack ≈ Schlag Vertiefung [Dual](Dual) Tal 𓈌 𓏏  
+[[𓈋]] Delle slack ≈ Schlag Vertiefung [[Dual]] Tal 𓈌 𓏏  
 [[𓌨]] carving [[carve]] cave cavity…  
 [[𓐍]] 𐀤 qe 𐘿 QE Kerbe crease crescent  ☾ ☽ [[𓇷]] [[𓇸]] [[𓇹]] [[𓇺]] girinti 𐀦 qo çukur քարթ kʿartʿ ≈ graph  
 [[𐘏]] QI curve 𐀣 qa  𐀥 qi [[𓉔]]  
@@ -58,19 +58,19 @@ Primitive signs which were possibly connected to named scribal notches etc:
 [[𒁇]] BAR bar furrow border 𓃀 jambus 𓆳  
 [[𓏯]] line? lineation lineament  
 [[𓈖]] line? limit?  
-[[𓆓](𓆓) Djungle queue => 𓆔  
+[[[𓆓]] Djungle queue => 𓆔  
 [[𓋴]] Schlange ∼ tilde ≈ גַּל gál > hullám? זַרְקָא zarqá  チルダ chiruda کەشە keşe  
 [[𔔂]] 𔔃 𔔆 𔔇 𔔈 𔔅  
 [[𔖢]] su 𔔂 δu δelta top 𔖢 super BONUS ⇔ 𔓀  𔗔𔗕𔖢𔗖  sa series  
 [[𒋰]] TAB double tap ⇔ tip top  
 [[𓏏]] tell ≈ zähl  
 [[𓍑]] #ḏ dz ts zünd  
-[Δ](δ) deltal  
-[𓏚](𓏚) dorn / thorn [𓇮](𓇮)  
-[𓏙](𓏙) Diu / [Ding](Ding)ir / Don™ ⇔ [dual](Dual) [[𓂝]][[𓂢]]  
+[[Δ]] deltal  
+[[𓏚]] dorn / thorn [[𓇮]]  
+[[𓏙]] Diu / [[Ding]]ir / Don™ ⇔ [[dual]] [[𓂝]][[𓂢]]  
 [[𐀴]] ti Linear B  
 [[𐘠]] TI Linear A (speculative)  
-[𓏶](𓏶)  
+[[𓏶]]  
 [[𒃰]] GAD [[cut]] cotter 	godet 𓌨 katá 󴜧 󴜨  
 [[𓌪]] ∼ [[𓌫]] cut  𓋴 𓂝 𓃀 𓌪 | castrate | Γapar < capar cāpō > chop  
 [[𓌪]] 𓂝 kill ḳvla ⇔ [[𓎡]] Kelle Keil  
@@ -92,7 +92,7 @@ Primitive signs which were possibly connected to named scribal notches etc:
 𐀊 ja 𐀋 je 𐀍 jo  
 
 
-# less Primitive combined signs maybe associated with scribal vocabulary:  
+# less Primitive combined signs maybe associated with scribal vocabulary:
 [[𒁾]] DUB tablet  
 [[𓆼]] kilo ⇔ ☾↓𓏏 Keil(schrift) cuneiform  
 [[Ω]] 𓍶 ?  

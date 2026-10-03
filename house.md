@@ -1,8 +1,8 @@
-[𓉔](𓉔) [[𓉧]] [[𒆍]]  
+[[𓉔]] [[𓉧]] [[𒆍]]  
 
 𐤇 [ḥaṣir](https://en.wikipedia.org/wiki/Proto-Sinaitic_script) mansion  
 
-[[𓉗]] Hut > [[𒄭]] ḫi > [[𒂍]] ᴴÉ > Αἴ > E in [[Egypt]] = [Hut](hut)-[Ka](Ka)-[Ptah](Ptah)  
+[[𓉗]] Hut > [[𒄭]] ḫi > [[𒂍]] ᴴÉ > Αἴ > E in [[Egypt]] = [[Hut]]-[[Ka]]-[[Ptah]]  
 
 [[𒂍]] [[口]] [[𓉐]] [[𓉪]] [[𓉫]] [[𓊀]]  [[𒄭]] huš  
 

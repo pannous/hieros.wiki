@@ -1,1 +1,1 @@
-see [reverse](reverse)d  
+see [[reverse]]d  

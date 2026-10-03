@@ -3,7 +3,7 @@
 ∼[](https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Seated_Female_Figure_LACMA_M.2000.1a-f_%281_of_3%29.jpg/440px-Seated_Female_Figure_LACMA_M.2000.1a-f_%281_of_3%29.jpg)  
 From 3rd millennium BC  
 Oxus civilisation c. 2300–1700 BC ⇦>  Sintashta 2100–1800 BC & Andronovo 2000-900 BC  
-[Bactria-Margiana Archaeological Complex](https://en.wikipedia.org/wiki/BMAC)  ⇦> [Gorgan](Gorgan) plain ≠ Hyrcania  
+[Bactria-Margiana Archaeological Complex](https://en.wikipedia.org/wiki/BMAC)  ⇦> [[Gorgan]] plain ≠ Hyrcania  
 
 Sacha Saga Saxae!??? ⇔  Afanasevo culture found earlier (c. 3500–2500 BC)  
 Tocharians@Tarim 2nd BC greeks called them (or others) Tókharoi … 6th to 8th centuries AD  

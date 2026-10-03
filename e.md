@@ -1,6 +1,6 @@
 𒂊 𒂍  
 ʰe < w < v vowel  
-ʰe < [[𓍢]] [𓏲](𓏲) •wound [[و]] wāw  
+ʰe < [[𓍢]] [[𓏲]] •wound [[و]] wāw  
 ʰe ⇔ Ə Schwa :  
 ε < [[∑]]  
 E < [[∑]]  
@@ -15,7 +15,7 @@ Ende < [[ε]]nde < Schwinde
 
 Alphabetic-Change  
 
-[𓇋](𓇋) ether < feather [𓇋](𓇋)  
+[[𓇋]] ether < feather [[𓇋]]  
 
 E | sign | meaning  
 --|------|--------  

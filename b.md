@@ -1,6 +1,6 @@
-[𓃀](𓃀) 𓂾 𓄙 [[ב]] [[𓉐]] [[𓋟]] 󴖸 󴖹 ⇔ [[bright]]  
+[[𓃀]] 𓂾 𓄙 [[ב]] [[𓉐]] [[𓋟]] 󴖸 󴖹 ⇔ [[bright]]  
 [[𓂘]]  
-[𓆑](𓆑) [𓇋](𓇋)  
+[[𓆑]] [[𓇋]]  
 [[𓃾]] al'pha® apis bos bull par 𓃾 𓄀 𓃒 𓃓 𓃽 𔒃 𔑺 𔑾 𔒀 𔑼 𔒁 𔑻 Vieh  
 [[𓃶]] bock  
 [[𓊪]] p∼b 𒁀 (see below)  
@@ -8,7 +8,7 @@
 𓄖	#pH back  
 𓄖	#pH finito > ᵠhinter hind end  
 𓄙 re(verse) ر ك س	r-k-s	rücks- reverse +  
-[𓍕](𓍕) 𓄱 backᶥⁿ 𓄰 vagina  
+[[𓍕]] 𓄱 backᶥⁿ 𓄰 vagina  
 
 
 𓅡 is both the earliest and most widespread glyph to serve as an logogram for bꜣ, among  
@@ -43,7 +43,7 @@ AE | [[𒀀]] | Eau, aqva, ab
 [[𒀖]] AB apis a'bull  
 [[𒀊]] AB abbe < papa [[𒍪]][[𒀊]] abyss  
 [[𒌈]] IB : hip, hippo  
-[[𒅁]] IB : über < hyper < super π [𓊪](𓊪)  
+[[𒅁]] IB : über < hyper < super π [[𓊪]]  
 [[𒅁]] IB : •orb 𓏌 urb  
 [[𒂠]] UB2 original ĜIR15, “native, local”  
 [[𒌒]] UB: upper kopp  

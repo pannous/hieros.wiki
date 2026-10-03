@@ -53,13 +53,13 @@ todo: merge with [[mir]]
 
 1) oye = eye Auge 𒅆 IGI ∼ 𒆠  
 2) voye = [[see]] 𒅆𒍣  
-3) moye = möge = like [𓏇](𓏇)mi amicare > [[amur]]  
+3) moye = möge = like [[𓏇]]mi amicare > [[amur]]  
 4) maye = [[make]]  ⲙⲟⲩⲛⲕ  
 5) µvoyen examine  *exagmen, ex- + agō + -men ⇔ augmen augmentum augere  increase  
 5) Meyer = 𓌵 observer='Aufseher' major …  
 5) Mayor 𓌴 𓁹 𓄿 𓄿 overseer major ⇔ [[𒃲]]  
-6) Meister = 𓁹 [𓊨](𓊨) 𓀭 (m)'Osir' Master easter? 𓁺 stare stair star  ⲙⲁⲛⲕ=maker  
-7) may-I = Frage partikel 𓅓 «[ma](ma)?» 吗 ⇔ mama 妈 mā [𓅐](𓅐) 鸟 niǎo, ne? genau? gnost?  
+6) Meister = 𓁹 [[𓊨]] 𓀭 (m)'Osir' Master easter? 𓁺 stare stair star  ⲙⲁⲛⲕ=maker  
+7) may-I = Frage partikel 𓅓 «[[ma]]?» 吗 ⇔ mama 妈 mā [[𓅐]] 鸟 niǎo, ne? genau? gnost?  
 目芽  mùyá = eye  
 眸眼  móuyǎn = eye  
 眉méi = 𓂃 LOOK LIN  
@@ -75,7 +75,7 @@ D7  𓁿 creye rain rayn rays
 𓌶 Ma(UR)  𓌷  
 
 
-𓅓 𓂟|mo!lo!|(non-enclitic) behold| mvoi! ja mai! 目 mù!  mvidio𓅓[𓂟](𓂟)  
+𓅓 𓂟|mo!lo!|(non-enclitic) behold| mvoi! ja mai! 目 mù!  mvidio𓅓[[𓂟]]  
 
 𓁹 ⇔ PIE √men- [[mind]] μνάομαι mnáomai “to be mindful (of), remember” μνήμων mnḗmōn, “mindful (one)” अम्नासिषु amnāsiṣu  
 𓁹 𒈠𒈾𒀀𒋾	ma-na-a-ti /manāti/ see, to look at, to experience   Proto-Anatolian *manā-* PIE √mn-eh₂- ?  

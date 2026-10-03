@@ -1,4 +1,4 @@
-Sanskrit is shockingly similar to Germanic and other branches of [PIE](PIE)  
+Sanskrit is shockingly similar to Germanic and other branches of [[PIE]]  
 
 English  Latin   Greek    Sanskrit  
 mother   māter   mētēr    mātár-  
@@ -13,7 +13,7 @@ house    domus   do       dām-
 मम नाम सीता अस्ति   mama nāma Sītā asti  
 نام من سی تا است nām-e man Sītā ast  
 
-The resemblance goes a lot deeper, even More so if one allows for small orthographic corrections to the modern reading, especially concerning the odd modern Hindu „dangling i“ which was just an ordinary [f](f)i : [[पि]] ﬀi  
+The resemblance goes a lot deeper, even More so if one allows for small orthographic corrections to the modern reading, especially concerning the odd modern Hindu „dangling i“ which was just an ordinary [[f]]i : [[पि]] ﬀi  
 
 पि ⇔ ƒᶱ ⇔ [[þ]]  
 
@@ -25,7 +25,7 @@ The lost nature of पि is evident in
 मि fm< frm in मित्रं •frmdrᵐ friend mitraṁ  
 
 Sanskrit शरीर (śarīra, “body„)  
-Alternative orthographic transcription: शरीर = Çorfir [Körper](Körper) < [vir](vir)  
+Alternative orthographic transcription: शरीर = Çorfir [[Körper]] < [[vir]]  
 
 विनश्यति vinaśyati vanish  
 प्राप्त prāpta proper  

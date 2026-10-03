@@ -1,8 +1,8 @@
 𓄟 𓂓 [[𓄛]] մաշկ, կաշ mašk [[𓄡]] kaši kaʃi [[𒋢]] KUŚ:skins цəа კანი askɑni skin masker > 𓂓𓄛 կեղեւ kɛʁɛv < dçer 𓆓𓎛𓂋𓄜  
 
 𓆓 𓎛 𓂋 𓄛  #ḏthr δίπτερα	 𐀇𐁇𐀨	di-pte-ra	leather hide  (>writing material) 𓆓 #ḏt •divt ☑  
-𓆓 𓎛 𓂋 [𓄛](𓄛)  #ḏhr 𓎅  
-𓂧 𓎛 𓂋 [𓄛](𓄛)  DER 𓎅  ⇔ 𓂧 𓎛 𓏲 𓏭 𓈒 | lead (metal)  
+𓆓 𓎛 𓂋 [[𓄛]]  #ḏhr 𓎅  
+𓂧 𓎛 𓂋 [[𓄛]]  DER 𓎅  ⇔ 𓂧 𓎛 𓏲 𓏭 𓈒 | lead (metal)  
 
 𓎅 ডেৰা dera "tent"
 
