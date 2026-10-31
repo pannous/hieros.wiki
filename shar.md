@@ -151,3 +151,5 @@ Acencheres II/Cencherés/Acherres/Cherres; reign 12.3 (J) 12 or 15 (𓇳𓆣𓆣
 𓊨 𓁹 𓀭 | Osiris |  Sirius : "Astralis Australis" ≈ Shar-i-Sharuˢ [[Shar]] 𒊹 šar₂ Šukūdu Procyon
 𓊨 𓁹 𓀭 | Osiris |  Sirius :  𓇮𓏏𓇼  𓊨𓏏𓆇  Sopdet & Ishtar ≈ 𓊨 𓏏 𓏙 𓏏 Sirius   
 
+
+395,31	Schar + dux !!	Scarduz	herzogo	dux	Herzog	duke

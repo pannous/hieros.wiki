@@ -47,3 +47,5 @@
 𒂁𒄷𒌋𒌒𒊒𒍑𒄭 DUG.ḫu-u-ub-ru-uš-ḫi    ḫubrušḫi    crucible, smelter, melting-pot ⇔ brass, bronze  
 
 ⲃⲓⲛⲓ 	 	f. crucible (Tiegel), among goldsmith's utensils
+
+Bisianz	silberere	argentarius	Silberschmied	silversmith @ [[Hildegard]]

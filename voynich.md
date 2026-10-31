@@ -6,6 +6,8 @@ https://www.voynichese.com/  WRONG EVA!! e.g. 󿐊󿐏󿐔󿐠󿐌󿐏󿐗 "shop
 
 https://www.kreativekorp.com/software/fonts/voynich/  
 
+"Simsalabimbambasaladusaladim"
+
 
 Folio 49b (page 98) of the Voynich Manuscript contains Indo-Arabic numerals presumably annotating numbers: 
 
@@ -136,6 +138,19 @@ The deeper question is whether the Voynich compiler was following computistical 
 Voynich list starts with "march" for reasons: the ecclesiastical year or Paschal tables begin with March. Easter computus is keyed to the March full moon after the equinox.  
 A useful continuation is to compare with non-Latin calendars (Hebrew, Syriac, Coptic) that start the year in March  
 
+ianuarius   Ziuariz
+februarius  Scantido
+marcius     Ornischo / Omischo
+aprilis     Amnizo
+maius       Ziriszinthio / Tiriszinthio
+iunius      Archindolis
+iulius      Zigionz
+augustus    Gargischol
+september   Scandidoz / Scandidos
+october     Oscilanz
+nouember    Holischa
+december    Denizimo
+
 Pisces  ♓  mars March  
 Aries   ♈  aberil April ≈ Codex Schürstab (Nürnberg) * 2  
 Taurus  ♉  maŷ, May * 2  
@@ -251,6 +266,8 @@ Comparing the EVA readings to modern Chinese:
 
 folio 57 back has an extra sign/number between 󿐛 and 󿐢 :
 󿐔 󿐚 󿐉 󿐃 󿐛 󿐜 󿐢 󿐄 󿐠 󿑩 󿐣 󿐃 󿑪 󿑫  󿐗 󿐅 󿑀  
+󿐔 󿐃 󿐗 󿐌 󿐛 _ 󿐢 󿐊 󿐡  Folio 49b ^^
+󿐗 󿐉 󿐔 󿐚 󿐊 󿐆 󿐋  f69r44 !?!? 3 3' 1 2 8? 
 
 Brahmi          |Telugu | Myanmar| Other  
 ------------|-------|--------|---------------  
@@ -847,6 +864,8 @@ Numbers 󿐔 󿐚 󿐉 󿐃 󿐛 󿐜 󿐢 󿐄 󿐡 󿑩 󿐣 󿐃 󿑪 󿑫 �
 
 [Milky way](https://www.voynichese.com/#/f68v3/)  
 
+
+
 Numbers 󿐔 󿐚 󿐉 󿐃 󿐛 󿐜 󿐢 󿐄 󿐡 󿑩 󿐣 󿐃 󿑪 󿑫 󿐗 󿐌 󿑀 reoccuring as 'line numbers' / Musical Keys?  
 󿐗 󿐔 󿐊 󿐊󿐏 󿐗 󿐉 󿐔 󿐠 󿐔 󿐜 󿐐󿐀󿐃 󿐉 󿐊󿐏 󿐗 󿐠 󿐠 󿐗 󿐔 󿐉 󿐊 󿐠 󿐜 󿐣 󿐔 󿒃 󿐚 󿐃 󿐣 󿐔 󿐜 󿐡 󿐉  
 https://www.voynichese.com/#/f66r/315   folio 66 front, line 16 …  
@@ -891,11 +910,26 @@ f67v1 folio 67 v1.29 󿐔󿐚󿐐󿐃 󿐐󿐃󿐔󿐢󿐗 ⭑⭐
 12 'hours' / months
 
 
+Barely enough letters for a reduced alphabet
+󿐗 󿐔 󿐐 󿐚 󿐃 󿐉 󿐊 󿓀 󿓁 󿐢 󿐣 󿔐 󿔑 MID 󿐆 󿐀 FINAL 󿔁 󿔅
+
+󿐁 only on word end <> ός - ianz e.g. Kolianz χωλός chōlós (sic) claudus lahm, hinkend 
+󿐀 only MID
+󿐆 only MID
+󿐜 rarer than 'x' in english
+󿐛 only ONE occurence (f3r9) outside number/alphabet f57v1 ! 
+󿓟 variant of 󿐢 
+󿐄 right MARGIN! (not word end, margin!)
+󿑘 󿐋 󿒨 󿐂 󿑯 rare variants of 󿐉 ?
+󿐠 󿐡 󿓢 󿓣 mostly on first sign / LINE! (Like in legal text, precedence!) => marked forms of 󿐢?
+
 ![Initial letter separated](https://i.pinimg.com/originals/d5/50/a9/d550a99b2a4f542320cf3fcc70fd5c85.jpg)  
 ![Alfonsine Tables: random numbers](https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Alfonsine_Table_in_Bnf_7432.jpg/500px-Alfonsine_Table_in_Bnf_7432.jpg)  
 data for computing the position of the Sun, Moon and planets relative to the fixed stars.  
 󿑘 󿐋 󿒨 󿐂 󿑯  
 󿐀 󿐁 󿐂 󿐃 󿐄 󿐅 󿐆 󿐇 󿐈 󿐉 󿐊 󿐋 󿐌 󿐍 󿐎 󿐏 󿐐 󿐑 󿐒 󿐓 󿐔 󿐕 󿐖 󿐗 󿐘 󿐙 󿐚 󿐛 󿐜 󿐝 󿐞 󿐟 󿐠 󿐡 󿐢 󿐣 󿐤 󿐥 󿐦 󿐧 󿐨 󿐩 󿐪 󿐫 󿐬 󿐭 󿐮 󿐯 󿐰 󿐱 󿐲 󿐳 󿐴 󿐵 󿐶 󿐷 󿐸 󿐹 󿐺 󿐻 󿐼 󿐽 󿐾 󿐿 󿑀 󿑁 󿑂 󿑃 󿑄 󿑅 󿑆 󿑇 󿑈 󿑉 󿑊 󿑋 󿑌 󿑍 󿑎 󿑏 󿑐 󿑑 󿑒 󿑓 󿑔 󿑕 󿑖 󿑗 󿑘 󿑙 󿑚 󿑛 󿑜  󿑝 󿑞 󿑟 󿑠 󿑡 󿑢 󿑣 󿑤 󿑥 󿑦 󿑧 󿑨 󿑩 󿑪 󿑫 󿑬 󿑭 󿑮 󿑯 󿑰 󿑱 󿑲 󿑳 󿑴 󿑵 󿑶 󿑷 󿑸 󿑹 󿑺 󿑻 󿑼 󿑽 󿑾 󿑿 󿒀 󿒁 󿒂 󿒃 󿒄 󿒅 󿒆 󿒇 󿒈 󿒉 󿒊 󿒋 󿒌 󿒍 󿒎 󿒏 󿒐 󿒑 󿒒 󿒓 󿒔 󿒕 󿒖 󿒗 󿒘 󿒙 󿒚 󿒛 󿒜 󿒝 󿒞 󿒟 󿒠 󿒡 󿒢 󿒣 󿒤 󿒥 󿒦 󿒧 󿒨 󿒩 󿒪 󿒫 󿒬 󿒭 󿒮 󿒯 󿒰 󿒱 󿒲 󿒳 󿒴 󿒵 󿒶 󿒷 󿒸 󿒹 󿒺 󿒻 󿒼 󿒽 󿒾 󿒿 󿓀 󿓁 󿓂 󿓃 󿓄 󿓅 󿓆 󿓇 󿓈 󿓉 󿓊 󿓋 󿓌 󿓍 󿓎 󿓏 󿓐 󿓑 󿓒 󿓓 󿓔 󿓕 󿓖 󿓗 󿓘 󿓙 󿓚 󿓛 󿓜 󿓝 󿓞 󿓟 󿓠 󿓡 󿓢 󿓣 󿓤 󿓥 󿓦 󿓧 󿓨 󿓩 󿓪 󿓫 󿓬 󿓭 󿓮 󿓯 󿓰 󿓱 󿓲 󿓳 󿓴 󿓵 󿓶 󿓷 󿓸 󿓹 󿓺 󿓻 󿓼 󿓽 󿓾 󿓿 󿔀 󿔁 󿔂 󿔃 󿔄 󿔅 󿔆 󿔇 󿔈 󿔉 󿔊 󿔋 󿔌 󿔍 󿔎 󿔏 󿔐 󿔑 󿔒 󿔓 󿔔 󿔕 󿔖 󿔗 󿔘 󿔙 󿔚 󿔛 󿔜 󿔝 󿔞 󿔟  
+
+
 
 Zodiacs
 Pisces  f70v2   󿐔󿐣󿐔󿐚󿐐󿐚 󿐔󿐣󿐐󿐚󿐐󿐚  󿐔󿐣󿐐󿐚󿐐󿐚󿐋  󿐉󿐐󿐚󿐐󿐚  󿐌󿐏󿐐󿐚󿐐󿐚󿐗   ри́би ríbi  󿐔󿐣󿐔 al'r 󿐔󿐚󿐐 ib 󿐐󿐚 bi
@@ -903,3 +937,20 @@ Taurus (light) f71v 󿐔󿐢󿐐󿐀󿐢󿐐󿐚󿐗
 Taurus (dark) f72r1 󿐔󿐢󿐆󿐆󿐐󿐊 
 Gemini f72r2 folio 72 r2.1 󿐔󿐠󿐌󿐏󿐉󿐐󿐄󿐗   󿐉󿐐󿐄󿐗  gemini?   󿐄 ι ≠ m vs 󿐊 m  
 Scorpius  󿐔󿐣󿐐󿐚󿐗 alᵞabu ≈ agrab   󿐐!
+
+
+Latin script overlap 󿐉≈s
+
+L1 poxleber umen[do] putriter .
+L2 + an[te]chiton olei dabas + multas + t[un]c + t[an]ta[a]?? cer[a]e + portas + Mix[tura] +
+L3 fix[a] + man[nipulis] IX + mor[sulis] IX + vix + alt[e]ra + matura +
+L4 … … (Voynichese) pals [ein]en pbrey so nim[m] gei[s]smi[l]ch O
+
+Translation (Johannes Albus)
+
+Billy goat´s liver for wet rot
+At the membrane you gave oil, then you bring a lot of the much(?) wax, in a
+fixed mixture: 9 hands full, 9 morsels (from) the only just double mature
+… … (two [Voynichese] words), squash it into a paste, then take goatÂ´s milk .
+
+<> Hildegard von Bingen

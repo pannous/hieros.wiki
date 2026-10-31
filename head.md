@@ -58,3 +58,5 @@ tèːt-à	tête toːy-ˈa	dȅb Top huːpʼ-e Haupt @ Omotic
 
 𒊕 𒂷 saj-ja2 bow (head of boat) vs
 𒂕𒊏 ejer-raⁿ stern 𓋴 𓂧 𓄢 (tail of boat)
+
+κώδεια kōdeia (poppy head) !!	Cuz

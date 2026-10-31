@@ -6,10 +6,11 @@ son ∼ zwein ∼ teen [[2]] ≠ [[twin]]  dumu > son
 
 𜑰𜑰𜐳 šiši.k "son of" [[Elamite]] /  
 
-[[𒌉]] DUMUˢ δohm 𓌢 twidomu tideimi- (a son) @ Luwian  
+[[𒌉]] DUMUˢ δohm [[twin]] 𓌢 twidomu tideimi- (a son) @ Luwian  
+
+𒀀 apil fil ≈ 𓅭 Erpel <> Erbe *h₃erbʰ* <> Arbeiter 
 
 [[sys]] symmetry!  
-
 
 𐀂-𐀋-𐀫 ʰi-je-ro ἱερός hieró-  holy, sacred  
 𐀂-𐀋- 𐀸	ʰi-je-we	heir "son" ⇔ Erbe Erpel 𓅭  
@@ -48,7 +49,7 @@ Latin gentilis “of the same family or clan”, from gens “[Roman] clan”
 
 𒍑𒂵 #šerru छोरी chorī 𒀤 hibira "son" Hebrew ha.born #māru 𓄟  
 
-# sons of ...  
+# sons of ...
 Children of Men  
 𒌉 𒀀𒉿𒅆 DUMU a-wi-lim!(LUM)  member of the awīlum class  
 𓄟 𓋴 Mose  

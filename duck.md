@@ -60,7 +60,7 @@ _𒉺𒋢 	pas'pa-su | duck | бад bad
 _𒉺𒋢 	pas'pa-su | duck | пӏатӏ ṗaṭ  
 _𒉺𒋢 	pas'pa-su | duck | बत्तख़ battax  
 _𒉺𒋢 	pas'pa-su | duck | псычэт psəčăt псыкьэт psək’ăt !  
-_𒉺𒋢 	duck √bas (put-low) ⇔ patë “goose” 𒊻 uz  
+_𒉺𒋢 	duck √bas (put-low) ⇔ patë “goose” 𒊻 uz  __
 
 # duck vs [[fish]] “Taucher”
 Hebrew: דָּג dag "fish"  
@@ -68,3 +68,4 @@ Hebrew: דָּג dag "fish"
 # father's …
 𓅭 papero πάπια pápia bibi vs 𒍝𒈠𒈠 zamama; za-ma-ma "fowl" ⇔ fool  
 
+𓅭 𒀀 apil <> 𒇷𒅁𒇷𒉿 liplipi descendant

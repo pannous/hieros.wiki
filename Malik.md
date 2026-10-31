@@ -6,6 +6,8 @@
 መርሐ märḥä  
 መረሀ märähǝ  
 
+Malik/MalZienz	Malzienz	marchgrefo	marchio	Markgraf	margrave
+
 𒂷𒆠 mal-ki malik "ruler"  
 
 𒂷𒆠 GÁ∼KI ≈ king  

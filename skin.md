@@ -13,7 +13,9 @@
 
 # masken
 𓄟 𓋴 𓂓 𓄛 | skin, leather, animal hide | Masken maskain ma.skin
+𓄟 𓋴 𓂓 𓄛 | leather | Morschis @ Hildegard !
 𓄟𓂓𓄛 մաշկ, կաշ mašk kaši [[𒋢]] KUŚ:skins цəа კანი askɑni skin masker > 𓂓𓄛 կեղեւ kɛʁɛv < dçer 𓆓𓎛𓂋𓄜
+
 
 𐎎𐎒𐎋 msk "mix; process (skin)"  
 

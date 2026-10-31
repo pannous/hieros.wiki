@@ -5,3 +5,5 @@
 𒉌 𒄑 ≈ 𒉌𒁀 (oliVe) oil έλαιο  
 
 𒇷 ᶜburāšu cypress  
+
+"tamarisk" ... Burschiabuz <> -buz bush Buche 𐌱𐍉𐌺𐌰 𐌱𐌰𐌲𐌼𐍃 (Baum) ??

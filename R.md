@@ -1,4 +1,4 @@
-𒊑 𓂋 ꝛ 𴂯 ≠ 𓏏 𴂻
+𒊑 𓂋 ꝛ 𴂯 ≠ 𓏏 𴂻  𓇠 𓌽 𓌾 𓌿 𓍀  
 𒅕 IR ≈ 𐘡 EЯ 
 𐎠 ā® in 𐎧𐏁𐎠𐎹𐎰𐎡𐎹 xšāyaθiya •xsaratyan [[sultan]]  
 [[𒐈]] ≈ 𐎍 Ugarit Letter R/L 

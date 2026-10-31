@@ -44,3 +44,5 @@ see [[x]], [[ch]], [[sh]], [[s]], [[g]], [[d]] and [[p]]>[[ph]]>[[h]]
 ḪUR	|	[[𒄯]] | [[Kur]]  
 ḪUŠ	|	[[𒄭𒄊]] | ghouls  
 ḪUŠ(LAK240)	|	[[𒍽]] | ghouls  
+
+tagum “(to) days” => tağim => time <= *tīmô *déh₂imō*  

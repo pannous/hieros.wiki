@@ -1,4 +1,4 @@
-ĝ ǧ ğ g̃ ǵʰ ɣ γ Ϫ ϫ [[𓌨]] [[𓍱]] ˀ Ѓ Г г ѓ [[𓋴]] Ղ գ Գ [[q]] [[ג]]  
+ĝ ǧ ğ g̃ ǵʰ ɣ γ Ϫ ϫ [[𓌨]] [[𓍱]] ˀ Ѓ Г г ѓ [[𓋴]] Ղ գ Գ [[q]] [[ג]] h₂ 
 
 [[𓎼]] [[𓐍]] gyro 𴂺 
 
@@ -291,3 +291,5 @@ ug₈ = 𒈕
 𒟛 GAAR2
 𒟜 GADA
 𒟝 GADA GUNU ???
+
+tagum “(to) days” => tağim => time <= *tīmô *déh₂imō*  “divide” <> tempus *temh₁- “to cut” τέμνω (témnō)

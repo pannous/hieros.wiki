@@ -14,6 +14,8 @@
 [[𓇮]] Sirius preceded by 𓃅 [[Orion]] 𓂝𓂋𓏏𓇼 | 𓁹𓅃  𓁷𓂋𓂢𓃅𓇼 | 𓄟𓅃  
 [[󴑗]] Sirius followed by 𓊁 𓄊 𓋴 𓏏 𓂓𓂓𓂓  #wst kauy Seth ⇔ Sothis  
 
+خروس horos "cock"
+
 󳲌 ≈ 𒤤𒫌 ≈ 𓊁 𒝿𒃡 ᴴUR₃ Horus room  𒞀 𒞁 𒞂 𒞃 𒞄 ≈ 𒫌 𒫍 𒫉 𒫊 𒫋 𒫉 𒫊 𒫋 𒫌 𒫍 
 
 𓅇 𓅈 | Nemty | God since 2nd dynasty 𒀭 "Antaeus" in Greek G7A G7B 󳮺 󳮻 @ 󳲝 Antaeopolis ≠ 𓅅  

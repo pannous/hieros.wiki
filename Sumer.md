@@ -1,5 +1,6 @@
 Because of the Spachbund between [[Sumerian]] and [[Akkadian]], see [there](Akkadian).  
 
+𒋗𒈨𒊑𒆠 Šumēri.KI
 [[𒋗]][[𒈨]][[𒊒]]  Šumeru (Akkadian)  [Hand](ante) of the Maru/Swamp/Reed  
 
 𒊕𒈪 SAĝ-MEʳ Sumer  

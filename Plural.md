@@ -94,3 +94,11 @@ Suffix -k (plural suffix) -s, -es
 𒄑𒆸𒉡     giš-rin-nu ⇔ grain?  
 𒄑𒆸𒉡     giš-kil-nu scaleⁿ  
 𒄑𒆸𒉡     scales  
+
+[[Hier]]u Salem[[𓆰]]𓆰𓆰  š   𐤔   ש sh  Schalen (old [[plural]] m)
+old dative plural ending -m, it is an extremely old Indo-European feature.
+þaim — “to/for those/them”
+tagum “(to) days” => tağim => time <= *tīmô *déh₂imō*  “divide” <> tempus *temh₁- “to cut” τέμνω (témnō)
+wulfam — “to/for wolves” (wulfs)
+gastim — “to/for guests” (gasts)
+sunum — “to/for sons” (sunus)

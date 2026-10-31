@@ -345,3 +345,5 @@ slice”, kāt n. “round piece of sugar cane cut off”, kātlī f. “slice�
 𒌑𒌑𒆤𒈠 u₂-šam-qit-ma
 𒌑𒌑𒆠𒌅 u₂-šam-ki-tu zusam-cut
 𒌑𒌑𒆠𒌅 destroy 
+
+tagum “(to) days” => tağim => time <= *tīmô *déh₂imō*  “divide” <> tempus *temh₁- “to cut” τέμνω (témnō)

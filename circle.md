@@ -1,6 +1,6 @@
 # circle  ח-ג-ג chag ⇔ cruise course 𒆕 cycle [[go]]
 
-𓍲 𓈖 𓏌 𓅱 𓍶  
+𓍲 𓈖 𓏌 𓅱 𓍶  ᴴOrnalzanzia Haarkranz @ [[Hildegard]]
 
 󴘼 󴘽 󴘾 󴘿 󴙀 󴙌 󴙍 󴚸 󴚹 󴚺 󴚻 󴚼 󴚽 󴚾 󴚿  
 󴈏 󴈐 󴈑 󴈒 󴈓 󴈔 󴈕 󴈖  

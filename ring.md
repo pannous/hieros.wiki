@@ -4,6 +4,7 @@ see
 [[𓍰]] [[𓍲]] cycle κύκλος kúklos kiarkyl
 [[𓋪]] Kreis kroužek "ring"
 [[𓍶]] 𓍲 𓈖 𓏌 𓍶 #semiriᵑ [[𒄯]]  
+[[𓍶]] 𓍲 𓈖 𓏌 𓍶 !inaures
 [[𓍶]] orb uruᵇ iru 𒅕𒊒 <> omega rabu
 [[𓋹]] ⲱⲛϧ ˢōnx ⲱⲛϩ ˢōnḫ sank™  
 [[𒉭]] RÍN ring/egg shape  

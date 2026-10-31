@@ -1,3 +1,4 @@
+𒉺𒋼𒋛 pa.te.si patesi [[ensi]] 
 
 𓊪 𓏏 𓎛 | “create” |potah pyutk-@Tocharian бүтээх büteekh πλάθω plátho ဖန်တီး hpanti  
 𓊪 𓏏 𓎛 | “create” |potah ဖန်တီး hpanti 𒁀𒉡 ba-nu banu •bauen बनाना banānā បង្ក bɑngkɑɑ ဖန် hpan  

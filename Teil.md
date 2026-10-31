@@ -83,3 +83,5 @@ Gothic
 
 𒋫𒀀𒆷𒄴𒄷𒌦 ta-a-la-ah-hu-un  Teil : dāla- leave + alone =  
 𒋫𒀀𒆷𒄴𒄷𒌦 leave alone  
+
+tagum “(to) days” => tağim => time <= *tīmô *déh₂imō*  “divide” <> tempus *temh₁- “to cut” τέμνω (témnō)

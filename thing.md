@@ -1,4 +1,4 @@
-𓈙 𓊪 𓋴 𓋴 𓀻 𓏥 ⇔ 𐍃𐍅𐌴𐍃 swēs : possessions !  
+𓈙 𓊪 𓋴 𓋴 𓀻 𓏥 ⇔ 𐍃𐍅𐌴𐍃 swēs : possessions Zamzia!  
 
 𓐍 𓏏 𓏛 𓏥 𓉐 𓏤  property : Güter goods κτῆμα ktêma ++  
 𓐍 𓏏 𓏛 cayet ⲭⲁⲓ κτῆ ket ⇔ zat Arabic ذَات ḏāt thing, being ⇔ seid datum  

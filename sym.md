@@ -6,6 +6,7 @@
 [[𓆛]] ⲥⲱⲙ 𓋴 𓇋 𓆛 𓈖 𓏲 𓂡 rub together ⇔ [[sym]] zusammen ⇔ swim?  
 [[𓌳]] scimatar ?  
 [[𔐟]]  
+[[𓇖]]
 
 𒋢𒈠𒆷 su-ma-la sym.alle "all together"  
 

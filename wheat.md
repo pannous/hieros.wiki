@@ -35,7 +35,7 @@
 [[𓇑]] [[𓇓]] [[𓇔]] [[𓇗]] [[𓇖]] 𓇗 šaʕīr ⇔ σιτάρι ⇔ 𓇓 sedge  
 
 𓋴 𓅱 𓏏 𓇠 | wheat | σιτάρι sitári seed Saat! שדד שדה Zentner 𐍈𐌰𐌹𐍄𐌴𐌹𐍃 sweet wheat σιτάριον ++++  
-𓊃 𓅱 𓏏 𓇠 | wheat | σιτάρι sitári 𓇠[[[3]]] +++ Saat! > tarwe žíto šobdi gaidis ➙Zentner? Stärke? <<<  
+𓊃 𓅱 𓏏 𓇠 | wheat | σιτάρι sitári 𓇠[[[3]]] +++ Saat! > tarwe žíto šobdi gaidis ➙Zentner? Stärke? 
 𓊃 𓏏 𓏏 𓇠 | wheat | zwtt sweet 𐎈 𐎉 𐎚 ḥṭt חטתא ƕítƫa 𐍈𐌰𐌹𐍄𐌴𐌹𐍃 [[𐍈]]Weizen  “wheat”  
 𒍝𒌅 	za-tu | “a type of flour” | жи́то žíto “grain” Slavic *žito* “grain, corn” 𐀯-𐀵	si-to	σιτάρι sitári  
 
@@ -80,3 +80,5 @@ Arabic has the most unusual form with حِنْطَة ḥinṭa, “wheat” <<< 
 𒊓𒆟𒊒 	a net for carrying straw, barley etc.  
 
 דָּגָן dagán धान्य dhānya "corn"  
+
+Ruizio Roggen rye

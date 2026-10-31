@@ -1,4 +1,4 @@
-[[𓃾]] α  󵒀
+[[𓃾]] α  󵒀 󿐚	β	b	l 𐍉 au'pha
 
 The first letter 'alpha' in modern [[Alphabet]]s  
 

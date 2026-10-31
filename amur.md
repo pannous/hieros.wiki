@@ -17,6 +17,8 @@
 𒈥 mar = 𓌻 amore 𒈠𒉿𒊒 	ma-ya-ru mayaru	مِحْرَاث  miḥrāṯ  
 𒈥 mar = 𓅓 𓂝 𓃭 𓏤 𓎡 𓄿 [[𓃗]][[𓌝]] ⇔ amicare  
 
+𒌉 mār "loved" son
+
 𓌸𓂋 𒀠𒇻 	al-lu 	hoe, pickaxe  
 
 𓌸 Kümmern কুমীর kumir = [[𓌸]] 𓂋 𓂋 𓇋 𓇋 [[𓆊]] > [[care]]  
