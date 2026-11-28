@@ -12,6 +12,7 @@
 
 𐌼𐌴𐌻 	 mal, Mal, Mahl < Messe/Meißel!! <<	 time,hour,writing,scripture  
 
+
 𒈠𒊒𒊻𒌅 ma-ru-us-tu malus(tum) (sea)sick(ness)  
 
 𒈨𒇷𒂊𒀀 me-li-e-a Woe is me

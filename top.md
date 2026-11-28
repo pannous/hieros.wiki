@@ -138,3 +138,6 @@ top vs mean
 —How are you?—I’m fine.  
 
 𒁺𒌒𒁀𒀀𒋾 du-ub-ba-a-ti top debit put "Benefits"  
+
+
+𓈋 ᎣᏓᎸᎢ odalvi  дубура ደብር m däbr тав [[top]] mountain 𒌇 TUG тау ⲧⲟⲟⲩ toou တောင် taung > 山

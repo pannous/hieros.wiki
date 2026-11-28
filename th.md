@@ -1,10 +1,12 @@
-# th  
+# th
 𓍿  
 þ  
 ð  
 δ  
 θ  
 Θ  
+[[c]] in cienki <> thin
+cz raczej <> rather  /tzh/ chocolate
 
 noun suffix ∼ [[tion]]  
 slow ⇨ sloth  

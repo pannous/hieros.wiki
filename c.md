@@ -6,6 +6,12 @@
 [[𒌋]] [[cosmos]]	šu₄	totality, world  
 [[𓐝]] com?  
 [[ⲥ]] sc / st ⲥⲓⲩ stár siriᵘˢ sphere  
+c ≈ s z ß k ch
+c /ts/ in polish 
+ć tɕ j/q <> ś щ x ɕː in chinese 
+č tʃ tʂ  zh/ch  Polish cz  (aspirated)	/tʂʰ/	<> sh /ʂ/ Polish sz
+ċ tʃ
+ç tʃ s
 கோ kō  
 தோ tō  
 തോ t̪o  

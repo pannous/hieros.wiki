@@ -3,7 +3,7 @@
 𒊩 SAL slave ⇔ schilf Schlifka שִׁפְחָה shifkhá “female slave”  
 𒊩 SAL Slavic slaves Σκλάβος Sklábos Serbs serves  
 
-[[𒋚]]  SUBUR servant [[slave]]  
+[[𒋚]]  SUBUR servant [[slave]] Subizo @ Hildegard
 
 # free saved slaves
 

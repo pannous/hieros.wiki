@@ -6,7 +6,7 @@ Kante vs Carpe
 𓂝 𓂞 𓂡 𓂠 𓂦 𓂡 𓂢 𓂟 see [[arm]] [[manu]]  
 
 𒚕 𒀉 arm ∑  𛸏
-𒛶 𒛷 𒛸 𒛹  𒁕 right
+𒛶 𒛷 𒛸 𒛹  𒁕 right Ranke ≈ ręce "hand"  <> 𓂋𓂞 reach 
 𒠶 𒠷 𒠸 𒠹   𒆏 left
 
 𒢔 𒯌    𒆥 KINᵈ Kante 𒅅 

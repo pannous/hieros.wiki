@@ -17,6 +17,9 @@
 
 𒆳 𒂦	kur-bad₃ kurbad	κορυφή koruphḗᵗ copete 𓁶 "mountain top"  
 
+𒆳 mãt მთა mta mountain ≈ 𒆳 kur გორა gora  𐎙𐎗 ġr
+
+
 𒉽 KÚR in 𒉽𒀀𒉌 ≈ 𒆳 cairn, mountain @ Hurrian  
 
 𒄯𒊓𒉡 	ḫur-sa-nu KurShanᶻ 山 mountain  
@@ -24,7 +27,7 @@
 
 𒄯𒊕  ḪUR.SAG [[kur]] mountain 𒊓𒌅 (SA.TU) 𒊭𒁺𒌝 (ša-du-um) 𒃻𒁺𒌋 (ša₂-du-u)  
 
-𒊕 SAG < DAG ?
+𒊕 SAG < DAG Dach 𒌇 DU₁₂ doq طاغ dağ 𒌇 TUG togʻ тау ⲧⲟⲟⲩ toou တောင် taung > 山
 𒊕 SAĜ •SAKA < •DUKA 𒅗 DUG/KA 𒊕𒁺 δοκός dokós "beam" @ Dach [[mountain]] @ Dagestan 
 
 𒁖 DAG/DAK *dax* Dach ≈ "Head" ≈

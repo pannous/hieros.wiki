@@ -9,3 +9,4 @@ Confusion of grammatic functions: singular "one" [[plural]] [[𓈖]] cases…
 UM 𒌝 Akkadian transparent noun suffix  
 -𒌝 -um ⇔ -[[on]] -[[ma]] -𒈨 [[me]] @ Elamite  
 
+𒂊 ʰE ≈ ḥi/ḥa in 𒂊𒉈 he, she, the one(s), [[who]] on

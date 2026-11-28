@@ -217,3 +217,5 @@ tavern < tabernaculum 𓎓 𓏏 𓉐 [[tent]] 𓄚 𓈖 𓋳 "tent" 𓎛 𓏏 �
 
 𒉪 ŠER₇ 𒉣𒁀 TÙR ≈ 𒉣𒇬 TUR3 
 𒉣𒇬𒊏𒈾 tur3-ra-na Trenne Tenne "his cow-pen"  
+
+# [[drive]] treiben ⇔ [[dreh]] ⇔ [[taur]]

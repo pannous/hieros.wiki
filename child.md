@@ -28,6 +28,8 @@
 
 𓐍 𓇋 𓇋 𓀔 छोरी chorī 𒄷𒊒 ḫu.ru ḫuru 𒄯 huru  
 
+𒆠𒂖𒀀 KI.EL.A "girl" vs Kerl
+
 𓅭 πῶλος pôlos “foal; young girl” Pute poulet poule “hen” Latin pullus  
 𓅭 𓇳 puer ≈ 𐩨' brˢ Bursche @ [[Halaham]] "son"  
 𓅡 𓎡 𓀀 | servant | bursag barsaq Bursche "servant"  ⇔  𒋚  SUBUR 𒈛 subur₂  
@@ -44,6 +46,8 @@
 𔐱 child Kind ∼ 𓂝 Kante [[kin]] កូន koun ᱜᱳᱱ gon [[gene]] 仔女 zai2 neoi5 τέκνον téknon  
 𔐰 kid ∼ qātu ∼ 𓂧 ча́до čádo ⇔ chick keiki چک cukk çağa qeç@Zazaki শিশু śiśu 𓌢 𒋀 šeš  
 𔐱 lad ∼ yaldá ∼ 𓂝 yad  󸶔化 𠤎 󸶢󸶡󸶖匕 󸶣  lad ≈ ladle  
+
+𒆠𒂖𒀀 KI.EL.A girl
 
 𒂠 ĜIR₁₅ 𓄂 𓂝 𓀀 => 𒂠𒊩 ϣⲉⲣⲓⲛ̀ⲟⲩⲣⲱ šeriǹourō "princess" @ [[shar]]  
 𒂠 ĜIR₁₅ ≈ gi7 𒂠 ≈ egir2 𒂠 ≈ egir3 𒊩𒂠 ≈ 𒎏 egi2 𒊩𒂠 ≈ 𒎏 egi3 𒆠𒊕 "princess"  

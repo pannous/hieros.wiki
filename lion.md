@@ -61,3 +61,6 @@ LU₅ 	𒈜 LIK λύκος lúkos light
 
 𒃰𒋾𒇻 	kat-ti-lu kattilu •Kater 𓄂
 𒃰𒋾𒇻 	a predatory animal
+
+𒌨 𒄖 𒆷 𒊕 𒄑  𒉡 𒌒 𒊏 𒊏  ur-gu-la saj jic nu-ub-ra-ra  The lion did not slay
+𒌨 𒁇 𒊏 𒆤 𒃢 𒉡 𒌒 𒋼𒀀 𒊑 ur-bar-ra-ke4 sila4 nu-ub-kar-re wolf was not carrying off lambs

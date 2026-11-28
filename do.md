@@ -8,6 +8,7 @@
 
 d- 𐀅 da 𐀆 de 𐀇 di 𐀈 do 𐀉 du  
 
+𓂋 𓂞 	robić <> Arbeit, reach
 
 𒁺 DU -do 𒅇𒈠 vicory => 𒅇𒈠𒁺 achieve victory [[causative]] -[[re]] gub •grab •keep  
 

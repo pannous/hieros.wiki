@@ -3,7 +3,9 @@ An = Anum the Great God List
 Unlike 𒀯 a [[Zodiac]] a 𒀭 God is a single entity  
 
 Does every 𒀭 God have a corresponding celestial entity?  
-Some are of abstract [[essence]] : [[Water]] [[Wind]] [[Fire]] River …  
+Some are of abstract [[essence]] : [[Water]] [[Wind]] [[Fire]] River … or principes   
+
+Outside of the [[cosmos]], Including [[sky]] and [[earth]] and [[planets]]  gods are a complete mess 
 
 Bashkirs worshipped twelve gods: winter, summer, rain, wind, trees, people, horses, water, night, day, death, heaven and earth, the one above all being the sky god.  
 

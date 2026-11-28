@@ -1,7 +1,7 @@
 [[𓏯]] λ not often (foreign?)  
 𓂃  
 
-Ր/ł/ƚ  
+Ր/ł/ƚ [[w]]
 
 𒐈 ≠ [[𐎍]] R ≈ L in hear™ 𒊮 ≈ 𒑊𒐈 ≈ Leib 𓄣 ♡  𒐺 ≈ 𒈜  
 

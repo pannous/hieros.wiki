@@ -85,7 +85,9 @@ Distinctively human:
 400 kya - 300 kya: **Spears** in Germany likely by Homo Heidelbergensis  
 ~300 kya The Schöningen site in Germany preserves exceptionally sophisticated wooden spears
 ~250 kya indirect evidence of fiber use: wear/markings on stone tools from France possible traces of hafting with cord.
+~125k poisoned stone points arabias, poisoned arrowhead South Africa 60,000
 ~50 kya a ~6 mm, three-ply piece of string (made by Neanderthals?) at Abri du Maras, France.
+42k atlatl australia probably from Asia
 
 Middle Paleolithic  
 

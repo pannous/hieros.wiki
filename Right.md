@@ -1,4 +1,9 @@
 # right derecia [[𓂞]] dar ذِرَاع ḏirāʿ dharm [[𒆕]] DU do!
+
+𓂋 𓂞  reach (let give)
+
+𒛶 𒛷 𒛸 𒛹  𒁕 [[right]] Ranke ≈ ręce "hand"  
+
 [[arm]]  
 
 [[Amen]]  

@@ -1,6 +1,9 @@
 [Dictionary](http://www.sumer.grazhdani.eu/index.php)  
 [CORPUS](https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?text=all#)  
 
+https://etcsl-reader.pages.dev
+https://www.ethanjhulbert.org/sumerian-literature/scholar/1.1.1 
+
 The Sumerian system started as a pictographic writing system suitable for many different languages.  
 Only after the invention and normalization to phonetic syllables was it locked in as a specific spoken language.  
 

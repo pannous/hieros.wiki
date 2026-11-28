@@ -2,26 +2,28 @@
 𓉻 𓊪 𓅱 #kꜣpw keep ≈ [[gate]] 𒆍 ká  
 𓉻 𓊪 𓅱 #kꜣpw •korphe > ὀροφή orophḗ > roof  
 
-# Deck Dach  
+𒃡 ùrᶠ #ūruᶠ 𒃡𒊏 ur.raᶠ roof 𒃡 𒊒𒁀 ūruᶠ ru-ba herab
+
+# Deck Dach
 дах dax ≈ Dach  
 dak dach @ Cimbrian  
 τέγος tégos >  
 тхов tχow techu >  teyáu  
 
-# door ≈ Dach  
+# door ≈ Dach
 ጣራ ṭara ≈ Dach  
 𒋫𒊏𒀭 ta-ra-an ≈ Dach  
 𒋫𒊏𒀭 ta-ra- nu  
 ጣራ ṭara > teulada ⇔ [[Teil]]  
 ጣራ ṭara ⇔ կտուր ktur ⇔ кры́ша krýša  
 
-# dome  
+# dome
 dam ≈ dome ≈ deng 頂 顶 déng  
 
-# hort ?  
+# hort ?
 𐌷𐍂𐍉𐍄 hrōt ⇔ hort roof [[hut]] 𓉗  
 
-# Strick streck Decke  
+# Strick streck Decke
 страха́ straxá střecha >  
 στέγος stégos steg Steig Stieg steck Stock(werk)  
 

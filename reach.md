@@ -1,5 +1,6 @@
 𓂋𓂞𓂝 рѫка (rǫka) reichen/reach/reiñ/rhoi/ri@Celtic << *ratch?  
 𓂋[[𓂞]] riƙe hold @ Hausa  
+𒛶 𒛷 𒛸 𒛹  𒁕 [[right]] Ranke ≈ ręce "hand"  
 
 𐀨-𐀐	ra-ke	•allotted √reich  
 

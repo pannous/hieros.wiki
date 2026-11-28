@@ -12,6 +12,8 @@
 
 𒀀𒊑𒁍 	aᵍ-ri-bu Rabe “crow” < Greif  
 
+𒉀 UGAʳ crow 𒌑𒉀𒂵 garab raven : 𒅗𒅗 cawing
+
 𒀳𒄖 	pin-guᶥⁿ ;)  
 𒀳𒄖 	a bird  
 
@@ -66,7 +68,7 @@ unagga (musen) = garibu, 'raven'
 𒊒𒁍 	ru-bu | µbi-ru امیر emir reverse  
 𒊒𒁍 	ru-bu | bi-ruᵒⁿᵒˢ prince  
 
-# 𓅆 robber [[rob]]  
+# 𓅆 robber [[rob]]
 ر ب ح	r-b-h	rob:gain, profit, success, victory ⇔ rapture  
 ر ب ب	r-b-b	rebe:rise:grow rabbi:master  
 

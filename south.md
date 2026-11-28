@@ -22,7 +22,11 @@ south ≈ šūti šūtu in
 
 𒉆𓇔 nam.raš نیمروز nimruz  
 
-
+𓇙 𓏏 | musician | @ Mizraim
+𓇙 𓊖 | Upper Egypt, Upper Egyptian | <> [[𒌇]] Dilmun 大麦 dàmài 𓇗 𓌽
+𓇗 𓌽 | Upper Egyptian barley |  мукх muq @ Mizraim 𓄟 𓋴 𓋴 шуж šuž
+<>
+𓏃 𓈖 𓏏 #ḫnt <> 𓐍 𓈖 𓏏 𓅯 𓏥 | female musicians | chant
 𓏃 𓈖 𓏏 #ḫnt [[ה]]nótos νότος nieder "south"  
 𓏃 𓈖 𓏏 #ḫnt кӑнтӑр kănt̬ăr Kanton "south"  
 𓏃 𓈖 𓏏 #khnt көньяҡ könyaq™ "south"  

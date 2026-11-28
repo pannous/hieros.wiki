@@ -6,6 +6,7 @@
 
 𓅱 pollo pollino pollito 🐥 🐣  
 🐔 gallo 🐤 gallina  
+🕊 golubica
 
 GU  [[𒄖]]  
 GAL2    [[𒅅]]  ĝal2  gál  

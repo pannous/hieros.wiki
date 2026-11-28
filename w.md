@@ -17,7 +17,7 @@ Whenever egyptologists write 'w' you should rather read 'vu' 'u' 'un' 'en' (+d)
 
 All being the essence of  
 [[𓏲]] **wound**  WN < BN bend  
-[[𓏲]] **whirl**  WR  
+[[𓏲]] **whirl**  WR > wl Ր/ł/ƚ 
 [[𓍢]] **round** RN  
 
 [[𓏲]]  ⻙ wéi wool woll-weich  

@@ -1,5 +1,7 @@
 𒌓 ≈ 󴢓 > 𒩿 > 𒌓 ≈ 𒑊𒁹 late form ≈ 𒇺  
 
+𒌓 ≈ 𜏧 ≈ 𓇳
+
 [[𒌓]] dag2 / 𒩫 TUG2 Tag / time / Tian 天 tiān / sun ⇔ 𒊭𒅗𒂵	ša-dug₄-ga	šaduga	yesterday?  
 
 [[𒌓]] UD / UTU heute white bright <?> 田 tián  

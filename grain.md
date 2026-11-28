@@ -3,6 +3,8 @@
 
 𓈎 𓄿 𓅱 𓈒 𓏥  grains
 
+𓇗 𓌽 գարի gari
+
 𒃶 KÁM KAN •Korn [[grain]] 秆 gǎn 禾 hé 谷  
 
 𒃶 KÁM •Kimme & KAN •Korn in 𒀭𒁕𒃶 DA.GAN Dagan 𐤃𐤂𐤍 דָּגוֹן Dāgōn "The Grain"  
@@ -124,3 +126,5 @@ esaĝtur   𒃦   GA₂×ŠE+TUR "grain-store"
 𒈬𒂵𒅈𒊑𒅔 fill up the granaries  
 
 𒄯 ara₃	#erû arye "mill" < хьера ḥʳera  куырой k°yroj رحى rḥā רחיא raḥyā регьв rehv Reibe  <> गिरणी girṇī grain grind
+
+𒉽 𒉽 KÚRᵒⁿ 𒆳 mãt  ≈𒉽𒉽 munu₄ "malt"

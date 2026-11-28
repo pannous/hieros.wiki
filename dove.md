@@ -2,6 +2,9 @@
 
 "Taucher" "diver" doveʳ ⇔ salam peace  
 
+𒌅	tur₅tle dove 𒌅𒂊 tumᵇᵉ טויב Taube "pigeon"
+𒌅 tumᵇᵉᵗ saeampati  salampati culumbu
+
 𒌅𒆸𒄷 			tu-gur₄ mušen tugur dúgva "dove"  
 𒌅𒋽𒄷 		tu-gur₈ mušen  
 𒌅𒍀𒄷 		tu-gur₅ mušen  
@@ -11,7 +14,7 @@
 
 𒌨𒌅 	TÚG-ṭuʳ Tauch[[Tier]] 𓅂  
 
-# polyvalent completion:  
+# polyvalent completion:
 
 𒋢𒃶𒉌𒉡 	•pi-kan-ni-nu ( 𒋢 pelt )  
 𒋢𒃶𒉌𒉡 	pigeon  
@@ -52,3 +55,5 @@
 𒋎 ŠEMBULUGX 𒆪𒋗 	ku-šu => 𒋎 ŠEMBULUGX 𓋴 𓃀 𓎡 𓆌 !  
 
 𒆜𒄷;𒆜𒊕𒄷  KASKAL mušen;ir₇-saĝ mušen  irsaĝ   pigeon  እርግብ ʾərgəb <<      #uršānu  
+
+𒃲 [[𒃲]] [[𓅨]][[𓅪]] gal <> 🕊 golubica

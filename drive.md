@@ -1,4 +1,4 @@
-# drive treiben ⇔ [[dreh]] ⇔
+# drive treiben ⇔ [[dreh]] ⇔ [[taur]]
 
 𓂧 𓂋 𓀜 | drive away | drive ++ ⇔ 𐎄𐎍 𐎍 dll •drr (oppress) ⇔ [[terror]]  
 𓄿 𓂋 𓌗 | drive away, oppress | < قَهَرَ qahara √courir < ჩაგვრა čagvra  

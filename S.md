@@ -1,7 +1,7 @@
 𓋴 𴂵 ſ S ⇔ SH 𓇓 𓋿 𓋾 ʌ ⅄ 𐩪 ሰ 𐪊 in [[Halaham]]  
 
 [[𓋴]] S Γ ˢ -𐍃  󴚱 [[𓋿]]  
-[[𓊃]] Z Ś ṣ ṡ ς σ Σ  
+[[𓊃]] Z Ś ś ṣ ṡ ς σ Σ  [[𓍿]] [[𓎀]] [[c]]
 [[𓈙]] Š S C  <>
 [[𓐠]] (late letter S against ambivalence) vs  
 [[𓆄]] ß s sh  
@@ -15,7 +15,7 @@ s' [[causative]]
 
 s- 𐀭 sa 𐀮 se 𐀯 si 𐀰 so 𐀱 su  
 
-
+ś щ x ɕː in chinese <> polish ć tɕ j/q 
 
 @s [[šešig]]  @g [[gunu]]  
 

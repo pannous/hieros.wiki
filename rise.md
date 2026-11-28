@@ -83,3 +83,5 @@ causative form:
 
 tall طَلَعَ ṭalaʕa يَطْلُعُ yaṭluʕu to go up, ascend, rise  
 𓏏 𓋁 𓏮 | The East | طلوع tolu' (Ana)Tolia ανατολή anatolí ( sun rise )  
+
+berg ≈ berising    όρος (óros), ραχ̌ίν (rašín) σ̌ίνα m (šína), σχίνα (schína) mountain

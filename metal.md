@@ -450,3 +450,8 @@ Hephaestus — the smith-god ⇔ [[smite]]
 𒀸 𒄈 𒀭𒈦 𒄩𒀭𒁲 ina gir₂ parᵒzil ʳha-an-di : in Ger Bronzel Rande  
 𒀸 𒄈 𒀭𒈦 𒄩𒀭𒁲 ina gir₂ parᵒzil ᵏha-an-di : in gear ferosil Kante  
 𒀸 𒄈 𒀭𒈦 𒄩𒀭𒁲 By/with the edge of the sword  
+
+"That is why", according to Aleksandar Durman, "all eneolithic, or later gods of metallurgy are identified with fertility, and also why all gods in almost all early cultures – limp".
+e.g. Hephaestus "Hiebeisen"
+Wayland the Smith 
+Yoruba deity Ogun is strongly associated with iron, smiths, hunting and war gods

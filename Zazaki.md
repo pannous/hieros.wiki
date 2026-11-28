@@ -108,3 +108,5 @@ dull (as a knife) 	kor	⇔ kirkiran @ Kush ⇔ кунд 	kund ?
 𒆪𒄯𒊒 	ku-mur-ru amoren "count" @ Zazaki  ⇔ 𒈪𒉡 miʳnu  
 
 𒂀 DUB2 tepîn to throb @ [[kurdish]]
+
+𒆠 KI cih جێگھ cêgh @ Kurdish "place"

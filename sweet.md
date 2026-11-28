@@ -72,3 +72,6 @@
 ϩⲉⲗϫⲉ , pl. ϩⲉⲗϫⲏⲩ   mf. sweetness  
 ϩⲗⲏϫⲓ    f. sweetness  
 ϩⲟⲗϫ (q) ↔ ϩⲗⲟϫ      to be sweet  
+
+
+𓇗 𓌽 | Upper Egyptian barley |  мукх muq @ Mizraim 𓄟 𓋴 𓋴 шуж šuž

@@ -25,3 +25,7 @@
 # tainted vs pure
 𒃩 DAN₃ clean [[pure]]  
 𒆬 KU₃ clean 𒆬𒌓 [[pure]]  
+
+𒆬𒆬𒂵𒀀𒀭 ku.ku.ga.am3 "shining" <> 𒀯 चमकना camaknā, जगमगाना jagamgānā 𒀀𒀭 a.an 
+𒌓 𒌓 𒂵𒀀𒀭 dadag.ga.am3 "bright, pristine"
+𒂖 𒀀𒀭 sikil-am3 "pure, ᵠvirginal"

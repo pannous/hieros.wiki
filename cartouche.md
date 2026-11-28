@@ -2,6 +2,10 @@
 
 𒁹𒐀𒁹 ≈ 󴣎󴣏 ≈ 󴣎 𓇳 󴣏 in 𒁹𒀭𒄑𒋓𒈬𒄀𒈾 Saulmugina etc
 
+𓍲 𓈖 𓏌 𓅱 𓍶 "cartouche"  σχοινίον Schnüren  šnw 
+
+𓏠 𓈖 𓈙 𓍷 "cartouche" Mensch @ Menes
+
 vs [[house]] of [[horus]] [[name]] 󳲌 󳲍 󳲎 󳲏 󳲐 󴈼 󴈽 󴈾 󴊁 󴉑 󴉒 󴉓 𓊁 𓊂  
 
 󳲌 Archeology 󴄔 󴈼 󴈽 󴈾 󴅾 󴍻 󴍪 󴍫 …  𓊁 Serekh 󴇙 󴇚 󴇛 󴇜 󴇝 󴇞 => 󴊃 󴊇 𓉗  

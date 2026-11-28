@@ -18,6 +18,10 @@ Mit Rahina ميت رهينة mjt-rhnt 𓏠𓈖𓄤𓆑𓂋𓉴𓊖 "Memphis" mea
 𓄟 𓇓 𓇳 𓏥 Mizraim ∼ Ramses  
 𓄟 𓋴𓋴 𓇳 𓏥 Mizraim ∼ Ramses  
 
+𓇙 𓏏 | musician | @ Mizraim
+𓇙 𓊖 | Upper Egypt, Upper Egyptian | <> [[𒌇]] Dilmun 大麦 dàmài 𓇗 𓌽
+𓇗 𓌽 | Upper Egyptian barley |  мукх muq @ Mizraim 𓄟 𓋴 𓋴 шуж šuž
+
 Ramesses … "the land was named Aegyptus after him." (Manetho) ☑ 
 
 𓅓 𓋴 𓎛 𓆊 | crocodile |

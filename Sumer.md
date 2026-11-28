@@ -17,6 +17,8 @@ Because of the Spachbund between [[Sumerian]] and [[Akkadian]], see [there](Akka
 
 𒆠𒂗𒄀 ki-en-giʳ Sumer Land of black-headed people. 
 
+𒆠𒂗𒄀 kiʳenᵉgiʳ [[kur]] [[negro]]
+
 𓈖 𓅘 𓎛 𓀏 | Nakiri | 𒈾𒆠𒊑 na-ki-ri "enemy"  
 
 According to some data, the Sumerians are associated with the Hurrians and Urartians, and the Caucasus is considered their homeland.[26](https://scientificrussia.ru/articles/shumery-imeli-svjazi-na-kavkaze)[27](https://cdli.ucla.edu/pubs/cdlj/2014/cdlj2014_004.html)[28](https://unesdoc.unesco.org/ark:/48223/pf0000186004), coming via the [Samarra culture](https://en.wikipedia.org/wiki/Samarra_culture).  

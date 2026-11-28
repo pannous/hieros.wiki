@@ -1,3 +1,5 @@
+𒆠 𒂖 𒀀 KI.EL.A girl
+
 𓈙 𓂋 𓇋 𓏏 𓅩 | girl | #šrjt κόρη kórē™ ⇔ dròlla  𓅩 ⲃⲱⲕⲓ ⲡⲁⲣⲑⲉⲛⲟⲥ virgin  
 
 𓄟 𓅱 𓏏 𓏏 𓀔 | girl child | mesotite Messutth / Mississ ταλιθά (𓏏 Teil/Tell)  

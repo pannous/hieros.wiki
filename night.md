@@ -150,3 +150,5 @@ Arabic: لَيْلَة f (layla), لَيْل (ar) (layl) (collective)
 𒉎 NI night in  𒉎 𒉡 𒂀𒁍𒁺 ní nu¬ dub₂bu-ĝen  I can find no rest. 
 
 𒁀𒌓𒁺𒉈 𒈿𒅇𒉆  ba-e3-de3 nu2-u3.sim  I shall lie down alongside you.   √bed √bode √night √sym
+
+noc /nots/

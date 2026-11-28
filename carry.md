@@ -39,3 +39,7 @@ gerere : gebären ⇔
 𓈎 𓅱 𓂋 𓏤  ([you](𓎡) [[are]] 𓇋𓎡[[𓀗]] [[serf]])  
 
 𒁀𒉌 𒅔𒆭𒊑 ba-ni-in-kur9-re bring in, carry in
+
+
+𒌨 𒄖 𒆷 𒊕 𒄑  𒉡 𒌒 𒊏 𒊏  ur-gu-la saj jic nu-ub-ra-ra  The lion did not slay
+𒌨 𒁇 𒊏 𒆤 𒃢 𒉡 𒌒 𒋼𒀀 𒊑 ur-bar-ra-ke4 sila4 nu-ub-kar-re wolf was not carrying off lambs

@@ -494,4 +494,6 @@ Ancient North  Ge'ez   Phoenician  Aramaic   Arabic  Hebrew
 
 𒄾 ḪUL₂  <> [[Haraham]] خروف  ḫarūf 🐑 vs [[alpha]] / futhark
 
-IAOUEH ≈ YHWH Jacob יַעֲקֹב yaʿăqōḇ "he'll heel" see [[elamite]]
+𜐂 𜎼 𜎌 𜎆 𜑁 𜎈 𜎁   IAOUEH ≈ YHWH Jacob יַעֲקֹב yaʿăqōḇ "he'll heel" see [[elamite]]
+𜑁 𜎆 𜎌 𜎼 𜐂  eʳuoaiᵐ [[haraham]] [[Elamite]]
+

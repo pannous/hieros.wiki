@@ -9,6 +9,8 @@ neolithic-inventions
 Bronze Age on wikipedia is inprecise/outdated:  
 Arsenic bronzes started earlier and in Anatolia, Caucasus, the Balkans.  
 
+Development instead of inventions
+
 Cold copper working was already part of the early European farmers before they reached the Danube [and beyond](https://en.wikipedia.org/wiki/Old_Copper_Complex)  
 
 The dating of inventions is very tentative, a 'first' find might point to the general region, later broad adoption of an invention can be distant from its origin. Also there are often many stages of an invention, as becomes evident in the development of strings and ropes, which first occurred naturally and later were refined by thicker and thicker multi-plyed strings into proper cords. Interestingly hemp ropes reached China only 2800 BC!   A similar multi step development of clay vessels, fired clay and proper ceramics is much easier to trace because of the durability of clay objects.  
@@ -175,6 +177,7 @@ either worn as necklaces, headdresses, sewn onto clothing or attached to other a
 * 20-10 ka: Zarzian / Natufian *Broad-spectrum* revolution* nuts, legumes, small game, fish, mollusks  
 * 16 ka **shaft* straighteners**  (Çakmaktepe Khiamian culture)  
 * 16 ka Wadi Hammeh 27 **circular* stone buildings** 14m radius, wooden pole support  
+* 15 ka symbolic clay ornaments
 * 14 ka Shubayqa Jordan **baked* bread**  
 * 13 ka:  **beer** in Haifa, [Natufian](https://en.wikipedia.org/wiki/Natufian_culture)  
 * 13 ka: dentistry in italy (bitumen fillings) ⇨ 7000 BC in Baluchistan drill  

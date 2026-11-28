@@ -11,6 +11,10 @@ The main gods and founding father of Egypt conspicuously have M-N in their names
 
 Children of Man see [[human]] Herman @ Media :
 
+𓏠 𓈖 𓈙 𓍷 "cartouche" Mensch @ Menes [[𒎙]] 𒌋𒌋  man "king" <> magnum manager
+
+𓍲 𓈖 𓏌 𓅱 𓍶 "cartouche"  σχοινίον Schnüren  šnw 
+
 Mensch = slave vs aryan = [[slave]] ...
 𒆳 mãt < mont < mount 𒊩𒆳 minions 𒊩 MUNUS mons [[slave]]s  𜓚𒈠 𜎷𒈣
 

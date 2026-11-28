@@ -1,3 +1,5 @@
+cena "price" 
+
 603	钱	qián	qian2	coin/money	qián:钱:⿰钅戋 jīn jiān	
 290	光	guāng	guang1	SHINE glanz <> 毌 COIN guan	light/ray/bright	guāng:光:⿱⺌兀 xiǎo wù	
 984	借	jiè 	to lend/to borrow/excuse/pretext/by means of	jie4	COIN 钱	qían 奖 jǐang  	to lend/to borrow/excuse/pretext/by means of	jiè:借:⿰亻昔 rén xī

@@ -1,5 +1,5 @@
 https://en.wikipedia.org/wiki/Nome_(Egypt)  
-
+𓂜
 [Nomes](https://en.wikipedia.org/wiki/Nome_(Egypt)) Nord [[𓈠]] [[𓈡]] [[𓈢]] [[𓈣]] [[𓈤]] [[𓈦]] [[𓈧]] [[𓈨]] [[𓈩]] [[𓈪]] [[𓈫]] [[𓈬]] [[𓈭]] [[𓈮]] [[𓈯]] [[𓈰]] [[𓈱]] [[𓈳]] [[𓈴]] [[𓈵]]  
 Nomes Süd [[𓈶]] [[𓈷]] [[𓈸]] [[𓈹]] [[𓈺]] [[𓈻]] [[𓈼]] [[𓈽]] [[𓈾]] [[𓈿]] [[𓉁]] [[𓉃]] [[𓉄]] [[𓉅]] [[𓉆]] [[𓉇]] [[𓉈]] [[𓉉]] [[𓉋]] [[𓉌]] [[𓉍]] [[𓉎]]  
 
@@ -15,7 +15,7 @@ Greek “nomos” means “law”, forty-two provinces
 The number of nomes changed through the various periods of the history of ancient Egypt.  
 Location of some still remain uncertain. The ancient Egyptian term for nome was “sepat” maybe from [[separate]] "seven"  
 
-# nomes of Lower Egypt  
+# nomes of Lower Egypt
 NL1	[[𓈠]]	first,  𓊅 𓌉 White Walls, capital 𓏠𓈖𓄤𓆑𓂋𓉴𓊖 Memphis, God	Ptah  
 NL2	[[𓈡]]	second, ≠ 𓍜 capital 𓐍𓋉𓅓𓊖 Khem, God Horus  
 NL3	[[𓈢]]	third,  𓆄 𓅃 feather-horus, God Hathor ⇔ 󳲆 󳲇 󳲈 󳲉 󳲊 󳲋 nome X?  
@@ -41,7 +41,7 @@ NL19	[[𓈳]]	nineteenth  󳊕 Am-Khent ⇔ Kind capital Per-Bastet (Bubastis) �
 NL19b	[[𓈴]]					    Im-Peḥ (Am-Peḥu)  
 NL20	[[𓈵]]	twentieth   󳳅𓏚/ 𓅌𓏚 Sep-d (Sopdu)  
 
-# nomes of Upper Egypt  
+# nomes of Upper Egypt
 NU1	[[𓈶]]	first Ta-Seti, capital 	𓍋𓃀𓃰𓅱 𓎶 𓈊 Elephantine, modern Aswan (< Al'phan), God Khnum  
 NU2	[[𓈷]]	second Wetjes-Ḥer, capital 𓌥𓃀𓊖 Djeba (Apollonopolis Magna), modern Edfu  
 NU3	[[𓈸]]	third Nekhen (Hierakonpolis) El Kab "Shrine", Goddess Nekhbet •Nekhen-Ba'at  𓇑 𓃀 𓏌 𓏏 ⇔ 𓈖𓏏𓂋𓏯𓅐 ⲛⲟϣⲉⲣ  
@@ -68,6 +68,12 @@ NU20	[[𓉌]]	twentieth N‘aret Khentet 	𓉌 (Atef-Khent) 	Henen-nesut (Herakl
 NU21	[[𓉍]]	twenty-first N‘aret Peḥtet 	𓉍 (Atef-Peḥu) 	Shenakhen Ium'ā (Crocodilopolis, Arsinoe) 	Faiyum 	Khnemu  
 NU22	[[𓉎]]	twenty-second Mednit/ Medenit 	𓉎/𓉏 (Maten) 	𓁶𓏤𓃒𓏪𓊖 Tepihu (Aphroditopolis) 	Atfih 	Knife 	Hathor  
 NU22A	[[𓉏]]	twenty-second ^^  
+
+𓅨 𓇗 𓎆 𓏥 | magnate of the Tens of Upper Egypt | Pharaoh Sudan ++
+𓅨 𓇙 𓎆 𓎆 𓎆 𓀀 | magnate of the Tens of Upper Egypt | Pharaoh Sandan! +++ 𓎆 𓎆 𓎆 30 / Sand +++
+𓅨 𓇙 𓎆 𓏥 | magnate of the Tens of Upper Egypt | Pharaoh Sander
+𓅨 𓇚 | Magnate of the 'Ten of Upper Egypt' | gWahret Sudan(10) / Versuten / Wasudten
+
 
 Extra:  
 𓉌 𓉍 ⇔ 𓉄 𓉅 ⇔ 󴄮 󴄯 󴄰 󴄱 󴄲 󴄳 󴄴 󴄵 󴄶  

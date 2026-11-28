@@ -28,6 +28,8 @@
 
 alone ⇔ solo ⇔ apart ⇔ getrennt entteilt entzwei twine ⇔ [[dual]]  
 
+𒀸 𒉌𒉈 dili-ni-ne getrennt "alone" @ Dilmun > δeul > seul solo  یالڭز yalñız
+𒀸𒉌𒉈 INA-ni-ne "alone"
 
 𒁲𒇻  de-lu √teil 2  
 𒁲𒇻  single, unique  
@@ -47,3 +49,4 @@ alone ⇔ solo ⇔ apart ⇔ getrennt entteilt entzwei twine ⇔ [[dual]]
 
 𓂧 𓋬 𓅓 𓆓 𓏛 | join | syn = 2 >  
 𓂧 𓋬 𓅓 𓆓 𓏛 | unite | ενώνω  
+

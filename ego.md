@@ -82,3 +82,4 @@ Köner "He, king"
 𒆠𒀀𒄠 ki-a-am  
 𒆠𒀀𒄠 "even I"  (G!)  
 
+lubić "I like, to like" love.ich

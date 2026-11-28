@@ -13,7 +13,7 @@ fish ≈ [[vessel]]
 
 𓆛 ⲣⲁⲙⲓ rami 𓂋 𓅓 𓆛 𓂻 URIM [[𒌶]] URIN ⲣⲁⲙⲓ pêma πῆμα @ [[Rhein]] arrain @ basque  
 
-𜏠 ma <> min "fish" @ Dravidian
+𜏠 ma <> min "fish"   मीन mīn @ Dravidian <> மீன் mīṉ  <> 𒀭 AᴹN  
 𜐪 ne
 
 𒊻 ᵖus < 𒄷 < [[𒄩]] < [[𒄫]] piš < [[𒆒]] peš₅ < 𒅋 [[fish]] PEŠ₆ 𒆓𒆓 ᶠesir₃ fisher  

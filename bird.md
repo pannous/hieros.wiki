@@ -14,7 +14,7 @@ G. 𓄿 𓅀 𓅁 𓅂 𓅃 𓅄 𓅅 𓅆 𓅇 𓅈 𓅉 𓅊 𓅋 𓅌 𓅍 �
 𒄷 ≈  
 𒉅 buru₅  bird / locust  
 𒉆 𒉅 ≈ 𒄷𒎕 🦗 bir₅ bur₅ 𒎕 PIR₂ praying mantis ⇔ bird  
-𒉆 BIR₅ bird 𒤤𒑙 = 𒤵  𒤸  𒤷 𒤶  𓅨
+𒉆 BIR₅ bird 𒤤𒑙 = 𒤵  𒤸  𒤷 𒤶  𓅨  partridge 𒃲 galliform
 𒉆 NAM 鳥 鸟 niǎoᵐ 𒤵 
 𒉆 SÍN šena ᵐᵃšen 𒄷 mušen  𓅩 𓂋   𒤤  𒤑  𒛿 𒛽 𒜀 𒛾 
 𒊻 bazbazₓ bazbaz 	𒊺𒄷𒄷 ba-ba-za #paspasu bibad.mušen 𒊺𒄷𒌉𒄷  	"a bird"  

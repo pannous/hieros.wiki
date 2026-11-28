@@ -15,7 +15,7 @@ duce = dictate, talk, lead, command (seduce), Zügel, ᵈyoke
 
 ⲇⲟⲩⲭ 	 🇬🇷 m. duke, prince, king, leader  
 
-𒌇 TUK Zügel
+𒌇 TUK Zügel, take (as wife) dūcō [[duce]]  تَزَوَّجَ tazawwaja הִתְחַתֵּן 
 𒍠 ZAG 𒍨 ZIQ Zügel 
 𒂈 ŠUDUN 𒋗𒁕 ŠUDAᵘᵐ  ζυγόν zugón 𒄿𒌑𒃷 ciugan : 𒄑𒍣𒃶  ĝeš zi-gan 
 𒋝𒊒 zík-ru Zeuger "man"  
