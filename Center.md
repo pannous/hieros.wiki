@@ -6,6 +6,8 @@
 
 𓄣 c-r-t ⇔ c-n-t central 𓁷 𓄣 𓏏  xīn™ 心  
 
+𓄣 core[[ment]] 铭心 míng xīn [[mind]] center
+
 centipede = cenpod[[𓊃]]𓊪𓅮!  
 [[𓊃]] [[con]]  
 

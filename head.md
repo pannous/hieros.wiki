@@ -1,4 +1,4 @@
-𓁶 𓁷 𓄂 𓏏 𓏤 head / cat  
+𓁶 𓁷 𓄂 𓏏 𓏤 head / cat  𜎽 𜎅 𜑾 𜐵 hatpak 
 
 # [[𓁶]] 𓊪 top ⇔ Haupt [[𓁷]] [[capital]]
 
@@ -60,3 +60,5 @@ tèːt-à	tête toːy-ˈa	dȅb Top huːpʼ-e Haupt @ Omotic
 𒂕𒊏 ejer-raⁿ stern 𓋴 𓂧 𓄢 (tail of boat)
 
 κώδεια kōdeia (poppy head) !!	Cuz
+
+kalpak, qalpaq or calpack, is a Turkic high-crowned cap 

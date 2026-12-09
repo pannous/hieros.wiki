@@ -2,9 +2,13 @@ NUMBERS
 
 𒉌𒄿𒁀 ni-iᵐba number(s)  
 
-1 𓏤 𒁹 𒀀𒀭 1.am3 unum 1-ieme
+1 𓏤 𒁹 𒀀𒀭 1.am3 unum 1-ieme 
 2 𓏮 𓏭 𓏻 𒈫 2-cieme 𒆚
 3 𓏥 𓏦 𓏧 𓏨  𓏩 𓏪  𓏫  𓏬  𒐈 3-ciemes 𒄰 [[𓊗]] 
+
+𒀭 ANᵉ  𜎝	 𜎞	  𜐪 𜒇  
+𒀮 MINᵉᵇ  𒈫 𜑊𜎂 𜑎 𓏠 𓈖    மீன் mīṉ  <>    मीन mīn  𜏩 𜏔 𜏐 𜏚  ? 𜎎 ?	
+𒀯 MUˡᵉ 𜎥   𜎷 𜓚 𜏠 ?
 
 # Numbers
 󴪨 󴪩 󴪪 󴪫 󴪬 󴪭 󴪮 󴪯 󴪰 󴪱 󴪳 󴪴 󴪵 󴪶 󴪷 󴪸 󴪹 󴪺 󴪻  
@@ -263,6 +267,7 @@ Coudée-turin Lineal (ruler)
 # tell  
 𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 Zahl թիւ Teil tʿiw tell tellan telja თვლა tvla [[count]] ( L reading )  
 
+𒀯𒋼 multisᵃˡ מַזָּל mazál [[zahl]] "constellations"
 
 # counting numbers
 sumero ⇔ numero  

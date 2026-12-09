@@ -1,7 +1,7 @@
 
 𒋛 SI | sign | meaning  
 --|------|---------  
-ši  | [[𒅆]] | shi  
+ši  | [[𒅆]] | shi 𜐰 si "see" 
 ṣi  | [[𒍣]] | ZI swell, issue, usher  
 SI	|	[[𒋛]]  | σ sigma  
 SI11	|	[[𒋝]]  | σ sigma  

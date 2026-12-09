@@ -1,11 +1,14 @@
-[[𓂿]]  
+[[𓂿]] 𓌫 𓂾 𓃀 ped: 
 
-𓍑 𓇋 𓋴 𓀜 | argument, dispute | 𓍑 𓄿 𓏴 𓏤  
+𜎩𜎅 pe-t pet fight 𒀉 pe₃-et 𒁁𒌓 be-ut "battle, fight" <>  [[𒉽]] pap
+𒉿𒋾𒅕 pi-ti-ir /pet-ir/ or /peti-r/ meaning “enemy” (fighter) #nakru
+𜎼𜐲𜐩𜏊 𜎩𜎅𜒇𜏊 akkara petnra "whoever rebels"  
+
+𓍑 𓇋 𓋴 𓀜 | argument, disPute | 𓍑 𓄿 𓏴 𓏤  
 
 𓇋 𓎛 𓄿 𓂡 | fight | fighado : fight  
 𓂝 𓎛 𓄿 | fight | [f]oher fecht  
 𒀀𒁕 a-da "fight, contest? word riddle?"  
-
 
 𓂚 𓄿 𓀜 | fight |  
 

@@ -6,7 +6,8 @@
 [[𒉡]] NU ≈ MU in 𒉡𒉭 ᵐnu.nus 𒊩 	munus µwoman ⇔ nun  
 [[𒎏]] NIN 𒎐 nin9 nin₉ niña	sister  
 [[𒉣]] NUN •MAN male vs [[𒊩]] MUN [[nun]]  
-
+𜎜 ≈ 𔒴 ≈ 𐊵 N @ Carian ≠ ψ Ψ [[9]] 
+𜎠 𜎜 𔒴 尔 nu no nü ni nin 你 "you" 女 您
 
 # [[MUN]]  feMinine
 [[𒊩]] feminine, woman, Minne  

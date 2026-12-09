@@ -25,6 +25,8 @@ fruit < [[part]] of plant
 𒄒 [[FRUIT]] ⇔ Bura / Purattu ⇔ pruma plum 𒄑𒄒 šennur  
 𒄒 Bura / Purattu ⇔ Euphrat 𒀀𒇉𒌓𒄒𒉣  
 𒄒 Bura < berry > #bulīlu abulillum  𒀀𒁍𒇸𒈝  a-bu-lil-lum  "boxthorn berry"  <<< specific!  
+𒄒 <> 𒆜 cala = fruit in  𒆜 KASKAL course 𒆜 •calla de camino (road) 𒆜 [caravan](http://www.sumer.grazhdani.eu/index.php) 𓊖  
+
 
 𒉄 bulug₄ •burug بەڕوو berrûᵍ •[[fruit]]
 𒉄 bulug₄ ≈ بلوط ballūṭ "oak"

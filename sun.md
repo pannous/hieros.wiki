@@ -523,4 +523,6 @@ szent
 
 𒄘 gù gold gun₂ coin 💰🥇🌞 "talent" vs 𒈠 𒈾 ma-na mina 🪙🌑  
 
+[[gunu]] 𒌗	𒌚𒌓  𒌘𒌙  moon 𒊩 mun 🌕 🌑 ≈ 𒌓 🌞 gunu [[gyne]] female counterpart of [[sun]] ?
+
 𒂖𒇽 ʰel-luᵐ ʰel-luˢ hell, illumine, illustrious 𒈤𒁲𒁲

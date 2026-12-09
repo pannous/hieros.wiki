@@ -17,6 +17,9 @@
 [[𓂋]] PIE wer "be/make wary/aware " in wehr 𓁹 ὁράω οὖρος watch ὤρα care [[guard]]  
 [[𓊮]] fire 'boil' PIE wer ⇔ ^^ fire guard  
 
+𜐺𜎅𜑐 ku-t-h “I protected”
+𜐺𜏧𜐳 ku-ti-k kutik "guard" ≈ [[ensi]] [[puzur]]
+
 [[𒆸]] GUR₄ guard 𒆸 LAGAB "block" •gab "rail, fence, side-wall"  
 [[𒂷]]  𑀕𑀭𑁆𑀳 *garha* ≈ "house" / [[Korb]] <> granary ...
 [[𒂷]] GÁ/MA ≈ Home

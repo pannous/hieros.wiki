@@ -16,6 +16,11 @@ U39 [[𓍞]]   rise    reiß    post of balance
 𒌌𒇷𒆷 ul-le-la elevate <
 𒌌𒇷𒆷 arise, raise
 
+# rauf / runter
+𒊒 RU   𜒋 𜒍 𜒎 ri₂ @ Elamite 𜂉 𜒌 𜒐 𜒏 1/[[rise]] 
+𒊒 RU   𒦕   Rind  𒚯 𒚰 𒚴  𓃾 𒚵 𒚶  AM 𒄠 𒀫  
+𒊒 RU   𒚴 𒚰 runter ⇩ ⟱ sub #šub "fall, throw, remove" 
+
 
 ⲣⲁⲛⲥⲉ ranse - promote  
 

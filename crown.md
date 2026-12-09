@@ -195,3 +195,5 @@ Wanderwort : Taj тәж تاج تاج tāg թագ tʿag таж taž
 𒄖𒍝𒇻 	throne-bearer Kanzel Kanzler  
 
 𒊕 Kopf in 𒊕𒁺 qaqadu qaqqadum 𐎖𐎄𐎖𐎄 •qpr/qdqd qoḏqōḏ קָדְקוֹד [[peculiar]] crown (of head)
+
+kalpak, qalpaq or calpack, is a Turkic high-crowned cap 

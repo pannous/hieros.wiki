@@ -1,4 +1,4 @@
-# mind  
+# mind
 
 [[𓄣]] [[ment]]  闷  
 
@@ -57,3 +57,5 @@
 𒊮𒅗 𒀀𒁶 𒆕𒈬𒌦  šag4-zu a.gin7 du3-mu-un 𓄣  how is your heart ......!  
 
 𒈬𒌦𒁺𒂊 mu-un-du₁₁-e √mund "spoke"  
+
+𓄣 core[[ment]] 铭心 míng xīn [[Mind]] [[Center]]  Kamin Kerzen Herz = Heiz-Organ  

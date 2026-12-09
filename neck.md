@@ -100,3 +100,5 @@ gù/KA 𒄘 къамкъарг кӏесаркӏаг kʼēsərkʼəɡ? ⇔ ծոծ
 𓈖 𓅘 𓎛 𓃀 𓄹 𓏏 | neck | neck-bone™  
 
 𓈖 𓐍 𓆼 𓄿 𓐍 𓆼 𓄿 𓌅 | (adj.) pendulous | √neige 'n.g ∢ angle ➙ hängend @ neck !?!  
+
+𒆳 mat ≈ 𜐪 in 𜎽𜐪𜐲 ha-ne-k₂ / ha-mat-k₂ beloved (of) 𓌸𓂋 √hammer

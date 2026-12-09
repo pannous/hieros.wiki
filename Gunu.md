@@ -52,7 +52,7 @@ Not commonly counted as gunu forms:
 [[𒃽]] GASHAN 𒌋 ù.gunu ⇔ 𒌋 ù ego  
 [[𒍠]] 𒋺 gunu ?  
 𒋫 ṭa => 𒊭 ša  
-𒌗 	𒌘 	𒌙 	𒌚  
+𒌗 	𒌘 	𒌙 	𒌚 𒌓  moon 𒊩 mun 🌕 🌑 ≈ 𒌓 🌞 gunu [[gyne]] female counterpart?
 𒅔 IN 𒉌NI  𒥈 𒥆 𒭕  ≠ 𒥇 𒥉 𒥊 inversion !?
 
 

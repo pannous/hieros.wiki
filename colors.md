@@ -51,6 +51,7 @@ well attested color words:
 𓐍 𓋴 𓃀 𓆓 𓈒 𓏥 | lapis lazuli | 1. caspian 2. quartz petra 𓃀 𓆓 𓈒 𓏥 ⇔ blue  
 
 🟥 𓍿 𓅓 𓋴 𓏞 | kırmızı|red, ruddy, violet| kırmızı ⇔ Kirsch karmir karim chroma carnelian (skin/meat)  
+🟥 𓍿 𓅓 𓋴 𓏞 | κάλαμος kálamos “reed, ink pen” reed ≈ 🟥
 🟩 𓎡 𓄿 𓅱 | carun|GREEN/grün ∼ gwyrdd@cym ∼ verd   կանաչ  kanaçʰ  grün.ig ⇔ qrnit Granit :  
 🟨 𓈎 𓈖 𓇋 𓇋 𓐏 | ≈ grün 🟩  
 🟨 𓈎 𓈖 𓇋 𓇋 𓐏 | ∼jaune  🟨  yellow [Sonne🌞] Günne [[𓇳]] gün  
@@ -62,7 +63,7 @@ well attested color words:
 🔵 𓐍 𓋴 𓃀 𓂧 𓈒 𓏥 | blue, blue-black (of hair) | 𓃀 𓂧, 𓃀 𓆓 > black, blue  
 ⚫ 𓐍 𓋴 𓃀 𓆓 𓈒 𓏥 | blue, blue-black, lapis lazuli |  🔵 𓐍 Goy - / ⚫ 𓐍 Kar - [[Schwarz]]
 ⚫⚫ 𓋴 𓃀 𓂧 𓈒 𓏥 | swarthy | سَوْدَاء sawdāʾ svartur შავი šavi[[de]] שחורה \ שְׁחֹרָה sh'khorá 
-⚫ kara kala : black color 𓐍 黒 kuro काली কালো kalo  
+⚫ kara kala : black color 𓐍 黒 kuro काली কালো kalo κάλαμος kálamos, “reed, ink pen”
 𓐍 graun Green color chlora [𓐍 Transliteration](https://en.m.wikipedia.org/wiki/Transliteration_of_Ancient_Egyptian#𓐍)  
 [[𓐍]] [[gray]] grey grau char kara  > color kala كحال хура chrome  
 [[𓆎]] kharma chrome chemie 𓆏 nigra qerner שְׁחֹרָה sh'khorá vs أَسْوَد ʾaswad schwarz ash-[[white]]  

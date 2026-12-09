@@ -1,6 +1,6 @@
 🦷  
 
-[[[𓄑]] 𜒚 sa sar 𔒂 sú® •çurᵒⁿ ˢ[[horn]]  
+[[[𓄑]] 𜒚 𜒛 𜔇 sa sar 𔒂 sú® •çurᵒⁿ ˢ[[horn]]  
 [[𓂏]]  
 [[𜒣]] z 𜐎 ze 𜐇 vs [[thorn]] dorn dent [[𓏚]]  
 [[𒊿]] zin Zahn 𒊿𒉡 šin-nu šinnu  ስን sən  שִׁנָּא سِنّ sinn  [[tooth]] عَظْم ʿaẓm  
@@ -15,8 +15,8 @@
 [[𐎘]] THANNA  
 [[牙]] ngà ⇔ 𒃸 GÁN  
 𒯛 𒑋 𒍦
-𜎄 𒈫 𒍝 𒄑	  	 
-𜒣   𜐇 
+𜎄 𒈫 𒍝 𒄑 za iz	  	 
+𜒣   𜐇 ze / dent [[delta]]
 𒆕 kak cac 𜒣 zack церг cerg
 
 # ivory 𓄑 𓃰

@@ -6,6 +6,8 @@
 
 𒃶 ḪE₂ hail 𒃶𒄿𒄿 𓇋 𓄿 𓅱 𓀢 praise <> jubel YHWH
 
+𜑤𜒋𜎂 ki₂rina / kere care 𓂓 haraham 𒄀𒊑𒈾 ki₂-ri-na kirina "worship" Elamite <> grand
+
 Harakam > Halaham was the earliest [[Alphabet]]ic ordering of signs, attested since 1500BC, together with the Abjad. The Abjad belonging to North-Eastern Semitic traditions and the Halaham to Southern Arabic / Semitic traditions, but also reaching as far north as Syria.  
 
 Broadly similar scripts of ancient Yemen, Dhofar/Ẓufār(Oman) and ancient North Arabia, whose alphabets begin with the sequence h-l-ḥ-m are therefore called halḥam.
@@ -497,3 +499,6 @@ Ancient North  Ge'ez   Phoenician  Aramaic   Arabic  Hebrew
 𜐂 𜎼 𜎌 𜎆 𜑁 𜎈 𜎁   IAOUEH ≈ YHWH Jacob יַעֲקֹב yaʿăqōḇ "he'll heel" see [[elamite]]
 𜑁 𜎆 𜎌 𜎼 𜐂  eʳuoaiᵐ [[haraham]] [[Elamite]]
 
+# kyrie haraham
+24. [n]u-un ki₂-ri-na hi-ih-[na] 𒉡𒌦𒄀𒊑𒈾𒄭𒄴𒈾 by 𓂓 worshiping you 
+26. hu-ur₂-tu₃ ki₂-ri-pi(-)[up] 𒄷𒌫𒍏𒄀𒊑𒉿𒌒   for the court of 𓂓 priests

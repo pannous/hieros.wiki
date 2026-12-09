@@ -1,12 +1,17 @@
-# char  
+# char
 
 charcoal was a main trade item in wood deplored centers, as it carries a much higer energy per weight ratio and can thus be brought much more easily from the periferal.  
 
 𓐍 •kr  
 𒊹 šar  
 
-𒄖𒄴𒇻 gu-uḫ-lu kohl  
+𒆳	kur "burn" PIE *gʷʰer* 𒆪𒊏 ku-ra /kůra/ char “to scorch” > 
 
+𒄖𒄴𒇻 gu-uḫ-lu kohl  qalûᵐ coal [[burn]]
+
+𓍋 𓃀 𓅱 𓊮 |  brand, scorch | 
+𓋴 𓌳 𓄿 𓄿 | burn up | scorch 
+𓊃 𓎡 𓋴 𓎝 𓏥 | destroy | squash/scorch
 
 Even though opposite colors, charcoal is related to char and chalk as [[scribe]] material, known even in [[ink]]  
 
@@ -22,3 +27,8 @@ Even though opposite colors, charcoal is related to char and chalk as [[scribe]]
 
 𒄫𒈤𒄷 	kir-maḫ-ḫu  
 𒄫𒈤𒄷 	kiln, large oven  
+
+
+𓈖 𓍇 𓏌 𓏲 𓐍 𓊮 | heat | √anzünd محروق 
+𓈖 𓍇 𓏌 𓏲 𓐍 𓊮 | be scorched |  یانمق yanmak
+𓈖 𓏏 𓃀 𓄓 | scorch, parch | anti-burn/parch… ? -

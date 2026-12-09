@@ -1,5 +1,7 @@
 [[Xerxes]] zar shar < [[𓇓]]  > 𓇓 𓏏 𓈖 [[sultan]] ⇔ [[sir]] [[syrer]] [[Ashur]] [[Sargon]]  
 
+𓇓 in 𒞋 𒈗  𓃬 𛻰  ⇔ 𒞋 𒞌 𒞈 𒞇  𒞊   [[puzur]] 𓄂 𓏏 𓏤  𒂗  𒞉   patesiʳ   𓃶 𛻶 𛵈  𛽽𛽾𛾕 royal houses
+
 [[𓂦]] Tosorthros  
 
 𓅭 𓇳 SaRe  

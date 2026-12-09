@@ -94,7 +94,7 @@ Tajik: сандали (sandali)
 
 𒐼𒋗 ŠA-ŠU Sessel "furniture"  
 
-ⲧⲟⲧⲥ m (tots) totze ha eareth phruit  
+ⲧⲟⲧⲥ tots  seats, chair; sofa   "totze ha eareth phruit"
 
 椅子 (zh) (yǐzi) hin-sit  
 
@@ -105,3 +105,7 @@ Arabic ثور (t̠wr) : Hebrew שור (šwr) with Sanskrit स्थूर (stʰ
 Somali: kursi cagaha (footstool)  
 
 𜑷	šeя 𒁹 + 𒀸 + 𒁹 = 3  𜑰
+
+
+𒆠𒋢 	ki-su  
+𒆠𒋢 	a reed, footing, plinth <> Kissen

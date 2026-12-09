@@ -1,4 +1,5 @@
 count [[numbers]]  
+# todo: Move everything that's not related to the WORD count to the numbers.md
 
 count @ Hand-Kante  
 count in 𒋗 quint 5  
@@ -116,3 +117,5 @@ where 𒅅 g̃al2 may be omitted. "One-half", however, is 𒋗𒊒𒀀 šu-ru-a,
 
 Zienz	grefo	comes	Graf	count
 Malik  Malzienz	marchgrefo	marchio	Markgraf	margrave
+
+𒀯𒋼 multæsᵃˡ מַזָּל mazál [zahl](count) "constellations"

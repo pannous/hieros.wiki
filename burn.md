@@ -14,21 +14,33 @@
 
 судзын (suʒyn)	цæфсун (cæfsun)  
 
+# char
+𒆳	kur "burn" PIE *gʷʰer charm		#napāhu @ 𓎟 𴄬  Napf 𓎱 ≠ 𓎲  𓋞  𓋟  [[𓋠]]  𓅉
+𒆪𒊏 ku-ra /kůra/ char “to scorch” > qalûᵐ coal [[burn]]
+
+# coal
 𒐊𒃲𒇻𒌑𒅆 i-ḳal-lu-u2.ši iqallûši  
 𒐊𒃲𒇻𒌑𒅆 burn (a woman) ⇔ έγκαυ călŏr “heat” ⇔ Ikarus  
 
-# both
 𒆠𒆷𒇷 𒋗𒉡 𒐊𒃲𒇻𒌑 𒋗𒉡𒋾  
 kalali  sunu i'ḳallū  sunt  
 all two shall be burned  
+
+qalûᵐ colima 𒋰
+
+# flame
+𒇷𒈠 li-ma 𒇷𒅎𒈠 li-im-ma lima lůma flame "burn" 
+
+𒅎𒆪𒌓 ᵡIM-QU-UTU cremate! √charm chemo-  
+𒅎𒆪𒌓 ᵡIM-KU-bir₂  
+𒅎𒆪𒌓 burn  
+
+𒌑𒆪𒊌	u₂ku-x
 
 𓁀 supine elite vs 𓀄 flexed burial, 𓊮 cremation absent in Egypt  
 
 𓏌 urn < vrn < fireⁿ brenn [[burn]]  
 
-𒅎𒆪𒌓 ᵡIM-QU-UTU cremate! √charm chemo-  
-𒅎𒆪𒌓 ᵡIM-KU-bir₂  
-𒅎𒆪𒌓 burn  
 
  adolere (“burn”)  altus (“high”)  
 

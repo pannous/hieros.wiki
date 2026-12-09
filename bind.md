@@ -118,3 +118,6 @@ zurig ⇔ √ר־כ־ב r-c-b rück-up
 ud saĝ gig2-ga a2 bi2-ib-la2-a re
 𒌓 𒊕 𒈪𒂵 𒀉 𒉈𒅁𒇲𒀀𒊑
 the storm which pinioned the arms of the black-headed people. (bind fessel)
+
+# rope
+𒊏𒀊𒉺 ra-ap-pa 𒊏𒅈𒁀𒄴 ra-ar-ba-h /rarpa/ /rapa/ rope "to bind" <> rig

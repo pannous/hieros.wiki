@@ -19,6 +19,7 @@ hold, lead ⇔ ziehen 𐍄𐌹𐌿𐌷𐌰𐌽 [[tie]] ⇔ set ⇔ [[take]] trag
 
 𓍼 𓂻 | set out, depart (to) | ziehen  
 
+𜎝 𜎆𜑠𜒉𜏧 nu u₂-te-n-ti "you lead" √tenir ≈ pull
 
 𓋴 𓍬 𓍿 𓄿 𓂻 | ↭ ziehen? |  
 

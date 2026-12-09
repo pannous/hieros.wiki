@@ -35,3 +35,5 @@ From Proto-Indo-European *key-d-, a dental extension of the root Proto-Indo-Euro
 𜏥𜎂 zana žaná жана́ зан@Tajik gyne san 𓊃 𓏏 𓁐 zant жанчы́на žančýna Jeanne Jana ⇔ жаңа "new" "and"  
 
 𓎛 𓆰 𓈖 𓎡 𓂠 | make offering | ḥnk | schenken "to give"; PIE *skenk-* "to pour"; skink (archaic "to pour")
+
+𒆳 mat ≈ 𜐪 in 𜎽𜐪𜐲 ha-ne-k₂ / ha-mat-k₂ beloved (of) 𓌸𓂋 √hammer

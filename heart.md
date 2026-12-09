@@ -19,7 +19,7 @@
 
 𔘓 coeur ♡ ⇔ corn horn  
 𔗴 heart ⇔ 𔐛 head 𔐚 #FRONS forehead 𔐛  
-𓄣 core[[ment]] Kamin Kerzen Herz = Heiz-Organ  
+𓄣 core[[ment]] 铭心 míng xīn [[Mind]] [[Center]]  Kamin Kerzen Herz = Heiz-Organ  
 
 ♡ <> 𓌸 𓂋    कष kṛṣa ploughshare  
 

@@ -1,6 +1,6 @@
 # pair
 
-𒉺 ≈ 𜐻 #p 𜒢 𜐼 𜐻 𛹦 𛹧  𜧤 𜧭 [[part]] [[pair]] 𜑹 𜑾𜑿	𜎮 𒉽 pap 
+𒉺 ≈ 𜐻 #p 𜒢 𜐼 𜐻 𛹦 𛹧  𜧤 𜧭 [[part]] [[pair]] 𜎣 [[π]]ro 𜑹 𜑾𜑿	𜎮 𒉽 pap 
 
 𐎔 par pair paraitre = partner [[𒉺]] PA 𐠞 pa 𐘂 PA 𐀞 pa π 𐎲 𐎔 par פר "bull" in [[gender]] ligatures	⇔ 𒁍 púʳ  
 

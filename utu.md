@@ -14,7 +14,7 @@
 
 [[𒇻]] LU / udu  
 
-𒌓 [[Sun]] "UTU" Šamaš 𒀭𒌓  
+𒌓 [[Sun]] "UTU" Šamaš 𒀭𒌓 gunu : 
 𒌗  «Sîn»  "ITI" Moon  𒀭𒌍 ⲁⲃⲟⲧ ɑouːt 𒀭𒂗𒍪 জোন zün  
 
 𒌋𒂵  utah  "heaven" #šamû  

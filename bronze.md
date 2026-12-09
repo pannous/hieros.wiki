@@ -3,7 +3,7 @@
 𓃀 𓇋 𓈅 𓄑 𓊌 𓈓		metal (bronze ?, iron ?)	bronze < birtza  
 𓃀 𓇋 𓈞 𓊌		metal (bronze ?, iron ?)	B'enza ⇔ Bronze R ok wegen Brünn  
 𓃀 𓈞 𓄑		consisting of bronze	brunnze = bronze ☑*2* ++  
-𓃀 𓈞 𓄑		bronze brazzen brunnze	⇔  
+𓃀 𓈞 𓄑		bronze brazzen brunnze	⇔  𓄑 𓈞 𓃀   sa-hi-[ip] 𒊓𒄭𒅁 of bronze 
 
 𒌓 𒊕 𒁇 zabar  bronze [[permuted]] ⇔ [[bright]] [[pure]]  
 𒆉𒁇	 zabar₃ bronze [[permuted]]  

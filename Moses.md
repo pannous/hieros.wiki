@@ -19,6 +19,7 @@
 𒌍𒊑𒋾 ᵐes₂ri-ti <> rite 𐕊𐔰𐕜𐔰𐕙 č̣aṭar "temple"
 𒌍𒊑𒋾  ☾☾☾  মন্দিৰ mondir "temple" 𑂧𑂢𑂹𑂠𑂱𑂪  मंदिर mandir मठ maṭh <> مَعْبَد ma'bad 𓉐
 
+𒀭𒈹𒋁  *Ninsusinak 𒀭𒈹𒂞 MUŠ'ŠEŠ Moses ?
 
 𓄟 Mnaiss ⇔ King Manasseh of Judah (716–662 B.C.E.)  
 

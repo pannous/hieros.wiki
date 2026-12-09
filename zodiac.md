@@ -6,6 +6,13 @@ Constellations of [[Star]]s on Path of the Moon 𒀭𒀭 Anu !
 
 𒀭𒀯 AN.MUL animal in zodiac 𒋼𒋼 Tauri ( 𒋼 TE ≈ 𓃾 𓄀 )  
 
+𒀯 MUL mħalla مَحَلَّة maḥalla מַזָּל mazál constellation / reel 𓇽 spool 𓋴 𓃀 𓇼
+
+𒀯 mul ≈ minˢ in 𒌓𒁕 #manzaltum 𒈠𒀭𒍝𒊍𒌈 ma-an-za-az-tum מַזָּלָא mazzālā  ࡌࡀࡍࡆࡀࡋࡀ manzala “constellation; zodiac sign”
+
+𒀯𒋼 multæsᵃˡ motolla מַזָּל mazál [zahl](count) [[menge]]  "constellations" many celestrium / multi stellar
+
+
 [Dendera_zodiac](https://en.wikipedia.org/wiki/Dendera_zodiac)  
 [dendera ceiling](https://josemariabarrera.com/dendera/)  
 ![Dendera_zodiac](https://i.etsystatic.com/21959470/r/il/2ec8a7/2174897836/il_1588xN.2174897836_5cfy.jpg) 8 / 12 hours 4 ♀ + 4(·2) ♂ 𓅃  

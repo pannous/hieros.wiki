@@ -3,6 +3,8 @@
 𓎂 | protection |  
 𓍉 𓎂 | protect, do escort duty |  
 
+𒂗 ≈ 𒀸𒋙𒋙 ≈ 𒆑 ≈ 𒉾 PEŠ ≈ Basileo ≈ 𒉺𒋼𒋛 Patesiʳ ≈ puzur = protection (of) 
+
 𓈖 𓂋 𓆂 𓂡 | protect? | 𐎐𐎙𐎗 nġr enguard (𓂋 𓆂 grain)  
 
 𓈖 𓆓 𓐩 𓏌 𓏛 | save, protect | Not-guard  ≠ הֵגֵן hegén hagen hecken @ home حَمَى ḥamā  
@@ -27,6 +29,9 @@
 𓐍 𓂤 𓅱 𓋽 | fan |  
 𓐍 𓂤 𓅱 𓏛 | protect, exclude, exempt, set aside, avoid,prevent |  
 𓐍 𓂤 𓅱 𓏛 𓃀 𓅡 𓄿 𓈎 𓆭 𓀹 | The Bright Protected One (the reigning king) |  
+
+# guard
+𜐺𜎅𜑐 ku-t-h “I protected”
 
 𓐍 𓂤 𓏏 𓉐 | sanctuary |  
 𓐍 𓂤 𓏏 𓏛 𓏥 | protection | guard  

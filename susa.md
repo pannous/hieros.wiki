@@ -36,15 +36,21 @@ Iran ⇔ EREN  𒄑𒂞 [[Elam]]
 𒂞	EREN Iran < Elam  
 𒂞	𒋁	ŠEŠ4 ∼ ŠEŠ2 Susa < ZATU-499 (proto-cuneiform)  
 
+𜎽𜎅𜑾𜐵  𜎒𜑷𜑊𜏳  ha·t·pa·k su·še·ni·r  	hatpak sušenir "Head of Susaⁿ"  𓄂 𓏏 𓏤  𓆥
+𜑹𜎄𜏳   𜎏𜑰𜎂𜐵    pu·zu·r su·ši·na·k₂   	[[puzur]] sušinak "Pasha of Susa" 𒆠   𓆤
+𜐂𜒇   𜎏𜎗𜎂𜐳    ᵛi·n su·š·na·k   	𒀭 ᵛan suš'nak        "Van Susa"
 
 𒅤𒊭 𒀭𒈹𒂞   𒑐𒋼𒋛 𒈹𒂞𒆠 𒄊𒀴 𒈣𒋾 𒉏𒆠  
-Puzur-Šušina(k) Ensi of Susa,  šagin of Elam"  
+PÙ-ŠAʳ Puzur -Šušina(k) Patesi of Susa,  šagin of Elam"    šakkan
 
 𒋁  ŠEŠ2 Susa  
 𒋁  •Šamaša?  
 
  šu-ši-na  
  šu-š-na  
+
+
+ 𓊃 𓈙 𓈖 𓆸    | flower | Susan™ 𒅆𒅖𒉌 ši-iš-ni šišni/šišna Elamite "schön" șisinᵏ  𓇬 𓈖 𓃀 | flower | ⇔ cannabis  
 
 𒀀𒅆𒂞	er₂šeš₄	Heul Suse "weep(er)"  
 

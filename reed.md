@@ -15,13 +15,15 @@
 𒆠 KI ∼ 𒆤 KID ∼ 𒋢 KUŠ ∼ 𒄀 GI  in  
 
 𒆠𒋢 	ki-su  
-𒆠𒋢 	a reed, footing, plinth  
+𒆠𒋢 	a reed, footing, plinth <> Kissen 
 
 𒆠𒌅 ki-tu  
 𒆠𒌅 reed mat, flax  
 
 𒆠𒋾𒌅 	ki-ti-tu kittel (woven) ⇔ قُطْن quṭn “cotton” 𒆤 kid/lil  
 𒆠𒋾𒌅 	linen robe  
+
+𓍿 𓅓 𓋴 𓏞 | crimson red <> κάλαμος kálamos “reed, ink pen” reed ≈ 🟥 vs ⚫ 𓐍 Kar color
 
 𒉺𒊍 paʳaz forest
 𒉺𒊍 pa.az bush(es)

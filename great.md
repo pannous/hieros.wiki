@@ -111,8 +111,11 @@ abigal  [FUNCTIONARY]  𒀀𒁉𒃲;𒀀𒉈𒀀𒃲;𒀀𒁉𒅅;𒀉𒁉𒅅  
 𓅓 𓊵 𓏏 𓊪 𓄤 𓆑 𓂋 𓅨 𓂋 𓏏 | in very good peace (a greeting) | m hotep nfr wrt
 𓅓 𓊵 𓏏 𓊪 𓄤 𓆑 𓂋 𓅨 𓂋 𓏏 | in very good peace (a greeting) | im ה'top ᶴøn'fair gvreat > greet [[top]]
 
+
+# great ≈ rise
 𓐍 𓂝 𓈍 | rise (of sun) | PIE *gʰer-* "to shine" χρώμα khrṓma "color" (shining) great
 
+𒇷𒂵𒉿 𒊑 𒐼𒀀𒆠  li-ka₃-we ᵍri-ša-a-ki  the grand likawe  @ [[Elamite]]
 
 # grand ≈ great
 𒃆 𒄑𒂞 𒍢𒊏𒀀𒋾  gusurᶥⁿ GIŠ.ERIN ṣirāti  "great beams & planks"
@@ -127,3 +130,5 @@ abigal  [FUNCTIONARY]  𒀀𒁉𒃲;𒀀𒉈𒀀𒃲;𒀀𒁉𒅅;𒀉𒁉𒅅  
 𐀡𐀵𐙂𐘁 po-to-ku-ro panta kuro 𓎟 "grand total" 𓇼 𓄥 / 𓋬 𓄥
 𐙂𐘁 ku-roˢ  kuro “gross”  / [[total]] see 𒌦 >  𒄥 ∼ 𒄨 ≈ 𒆗 𒉣  
 𐀑𐘁 ki-roˢ “kurz” shortfall, deficit
+
+21. ki-it-ti-in te-e-me 𒆠𒀉𒋾𒅔𒋼𒂊𒈨 for a long time! <> 𒆠𒀉𒋾𒅎𒈠 ki-it-ti-im-ma <> “long life, years, kingship...”

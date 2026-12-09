@@ -1,4 +1,6 @@
-sub = 1/super "under" sous-par  
+sub = 1/super "under" sous-par  sup[[r]]
+
+𒊒 RU   𒚰 𒚴 runter sub #šub "fall, throw, remove" ⇩ ⟱
 
 𒉺𒅁 sab 𒋝	SIG "below" vs  
 
@@ -19,3 +21,4 @@ sub = 1/super "under" sous-par
 𒆠𒆠	mâtu šaplîtu #utte	lower land  
 
 𒌑𒉺𒅁𒁲𒆷  u-sab-di-la "cause to cease" √sub √teil
+

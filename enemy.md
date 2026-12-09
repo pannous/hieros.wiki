@@ -130,3 +130,10 @@ opponent ⇔ partner ⇔ nemesis (retribution)
 𒄘𒉈𒊒𒅅	gu₂erim₂ĝal₂	gu'erimĝal	hostile, enemy	^^		#? 
 
 nakiri ≈ 𒃻𒆠	niĝ₂ki šáki niĝki (sic)	herd of (wild) animals	𓏠 𓈖 𓃒 𓀸 ⲙⲁⲛⲓ ¦ 		#nammaštû 
+
+[[𓂿]] 𓌫 𓂾 𓃀 ped: 
+𜎩𜎅 pe-t pet fight 𒀉 pe₃-et 𒁁𒌓 be-ut "fight" <>  [[𒉽]] pap
+𒉿𒋾𒅕 pi-ti-ir /pet-ir/ or /peti-r/ meaning “enemy” (fighter) #nakru
+𓍑 𓇋 𓋴 𓀜 | argument, disPute | 𓍑 𓄿 𓏴 𓏤  
+𓇋 𓎛 𓄿 𓂡 | fight | fighado : fight  
+

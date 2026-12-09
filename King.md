@@ -44,6 +44,8 @@ FULL:
 
 𒌋𒌋 Amun king in 𒉆𒂗  nam-en  ˢʸnamen syn-amun shar-amen the office of en-priest; kingship  
 
+𒌋𒌋 Amun 𒎙 umunsik 𓇋 𓏠 𓈖 𓅆 𒂗 Ensiᵏ #iššakkum "ruler" 𓀻 𓀼 𓀮 𓀸 𴌕
+
 The bureaucratic and ceremonial rules for passing kingship between generations, successor and locations were central to the formation of civilization.  
 
 There is an excessive unexpected duality of [[complement]] cereal names and regnal names:  

@@ -87,3 +87,5 @@ Antares,Skorpion,Griechisch “anti-Ares” (Gegen-Mars)
 
 جُبَار • (jubār) <> Orion
 Appellative for some martial god, whose name then stood for planets and then like Latin diēs Mārtis or Proto-West Germanic °Tīwas dag after war-gods for Tuesday.
+
+𒀯 MUL •mur 𒈥𒁺	mar-du mardu 𜏠 ma ♂mardu  "star(s)" @ [[elamite]] 𓏱 ⇔ Mars sterben  

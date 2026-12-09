@@ -61,3 +61,5 @@ like a young child to your room, My queen, return to your house.
 𒂼𒀭𒎏𒃲 𒄞𒁶   𒉣𒇬𒅗𒂠  𒇻𒁶  𒁦𒅗𒂠
 ama ᵈnin-gal gud.gin7 tur3-ka-še3 udu.gin7 amaš-ka-še3
 Mother Ningal, return like a bull to your cattle-pen, like a sheep to your fold, 
+
+𓃬 𛻰  ⇔ 𒞋 𒞌 𒞈 𒞇  𒞊  𒂗  𒞉   [[puzur]] patesiʳ  𓃶 𛻶 𛵈  𛽽𛽾𛾕 royal house

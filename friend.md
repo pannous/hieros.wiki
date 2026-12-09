@@ -11,9 +11,12 @@
 𓐍 𓈖 𓌰 𓅓 𓋴 𓁒 𓀀 | friend | con AMIGO 𓌰 𓅓 𓋴 𓁒 𓀀 ⇔ a'Mücke ⇔ amicare [[𓌸]] 𓂋  
 𓐍 𓈖 𓌰 𓅓 𓋴 𓁒 𓀀 | friend | con-ⲙⲉⲧϣⲫⲏⲣ 𒀉𒁀𒊒 ᵐit-ba-ru 𓅓 𓋴 𓁒 𓀀  ⲙⲉⲧϣⲫⲏⲣ 𓁒 birth  
 𓐍 𓈖 𓌰 𓅓 𓋴 𓁒 𓀀 | friend | con-ⲙⲉⲧϣⲫⲏⲣ मित्रं mitraṁ friend @ mizraim 
+𓐍 𓈖 𓌰 𓅓 𓋴 𓁒 𓀀 | friend | <> ḫanek₂ 𜎽𜐪𜐲 ha-ne-k₂ / ha-mat-k₂ beloved (of) 𓌸𓂋 √hammer 𒆳 mat ≈ 𜐪 in
 𓐍 𓈖 𓌰 𓋴 𓂻 𓀀 | •colleague | 𒆪𒇷 ku.liᵍ gu₅liᵍ 𒄖𒇷;𒅥𒇷  ku-li/gu5-li;gu-li;gu7-li guli  "friend, comrade" ⇔ 𓌰 Keil  
 𓐍 𓈖 𓌰 𓂻 𓀀 | •colleague | 𒆪𒇷 ku.liᵍ gu₅liᵍ 𒄖𒇷;𒅥𒇷  ku-li/gu5-li;gu-li;gu7-li guli  "friend, comrade" ⇔ 𓌰 Keil  
 𓐍 𓈖 𓌰 𓂻 𓀀 | •friend | 𒆍𒅕𒊏 kán-ir-ra comrade  
+
+
  
 𒂁𒋾𒅕 duk-ti-ir «doctor»  dost 2ˢᵗ 2ᵗʰ friend, companion  
 
