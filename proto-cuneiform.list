@@ -6,7 +6,7 @@ using ~/Documents/uruk_egypt.nosync/fonts/ProtoCuneiform90°.ttf for original up
 𒥱 𒤐 𒛺  𒨢 𒨣 𒨤 𒨥 𒨦 𒬀 𒬁 𒬂  𒟾 𒟿 𒠀 𒠁 𒠂 𒠃 𒠄 𒠅 𒠆 𒠇 𒠈 𒠉 𒠊 𒠋 𒠌 𒠍 𒠎 𒠏 𒤰 𒤱 𒤲 𒨋 𒨌 𒠐 𒠑 𒡮 𒡣 𒡤 𒦧 𒦨 𒦩 𒦪 𒦫 𒠫 𒠬 𒠭 𒠮 𒠯 𒠰  𒧿 𒨀 𒨁 𒨂 𒬄 𒬅 𒬆 𒬇 𒬈 𒪝 𒪞 𒪟  𒪼  𒥲 𒥳 𒥴 𒥵 𒥶 𒥷 𒥸 𒥹 𒥺  𒥩 𒥪 𒚪 𒥫 𒭀 𒭁 𒭂 𒨡 
 
 𒦘 𒠵 𒦙 𒦚 𒦛 𒦜 𒦝 𒦞 𒦟 𒬚 𒦠 𒡬 𒡭 𒩋 𒩎 𒩏 𒩐 𒛮 𒣤  𒚥  𒮟 𒮠 
-𒠖 𒠗 𒠘 𒠙 𒠚 𒠛 𒛂𒠜 𒠝 𒜁 𒜂 𒜃 𒜄 𒜅 𒜆 𒜇 𒜈 𒚸 𒚹 𒢢 𒤿 𒚮 𒚺  𒚼 𒦈 𒦉 𒦊 𒦋 𒦌 𒦍 𒬻 𒨚 𒨩 𒚻 𒩌 𒨛 𒨜 𒫷 𒚤𒨝 𒫃 𒫂 𒫄 𒫅 𒜗 𒚤 𒦺 𒯅 𒠳 𒠴 𒚵 𒚴 𒚶 𒚯 𒚰 𒞫 𒞬 𒞭 𒞩 𒞪 𒠽 𒠾 𒠿 𒡀 𒪠 𒪡 𒪢 𒪣 𒡱 𒩯 𒩰 𒩱 𒞔 𒧵 𒪨 𒪩 𒪪 𒫰 𒫲 𒫱 𒪤 𒪥 𒪦 𒪚 𒪛 𒤅 𒤆 𒤇  𒪧 𒮴 𒯕
+𒠖 𒠗 𒠘 𒠙 𒠚 𒠛 𒠜 𒠝 𒜁 𒜂 𒜃 𒜄 𒜅 𒜆 𒜇 𒜈 𒚸 𒚹 𒢢 𒤿 𒚮 𒚺  𒚼 𒦈 𒦉 𒦊 𒦋 𒛂 𒦌 𒦍 𒬻 𒨚 𒨩 𒚻 𒩌 𒨛 𒨜 𒫷 𒚤𒨝 𒫃 𒫂 𒫄 𒫅 𒜗 𒚤 𒦺 𒯅 𒠳 𒠴 𒚵 𒚴 𒚶 𒚯 𒚰 𒞫 𒞬 𒞭 𒞩 𒞪 𒠽 𒠾 𒠿 𒡀 𒪠 𒪡 𒪢 𒪣 𒡱 𒩯 𒩰 𒩱 𒞔 𒧵 𒪨 𒪩 𒪪 𒫰 𒫲 𒫱 𒪤 𒪥 𒪦 𒪚 𒪛 𒤅 𒤆 𒤇  𒪧 𒮴 𒯕
 𒬕 𒞕 𒞖 𒞗 𒞘 𒞙 𒞚 𒞛 𒞜 𒞝 𒞞 𒞟 𒞠 𒛇 𒛈 𒛉 𒞡 𒞢 𒞣 𒞤 𒟵 𒦎 𒝻 𒧳 𒢼 𒣌 𒣍 𒢽 𒢾 𒢿 𒣀 𒣁 𒣂 𒣃 𒣄 𒣅 𒣆 𒣇 𒣈 𒣉 𒣊 𒣋 𒦻 𒦼 𒦽 𒦾 𒦿 𒧀 𒧁 𒧂 𒩫 𒩬 𒩭 𒧃 𒧄 𒯂 𒧼 𒧅 𒧇 𒚦 𒜖 𒡏 𒤟 𒠺 𒠻 𒠼 
 
 
@@ -804,11 +804,12 @@ Palaeographic vocabularies (Neo Assyrian period ca 911-612 BC) (CTN 4, 229)
 𒥹 NUN.EN 𒉣𒂗  𒥲·𒞇  
 𒥺 NUN 𒉣  
 𒥻 NUN 𒉣  
-𒥼 NUNUZ-A0 𒉭  
-𒥽 NUNUZ₁  
-𒥾 NUNUZ₂  
-𒥿 NUNUZ₁  
 𒦀 NUNUZ 𒉭  
+𒥼 NUNUZ-A0 𒉭  
+𒥽 NUNUZ₁  ƒ 
+𒥾 NUNUZ₂  
+𒥽 •ZA 𒍝 in 𒛂 = 𒊍 PIRIG×ZA 
+𒥿 NUNUZ₁  
 𒦁 PA 𒉺  
 𒦂 PA 𒉺  
 𒦃 PAD 𒉻  
@@ -828,6 +829,7 @@ Palaeographic vocabularies (Neo Assyrian period ca 911-612 BC) (CTN 4, 229)
 𒦑 RAD GUNU 𒋥  
 𒦒 RAD 𒋥  
 󲓩 RI 𒊑 PUA U+F24E9, Early Dynastic I only (PCSL: EDI), no Unicode PC codepoint; RI~x 󲓪 F24EA deleted from PCSL
+󲓩 RI ← 𒤤 MUŠEN hypothesis: ED I RI is the PC bird (variant F2138: head loop + cup body) with a doubled neck stroke, as later 𒊑 RI is 𒄷 HU "bird" plus one vertical; RI read dal "to fly"; cf. 𒛿 DAR~b "francolin"  
 𒦓 RI8 𒈶  
 𒦔 RI8 𒈶  
 𒦕 RU 𒊒  
@@ -1186,7 +1188,6 @@ Palaeographic vocabularies (Neo Assyrian period ca 911-612 BC) (CTN 4, 229)
 𒫶 UTUL  𒮩𒚞  
 𒫷 UZU 𒍜 Aas  
 𒫸 ZA  ?  𒗑  ≠ 𒍝  𒤛 𒛌 𒟣 𒬴  
-𒥽 ZA? 𒍝 hypothesis: the NUNUZ~a1 pair (two hatched beads with a stroke) inside PC AZ 𒛂 sits where ZA sits in later AZ 𒊍 PIRIG×ZA; two beads × two strokes → 2×2 wedges; za "bead, stone"  
 𒫹 ZAG 𒍠  
 𒫺 ZAG 𒍠  
 𒫻 ZAG 𒍠  
