@@ -2,7 +2,7 @@
 
 𜎂𓊖𜎂 ≈ Nagar ligature in [[Indus]]  
 
-[[𒈾]]
+[[𒈾]] NA. ≈ 𒀸 𒆠 INA.KIʳ ≈ [[Nagar]] 𜎂𓊖𜎂 #gagar  
 
 [[𒉄]] NAGAR [[𓋹]][[𓈖]][[𓐍]]  
  
@@ -61,18 +61,18 @@ East of the mound lies a dried lake named "Khatuniah" which was recorded as "Lac
 
 𒈔 4*LU* ⇔ [[Kur]]u? ([[𒇽]] Lu = Leute / •Roman?)  
 
-# NAGAR ≈ Burg (wooden city)
+# NAGAR ≈ Burg (wooden city)  
 𒉄 NAGAR נגר ܢܰܓܳܪܳܐ naggārā נַגָּרָא nagārā nagoro نجار naggār "carpenter"  
 𒉄 bulug₄ •burug بورغو burgu պուրղու burğu бырау bıraw Bohrer "drill" !  
 
-𒈾𒄖𒌑 na.GU-U 'that district'  𒈾𒄀𒂊 naᵐge-e "district" nome [[name]] [[Gau]] 
+𒈾𒄖𒌑 na.GU-U 'that district'  𒈾𒄀𒂊 naᵐge-e "district" nome [[name]] [[Gau]]  
 
-𒌋𒌓𒆤;𒌋𒌓𒆤𒃻	niĝar  cella, shrine	negro : dark		#kummu 
+𒌋𒌓𒆤;𒌋𒌓𒆤𒃻	niĝar  cella, shrine	negro : dark		#kummu  
 
-𒥄 NESAG2 𒋃 ≈ 𒂗 en
-𒥅 NESAG2 𒋃 ≈ 𒂗 en
+𒥄 NESAG2 𒋃 ≈ 𒂗 en  
+𒥅 NESAG2 𒋃 ≈ 𒂗 en  
 
-𒂇 NIMGIR [[nagar]] ⁿAGAʳ in 𒫚 𒫝 𒌷 
+𒂇 NIMGIR [[nagar]] ⁿAGAʳ in 𒫚 𒫝 𒌷  
 
-𒈾𒉘 na-aĝ2 NINDA×NE nomen, omen "fate" <> μοῖρα moîra
-𒈾𒉘 na-aĝ₂(bí) नसीब nasīb نَصِيب naṣīb nasib "fate"  𒉘 𒉒· 𒉈   <> share, portion, lot 
+𒈾𒉘 na-aĝ2 NINDA×NE nomen, omen "fate" <> μοῖρα moîra  
+𒈾𒉘 na-aĝ₂(bí) नसीब nasīb نَصِيب naṣīb nasib "fate"  𒉘 𒉒· 𒉈   <> share, portion, lot  

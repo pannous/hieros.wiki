@@ -12,7 +12,7 @@
 
 𐎶𐎠𐎫𐎠 (m-a-t-a /mātā/)  
 
-𒈬𒄴𒋾𒅕𒊑;𒈬𒄴𒋾𒁁;𒈬𒌉	mu-h-ti-ir-ri; mu-h-ti-be; mu-tur muhtiri mutur "female"
+𒈬𒄴𒋾𒅕𒊑;𒈬𒄴𒋾𒁁;𒈬𒌉	mu-h-ti-ir-ri; mu-h-ti-be; mu-tur muhtiri mutur "female"  
 
 𒌝𒈠𒋾 um-ma-tiʳ mother  
 𒌝𒈠𒁴 um-ma-tim mothers ( semitic [[plural]] )  
@@ -35,7 +35,7 @@ emeda   	𒌼𒈨𒁕 	Amme, mother
 𓂸 𓏏 𓁐   mother|Schamuts חָמוֹת < 𓈙 𓅓 𓏏 Schwiegermutter > ϣⲱⲙⲓ  
 𓂸 𓏏 𓁐   mother|parent > 𓂸 penith  
 𓂸 𓏏 𓁐   mother|⇔ Braut ?  
-𓂠 𓏏 𓁐   mother|𐌰𐌹𐌸𐌴𐌹 aιƌeι Eide eiða äiti 𐌀𐌕𐌉 [Urte](nature) Eje mother-earth spirit in Tengrism see Tian
+𓂠 𓏏 𓁐   mother|𐌰𐌹𐌸𐌴𐌹 aιƌeι Eide eiða äiti 𐌀𐌕𐌉 [Urte](nature) Eje mother-earth spirit in Tengrism see Tian  
 𓂠 𓏏 𓁐   mother|𐌰𐌹𐌸𐌴𐌹 aιƌeι Eide Adele? alte Elfe? wife?  
 𓂠 𓏏 𓁐   mother|𐌰𐌹𐌸𐌴𐌹 aιƌeι Finnish: äiti Norse: eiða <?  
 𓂠 𓏏 𓁐   mother|𐌰𐌹𐌸𐌴𐌹 eiða < დედა deda daddy tata@Peru ;)  
@@ -59,14 +59,14 @@ my.dear teuer 𓌹 𓌸 𓌻 עָדַר 'adár hoe מעדר má'der 𓌸 מ[[ע]
 
 
 Braut, Birthe > ᵇIrthe :  
-𓈟 𓏏 𓁐 ; 𓌸 𓂋 𓏏 𒅕𒋾𒊑;𒊑𒌅;𒊑𒋾;𒊒𒌅;𒊒𒌅; ir-ti ri-tu ri-ti ru-tu ru-tú «Rita» «Urte» "wife"    
+𓈟 𓏏 𓁐 ; 𓌸 𓂋 𓏏 𒅕𒋾𒊑;𒊑𒌅;𒊑𒋾;𒊒𒌅;𒊒𒌅; ir-ti ri-tu ri-ti ru-tu ru-tú «Rita» «Urte» "wife"  
 𓈟 𓏏 𓁐 ; 𓌸 𓂋 𓏏 𒈬𒋻;𒈬𒋾 mutar mu-ti "mother, wife" @ Elamite  
 
 
-# mission
-𓐝 𓂟 𓊄 𓃀 𓏏 𓏤 | bring | missiō  mission-bote
-𓅓 𓊄 𓂡  | bring | missiō 
-𓄟 𓋴 𓁒 | bring | missiō <> [[mother]] [[born]]
+# mission  
+𓐝 𓂟 𓊄 𓃀 𓏏 𓏤 | bring | missiō  mission-bote  
+𓅓 𓊄 𓂡  | bring | missiō  
+𓄟 𓋴 𓁒 | bring | missiō <> [[mother]] [[born]]  
 
 [Nixe](https://en.wikipedia.org/wiki/N%C3%BCwa) :  
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/NuwaFuxi1.JPG/220px-NuwaFuxi1.JPG)  
@@ -81,4 +81,6 @@ Braut, Birthe > ᵇIrthe :
 
 𒀭𒈠𒈠 "Mama" goddess vs 𒈠 µBA in 𒀭𒍝𒈠𒈠 Zababa !  
 
-𒆳 mat mount 𒈣𒁴 ma-tim matim matᵘᵐ "land"   みちﾟゃ mica  ܐܕܡܬܐ ʾdmtʾ demeter [[mother]] earth
+𒆳 mat mount 𒈣𒁴 ma-tim matim matᵘᵐ "land"   みちﾟゃ mica  ܐܕܡܬܐ ʾdmtʾ demeter [[mother]] earth  
+
+Elam is initially referred to as Awan 𒀀𒉿𒀭𒆠 a-wa-anᴷᴵ "City / Country of Awan" <> awa = Eva ≈ Mother(land)  

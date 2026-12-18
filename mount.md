@@ -1,6 +1,6 @@
 ⛰️ ⇔ 𓈙  
 
-𒆳
+𒆳  
 
 𒀀𒆳 a-mat mãt mind "will" @ [[mount]] 𒆳  
 
@@ -8,15 +8,17 @@
 
 [[𒄯]] [[𒃻]] [[𒌋𒌋]] mountains  (𒌋𒌋 man)  
 
-𒁵 MUN ⲁⲙⲙⲟⲛⲓ ammonia ∼ [[salt]] 盐 皿 mǐn @ mine @ mount 
+𒁵 MUN ⲁⲙⲙⲟⲛⲓ ammonia ∼ [[salt]] 盐 皿 mǐn @ mine @ mount  
+
+𜓚 𜎶 𜎷 ∋ 𜓐 𓈉 mount 𜐱 mu mü mi 𒠐 ?  
 
 𓇺 [[moon]]  
 
-# men
+# men  
 𓈋 min [[2]] [[𒈫]] MIN 门 門 men 𒌋𒌋 man  
 𓈉 [[moun]] 3 @Japan  
 
-# karst
+# karst  
 𓈉 #ḫst 𔔉 #castrum ⇔ castle  
 𓈉 #ḫst ∼ [[𒆳]] KUR-šat Karst хох  
 𓈉 #ḫst ∼ [[𒆳]] ḫan-šat shan-šat ⇔ Kanzel ?  
@@ -27,7 +29,7 @@
 
 [[𒄯]] [[𒃻]] [[𒌋𒌋]] mountains  
 
-# saddle
+# saddle  
 𓈉 #ḫasata ה.saddle 𒐼𒁕𒀀 sa-da-aˡ 𓈋 dual "mountains"  
 𓈋 sa.dual ⇔ Stuhl  
 𒆳 šatᵃˡ  
@@ -55,4 +57,4 @@ mount ⇔ 𓏱 [[mourn]] 𓍋 𓅓 𓂋 𓅪 𓈖  √MAL مُؤْلِمٌ muʾl
 
 𒈨	me silence	मौनता mauntā मौनता maunatā @mount  
 
-# Gebirge
+# Gebirge  

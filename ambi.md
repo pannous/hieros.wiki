@@ -14,7 +14,7 @@ AMBI [[𓌰]] [[𓅓]] ύπι > [[PRO]] > BR / FR ?
 
 te-em-ti / te-ip-ti for tempti "lord" hint at nasalizations in [[Elamite]]  
 
-[[𒀀]] a/mu/bi [[ambi]]
+[[𒀀]] a/mu/bi [[ambi]]  
 
 𒁁 ≈ 𓏱 µbody muerty (jambi)  
 
@@ -90,12 +90,12 @@ bein⇔jaMB
 
 
 𒈥 mar/bar [[ambi]]valence  
-𒈥 mar/bar mer/bêr "shovel" <> pāla  s'mart s'part
+𒈥 mar/bar mer/bêr "shovel" <> pāla  s'mart s'part  
 
 [[𒈥]]𒄩𒅆𒆠 Marhashi ∼ [[Mergar]]  
 [[𒈥]]𒄩𒅆𒆠 Parhasi Persia!  Akkadian:  𒁀𒊏𒄴𒋧𒆠 Parahshum  
 
-𓊪 > 𒈠 p>m 
+𓊪 > 𒈠 p>m  
 
 𓅓 𓂝  𓌨  𓂋  𓉐 | granary | ամբար ambar[[grain]]  
 
@@ -115,7 +115,7 @@ bein⇔jaMB
 𒋳 suv ≈ 𒋰𒋰⋅𒀹 ≈ 𒃕  
 𒁨  
 
-𒄱 #karmu خَرَاب ḵarāb חָרְבָּה khorbá  "ruin" [[ambi]] Karambolage
+𒄱 #karmu خَرَاب ḵarāb חָרְבָּה khorbá  "ruin" [[ambi]] Karambolage  
 
 
 Ecbatana < 𐏃𐎥 𐎶 𐎫𐎠𐎴 Hagmatāna @ Old Persian  
@@ -123,14 +123,14 @@ Ecbatana < 𐏃𐎥 𐎶 𐎫𐎠𐎴 Hagmatāna @ Old Persian
 𒈠 µbut µboat ambivalence  
 
 
-# 𒈨 / 𒉿 ᵐwe ᵐwa •maw me₈
+# 𒈨 / 𒉿 ᵐwe ᵐwa •maw me₈  
 𒉿𒇷𒁲𒅎 •maw-li-di-im مَوْلِد mawlid مِيلَاد mīlād 𓄟 𓅱 𓏏 •mislad  
 𒉿𒇷𒁲𒅎 wa-li-di-im walidim وِلَادَة wilādaᵐ ⇔ 𒌉 DUMUⁿ  
 𒉿𒇷𒁲𒅎 birth  
 
 𒈨 me/we ≈ 𒉿 me₈/we/pe @ Elamite  
-𒈨 me ≈ 𒉿 me₈ mēla 𐌼𐌴𐌻𐌰 "bushel" 𒟺
-𒈨 me ≈ 𒉿 me₈  in 𜎫𜐩𜏡 li-ka-we / li-ka-me 𒈗 [[lugal]] 𜏤 ma 𒇷𒂵𒉿 li-ka-we 𒇷𒅗𒈪 li-ka-mi and li-ka₄-me "king(dom)"
+𒈨 me ≈ 𒉿 me₈ mēla 𐌼𐌴𐌻𐌰 "bushel" 𒟺  
+𒈨 me ≈ 𒉿 me₈  in 𜎫𜐩𜏡 li-ka-we / li-ka-me 𒈗 [[lugal]] 𜏤 ma 𒇷𒂵𒉿 li-ka-we 𒇷𒅗𒈪 li-ka-mi and li-ka₄-me "king(dom)"  
 
 𒉿 ᵐwa 𔗬 wa/wi 𒉿 wu 𒉿 PI 𔗬 •poi 𐠡 po 𐘊 PO 𐀡 po 𐤐 pe հ ∼ ף  
 𒉿 Pᴿ Bᴿ Vᴿ WUᴿ ⇔ GVᴿ [[𒅆]] 𒉼 P 𒑱 W 𒌋 V 𒌋 U (graphic!) ⇔ [MW](ambi) [[𒈨]][[𒀀]]  
@@ -139,35 +139,36 @@ Ecbatana < 𐏃𐎥 𐎶 𐎫𐎠𐎴 Hagmatāna @ Old Persian
 𓃀 𓈖 𓏏 𓏮 𓂒 𓂒 | pair of breasts, nipples | ⲙⲛⲟⲧ mnot ⲙⲛⲟϯ pl mnoti ambi jambe  
 
 
-# 𓊪 ma.pa map
+# 𓊪 ma.pa map  
 𓂧 𓊪 𓆊 | crocodile | χειρόᵐp(sai) 𒁮 𒋚	 dam-šah تِمْسَاح timsāḥ [[ⲉ]] ⲉⲙⲥⲁϩ  
 
-𓃀 𓈎 𓏛 | be hostile | bq | Eng. bicker; ON bikkja "to attack"; Gk. μάχη mákhē "battle"; Ir. bagar "threat" 
+𓃀 𓈎 𓏛 | be hostile | bq | Eng. bicker; ON bikkja "to attack"; Gk. μάχη mákhē "battle"; Ir. bagar "threat"  
 
-𓍋 𓃀 𓏏 𓋭 | family | ꜣbt obítelj оби́тељ <  𓉔 habitat @ Slavic ꜣbt  ቤተሰብ betäsäb
+𓍋 𓃀 𓏏 𓋭 | family | ꜣbt obítelj оби́тељ <  𓉔 habitat @ Slavic ꜣbt  ቤተሰብ betäsäb  
 𓍋 𓃀 𓏏 𓋭 | family | ꜣbt börd @Swedish PIE *bʰerdʰ-* "to bear"; birth ਪਰਿਵਾਰ parivār  ਟੱਬਰ ṭabbar  
-𓍋 𓃀 𓏏 𓋭 | family | malbat @ Kurdish <>
+𓍋 𓃀 𓏏 𓋭 | family | malbat @ Kurdish <>  
 𓂟 𓉔 𓏏 𓅱 𓀀 𓏥 𓁐 ⲙⲉⲧⲓⲱⲧ metiōt •mbetiot "family"☑  
 
-Muskeril ≈ Buscarello Tengri letter see [[Tian]]
+Muskeril ≈ Buscarello Tengri letter see [[Tian]]  
 
-𒈦𒈝 mašlum ᵐbasket 𓄟 maskin 󳪮 󳪤 󳪦 [[mesh]] 𓋥 [[skin]] [[hide]] bask
+𒈦𒈝 mašlum ᵐbasket 𓄟 maskin 󳪮 󳪤 󳪦 [[mesh]] 𓋥 [[skin]] [[hide]] bask  
 
-𒑑 va / •qvam [[and]]
-𒑑 va/ma [[ambi]] ubiquitous Ambivalent letter in Akkadian 
+𒑑 va / •qvam [[and]]  
+𒑑 va/ma [[ambi]] ubiquitous Ambivalent letter in Akkadian  
 
-𒅁𒊒𒊻𒑑 ip-ru-usᵗva/ma преставам prestavam "cease" !
+𒅁𒊒𒊻𒑑 ip-ru-usᵗva/ma преставам prestavam "cease" !  
 
 
 
-# tow confused signs?
-𓍢 ≠ 𓏲  𓅱 ≠ 𓅱 ?
+# tow confused signs?  
+𓍢 ≠ 𓏲  𓅱 ≠ 𓅱 ?  
 𓅱 𓂝 𓅱 𓂡 | warriors | 𓅱ᶜwo kakki 𒄑𒆪 Krieger 𒉽 ⚔ 𒄈 guerre > war  
 𓅱 𓂝 𓅱 𓂡 | warriors | 𓅱 µwr  𐎎𐎅𐎗 mhr  𒀞 me₃  
 
 
-Kazakh: болат (bolat) <> bronze bolt
-Khakas: молат (molat) <> [[metal]] mold
+Kazakh: болат (bolat) <> bronze bolt  
+Khakas: молат (molat) <> [[metal]] mold  
 
-full ≈ ample ≈ poly [[ambi]] mal
+full ≈ ample ≈ poly [[ambi]] mal  
 
+𒌒 [[ambi]] in 𒅎 IM ?  

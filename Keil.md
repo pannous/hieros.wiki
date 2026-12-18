@@ -1,10 +1,17 @@
-# Keil < Kerb ⇔ [[scrape]] ⇔ [[mace]]
+# Keil < Kerb ⇔ [[scrape]] ⇔ [[mace]]  
 
-𓈔 Keil ≈ quoin coign key 𓂸 𓍛 Keule @ cult 𒆰
+𓈔 Keil ≈ quoin coign key 𓂸 𓍛 Keule @ cult 𒆰  
 
 𒈮 𓍊 𓍛 𓍐 𓌂 𓌉 𓌑 𓌃  
 
-𓇿 𓈄 𓈅 𓊔 𓊕 𓇾 𓈋  𓈉 𓈇 𓊖  Kalam ≈ [okul](food)
+𒡴 𒆕 kali kalûm kall 𓎟 [[all]]  
+𒡴 KAK 𒆕 crack 𜒣 zack  
+𒡵 KAK 𒆕 kök "arrowhead"  
+𒡶 KAL 𒆗  
+𒡷 KAL₁ 𒆗  
+𒡸 KAL₂ 𒆗  ≈ 𒢦 KU₁  
+
+𓇿 𓈄 𓈅 𓊔 𓊕 𓇾 𓈋  𓈉 𓈇 𓊖  Kalam ≈ [okul](food)  
 
 𐠊 ka < 𒾣 ka < 𐀏 ka < 𐘾 KA  ⇔ 𒾥 ≈ 𐙛•SI 𐀯 si 𐠪 si sword 𒾤 ≈ 𐃉 𐘢 PI pugnale 𓃀 𓎼 𓇓 𓅱 𓌑 dagger  
 
@@ -22,14 +29,14 @@
 
 𒄢 gul keilᵉⁿ "to carve, cut; to engrave; to destroy; to break; to flatten;"  
 
-𒄢 ≈ 𒌌 in 𒄖𒌌 gu-ul gul keilᵉⁿ keulᵉⁿ kill "distroy"
+𒄢 ≈ 𒌌 in 𒄖𒌌 gu-ul gul keilᵉⁿ keulᵉⁿ kill "distroy"  
 
 𒆕 kali [[all]] 𓎟  
 𒉌 ZAL  NA/LI •nail •Nagel •Nagezahn ⇔ [[negro]] [[𒉌]][[𒆳]] !  
 
 [[𓄜]] ⇔ 𓐍 𓃀 𓄢 Kerbe  
 
-𒄬 ≈ 𓆱 in 𓆱 𓐍 𓏏 | ʰwood | #ḫt #ḫˡt Holtˢ Holz 𓐍 𓆱 𓏏 | branch | κλάδος kládos κλαδί clade <> Keil Kerbholz
+𒄬 ≈ 𓆱 in 𓆱 𓐍 𓏏 | ʰwood | #ḫt #ḫˡt Holtˢ Holz 𓐍 𓆱 𓏏 | branch | κλάδος kládos κλαδί clade <> Keil Kerbholz  
 
 𓐍 𓈖 𓌰 [[Keil]] in 𓐍 𓈖 𓌰 𓅓 𓋴 𓁒 𓀀 ≈ 𒆪𒇷;𒄖𒇷;𒅥𒇷  ku-li/gu5-li;gu-li;gu7-li guli  "friend, comrade" Kumpel  
 
@@ -88,8 +95,8 @@ krǫmpn “cramp” kopáč “digger”  dagger
 
 𒋾𒆠𒀧	ti-ki-il	tikil	de'keil pointed  
 
-𓐍 𓆱 𓏏 | branch | κλάδος kládos κλαδί clade gałąź galho™ կողր kołr хел கிளை ճյուղ čyuł [[Keil]]
+𓐍 𓆱 𓏏 | branch | κλάδος kládos κλαδί clade gałąź galho™ կողր kołr хел கிளை ճյուղ čyuł [[Keil]]  
 
-𒅕 •rivet ≈ 𒉌 NIᵗ •Niete •nait <> 𒆕 Keil 𒈮 mace
+𒅕 •rivet ≈ 𒉌 NIᵗ •Niete •nait <> 𒆕 Keil 𒈮 mace  
 
-𓌹 <> 𒠕 GIR2 𒄈 Kerbe PflugSchar?
+𓌹 <> 𒠕 GIR2 𒄈 Kerbe PflugSchar?  

@@ -20,14 +20,15 @@ see [[susa]] Todo: restore from git!?!?
 Capitals:  
 [[Anshan]] up to the proto-elamite state 4th to 3rd millennium and [[Susa]] afterwards.  
 
-Elam is initially referred to as Awan 𒀀𒉿𒀭𒆠 a-wa-anᴷᴵ "City / Country of Awan"  
+Elam is initially referred to as Awan 𒀀𒉿𒀭𒆠 a-wa-anᴷᴵ "City / Country of Awan" <> awa = Eva ≈ Mother(land)  
+awa-n  -n being the well-known suffix that occurs in several geographical names  
 
 Banesh near [[Anshan]] occupied from the sixth millennium BC  
 
 West of Persia and Indus ( Parahshum and Meluhha )  
 𒈥𒄩𒅆𒆠 Mar-ḫa-ši Marhasi Waraḫše Parhasi Barhasi Parhasi 𒁀𒊏𒄴𒋧𒆠 pa2-ra-ah-shum2-ki Parahshum  
 
-# ʰElam 𒉏𒈠𒆠
+# ʰElam 𒉏𒈠𒆠  
 𒉏𒆠 NIM.KI "High Land" רמא el'rāmā @ Iran  
 Elamite 𒄬𒆷𒁶𒋾 ḫalla-tam₆-ti /haltamti/  
 Linear 𜎾𜎅𜏂𜏔𜎅𜏧 •Halʿtamʿti  
@@ -36,6 +37,13 @@ Hebrew עֵילָם ʿēlām
 𜎾 ≈ 𒄬 HAL  
 
 Much corruption of the name over the ages, but reconstructable via syllabaries:  
+
+ha-ta2-am-ti 𒄩𒁕𒄠𒋾 •hu-ur₂-tu₃mãt Land of the 𜏇𜏳𜎅 hu-r-t Horde "people" [[Kurd]]  
+ha-ta-am-ti 𒄩𒋫𒄠𒋾   •khart-a'medi Middle Land  
+ha-tam5-ti 𒄩𒎕𒋾  
+hal-tam5/6-ti 𒄬𒎕𒋾 Achaemenid new spellings with (Explicit?) 'l'  
+hal-la-tam5-ti 𒄬𒆷𒎕𒋾  
+hal-la-tam6-ti 𒄬𒆷𒁶𒋾   hal “land, territory” [Temit](Semit) shifted [[ethnonym]]  
 
 𒁹𒄬𒆷𒁶𒋾 ʿhaltamti > Elᵗamtu > Elᵗam > 𒉏𒈠𒆠 elamtu [[Elam]]  
 𜎾𜎅𜏂𜏔𜎅𜏧 •Halʿtamʿti  
@@ -51,14 +59,14 @@ Much corruption of the name over the ages, but reconstructable via syllabaries:
 The Medes  𐎶𐎠𐎭 Māda- Μηδοι Mēdoi Latin: Medi 𒆳𒈠𒁕𒀀𒀀 {mat}Madaya 𒈠𒋬𒀀𒀀 Mātāya  
 𒆳 𒋬𒀀𒀀 𐎢𐎺𐎩 ᵗhūja  
 
-# ḫat < ḫurt ≈ Khuz
+# ḫat < ḫurt ≈ Khuz  
 𜐾𜏳𜎅 ḫurt "land"  
 𓐍 𓅜 𓏏 𓈅 | arable land |  
 𓐍 𓃭 𓈇 𓏥 | low-lying land |  
 ⇔ Ela'mat [[𒆳]] KUR/MAT  
 𒄭𒋫𒀀 hi-ta-a Khita, a ruler of Elam  
 
-# Guti
+# Guti  
 Guti people from Gutium somewhat related 𒄖𒌅𒌝𒆠 Gutūm.KI or 𒄖𒋾𒌝𒆠  
 'slightly north of Khuzestan' (ƒ) Wider term => Susa, Elam, Awan province ?  
 inscriptions locate them between Subartu in the north, and Marhashi and Elam in the south  
@@ -70,13 +78,13 @@ Gudea of Lagash.
 Gobryas, "Governor of Gutium"  
 According to the Cyropedia of Xenophon, Gobryas (Ancient Greek: Γοβρύας; Old Persian: 𐎥𐎢𐎲𐎽𐎢𐎺 g-u-b-ru-u-v, reads as Gaub(a)ruva?;[1] Elamite: Kambarma) was a Persian general who helped Cyrus II in the conquering of Babylon in 539 BCE.  
 
-# Awan & Anshan
+# Awan & Anshan  
 "The mighty kingdom of Awan defeated Ur and Sumer and held hegemony for 356 years"  
 
-# El'Lamm El'ram
+# El'Lamm El'ram  
 𒇻 <?> 𒉏𒆠 רמא el'rāmā @ Iran  
 
-# El'Limes
+# El'Limes  
 𒌋𒀸𒋰𒆸𒈨𒄑 eli-mi-is limis boundary  
 𒇷𒈪𒋾 li-mi-ti limit surrounding (cities round it)  
 
@@ -211,7 +219,7 @@ Given that Egypt had [very strong ties](https://en.wikipedia.org/wiki/Egypt%E2%8
 𒆍𒀭𒊏𒆠 Bāb𒀭raⁿ "Gate to Iran/Elam" [[Babylon]]  
 
 
-# Ishtar Esther Eastern
+# Ishtar Esther Eastern  
 Ishtar may be associated with the Eastern Venus. ⇔ Queen Vashti  
 The Book of Esther "the Megillah" "the Scroll" takes place in Elam 5th BCE  
 Mordecai ≈  Marduk  
@@ -231,7 +239,7 @@ One woman was called E-la-mì-tum
 meni of Hatamti  
 
 
-# Khuz
+# Khuz  
 Arabic sources as late as the 10th century AD reference an  
 "incomprehensible" language in Elam dubbed Khūzī @ Khuzestan خوزستان > Susiana chuzian≈chuzistan?  
 
@@ -267,12 +275,17 @@ Elam was in his reign invaded by Sargon of Akkad (r.2334–2279 BC)
 Puzur-Inshushinak c. 2100 BC  
 "creator of the first Iranian empire", Puzur-Inshushinak reunified Khuzestan and Elam and conquered large parts of southern Mesopotamia before being defeated by Ur-Nammu and Gudea.  
 
-# Elamite Names
+# Elamite Names  
 in Assurbanipal:  
 𒌦𒁕𒋢 un-da-su  
 𒍝𒍝𒊍  za-za-az  
 𒉺𒊒𒌑  pa-ru-u2  
 𒀜𒋫𒈪𒌅 ᵛat-ta-mi-tu ⇔ 𜎽𜏂𜓝𜏧 Hatamti = [[Elam]]  
 𒉈𒋢 ne-su / persu  
+Earlier:  
+𒄷𒌫𒍏 hu-ur₂-tu₃ Kurd in Elamite hu-r-t 𜏇𜏳𜎅  
+𒌨𒋗𒌒 taš-šu-up taššup teutsch "dutch" means "people, populace".  
 
-𒈨𒈛𒄩𒆠 me-luḫ-ḫa.ki Meluḫḫa Meluhha  म्लेच्छ mleccha 𒈣𒁻 ma-laḫ “sailor”  மேலே mēlē "high, up" <> elam
+𒈨𒈛𒄩𒆠 me-luḫ-ḫa.ki Meluḫḫa Meluhha  म्लेच्छ mleccha 𒈣𒁻 ma-laḫ “sailor”  மேலே mēlē "high, up" <> elam  
+
+In cuneiform Elamite, ruh means "man/person",  

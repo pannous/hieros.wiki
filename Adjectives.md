@@ -12,8 +12,11 @@ Adjectives via suffix **-t…** -[[𓏜]] -de -的  pregnant = 𓃀 𓂓 𓁑 [[
 Adjectives via suffix **-ti** -[[𒋾]] ⇔ -[[𒌅]] [[tu]]  ⇔ -[[tion]]  
 Adjectives via suffix **-ti** •𐀴 ti 𐘠 TI > 𔓯 I  
 Adjectives via suffix **-y** -[[𓇋𓇋]] -𓏮  𔓯 I -y {__} -iya fun => funny  -wie -ji -ij -ig -ious -ish 𒍑 uš -US -𐌰𐍃 -id  
+Adjectives via suffix **-ya** -[[𓇋𓇋]] -𓏮    Elamite  
+𓂋𔖱  ≈ 𜏵𜎅𜐟 ri2-t!?-wa seems to consist of the noun rıt, “one tenth, tithe”  
+
 Adjectives via suffix **-ia**  [[𓇋𓇋]] -ية faranchia 𔓯 I -y -iya french  
-Adjectives via suffix **-ial** [[𓇋𓇋]] -il(i) -ali genial 𔔹𔓯 𔗲𔓯 𔒗𔓯 ?  𒀀𒀭 a.ili a.an -ion -ing #am3 
+Adjectives via suffix **-ial** [[𓇋𓇋]] -il(i) -ali genial 𔔹𔓯 𔗲𔓯 𔒗𔓯 ?  𒀀𒀭 a.ili a.an -ion -ing #am3  
 Adjectives via suffix **-ful** [[𓇋𓇋]] -ful 𔗷𔗲 𔗷𔔹 woeful 𓅱𓅪𓅨 -voll ⇔ [[faire]] (full paleo value)  
 Adjectives via suffix **-il** [[𓇋𓇋]] -il(i) infantil  
 Adjectives via suffix **-al** [[𓇋𓇋]] -ala -ali 𔗷𔗲 𔗷𔔹 𔗷𔒗 fanal  
@@ -26,9 +29,9 @@ Adjectives via suffix **-que** -𒋡 -qa -𒂵 -GA 𒆗𒂵 [[kraft]]ig
 𓋴 𓐍 𓎸 𓏛 | wide | ⲥⲑⲱⲛ •saçan{ik} šadanika @ Elamite √Kanne, Kanister  
 
 
-𒆬𒆬𒂵𒀀𒀭 ku.ku.ga.am3 "shining" <> 𒀯 चमकना camaknā, जगमगाना jagamgānā 𒀀𒀭 a.an 
-𒌓𒌓 𒂵𒀀𒀭 dadag.ga.am3 "bright, pristine"
-𒂖 𒀀𒀭 sikil-am3 "pure, ᵠvirginal"
+𒆬𒆬𒂵𒀀𒀭 ku.ku.ga.am3 "shining" <> 𒀯 चमकना camaknā, जगमगाना jagamgānā 𒀀𒀭 a.an  
+𒌓𒌓 𒂵𒀀𒀭 dadag.ga.am3 "bright, pristine"  
+𒂖 𒀀𒀭 sikil-am3 "pure, ᵠvirginal"  
 
 These forms are perfectly preserved in [[Turk]]ish:  
 Adjectives -[[ty]] күшті küşti -tüü күчтүү [kräftig](Kraft) күштүг küştüg -tig -ig -y  
@@ -110,6 +113,6 @@ Two distinct forms tig/lig might have arisen or been reanalyzed from
 𓅯 [[al]] ᵃˡ [[adjective]] [[article]] in  
 𓈖 𓊪 𓅯 𓈗 | be wet | µnupᵃˡ مُبَلَّل muballal مُبْتَلّ mubtall  
 
-# con-
-ϧⲉⲛ ⲟⲩⲉⲣⲟⲩⲟⲧ     adv. gladly, eagerly
-ϧⲉⲛ ⲟⲩⲓⲏⲥ	 adv. diligently, hurriedly
+# con-  
+ϧⲉⲛ ⲟⲩⲉⲣⲟⲩⲟⲧ     adv. gladly, eagerly  
+ϧⲉⲛ ⲟⲩⲓⲏⲥ	 adv. diligently, hurriedly  

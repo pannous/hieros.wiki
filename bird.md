@@ -2,21 +2,22 @@
 
 𓅭 bird ≈ birth 󳏴 󳈤 󳘓 󳏤  
 
-𓅂 tywʳ طير  ṭīr  𒤤 𒤑 𒛿 𒛽 𒜀 𒛾 𒁯 DARᵍ ≈ drake duck [[𓅭]] ≠ 𓅬
+𓅂 tywʳ طير  ṭīr  𒤤 󲓩 𒤵 𒛿 𒛽 𒜀 𒡆 𒤷 𒤸 𒤑 𒛾  𒡅  𒤶    𒛽 𒁯 DARᵍ ≈ drake duck [[𓅭]] ≠ 𓅬  
 
-G. 𓄿 𓅀 𓅁 𓅂 𓅃 𓅄 𓅅 𓅆 𓅇 𓅈 𓅉 𓅊 𓅋 𓅌 𓅍 𓅎 𓅏 𓅐 𓅑 𓅒 𓅓 𓅔 𓅕 𓅖 𓅗 𓅘 𓅙 𓅚 𓅛 𓅜 𓅝 𓅞 𓅟 𓅠 𓅡 𓅢 𓅣 𓅤 𓅥 𓅦 𓅧 𓅨 𓅩 𓅪 𓅫 𓅬 𓅭 𓅮 𓅯 𓅰 𓅱 𓅲 𓅳 𓅴 𓅵 𓅶 𓅷 𓅸 𓅹 𓅺 𓅻 𓅼 𓅽 𓅾 H 𓅿 𓆀 𓆁 𓆂 𓆃 𓆄 𓆅 𓆆 𓆇 
+G. 𓄿 𓅀 𓅁 𓅂 𓅃 𓅄 𓅅 𓅆 𓅇 𓅈 𓅉 𓅊 𓅋 𓅌 𓅍 𓅎 𓅏 𓅐 𓅑 𓅒 𓅓 𓅔 𓅕 𓅖 𓅗 𓅘 𓅙 𓅚 𓅛 𓅜 𓅝 𓅞 𓅟 𓅠 𓅡 𓅢 𓅣 𓅤 𓅥 𓅦 𓅧 𓅨 𓅩 𓅪 𓅫 𓅬 𓅭 𓅮 𓅯 𓅰 𓅱 𓅲 𓅳 𓅴 𓅵 𓅶 𓅷 𓅸 𓅹 𓅺 𓅻 𓅼 𓅽 𓅾 H 𓅿 𓆀 𓆁 𓆂 𓆃 𓆄 𓆅 𓆆 𓆇  
 
 
-𒈬 𛹎𛹏𛹐𛹑𛹒𛹓𛹔𛹕𛹖𛹗 ? 
+𒈬 𛹎𛹏𛹐𛹑𛹒𛹓𛹔𛹕𛹖𛹗 ?  
 
-𒄷 ≈ 𒀸𒁹𒌋𒁹 ⇔ 𒊑 𒉅  ⇔  𒉆
+𒄷 ≈ 𒀸𒁹𒌋𒁹 ⇔ 𒊑 𒉅  ⇔  𒉆  
 
 𒄷 ≈  
+𒊑 RI Reiher 󲓩 heron [[rabe]]  
 𒉅 buru₅  bird / locust  
 𒉆 𒉅 ≈ 𒄷𒎕 🦗 bir₅ bur₅ 𒎕 PIR₂ praying mantis ⇔ bird  
-𒉆 BIR₅ bird 𒤤𒑙 = 𒤵  𒤸  𒤷 𒤶  𓅨  partridge 𒃲 galliform
-𒉆 NAM 鳥 鸟 niǎoᵐ 𒤵 
-𒉆 SÍN šena ᵐᵃšen 𒄷 mušen  𓅩 𓂋   𒤤  𒤑  𒛿 𒛽 𒜀 𒛾 
+𒉆 BIR₅ bird 𒤤𒑙 = 𒤵  𒤸  𒤷 𒤶  𓅨  partridge 𒃲 galliform  
+𒉆 NAM 鳥 鸟 niǎoᵐ 𒤵 saeampati  
+𒉆 SÍN šena ᵐᵃšen 𒄷 mušen  𓅩 𓂋   𒤤  𒤑  𒛿 𒛽 𒜀 𒛾  
 𒊻 bazbazₓ bazbaz 	𒊺𒄷𒄷 ba-ba-za #paspasu bibad.mušen 𒊺𒄷𒌉𒄷  	"a bird"  
 
 π.eradi "bird" @ Hurrian ⇔ 𓄿 h₃érō herald Bote  
@@ -35,7 +36,7 @@ G. 𓄿 𓅀 𓅁 𓅂 𓅃 𓅄 𓅅 𓅆 𓅇 𓅈 𓅉 𓅊 𓅋 𓅌 𓅍 �
 𒉢𒅕 buru15 	 	bird of prey  
 𒉢𒁓𒄀𒄷 buru4-sig17 'burusig  < 𒀉𒉢𒁓𒄀𒄷 a2-buru4-sig17 mušen  "a bird"  
 𒉢𒁓𒂂	buru₄dugud	bird…flock	(of crows) 	burudugud  
-𒉢𒁓𒄷𒂂 flock of rooks (crows)
+𒉢𒁓𒄷𒂂 flock of rooks (crows)  
 
 𒉅𒄷	ˢburu₅ sparrow #işşᵇūru 𓅨 𓅩 𓅪 𓅫  
 
@@ -54,7 +55,7 @@ G. 𓄿 𓅀 𓅁 𓅂 𓅃 𓅄 𓅅 𓅆 𓅇 𓅈 𓅉 𓅊 𓅋 𓅌 𓅍 �
 
 𒁓𒄷 bird ⇔ #bit 𓆤𓏏 in 𓏏𓆤 debora ⇔ ĝešbur ᵍWespe wasp 𒄑𒈫𒌋𒄷 ĝeš₂bur₃ 𒄑𒁓𒄷 ĝešburₓ  
 
-# Tier
+# Tier  
 𓅂 tyw طير (ṭīr) ܛܝܪܐ (ṭayrâ) طَائِر (ṭāʾir) тиртя (tirtya) 鳥 とり tori  [[Tier]] = bird >  
 tɕiau चिड़िया (ciṛiyā)  鳥類 ちょうるい, chōrui թռչուն tʿṙčʿun txori 鳥 鸟 tiâu > guirá madár  
 цъиу c’iw @ Ossetian < Skythian  
@@ -150,7 +151,7 @@ G47	|[[𓅷]]	|TA	|phain.chick (man)
 G54	|[[𓅾]]	|snD	|Ganter  
 H2	|[[𓆀]]	|pq	|beak  
 
-# extended
+# extended  
 󳮮 󳮯 󳮰 󳮱 󳮲 󳮳 󳮴 󳮵 󳮶 󳮷 󳮸 󳮹 󳮺 󳮻 󳮼 󳮽 󳮾 󳮿 󳯀 󳯁 󳯂 󳯃 󳯄 󳯅 󳯆 󳯇 󳯈 󳯉 󳯊 󳯋 󳯌 󳯍 󳯎 󳯏 󳯐 󳯑 󳯒 󳯓 󳯔 󳯕 󳯖 󳯗 󳯘 󳯙 󳯚 󳯛 󳯜 󳯝 󳯞 󳯟 󳯠 󳯡 󳯢 󳯣 󳯤 󳯥 󳯦 󳯧 󳯨 󳯩 󳯪 󳯫 󳯬 󳯭 󳯮 󳯯 󳯰 󳯱 󳯲 󳯳 󳯴 󳯵 󳯶 󳯷 󳯸 󳯹 󳯺 󳯻 󳯼 󳯽 󳯾 󳯿 󳰀 󳰁 󳰂 󳰃 󳰄 󳰅 󳰆 󳰇 󳰈 󳰉 󳰊 󳰋 󳰌 󳰍 󳰎 󳰏 󳰐 󳰑 󳰒 󳰓 󳰔 󳰕 󳰖 󳰗 󳰘 󳰙 󳰚 󳰛 󳰜 󳰝 󳰞 󳰟 󳰠 󳰡 󳰢 󳰣 󳰤 󳰥 󳰦 󳰧 󳰨 󳰩 󳰪 󳰫 󳰬 󳰭 󳰮 󳰯 󳰰 󳰱 󳰲 󳰳 󳰴 󳰵 󳰶 󳰷 󳰸 󳰹 󳰺 󳰻 󳰼 󳰽 󳰾 󳰿 󳱀 󳱁 󳱂 󳱃 󳱄 󳱅 󳱆 󳱇 󳱈 󳱉 󳱊 󳱋 󳱌 󳱍 󳱎 󳱏 󳱐 󳱑 󳱒 󳱓 󳱔 󳱕 󳱖 󳱗 󳱘 󳱙 󳱚 󳱛 󳱜 󳱝 󳱞 󳱟 󳱠 󳱡 󳱢 󳱣 󳱤 󳱥 󳱦 󳱧 󳱨 󳱩 󳱪 󳱫 󳱬 󳱭 󳱮 󳱯 󳱰 󳱱 󳱲 󳱳 󳱴 󳱵 󳱶 󳱷 󳱸 󳱹 󳱺 󳱻 󳱼 󳱽 󳱾 󳱿 󳲀 󳲁 󳲂 󳲃 󳲄 󳲅 󳲆 󳲇 󳲈 󳲉 󳲊 󳲋 󳲌 󳲍 󳲎 󳲏 󳲐 󳲑 󳲒 󳲓 󳲔 󳲕 󳲖 󳲗 󳲘 󳲙 󳲚 󳲛 󳲜 󳲝 󳲞 󳲟 󳲠 󳲡 󳲢 󳲣 󳲤 󳲥 󳲦 󳲧 󳲨 󳲩 󳲪 󳲫 󳲬 󳲭 󳲮 󳲯 󳲰 󳲱 󳲲 󳲳 󳲴 󳲵 󳲶 󳲷 󳲸 󳲹 󳲺 󳲻 󳲼 󳲽 󳲾 󳲿 󳳀 󳳁 󳳂 󳳃 󳳄 󳳅 󳳆 󳳇 󳳈 󳳉 󳳊 󳳋 󳳌 󳳍 󳳎 󳳏 󳳐 󳳑 󳳒 󳳓 󳳔 󳳕 󳳖 󳳗 󳳘 󳳙 󳳚 󳳛 󳳜 󳳝 󳳞 󳳟 󳳠 󳳡 󳳢 󳳣 󳳤 󳳥 󳳦 󳳧 󳳨 󳳩 󳳪 󳳫 󳳬 󳳭 󳳮 󳳯 󳳰 󳳱 󳳲 󳳳 󳳴 󳳵 󳳶 󳳷 󳳸 󳳹 󳳺 󳳻 󳳼 󳳽 󳳾 󳳿 󳴀 󳴁 󳴂 󳴃 󳴄 󳴅 󳴆 󳴇 󳴈 󳴉 󳴊 󳴋 󳴌 󳴍 󳴎 󳴏 󳴐 󳴑 󳴒 󳴓 󳴔 󳴕 󳴖 󳴗 󳴘 󳴙 󳴚 󳴛 󳴜 󳴝 󳴞 󳴟 󳴠 󳴡 󳴢 󳴣 󳴤 󳴥 󳴦 󳴧 󳴨 󳴩 󳴪 󳴫 󳴬 󳴭 󳴮 󳴯 󳴰 󳴱 󳴲 󳴳 󳴴 󳴵 󳴶 󳴷 󳴸 󳴹 󳴺 󳴻 󳴼 󳴽 󳴾 󳴿 󳵀 󳵁 󳵂 󳵃 󳵄 󳵅 󳵆 󳵇 󳵈 󳵉 󳵊 󳵋 󳵌 󳵍 󳵎 󳵏 󳵐 󳵑 󳵒 󳵓 󳵔 󳵕 󳵖 󳵗 󳵘 󳵙 󳵚 󳵛 󳵜 󳵝 󳵞 󳵟 󳵠 󳵡 󳵢 󳵣 󳵤 󳵥 󳵦 󳵧 󳵨 󳵩 󳵪 󳵫 󳵬 󳵭 󳵮 󳵯 󳵰 󳵱 󳵲 󳵳 󳵴 󳵵 󳵶 󳵷 󳵸 󳵹 󳵺 󳵻 󳵼 󳵽 󳵾 󳵿 󳶀 󳶁 󳶂 󳶃 󳶄 󳶅 󳶆 󳶇 󳶈 󳶉 󳶊 󳶋 󳶌 󳶍 󳶎 󳶏 󳶐 󳶑 󳶒 󳶓 󳶔 󳶕 󳶖 󳶗 󳶘 󳶙 󳶚 󳶛 󳶜 󳶝 󳶞 󳶟 󳶠 󳶡 󳶢 󳶣 󳶤 󳶥 󳶦 󳶧 󳶨 󳶩 󳶪 󳶫 󳶬 󳶭 󳶮 󳶯 󳶰 󳶱 󳶲 󳶳 󳶴 󳶵 󳶶 󳶷 󳶸 󳶹 󳶺 󳶻 󳶼 󳶽 󳶾 󳶿  
 
 𒇻𒁍𒌓𒉣𒄷 udu-bu-adab [[mušen]] “a bird”  
@@ -163,10 +164,10 @@ Bulis Βοῦλ-ις long-beaked bird that pecks out the eyes of fish. =>  pounx
 
 to fear	тæрсын (tærsyn )		tearse dread  
 
- 󳲌 󳲍 󳲎 󳲏 󳲐 󴈼 󴈽 󴈾 󴊁 bird name
+ 󳲌 󳲍 󳲎 󳲏 󳲐 󴈼 󴈽 󴈾 󴊁 bird name  
 󳲌 Archeology 󴄔 󴈼 󴈽 󴈾 󴅾 󴍻 󴍪 󴍫 …  𓊁 Serekh 󴇙 󴇚 󴇛 󴇜 󴇝 󴇞 => 󴊃 󴊇 𓉗  
-𒁈 BARA2, barag Führer "Barak" [423x] ruler, king; dais, seat 𓏏 𓆤 debora •ba[sil](sultan)  𓅭𓇳
+𒁈 BARA2, barag Führer "Barak" [423x] ruler, king; dais, seat 𓏏 𓆤 debora •ba[sil](sultan)  𓅭𓇳  
 
-buru5ḪU ḪU.ĝu10 hu.mu-dal-dal 
-𒉅𒄷 𒄷𒈬 𒄷𒈬𒊑𒊑      
-My small birds and fowl have flown away 
+buru5ḪU ḪU.ĝu10 hu.mu-dal-dal  
+𒉅𒄷 𒄷𒈬 𒄷𒈬𒊑𒊑  
+My small birds and fowl have flown away  

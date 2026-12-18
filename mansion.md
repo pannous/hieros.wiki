@@ -1,5 +1,7 @@
 [[𓉔]] [[𓉧]] [[𒆍]] [[𒂍]] [[口]] [[𓉐]] [[𓉪]] [[𓉫]] [[𓊀]]  [[𒄭]] huš  
 
+𒮿𛿩𜑊 𜑎𒯆 𓏠 mansion  
+
 𐤇 [ḥaṣir](https://en.wikipedia.org/wiki/Proto-Sinaitic_script) mansion  
 
 𒊩 MUNUS मांडी māṇḍī 𓌳 𓊨 𓏏 𓂾 | lap  

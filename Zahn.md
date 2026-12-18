@@ -1,5 +1,5 @@
 🦷  
-
+𓄹 𓄼 𓄺 𓄻  𒥼 𒥽 𒥾  
 [[[𓄑]] 𜒚 𜒛 𜔇 sa sar 𔒂 sú® •çurᵒⁿ ˢ[[horn]]  
 [[𓂏]]  
 [[𜒣]] z 𜐎 ze 𜐇 vs [[thorn]] dorn dent [[𓏚]]  
@@ -14,16 +14,16 @@
 [[𒃸]] GÁN Zahn  
 [[𐎘]] THANNA  
 [[牙]] ngà ⇔ 𒃸 GÁN  
-𒯛 𒑋 𒍦
-𜎄 𒈫 𒍝 𒄑 za iz	  	 
-𜒣   𜐇 ze / dent [[delta]]
-𒆕 kak cac 𜒣 zack церг cerg
+𒯛 𒑋 𒍦  
+𜎄 𒈫 𒍝 𒄑 za iz  
+𜒣   𜐇 ze / dent [[delta]]  
+𒆕 kak cac 𜒣 zack церг cerg  
 
-# ivory 𓄑 𓃰
+# ivory 𓄑 𓃰  
 象牙	siōng-ngà  
 𓋁 𓃀 𓅱 𓈓 𓌟 ivory  
 
 󲂵 󲂶 󲂷 󲇗 󲈎 | 𔔂𔔂 𔔃𔔃 𔔇 𔔆 𔔈 𓈋 𓈉 "mount" ☑ 𐙈 𐜣 𐙈 𐁄  
 󲀄 󲄘 󲄙 󲋇 󲎕 󲎰 󲊏 󲏆 󲌇  
 
-𓋴 𓈖 𓏏 | tie, knot | #snt | Ar. سِنَّارَة sinnāra "hook, needle"; שֵׁן šēn "tooth (pointed, hook-like)"; Akk. šinnu 
+𓋴 𓈖 𓏏 | tie, knot | #snt | Ar. سِنَّارَة sinnāra "hook, needle"; שֵׁן šēn "tooth (pointed, hook-like)"; Akk. šinnu  

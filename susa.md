@@ -6,10 +6,11 @@ The Shahanshah was the sole regent, head of state and head of government of the 
 
 𒌷𒋗𒃻𒀭 URU.šu-šá-an Susaⁿ  
 
-𒈹𒂞𒆠 Susa   MÙŠ.EREN.KI (? muSusa-Iran medina metropolis 𓄟 𓋴 𓋴 ?)
-𒀭𒈹𒂞 Susanna (Goddess) ⇔  Isis-Inanna ? (mystic? Muse?)
-𒀭𒈹𒌓  KUD₂ Venus <> 𒀭𒈹𒂞 ᵈin Šušinak @ Susa 
-𒀭𒎏𒈹𒂞 ⁿInšušinak 𒌋𒌋𒀭𒈹𒂞 puzur₃ din šušinak
+𒈹𒂞𒆠 Susa   MÙŠ.EREN.KI (? muSusa-Iran medina metropolis 𓄟 𓋴 𓋴 ?)  
+𒀭𒈹𒂞 Susanna (Goddess) ⇔  Isis-Inanna ? (mystic? Muse?)  
+𒀭𒈹𒂞 AN.MÙŠ.ŠEŠ4 (IN)Sušinak  
+𒀭𒈹𒌓  KUD₂ Venus <> 𒀭𒈹𒂞 ᵈin Šušinak @ Susa  
+𒀭𒎏𒈹𒂞 ⁿInšušinak 𒌋𒌋𒀭𒈹𒂞 puzur₃ din šušinak  
 
 
 𜎒𜎗𜎂 Su-š-na Susa [[Elamite]]  
@@ -18,7 +19,7 @@ The Shahanshah was the sole regent, head of state and head of government of the 
 𓊃 𓈙 𓈖 𓆸  ši-iš-ni 𒅆 𒅖 𒉌  schön beautiful  𓆹  
 𓊃 𓈙 𓈖 𓆸  symšon?  
 
-Susa ⇔ cedar 𒄑𒂞  ⇔ sugar
+Susa ⇔ cedar 𒄑𒂞  ⇔ sugar  
 Iran ⇔ EREN  𒄑𒂞 [[Elam]]  
 
 𜰫 ≈ 𜰽 Karun river ?  
@@ -36,12 +37,12 @@ Iran ⇔ EREN  𒄑𒂞 [[Elam]]
 𒂞	EREN Iran < Elam  
 𒂞	𒋁	ŠEŠ4 ∼ ŠEŠ2 Susa < ZATU-499 (proto-cuneiform)  
 
-𜎽𜎅𜑾𜐵  𜎒𜑷𜑊𜏳  ha·t·pa·k su·še·ni·r  	hatpak sušenir "Head of Susaⁿ"  𓄂 𓏏 𓏤  𓆥
-𜑹𜎄𜏳   𜎏𜑰𜎂𜐵    pu·zu·r su·ši·na·k₂   	[[puzur]] sušinak "Pasha of Susa" 𒆠   𓆤
-𜐂𜒇   𜎏𜎗𜎂𜐳    ᵛi·n su·š·na·k   	𒀭 ᵛan suš'nak        "Van Susa"
+𜎽𜎅𜑾𜐵  𜎒𜑷𜑊𜏳  ha·t·pa·k su·še·ni·r  	hatpak sušenir "Head of Susaⁿ"  𓄂 𓏏 𓏤  𓆥  
+𜑹𜎄𜏳   𜎏𜑰𜎂𜐵    pu·zu·r su·ši·na·k₂   	[[puzur]] sušinak "Pasha of Susa" 𒆠   𓆤  
+𜐂𜒇   𜎏𜎗𜎂𜐳    ᵛi·n su·š·na·k   	𒀭 ᵛan suš'nak        "Van Susa"  
 
 𒅤𒊭 𒀭𒈹𒂞   𒑐𒋼𒋛 𒈹𒂞𒆠 𒄊𒀴 𒈣𒋾 𒉏𒆠  
-PÙ-ŠAʳ Puzur -Šušina(k) Patesi of Susa,  šagin of Elam"    šakkan
+PÙ-ŠAʳ Puzur -Šušina(k) Patesi of Susa,  šagin of Elam"    šakkan  
 
 𒋁  ŠEŠ2 Susa  
 𒋁  •Šamaša?  
@@ -54,7 +55,7 @@ PÙ-ŠAʳ Puzur -Šušina(k) Patesi of Susa,  šagin of Elam"    šakkan
 
 𒀀𒅆𒂞	er₂šeš₄	Heul Suse "weep(er)"  
 
-# Susa known as Royal City
+# Susa known as Royal City  
 Famous emblem : 𐇵 Lotus flower / Royal Rosette  
 
 Susa inhabited from as far back as the 8th millenium BC, became important after the 6th.  
@@ -158,8 +159,8 @@ The role played by Susa, in southwestern Iran, is an intriguing one in the histo
 𒀭𒈹𒂞 Susanna ⇔ ᵛInanna ♀ •Svianka 𓋴 𓋹 𓈖 𓐍  •Sbianka 𓋴 𓃀 𓇼 𓏤  star sΦαίνων  
 
 
-In some instances, sugar and sugar cane have been given as the meaning of Khuz.
-Khūzī @ Khuzestan خوزستان > Susiana Susa chuzian≈chuzistan? [[Elam]]
+In some instances, sugar and sugar cane have been given as the meaning of Khuz.  
+Khūzī @ Khuzestan خوزستان > Susiana Susa chuzian≈chuzistan? [[Elam]]  
 
-𒈬𒂊 𒅆𒆥𒆥 muʸe ši-kiĝ2-kiĝ2  𓌵 𓁹 mire seek  𒆠𒅊𒀩 ki-igi-na₂ √Kucken appearance #ulutim2 
-𒈬𒂊 𒅆𒋁𒋁   muʸe ši-še8-še8 𓋴 𓂋 𓅓 𓁿 ϭⲓⲣⲓⲙⲓ "weep" ⇔ cry Träne Heulsuse @ Susa
+𒈬𒂊 𒅆𒆥𒆥 muʸe ši-kiĝ2-kiĝ2  𓌵 𓁹 mire seek  𒆠𒅊𒀩 ki-igi-na₂ √Kucken appearance #ulutim2  
+𒈬𒂊 𒅆𒋁𒋁   muʸe ši-še8-še8 𓋴 𓂋 𓅓 𓁿 ϭⲓⲣⲓⲙⲓ "weep" ⇔ cry Träne Heulsuse @ Susa  

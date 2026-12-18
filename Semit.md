@@ -4,7 +4,7 @@
 
 𓋴 𓄝 𓅂 𓌙 𓀀 | Asiatics | aSiatan Semiten?  
 
-Solymites [or dwellers in Jerusalem (Manetho)] > Semites ?
+Solymites [or dwellers in Jerusalem (Manetho)] > Semites ?  
 
 𐀁-𐀖-𐀵	ˢe-mi-to	Semit 'herder'	person paid for working rented animal or land  
 
@@ -17,8 +17,8 @@ Semit < Semint ?
 6. south? 𓋴 𓏃 𓈖 𓏏 𓊛  (exonym from anatolian, caucasian perspective)  
 7. semantic semiotic? (study of signs and symbols)  
 8. shem שֵׁם shém שׁ־ו־ם š-w-m *šim-* *sim-* اسم‎ ism, "name" [[𓂋 𓈖]] mund > [[mot]]  
-9. 𓀦 Semnite 𓋴 𓏠 𓈖 𓅂 𓀦 | emissaries | @ seminar
-10. 𓀦 Šemamu / Šemnamu 𓈙 𓌳 𓄿 𓅓 𓅱 𓀦 𓏥 𓀀 | foreigners 
+9. 𓀦 Semnite 𓋴 𓏠 𓈖 𓅂 𓀦 | emissaries | @ seminar  
+10. 𓀦 Šemamu / Šemnamu 𓈙 𓌳 𓄿 𓅓 𓅱 𓀦 𓏥 𓀀 | foreigners  
 
 
 𒄯 #semiri "rings" 𓍲 𓈖 𓏌 𓍶 ring 𓈙 𓈖 𓍶 šà-mi; si-mi-it-tum @Elamite @ Semite  
@@ -58,19 +58,23 @@ Semit @ [[swamp]] שׁ־ו־ם š-w-m 𓋴 𓇐 𓅓
 𓆄 𓏏 𓏤 | right-doing, righteousness | ˢ[[ortho]] 𓆄 𓅱 𓏏 𓏤 justiᵒˢ  
 𓆄 𓏏 𓏤 𓀀 𓏥 | (collective n.) neighbours | siders™ ⇔ city  
 
-𓈙 𓌳 𓀂 | foreigners | xeno ξένος xénos ξένη xénē strangers?
-𓈙 𓌳 𓀂 | foreigners | šn ğn xenoᵇ əcnəbi أجنبي ʔagnabi আজনবি ajnobi  外國人 ngoi…
-𓈙 𓌳 𓀂 | foreigners | უცხოელი ucxoeli  NL
-𓈙 𓌳 𓄿 𓅓 𓅱 𓀦 𓏥 𓀀 | foreigners | … men? 𓅓 𓅱 𓀦 𓏥 𓀀
+𓈙 𓌳 𓀂 | foreigners | xeno ξένος xénos ξένη xénē strangers?  
+𓈙 𓌳 𓀂 | foreigners | šn ğn xenoᵇ əcnəbi أجنبي ʔagnabi আজনবি ajnobi  外國人 ngoi…  
+𓈙 𓌳 𓀂 | foreigners | უცხოელი ucxoeli  NL  
+𓈙 𓌳 𓄿 𓅓 𓅱 𓀦 𓏥 𓀀 | foreigners | … men? 𓅓 𓅱 𓀦 𓏥 𓀀  
 
-𓋴 𓏠 𓈖 𓅂 𓀦 | emissaries | @ seminar
+𓋴 𓏠 𓈖 𓅂 𓀦 | emissaries | @ seminar  
 
 
-# 15. Dynasty Fifteen
-•Hyksos Semqen 𓋾 𓏘 𓆷  𓋴 𓅓 𓏘 𓈖 •Semitan Saᵐites (archeology) ≈ 
-Saites/Silites; reign 19 years (A, E and J), Salatis Salitis Σάλιτις first Hyksos king (Manetho)
-• Seker-Har
+# 15. Dynasty Fifteen  
+•Hyksos Semqen 𓋾 𓏘 𓆷  𓋴 𓅓 𓏘 𓈖 •Semitan Saᵐites (archeology) ≈  
+Saites/Silites; reign 19 years (A, E and J), Salatis Salitis Σάλιτις first Hyksos king (Manetho)  
+• Seker-Har  
 
-𒍠 imittu 𓇋 𓏠 𓈖𓊿,  𓋀 𓂢  2. 𓊿  3.  𓋀 𓂢,  𓅆 𓏏𓏮
+𒍠 imittu 𓇋 𓏠 𓈖𓊿,  𓋀 𓂢  2. 𓊿  3.  𓋀 𓂢,  𓅆 𓏏𓏮  
 
-सीमित sīmit "bound"  𓋴 𓃀 𓇋 𓀏
+सीमित sīmit "bound"  𓋴 𓃀 𓇋 𓀏  
+
+hal-la-tam6-ti 𒄬𒆷𒁶𒋾   hal “land, territory” [Temit](Semit) shifted [[ethnonym]]  
+
+[[𓇗]] musicians see [[sumer]] / [[susa]] [[elamite]]s  

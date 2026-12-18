@@ -1,6 +1,10 @@
 🏹󵀘𐇚 󲄲 󲋼 󲋾 𒉼 𓌓 𴬃 𓌒 𴬅 𓌔  𓂚 𓂛 𳂚 𓐮 𓌕 𓀎  󳒌 󳒍 󳒎  
 𒂟 𒞎 𒞏 𒞐  𛷨 𛷩𛷪  
 
+𒁀 𒛄 BA bow  𒄑𒉼 pana пуньдь puņd̦  
+𒅆 󲓘 ⲃⲁⲗ IGI лук 弓 ахыц  "straight-sided bow" 𐎖𐎌𐎚  
+𒅊 𒧉 "pale"  SIG₇BA  צהובה tshubá yellow "bow with hatching"  
+
 𓋋 two bows tied horizontally  
 𓋌 two bows tied vertically  
 
@@ -10,7 +14,7 @@
 
 𒉼 PAN пуньдь puņd̦ √bend 𓌔 𓏏 𓏤 #pḏt phoiᵗ ⲫⲓϯ 𓊪 𓂧 𓌒 widen 𓊪 𓆓 𓌒 stretch  
 
-𒉼 PAN panah @ Malay
+𒉼 PAN panah @ Malay  
 
 𒉼 ≈ 𒁁 •part  𓊪 𓆓 𓏏	弓 #pit 𒁁 ∼ 𒍗 ≈ 𒑘 in 𒑘𒉺𒉌 pit-pa-ni "bow" 𒄑𒉼  
 
@@ -21,15 +25,15 @@
 [[𒌁]] tir 	"bow" ⇔ 𓌕 [[𒋾]] TIʳ تیر tîr তীর tīr "arrow" 𓉻 [[arc]]  
 [[𒌁]] tir ≈ tilpanu 𒌀𒉺𒉡 til-pa-nu “bow” [[𒉼]] PAN  
 
-𒉼 pan.capa = pankapyssy @ Ingrian ☑
+𒉼 pan.capa = pankapyssy @ Ingrian ☑  
 
-𒄃 GIB चाप cāpaʷ "bow" 𒅗𒉺𒁍 	ka-pa-pu bow, to curve
+𒄃 GIB चाप cāpaʷ "bow" 𒅗𒉺𒁍 	ka-pa-pu bow, to curve  
 
-𓌓 “قوس” qaws “bow” < Arkab  “عقب” ʿaqrab “tendon.”  чӏорбутӏ čʼorbutʼ  աղեղ aġeġ  жақ jaq согун sogun
-𓌔 𓏏 𓏤 𓆱  ⇔ 𒋡𒀸𒌅 ḳa-ašᵃtu qešet קֶשֶׁת "bow"   <> 𒋡𒁕𒁺 	qa-da-du 	to bow down 𒅗𒈾𒋗 	ka-na-šu
-qaš 𒌅 	qaš-tu 𒄑𒌅  ахыц axəc ატყ aṭq̇ adze, axe, bow 𒄑𒉼;𒁀𒈾;𒊺𒉣𒉣  ᎦᏦᏗ gatsodi
-قوس gōs xuskáamhar ӄыʼт qɨˀt
-𒄑𒅗 kašat 𒅗𒀸𒋾 kašti 𒄑[qašta]   𐎖𐎌𐎚 qšt קֶשֶׁת késhet   𒄑𒉼 ĜIŠᵃᵗ #pana
+𓌓 “قوس” qaws “bow” < Arkab  “عقب” ʿaqrab “tendon.”  чӏорбутӏ čʼorbutʼ  աղեղ aġeġ  жақ jaq согун sogun  
+𓌔 𓏏 𓏤 𓆱  ⇔ 𒋡𒀸𒌅 ḳa-ašᵃtu qešet קֶשֶׁת "bow"   <> 𒋡𒁕𒁺 	qa-da-du 	to bow down 𒅗𒈾𒋗 	ka-na-šu  
+qaš 𒌅 	qaš-tu 𒄑𒌅  ахыц axəc ატყ aṭq̇ adze, axe, bow 𒄑𒉼;𒁀𒈾;𒊺𒉣𒉣  ᎦᏦᏗ gatsodi  
+قوس gōs xuskáamhar ӄыʼт qɨˀt  
+𒄑𒅗 kašat 𒅗𒀸𒋾 kašti 𒄑[qašta]   𐎖𐎌𐎚 qšt קֶשֶׁת késhet   𒄑𒉼 ĜIŠᵃᵗ #pana  
 
 
 [[𒉼]] PAN	in tilPanu 𒌀𒉺𒉡 til-pa-nu “bow” < ⲫⲓϯ phoi™ 𓌔 𓏏 𓏤 𓆱  

@@ -1,8 +1,8 @@
-# gunû
+# gunû  
 gunû is an ubiquitous ligature sign modification adding four vertical or horizontal strokes:  
 
 
-𒁯  gunu gunû  𓋴 𓃀 𓇼 𓏤  speckled, spotted  𒍦  𒮦 𒖂 𒕢 in  𛹨 ≈ 𒟘 ≈ 𒟙 𜐾
+𒁯  gunu gunû  𓋴 𓃀 𓇼 𓏤  speckled, spotted  𒍦  𒮦 𒖂 𒕢 in  𛹨 ≈ 𒟘 ≈ 𒟙 𜐾  
 
 [[𒆦]] ∼ 𒍦 ∼ 𒀾 ∼ 𒑓 ∼  𒍩 ∼ gunû ⇔ 𒋗 šu 𒑕 𒑑 𒀼 𒈛 𒉣 ⇔ [[šešig]] [[tenu]] [[nutillu]] 𒈠  
 
@@ -12,13 +12,15 @@ e.g. 𒅆 => 𒅊
 
 𒎙 'gunu' / 𒊺 ŠE-'gunu' => [[šešig]]  𒌨 =>	𒌪  
 
-𒖂 gunu ≈ 'grain' in 𛶿𛶼𛶽𛶾 in 𜆜 𜆥 𛽦 𛽗 𛸅 [[𒊺]] 𛹄 ≈ 𛷎 in 𜅊𜅋𜅌𜅍𜅎𜅏 •granary
-𒖂 gunu ≈ 'grain' 𓂋 in [[𓇑]] [[𓇓]] [[𓇔]] [[𓇗]] [[𓇖]] [[𓆳]] [[𓆵]]  <> 𒉆 BIR₅  𛴀𛴄𛴅𛴖𛴕 in 𜉞 𛹂𛹃 𛹁 ...
-𒖂 gunu ≈ 'grain' 𓂋 groove carve "scratch"
+𒖂 gunu ≈ 'grain' in 𛶿𛶼𛶽𛶾 in 𜆜 𜆥 𛽦 𛽗 𛸅 [[𒊺]] 𛹄 ≈ 𛷎 in 𜅊𜅋𜅌𜅍𜅎𜅏 •granary  
+𒖂 gunu ≈ 'grain' 𓂋 in [[𓇑]] [[𓇓]] [[𓇔]] [[𓇗]] [[𓇖]] [[𓆳]] [[𓆵]]  <> 𒉆 BIR₅  𛴀𛴄𛴅𛴖𛴕 in 𜉞 𛹂𛹃 𛹁 ...  
+𒖂 gunu ≈ 'grain' 𓂋 groove carve "scratch"  
 
-gunu especially in its form of 𒎙 𒊺 𒐑 may be related to [[𒉆]] SÍN/NAM, phonetically as ablaut marker?  
+gunu especially in its form of 𒎙 𒊺 𒐑 may be related to [[𒉆]] SÍN/NAM, phonetically as ablaut marker?  u≈ü ι≈i ?  
 
-# mesh gunu
+𜔆 𜓚 𜎷 𜎶 𜓫 𜓬 mu≈mü≈mi in [[elamite]]  𜏳 r 𜏵 re 𜏿 lu 𜏻 lo  BUT: 𜎼 ᵛA 𜏊 RA    𜏐 𜏔 M 𜓟 L  
+
+# mesh gunu  
 In [[Proto-Cuneiform]] and in [[Elamite]] gunu was often [realized as a mesh](https://www.unicode.org/L2/L2020/20193-proto-cuneiform.pdf) similar to  
 𒆜 kaskal  
 𜎤 𜎦 𜎧 in 𜓵 𜎯 𜎰  
@@ -43,20 +45,20 @@ Not commonly counted as gunu forms:
 [[𒂡]] [[𒆟]] [[𒁈]]  
 [[𒊓]] [[𒂍]] [[𒆍]] [[𒁖]] [[𒂊]] 𒂍 𒂎 𒂏 𒂐 𒂑 𒂒 𒂓  
 [[𒋗]] šu ⇔ 𒁕 𒀉 𒆏 𒂆 𒆷 [[𒍠]]  
-[[𒂊]] eg₂ ᵈīkum “dyke” 𒂊 ≈ 𒌓 DAG₂ day 
+[[𒂊]] eg₂ ᵈīkum “dyke” 𒂊 ≈ 𒌓 DAG₂ day  
 [[𒂊]] E < eg₂ ∼ A-gunu 𒆦𒀀 | in old grapheme  
 [[𒈛]]  
 [[𒉠]]  
-[[𒆬]] ≈ 𒌋𒍝 ≈ 𒌋 [[heart]] in early sumerian (without gunu) 
+[[𒆬]] ≈ 𒌋𒍝 ≈ 𒌋 [[heart]] in early sumerian (without gunu)  
 [[𒂞]] ŠEŠ4 ≈ [[𒋁]]	ŠEŠ2 [[Susa]]  
 [[𒃽]] GASHAN 𒌋 ù.gunu ⇔ 𒌋 ù ego  
 [[𒍠]] 𒋺 gunu ?  
 𒋫 ṭa => 𒊭 ša  
-𒌗 	𒌘 	𒌙 	𒌚 𒌓  moon 𒊩 mun 🌕 🌑 ≈ 𒌓 🌞 gunu [[gyne]] female counterpart?
-𒅔 IN 𒉌NI  𒥈 𒥆 𒭕  ≠ 𒥇 𒥉 𒥊 inversion !?
+𒌗 	𒌘 	𒌙 	𒌚 𒌓  moon 𒊩 mun 🌕 🌑 ≈ 𒌓 🌞 gunu [[gyne]] female counterpart?  
+𒅔 IN 𒉌NI  𒥈 𒥆 𒭕  ≠ 𒥇 𒥉 𒥊 inversion !?  
 
 
-# gunû ≈ •khumu /khm/ ?
+# gunû ≈ •khumu /khm/ ?  
 𓆎 ≈ 𜎦 in  
 𜎦𜑊𜐶 Menik [[malik]] “king” [[Menes]] [[NL]]  
 𜎦𜑊𜐶 ᵏMenik König “king”  
@@ -106,7 +108,7 @@ GUNU in Egyptian is periferal and mostly only recognizable in the extended [[Gar
 
 𒑏 𒑐 𒑑 𒑓  
 
-# Semantic significance ? [[causative]] ?
+# Semantic significance ? [[causative]] ?  
 Gunification = add gunu to sign to modify/intensify/derive meaning:  
 
 𒅆 IGI Auge eye  
@@ -114,8 +116,8 @@ Gunification = add gunu to sign to modify/intensify/derive meaning:
 
 𒃸 GAN tenu < 𒃷 GAN [[gunu]] < 𒃰 GAN  
 
-Gunu semantically unimportant(?) in 
-𒪪 𒪨 𒪩 𒫲 𒫰  ᵍUTUA 𒇻 ʷUDU widder 𒫱 "male goat"
+Gunu semantically unimportant(?) in  
+𒪪 𒪨 𒪩 𒫲 𒫰  ᵍUTUA 𒇻 ʷUDU widder 𒫱 "male goat"  
 
 Sign | Root | Base | meaning  
 -|-|-|-  
@@ -246,16 +248,16 @@ Unlikely: 't' modifier
 
 𒂈 ŠUDUN ≈ 𒋗𒁕 DAᵘᵐ ζυγόν zugón Zügeln  
 
-# gunu as word
+# gunu as word  
 𒁯 gunuₓ (SI@g) ⇔ 𒋜 su₄ 𒋠	sig₂ գյուղ gyuğⁿ 村 cūn #gunu "dwelling"  
 
-# semitic marker
+# semitic marker  
 𒉈 NEᵒ [[new]] 𒉋𒀸 nēwas [[𒉋]] #edēšum "new"  
 
 
-𒣪 ma₂ 𒈣  󴏢
-𒣫 MAGUR 󴏿 𓐍
-𒣬 MAGUR 󴎥 󴎤 󴏼 
+𒣪 ma₂ 𒈣  󴏢  
+𒣫 MAGUR 󴏿 𓐍  
+𒣬 MAGUR 󴎥 󴎤 󴏼  
 
 
 gunu especially in its form of 𒎙 𒊺 𒐑 may be related to [[𒉆]] NAM, phonetically as ablaut marker?  

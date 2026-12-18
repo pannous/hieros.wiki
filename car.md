@@ -1,20 +1,20 @@
-# car
-
-𜐳
+# car  
 
 Excessive [[wanderwort]] for 1. [[circle]] 2. car in their widest senses  
 
-𓂧 𓄿 𓇋 𓂋 𓌗 𓀜  կառավարել kaṙavarel (control)  ⇔ κρατέω kratéō √[[car]] ⇔ [[Kraft]]  
+[[𓌝]] = 𒄑𒇀 GIGIR car [[chariot]]  𒄑𒇥 gigir₂ 𒆸·𒌀 gigirₓ  𒡞 IG 𒡟 IG  
 
-[[𓌝]] = 𒄑𒇀 GIGIR car [[chariot]]  𒄑𒇥 gigir₂ 𒆸·𒌀 gigirₓ  𒡞 IG 𒡟 IG
+𒄥 ∼ 𒄨 ≈ 𒆗 <> 𒆸 GUR₄ < car  𒡋 𒡌 𒡉 𒡈 𒡊  ≈ 𓍄  
 
-𒄥 ∼ 𒄨 ≈ 𒆗 <> 𒆸 GUR₄ < car  𒡋 𒡌 𒡉 𒡈 𒡊  ≈ 𓍄
+𜐳  
 
-𒄑𒈥𒁍𒁕 giš.MAR.GÍD.DA •cart  
+𒄑𒈥 𒁍 𒁕 giš.MAR.GÍD.DA •cart / gefährt / fahrt  𒁍 PÚʳda BUʳda  
 
-󴣎󴣏 [[𓍷]] [[𓍸]]
+󴣎󴣏 [[𓍷]] [[𓍸]] [[cartouche]]  
 
-# carriage
+𓂧 𓄿 𓇋 𓂋 𓌗 𓀜  կառավարել kaṙavarel "control"  ⇔ κρατέω kratéō √[[car]] ⇔ [[Kraft]]  
+
+# carriage  
 carruatge cotxe ⇔ Kutsche  
 kärryt ⇔  rattaat [[rad]] រទេះ rɔteh  
 karret  

@@ -1,9 +1,9 @@
 [[𓅓]] [[𓁹]] ma.[[ge]] [[make]] < [[mir]] 𓁹  
 
 
-[[𒈠]] MArine  𒣦 𒣧 𒣩 𒣨  MA ?
-[[𒈣]] MArine MA₂ 𒈣 𒣪 󴏢 𒣫  󴏿 𒣬  󴎥 󴎤 󴏼
-[[𒈬]] MU, moi, me  𒤐 ?
+[[𒈠]] MArine  𒣦 𒣧 𒣩 𒣨 𒡐 𒡑 𒈢  
+[[𒈣]] MArine MA₂ 𒈣 𒣪 󴏢 𒣫  󴏿 𒣬  󴎥 󴎤 󴏼  
+[[𒈬]] MU, moi, me  𒤐 ?  
 [[𒈬]] MU- [[ma]]- em- im- in- 𒈬𒊬𒊏	mu-sar-ra	im-scarra	𒈬𒊬𒌑  mu.sar-ú im-scrúve in[[scribe]]™…  
 [[𒈠]] -[[ma]] universal word suffix ⇔ tum [[𒌈]]  
 [[𒌝]] -um ᵘᵐ  
@@ -17,7 +17,7 @@
 [[𐀔]] ma  
 [[𔕖]] mà  
 
-[𜎅](Elamite) me (old value) as noun terminal symbol ma/tion ma/ter 𓈓 𓏛 𓏥
+[𜎅](Elamite) me (old value) as noun terminal symbol ma/tion ma/ter 𓈓 𓏛 𓏥  
 
   	म 	ṃ 	 𒌝 -um -on -ma suffix 𐙁 => n ñ … 𒈠  
 

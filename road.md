@@ -1,32 +1,34 @@
 𓈘 𓈐  𒦐 𒦑 𒦒 𒋥 RAD rod road <> 𒈥 MaRad  
-𒈱 𒋞 MURGU मार्ग mārga 𓅓 𓂝 𓍿 𓇱 road 𓅓 𓍿 𓃒 𒄯𒊏 mur-raᵈ 𒄯𒊏𒉡
-𜊯 𜎢 ≈ 𜊬 𜎣 roᵈ 𜊭 riᵛ 𒊑
-𒀀 𒚐 𒮩 𒮪 𒮫  𒮨 water-way
-𒀀 𜎋 𜎌 𜎍 𜎔 𜎕 𜎖 o ≈ eau
+𒈱 𒋞 MURGU मार्ग mārga 𓅓 𓂝 𓍿 𓇱 road 𓅓 𓍿 𓃒 𒄯𒊏 mur-raᵈ 𒄯𒊏𒉡  
+𜊯 𜎢 ≈ 𜊬 𜎣 roᵈ 𜊭 riᵛ 𒊑 𒦐 𒦑 𒦒 rad  𓈐  [[road]]  
+𒀀 𒚐 𒮩 𒮪 𒮫  𒮨 water-way  
+𒀀 𜎋 𜎌 𜎍 𜎔 𜎕 𜎖 o ≈ eau  
 𒀀 𒚐 𛷶𛷷𛷸𛷹𛷺𛷻𛷼𛷽𛷾𛷿𛸀𛸁𛸂𛸃𛸄𛸅𛸆𛸇𛸈𛸉𛸊𛸋𛸌  𒣙 𒣜 𒣛 𒣚 𒣧 𒚑 𒚒 𒚓 𒚔  
 
-𜊩 𜊪 𜊫 [[path]] 𜊮 𜊰 𜊱 𜊲 𜊳 𜊴 𜊵 
 
-𒌨𒄭 ur-hi™ rue 𒌓
-𒌨𒄭 road
 
-𒌨𒄷 ur-hu™ rue 𓅂
-𒌨𒄷 road <>  ৰাস্তা rasta 
+𜊩 𜊪 𜊫 [[path]] 𜊮 𜊰 𜊱 𜊲 𜊳 𜊴 𜊵  
 
-𒌨𒄷 𒉺𒁕𒉡 ur-hu pa-da-nu errepide "road [[path]]" @basque <> 𓄂 𓃭 𓃬 𓇳 rex kings road
-𒌨𒄷 ur-hu 
+𒌨𒄭 ur-hi™ rue 𒌓  
+𒌨𒄭 road  
 
-𒈬𒊏𒀭 muᵍraᵈan ≈ murgu / roadᵒⁿ
+𒌨𒄷 ur-hu™ rue 𓅂  
+𒌨𒄷 road <>  ৰাস্তা rasta  
 
-𓅓 𓂝 𓍿 𓇱 | road, way | mꜥt | Skt. मार्ग mārga "path"; Amharic መንገድ mängäd; Akk. MURGU;
-𓌻 𓂋 𓂋 𓏏 𓊋 | street, avenue | māroute
+𒌨𒄷 𒉺𒁕𒉡 ur-hu pa-da-nu errepide "road [[path]]" @basque <> 𓄂 𓃭 𓃬 𓇳 rex kings road  
+𒌨𒄷 ur-hu  
+
+𒈬𒊏𒀭 muᵍraᵈan ≈ murgu / roadᵒⁿ  
+
+𓅓 𓂝 𓍿 𓇱 | road, way | mꜥt | Skt. मार्ग mārga "path"; Amharic መንገድ mängäd; Akk. MURGU;  
+𓌻 𓂋 𓂋 𓏏 𓊋 | street, avenue | māroute  
 𓌻 𓂋 𓇋 𓇋 𓏏 𓏤 | riverbank | •māróad 𓈘 𓈐  
 
 [[𓐝]] #M imper… mǣre mere (border, part)  
 [[𓐛]] #im 𓐛 ≈ م m 𐀖 mi mǣre mere (border, part)  *merǵ-"boundary" > march  
 [[𓐙]]	#mAa  
 
-𓈖 ọ̀nà "road" @ Niger
+𓈖 ọ̀nà "road" @ Niger  
 
 𒈝 water-road #mālaku •māróad 𓌻 𓂋 𓇋 𓇋 𓈅 𓏏 𓏤 | bank, shore | ნაპირი nap'iri  
 
@@ -36,7 +38,7 @@
 
 𒌫 ˣÚR xariˢ 𒆜 @ Hurrian  
 
-𐠧 ru 
+𐠧 ru  
 
 𒆜 course 𓊖  
 
@@ -62,11 +64,11 @@
 
 𓂋 𓂧 | stairway | road?  
 
-𒦓 𒦔 RI8
+𒦓 𒦔 RI8  
 
 
 
-𒌨𒄷 ḪUL-hu 𓅂 <> ὁδός ʳhodós
+𒌨𒄷 ḪUL-hu 𓅂 <> ὁδός ʳhodós  
 
-𒌨𒄷 taš/ur-huᵏ 𓅂 طَرِيق ṭarīq декъӏ даро́га daróha সড়ক 
-𒌨𒄷 track
+𒌨𒄷 taš/ur-huᵏ 𓅂 طَرِيق ṭarīq декъӏ даро́га daróha সড়ক  
+𒌨𒄷 track  

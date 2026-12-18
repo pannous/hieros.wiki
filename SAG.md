@@ -12,7 +12,7 @@
 𒦘 𒊕 SAG  
 𒡬 𒅗 KA  
 𒛮 𒅾 BU3  
-
+ 
 𒦙 SAG.UKKIN 𒊕𒌺  𒦘·𒪮  
 𒦚 SAG·GESHTU 𒊕𒉿  𒦘·𒟹  
 𒦛 SAG·GESHTU 𒊕𒉿 𒦘·𒟻 𛶎  

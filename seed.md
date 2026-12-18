@@ -2,9 +2,11 @@
 
 𓄝 𓏏 𓇋 𓇋 𓏏 𓂺 𓏥 | seed | < [[shoot]]  
 
-𓂋 in 𓂋 𓎫 𓌽 𓌾 𓌿 𓍀  see below
+𓂋 in 𓂋 𓎫 𓌽 𓌾 𓌿 𓍀  see below  
 
    śukra seed  
+
+𒫽 ZAR₁ 𒇡  𜑅𒯣 𜑇𒛢𒫽 zaʳ @ [[Elamite]] ☑  <> [[seed]] anchester / descendant ?  
 
 𒃻 šá Saat < Sart זרע serum  
 
@@ -14,9 +16,9 @@
 
 𒀾 ZIZ₂ seeds “emmer” kiššātum Gesaatᵘᵐ kunāšum gynesᵘᵐ  
 
-𒊺 še seed grain
+𒊺 še seed grain  
 
-𓇗 𓌽 | Upper Egyptian barley | شَعِير šaʕīr  סְעַרְתָּא / ܣܥܪܬܐ səʿārtā שְׂעוֹרָה śəʿōrā < 𓇔 •šamīr
+𓇗 𓌽 | Upper Egyptian barley | شَعِير šaʕīr  סְעַרְתָּא / ܣܥܪܬܐ səʿārtā שְׂעוֹרָה śəʿōrā < 𓇔 •šamīr  
 
 𒀭𒊺𒌁 ŠE.TIR ≈ Saturn (agricultural deity) σιτάρι sitári [[wheat]]  
 𒀭𒊺𒌁 ŠE.TIR ≈ 𓊨 𓁹 ≈ Osiris ≈ Ceres ≈ Cronus ≈ Kronos ≈ 𒃶 KAN •Korn  
@@ -24,7 +26,7 @@
 
 𐀭	SA Samen 𐀭 Sesame …  
 
-𒆰 zêrᵗ zirᵗ seed, descendant <> zar "Zeuger"
+𒆰 zêrᵗ zirᵗ seed, descendant <> zar "Zeuger"  
 
 𒊺𒆰	še-numun semen seed  
 𒋗𒆰 šu-numun semen seed  •NUMUN 𓈖𓈗𓈖 [[min]]  
@@ -173,18 +175,18 @@ olive seeds:
 
 𒅁 #uraš 󴃙 earth 𓊚 #erşetu  
 
-𓊃 𓌳 𓈖 | establish, make firm | smn | Lat. sēmen "seed" > seminate; PIE *seh₁-* "to sow"; Ar. سَمَّنَ sammana "tofatten/firm up" 
+𓊃 𓌳 𓈖 | establish, make firm | smn | Lat. sēmen "seed" > seminate; PIE *seh₁-* "to sow"; Ar. سَمَّنَ sammana "tofatten/firm up"  
 
-𒆰 ≈ 𓌢 zêr żara’  زَرَعَ zaraʕa "to sow" се́я (bg) (séja) sembrar ...
+𒆰 ≈ 𓌢 zêr żara’  زَرَعَ zaraʕa "to sow" се́я (bg) (séja) sembrar ...  
 
-𒆰 ≈ 𓌢 zêr "descendant" zuriya ժառանգ žaṙang սերունդ serund  سَلِيل salīl  子孫 <> Sperm Spreu Spross 
-
-
-𒆲 megidaₓ 𒋰𒋾; megida magida 𒊩𒋰𒆲 mêdek "to sow" մերուն merun		#šahītu ≠ Saat
-
-𒉈 BIL 𒉋  bil₂ BÍL pil "sprout" @ Kurdish 𒄑𒉋 geš#pirʾu Gespreu
+𒆰 ≈ 𓌢 zêr "descendant" zuriya ժառանգ žaṙang սերունդ serund  سَلِيل salīl  子孫 <> Sperm Spreu Spross  
 
 
-𓇓 𒨤  ŠE 𒨌 𒨣 𒊺 ǦE ≈ GI 𒠇 𒄀
-𒬀 ZI 𒍣 𓇓 ≈ gi > 𒄀 Gerste <> •sart < great growth ?
+𒆲 megidaₓ 𒋰𒋾; megida magida 𒊩𒋰𒆲 mêdek "to sow" մերուն merun		#šahītu ≠ Saat  
+
+𒉈 BIL 𒉋  bil₂ BÍL pil "sprout" @ Kurdish 𒄑𒉋 geš#pirʾu Gespreu  
+
+
+𓇓 𒨤  ŠE 𒨌 𒨣 𒊺 ǦE ≈ GI 𒠇 𒄀  
+𒬀 ZI 𒍣 𓇓 ≈ gi > 𒄀 Gerste <> •sart < great growth ?  
 
