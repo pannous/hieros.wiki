@@ -15,10 +15,12 @@
 𒋃 ŠID side  𒍠 ZAᵈ side ZAG  
 𒋃 #rit ≈ [[right]] 𒍠 side 𒋃 ŠID  
 
+𒍝 śa ≈ ŚADE [[𐎕]]  /tsade/ صاد ṣād צד tsad "side" hook  
+
 𒁕 idû < šidu 𒋃𒁺 šid-du **side** , edge  
 𒀉 IT idû ≈ 𒁕 DA idû 𒀉𒅀 ˢÁ.IIᵈ [[side]]  
 
-𒄭𒀉𒋾 ˢhi-it-ti ˢhīti "side" √ 𒄭 ŠAR₂ 
+𒄭𒀉𒋾 ˢhi-it-ti ˢhīti "side" √ 𒄭 ŠAR₂  
 
 𒆏 GÙB "left (side) 𓎼 𓃀 𓏥 | side (of room) | Giebel •galba > 𐌷𐌰𐌻𐌱𐌰 > halb > half  𐌲𐌰-part?  
 

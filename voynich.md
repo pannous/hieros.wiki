@@ -220,7 +220,7 @@ Topics cluster with specific words:
 Most frequent words by topic (using standard EVA transcription, NOT to be read phonetically):  
 
 Topic 0: chedy daiin shedy ol aiin chol or ar gokeedy gokedy gokain chey gokeey gokaiin shey al dar chor dal okaiin  
-Topic 1: daiin chol chor thy chy shol sho cthol cthor shor shy cho dy chaiin dain gotchy otchy cheor dor they  
+Topic 1: daiin chol chor thy chy shol sho tʰol tʰor shor shy cho dy chaiin dain gotchy otchy cheor dor they  
 Topic 2: aiin ar al or okar air otaiin oteos oteey okaiin otar oteody okal cheody chdy otal am dar ykar okey  
 Topic 3: okeol cheol gokeey gokeol okey cheor cheey shey sheol ckhey cheody ol cheo oteey okey gokeody okol gokeedy chey dol  
 Topic 4: gokaiin al gokain gokeedy otaiin ar gokeey lkaiin chey gotaiin oteey lchedy chol chy raiin lkeey gotain chaiin otain  
@@ -230,16 +230,16 @@ Topic 0,1: most 'European'   gok(e) prefix
 Topic 2: Completely different language or key!? al...  aiin ok-aiin ot-aiin oteos oteey  
 Topic 3,4,5: Completely different language or key!?  
 
-Chinese phonology has a very limited set of consonants at the end of words, mostly n and g, rarely r and in Cantonese some exceptions. Words starting with consonants are mostly of the form a- wu- /u/ yi- /í/. This motivates a very preliminary incomplete mapping:  
+Chinese phonology has a very limited set of consonants at the end of words, mostly n and g, rarely r and in Cantonese some exceptions. Words starting with consonants are mostly of the form a- wu- /u/ ᴵ /í/. This motivates a very preliminary incomplete mapping:  
 
-Map dy⇨ng d⇨ń l⇨ƞ o⇨í/yi go⇨yi'  
+Map dy⇨ng d⇨ń l⇨ƞ o⇨í/yi  go⇨ᴵ    a⇨y/u/ü i⇨ya/ye aii⇨ia/ya/yua  ee⇨ia?  
 
-Topic 0: cheng ńaiin sheng íƞ aiin chíƞ ír ar yi-keeng yi-keng yi-kain chey yi-keey yi-kaiin shey aƞ ńar chír ńaƞ íkaiin  
-Topic 1: ńaiin chíƞ chír thy chy shíƞ shí cthíƞ cthír shír shy chí ng chaiin ńain yi-tchy ítchy cheír ńír they  
+Topic 0: cheng ńaiin sheng íƞ yan/yuan chíƞ ír yer ᴵkeeng ᴵkeng ᴵkain chey ᴵkeey ᴵkaiin shey aƞ ńar chír ńaƞ íkaiin  
+Topic 1: ńaiin chíƞ chír thy chy shíƞ shí tʰíƞ tʰír shír shy chí ng chian ńain ᴵtchy ítchy cheír ńír they  
 Topic 2: aiin ar aƞ ír íkar air ítaiin íteís íteey íkaiin ítar íteíng íkaƞ cheíng chng ítaƞ am ńar ykar íkey  
-Topic 3: íkeíƞ cheíƞ yi-keey yi-keíƞ íkey cheír cheey shey sheíƞ ckhey cheíng íƞ cheí íteey íkey yi-keíng íkíƞ yi-keeng chey ńíƞ  
-Topic 4: yi-kaiin aƞ yi-kain yi-keeng ítaiin ar yi-keey ƞkaiin chey yi-taiin íteey ƞcheng chíƞ chy raiin ƞkeey yi-tain chaiin ítain  
-Topic 5: íkaiin ír yi-kain íƞ yi-kar chíƞ yi-kaiin íkar íkaiin yi-aƞ yi-ńaiin yi-kíƞ ítain íkain íkaƞ chng kaiin íƞkain yi-taiin íkíƞ yi-keí  
+Topic 3: íkeíƞ cheíƞ ᴵkeey ᴵkeíƞ íkey cheír cheey shey sheíƞ ckhey cheíng íƞ cheí íteey íkey ᴵkeíng íkíƞ ᴵkeeng chey ńíƞ  
+Topic 4: ᴵkaiin aƞ ᴵkain ᴵkeeng ítaiin ar ᴵkeey ƞkaiin chey ᴵtaiin íteey ƞcheng chíƞ chy raiin ƞkeey ᴵtain chaiin ítain  
+Topic 5: íkaiin ír ᴵkain íƞ ᴵkar chíƞ ᴵkaiin íkar íkaiin ᴵaƞ ᴵńaiin ᴵkíƞ ítain íkain íkaƞ chng kaiin íƞkain ᴵtaiin íkíƞ ᴵkeí  
 
 At this stage ń,ƞ,n do not represent definitive sounds but are rather used to distinguish characters in the domain of the map.  
 
@@ -657,38 +657,63 @@ Strike-through ligature forms:
 8 󿐜 T  
 
 # Astrolabe numerals numbers [f57v](https://www.voynichese.com/#/f57v/431) ![4x17](https://pannous.com/files/voynich_astrolabe_4x17.png)  
+
+󿐔 	󿐚 	󿐉 	󿐃 	󿐛 	󿐜 	󿐢 	󿐄 	󿐡 	󿑩 	󿐣 	󿑏 	󿑫 	󿐗 	󿐌 	󿑀 	󿐔  
+
 󿐔󿐣 ≈ al- prefix?  󿐔󿐢 ≈ αη  󿐗󿐣  
+
+a b c  
 Α Β Γ Δ Ε Ϝ Ζ Η Θ Ι Κ Λ  
 α β ζγ δ ε ϝφ γζ η ι  θ κ λ μ νξ οω πφ ξ  ϱ ςσ ψ τ θ υ φ ω χ υ ζ ϊ ϋ ό ύ ώ ϐ  
 α β γ δ ε (ϝ) ζ η θ ι κ λ μ ν ξ ο π ρ σ τ υ φ χ ψ ω  
- 
+✝ α β γ δ ε (ϝ) ζ η θ ι κ λ μ ν ξ ο π ρ σ τ υ φ χ ψ ω  
+1 	2 	3 	4 	5 	6 	7 	8 	9 	10 11  
+0 	1 	2 	3 	4 	5 	6 	7 	8 	9 	10  
+󿐔 	󿐚 	󿐉 	󿐃 	󿐛 	󿐜 	󿐢 	󿐄 	󿐡 	󿑩 	󿐣 	󿑏 	󿑫 	󿐗 	󿐌 	󿑀 	󿐔  
+ʾ 	β 	γ 	w 	z 	x 	y 	k 	δ 	m 	n 	s 	p 	c 	r 	t 	l  
 
-α a 0 / 1  󿐔  EVA o(82) 󿐐 󿐒 󿐓 󿒁 󿐕 󿐖 vs 󿐗  
-β b 1 / 2  󿐚  EVA l(58) 󿒧 𐠦 𐋁 𓍲 vs 󿐗 vs 4 in contemporary latin  
-γ c 2 / 3  󿐉  EVA d(51) 󿒨 󿐋 󿐂  𓎝 𓎛  
-δ d 3 / 4  󿐃  EVA r(98) ≈ 12 󿒠 󿑏 󿑤 󿑠 󿒀 󿐱 󿐊  
-ε e 4 / 5  󿐛  EVA v(7) 󿒲  vs 7 in contemporary latin  
-ζ  f 5 / 6  󿐜  EVA x(9) 󿐼 󿐽 󿐾 󿑹 ≠ 𐀺 ᵍwoʳ  
-η g 6 / 7  󿐢  EVA k(13)  
-ι h 7 / 8  󿐄/󿐟 EVA m(11)  ⚠️ ≠ k 󿐞 󿑰 󿑮 󿑘 󿐷 ≈  
-θ i 8 / 9  󿐠/󿐡/󿑒  p(5)/f(8)/?  󿓘 󿓙 󿓚 󿑟 󿑡 󿑺  𓊪𓋴𓆓  
-κ j 9 /10/11  󿑩  EVA @169;v  (2×5 L󿐚×󿐛) !  󿐣 󿐃 @169; is just the 'L' part  
-λ l 10/11/12  󿐣  EVA t(8) (11 󿐚󿐚 󿐔󿐔 2ˣ1)  L because of 󿐔󿐣 ≈ al- prefix  
-μ m 11/12/13  󿑏  EVA ? ⚠️ ≆ 󿐃 4 r(98) ≆ 7 󿐞 󿐟 󿑠 ≠ 󿑤 󿐊  ⚠️  
-ν n 12/13/14  󿑪  EVA @170  
-ξ x! 13/14,15  󿑫  EVA @171  󿐀 + 󿑮 + 󿐁 ligature?  ⇔ 󿐷 ♑ 󿑸  󿑜   <> EVA i 󿐀 j 󿐂 m 󿐄 n 󿐁 YHWH?  
-ω o 14/15/16  󿐗  EVA y(151) 󿐘 󿐙 󿑭 vs 󿐈 󿐕 󿐖  ≈ 󿐔󿐢 ≈ αη  󿐗󿐣 il/el/al/ul/yl ω≈w  
-χ ? 15/16/17  󿐅/󿐌 EVA c(7) 󿐴 ≈ 󿐆 󿐇 󿐎 󿐏 h  
-? ? 16/17/18  󿑬/󿑀 EVA @172 󿑁 󿒃 ⇔ 󿐝 󿑧 ? 󿒸 󿒺  vs 󿐅 ≠ 󿐃 'r'  
-absent :  π ρ σ τ υ φ χ ψ ω   π≈β≈φ ρ≈λ σ≈ζ τ≈δ  ω≈υ≈o   χ ψ  unused: κ! ξ ≈ 󿐀 + 󿑮 + 󿐁  i.k.s ≈ x ?  
-absent : letters 󿐀 󿐁 via joined ligature  󿑫 ≈ 󿐀 + 󿑮 + 󿐁  
-absent : 17 󿑀 ≈ 󿐝 EVA q?  
-absent : 12 󿑏 ≈ 󿐊 EVA s?   󿒘 󿒙 󿐝 󿑧 󿑨  󿐊 󿐑  
-absent : EVA 's'  󿐊 only in other system occupying 󿐄/󿐟 between 󿐢 and 󿐠/󿐡/󿑒  
+󿐃 ʳ open syllable 󿐔󿐃 ≈ yi 一  
+󿐚 ꜥ stop syllable ꜣ Ꜣ Ꜥ ʿ ꜂   =>  󿐔󿐚 ≈ yit 一  Sino-Korean il ☑ al'pha  
+
+The alphabet rhyme number “radicals”  
+1  󿐔  EVA o(82) ≈ EVA a() 󿐐 󿐒 󿐓 󿒁 󿐕 󿐖 󿐑 vs 󿐗 EVA yⁿ  /vι/ /yᶥ/ /i/ /al/ ? /wu/ ≈ ø ??  ü, u, uo?  󿐔󿐚 󿐔󿐃  
+2  󿐚  EVA l(58) /l/ /r/ 󿒧 𐠦 𐋁 𓍲 vs 󿐗     liang see 󿑩  
+3  󿐉  EVA d(51) /n/ /m/  󿒨 󿐋 󿐂 EVA j  /nd/ <> & and et   rhyme of san  
+4  󿑏≈󿐃  EVA s siꜝ 󿐊 EVA s ≈ 󿐃  EVA r(98) in 12  /shi-er/  ⚠️ 󿒠 󿑏 󿑤 󿑠 󿒀 󿐱 󿐊  
+5  󿐛  EVA v(7) /w/ wu vs 󿐐 ?  
+6  󿐜  EVA x(9) /l/ 六 󿐼 󿐽 󿐾 󿑹 ≠ 𐀺 ᵍwoʳ 𓂻 𴃦 𓂽 ir / il  󿐜 ≈ 󿐚  
+7  󿐢  EVA k(13) /k/ /q/ qi  
+8  󿐄/󿐟 EVA m(11) mba? ⚠️ ≠ k 󿐞 󿑰 󿑮 󿑘 󿐷    ≈  󿐡	八 pat / ba in f49v ☑  
+9  󿐠/󿐡/󿑒  EVA p(5)/f(8)/?  󿓘 󿓙 󿓚 󿑟 󿑡 󿑺  𓊪𓋴𓆓   􂯝  /j/ ??  
+10 󿑩  EVA @169;v  (2×5 L󿐚·󿐛) ≈ L󿐗󿐛  liǎng-wu 兩五 ≈ ニ五    hva h?    隅  
+11 󿐣  EVA t(8) (11 󿐚󿐚 󿐔󿐔 2ˣ1) /tsap-yi/    󿑧 󿑨  第一 tē-it "first"  
+12  󿑏≈󿐃 EVA 's'? shi-er 󿑏󿐃 ⚠️ ≆ 󿐃 4 EVA r(98) ≆ 7 󿐞 󿐟 󿑠 ≠ 󿑤 󿐊  ⚠️  
+13  󿑪  EVA @170  󿐀 + ?  also in  
+14,15  󿑫  EVA @171  󿐀 + 󿑮 + 󿐁 ligature?  ⇔ 󿐷 ♑ 󿑸  󿑜   <> EVA i 󿐀 j 󿐂 m 󿐄 n 󿐁 YHWH?  5 ≈ pen <> 󿐠  
+15/16  󿐗  EVA y(151) n in tian g in ng: /ŋ/ /ɲ/ 󿐘 󿐙 󿑭  ≈ 󿐈 󿐕 󿐖  ≈ 󿐔󿐢 ≈ αη  󿐗󿐣 il/el/al/ul/yl ω≈w (shi-wu) ﻭ  
+16/17  󿐅/󿐌 EVA c(7)/h 󿐴 ≈ 󿐆 󿐇 󿐎 󿐏  󿐌󿐏 ch, also c, h, q?   (one unit!) as aspiration for sh,ch,ph,th  
+17/18  󿑬/󿑀 EVA @172 󿑁 󿒃 ⇔ EVA q 󿐝 󿑧    󿒘 󿒙 󿐝  ? 󿒸 󿒺  vs 󿐅 ≠ 󿐃 'r'  
+found : letters 󿐀 󿐁 via joined ligature  󿑫 ≈ 󿐀 + 󿑮 + 󿐁  
+found: 17 󿑀 ≈ 󿐝  EVA q  and 'end' maker  
+found: 12 󿑏 ≈ 󿐊 EVA s ≈󿐃 in 4 si / 12 shi-er  
+found: EVA 'b'(15) 󿐈 ≈ 󿐗 at end!? after ee(e) 󿐆󿐆󿐆󿐈 ≈ 󿐆󿐆󿐆󿐗 183 / 1912! <> 󿐔 󿐑  
+absent : EVA 's'  󿐊 only in other system occupying 󿐄/󿐟 between 󿐢 and 󿐠/󿐡/󿑒   The two systems swap m and s!  
+absent if latin/greek:  π ρ σ τ υ φ χ ψ ω   π≈β≈φ ρ≈λ σ≈ζ τ≈δ  ω≈υ≈o   χ ψ  unused: κ! ξ ≈ 󿐀 + 󿑮 + 󿐁  i.k.s ≈ x ?  
+=> independent radical collection, but still 'radical' basis of glyph system?  
+
+󿑩 stays one unexplained unit, and 󿑫 splits into 󿐀 + (󿑮 +) 󿐁. That gives these 6 qi of 3 hou:  
+(󿐔 󿐚 󿐉) (󿐃 󿐛 󿐜) (󿐢 󿐄 󿐡) (󿑩 󿐣 󿐃) (󿑪 󿐀 󿐁) (󿐗 󿐌 󿑀)  
+
+ 󿑩, 󿑪, 󿑫  and 󿑀 occur only 4 to 6 times, always standing alone. signs only in the ring, not letters of the text.  
 
 [17 zodiacs](https://peachv.org/images/MuslimGeo/BabyAstroZodiacSteele.pdf)  
 2018 John M. Steele identified seventeen Babylonian constellations is MUL.APIN, tablet I, column iv, lines 31–37  
 Babylonian constellation	Modern equivalent  
+
+In Babylon the ambiguous pair is items 15–16 of 18 "lunar stations" ≠ 29/30 lunar mansions  
+In our ring the split pair 󿐀 󿐁 is positions 14–15 of 18.  That's close, but off by one.  
+
+17 or 18 is a naming question for star groups of uneven size, while equal parts of 360 must be 18  
 
 0 ✝ 	 0 / 1  󿐔  	1. Stars	Pleiades  
 α a 	 1 / 2  󿐚  	2. Bull of Heaven	Taurus  
@@ -708,33 +733,74 @@ Babylonian constellation	Modern equivalent
 ω o 	 15/16/17  󿐅/󿐌16. Anunitu	Andromeda/Pisces  
 χ ? 	? ? 16/17/18  󿑬/󿑀17. Hired Man	Aries  
 
+α ≈ 󿐔 aleph ≈ ain 𒀭 alignment:  
+󿐔 Bull of Heaven	󿐚 True Shepherd (Orion)	󿐉 Old Man (Perseus)	󿐃 Crook (Auriga)  
+󿐛 Great Twins	󿐜 Crab	󿐢 Lion	󿐄 Furrow (Virgo)  
+󿐡 Scales	󿑩 Scorpion	󿐣 Pabilsag (Sagittarius)	󿐃 Goat-Fish (Capricorn)  
+󿑪 Great One (Aquarius)	󿑫 Tail of the Swallow	󿐗 Anunitu (Pisces NE)	󿐌 Hired Man (Aries)  
+󿑀 Stars (Pleiades)  
+
+The ZL transcription starts the ring at 󿐔.  
+That is right next to the "start here" word dairal at the 10:30 position, so the ring's own beginning is the Bull.  
+
+Letters assigned to moon stations is a documented medieval idea. Al-Buni's Shams al-maʿārif (13th century) gives each of the 28 lunar mansions one of the 28 Arabic letters, and not in alphabetical order. Ibn Arabi wrote that the 28 sounds determine the 28 mansions.  
+
+Pisces is two fishes. It is the only zodiac sign made of two figures, built from three Babylonian ones (Tail, Swallow, Anunitu). It is also the sign written as a ligature, and the Voynich zodiac starts at Pisces.  
+
+The variant gallows falls on the Scales. This is the sign that is f in copies 1–2 and p in copies 3–4, and the Scales are the autumn-equinox sign.  
+
 visual phonetic semantic match  
-[1490 Princeton alphabet](https://specialcollections.princeton.edu/2023/06/a-15th-century-alphabet/?utm_source=chatgpt.com) has the cross and then a b c d e f g h, ignoring duplicate forms.  
-✝ 	󿐔  	☆ 	 Stars	Pleiades  [✝](https://specialcollections.princeton.edu/2023/06/a-15th-century-alphabet/) seven stars in a circle ✓✓  
+[1490 Princeton alphabet](https://specialcollections.princeton.edu/2023/06/a-15th-century-alphabet/?) has the cross and then a b c d e f g h, ignoring duplicate forms.  
+[✝](https://specialcollections.princeton.edu/2023/06/a-15th-century-alphabet/) seven stars in a circle ✓✓  
+
+The "Alphabet" (despite hapax and missing signs )  
+✝ 	󿐔  	☆ 	 Stars	Pleiades    ✓✓  
 α 	󿐚 	𓃾 Alp Bull of Heaven	Taurus ✓✓✓  
 β 	󿐉 	? 	Betelgeuse ✓✓ يد الجوزاء  
-c 	󿐃 	Γ 	𓀘 𓀗 <> crook ✓✓  
-D 	󿐛 	Δ 	✓ Deltoton Triangulum  
-E 	󿐜 	ε?  Great Twins 	Gemini ≈ 󿐜?  
-F 	󿐢  c 	Crab 	Cancer  f≈󿐠?  
-g 	󿐟 r  	≈?	 Lion Leo  󿐟 rw?   𓂋 𓏲 𓃭 #rw 𐀩-𐀺	 re-woⁿ  
-h 	󿐠  PF 	Furrow	Virgo  [manuscript at the Morgan](https://ica.themorgan.org/manuscript/page/23/144038?utm_source=chatgpt.com) puts a sheaf of wheat  
-i 	󿑩 	L. 	Libra  
-κ 	󿐣  ? 	 Scorpion	Scorpius  𒀯𒄈𒋰 Zuqaqīpu  
-λ 	󿑏 	??? Pabilsag	Sagittarius  
-... ?  
-μ 	󿑪   	Goat-Fish	Capricornus  
-ν 	󿑫   	Great One	Aquarius  
-ξ 	󿐗   	Tails of the Swallow	Pisces  
-ω	󿐅/󿐌 	Anunitu	Andromeda/Pisces  
+
+Babylonian: only a distant ancestor. The 17/18-station path of the moon had been reduced to the 12 signs by the late 5th century BCE. I found no carrier that kept the 17/18 list alive into the Middle Ages.  
 
 pentad calendar as the strongest historical comparison and the Latin primer as a parallel for the opening only.  
 
-360 = 4 * 18 * 5  = 𐘾 * 󿑀 * 𓇼 = 4 seasons * 18 weeks à 5 days  ( 4 * 9 dekans à 10 days )  
+Chinese content, carried west in Persian astronomical tables, which a European then reframed as an alphabet.  
+
+Into Latin Europe: through Byzantine Greek scholars, or through Venetian and Genoese traffic (merchants, missionaries, the Polo circle).  
+
+360 = 4 * 18 * 5  = 𐘾 * 󿑀 * 𓇼 = 4 seasons * 18 候 weeks à 5 days  ( 4 * 9 dekans à 10 days )  
 360 = 4 * 3 * 6 * 5  
+360 = (4 * 6) * (3 * 5)  节气 jieqi * 候 hou * 日 ri  
+360 = 4 四时/四季 * 6 六气 * 候 hou * 日 ri  
 360 = 1*2*3*4*5*6 / 2 = 6!/2 =  12 * 30  
 
-[Oxyrhynchus, P.Oxy. III 465](https://upload.wikimedia.org/wikipedia/commons/b/bf/The_Oxyrhynchus_papyri%2C_part_3._Bernard_Pyne_Grenfell%2C_Arthur_Surridge_Hunt._1903_%28IA_oxyrhynchuspapyr0000bern_d6p0%29.pdf?utm_source=chatgpt.com#page=142), uses six five-day periods per zodiac sign, exactly 18 five-day periods per quarter.  
+18 Earth days (土旺用事) per season:  
+Earth has no season of its own, so it rules 18 days before each 立 day (the four days that start the seasons).  
+That gives Earth 4 × 18 = 72 days, the same 72 as each of the other four phases, and 5 × 72 = 360.  
+Almanacs still mark these 18-day blocks; Japan calls them 土用 (doyō).  
+
+Old Uyghur alphabet: 18 letters, and some count it as 17. This is the best match.  
+It came from Sogdian. Uyghur clerks used it in the Yuan chancery, and the Mongol script grew out of it.  
+Sims-Williams calls it "the eighteen-letter Old Uyghur alphabet". The 2018 Unicode proposal counts 17 letters.  
+Three of the letters (aleph, waw, yodh) also stand for vowels.  
+So a script used at Kublai's court, in Marco Polo's time, has exactly your 17/18 ambiguity.  
+16 → 18 arhats (十八罗汉): Xuanzang's text lists 16. China added two disputed figures in the late Tang to Song, and temples used 18 as standard from the Yuan on. Japan kept 16. It is a list that grew by one argued-over pair, like the Babylonian stations Tail + Swallow.  
+十八界 (the 18 dhātu, Buddhist "elements"): 6 sense organs, 6 objects and 6 kinds of consciousness, i.e. 3 groups of 6. That is your 6 × 3 the other way round.  
+
+Maragha, 1272: Nasir al-Din Tusi's Zij-i Ilkhani, an astronomical handbook, has a chapter on the Chinese calendar. Tusi got it from a Daoist astronomer, Fu Mengzhi, who came to Persia with Hülegü's court.  
+
+Byzantium, c. 1300–1350: Chioniades translated Persian astronomical tables into Greek around 1300. In 1347 Chrysococces' Persian Syntaxis adapted the Zij-i Ilkhani itself for Constantinople, and Meliteniotes repeated it around 1350.  
+
+[Oxyrhynchus, P.Oxy. III 465](https://upload.wikimedia.org/wikipedia/commons/b/bf/The_Oxyrhynchus_papyri%2C_part_3._Bernard_Pyne_Grenfell%2C_Arthur_Surridge_Hunt._1903_%28IA_oxyrhynchuspapyr0000bern_d6p0%29.pdf?#page=142), uses six five-day periods per zodiac sign, exactly 18 five-day periods per quarter.  
+The papyrus groups them by sign.  
+
+The Chinese calendar has the same numbers: 24 jieqi of 15 days, each split into 3 hou of 5 days, gives 72 hou.  
+Grouped by season: 4 seasons × 6 jieqi × 3 hou = 4 × 18.  
+formula appears almost word for word in the classical text Huangdi Neijing, in the Suwen chapter 六节藏象论  
+
+五日谓之候，三候谓之气，六气谓之时，四时谓之岁  
+wǔ rì wèi zhī hòu, sān hòu wèi zhī qì, liù qì wèi zhī shí, sì shí wèi zhī suì  
+"5 days are called a hou, 3 hou a qi, 6 qi a season, 4 seasons a year."  
+
+The 24 jieqi alternate between 12 节 jié and 12 中气 zhōngqì, which is why the whole set is called 节气.  
 
 17 may show up in schemes such as in In ![Tomb_of_Senenmut](https://upload.wikimedia.org/wikipedia/commons/4/43/Astronomical_Ceiling%2C_Tomb_of_Senenmut_MET_DT207429.jpg) [Astronomical_ceiling](https://en.wikipedia.org/wiki/Astronomical_ceiling_of_Senenmut%27s_Tomb)  
 365 = 12 "months" à 24 days + 5 extra days BETWEEN MONTHS + 17 see half-[[decan]]s  
@@ -748,6 +814,8 @@ But the sun does have 18 spokes!
 
 4 × 18 = 72 now makes sense as 72 x 5° = 360° 𓎆 ≈ [[day]]n in 𓂋𓎆𓎆𓎆 = 1/30 = one day  
 
+The Maya year has 18 months × 20 days + 5 days; Kelley was a Mayanist. In Europe, the nearest trace of 18 is the 36 decans = 2 × 18 (Picatrix, the Schifanoia frescoes).  
+
 72 is very remeniscent of syllabaries with (1+5)×12 = 60 + (12 consonants × 5 vowels + ø) see [[Elamite]] and [[Linear-B]]  
 
 72 “names” or “spirits” rooted in Jewish and Hermetic numerology: 72 angels, 72 demons (Ars Goetia compiled in the mid-17th century from materials several centuries older), 72 divine names (Kabbalah, 72 three-letter [combinations](https://chatgpt.com/share/68e53841-1974-8005-82c6-50f6b1921b90) 󿐜 󿐊 󿐚), each associated with a 5° arc.  
@@ -758,7 +826,7 @@ Christian-Hermetic dimension: the 72 disciples sent out by Christ (Luke 10:1)
 
 To overcome the problems posed by the doctrine of God's transcendence, the early Jewish mystics developed an emanation theory in which the alphabet played an important part. They taught that the universe was divided into ten angelic spheres, each one governed by an intermediary or emanation of the divine.  
 
-The 72-fold name is highly important to Sefer Raziel HaMalakh. It is derived from Exodus 14:19–21, read boustrophedonically to produce 72 names of three letters. This method was explained by Rashi, as well as in Sefer HaBahir (c. 1150∼1200). Kabbalist legends state that the 72-fold name was used by Moses to cross the Red Sea, and that it could grant later holy men the power to cast out demons, heal the sick, prevent natural disasters, and even kill enemies.  
+The 72-fold name is highly important to Sefer Raziel HaMalakh. It is derived from Exodus 14:19–21, read boustrophedonically to produce 72 names of three letters ([[three stars]]). This method was explained by Rashi, as well as in Sefer HaBahir (c. 1150∼1200). Kabbalist legends state that the 72-fold name was used by Moses to cross the Red Sea, and that it could grant later holy men the power to cast out demons, heal the sick, prevent natural disasters, and even kill enemies.  
 
 
 72 hou (候), seasonal subdivisions of the year, but these are temporal (days) rather than angular.  
@@ -780,6 +848,8 @@ https://ciphermysteries.com/2010/07/01/astrolabes-nocturnals-and-voynich-manuscr
 
 𓇳 Ra Sun in center "only came into use around 1480" ƒ => "Polaris" ƒ  
 
+- The Sphere of Life and Death [Vatican MS Reg. lat. 1263 ](https://cemlm.wp.st-andrews.ac.uk/2024/12/12/mmotm-12-bav-reg-lat-1263/?) puts the numerical values of letters in a ring around a large cross. The letters of a person’s name were turned into numbers to predict an outcome. That’s a real precedent for a letter sequence in a circle that’s meant to tell fortunes, not map the sky.  
+- Byrhtferth’s diagram [Oxford, St John’s MS 17, f. 7v ](https://digital.bodleian.ox.ac.uk/objects/66a78997-ab65-4059-a9d3-d08a0bba067c/surfaces/688e1e71-6e0e-4153-8d94-1f9c34058c86/) combines the zodiac with four seasons, four elements, and four ages of life. It even has [ogham-like marks in the centre](https://ogham.glasgow.ac.uk/index.php/2023/01/18/byrhtferths-ogam-signature-and-oxford-st-johns-college-ms-17/?). That’s a good precedent for unusual writing inside a fourfold cosmological diagram.  
 
 Medieval scholars (e.g. Ramon Llull, d. 1316) used rotating wheels with alphabets to generate combinatorial sequences of divine attributes. Those wheels often had 16, 18, or 20 divisions. f57v has the exact “Llullian look”. ![b…r](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fi.pinimg.com%2Foriginals%2F5f%2F54%2Fd1%2F5f54d1a98fd8137cabec37d4a80a770d.jpg&f=1&nofb=1&ipt=4132130a20b48dfb4611a03369f0cee8886686c01957adc8e24f06c158d5da40) ![b…k](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fe5hougg55fx.exactdn.com%2Fwp-content%2Fuploads%2F2023%2F06%2FRamon-Llull-Memory-Wheel.jpg&f=1&nofb=1&ipt=dc7807ad232af3f7284c64382f1b50fd60701caffe2f78ee056ba42bc00cbb91) Starting with "B" though:  
 A = 𓇳 (center) / T Theos terminal?  9 x 2 /  
@@ -807,6 +877,29 @@ The sky was divided into 36 star groups (sbꜣw), each rising at 10-day interval
 
 Latin numbers: 󿐚 ≈ 𐠦 = 4 vs 2  󿐛 ≈ 7 vs 5  
 
+
+Comparing the EVA readings to modern Chinese:  
+
+󿐔  
+󿐚  
+󿐉  
+󿐃  
+󿐛  
+󿐜  
+󿐢  
+󿐟  
+󿐠  
+
+1 ≈ 󿐔 EVA 'o' yi  0 •ain  
+2 ≈ 󿐃 EVA 'r' er  (12 in folio 57 / ⚠️ 4 in folio 57 ) wrong guess by later annotator?  
+3 ≈ 󿐗 EVA 'y' san ⚠️ σ 'ng' 'mᵍ' in -dy 󿐉  
+4 ≈ 󿐌 EVA 'c' si 󿐆 'e' 󿐏 'h'  
+5 ≈ 󿐛 EVA 'v' wu V  
+6 ≈ 󿐢 EVA 'k' liao ⚠️  
+7 ≈ 󿐊 EVA 's' qi  
+8 ≈ 󿐡 EVA 'p' ba  
+
+
 Overlap with other numbers:  
 1 󿐔 ≈ 󿐔 EVA 'o' 𓇳 ✅  
 2 󿐚 ≈ 󿐃 EVA 'r' 𓆄 ≈ 12  
@@ -822,6 +915,11 @@ Overlap with other numbers:
 
 folio 48 back, line 3   abçeᵈo gad o geᵈaco abgeᵈeeo çaco çeco cabo  ageead aiin alad aid ah  
 
+󿐔 󿐚 󿐉 󿐃  
+󿐔 ✝ 0 void  
+󿐚 α 1 ain  
+󿐉 β 2 bi  
+󿐃 Γ 3 ćre ?  
 
 1 α 𓇳 ᵖraᵗ  protoˢ proˢ ᵠerst ⲟⲩⲁ! ᚠ fu first בראשית be'reshid πraš  
 2 β 𓆄  shuᵇ  shubat ≈ zweit / zwein > •shuni 𒁹𒁹 šina שניים …  
@@ -835,6 +933,8 @@ folio 48 back, line 3   abçeᵈo gad o geᵈaco abgeᵈeeo çaco çeco cabo  ag
 
 Inner circle ABC?:  
 󿐜 󿐊 󿐚 (preamble) 672 section :  
+
+ʾ β γ w z x/q y k δ m n s p c r t l  
 
 a b c d e ef!  g h  i   j k l  m n  o p q r es  t u v  w x y z + [Ψ](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fe5hougg55fx.exactdn.com%2Fwp-content%2Fuploads%2F2023%2F06%2FBruno-Memory-Wheel-for-Composing-Mnemonic-Imagery.jpg%3Fstrip%3Dall%26lossy%3D1%26quality%3D60%26ssl%3D1&f=1&nofb=1&ipt=a580c60ee193662796edfa11e16302a023f8d131f25f72d81f83791896062eaf)  
 󿐔 󿐛 󿐚  󿐃 󿐟 󿐐󿔅  󿐉 󿑪  󿐎   󿐠 󿐊  󿐗  󿐚 󿐢  󿐜 󿐚 󿐃 󿒇  󿔆 󿐔  󿐃 𓎆  󿐣 󿐚 󿐊 󿐉 󿐗  
@@ -1010,3 +1110,15 @@ fixed mixture: 9 hands full, 9 morsels (from) the only just double mature
 … … (two [Voynichese] words), squash it into a paste, then take goatÂ´s milk .  
 
 <> Hildegard von Bingen  
+
+Questions:  
+If 󿐚 󿐉 󿐃 ... is a b c Can we find the sequence to spell out alphabet 󿐚_󿐚󿐉_ ?  
+We have 󿐔 as ᚠ / F / "al'Pha", so 󿐔 would be the ph:  
+- 󿐚󿐔󿐚󿐉󿐗 (loldy, f48v line 9) reads a·ph·a·b·y, which is close to "a(l)phabe-".  
+- 󿐔󿐚󿐔󿐚󿐉󿐗 (ololdy) is the same word with your 󿐔 article or prefix in front.  
+- It appears in a title-like spot, the first line of f23r  󿐔 comes just before 󿐚 in the ring, so it is also the sign in front of a.  
+
+-  󿐚󿐔󿐚󿐉󿐗 as a·ph·a·b·y if 󿐔 is ph  => does 󿐗 have t connotations?  
+
+
+CURRENT STATUS: magic.md  

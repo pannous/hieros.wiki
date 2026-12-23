@@ -11,9 +11,9 @@ http://poinikastas.csad.ox.ac.uk/browseGlyphs.shtml
 ξ ≈ Ξ ≈ 𓐖 !  
 ξ ≈ Ξ ≈ x ≈ + !  
 ψ ≈ 𐊵 ≈ 𐀞  | with x  
-β ≈ Β ≈  
+β ≈ Β ≈ 𓆄 [[feather]]  
 F ϝ digamma: enough => enaϝ ϑβ  𐀣 γκϝέ.si.le.u = basileus !  
-ζ zoo deer tier  
+ζ 𓍿 zoo deer tier  
 ψ=phthi => psi , fzai : Ph*oenix* = Kranich  δiψ∼thiphth = thirst ++  
 ϑΘθ=pth: what/that!  
 θ ∼ th sh κάθαρ ⇔ σ so∼go∼jo:sonne∼jaune=gelb=yellow=galbinus vs albin,alpin,alba,elba=white jeun∼schön grün young!  

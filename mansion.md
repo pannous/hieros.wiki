@@ -37,4 +37,4 @@
 𓉗 𓏏 𓉐 𓏤 | mansion | ḥwt | hut; Hütte; PIE *kewt-* "to cover"; ON kot "hut"  
 𓊁 ḪEimen Reimen vs name, nomes 𓈈! 𒂍 É vs 𐀷 mansion/منزل  
 
-lunar mansion see [[moon]] [[zodiac]] [[decan]] ...  
+lunar mansion see [[moon]] [[zodiac]] [[decan]] [[voynich]] ...  manāzil al-qamar / 18 - 28 stations (nazala)  

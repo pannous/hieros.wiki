@@ -12,7 +12,7 @@ See [[Pronouns]] and [[Gender]] 𓄿 𓅱 𓅮 𓅭 𓅬
 
 𓂧 / 𒁀 as article for 𓈖 𓎼 𓄔 𓀀 nigher [[dwarf]] nichtig √nieder 𒀭𒍝 anca 𓂜 [[anti]]  
 
-1 ≈ 󿐔 EVA 'o'  a / ein / [[π]] proto- prefix [[article]] in [[Voynich]] 󿐔- 󿐔󿐡- 󿐔󿐠- 
+1 ≈ 󿐔 EVA 'o'  a / ein / [[π]] proto- prefix [[article]] in [[Voynich]] 󿐔- 󿐔󿐡- 󿐔󿐠-  
 
 𒀀 a 𒀀 bu 𒁀 ba [[π]] 𓃀 𓍢 𓇩 [[bu]]  
 
@@ -45,16 +45,16 @@ See [[Pronouns]] and [[Gender]] 𓄿 𓅱 𓅮 𓅭 𓅬
 
 𓏏𓈖 तानि tāni those ⇔ ᵈjene  
 
-# [[bu]]
+# [[bu]]  
 
 𓃀 𓍢 𓇩 [[abstract]] 𓃀 𓅱 [[𓇩]] Buch marker to turn adjectives into verbs or [[nouns]]  
 
 𓃀 𓍢 𓇩  ∼ 𓊪 𓅮 𓄿 ∼ Ⲡ ⲡ ∼ [[π]]  
 
-[☼](sun) gün => bogün today ( wo Sonne )
+[☼](sun) gün => bogün today ( wo Sonne )  
 
 -p plural Delokutiv [[who]] 𓊪𓍢 in Elamite  
-sunki-p (sie, die) Könige (who)
+sunki-p (sie, die) Könige (who)  
 
 𓅮 𓅯 may represent Elamite appa/akka [[who]]/[[que]] pair  
 𓊪 𓅮 𓄿 | this, that | Luwian : apa- [IE *ebho-* (that), Hittite, Palaic apa-] ⇔ epi?  
@@ -99,7 +99,7 @@ sunki-p (sie, die) Könige (who)
 ⲟ    def. art. m. in greek words only  
 ⲟⲩ-      indefinite article; a  
 
-## article 𓊪 𓅮 𓄿 pha > α ∼ 𒀀 > ⲟⲩ > AL ال> a' …  ⇔
+## article 𓊪 𓅮 𓄿 pha > α ∼ 𒀀 > ⲟⲩ > AL ال> a' …  ⇔  
 
 𒀀𒃵𒈬 	a-gam-mu •al-gaamu  
 𒀀𒃵𒈬 	lagoon  
@@ -107,7 +107,7 @@ sunki-p (sie, die) Könige (who)
 𒀀𒍪𒉿𒊒 	a-zu-pi-ru  !  
 𒀀𒍪𒉿𒊒 	saffron  
 
-# bound article 𒇷 LA LE LI
+# bound article 𒇷 LA LE LI  
 𒇷𒄫𒌅 	li-piš-tu 					le “Pisser” 𒄿𒊭𒊒 	ᵖi-ša-ru 	“penis”  
 𒇷𒊭𒉡 li-ša-nu ልሳን ləsān 		la šanu < 𓊃 𓈖 𓎡 𓄓 {die} Zunge  
 𒇷𒈬 	li-mu 	 limu 				la mille 1000	thousand  
@@ -156,8 +156,10 @@ article as [[ortho]][[cul]] orthographic little orientation a'rotation markers s
 𓈍 crown 𓐍 𓂝 𓈍 ϯⲭⲗⲟⲙ, ⲭⲗⲟⲙ  
 𓁹𓈖𓈍 ⲓⲣⲓ ⲛ ⲭⲗⲟⲙ 	 make a crown, circle  
 
-ϧⲉⲛ ⲡⲓⲛⲁⲩ ⲉⲧⲉⲙⲙⲁⲩ 	 "in that time, then"  den bejene ᵋtimey
+ϧⲉⲛ ⲡⲓⲛⲁⲩ ⲉⲧⲉⲙⲙⲁⲩ 	 "in that time, then"  den bejene ᵋtimey  
 
 
-𒀠  [[al]]  "(compound verb nominal element)" 𒎏𒀠𒈤 nin al-maḫᵃ "the lady is great" ≈ adjective -al
-𒀠 ᵇAL ᵖAL 𓄿 𓅱 𓅮 𓅯 𓅷 #PꜢ  󲌔 󲁷  [[article]]
+𒀠  [[al]]  "(compound verb nominal element)" 𒎏𒀠𒈤 nin al-maḫᵃ "the lady is great" ≈ adjective -al  
+𒀠 ᵇAL ᵖAL 𓄿 𓅱 𓅮 𓅯 𓅷 #PꜢ  󲌔 󲁷  [[article]]  
+
+本書 "the book" Classifier as article in Cantonese, Wu and Min  
