@@ -1,3 +1,29 @@
+# Hieratic  
+
+Hieratic signs need the font **Egyptian Hieratic 33000** (`fonts/EgyptianHieratic33000.ttf`, EZGlyph Hieratic by Bill Petty, "You may use this font freely"):  
+- U+33000–33404: twin of the hieroglyph, codepoint + U+20000 (𓅓 U+13153 → 𳅓 U+33153). EZGlyph numbers some signs differently from Gardiner, so the right drawing sometimes sits one or more places further: the list below pairs those by eye (𓇳 𳇴)  
+- U+34000–34E8D: all EZGlyph drawings in their original order, with ligatures 𴷱 and numerals 𴸲  
+
+## Numerals  
+
+| |1|2|3|4|5|6|7|8|9|  
+|---|---|---|---|---|---|---|---|---|---|  
+|1|𴸲|𴸳|𴸴|𴸵|𴸶|𴸷|𴸸|𴸹|𴸺|  
+||𓏺|𓏻|𓏼|𓏽|𓏾|𓏿|𓐀|𓐁|𓐂|  
+|10|𴹂|𴹃|𴹄|𴹅|𴹆|𴹇|𴹈|𴹉|𴹊|  
+||𓎆|𓎇|𓎈|𓎉|𓎊|𓎋|𓎌|𓎍|𓎎|  
+|100|𴹒|𴹓|𴹔|𴹕|𴹖|𴹗|𴹘|𴹙|𴹚|  
+||𓍢|𓍣|𓍤|𓍥|𓍦|𓍧|𓍨|𓍩|𓍪|  
+|1000|𴹢|𴹣|𴹤|𴹥|𴹦|𴹧|𴹨|𴹩|𴹪|  
+||𓆼|𓆽|𓆾|𓆿|𓇀|𓇁|𓇂|𓇃|𓇄|  
+
+U+34E32–34E3A ones, U+34E42–34E4A tens, U+34E52–34E5A hundreds, U+34E62–34E6A thousands: U+34E31 + 0x10 per power of ten + digit, 300 = U+34E54 𴹔 (demotic does the same from U+102780, see [[demotic]])  
+Also at the hieroglyph twins: 1–9 U+333FA–33402, 20–90 U+33387–3338E, 200–900 U+33363–3336A, 2000–9000 U+331BD–331C4. The twins of 𓎆 𓍢 𓆼 hold the signs 𳎆 𳍢 𳆼, not the numerals 10 100 1000  
+5 and 7 have the older Middle Kingdom shapes; Ramesside 5 is a hook, 7 a long flat stroke (Roberson, A Very Brief Introduction to Hieratic, table 10). All values checked against Sethe's table (Cajori 1928, fig. 5)  
+Days of the month use other, horizontal numerals (Roberson, table 10)  
+
+## Links and signs  
+
 [font](https://pannous.com/files/EgyptianHieratic33000.ttf)  
 [other font](http://scriptsource.org/cms/scripts/page.php?item_id=script_detail&key=Egyh)  
 
@@ -1129,3 +1155,11 @@ U+1342B	𓐫
 U+1342C	𓐬  
 U+1342D	𓐭  
 U+1342E	𓐮  
+
+## Open questions  
+
+- Twins that show another sign than their hieroglyph: 𓁇𳁇 𓁈𳁈 𓁊𳁊 𓁋𳁋 𓁌𳁌 𓃻𳃻 𓃼𳃼 𓃽𳃽 𓄾𳄾 𓆬𳆬 𓋎𳋎 𓋏𳋏 𓋐𳋐 𓏷𳏷 𓏸𳏸 𓏹𳏹 𓐄𳐄  
+- No drawing found at the twin (was invisible, now a missing-sign box): 𓀁 𓀍 𓀎 𓀏 𓀐 𓀑 𓀒 𓀓 𓀔 𓀕 𓀖 𓀗 𓀘 𓀜 𓁃 𓁎 𓄧 𓌓 𓌜 𓏜  
+- 𓀀 𳀀 uses 𴃜 as paired above; is 𴃛 𓀁?  
+- 𓏥 𳏥 uses the three ticks 𴃕 as paired above; EZGlyph's own Z2 is the single dash 𴴃  
+- Move the drawings paired by eye (𓇳 𳇴, 𓎅 𳎆 …) to their real twins? Then 𓎆 + U+20000 could be 10, but every shifted pair in the list changes with it  
