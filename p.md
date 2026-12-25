@@ -1,4 +1,4 @@
-𓊪 𴂩 𒉺 𓃀 𓃀 pod pair 𒉺𒂅 PA.DUN₃ piemont foothills  
+𓊪 𴂩 􂘑 􂘐 𒉺 𓃀 𓃀 pod pair 𒉺𒂅 PA.DUN₃ piemont foothills  
 
 p- 𐀞 pa 𐀟 pe 𐀠 pi 𐀡 po 𐀢 pu 𐀷 wa  
 
@@ -6,12 +6,12 @@ p- 𐀞 pa 𐀟 pe 𐀠 pi 𐀡 po 𐀢 pu 𐀷 wa
 𓊪 𒇥 bu4 botany phyto 𒄀𒆸 [canabis](cane) 𒌑𒀀𒇥𒋙 “plant”  
 𓊪 𑀩 b @ Brahmi vs π 𑀪 𓉐 bh  𐦈		PA	𓊪·𐀞 @ Meroitic 𓉐 port part  
 𓊪 П п phe 𐩰 FE   	  Wᵒ weir,well,warka  
-𓊪 П <> 叵	pǒ	不 bù
+𓊪 П <> 叵	pǒ	不 bù  
 
 𓊪 𴂩 ≈ պ ⰱ in hieratic! ⇔  𓈉 𴄈 𐎜 𓇏 𓇐 bog  𓆷 ⇔ 𓋴𓃀𓏘 ше́па ⇔ 𐘫  
 
 
-𓊪 ≈ 𔔤 4 𴂩 πετρᾰ petră πετρο petro τετρα 1+3 𴂩 "four" ≈ 𓊌 πέτρα pétra "stone" 𔔣 PITHOS πίθος  pot:
+𓊪 ≈ 𔔤 4 𴂩 πετρᾰ petră πετρο petro τετρα 1+3 𴂩 "four" ≈ 𓊌 πέτρα pétra "stone" 𔔣 PITHOS πίθος  pot:  
 
 𓊪 ≈ 𓎺 𓎻 𓐐 𓊸 "b" bowl bucket 𓃜 bock   ( Champollion )  
 𓊪 ≈ 𓈟 Brunn  
@@ -21,7 +21,7 @@ p- 𐀞 pa 𐀟 pe 𐀠 pi 𐀡 po 𐀢 pu 𐀷 wa
 𓊪 ≈ 𓏐 ≈ 𓏑 bake- beaker?  
 𓊪 ≈ 𓍏 𓍐 𓌂 pounce beat power ?  
 𓊪 ≈ ph ≈ [[𓇦]]	flax  
-𓊪 pen 匚 fāng fence 方 万 wàn 凡 fán pan 笆	bā 𓊖 ?
+𓊪 pen 匚 fāng fence 方 万 wàn 凡 fán pan 笆	bā 𓊖 ?  
 
 𓊪 ≈ 𓊗 pie  
 
@@ -106,4 +106,4 @@ B ⇔ P
 
 𓊪 pang > bang > fāng 匚冂凵风网 ≈ 方 "square, cube" parallel(o-gram) ⇔ 法 fa way 发 faire  
 
-宮  “palace”
+宮  “palace”  
