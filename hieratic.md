@@ -10,12 +10,20 @@ Hieratic signs need the font **Egyptian Hieratic 33000** (`fonts/EgyptianHierati
 |---|---|---|---|---|---|---|---|---|---|  
 |1|𴸲|𴸳|𴸴|𴸵|𴸶|𴸷|𴸸|𴸹|𴸺|  
 ||𓏺|𓏻|𓏼|𓏽|𓏾|𓏿|𓐀|𓐁|𓐂|  
-|10|𴹂|𴹃|𴹄|𴹅|𴹆|𴹇|𴹈|𴹉|𴹊|  
+|10|𴹂 |𴹃|𴹄|𴹅|𴹆|𴹇|𴹈|𴹉|𴹊|  
 ||𓎆|𓎇|𓎈|𓎉|𓎊|𓎋|𓎌|𓎍|𓎎|  
 |100|𴹒|𴹓|𴹔|𴹕|𴹖|𴹗|𴹘|𴹙|𴹚|  
 ||𓍢|𓍣|𓍤|𓍥|𓍦|𓍧|𓍨|𓍩|𓍪|  
 |1000|𴹢|𴹣|𴹤|𴹥|𴹦|𴹧|𴹨|𴹩|𴹪|  
 ||𓆼|𓆽|𓆾|𓆿|𓇀|𓇁|𓇂|𓇃|𓇄|  
+
+# demotic  
+	1	2	3	4	5	6	7	8	9  
+1	􂞁	􂞂	􂞃	􂞄	􂞅	􂞆	􂞇	􂞈	􂞉  
+10	􂞑	􂞒	􂞓	􂞔	􂞕	􂞖	􂞗	􂞘	􂞙  
+100	􂞡	􂞢	􂞣	􂞤	􂞥	􂞦	􂞧	􂞨	􂞩  
+1000􂞱	􂞲	􂞳	􂞴	􂞵	􂞶	􂞷	􂞸	􂞹  
+
 
 U+34E32–34E3A ones, U+34E42–34E4A tens, U+34E52–34E5A hundreds, U+34E62–34E6A thousands: U+34E31 + 0x10 per power of ten + digit, 300 = U+34E54 𴹔 (demotic does the same from U+102780, see [[demotic]])  
 Also at the hieroglyph twins: 1–9 U+333FA–33402, 20–90 U+33387–3338E, 200–900 U+33363–3336A, 2000–9000 U+331BD–331C4. The twins of 𓎆 𓍢 𓆼 hold the signs 𳎆 𳍢 𳆼, not the numerals 10 100 1000  
