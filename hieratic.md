@@ -1,7 +1,7 @@
 # Hieratic  
 
 Hieratic signs need the font **Egyptian Hieratic 33000** (`fonts/EgyptianHieratic33000.ttf`, EZGlyph Hieratic by Bill Petty, "You may use this font freely"):  
-- U+33000–33404: twin of the hieroglyph, codepoint + U+20000 (𓅓 U+13153 → 𳅓 U+33153). EZGlyph numbers some signs differently from Gardiner, so the right drawing sometimes sits one or more places further: the list below pairs those by eye (𓇳 𳇴)  
+- U+33000–33404: twin of the hieroglyph, codepoint + U+20000 (𓅓 U+13153 → 𳅓 U+33153, 𓇳 𳇳). Drawings which EZGlyph files under a neighbouring sign were moved to the pairs below (since 2026-12-25)  
 - U+34000–34E8D: all EZGlyph drawings in their original order, with ligatures 𴷱 and numerals 𴸲  
 
 ## Numerals  
@@ -26,7 +26,7 @@ Hieratic signs need the font **Egyptian Hieratic 33000** (`fonts/EgyptianHierati
 
 
 U+34E32–34E3A ones, U+34E42–34E4A tens, U+34E52–34E5A hundreds, U+34E62–34E6A thousands: U+34E31 + 0x10 per power of ten + digit, 300 = U+34E54 𴹔 (demotic does the same from U+102780, see [[demotic]])  
-Also at the hieroglyph twins: 1–9 U+333FA–33402, 20–90 U+33387–3338E, 200–900 U+33363–3336A, 2000–9000 U+331BD–331C4. The twins of 𓎆 𓍢 𓆼 hold the signs 𳎆 𳍢 𳆼, not the numerals 10 100 1000  
+Also at the hieroglyph twins: 1–9 U+333FA–33402, 10–90 U+33386–3338E, 100–900 U+33362–3336A, 2000–9000 U+331BD–331C4. The twin of 𓆼 holds the lotus 𳆼, 1000 is 𴹢  
 5 and 7 have the older Middle Kingdom shapes; Ramesside 5 is a hook, 7 a long flat stroke (Roberson, A Very Brief Introduction to Hieratic, table 10). All values checked against Sethe's table (Cajori 1928, fig. 5)  
 Days of the month use other, horizontal numerals (Roberson, table 10)  
 
@@ -41,12 +41,12 @@ Days of the month use other, horizontal numerals (Roberson, table 10)
 
 [wiki](https://en.wikipedia.org/wiki/Hieratic)  https://en.wikipedia.org/wiki/Hieratic  
 
-U+13345	𓍅	𳍇  
-U+132E4	𓋤	𳋤  
+U+13345	𓍅	𳍅  
+U+132E4	𓋤	𳋣  
 U+132E8	𓋨	𳋨  
 U+132E9	𓋩	𳋩  
-𓋤	𳋤  
-U+1331E	𓌞	𳌠 !  
+𓋤	𳋣  
+U+1331E	𓌞	𳌞 !  
 U+13322	𓌢	𳌢  ≠ 𳅆 𓅃  
 U+133C3	𓏃 	𳏃  
 U+1329A	𓊚	𳊚  
@@ -72,10 +72,10 @@ ABC 𴂡 𴂦 𴂢 𴂣 𴂤 𴂥 𴂧 𴂨 𴂩 𴂪 𴂫 𴂬? 𴂭 𴂮 𴂯 
 𴄁 𓇥 𴄦𓍯 𴄂 𓇯 𴄆𓈅𴄈𓈉 𴄉 𓈋  𴄌𓈗  𴄍𓈙 𴄎𓈞 𴄏𓉐 𴄐𓉗  
 𴄔  𴄛 𴄗𓊨  
 
-𳇅𓇅𴄫𓎝𴃭𓄜 𴄨 𓋹𳌢𓌢𳅆𓅃𳋾𓋾 𴄚𓎸𓊹? 𴄪𴄤𓇉 𳍜𓍛 𳌉 𓌉 𴄜 𴮦 𓍙  𓆭 𳎿𓎿  𴃿𓇓𓉼 𴃾𓇑𴄘𓊮  𴄮𓏇 𴄕𓊢𓌂 𴄝𓌃𳍒𓍒𴄢𓍑 𳍇𓍅𴵝𓐟 𳇍𓇍	 𴄖𓊤 𴄣𓍘  𴄞𓌙 𴄟  
-𴄡𓌹  𴄩𓍼𴄬𓎟  𴄴 𓉴 𳉴 𴄷𓏴 𴄀𓏶𴄸𓇒 𓇑 𴄰𓆰  𓄤 𴃰 𳄥 𓄥 𳄦  
+𳇅𓇅𴄫𓎝𴃭𓄜 𴄨 𓋹𳌢𓌢𳅆𓅃𳋾𓋾 𴄚𓎸𓊹? 𴄪𴄤𓇉 𳍛𓍛 𳌉 𓌉 𴄜 𴮦 𓍙  𓆭 𳎿𓎿  𴃿𓇓𓉼 𴃾𓇑𴄘𓊮  𴄮𓏇 𴄕𓊢𓌂 𴄝𓌃𳍒𓍒𴄢𓍑 𳍅𓍅𴵝𓐟 𳇍𓇍	 𴄖𓊤 𴄣𓍘  𴄞𓌙 𴄟  
+𴄡𓌹  𴄩𓍼𴄬𓎟  𴄴 𓉴 𳉴 𴄷𓏴 𴄀𓏶𴄸𓇒 𓇑 𴄰𓆰  𓄤 𴃰 𳄤 𓄥 𳄥  
 𴂲𓐍𴄅 𴃘𓈒 𓊗 𴄓𓊖 𴄃 𓇳 𳈟𓈞 𴡞 𓈀    𴄊𓈍   𴄠𓌳 𴄥𴄯𴄇𓈇 / 𴃙𓂞?  
-𴙩𴙫𴄳𓅡𴄳𓅡 𴃴𓅮𴃸𓅯 𴃵𴃶𴃳 𓅩    𳅠𓅠 𳅻𓅻	      𴃹𓅷ṯꜣ 𳍁  𴃷𓀮  𳍃𓍁 𴵝𓐟  
+𴙩𴙫𴄳𓅡𴄳𓅡 𴃴𓅮𴃸𓅯 𴃵𴃶𴃳 𓅩    𳅠𓅠 𳅻𓅻	      𴃹𓅷ṯꜣ 𳍁  𴃷𓀮  𴮆𓍁 𴵝𓐟  
 𴃼 𴄧 𴄱   𴄹𴄺  𴄶 𴄭𴃲  𴃫 𴃽𓆱?  
 
 Ligatures: 𴷱𴷲𴷳𴷴𴷵𴷶𴷷𴷸𴷹𴷺𴷻𴷼𴷽𴷾𴷿𴸀𴸁𴸂𴸃𴸄𴸅𴸆𴸇𴸈𴸉𴸊𴸋𴸌𴸍𴸎𴸏𴸐𴸑𴸒𴸓𴸔    𴸕     𴸖     𴸗  
@@ -330,13 +330,13 @@ U+13110	𓄐 	𳄐
 U+13111	𓄑	𳄑  
 U+13112	𓄒	𳄒  
 U+13113	𓄓  
-broken 𳄓 ƒ 𳄔 𳄖  𳄘   𳄛  𳄝 𳄞 𳄟 <<<  
+broken 𳄓 ƒ 𳄔 𴃜  𳄘   𴃝  𳄝 𳄞 𳄟 <<<  
 U+13114	𓄔  
 U+13115	𓄕  
-U+13116	𓄖	 𳄗  
+U+13116	𓄖	 𳄖  
 U+13117	𓄗  
 U+13118	𓄘  
-U+13119	𓄙	𳄚  
+U+13119	𓄙	𳄙  
 U+1311A	𓄚  
 U+1311B	𓄛	𳄜  
 U+1311C	𓄜	𳄜  
@@ -347,9 +347,9 @@ U+13120	𓄠
 U+13121	𓄡	𳄡  
 U+13122	𓄢	  𳄢  
 U+13123	𓄣	𳄣  
-𳄤  
-U+13124	𓄤	𳄥  
-U+13125	𓄥	𳄦  
+𴃠  
+U+13124	𓄤	𳄤  
+U+13125	𓄥	𳄥  
 U+13126	𓄦 𳄨  
 U+13127	𓄧	𳄧  
 U+13128	𓄨	𳄨  
@@ -360,8 +360,8 @@ U+1312C	𓄬	𳄬
 U+1312D	𓄭	𳄭  
 U+1312E	𓄮 	𳄮  
 U+1312F	𓄯	𳄯  
-U+13130	𓄰	𳄲  
-U+13131	𓄱 	𳄴  
+U+13130	𓄰	𳄰  
+U+13131	𓄱 	𳄱  
 U+13132	𓄲  
 U+13133	𓄳	𳄳  
 U+13134	𓄴  
@@ -374,7 +374,7 @@ U+13139	𓄹
 U+1313A	𓄺  
 U+1313B	𓄻  
 U+1313C	𓄼  
-U+1313D	𓄽	𳄾  
+U+1313D	𓄽	𳄽  
 U+1313E	𓄾  
 
 U+1313F	𓄿	𳄿  
@@ -448,7 +448,7 @@ U+13182	𓆂	𳆂
 U+13183	𓆃	𳆃  
 U+13184	𓆄  
 U+13185	𓆅	𳆅  
-U+13186	𓆆 𳆇  
+U+13186	𓆆 𳆆  
 U+13187	𓆇  
 U+13188	𓆈	𳆈  
 U+13189	𓆉	𳆉  
@@ -481,11 +481,11 @@ U+131A3	𓆣 	𳆣 !?!?!
 U+131A4	𓆤	𳆤  
 U+131A5	𓆥	𳆥  
 U+131A6	𓆦	𳆦  
-U+131A7	𓆧 	𳆨  
-U+131A8	𓆨 	𳆩  
+U+131A7	𓆧 	𳆧  
+U+131A8	𓆨 	𳆨  
 U+131A9	𓆩  
 U+131AA	𓆪  
-U+131AB	𓆫 	𳆬  
+U+131AB	𓆫 	𳆫  
 U+131AC	𓆬  
 U+131AD	𓆭	𳆭  
 U+131AE	𓆮  
@@ -542,10 +542,10 @@ U+131E0	𓇠	𳇠
 U+131E1	𓇡	𳇡  
 U+131E2	𓇢	𳇢  
 U+131E3	𓇣	𳇣  
-𳇤  
-U+131E4	𓇤	𳇦  
+𴟘  
+U+131E4	𓇤	𳇤  
 U+131E5	𓇥	 𳇥 𳇨  
-U+131E6	𓇦 𳇩  
+U+131E6	𓇦 𳇦  
 U+131E7	𓇧  
 U+131E8	𓇨  
 U+131E9	𓇩  
@@ -559,34 +559,34 @@ U+131EF	𓇯 	𴄂
 U+131F0	𓇰	𳇰  
 U+131F1	𓇱	𳇱  
 U+131F2	𓇲	𳇲  
-𳇳 ??  
-U+131F3	𓇳		𳇴  
-U+131F4	𓇴	𳇵  
-U+131F5	𓇵	𳇷  
-U+131F6	𓇶	𳇸  
+𴃳 ??  
+U+131F3	𓇳		𳇳  
+U+131F4	𓇴	𳇴  
+U+131F5	𓇵	𳇵  
+U+131F6	𓇶	𳇶  
 U+131F7	𓇷  
 U+131F8	𓇸  
 U+131F9	𓇹	𳇹  
-U+131FA	𓇺	𳇺 𳇻 𳇼 𳇽  
-U+131FB	𓇻	𳇾  
-U+131FC	𓇼	𳇿  
+U+131FA	𓇺	𳇺 𴡖 𴡗 𳇽  
+U+131FB	𓇻	𳇻  
+U+131FC	𓇼	𳇼  
 U+131FD	𓇽  
-U+131FE	𓇾	𳈃  
-U+131FF	𓇿	𳈄  
+U+131FE	𓇾	𳇾  
+U+131FF	𓇿	𳇿  
 U+13200	𓈀  
 U+13201	𓈁  
 U+13202	𓈂  
 U+13203	𓈃  
-U+13204	𓈄	𳈆  
-U+13205	𓈅	𳈆  
-𳈅 𳈇 𳈈 𳈉 𳈋 𳈌 ???  
+U+13204	𓈄	𳈄  
+U+13205	𓈅	𳈅  
+𴃴 𳈇 𳈈 𳈉 𳈋 𴃸 ???  
 U+13206	𓈆  
 U+13207	𓈇  
 U+13208	𓈈  
 U+13209	𓈉  
 U+1320A	𓈊  
 U+1320B	𓈋  
-U+1320C	𓈌 𳈍  
+U+1320C	𓈌 𳈌  
 U+1320D	𓈍  
 U+1320E	𓈎	𳈎  
 U+1320F	𓈏  
@@ -661,8 +661,8 @@ U+13253	𓉓	𳉓
 U+13254	𓉔	𳉔  
 U+13255	𓉕	𳉕 ?  
 U+13256	𓉖  
-𳉗  
-U+13257	𓉗	𳍘  
+𴃽  
+U+13257	𓉗	𳉗  
 U+13258	𓉘  
 U+13259	𓉙  
 U+1325A	𓉚  
@@ -707,13 +707,13 @@ U+13280	𓊀	𳊀
 U+13281	𓊁	𳊁  
 U+13282	𓊂  
 U+13283	𓊃	𳊃  
-U+13284	𓊄	𳊄 𳊅  
-U+13285	𓊅	𳊊 𳊋  
+U+13284	𓊄	𳊄 𴤇  
+U+13285	𓊅	𳊅 𳊊  
 U+13286	𓊆  
 U+13287	𓊇  
 U+13288	𓊈  
 U+13289	𓊉  
-U+1328A	𓊊 𳊋  
+U+1328A	𓊊 𳊊  
 U+1328B	𓊋  
 U+1328C	𓊌	𳊌  
 U+1328D	𓊍  
@@ -804,10 +804,10 @@ U+132DE	𓋞	𳋞
 U+132DF	𓋟	𳋟  
 U+132E0	𓋠	𳋠  
 U+132E1	𓋡	𳋡  
-U+132E2	𓋢	𳋣  
-U+132E3	𓋣 𳋤  
-U+132E4	𓋤	𳋥  
-U+132E5	𓋥	𳋧  
+U+132E2	𓋢	𳋢  
+U+132E3	𓋣 𳋣  
+U+132E4	𓋤	𳋤  
+U+132E5	𓋥	𳋥  
 U+132E6	𓋦	𳋦  
 U+132E7	𓋧		𳋨  
 U+132E8	𓋨 𴩬 𴩭  
@@ -862,9 +862,9 @@ U+13318	𓌘	𳌘
 U+13319	𓌙	𳌙  
 U+1331A	𓌚	𳌚  
 U+1331B	𓌛	𳌛  
-U+1331C	𓌜	𳌜𳌝 𳌞  
-U+1331D	𓌝 𳌟  
-U+1331E	𓌞	𳌠 !  
+U+1331C	𓌜	𳌜𴬘 𴬙  
+U+1331D	𓌝 𳌝  
+U+1331E	𓌞	𳌞 !  
 U+1331F	𓌟  
 U+13320	𓌠  
 U+13321	𓌡	𳌡  
@@ -896,17 +896,17 @@ U+13338	𓌸
 U+13339	𓌹  
 U+1333A	𓌺  
 U+1333B	𓌻	𳌻  
-U+1333C	𓌼	𳌽  
+U+1333C	𓌼	𳌼  
 U+1333D	𓌽  
 U+1333E	𓌾  
 𳌾  
 U+1333F	𓌿 	𳌿  
 U+13340	𓍀  
-U+13341	𓍁	𳍁 𳍃  
+U+13341	𓍁	𳍁 𴮆  
 U+13342	𓍂  
-U+13343	𓍃	𳍄  
-U+13344	𓍄	𳍅  
-U+13345	𓍅	𳍇  
+U+13343	𓍃	𳍃  
+U+13344	𓍄	𳍄  
+U+13345	𓍅	𳍅  
 U+13346	𓍆  
 𳍆  
 U+13347	𓍇  
@@ -914,10 +914,10 @@ U+13348	𓍈	𳍈
 U+13349	𓍉	𳍉  
 U+1334A	𓍊	𳍊  
 U+1334B	𓍋	𳍋  
-U+1334C	𓍌 	𳍍  
-U+1334D	𓍍	𳍎  
-U+1334E	𓍎	𳍏  
-U+1334F	𓍏	𳍐  
+U+1334C	𓍌 	𳍌  
+U+1334D	𓍍	𳍍  
+U+1334E	𓍎	𳍎  
+U+1334F	𓍏	𳍏  
 U+13350	𓍐  
 U+13351	𓍑  
 𳍑  
@@ -925,22 +925,22 @@ U+13352	𓍒	𳍒
 U+13353	𓍓  
 U+13354	𓍔  
 𳍔  
-U+13355	𓍕	𳍖  
-𳍕  
+U+13355	𓍕	𳍕  
+𴮢  
 𳍙  
 U+13356	𓍖  
 U+13357	𓍗  
 U+13358	𓍘  
 U+13359	𓍙  
 U+1335A	𓍚	𳍚  
-𳍛  
-U+1335B	𓍛	𳍜  
-U+1335C	𓍜 𳍝  
-U+1335D	𓍝 𳍞  
+𴄑  
+U+1335B	𓍛	𳍛  
+U+1335C	𓍜 𳍜  
+U+1335D	𓍝 𳍝  
 U+1335E	𓍞	𳍟  
 U+1335F	𓍟	𳍟 𳍠  
 U+13360	𓍠  
-U+13361	𓍡 𳍢  
+U+13361	𓍡 𳍡  
 U+13362	𓍢  
 U+13363	𓍣  
 U+13364	𓍤  
@@ -957,11 +957,11 @@ U+1336E	𓍮	𳍮
 U+1336F	𓍯  
 U+13370	𓍰	𳍰  
 U+13371	𓍱	𳍱  
-𳍲  
-U+13372	𓍲		𳍵  
-U+13373	𓍳	𳍶  
-U+13374	𓍴	𳍷  
-U+13375	𓍵		𳍸  
+𴄕  
+U+13372	𓍲		𳍲  
+U+13373	𓍳	𳍳  
+U+13374	𓍴	𳍴  
+U+13375	𓍵		𳍵  
 𳍼  
 U+13376	𓍶  
 U+13377	𓍷  
@@ -975,10 +975,10 @@ U+1337E	𓍾
 U+1337F	𓍿	𳍿  
 U+13380	𓎀	𳎀  
 U+13381	𓎁	𳎁  
-U+13382	𓎂	𳎂 𳎃  
-U+13383	𓎃	𳎄  
-U+13384	𓎄		𳎅  
-U+13385	𓎅 𳎆  
+U+13382	𓎂	𳎂 𴯸  
+U+13383	𓎃	𳎃  
+U+13384	𓎄		𳎄  
+U+13385	𓎅 𳎅  
 U+13386	𓎆  
 U+13387	𓎇  
 U+13388	𓎈  
@@ -1022,17 +1022,17 @@ U+133AB	𓎫	𳎫
 U+133AC	𓎬	𳎬  
 U+133AD	𓎭  
 U+133AE	𓎮  
-𳎯  
-U+133AF	𓎯	𳎱  
+𴱂  
+U+133AF	𓎯	𳎯  
 U+133B0	𓎰  
 U+133B1	𓎱  
 U+133B2	𓎲  
 U+133B3	𓎳 	𳎳  
-U+133B4	𓎴	𳎴 𳎵  
-U+133B5	𓎵 𳎶  
+U+133B4	𓎴	𳎴 𴱇  
+U+133B5	𓎵 𳎵  
 U+133B6	𓎶  
-𳎷  
-U+133B7	𓎷 𳎸  
+𴱉  
+U+133B7	𓎷 𳎷  
 U+133B8	𓎸  
 U+133B9	𓎹  
 𳎺 ≈ 𓄿  
@@ -1069,7 +1069,7 @@ U+133D0	𓏐	𳏐
 U+133D1	𓏑	𳏑  
 U+133D2	𓏒	𳏒  
 U+133D3	𓏓  
-U+133D4	𓏔 𳏕  
+U+133D4	𓏔 𳏔  
 U+133D5	𓏕  
 U+133D6	𓏖  
 U+133D7	𓏗	𳏗  
@@ -1166,8 +1166,8 @@ U+1342E	𓐮
 
 ## Open questions  
 
-- Twins that show another sign than their hieroglyph: 𓁇𳁇 𓁈𳁈 𓁊𳁊 𓁋𳁋 𓁌𳁌 𓃻𳃻 𓃼𳃼 𓃽𳃽 𓄾𳄾 𓆬𳆬 𓋎𳋎 𓋏𳋏 𓋐𳋐 𓏷𳏷 𓏸𳏸 𓏹𳏹 𓐄𳐄  
+- Twins that show another sign than their hieroglyph: 𓁇𳁇 𓁈𳁈 𓁊𳁊 𓁋𳁋 𓁌𳁌 𓃻𳃻 𓃼𳃼 𓃽𳃽 𓋎𳋎 𓋏𳋏 𓋐𳋐 𓏷𳏷 𓏸𳏸 𓏹𳏹 𓐄𳐄  
 - No drawing found at the twin (was invisible, now a missing-sign box): 𓀁 𓀍 𓀎 𓀏 𓀐 𓀑 𓀒 𓀓 𓀔 𓀕 𓀖 𓀗 𓀘 𓀜 𓁃 𓁎 𓄧 𓌓 𓌜 𓏜  
 - 𓀀 𳀀 uses 𴃜 as paired above; is 𴃛 𓀁?  
 - 𓏥 𳏥 uses the three ticks 𴃕 as paired above; EZGlyph's own Z2 is the single dash 𴴃  
-- Move the drawings paired by eye (𓇳 𳇴, 𓎅 𳎆 …) to their real twins? Then 𓎆 + U+20000 could be 10, but every shifted pair in the list changes with it  
+- 𓊹 𳏇? is the flag by its shape, but was left in place because of the "?"  
